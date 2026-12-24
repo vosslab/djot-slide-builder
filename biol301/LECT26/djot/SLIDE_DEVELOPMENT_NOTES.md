@@ -7,6 +7,28 @@ historical figure and sequence provenance; they are not current scientific sourc
 credits for Lectures 26B-26E are reconciled below. Prior artwork not placed in the current Djot is
 not covered by these records.
 
+## December 24, 2026 course artwork
+
+**26B:7.1**, Genome and Particle Sizes, uses the original BIOL 301 course chart
+`virus26-fold-spans.drawn.svg`. The left side gives two independent pairs of rounded examples.
+The right shows each larger endpoint relative to its smaller endpoint on a shared logarithmic
+axis. The genome examples span 400-fold, from about 3,000 nucleotides to 1.2 million base pairs.
+The diameter examples span 50-fold, from about 20 to 1,000 nm. Each single-stranded nucleotide
+or double-stranded base pair contributes one position to the reported length. Students compare
+relative spans while reading the absolute values in their original units. The endpoints are
+illustrative, based on reported magnitudes for small and giant viruses.
+[ICTV Geminiviridae](https://ictv.global/report/chapter/geminiviridae/geminiviridae),
+[ICTV Mimiviridae](https://ictv.global/report_9th/dsDNA/Mimiviridae),
+[ICTV Nanoviridae](https://ictv.global/report_9th/ssDNA/Nanoviridae),
+[Fermin](https://doi.org/10.1016/B978-0-12-811257-1.00002-4).
+The slide also cites the broader giant-virus size context.
+[Koonin et al.](https://doi.org/10.1128/MMBR.00193-20),
+[Koonin and Yutin](https://doi.org/10.1016/bs.aivir.2018.09.002).
+
+`history-26b-scale-ranges.svg` is the earlier course illustration for this slot (then-slide 26).
+The 2024 lecture p. 20 used named particle silhouettes and a bacterium to compare absolute size.
+The current chart compares normalized spans of genome length and particle diameter.
+
 ## [lect26a-2027_biol301_announcements.djot](lect26a-2027_biol301_announcements.djot)
 
 This is an announcements shell, not a content lecture. Agenda, observance, weather, icebreaker,
@@ -215,7 +237,15 @@ This map follows the present Djot placements. OpenStax CC BY-NC-SA 4.0 includes 
 ### Lecture 26B
 
 - **Slides 17 and 20** retain OpenStax Figures 21.2 and 21.1. **Slide 27** reuses the original course particle-forms SVG. **Slides 53-54** replace Figures 21.3 and 21.7 with original images: [T. Moravec tobacco mosaic virus](https://commons.wikimedia.org/wiki/File:TMV_virus_under_magnification.jpg), public domain dedication, with its own 0.2 micrometer bar, and [CDC PHIL 1875](https://wwwn.cdc.gov/phil/Details.aspx?pid=1875), Dr. Fred Murphy and Sylvia Whitfield, public domain, without a scale bar. The images are original local source previews without added bars. Slide 57 repeats the Moravec image. Figures 21.3 and 21.7 are no longer active; see `_temp/recording/tem_source/report.md` for source comparison.
-- **Slides 13, 18, 25-26, and 29-36** use course schematics: `history-26b-antibiotics-not-virus.svg`, `history-26b-filter-evidence.svg`, `history-26b-definition-concept.svg`, `history-26b-scale-ranges.svg`, `history-26b-virus-particle.svg`, `history-26b-virus-dependence.svg`, `history-26b-infected-cell-concept.svg`, and `history-26b-generic-bricks.svg`. These are original generic classroom diagrams, with no external art or third-party license claimed. The current source does not establish an individual creator; no personal byline is assigned. Slides 15, 40, 43-45 use editable tables rather than image artwork. Slide 26's genome/particle ranges cite external research for values; that data citation is not an image credit.
+- The earlier course inventory for **then-slides 13, 18, 25-26 and 29-36** lists
+  `history-26b-antibiotics-not-virus.svg`, `history-26b-filter-evidence.svg`,
+  `history-26b-definition-concept.svg`, `history-26b-scale-ranges.svg`,
+  `history-26b-virus-particle.svg`, `history-26b-virus-dependence.svg`,
+  `history-26b-infected-cell-concept.svg` and `history-26b-generic-bricks.svg`.
+  They are original course diagrams with no documented individual creator or separate license.
+  Then-slides 15, 40 and 43-45 used editable tables. The
+  [December 24 artwork record](#december-24-2026-course-artwork) credits the current chart at
+  26B:7.1.
 - **Slide 60** pairs the Ebola electron micrograph by BernbaumJG, [Commons source](https://commons.wikimedia.org/wiki/File:Ebola_Virus_-_Electron_Micrograph.tiff), CC BY 4.0, with the outbreak map by Rnmgln, [Commons source](https://commons.wikimedia.org/wiki/File:Maladie_%C3%A0_virus_Ebola_(variant_Makona)_dans_le_monde_de_d%C3%A9cembre_2013_%C3%A0_avril_2016.jpg), CC BY-SA 4.0. The local micrograph is a 1280 px JPEG thumbnail; the map depicts December 2013-April 2016. The former unverified skin photo is not placed.
 - **Slide 78** uses the unchanged PLOS Figure 2 from Cresawn, Pope, Jacobs-Sera, et al., "Comparative Genomics of Cluster O Mycobacteriophages" (2015), [article](https://doi.org/10.1371/journal.pone.0118725), [figure](https://doi.org/10.1371/journal.pone.0118725.g002). CC BY 4.0, [terms](https://creativecommons.org/licenses/by/4.0/). Figure includes the source's micrographs, scale bar, and gel labels. The course corn-dog mnemonic is separate original art and is not part of the PLOS figure.
 - **Slides 79-97** use course cycle diagrams `tracks26-lytic-stage-1.svg` through `tracks26-lytic-stage-5.svg`, `tracks26-cycle-summary.svg`, and `tracks26-cycle-comparison.svg`. They do not reproduce OpenStax figure art; no individual creator is established in the current source. OpenStax Figure 21.10 and section 21.2 are conceptual sources only. Slide 93's editable comparison is not a reused image; the legacy table's publication source was not identified.

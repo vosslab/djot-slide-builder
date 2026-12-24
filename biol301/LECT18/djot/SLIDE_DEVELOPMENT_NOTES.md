@@ -6,6 +6,74 @@ Practice materials: [UNIT_3_STUDENT.md](../../practice/UNIT_3_STUDENT.md) and
 [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md). The revised cover and slide 2 in each deck, and
 the final practice versions, define current scope and task wording.
 
+## December 24, 2026 course artwork
+
+The BIOL 301 course team drew the following vector figures. Placement numbers follow the
+current Djot decks.
+
+### DNA structure
+
+- **18B:15.1, Mixed Ring Sizes Fit the Width.** `dna-base-pair-width-test.drawn.svg` takes ring
+  and sugar-attachment positions from A:DA5 and B:DT20 in Drew et al.'s
+  [PDB 1BNA](https://doi.org/10.2210/pdb1bna/pdb) (CC0 structural data). The model aligns the
+  left C1&prime; marks and holds the facing-edge spacing constant. At right, T-T falls short
+  of the A-T guide and A-A extends beyond it. The model compares projected sugar spans of
+  about 1 nm for standard pairs. The roughly 2 nm measurement refers to the entire double
+  helix. Ask whether A-C and G-T would also pass the width test before checking donor and
+  acceptor positions.
+- **18B:16.1, How Do the Pairing Edges Line Up?** `dna-watson-crick-contact-atoms.drawn.svg`
+  projects those same A-T residues and A:DG4/B:DC21 onto their fitted ring planes at the
+  same scale. Modeled hydrogens point along two A-T and three G-C donor-to-acceptor contacts.
+  Have students trace the solid N-H bonds to the donor bases before giving the counts.
+  The speaker notes connect the standard keto forms to Donohue's historical role.
+
+The earlier `dna18-slide27-width-classes.drawn.svg` and
+`dna18-slide30-watson-crick-pairs.drawn.svg` placements drew on the Spring 2024 18B course
+sequence (pp. 27 and 30) and are retired.
+
+### Lagging-strand junction
+
+The three close-ups hold one junction fixed on the lagging side of a rightward fork. Each
+fragment has RNA at its own 5&prime; end. The Spring 2024 18C lecture (pp. 49, 50 and 58)
+supplied sequence context.
+[OpenStax _Biology 2e_, section 14.4](https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes).
+
+- **18C:24.1, Grow a Fragment Away From the Fork.** `okazaki-junction-grow.drawn.svg` follows
+  the newer fragment's 3&prime; OH as it grows left toward the older primer highlighted for
+  replacement. The subdued primer belongs to the newer fragment and stays in all three views.
+- **18C:25.1, Replace an Internal Primer With DNA.** `okazaki-junction-replace.drawn.svg`
+  shows paired bases at the join and a backbone nick between the new 3&prime; OH and the old
+  5&prime; phosphate. The inset compares the nick with an internal gap that has empty sites
+  and an available 3&prime; OH. Bacterial DNA polymerase I can couple RNA removal and DNA addition.
+- **18C:26.1, Seal the Nick.** `okazaki-junction-seal.drawn.svg` highlights the phosphodiester
+  bond made by ligase. Base pairing and the newer primer stay as shown on the preceding slide.
+
+The 18D terminal-gap activity at 5.1 and 6.1 keeps the same horizontal strand polarity.
+The earlier junction figures `dna-fork-49-extend.drawn.svg`,
+`dna-fork-52-replace-primer.drawn.svg`, and `dna-fork-53-ligated.drawn.svg` are retired.
+
+### Chromosome copying and packaging
+
+- **18D:17.1, S Phase and Condensation Are Separate.**
+  `chromosome-copy-and-condensation.drawn.svg` uses matching locus marks to follow one G1
+  duplex into two held-together G2 sisters and then the same two sisters at metaphase.
+  Students distinguish DNA copying from later condensation. The preceding 1AOI animation
+  shows DNA wrapped around the histone core.
+- **18D:23.1, DNA Packing in the Classic Model.** `chromatin-axis-continuity.drawn.svg` traces
+  one chromatin chain out and back along a modeled protein axis. The regular 30 nm fiber is
+  a proposal in that model. ChromEMT found irregular 5-24 nm chains in the cells studied.
+  [Ou et al. (2017)](https://pubmed.ncbi.nlm.nih.gov/28751582/).
+- **18D:24.1, Compare the Scales in the Classic Model.** `chromatin-nested-views.drawn.svg`
+  uses dashed regions to follow one portion of a metaphase sister pair through a looped
+  domain and a nucleosome chain to the double helix. The classic widths distinguish one
+  condensed chromatid (700 nm) from the pair (1,400 nm). In the ordering check on 18D:25,
+  choice C names the single condensed chromatid in the classic model. Widths are approximate
+  and follow Spring 2024 18D pp. 18-19, Campbell Fig. 16-21 and
+  [OpenStax _Biology 2e_, section 14.2](https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing).
+
+The earlier `chrom18-cell-cycle-packaging.drawn.svg`, `chrom18-scaffold-loop-model.drawn.svg`,
+and `chrom18-packing-pathway.drawn.svg` are retired.
+
 ## December 2026 redesign
 
 - **18B.** "What Do the Base Counts Say?" retains the historical human, maize, and octopus
@@ -35,8 +103,8 @@ the final practice versions, define current scope and task wording.
   time series. The same-DNA compaction comparison keeps DNA amount, packing, and accessibility
   separate.
 
-Historical production entries below keep original source-slide numbering. Current slide headings
-above identify the revised teaching route.
+Historical production entries below keep original source-slide numbering. The sections above
+identify the revised teaching route and the December 24 artwork.
 
 ## [lect18a-2027_biol301_announcements.djot](lect18a-2027_biol301_announcements.djot)
 
@@ -116,7 +184,7 @@ submission dates remain unverified. The historical summaries distinguish measure
 evidence from later model interpretation. Slide 48 states Franklin was not a 1962 Nobel laureate.
 
 Slides 26 and 32-34 connect pairing specificity to the X-ray width constraint and Chargaff's
-equalities. The retained pair comparison shows A (left) with T (right) and two dotted hydrogen
+equalities. The earlier pair comparison showed A (left) with T (right) and two dotted hydrogen
 bonds, then G (left) with C (right) and three. These counts are for each standard pair in
 complete double-stranded DNA. Slides 37-38 retain the complementary-sequence problem and reveal
 in their established order.

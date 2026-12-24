@@ -161,18 +161,18 @@ Accept either UTR. The coding region is bounded by start and stop. The stop adds
 
 @body
 
-![Spliceosome stage 1](assets/lect20c-rna_processing/proc20-36-splice-stage-1.svg)
+![In this pre-mRNA segment, Exon 1, the intron, and Exon 2 form one continuous 5′ to 3′ path. The intron has a splice site at each end and a branch A near its 3′ end. An snRNP contains snRNA and protein.](assets/lect20c-rna_processing/spliceosome-sites.drawn.svg)
 
 - *Pre-mRNA, 5' to 3': Exon 1 - Intron - Exon 2.*
 - *snRNA* and proteins form an *snRNP*. Other proteins also join the spliceosome.
 
 @citation
 
-Diagram: Neil R. Voss, CC BY 4.0.
+Original BIOL 301 model by OpenAI Codex.
 
 @speaker-notes
 
-Trace the pre-mRNA left to right to show its order. Point out the RNAs and proteins before showing how they assemble.
+Trace the pre-mRNA segment left to right through both splice sites. The branch A is an adenosine within the intron. Point out the snRNA inside the illustrated snRNP and the separate proteins before showing how they assemble.
 
 === layout: one-panel
 
@@ -181,18 +181,18 @@ Trace the pre-mRNA left to right to show its order. Point out the RNAs and prote
 
 @body
 
-![Spliceosome stage 2](assets/lect20c-rna_processing/proc20-37-splice-stage-2.svg)
+![Exon 1 has a free 3′–OH after the first cut. The intron 5′ end joins branch A, creating a loop whose tail remains attached to Exon 2 at the 3′ splice site.](assets/lect20c-rna_processing/spliceosome-first-reaction.drawn.svg)
 
-- *Read the transcript from 5' to 3'. The spliceosome assembles around the intron between Exon 1 and Exon 2.*
-- RNA and protein position the splice sites. The intron forms a loop.
+- The spliceosome positions branch A near the 5&prime; splice site.
+- When Exon 1 separates, the intron’s 5&prime; end bonds to branch A and forms a lariat.
 
 @citation
 
-Diagram: Neil R. Voss, CC BY 4.0.
+Original BIOL 301 model by OpenAI Codex.
 
 @speaker-notes
 
-Point to the spliceosome and trace the curved RNA. The intron loops through the complex. Both exons are still part of the transcript.
+Trace from the marked intron 5′ end around the loop back to branch A. The 2′–OH of branch A forms the new bond. Then follow the intron tail to its attachment at Exon 2. Point to the free 3′–OH of Exon 1 and ask students to follow it into the next reaction.
 
 === layout: one-panel
 
@@ -201,18 +201,18 @@ Point to the spliceosome and trace the curved RNA. The intron loops through the 
 
 @body
 
-![Spliceosome stage 3](assets/lect20c-rna_processing/proc20-38-splice-stage-3.svg)
+![Exon 1 and Exon 2 touch at the 1–2 junction in the spliced RNA. The excised intron retains its loop at branch A and has a free 3′ tail.](assets/lect20c-rna_processing/spliceosome-products.drawn.svg)
 
-- *Spliced mRNA, 5' to 3': Exon 1 - Exon 2.*
-- The intron is released as a loop. Spliceosome components dissociate and can be reused.
+- Exon 1 joins Exon 2 at the 3&prime; splice site.
+- The intron lariat is released. Spliceosome components can be reused.
 
 @citation
 
-Diagram: Neil R. Voss, CC BY 4.0.
+Original BIOL 301 model by OpenAI Codex.
 
 @speaker-notes
 
-Trace the retained RNA from 5' to 3'. Point out the joined exons and the released intron.
+The free 3′–OH of Exon 1 attacks the 3′ splice site, joining the two exons and releasing the intron. Trace the retained RNA from 5′ to 3′. In the excised intron, show that the branch at A is still intact and the tail now has a free 3′ end.
 
 === layout: one-panel
 

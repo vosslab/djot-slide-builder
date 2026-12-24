@@ -183,21 +183,21 @@ Less light gets through when the pigment absorbs more. That holds for a clear so
 
 @left
 
-![Qualitative diagram: aerobic bacteria cluster near blue-violet and red regions](assets/lect13c-photo2-light/engelmann-filament.drawn.svg)
+![Qualitative model of one algal filament lit by prism-separated wavelengths. Dark rods represent aerobic bacteria outside the filament. They cluster where blue-violet and red light fall on the filament, with scattered rods between the clusters.](assets/lect13c-photo2-light/engelmann-observation.drawn.svg)
 
 @right
 
-Engelmann shone a band of wavelengths across an algal filament. Oxygen-seeking bacteria gathered near the red and blue-violet parts. What did he observe? What did he infer?
+Where do the bacteria cluster along the algal filament? What might the alga release where they gather?
 
 @speaker-notes
 
-Ask for the observation first. Where more bacteria gathered, the algae likely released more O2. That's an indirect measure. Give students time to answer the next question before you reveal the answer.
+Have students first identify where bacteria cluster, then infer what the alga may release there. This is indirect evidence. Keep the answer covered until students have voted on the next question.
 
 === layout: multiple-choice
 
 @question
 
-![Qualitative diagram: aerobic bacteria cluster near blue-violet and red regions](assets/lect13c-photo2-light/engelmann-filament.drawn.svg)
+![Qualitative model of one algal filament lit by prism-separated wavelengths. Dark rods represent aerobic bacteria outside the filament. They cluster where blue-violet and red light fall on the filament, with scattered rods between the clusters.](assets/lect13c-photo2-light/engelmann-observation.drawn.svg)
 
 In Engelmann's experiment, why did aerobic bacteria cluster in the red and blue regions?
 
@@ -282,7 +282,7 @@ From lower to higher frequency: radio waves, microwaves, infrared, visible light
 
 @question
 
-![Qualitative diagram: aerobic bacteria cluster near blue-violet and red regions](assets/lect13c-photo2-light/engelmann-filament.drawn.svg)
+![Qualitative model of one algal filament lit by prism-separated wavelengths. Dark rods represent aerobic bacteria outside the filament. They cluster where blue-violet and red light fall on the filament, with scattered rods between the clusters.](assets/lect13c-photo2-light/engelmann-observation.drawn.svg)
 
 What relationship did Engelmann's experiment help establish?
 
@@ -300,7 +300,7 @@ D. Light wavelength and oxygen released by photosynthesis.
 
 @question
 
-![Qualitative diagram: aerobic bacteria cluster near blue-violet and red regions](assets/lect13c-photo2-light/engelmann-filament.drawn.svg)
+![Qualitative model of one algal filament lit by prism-separated wavelengths. Dark rods represent aerobic bacteria outside the filament. They cluster where blue-violet and red light fall on the filament, with scattered rods between the clusters.](assets/lect13c-photo2-light/engelmann-observation.drawn.svg)
 
 Without a prism to separate wavelengths, what would you predict?
 
@@ -318,30 +318,35 @@ B. Bacteria would spread more evenly along the algal filaments.
 
 @left
 
-How do other pigments broaden absorption?
+Which estimates match the curves at 480 nm? Read both values in m^2^/mg.
 
-- A. All peaks match.
-- B. Chlorophyll *a* absorbs only green.
-- C. Carotenoids peak at 670 nm.
-- D. At 480 nm, carotenoids absorb more than chlorophyll *a*.
-- E. Chlorophyll *b* peaks above 700 nm.
-
-Compare the dotted carotenoid curve with solid chlorophyll *a*.
+{table-style=standard}
+| Choice | β-Carotene | Chlorophyll *a* |
+| --- | --- | --- |
+| A | 0.05 | 0.05 |
+| B | Near 0 | Near 0 |
+| C | Near 0 | 0.05 |
+| D | 0.05 | Near 0 |
+| E | 0.02 | 0.04 |
 
 => appear
-- [D. Compare the curves at 480 nm.]{color=red}
+- [D. β-Carotene absorbs strongly at 480 nm, where chlorophyll *a* absorbs little.]{color=red}
 
 @right
 
-![Structures of chlorophyll a, chlorophyll b, and beta-carotene, and absorption curves for chlorophyll a (solid), chlorophyll b (dashed), and carotenoids (dotted).](assets/lect13c-photo2-light/openstax-8-14-absorption-spectra.jpg)
+![Measured spectra from 400 to 720 nm, with a vertical guide at 480 nm. The y-axis gives mass-specific absorption in square meters per milligram. Chlorophyll a is solid, chlorophyll b is dashed, and beta-carotene is dotted. Selected values in square meters per milligram, in that series order: at 440 nm, 0.013, 0.014, 0.045; at 480 nm, approximately 0.00034, 0.00573, 0.04916; at 520 nm, 0.001, 0.001, 0.002; at 660 nm, 0.019, 0.004, near zero.](repo:biol301/LECT13/djot/assets/lect13c-photo2-light/refresh/measured-pigment-absorption.drawn.svg)
 
 @citation
 
-[OpenStax 8.14](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis), Rao, Ryan, Tag, Fletcher, Hawkins. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
+BIOL 301 plot of [Clementson and Wojtasiewicz (2019), Appendix A](https://doi.org/10.1016/j.dib.2019.103875). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 @speaker-notes
 
-Choose and explain using the curves (30 seconds). Then compare or check (45 seconds). Before you reveal the answer, have students find both curves near 480 nm. These curves show pigment absorption. We'd need a photosynthesis measurement to find leaf quantum yield or draw an action spectrum.
+Choose and explain using the curves (30 seconds). Then compare or check (45 seconds). Before revealing D, have students find 480 nm and estimate the height of both curves. After the reveal, ask how adding beta-carotene affects the wavelengths a pigment mixture can absorb.
+
+For a verbal reading, give rounded values in the order chlorophyll *a*, chlorophyll *b*, and beta-carotene, in square meters per milligram. At 440 nm the values are 0.013, 0.014, and 0.045. At 480 nm they are near zero, 0.006, and 0.049. At 520 nm they are 0.001, 0.001, and 0.002. At 660 nm they are 0.019, 0.004, and near zero. Ask students to evaluate the same choices.
+
+The curves use the same mass-specific scale. The pigments were measured in solution, where the solvent can affect the spectra. We'd need a separate photosynthesis measurement to find leaf quantum yield or draw an action spectrum.
 
 === layout: two-panels
 

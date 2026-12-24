@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1011" height="341" viewBox="1 7 1011 341" role="img" aria-labelledby="tally-title tally-desc">
+  <title id="tally-title">Carbon tally for the first turn of the citric acid cycle</title>
+  <desc id="tally-desc">The acetyl group contributes two diamond-marked carbons and oxaloacetate contributes four round-marked carbons to citrate. Two carbons from the starting oxaloacetate leave as carbon dioxide. Oxaloacetate is regenerated with four carbons, including the acetyl pair. The marks tally the carbons by origin without assigning their positions.</desc>
+  <defs>
+    <circle id="acceptor-carbon" r="19" fill="#CCFFF5" stroke="#00775F" stroke-width="3"/>
+    <path id="acetyl-carbon" d="M0 -21 21 0 0 21 -21 0Z" fill="#FFDFCC" stroke="#B74300" stroke-width="3" stroke-linejoin="round"/>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#333333" text-anchor="middle">
+    <text x="524" y="35" font-size="25" fill="#666666">First turn · One mark per carbon</text>
+
+    <g id="acetyl-input">
+      <use xlink:href="#acetyl-carbon" x="79" y="112"/>
+      <use xlink:href="#acetyl-carbon" x="128" y="112"/>
+      <text x="103.5" y="171" font-size="31" font-weight="700">Acetyl group</text>
+    </g>
+    <text x="244" y="124" font-size="42" fill="#666666">+</text>
+    <g id="acceptor-input">
+      <use xlink:href="#acceptor-carbon" x="324" y="112"/>
+      <use xlink:href="#acceptor-carbon" x="373" y="112"/>
+      <use xlink:href="#acceptor-carbon" x="422" y="112"/>
+      <use xlink:href="#acceptor-carbon" x="471" y="112"/>
+      <text x="397.5" y="171" font-size="31" font-weight="700">Oxaloacetate</text>
+    </g>
+
+    <g id="cycle-flow" fill="none" stroke="#666666" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M534 112 H642 M624 97 L642 112 L624 127"/>
+      <path d="M815 181 V239 M802 223 L815 239 L828 223"/>
+      <path d="M815 204 H653 M669 191 L653 204 L669 217"/>
+    </g>
+
+    <g id="citrate-tally">
+      <use xlink:href="#acceptor-carbon" x="692.5" y="112"/>
+      <use xlink:href="#acceptor-carbon" x="741.5" y="112"/>
+      <use xlink:href="#acceptor-carbon" x="790.5" y="112"/>
+      <use xlink:href="#acceptor-carbon" x="839.5" y="112"/>
+      <use xlink:href="#acetyl-carbon" x="888.5" y="112"/>
+      <use xlink:href="#acetyl-carbon" x="937.5" y="112"/>
+      <text x="815" y="171" font-size="31" font-weight="700">Citrate</text>
+    </g>
+
+    <g id="carbon-dioxide-release">
+      <use xlink:href="#acceptor-carbon" x="550" y="204"/>
+      <use xlink:href="#acceptor-carbon" x="599" y="204"/>
+      <text x="574.5" y="261" font-size="31" font-weight="700">2 CO₂</text>
+    </g>
+
+    <g id="regenerated-acceptor">
+      <use xlink:href="#acceptor-carbon" x="741.5" y="274"/>
+      <use xlink:href="#acceptor-carbon" x="790.5" y="274"/>
+      <use xlink:href="#acetyl-carbon" x="839.5" y="274"/>
+      <use xlink:href="#acetyl-carbon" x="888.5" y="274"/>
+      <text x="815" y="331" font-size="31" font-weight="700">Oxaloacetate regenerated</text>
+    </g>
+
+    <path d="M673 284 H430 Q397.5 284 397.5 251 V188 M384.5 204 L397.5 188 L410.5 204" fill="none" stroke="#00775F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="530" y="322" fill="#004D3E" font-size="25">Next turn</text>
+  </g>
+</svg>

@@ -429,13 +429,17 @@ About 1.2% of the human genome is protein-coding sequence. Divide the number of 
 
 @left
 
-- Distinguish coding bases from the full span of a gene.
-- The dystrophin gene spans about 2.5 million DNA bases. Most are introns.
-- The diagram compares examples, not typical sizes for all genes.
+- Gene span counts every base from the first to the last annotated base, including any introns.
+- The dystrophin gene spans about 2.2 million bp. Most of its span is intronic.
+- The plot shows three examples from the human reference genome. Each tick marks a tenfold increase.
 
 @right
 
-![Shared-scale examples compare a tRNA gene, coding-length estimate, and dystrophin gene](assets/lect19b-genes/gene19-size-comparison.drawn.svg)
+![Three human gene spans on a log scale: tyrosine tRNA 91 bp, HBB 1,608 bp, and DMD 2,220,167 bp](assets/lect19b-genes/gene19-human-locus-spans.drawn.svg)
+
+@citation
+
+NCBI RefSeq, GRCh38.p14, [TRY-GTA1-1](https://www.ncbi.nlm.nih.gov/gene/100189272), [HBB](https://www.ncbi.nlm.nih.gov/gene/3043), and [DMD](https://www.ncbi.nlm.nih.gov/gene/1756).
 
 === layout: one-panel
 
@@ -443,7 +447,11 @@ About 1.2% of the human genome is protein-coding sequence. Divide the number of 
 
 @body
 
-![DNA to RNA to protein and a labeled reverse-transcription arrow](assets/lect19b-genes/gene19-central-dogma-reverse.drawn.svg)
+![DNA replication loops from DNA back to DNA. Transcription goes from DNA to RNA. Reverse transcription goes from RNA to DNA. Translation goes from RNA to protein.](assets/lect19b-genes/gene19-information-transfers.drawn.svg)
+
+@speaker-notes
+
+Read each arrow from template to product. Retroviruses are one example of reverse transcription.
 
 === layout: big-image
 

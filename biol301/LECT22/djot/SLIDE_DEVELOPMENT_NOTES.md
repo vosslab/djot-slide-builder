@@ -1,10 +1,81 @@
 # Lecture 22 development notes
 
+## December 24, 2026 course artwork
+
+The BIOL 301 course team authored these vector figures. Placement numbers follow the current
+Djot decks.
+
+### Ribosome structure and resolution
+
+- **22B:55.1.** `rna-density-cutoffs.drawn.svg` shows equal-scale sections through stacked
+  adenines A766 and A767 of 23S rRNA (chain 0 in the _Haloarcula marismortui_ 50S subunit).
+  Ban et al. (2000) supplied the CC0 coordinates and model-weighted 2Fo-Fc validation
+  coefficients. The coordinates orient one section. Reflections finer than 5.0 or 2.5 Å are
+  excluded before Fourier transformation, and both sections contour at 1.5 times their own
+  full-cell RMS variation. Each view covers 10 × 8 Å with a 2 Å scale bar.
+  [PDB 1FFK](https://www.rcsb.org/structure/1FFK),
+  [coordinate file](https://files.rcsb.org/download/1FFK.cif.gz),
+  [validation coefficients](https://files.rcsb.org/pub/pdb/validation_reports/ff/1ffk/1ffk_validation_2fo-fc_map_coef.cif.gz).
+- Ask which section supports placing two bases. At 2.5 Å, a lower-density gap separates the
+  bands that merge at 5.0 Å. The earlier course `diff22-resolution.svg` modeled four nominal
+  resolutions and is retired. The 9 and 5 Å whole-subunit views in the history sequence use the
+  same PDB entry. Del45's [public-domain lysozyme diffraction image](https://commons.wikimedia.org/wiki/File:Lysozym_diffraction.png)
+  appears on 22B:52.1 and 93.1 and as an inset in the 04E beamline diagram.
+
+### Polysomes and translation termination
+
+The polysome model uses new geometry. The termination series extends the course diagram
+`tr22_next_ready.drawn.svg` (22C:34.1), which frames continued elongation when a charged tRNA
+pairs with a sense codon at A. In the termination frames the register remains GCU upstream,
+AUG at empty E, UUC at P with Met-Phe attached to its tRNA, and UAA in A. The Spring 2024
+22C lecture (pp. 34, 42-43 and 45) supplied teaching context.
+[OpenStax _Biology 2e_, section 15.5](https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis).
+
+| Placement | Course artwork and teaching use |
+| --- | --- |
+| 22C:37.1 | `tr22-polysome-inference.drawn.svg`. The model's ribosomes share a starting position. Longer nascent chains near A indicate movement toward A, which is the 3&prime; end. |
+| 22C:45.1, 46.1 | `tr22-stop-in-a.drawn.svg` shows UAA at empty A. On 46, collect predictions before showing why failed cleavage leaves the peptide linked to P-site tRNA. |
+| 22C:49.1 | `tr22-hydrolysis-at-p.drawn.svg` locates the hydrolyzed ester bond and shows the linked Met-Phe product after cleavage. |
+| 22C:50.1 | `tr22-factor-recognizes-stop.drawn.svg` returns to the moment when the factor recognizes UAA and the peptide remains attached. |
+| 22C:51.1, 52.1 | `tr22-products-after-recycling.drawn.svg` inventories six separate components. On 52, ask what can be reused. The tRNA can be recharged with phenylalanine. |
+
+The 22C:38.1 micrograph shows clusters. The RNA paths and growing chains are features of the
+model on 37. The Fig. 3A crop keeps the 200 nm scale bar and is also used at 20C:9.1.
+[Yi et al. (2019), Fig. 3A](https://doi.org/10.1074/jbc.RA118.006686), CC BY 4.0.
+
+Retired course placements are `tr22-polysome-schematic.svg`, `tr22-stop-codon-arrival.svg`,
+`tr22-release-factor-hydrolysis.svg`, `tr22-release-factor-bound.svg`, and
+`tr22-termination-dissociation.svg`.
+
+### Mutation outcomes and the Glowzyme assay
+
+The short mRNA examples use the standard genetic code. Glowzyme, its sequence excerpts and
+assay results are fictional. The assay uses equal molar quantities, a no-enzyme blank and a
+reference. At one minute, the blank and reference give 0 and 8 nmol of dye. Case A and the
+missense case B both give 8 nmol, early-stop case C gives 0, and frameshift case D gives 4.
+The prediction pages show control readings before the variant results. Use the comparison to
+limit the activity claim to the assay conditions and ask what evidence a cellular phenotype
+would require.
+[OpenStax _Biology 2e_, section 14.6](https://openstax.org/books/biology-2e/pages/14-6-dna-repair),
+[section 15.1](https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code).
+
+| Placement | Course artwork and teaching use |
+| --- | --- |
+| 22D:17.1 | `mut22-codon-choices.drawn.svg` asks students to predict three independent one-base changes to CGA. |
+| 22D:18.1 | `mut22-codon-outcomes.drawn.svg` checks CGG (silent), CAA (missense), and UGA (nonsense). Slide text connects UGA to coding DNA, and speaker notes check the template. |
+| 22D:19.1 | `mut22-peptide-runs.drawn.svg` follows the affected codon into each peptide and locates the first stop. |
+| 22D:22.1 | `mut22-glowzyme-setup.drawn.svg` sets up the assay and its controls with the reference tail from the classification task on 7-8. |
+| 22D:23.1, 24.1 | `mut22-glowzyme-ab-predict.drawn.svg` and `mut22-glowzyme-ab-results.drawn.svg` compare A and B with the reference. |
+| 22D:25.1, 26.1 | `mut22-glowzyme-cd-predict.drawn.svg` and `mut22-glowzyme-cd-results.drawn.svg` compare C and D with the blank. |
+| 22D:27.1 | `mut22-triplet-insert.drawn.svg` traces surviving bases across the insertion and reads the new triplets. |
+| 22D:28.1 | `mut22-triplet-delete-predict.drawn.svg` leaves the two edited strings ungrouped for students to mark. |
+| 22D:29.1 | `mut22-triplet-delete-compare.drawn.svg` checks the first stop and shows that deleting the whole ACC triplet preserves the downstream grouping. |
+
 ## December 2026 teaching redesign: 22B-D
 
 22B returns to 06D secretory cargo. Walter and Blobel (1981), [Translocation of proteins across the endoplasmic reticulum II](https://pmc.ncbi.nlm.nih.gov/articles/PMC2111991/), reports selective membrane binding of nascent prolactin versus globin and SRP dependence in a cell-free comparison. This observation does not track the history of an individual ribosome; the signal-targeting model provides the route. The early Haga micrograph, Lake model, and neutron-distance evidence now follow the crystallographic model-building example, preceding the later ribosome history. Their credits and assets are unchanged; the slide numbers below identify the integration snapshot, not the reordered deck.
 
-1FFK and other local Oxillustrate products are course renderings; deposited coordinates are separately CC0. Ban et al. and wwPDB are credited for 1FFK data, and the software license does not transfer to the output. The full render/edit history remains incomplete. 22C retains the corrected translation diagrams and its release and energy model. 22D opens classification with observed products and asks for a functional comparison before the sickle example and chair analogy. No image bytes were changed in this teaching pass.
+1FFK and other local Oxillustrate products are course renderings; deposited coordinates are separately CC0. Ban et al. and wwPDB are credited for 1FFK data, and the software license does not transfer to the output. The full render/edit history remains incomplete. 22C uses the translation-stage sequence and release and energy models. 22D opens with sequence classification, then examines the sickle example and later revisits the four sequence patterns in the fictional Glowzyme activity assay.
 
 ## December 2026 ribosome artwork integration
 
@@ -21,12 +92,12 @@ The codon-reading prompt names mRNA as the strand read 5' to 3' and asks learner
 OpenStax readings are from *Biology 2e* by Mary Ann Clark, Jung Choi, and Matthew Douglas
 (2018), CC BY-NC-SA 4.0. OpenStax supports the concepts named below; its license does not extend to other artwork.
 
-## Active artwork credits by source slide
+## Artwork credits by source slide
 
-Numbered entries follow the source order described in the 22B-D integration notes. The 22E entries
-use headings and filenames from the current Djot. Original course diagrams are credited as course
-artwork, with named creators where documented. OpenStax readings supply concepts unless a figure is
-identified below. OpenStax CC BY-NC-SA 4.0 includes the NonCommercial term.
+The 22B numbers record the earlier integration snapshot. The 22C and 22D numbers and the 22E
+headings identify placements in the current Djot. Original course diagrams are credited as
+course artwork, with named creators where documented. OpenStax readings supply concepts unless
+a figure is identified below. OpenStax CC BY-NC-SA 4.0 includes the NonCommercial term.
 
 | Deck / source slide | Active artwork, source, and license | Changes and shared use |
 | --- | --- | --- |
@@ -48,18 +119,21 @@ identified below. OpenStax CC BY-NC-SA 4.0 includes the NonCommercial term.
 | 22B 61-65 | Original BIOL 301 schematics based on Yonath and Wittmann (1980), [DOI](https://doi.org/10.1038/285344a0), and Ban et al. (1998), [DOI](https://doi.org/10.1016/S0092-8674(00)81455-5), and (1999), [DOI](https://doi.org/10.1038/23641). | Abstract course diagrams, not reproductions of published maps or photographs. No third-party figure license applies. |
 | 22B 66-69, 76-77, 83-84 | Local Goodsell Oxillustrate renders from RCSB coordinate models: PDB 1FFK (Ban et al. 2000), 1FKA (Schluenzen et al. 2000), 1FJG (Carter et al. 2000), and 4V42 (Yusupov et al. 2001); [RCSB 1FFK](https://www.rcsb.org/structure/1FFK), [1FKA](https://www.rcsb.org/structure/1FKA), [1FJG](https://www.rcsb.org/structure/1FJG), [4V42](https://www.rcsb.org/structure/4V42). PDB coordinate data CC0 1.0. | Renders are locally generated, labels are not baked in, and paired 1FFK views rotate the same model. 1FJG omits mRNA chain X and ligands. 4V42 is the historical 5.5 A model, with mRNA and three tRNAs but no nascent chain. Coordinates are not published figure artwork. |
 | 22B 78-82, 86, 88, 91, 93 | Original BIOL 301 schematics; slides 78-82 preserve the five-part course learning sequence. Slide 90 is an editable table, not artwork. | Course diagrams are schematic and not-to-scale where the notes say so. No external figure is copied. |
-| 22C image placements 5, 7-9, 11, 14, 17-22, 24, 26, 28, 30, 32, 34-35, 37, 39, 43, 45-46, 48-52, 54, 58-59 | Original BIOL 301 course diagrams, with editable titles, labels, and captions in Djot. OpenStax section 15.5 is background text only. | No OpenStax figure is used; no external image license applies to these diagrams. Repeated source art remains grouped by placement in the Djot map. |
+| 22C image placements 5, 7-9, 11, 14, 17-22, 24, 26, 28, 30, 32, 34-35, 37, 39, 43, 45-46, 49-53, 55, 59-60 | Original BIOL 301 course diagrams, with editable titles, labels, and captions in Djot. OpenStax section 15.5 is the concept source. | Course authorship. Repeated source art remains grouped by placement in the Djot map. |
 | 22C 38; shared with 20C 9 | Xu Yi, Eric J. Vajaria, Yong Chen, Daniel J. Dickinson, and David W. Taylor (2019), Fig. 3A, [article](https://doi.org/10.1074/jbc.RA118.006686), CC BY 4.0. | Cropped panel A from the published composite to remove panel B and its plot; yellow cluster circles and 200 nm bar retained. Both course placements share the same crop. It is a micrograph; individual mRNA strands are not resolved. |
-| 22D 7, 9, 15-17, 22-29, 34-36 | Original BIOL 301 sequence, cell, chair-analogy, and gene-expression diagrams. | Course-authored artwork; no third-party image license applies. The observed sequences do not measure protein function. |
-| 22D 8 | Rao, Tag, Ryan, and Fletcher, Texas A&M University, [OpenStax Biology 2e, Fig. 3.26](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0. | Left matches the local section 3.4 DOCX exactly. Right is a course render from [PDB 2HHB](https://www.rcsb.org/structure/2HHB) (CC0 coordinates) using Goodsell Oxillustrate. The adjacent `mut22-hemoglobin-2hhb.scene.json` records the view. |
-| 22D 10 | Ed Uthman blood-smear photograph, original Flickr [record](https://www.flickr.com/photos/78147607@N00/5610746554), CC BY 2.0; reused inside OpenStax Biology 2e Fig. 3.27, [protein chapter](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0 (NC applies); scale-bar data Matt Russell. Book contact index confirms Fig. 3.27 is in `3-4-proteins.docx` and records the Ed Uthman and scale-bar credits. | Reused OpenStax composite unchanged from its local source copy; actual blood-smear photo is evidence, not a schematic. |
+| 22D 9, 11, 17-19, 22-29, 34-36 (current) | Original BIOL 301 sequence, cell, Glowzyme assay, and gene-expression diagrams. | Course-authored artwork. The observed sequences alone leave protein function open. |
+| 22D 10 (current) | Rao, Tag, Ryan, and Fletcher, Texas A&M University, [OpenStax Biology 2e, Fig. 3.26](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0. | Left matches the local section 3.4 DOCX exactly. Right is a course render from [PDB 2HHB](https://www.rcsb.org/structure/2HHB) (CC0 coordinates) using Goodsell Oxillustrate. The adjacent `mut22-hemoglobin-2hhb.scene.json` records the view. |
+| 22D 12 (current) | Ed Uthman blood-smear photograph, original Flickr [record](https://www.flickr.com/photos/78147607@N00/5610746554), CC BY 2.0; reused inside OpenStax Biology 2e Fig. 3.27, [protein chapter](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0 (NC applies); scale-bar data Matt Russell. Book contact index confirms Fig. 3.27 is in `3-4-proteins.docx` and records the Ed Uthman and scale-bar credits. | Reused OpenStax composite unchanged from its local source copy; actual blood-smear photo is evidence, not a schematic. |
 | 22E, *Feedback: Count Up, Rate Down* | Original course chart `c22e-rate-vs-count.drawn.svg`, artist unrecorded. Rates from CDC NCHS Data Brief 427, Fig. 4, [source](https://www.cdc.gov/nchs/data/databriefs/db427-tables.pdf#page=4). Data are public domain. | Chart separates counts from age-adjusted rates. |
 | 22E, *Six Capabilities in the 2000 Model* | Original BIOL 301 course diagram summarizing the six hallmarks described by Hanahan and Weinberg (2000), [article](https://pubmed.ncbi.nlm.nih.gov/10647931/). | Plain-language capability cards in `c22e-original-six.drawn.svg`. |
 | 22E, *The Nine Capabilities* | Douglas Hanahan, Cell (2026), Fig. 1, [article](https://doi.org/10.1016/j.cell.2025.12.049), CC BY 4.0. | Source figure and labels retained unchanged. |
 | 22E, epithelium, Ras, p53, and oncogene activation | Original BIOL 301 course diagrams `c22e-tissue-order-and-growth.drawn.svg`, `c22e-ras-signaling.drawn.svg`, `c22e-p53-checkpoint.drawn.svg`, and `c22e-oncogene-activation.drawn.svg`. | OpenStax Biology 2e sections 10.4 and 16.7 support the concepts. |
 | 22E, *Telomeres* | Telomere FISH photo by Hesed Padilla-Nash and Thomas Ried, NCI, [NIGMS Image Gallery](https://www.nigms.nih.gov/image-gallery/2626), under the gallery-wide [CC BY-NC-SA 3.0 terms](https://creativecommons.org/licenses/by-nc-sa/3.0/). | Photo used unaltered for noncommercial teaching. Adjacent telomerase mechanism is original course art by Neil Voss, concept checked against OpenStax section 14.5 (CC BY-NC-SA 4.0, NC applies to source text). |
 
-Current source-slide gaps: slide 34 has no named artist; slides 12-13 and 19 lack documented photo edit history; and slides 4 and 9 lack a full render/edit history. Replacements on 22B slides 6-8 and 11-18 now distinguish historical evidence, PDB coordinates, and course schematics. No retained Pearson attribution is supported by the current source record.
+Unresolved credits in the 22B snapshot include the artist for slide 34, the photo edit history
+for slides 12-13 and 19, and the full render history for slides 4 and 9. The replacements in
+that snapshot on slides 6-8 and 11-18 identify historical evidence, PDB coordinates, and course
+schematics. The current source record supplies no Pearson attribution for those assets.
 
 ## [lect22b-translation_3-ribosomes.djot](lect22b-translation_3-ribosomes.djot)
 
@@ -172,13 +246,17 @@ Current 22D sequence and mutation diagrams are original course art. No legacy Pe
 placed in the current 22D map; current external figures and licenses are listed in the active
 artwork table above.
 
-Five new original course drawings replace the toy-model images in slides 22-26. Their sequence
-panels key the chair, broken leg, stool, and fanciful rubber duck analogy to the observed reference
-and cases A-D on slide 19. Captions and speaker notes keep the sequence evidence distinct from the
-toy model and from unmeasured protein structure or function. The former image_010-014 files remain
-preserved archive files with unknown provenance; they are no longer shown, and their misleading
-claims have been retired. The new course drawings do not grant a new license to the archive files
-or to any other source material.
+### Earlier codon and chair examples
+
+Spring 2024 pages 12-14 and 21-23 used the example from Pearson Fig. 17-23. Later course redraws
+retained its `AUG AAG UUU GGC UAA` sample and edit sites. Those redraws formerly occupied
+17-19 and 27-29. The current codon and triplet examples are recorded above. The native summary
+table on 13 credits the standard genetic code.
+
+Five earlier course drawings formerly occupied 22-26 and used the chair, damaged chair, stool,
+and rubber duck analogy from Spring 2024 pp. 16-20. The provenance of the archived toy images
+(`image_010` through `image_014`) remains unknown. Both generations of analogy figures are now
+historical sources. The Glowzyme activity comparison occupies those five slides.
 
 ## [lect22e-cancer_1_defined.djot](lect22e-cancer_1_defined.djot)
 

@@ -2,22 +2,16 @@
 
 ## Purpose and scope
 
-BIOL 301 is the first priority for a broader effort to make the user's courses Open Lecture
-Content. This plan coordinates one authoritative set of BIOL 301 slides and related teaching
-materials. It records evidence and production decisions for course artwork, Creative Commons
-material, CC0 material, and verified public-domain material. It does not guarantee or authorize
-publication.
+BIOL 301 is the first priority for Open Lecture Content. This plan coordinates one authoritative
+set of slides and teaching materials. Keep evidence for course artwork, Creative Commons material,
+CC0 material, and verified public-domain material.
 
-Keep coherent general-biology coverage and the learning objectives while changing, removing, or
-replacing examples and content as needed for learning. OpenStax Biology 2e and Campbell 12e are
-benchmarks, not authorities; use OpenStax chapter numbers for assigned readings. Preserve Neil's
-voice and active learning, including BPQ problems. Avoid repeating the same reading ask across
-slides.
-The fresh course manager should use the active-learning-expert skill. Prefer source material that
-meets its license terms and is suitable for the intended use, including
-noncommercial terms for the planned nonmonetized YouTube channel. A noncommercial term does not
-disqualify that planned use. The course inventory gives teaching context but does not establish
-rights for an individual asset.
+Keep coherent general-biology coverage, learning objectives, Neil's teaching voice, and active
+learning, including BPQ problems. Change or replace examples when they better serve the teaching
+goal. Use OpenStax Biology 2e and Campbell 12e to benchmark the level. Use OpenStax chapter numbers
+for assigned readings. Give each reading assignment once. The fresh course manager should use the
+active-learning-expert skill. Check asset-specific terms for the intended use, including
+noncommercial terms for the planned nonmonetized YouTube channel.
 
 ## Current state
 
@@ -29,15 +23,15 @@ snapshot has 3,356 physical slides and 1,516 image placements. The 26 logistics 
 130 of those placements, with four shared course illustrations and one class QR per deck.
 
 The 73 academic and writing masters contain 1,386 image placements, including 1,367 visible and
-19 hidden, across 1,167 distinct digests and 1,252 evidence components, with 74 composite digests.
-The academic masters account for 1,354 placements, including 1,335 visible and 19 hidden. The
-writing masters add 32 visible placements. The reconciliation found no missing, unmatched, stale,
-or unresolved placements. The
-[artwork evidence catalog](../../../biol301/artwork_evidence.tsv) records component evidence.
-The repeatable credit workflow generates public `output/biol301_image_credits.html` and per-master
-Markdown reports in `output/biol301_credits/`. The placement audit TSV is for private review.
-Incomplete reviews are excluded from public credits. Verify the reports before sharing. Counts
-describe the current source snapshot, including repeats.
+19 hidden. Academic masters have 1,354 placements and writing masters have 32. Counts include
+repeated uses. The [artwork evidence catalog](../../../biol301/artwork_evidence.tsv) records
+1,169 distinct asset hashes and 1,268 evidence components. Of those hashes, 83 have
+multiple components. The credit reconciliation found no missing, unmatched, stale, or unresolved
+records. The workflow generates `output/biol301_image_credits.html` and per-master Markdown
+reports in `output/biol301_credits/`. Use `output/biol301_credits/placement_audit.tsv` for private
+placement review. The optional `output/biol301_spring_2027_figures.tsv` is an earlier academic-only
+snapshot. The public credits cover visible artwork with complete reviews. Verify the generated
+credits before sharing.
 
 Seven fixed-structure views appear across 04E, 05C, 18D, 21B, 21C and 25B. The 18B B-DNA rotation
 and the two 18C loops bring the total to ten GIFs across eight source decks. Use 18C slide 12 to
@@ -74,13 +68,39 @@ For Spring 2027 W2, students must run their chosen paper through
 [Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). They email one PDF for
 approval. The instructor also checks submitted papers with Paper snapshot.
 
+## Course artwork
+
+Keep suitable noncommercial (NC) images. Change a figure when the change improves teaching or
+reuse rights are unclear. The earlier audit found 141 visible NC placements. The current audit
+finds 118 visible and four hidden NC placements across 101 distinct hashes. The visual triage
+covered 915 prior SVGs, including 884 with a course-origin evidence record and 31 additional SVGs.
+Reviewers made targeted comparisons with earlier lecture PDFs and textbook art.
+
+Start each design with the inference students should make. Inspect the actual evidence and its
+slide placement. Separate the scientific facts from the source artist's choices about framing,
+geometry, and sequence. Design those choices around the teaching task, and trace observed
+evidence and adapted components to their sources. Check readability in a placement preview,
+using labels and shapes as well as color. The
+[image replacement checklist](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) covers this review.
+
+The collection spans 139 figure files at 160 placements in 39 academic decks, including one
+hidden repeat. It contains 135 drawn SVGs, three SVGs with embedded images, and one retained TEM
+image as a JPEG. The sarcomere model shows how overlap changes while filament lengths stay fixed.
+A pair of tracheal cilia micrographs lets students distinguish surface from section evidence.
+A matched pair of ribosome density views asks where two stacked bases can be distinguished.
+Browse `output/biol301_artwork/index.html` and download
+`output/biol301_artwork/editable-figures.zip` for the figure files, credits, and slide locations.
+The review covers source placements and standalone figures, with targeted provenance comparisons.
+Review timing, readability, and interaction in assembled decks before release.
+
 ## Illustrated knowledge checks
 
-The pass adds or refines 17 illustrated checks in 17 lecture decks across all three units. Teach
-16 within the timed blocks and offer 14D18 as an optional after-class self-check. Give students time
-to commit and point to evidence. Sixteen answers appear on a click, including the synapse answer
-on 15B10 and the optional 14D18 answer. For tRNA, advance from 22C26 through the divider on 22C27
-to the feedback on 22C28.
+Seventeen illustrated checks span 17 lecture decks across all three units. Teach 16 within the
+timed blocks and offer 14D18 as an optional after-class self-check. Give students time to commit
+and point to evidence. Sixteen answers appear on a click, including the synapse answer on 15B10
+and the optional 14D18 answer. For tRNA, advance from 22C26 through the divider on 22C27 to the
+feedback on 22C28. The offline checks, figure archive, guide, and proton-flow handouts are in
+`output/biol301_knowledge_checks/`.
 
 - Eight BPQ adaptations cover sweat evaporation (02C9), cell junctions (07D10), branch-specific
   enzyme inhibition (11B73), glycolysis intermediates (11C24), fermentation evidence (12C4), the
@@ -92,9 +112,8 @@ to the feedback on 22C28.
   distinguish chromosome count from genome size (17B11), predict the loss of allosteric
   inhibition (24B10), and trace phosphate after a kinase stops (25B9).
 
-Eight new editable course drawings and seven revisions to existing drawings span 25 placements
-on existing slides. Course art replaces 14 external artwork placements. On the separate 14C3/4
-warm-up, have students correct the arrows before connecting downhill H+ flow to ATP synthesis.
+On the separate 14C3/4 warm-up, have students correct the arrows before connecting downhill H+
+flow to ATP synthesis.
 The optional [proton-flow practice](../../../biol301/practice/TRACE_PROTON_FLOW.md) uses the same
 model and includes a key. The deck development notes document question sources and figure credits.
 
@@ -105,10 +124,11 @@ model and includes a key. The deck development notes document question sources a
   solid arrows for electrons and dashed arrows for H+. The electron paths join at Q. FAD remains
   bound in Complex II, and O2 accepts electrons at Complex IV to form water. I, III, and IV pump
   H+, and ATP synthase is the route back to the matrix. Use this distinction in the 12B leak case.
-- **Photosynthesis.** The shared chloroplast diagram on 14D18, 14E14, and 16C30 traces carbon
-  from CO2 to one net G3P and O2 back to water. It places the Calvin cycle in the stroma and shows
-  ATP and NADPH delivery from the thylakoid. ADP plus inorganic phosphate and NADP+ return on
-  separate paths.
+- **Photosynthesis.** The shared atom-route model on 14D18, 14E14, and 16C30 marks carbon from
+  three CO2 in one net G3P and oxygen from water in released O2. Follow ATP and NADPH to the
+  Calvin cycle in the stroma, then follow ADP plus inorganic phosphate and NADP+ back to the
+  light reactions. On 16C30, ask what happens to fixed-carbon reduction if NADPH delivery stops.
+  The offline 14D18 self-check, figure guide, and editable ZIP use this same model.
 - **Photosystem II.** Two revised course drawings cover 13D6, 13D8, 13D23, 13D24, and 16C34.
   On 13D6, 13D24, and 16C34, follow excitation energy to P680 and one electron to the primary
   acceptor. On 13D8 and 13D23, trace replacement electrons from water.
@@ -122,8 +142,7 @@ Review assembled native decks and exports for timing, click order, prompt-before
 readability and links. Review privacy in public reports and outputs. All 26 lecture A introduction
 and announcement exports contain course-only contact links and meeting access. Keep these exports
 and the instructor calendar private. Share only the intended teaching material on YouTube.
-Check attribution, required notices, changes, and applicable terms for each asset and intended
-use. The evidence catalog and generated reports support that review but do not guarantee legal
-clearance. Keep authorship and source notes beside each affected deck, and preserve the distinction
-between a concept citation and permission to reuse artwork. The announcement placeholders need
-current course facts when those are available.
+Use the catalog to trace provenance and check each asset's attribution, required notices, changes,
+and terms for the intended use before release. Keep authorship, concept citations, and evidence for
+artwork reuse beside each affected deck. Fill announcement placeholders when current course facts
+are available.

@@ -110,18 +110,15 @@ Ask students to focus on how the organelle is built and what it does. If two stu
 For example, a mitochondrion has two membrane bilayers. Its folded inner membrane supports ATP production. Ask how the feature relates to the function. Then ask students to revise.
 
 
-=== layout: two-panels
+=== layout: one-panel
 
 # *Animal Cell: Find the Compartments*
 
-@left
+@body
 
-![Labeled animal cell](assets/lect06d-cells_3-organelles/animal-cell-compartments.drawn.svg)
+![Numbered animal cell section. The nucleus, nucleolus, and ER are at upper left; the Golgi is at upper right; mitochondria are below. Key groups: Cell boundary and support—1 plasma membrane, 2 cytosol, 13 centrosome, 14 cytoskeleton; Gene expression—3 nucleus, 4 nuclear envelope, 5 nucleolus, 8 free ribosomes; Endomembrane system—6 rough ER and ribosomes, 7 smooth ER, 9 Golgi, 12 lysosome; Energy and oxidation—10 mitochondrion, 11 peroxisome.](assets/lect06d-cells_3-organelles/animal-cell-section-guide.drawn.svg)
 
-@right
-
-- Pick a label and follow it to that structure in the cell.
-- Notice how the diagram groups the endomembrane system, energy organelles, and cell boundary.
+Follow one numbered leader. Use the key to compare the endomembrane system, metabolic organelles, and cell boundary.
 
 @citation
 
@@ -152,18 +149,15 @@ Original course SVG illustration.
 - Peroxisome
 
 
-=== layout: two-panels
+=== layout: one-panel
 
 # *Plant Cell: Same Plan, Extra Features*
 
-@left
+@body
 
-![Labeled plant cell](assets/lect06d-cells_3-organelles/plant-cell-compartments.drawn.svg)
+![Numbered plant cell section. The cell wall and plasma membrane border the cell; a large central vacuole occupies the center; the nucleus and ER are at upper left and the Golgi at upper right. Key groups: Cell boundary and interior—1 plasma membrane, 2 cytosol, 12 cell wall, 13 plasmodesmata; Gene expression—3 nucleus, 4 nuclear envelope, 5 nucleolus, 8 free ribosomes; Endomembrane system—6 rough ER and ribosomes, 7 smooth ER, 9 Golgi, 14 central vacuole; Energy and oxidation—10 mitochondrion, 11 peroxisome, 15 chloroplast.](assets/lect06d-cells_3-organelles/plant-cell-section-guide.drawn.svg)
 
-@right
-
-- Compare the nucleus and membrane system with the animal cell.
-- Plant features include the cell wall, central vacuole, chloroplasts, and plasmodesmata.
+Compare the nucleus and ER with the animal cell. Find the cell wall, central vacuole, chloroplasts, and plasmodesmata.
 
 @citation
 
@@ -806,7 +800,7 @@ Ke Li et al., PLOS ONE (2018), Fig. 4D, https://doi.org/10.1371/journal.pone.020
 
 @left
 
-![Plant cell and central vacuole](assets/lect06d-cells_3-organelles/plant-cell-compartments.drawn.svg)
+![The large central vacuole is enclosed by the tonoplast. The wall, nucleus, cytosol, and one chloroplast are labeled outside the vacuole.](assets/lect06d-cells_3-organelles/plant-cell-section-vacuole.drawn.svg)
 
 @right
 
@@ -904,21 +898,33 @@ Original course SVG illustration.
 # Mitochondria
 
 
-=== layout: one-panel
+=== layout: image-comparison
 
 # *Mitochondrion Structure*
 
-@body
+@top-left
 
-![Mitochondrion structure diagram with an electron micrograph](assets/lect06d-cells_3-organelles/mitochondrion-structure-evidence.svg)
+![Mitochondrion model with a continuous inner membrane. The blue intermembrane space extends into folds of the inner membrane called cristae. The inner membrane surrounds the matrix.](repo:biol301/LECT06/djot/assets/lect06d-cells_3-organelles/mitochondrion-membrane-continuity.drawn.svg)
+
+@top-right
+
+![Electron micrograph of a mitochondrion with labels for the matrix, cristae, and both membranes. Scale bar 200 nm.](assets/lect06d-cells_3-organelles/openstax-figure-4-14-mitochondrion.jpg)
+
+@bottom-left
+
+Trace the intermembrane space into a fold in the model.
+
+@bottom-right
+
+Find a similar fold in the electron micrograph.
 
 @citation
 
-OpenStax; M. Britton; M. Russell. Access for free at openstax.org.
+BIOL 301 course model. Micrograph from [OpenStax, _Biology 2e_](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells), Fig. 4.14, Matthew Britton, scale-bar data by Matt Russell. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 @speaker-notes
 
-OpenStax, _Biology 2e_; M. Britton; M. Russell (scale bar). CC BY-NC-SA 4.0: https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells
+Trace a path from the blue gap between the membranes into the blue space inside one crista. The path crosses neither membrane. The crista is the folded inner membrane, and the matrix is on its other side. In the electron micrograph, use the cristae callout to find one comparable fold. The course model simplifies the shape and spacing of the membranes. OpenStax adapted the micrograph from Matthew Britton's work and credits Matt Russell for the scale-bar data.
 
 === layout: one-panel
 
@@ -1007,11 +1013,11 @@ section 4.3; "Peroxisome biogenesis, membrane contact sites, and quality control
 
 === layout: one-panel
 
-# *Energetic Organelles in a Plant Cell*
+# *Metabolic Compartments in a Plant Cell*
 
 @body
 
-![Plant-cell diagram locating chloroplasts and peroxisomes beside the mitochondrion](assets/lect06d-cells_3-organelles/plant-cell-compartments.drawn.svg)
+![Plant cell section with three labels on the right. A chloroplast has stacked thylakoids, a peroxisome is round, and a mitochondrion has cristae. All three lie outside the central vacuole.](assets/lect06d-cells_3-organelles/plant-cell-section-metabolism.drawn.svg)
 
 @citation
 
@@ -1171,7 +1177,7 @@ What is the most likely pathway taken by a newly synthesized protein that will b
 
 @left
 
-![Labeled animal cell](assets/lect06d-cells_3-organelles/animal-cell-compartments.drawn.svg)
+![Unlabeled animal cell section. A stack of curved sacs and smaller profiles with distinct boundaries and interiors appear beside a large compartment.](assets/lect06d-cells_3-organelles/animal-cell-section-recall.drawn.svg)
 
 @right
 
@@ -1183,36 +1189,29 @@ Original course SVG illustration.
 
 @speaker-notes
 
-Give students 30 seconds to find the Golgi and predict one effect. If sorting stops, the Golgi cannot package ER proteins and lipids for the right destinations. That includes vesicles that normally release cargo at the plasma membrane. Use the animal-cell diagram from slide 92.
+Give students 30 seconds to find the Golgi and predict one effect. If sorting stops, the Golgi cannot package ER proteins and lipids for the right destinations. That includes vesicles that normally release cargo at the plasma membrane. Use the labeled map on the next slide to check the Golgi's location.
 
 
-=== layout: two-panels
+=== layout: one-panel
 
 # *Animal Cell: Structure and Compartments*
 
-@left
+@body
 
-![Labeled animal cell](assets/lect06d-cells_3-organelles/animal-cell-compartments.drawn.svg)
+![Numbered animal cell section. The nucleus, nucleolus, and ER are at upper left; the Golgi is at upper right; mitochondria are below. Key groups: Cell boundary and support—1 plasma membrane, 2 cytosol, 13 centrosome, 14 cytoskeleton; Gene expression—3 nucleus, 4 nuclear envelope, 5 nucleolus, 8 free ribosomes; Endomembrane system—6 rough ER and ribosomes, 7 smooth ER, 9 Golgi, 12 lysosome; Energy and oxidation—10 mitochondrion, 11 peroxisome.](assets/lect06d-cells_3-organelles/animal-cell-section-guide.drawn.svg)
 
-@right
-
-- Use the labels to locate the nucleus, endomembrane system, ribosomes, and energetic organelles.
-- Cell shape and movement involve the cytoskeleton and surface structures.
+Find the nucleus, endomembrane system, ribosomes, and metabolic organelles. Cell shape and movement involve the cytoskeleton and surface structures.
 
 
-=== layout: two-panels
+=== layout: one-panel
 
 # *Plant Cell: Structure and Compartments*
 
-@left
+@body
 
-![Labeled plant cell](assets/lect06d-cells_3-organelles/plant-cell-compartments.drawn.svg)
+![Numbered plant cell section. The cell wall and plasma membrane border the cell; a large central vacuole occupies the center; the nucleus and ER are at upper left and the Golgi at upper right. Key groups: Cell boundary and interior—1 plasma membrane, 2 cytosol, 12 cell wall, 13 plasmodesmata; Gene expression—3 nucleus, 4 nuclear envelope, 5 nucleolus, 8 free ribosomes; Endomembrane system—6 rough ER and ribosomes, 7 smooth ER, 9 Golgi, 14 central vacuole; Energy and oxidation—10 mitochondrion, 11 peroxisome, 15 chloroplast.](assets/lect06d-cells_3-organelles/plant-cell-section-guide.drawn.svg)
 
-@right
-
-- Find the central vacuole, chloroplasts, and cell wall.
-- Plasmodesmata connect neighboring plant cells.
-- Locate the *Golgi apparatus*, *peroxisome*, *plasma membrane*, and *mitochondrion*; each is also found in animal cells.
+Find the central vacuole, chloroplasts, wall, and plasmodesmata to the neighboring cell. Find the Golgi, peroxisome, plasma membrane, and mitochondrion in both maps.
 
 
 === layout: one-panel
@@ -1248,7 +1247,7 @@ Give students 30 seconds to find the Golgi and predict one effect. If sorting st
 
 @left
 
-![Labeled animal cell](assets/lect06d-cells_3-organelles/animal-cell-compartments.drawn.svg)
+![An unlabeled animal cell section shows two elongated profiles with double outlines and inner folds. Below and to the right of the Golgi stack is a small round profile with one outline and irregular interior marks. A second round profile farther down has one outline and dark dots.](assets/lect06d-cells_3-organelles/animal-cell-section-recall.drawn.svg)
 
 @right
 
@@ -1260,7 +1259,7 @@ Original course SVG illustration.
 
 @speaker-notes
 
-Give pairs 45 seconds to find both organelles and explain how their membranes support different jobs. The mitochondrion has an outer and an inner membrane. The inner membrane supports ATP production during respiration. A lysosome has one membrane. It keeps digestive enzymes in an acidic compartment separate from the cytoplasm.
+Give pairs 45 seconds to find both organelles, predict their jobs, and explain how their membranes support different jobs. After predictions, point out the lysosome: the small pink rounded compartment with magenta internal marks below the Golgi at the upper right. The mitochondrion has an outer and an inner membrane. The inner membrane supports ATP production during respiration. A lysosome has one membrane. It keeps digestive enzymes in an acidic compartment separate from the cytoplasm.
 
 
 === layout: one-panel

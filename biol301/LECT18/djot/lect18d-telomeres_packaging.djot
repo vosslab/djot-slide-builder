@@ -238,7 +238,9 @@ Pause for students to trace the gold and orange strands. Both arcs belong to the
 
 @body
 
-![The cell-cycle sequence separates DNA replication in S phase from chromatin condensation before mitosis.](assets/lect18d-telomeres_packaging/chrom18-cell-cycle-packaging.drawn.svg)
+![G1 has one extended chromosome path. After S phase, two extended G2 sister paths share matching locus markers and are held together. The same two sisters are condensed at metaphase.](assets/lect18d-telomeres_packaging/chromosome-copy-and-condensation.drawn.svg)
+
+This chromosome has one DNA double helix in G1, and two identical DNA double helices in G2 and at metaphase.
 
 === layout: one-panel
 
@@ -315,12 +317,11 @@ Compare people of similar age before comparing age groups.
 
 @left
 
-![A classic looped-domain model traces paired chromatin loops along an axial scaffold.](assets/lect18d-telomeres_packaging/chrom18-scaffold-loop-model.drawn.svg)
-
+![One continuous chromatin chain loops away from and back toward a protein axis in this classic model.](assets/lect18d-telomeres_packaging/chromatin-axis-continuity.drawn.svg)
 
 @right
 
-- *30 nm:* compact fiber
+- *30 nm:* proposed regular fiber
 - *300 nm:* loops on a scaffold
 - *700 nm:* one condensed chromatid
 - *1,400 nm:* two sister chromatids at metaphase
@@ -331,28 +332,15 @@ ChromEMT showed irregular chains 5-24 nm wide in the cells studied, even during 
 
 Ou et al., ChromEMT, *Science* (2017). PMID 28751582.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Compare the Scales in the Classic Model
 
-@left
+@body
 
-![A classic model follows DNA from a double helix through nucleosomes, fibers, loops, a chromatid, and a metaphase chromosome.](assets/lect18d-telomeres_packaging/chrom18-packing-pathway.drawn.svg)
+![Four magnifications follow a marked region of one chromatid in a metaphase pair into a looped domain, a chain of nucleosomes, and a DNA double helix. The model gives approximate widths from 1,400 nm across the pair to 2 nm across the helix.](assets/lect18d-telomeres_packaging/chromatin-nested-views.drawn.svg)
 
-
-@right
-
-- *DNA packaging*
-
-- Levels of packaging
-  - Double helix
-  - Nucleosome
-  - Chromatin
-  - Chromatin fibers
-  - Chromatid
-  - Chromosome
-
-The classic model shows proposed levels. Cells can pack chromatin in other ways.
+Follow the marked DNA from one chromatid down to the double helix. The classic packing model shows one proposed arrangement. Cells can pack chromatin in other ways.
 
 === layout: one-panel
 # Order the Structures by Scale
@@ -361,7 +349,7 @@ The classic model shows proposed levels. Cells can pack chromatin in other ways.
 
 - A) Loop domains: folded chromatin in the classic model
 - B) Metaphase chromosome: condensed, replicated chromosome
-- C) Scaffolded domains: condensed loops around a scaffold in the classic model
+- C) One condensed chromatid: compacted loops in the classic model
 - D) Nucleosome: DNA wrapped around histones
 - E) Double helix: two DNA strands
 - F) Chromatin fiber: compacted nucleosomes in the classic model

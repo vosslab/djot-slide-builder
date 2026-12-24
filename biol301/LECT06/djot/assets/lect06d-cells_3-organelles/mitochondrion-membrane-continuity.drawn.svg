@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="868" height="332" viewBox="15 1 868 332" role="img" aria-labelledby="title desc">
+  <title id="title">Mitochondrion membrane continuity</title>
+  <desc id="desc">In this schematic section, the dark outer membrane encloses a blue
+    intermembrane space. An orange inner membrane encloses the matrix. The inner
+    membrane bends into the matrix as cristae, and the blue space extends into the folds.</desc>
+  <path id="outer-membrane" fill="#CEEBFD" stroke="#333333" stroke-width="7" d="M62 179 C60 128 113 95 195 83            C333 60 496 93 662 70 C760 56 835 79 851 130            C874 196 804 245 698 264 C576 285 447 251 333 267            C214 284 84 260 65 205 C62 195 61 186 62 179 Z"/>
+  <path id="inner-membrane" fill="#FFECCC" stroke="#B74300" stroke-width="7" stroke-linejoin="round" d="M89 178 C88 144 126 116 190 108            C213 105 226 106 240 106 C251 107 258 116 258 125            C257 140 246 159 254 173 C264 190 294 188 304 170            C311 157 302 136 300 124 C298 113 308 109 320 109            C380 111 434 115 480 115 C490 115 495 124 492 133            C486 151 469 168 473 184 C478 203 510 201 522 184            C533 168 528 147 529 132 C530 120 538 114 550 113            C608 109 639 102 669 97 C753 84 812 102 826 138            C842 184 784 222 695 238 C675 242 655 244 635 243            C619 242 615 238 617 225 C621 210 635 193 627 176            C616 157 586 159 573 178 C560 197 576 217 567 233            C563 240 552 241 539 241 C462 236 407 234 349 239            C312 242 273 246 247 246 C171 246 103 226 92 198            C89 191 88 184 89 178 Z"/>
+  <g id="leaders" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M162 46 V64 L158 91"/>
+    <path d="M735 46 V61 L743 83"/>
+    <path d="M183 289 V269 L178 238"/>
+    <path d="M682 151 H658 L629 176"/>
+  </g>
+  <circle cx="743" cy="83" r="4.5" fill="#333333"/>
+  <g fill="#333333" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="36" font-weight="600">
+    <text x="24" y="37">Outer membrane</text>
+    <text x="873" y="37" text-anchor="end">Intermembrane space</text>
+    <text x="24" y="322">Inner membrane</text>
+    <text x="139" y="186">Matrix</text>
+    <text x="690" y="162">Crista</text>
+  </g>
+</svg>

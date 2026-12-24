@@ -2,6 +2,27 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## December 24, 2026 course artwork
+
+- **12B:31.1** uses the original BIOL 301 course model `glycolysis-carbon-tally.drawn.svg`.
+  Six glucose carbon marks and three per pyruvate support the yield prediction. Students
+  write the pyruvate, net ATP and NADH counts, then reveal the three yields together.
+  The speaker notes distinguish net ATP from the four ATP produced in the payoff.
+- **12B:32.1** uses the original BIOL 301 course model `citric-cycle-carbon-tally.drawn.svg`.
+  Two acetyl diamonds and four oxaloacetate circles combine in citrate. Two oxaloacetate-derived
+  circles leave as CO2 on the first turn, and both diamonds remain in the regenerated
+  acceptor. Students predict the carrier and ATP or GTP yields and their step numbers
+  before the reveal. The marks model carbon balance and origin. The current reaction cards
+  and OpenStax section 7.3 support the yield accounting. The first-turn carbon comparison
+  follows *Plant Systems Biology* (Baginsky and Fernie, eds., 2007), "Carbon inputs into the
+  TCA cycle," fig. 4.
+  [OpenStax, *Biology 2e*, section 7.3](https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle).
+
+The two figures use the `tca_refresh/` asset folder. They replace the former course retrieval
+drawings `glycolysis-retrieval.drawn.svg` at 12B:31.1 and `turn-retrieval.drawn.svg` at 12B:32.1.
+Spring 2024 12B pp. 22 and 24-26 documents the earlier per-glucose ledgers. The current pair
+starts with a yield per glucose and then asks for a yield per single cycle turn.
+
 ## [lect12b-respiration.djot](lect12b-respiration.djot)
 
 ### December 2026 fresh course pass

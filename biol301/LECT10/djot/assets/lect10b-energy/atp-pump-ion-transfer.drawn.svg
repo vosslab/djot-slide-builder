@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="17 8 670 568" role="img" aria-labelledby="title description" width="670" height="568">
+  <title id="title">An ATP-driven ion pump model</title>
+  <desc id="description">Two cross-sections of a membrane have lower ion concentration on the left and higher ion concentration on the right. ATP interacts with the inward-facing pump. In the next state ADP remains on the left, the phosphate is on the pump, and the same ringed ion is released on the right.</desc>
+  <defs>
+    <style>
+      text{font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#333333}
+      .condition{font-size:34px;font-weight:700;text-anchor:middle;fill:#003366}
+      .stage,.protein-label{font-size:30px;font-weight:700}
+      .small{font-size:28px;text-anchor:middle;fill:#666666}
+      .nucleotide{font-size:38px;font-weight:700}
+      .phosphate-text{font-size:23px;font-weight:700;text-anchor:middle;fill:#662500}
+      .pump{fill:#CCFFF5;stroke:#004D3E;stroke-width:5;stroke-linejoin:round}
+      .transfer{fill:none;stroke:#935D00;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+      .transport{fill:none;stroke:#003366;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+      .phosphate{fill:#FFECCC;stroke:#935D00;stroke-width:3}
+    </style>
+    <g id="lipid-pair" stroke="#076DAD" stroke-width="2.5">
+      <path d="M322 -3l16 -2m-16 8 16 2M375 -3l-16 -2m16 8-16 2" stroke-linecap="round"/>
+      <circle cx="322" r="6" fill="#CEEBFD"/>
+      <circle cx="375" r="6" fill="#CEEBFD"/>
+    </g>
+    <g id="membrane-section">
+      <path d="M323 0h51v43h-51zM323 163h51v24h-51z" fill="#CEEBFD" opacity=".35"/>
+      <use href="#lipid-pair" y="5"/>
+      <use href="#lipid-pair" y="23"/>
+      <use href="#lipid-pair" y="41"/>
+      <use href="#lipid-pair" y="167"/>
+      <use href="#lipid-pair" y="185"/>
+    </g>
+    <g id="ion">
+      <circle r="9.5" fill="#84CDFA" stroke="#003366" stroke-width="3"/>
+    </g>
+    <g id="tracked-ion">
+      <circle r="16" fill="#FFFFFF" stroke="#003366" stroke-width="2.5"/>
+      <use href="#ion"/>
+    </g>
+    <g id="free-ions">
+      <use href="#ion" x="157" y="56"/>
+      <use href="#ion" x="228" y="98"/>
+      <use href="#ion" x="479" y="49"/>
+      <use href="#ion" x="551" y="22"/>
+      <use href="#ion" x="611" y="57"/>
+      <use href="#ion" x="664" y="28"/>
+      <use href="#ion" x="535" y="112"/>
+      <use href="#ion" x="601" y="137"/>
+      <use href="#ion" x="664" y="108"/>
+    </g>
+    <g id="phosphate-marker">
+      <circle class="phosphate" r="14"/>
+      <text class="phosphate-text" y="8">P</text>
+    </g>
+  </defs>
+
+  <text class="condition" x="168" y="46">Lower ion</text>
+  <text class="condition" x="168" y="81">concentration</text>
+  <text class="condition" x="532" y="46">Higher ion</text>
+  <text class="condition" x="532" y="81">concentration</text>
+
+  <g id="before-transport">
+    <text class="stage" x="29" y="129">Before</text>
+    <use href="#membrane-section" y="109"/>
+    <use href="#free-ions" y="118"/>
+    <path class="pump" d="M300 150C320 142 333 152 346 160C365 148 390 149 402 171       C412 190 408 212 404 231C400 249 398 265 381 274C364 285 344 277 331 264       C315 270 298 266 289 251C282 240 288 230 303 226L324 223       C345 221 342 199 323 197L302 197C283 196 280 178 285 166C289 157 295 152 300 150Z"/>
+    <use href="#tracked-ion" x="314" y="211"/>
+    <text class="nucleotide" x="56" y="278" fill="#603C00">ATP</text>
+    <path class="transfer" d="M129 264h66"/>
+    <circle class="phosphate" cx="139" cy="264" r="8"/>
+    <circle class="phosphate" cx="164" cy="264" r="8"/>
+    <use href="#phosphate-marker" x="195" y="264"/>
+    <path class="transfer" d="M219 264Q253 267 285 249m-18 1 18-1-10 15"/>
+    <path d="M258 214l-21 24h13l-7 18 22-25h-13z" fill="#FFAB1A" stroke="#935D00" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M416 277l-16-11" fill="none" stroke="#004D3E" stroke-width="2.5" stroke-linecap="round"/>
+    <text class="protein-label" x="425" y="291" fill="#004D3E">Pump</text>
+  </g>
+
+  <g id="after-transport">
+    <text class="stage" x="29" y="359">After</text>
+    <use href="#membrane-section" y="339"/>
+    <use href="#free-ions" y="348"/>
+    <path class="pump" d="M285 395C294 381 308 376 324 379       C339 367 361 369 373 382C387 378 400 385 406 398       C414 412 405 421 390 422L373 423C357 424 357 445 373 446L392 446       C411 447 417 459 408 475C400 490 381 498 364 491       C346 507 325 501 311 493C294 494 280 482 278 466       C274 453 279 441 282 427C286 414 280 404 285 395Z"/>
+    <path class="transport" d="M379 435h67m-13-9 13 9-13 9"/>
+    <use href="#tracked-ion" x="483" y="435"/>
+    <path class="transfer" d="M294 465l-10 9"/>
+    <use href="#phosphate-marker" x="275" y="483"/>
+    <text class="nucleotide" x="56" y="506" fill="#603C00">ADP</text>
+    <path class="transfer" d="M141 492h32"/>
+    <circle class="phosphate" cx="147" cy="492" r="8"/>
+    <circle class="phosphate" cx="173" cy="492" r="8"/>
+  </g>
+
+  <text class="small" x="349" y="559">Model of an ATP-driven pump</text>
+</svg>

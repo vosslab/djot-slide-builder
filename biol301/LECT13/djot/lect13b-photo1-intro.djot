@@ -303,15 +303,19 @@ Use the scale bar on the micrograph as students compare the model with the real 
 
 @image
 
-![Photosystem energy diagram traces electrons from water through PSII and PSI to NADP&#x207A;. Light excites electrons twice.](assets/lect13b-photo1-intro/photosystem-energy.drawn.svg)
+![Qualitative plot with higher electron energy upward. A single arrowed route begins at water. Photon energy raises electrons at photosystem II, their energy falls along the transport chain, and a second photon raises their energy at photosystem I. Electrons then fall to a lower energy as NADP&#x207A; accepts them to form NADPH.](assets/lect13b-photo1-intro/refresh/linear-electron-energy.drawn.svg)
 
 @caption
 
-Water supplies electrons at PSII. Light raises electron energy at PSII and PSI. NADP&#x207A; gains electrons to form NADPH.
+Trace electrons from water to NADP^+^. If only photosystem II gets light, where does sustained flow stall?
 
 @citation
 
-Adapted from Rao, Ryan, and Fletcher (Texas A&M), [OpenStax _Biology 2e_, Fig. 8.17](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
+Original BIOL 301 course schematic. See [OpenStax _Biology 2e_, section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis).
+
+@speaker-notes
+
+Ask students to point to the missing energy rise before sharing their predictions. The carrier chain can initially take up electrons from PSII. Without light at PSI, the second energy rise is missing and sustained linear flow to NADP^+^ stalls at PSI. The figure tracks net electron transfers. Each photosystem uses light to excite a reaction-center electron. Incoming electrons replace the electrons that leave. Water supplies replacements at PSII and releases O~2~ during oxidation. The drop between the photosystems supplies energy to build the proton gradient. After PSI, ferredoxin carries electrons to NADP^+^ reductase, which uses two electrons and a proton to form one NADPH.
 
 === layout: big-image
 

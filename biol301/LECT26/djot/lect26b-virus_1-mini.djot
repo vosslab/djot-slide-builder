@@ -84,26 +84,25 @@ A label can supply extra information; distinguish the label from what the image 
 
 Ask for a revised claim. The original TMV scale bar belongs only to its own image.
 
-=== layout: two-panels
+=== layout: one-panel
 
-# *Genome And Particle Sizes In These Examples*
+# *Genome and Particle Sizes*
 
-@left
+@body
 
-- Viruses have a nucleic acid genome (DNA or RNA)
-- These examples span over 100-fold in genome size (about 3,000 nt to 1,200,000 bp).
-  - Giant-virus genomes can exceed 2 Mbp, and viral and cellular size ranges overlap.
-- Particle sizes also span about 100-fold in these examples.
+A virus genome can be DNA or RNA. Genome length is counted in nucleotides (nt) or base pairs (bp).
 
-@right
+![On the shared logarithmic fold scale, genome length goes from about 3,000 nucleotides to 1,200,000 base pairs, a 400-fold span. Particle diameter goes from about 20 to 1,000 nanometers, a 50-fold span. Each smaller endpoint is 1×.](assets/lect26b-virus_1-mini/virus26-fold-spans.drawn.svg)
 
-![Original scale graphic compares genome-length and particle-diameter examples](assets/lect26b-history-26b/history-26b-scale-ranges.svg)
-
-The rows use independent scales.
+Giant-virus genomes can exceed 2 Mbp. The largest virus particles and smallest cells overlap in size.
 
 @citation
 
-Genome-size and overlap references: PMC8483706; PMID 30635076.
+Original BIOL 301 chart. Size context from [Koonin et al.](https://doi.org/10.1128/MMBR.00193-20), [Koonin and Yutin](https://doi.org/10.1016/bs.aivir.2018.09.002), and [Fermin](https://doi.org/10.1016/B978-0-12-811257-1.00002-4).
+
+@speaker-notes
+
+The endpoints are rounded examples. The rows start independently at the smaller value in each pair. Divide 1,200,000 by 3,000 to get 400 for the genome example, and divide 1,000 by 20 to get 50 for the diameter example. Genome length counts positions along a sequence. In double-stranded DNA each base pair is one position. Each equal tick interval on the plot represents a tenfold change. The rows illustrate separate comparisons.
 
 === layout: two-panels
 

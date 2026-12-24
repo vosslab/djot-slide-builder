@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="735" height="250" viewBox="25 21 735 250">
+  <title>Three sketches of a carbon ring</title>
+  <desc>Three closed carbon skeletons have the same sequence of six corners and single bonds. The shapes differ because they were sketched freehand.</desc>
+  <g fill="none" stroke="#333333" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path id="first-try" d="M 114,35 Q 171,61 229,65 Q 214,112 200,164 Q 167,179 124,205 Q 80,185 44,150 Q 32,111 44,83 Q 79,56 114,35 Z"/>
+    <path id="second-try" d="M 392,48 Q 449,74 476,96 Q 472,124 479,153 Q 441,171 415,199 Q 364,191 325,164 Q 311,132 315,105 Q 349,75 392,48 Z"/>
+    <path id="third-try" d="M 659,34 Q 696,59 739,77 Q 749,117 745,158 Q 709,181 666,205 Q 630,188 586,158 Q 583,120 582,83 Q 622,55 659,34 Z"/>
+  </g>
+  <g fill="#076DAD" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="27" text-anchor="middle">
+    <text x="123" y="253" transform="rotate(-4 123 253)">First try</text>
+    <text x="400" y="253" transform="rotate(3 400 253)">Second try</text>
+    <text x="666" y="253" transform="rotate(-4 666 253)">So close.</text>
+  </g>
+</svg>

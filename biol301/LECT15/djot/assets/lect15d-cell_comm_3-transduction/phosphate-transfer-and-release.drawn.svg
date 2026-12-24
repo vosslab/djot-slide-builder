@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="439" viewBox="20 11 1056 439">
+<title>Phosphate transfer and hydrolytic release</title>
+<desc>The upper arrow shows a kinase consuming ATP and producing ADP as phosphate is added to a protein. The lower arrow shows a phosphatase hydrolyzing the phosphate linkage and releasing inorganic phosphate as the protein returns to its unphosphorylated state.</desc>
+<defs>
+<marker id="kinase" viewBox="0 0 12 12" markerWidth="16" markerHeight="16" refX="10" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#003366"/></marker>
+<marker id="phosphatase" viewBox="0 0 12 12" markerWidth="16" markerHeight="16" refX="10" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#004D3E"/></marker>
+</defs>
+<g font-family="Atkinson Hyperlegible Next,Arial,sans-serif">
+<path d="M280 197Q317 103 405 103H702Q789 103 820 190" fill="none" stroke="#003366" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#kinase)"/>
+<path d="M820 252Q782 341 697 341H409Q317 341 280 254" fill="none" stroke="#004D3E" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#phosphatase)"/>
+<path d="M405 54V94" fill="none" stroke="#003366" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#kinase)"/>
+<path d="M705 101V56" fill="none" stroke="#003366" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#kinase)"/>
+<path d="M705 392V349" fill="none" stroke="#004D3E" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#phosphatase)"/>
+<path d="M405 342V390" fill="none" stroke="#004D3E" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#phosphatase)"/>
+<text x="405" y="43" font-size="32" text-anchor="middle" fill="#003366" font-weight="700">ATP</text>
+<text x="705" y="43" font-size="32" text-anchor="middle" fill="#003366" font-weight="700">ADP</text>
+<text x="555" y="157" font-size="36" text-anchor="middle" fill="#003366" font-weight="700">Protein kinase</text>
+<text x="555" y="302" font-size="36" text-anchor="middle" fill="#004D3E" font-weight="700">Protein phosphatase</text>
+<text x="705" y="429" font-size="32" text-anchor="middle" fill="#004D3E" font-weight="700">H₂O</text>
+<circle cx="250" cy="417" r="23" fill="#FFD080" stroke="#603C00" stroke-width="3"/>
+<text x="250" y="426" font-size="27" text-anchor="middle" fill="#603C00" font-weight="700">Pᵢ</text>
+<text x="285" y="426" font-size="27" text-anchor="start" fill="#004D3E">Inorganic phosphate</text>
+<g transform="translate(157 222)">
+<path d="M-70 2C-76-28-52-46-32-36C-8-24 3-28 14-36C42-51 63-26 71-10C85 14 52 36 25 31C11 28 2 22-15 31C-41 44-64 26-70 2Z" fill="#CCE6FF" stroke="#003366" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(928 222)">
+<path d="M-70 2C-76-28-52-46-32-36C-8-24 3-28 14-36C42-51 63-26 71-10C85 14 52 36 25 31C11 28 2 22-15 31C-41 44-64 26-70 2Z" fill="#CCE6FF" stroke="#003366" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70 1H92" fill="none" stroke="#603C00" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="113" cy="1" r="23" fill="#FFD080" stroke="#603C00" stroke-width="3"/>
+<text x="113" y="10" font-size="27" text-anchor="middle" fill="#603C00" font-weight="700">P</text>
+</g>
+<text x="157" y="303" font-size="30" text-anchor="middle" fill="#333333" font-weight="700">Unphosphorylated</text>
+<text x="157" y="340" font-size="30" text-anchor="middle" fill="#333333">protein</text>
+<text x="928" y="303" font-size="30" text-anchor="middle" fill="#333333" font-weight="700">Phosphorylated</text>
+<text x="928" y="340" font-size="30" text-anchor="middle" fill="#333333">protein</text>
+</g>
+</svg>

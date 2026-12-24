@@ -132,13 +132,15 @@ Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 - *Fats* are made from glycerol and fatty acids.
 - Glycerol is a three-carbon alcohol with a hydroxyl group on each carbon.
-- A *fatty acid* has a carboxyl group attached to a long carbon skeleton.
+- A *fatty acid* has a carboxyl group attached to a long hydrocarbon chain.
 
 @bottom
 
-![Fatty acid schematic with a carboxyl group and hydrocarbon chain](assets/lect04d-lipid/fatty-acid-course.drawn.svg)
+![Glycerol has three connected carbons, each bonded to a hydroxyl group. Palmitic acid has a carboxyl group with C=O and O–H bonds at one end of its hydrocarbon chain.](assets/lect04d-lipid/glycerol-and-fatty-acid-structures.drawn.svg)
 
-![Glycerol schematic with three carbons, each bearing a hydroxyl group](assets/lect04d-lipid/glycerol-course.drawn.svg)
+@speaker-notes
+
+Trace the three glycerol carbons across the top. Follow the bond down from each carbon to its hydroxyl group. On the fatty acid, find the carboxyl carbon and both oxygens. Each bend and the far end of the zigzag represent carbons in the hydrocarbon chain.
 
 === layout: stacked-panels
 
@@ -147,12 +149,16 @@ Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 @top
 
-- Three ester bonds join three fatty acids to one glycerol. The product is a *triacylglycerol*, or triglyceride.
-- Follow the three links. In this model, each bond formed releases one water molecule.
+- Three ester bonds join fatty-acid chains to glycerol in a *triacylglycerol*, or triglyceride.
+- Trace each new O–C bond. In this formal model, one H and one OH account for each water molecule.
 
 @bottom
 
-![Glycerol and three fatty acids form a triacylglycerol and release three water molecules](assets/lect04d-lipid/triacylglycerol-formation.drawn.svg)
+![Glycerol and three palmitic acids are shown before and after the modeled reaction. Each glycerol oxygen forms a bond to an acid's carbonyl carbon. The removed glycerol H and acid OH account for one water molecule at each of the three links.](assets/lect04d-lipid/tripalmitin-condensation-model.drawn.svg)
+
+@speaker-notes
+
+Start with the first glycerol O–H. Trace that O and the neighboring fatty acid's carbonyl C into the new bond. Its carbonyl C=O stays intact. Repeat with the other two pairs. Ask which atoms account for the three waters. This is a formal condensation equation. Cells build triacylglycerols by transferring activated fatty-acyl groups.
 
 === layout: section
 
@@ -332,7 +338,9 @@ What do a triacylglycerol, cholesterol, and a glycerol-based phospholipid have i
 
 @body
 
-![Triacylglycerol schematic with three fatty acid chains joined to glycerol by ester linkages](assets/lect04d-lipid/triacylglycerol-course.drawn.svg)
+![Tripalmitin has a horizontal three-carbon glycerol backbone. From each backbone carbon, a bond leads to an oxygen, then to a carbonyl carbon that starts a fatty-acid chain. The three O–C(=O) groups are highlighted.](assets/lect04d-lipid/tripalmitin-ester-connections.drawn.svg)
+
+Start at the glycerol backbone. Trace an O–C(=O) linkage out to each of the three tails.
 
 === layout: two-panels
 

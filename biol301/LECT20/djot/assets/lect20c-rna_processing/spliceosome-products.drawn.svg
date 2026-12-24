@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="325" viewBox="143 5 930 325" role="img" aria-labelledby="title description">
+<title id="title">Joined exons and the excised lariat</title>
+<desc id="description">Exon 1 and Exon 2 now meet at a seam in the spliced RNA. The excised intron still has the same branch A, loop, and free 3′ tail.</desc>
+<metadata>Original BIOL 301 course schematic by OpenAI Codex. Widths and positions
+are schematic. See course slide development notes for the teaching references.</metadata>
+<g font-family="Atkinson Hyperlegible Next, sans-serif">
+<g id="spliced-segment">
+<text x="379" y="108" font-size="29" font-weight="700" text-anchor="middle" fill="#333333">Spliced RNA segment</text>
+<text x="163" y="171" font-size="26" font-weight="400" text-anchor="middle" fill="#666666">5′</text>
+<rect x="203" y="138.5" width="170" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
+<text x="288.0" y="172" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">Exon 1</text>
+<rect x="373" y="138.5" width="170" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
+<text x="458.0" y="172" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">Exon 2</text>
+<text x="580" y="171" font-size="26" font-weight="400" text-anchor="middle" fill="#666666">3′</text>
+<path d="M373 188 V224" fill="none" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="373" y="255" font-size="28" font-weight="700" text-anchor="middle" fill="#333333">1–2 junction</text>
+</g>
+<g id="branched-intron" transform="translate(211 0)">
+<path d="M404 140 C363 126 370 75 415 51 C470 22 544 54 544 108 C544 145 480 159 433 162 C465 213 536 224 601 190 C659 163 717 162 791 162" fill="none" stroke="#460A5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M404 140 Q414 148 433 162" fill="none" stroke="#603C00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="404" cy="140" r="4.3" fill="#FFFFFF" stroke="#603C00" stroke-width="2.2"/>
+<circle cx="433" cy="162" r="15.5" fill="#FFFFFF" stroke="#460A5C" stroke-width="3.2"/>
+<text x="433" y="170" font-size="22" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
+</g>
+<path d="M640 179 L620 210 V227" fill="none" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="611" y="257" font-size="26" font-weight="400" text-anchor="middle" fill="#460A5C">Branch A</text>
+<text x="817" y="263" font-size="29" font-weight="700" text-anchor="middle" fill="#333333">Excised lariat</text>
+<path d="M1002 152 V118" fill="none" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1002" y="105" font-size="26" font-weight="400" text-anchor="middle" fill="#460A5C">Free 3′ tail</text>
+</g>
+</svg>

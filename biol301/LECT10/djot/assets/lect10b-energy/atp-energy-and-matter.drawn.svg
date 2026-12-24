@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="29 14 593 589" role="img" aria-labelledby="title description" width="593" height="589">
+  <title id="title">Energy flow and the ATP cycle</title>
+  <desc id="description">Energy flows downward from food breakdown through ATP synthesis and ATP hydrolysis to cellular work. ATP moves from synthesis to hydrolysis on the forward molecular leg. ADP and inorganic phosphate return upward to ATP synthesis on a separate leg. Wavy arrows carry heat away from food breakdown and from cellular work.</desc>
+  <defs>
+    <style>
+      text{font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#333333}
+      .step{font-size:38px;font-weight:700;text-anchor:middle}
+      .energy-label{font-size:30px;font-weight:700;fill:#935D00}
+      .molecule{font-size:37px;font-weight:700;text-anchor:middle;fill:#00775F}
+      .heat-label{font-size:31px;font-weight:700;fill:#D40000}
+      .model-label{font-size:27px;text-anchor:middle;fill:#666666}
+      .energy{fill:none;stroke:#935D00;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+      .matter{fill:none;stroke:#00775F;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+      .heat{fill:none;stroke:#D40000;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <marker id="energy-tip" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="26" viewBox="0 0 24 26" refX="20" refY="13" orient="auto">
+      <path d="M1 1L22 13 1 25Z" fill="#935D00"/>
+    </marker>
+    <marker id="matter-tip" markerUnits="userSpaceOnUse" markerWidth="23" markerHeight="24" viewBox="0 0 23 24" refX="20" refY="12" orient="auto">
+      <path d="M3 3L19 12 3 21" class="matter"/>
+    </marker>
+    <marker id="heat-tip" markerUnits="userSpaceOnUse" markerWidth="23" markerHeight="24" viewBox="0 0 23 24" refX="20" refY="12" orient="auto">
+      <path d="M3 3L19 12 3 21" class="heat"/>
+    </marker>
+    <path id="thermal-wave" class="heat" d="M0 0q11-13 22 0t22 0 22 0 22 0h13" marker-end="url(#heat-tip)"/>
+  </defs>
+
+  <g id="energy-flow">
+    <text class="step" x="185" y="53">Food breakdown</text>
+    <path class="energy" d="M185 69v65" marker-end="url(#energy-tip)"/>
+    <text class="step" x="185" y="179">ATP synthesis</text>
+    <path class="energy" d="M185 198v57"/>
+    <path d="M130 260l-22 25h15l-7 19 25-28h-16z" fill="#FFAB1A" stroke="#935D00" stroke-width="2" stroke-linejoin="round"/>
+    <text class="energy-label" x="148" y="293">Energy</text>
+    <path class="energy" d="M185 309v49" marker-end="url(#energy-tip)"/>
+    <text class="step" x="185" y="402">ATP hydrolysis</text>
+    <path class="energy" d="M185 418v77" marker-end="url(#energy-tip)"/>
+    <text class="step" x="185" y="539">Cellular work</text>
+  </g>
+
+  <g id="atp-molecular-cycle">
+    <path class="matter" d="M286 194q32 0 32 29v31" marker-end="url(#matter-tip)"/>
+    <text class="molecule" x="318" y="294">ATP</text>
+    <path class="matter" d="M318 305v27q0 23-23 28" marker-end="url(#matter-tip)"/>
+    <path class="matter" d="M339 386h170q28 0 28-28v-42" marker-end="url(#matter-tip)"/>
+    <text class="molecule" x="537" y="294">ADP + P<tspan font-size="24" dy="7">i</tspan></text>
+    <path class="matter" d="M537 253v-60q0-29-29-29H334" marker-end="url(#matter-tip)"/>
+  </g>
+
+  <g id="heat-to-surroundings">
+    <use href="#thermal-wave" x="357" y="39"/>
+    <text class="heat-label" x="476" y="51">Heat out</text>
+    <use href="#thermal-wave" x="357" y="526"/>
+    <text class="heat-label" x="476" y="538">Heat out</text>
+  </g>
+
+  <text class="model-label" x="327" y="586">Simplified model</text>
+</svg>

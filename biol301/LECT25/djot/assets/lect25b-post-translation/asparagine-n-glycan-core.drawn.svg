@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="516" viewBox="84 22 392 516" role="img" aria-labelledby="title desc">
+<title id="title">The five-sugar N-glycan core attached to Asn</title><desc id="desc">The common core has three mannose sugars on two N-acetylglucosamine sugars. The GlcNAc closest to the protein is N-linked to asparagine.</desc>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="270" y="55" fill="#043E62" font-size="32" font-weight="700" text-anchor="middle">N-glycan core</text>
+<g id="n-glycan-core">
+<path d="M270 375 V202.8 L183.9 116.70000000000005 M270 202.8 L356.1 116.70000000000005" fill="none" stroke="#333333" stroke-width="4.305"/>
+<rect x="236.79" y="341.79" width="66.42" height="66.42" rx="0" fill="#809FFF" stroke="#043E62" stroke-width="2.7"/>
+<text x="270" y="382" fill="#333333" font-size="18" font-weight="700" text-anchor="middle">GlcNAc</text>
+<rect x="236.79" y="255.68999999999997" width="66.42" height="66.42" rx="0" fill="#809FFF" stroke="#043E62" stroke-width="2.7"/>
+<text x="270" y="295.9" fill="#333333" font-size="18" font-weight="700" text-anchor="middle">GlcNAc</text>
+<circle cx="270" cy="202.8" r="30.8853" fill="#BFE3BF" stroke="#004F00" stroke-width="2.7"/>
+<text x="270" y="209.8" fill="#333333" font-size="20" font-weight="700" text-anchor="middle">Man</text>
+<circle cx="183.9" cy="116.70000000000005" r="30.8853" fill="#BFE3BF" stroke="#004F00" stroke-width="2.7"/>
+<text x="183.9" y="123.70000000000005" fill="#333333" font-size="20" font-weight="700" text-anchor="middle">Man</text>
+<circle cx="356.1" cy="116.70000000000005" r="30.8853" fill="#BFE3BF" stroke="#004F00" stroke-width="2.7"/>
+<text x="356.1" y="123.70000000000005" fill="#333333" font-size="20" font-weight="700" text-anchor="middle">Man</text>
+</g>
+<text x="165" y="164" fill="#333333" font-size="22" font-weight="400" text-anchor="middle">α1→6</text>
+<text x="378" y="164" fill="#333333" font-size="22" font-weight="400" text-anchor="middle">α1→3</text>
+<text x="318" y="254" fill="#333333" font-size="22" font-weight="400" text-anchor="start">β1→4</text>
+<text x="318" y="339" fill="#333333" font-size="22" font-weight="400" text-anchor="start">β1→4</text>
+<path d="M98 475 C130 487 153 467 185 473 Q219 481 243 469 Q270 457 296 469 Q328 483 357 472 C386 459 430 481 462 467" fill="none" stroke="#043E62" stroke-width="8"/>
+<path d="M270 409 V455" fill="none" stroke="#333333" stroke-width="3.4"/>
+<circle cx="270" cy="466" r="10" fill="#FFFFFF" stroke="#043E62" stroke-width="3.2"/>
+<text x="292" y="454" fill="#043E62" font-size="26" font-weight="700" text-anchor="start">Asn</text>
+<text x="270" y="527" fill="#043E62" font-size="25" font-weight="400" text-anchor="middle">Protein</text>
+</g>
+</svg>

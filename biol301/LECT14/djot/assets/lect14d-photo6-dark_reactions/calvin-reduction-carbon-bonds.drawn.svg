@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 5 1115 413" role="img" aria-labelledby="title description" width="1115" height="413">
+  <title id="title">Carbon bonds before and after Calvin cycle reduction</title>
+  <desc id="description">One structure represents each set of six molecules. At the same positions in both rows, C1 has a double bond to oxygen, C2 is CH bonded to OH, and C3 is CH2 bonded through oxygen to phosphate. A single bond from C1 ends at O minus in 3-phosphoglycerate and at H in glyceraldehyde 3-phosphate. Structures show connectivity with stereochemistry omitted.</desc>
+  <metadata>Original BIOL 301 course artwork by Codex, December 24, 2026. Carbon connectivity checked against LECT11's 3-phosphoglycerate and glyceraldehyde 3-phosphate CDML references. OpenStax Biology 2e, section 8.3, supports the three-turn counts.</metadata>
+
+  <defs>
+    <g id="common-carbon-chain">
+      <g fill="#CCE6FF">
+        <rect x="522" y="-29" width="58" height="58" rx="29"/>
+        <rect x="656" y="-29" width="83" height="58" rx="29"/>
+        <rect x="818" y="-29" width="94" height="58" rx="29"/>
+      </g>
+      <g fill="none" stroke="#333333" stroke-width="4" stroke-linecap="round">
+        <path d="M497 0 H522 M580 0 H656 M739 0 H818 M912 0 H940 M978 0 H1002"/>
+        <path d="M547 -29 V-53 M555 -29 V-53 M697.5 29 V50"/>
+      </g>
+      <g fill="#333333" text-anchor="middle">
+        <text x="551" y="-61" font-size="33">O</text>
+        <text x="551" y="12" font-size="38" font-weight="700">C</text>
+        <text x="697.5" y="12" font-size="38" font-weight="700">CH</text>
+        <text x="697.5" y="80" font-size="32">OH</text>
+        <text x="865" y="12" font-size="38" font-weight="700">CH₂</text>
+        <text x="959" y="12" font-size="34">O</text>
+        <text x="1056" y="12" font-size="34">PO₃²⁻</text>
+      </g>
+    </g>
+  </defs>
+
+  <g font-family="Atkinson Hyperlegible Next, sans-serif">
+    <g id="carbon-positions" fill="#003366" font-size="26" font-weight="700" text-anchor="middle">
+      <text x="551" y="33">C1</text>
+      <text x="697.5" y="33">C2</text>
+      <text x="865" y="33">C3</text>
+    </g>
+
+    <g id="before-reduction">
+      <path d="M20 89 V200" fill="none" stroke="#0067CC" stroke-width="8" stroke-linecap="round"/>
+      <text x="45" y="110" fill="#003366" font-size="26" font-weight="700">Before reduction</text>
+      <text x="45" y="161" fill="#333333" font-size="48" font-weight="700">6 × 3-PGA</text>
+      <text x="45" y="199" fill="#333333" font-size="28">3-phosphoglycerate</text>
+      <use xmlns:xlink="http://www.w3.org/1999/xlink" href="#common-carbon-chain" xlink:href="#common-carbon-chain" transform="translate(0 140)"/>
+      <text x="463" y="152" fill="#333333" font-size="38" text-anchor="middle">O⁻</text>
+    </g>
+
+    <path d="M20 231 H1110" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linecap="round"/>
+
+    <g id="after-reduction">
+      <path d="M20 276 V387" fill="none" stroke="#00775F" stroke-width="8" stroke-linecap="round"/>
+      <text x="45" y="297" fill="#004D3E" font-size="26" font-weight="700">After reduction</text>
+      <text x="45" y="348" fill="#333333" font-size="48" font-weight="700">6 × G3P</text>
+      <text x="45" y="386" fill="#333333" font-size="28">Glyceraldehyde 3-phosphate</text>
+      <use xmlns:xlink="http://www.w3.org/1999/xlink" href="#common-carbon-chain" xlink:href="#common-carbon-chain" transform="translate(0 327)"/>
+      <text x="463" y="339" fill="#333333" font-size="38" text-anchor="middle">H</text>
+    </g>
+  </g>
+</svg>

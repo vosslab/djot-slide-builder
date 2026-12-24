@@ -32,9 +32,16 @@ reveal with phosphate explanation.
 
 ### Active figure credits and new course artwork
 
-OpenStax Figures 2.22 and 2.23 are used on slides 18 and 29. Their source is [OpenStax, *Biology 2e*, Section 2.3, Carbon](https://openstax.org/books/biology-2e/pages/2-3-carbon); the figures are credited on-slide under CC BY-NC-SA 4.0, including the NonCommercial term. The adipose-tissue micrograph on slide 24 is Ganimedes, ["Tejido adiposo"](https://commons.wikimedia.org/wiki/File:Tejido_adiposo.JPG), CC BY-SA 3.0; the image is scaled without cropping and its caption names stain and magnification. The OpenStax section informs the lesson, but does not identify or license that separate micrograph.
+OpenStax Figures 2.22 and 2.23 appear on 03C:34 and 40 (earlier slides 18 and 29).
+The slides credit CC BY-NC-SA 4.0 and include the OpenStax free-access line.
+[OpenStax, *Biology 2e*, Section 2.3, Carbon](https://openstax.org/books/biology-2e/pages/2-3-carbon).
+The adipose-tissue micrograph on 03C:42 (earlier slide 24) is Ganimedes' *Tejido adiposo*,
+CC BY-SA 3.0. The image is scaled without cropping and its caption names stain and
+magnification. [Wikimedia Commons source image](https://commons.wikimedia.org/wiki/File:Tejido_adiposo.JPG).
 
-The new pie-chart jokes on slides 10-11, stereoisomer comparison on slide 30, ATP diagrams on slides 49-50, amino-acid formula on slide 51, and the other new molecular SVGs are course drawings. The molecular drawings use RDKit or Ferrum as recorded in the figure source notes; no third-party image is embedded. Chemical and textbook concepts are references, not image credits.
+The former pie-chart jokes on earlier slides 10-11 were original course drawings. The
+stereoisomer comparison, ATP diagrams, amino-acid formula, and other molecular SVGs
+are course drawings using RDKit or Ferrum as recorded in their figure source notes.
 
 The archived 2024 source `biol301/old/Current-Unit_1-Spring_2024/lect03c-ch04-carbon.pdf`
 provides concept and sequence context: pages 6-7 for carbon models and valence, pages 12-15, 20,
@@ -43,7 +50,7 @@ groups, pages 43-44 for ATP, and page 45 for amino-acid structure. Figure 4.7c's
 identifies L-alanine and D-alanine, their four substituents, formula C3H7NO2, and non-superimposable
 mirror relationship without assigning unsupported R/S labels.
 
-The current enantiomer comparison is an RDKit drawing in `assets/lect03c-ch04-carbon/enantiomer-pairs.drawn.svg` (slide 30). The adjacent teaching text retains both drug effects and explains their different activity patterns: S-ibuprofen is more directly active against inflammation and pain, with some R-to-S conversion in the body; R-albuterol relaxes airway muscles, while S-albuterol is less active for that effect. This wording avoids treating an enantiomer as absolutely ineffective and is supported by the instructor-verified [ibuprofen review](https://pubmed.ncbi.nlm.nih.gov/2207301/) and [DailyMed albuterol label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=37c9da32-d2e0-35e0-e063-6394a90a1bba).
+The current enantiomer comparison is an RDKit drawing in `assets/lect03c-ch04-carbon/enantiomer-pairs.drawn.svg` at 03C:18 (earlier slide 30). The adjacent teaching text describes both activity patterns. S-ibuprofen is more directly active against inflammation and pain, with some R-to-S conversion in the body. R-albuterol relaxes airway muscles, while S-albuterol is less active for that effect. [Ibuprofen review](https://pubmed.ncbi.nlm.nih.gov/2207301/) and [DailyMed albuterol label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=37c9da32-d2e0-35e0-e063-6394a90a1bba).
 The six-carbon question keeps its choices, timing, and reveal, and now states that hydrogen count, rings, and multiple bonds may vary; its speaker-note key gives the five C6H14 skeletons plus cyclohexane and benzene as examples.
 
 The C6H12O6 question now limits the answer to molecular mass: the formula alone does not establish
@@ -53,7 +60,7 @@ source figure and the Section 2.3 distinctions. Original question/reveal order i
 
 ### Evidence-first teaching pass
 
-The older numbered placements above are the pre-redesign locations. The live deck now starts
+The earlier slide numbers above refer to the pre-redesign order. The live deck starts
 with carbon valence and three native, editable condensed C5H12 structures. The models represent
 pentane, 2-methylbutane, and 2,2-dimethylpropane. They were written for this lecture from the
 four-bond rule and have no imported art. The response uses the number of carbon neighbors at a
@@ -92,3 +99,24 @@ resonance form. The amino example holds the carboxylate constant as glycinate ac
 a proton. The sulfhydryl diagram follows the two cysteine sulfurs into a disulfide.
 The phosphate diagram follows transfer from ATP to glycerol, and the methyl diagram
 compares cytosine and 5-methylcytosine attached to DNA sugar.
+
+## December 24, 2026 course artwork
+
+### [lect03c-ch04-carbon.djot](lect03c-ch04-carbon.djot)
+
+- **03C:38.1.** The BIOL 301 course team's `hexagon-notebook.drawn.svg` presents three
+  freehand line-angle sketches of cyclohexane. Each outline has six corners and six single
+  bonds. Students count the corners to see that all three sketches have the same connectivity.
+- **03C:39.1.** The BIOL 301 course team's `one-line-ring-comparison.drawn.svg` pairs
+  cyclohexane (C6H12) and cyclohexene (C6H10). Students count the attached hydrogens at
+  both ends of the changed bond. Each endpoint carries two H at the single bond and one H
+  at the double bond. The other four carbons each carry two H.
+- **03C:40.1.** The speaking cue applies the corner and element-label conventions to
+  the five-membered ring and the ring with a labeled nitrogen. `openstax-2.3-fig-2-23.png`
+  retains the existing OpenStax *Biology 2e* Figure 2.23 credit, CC BY-NC-SA 4.0, and
+  free-access attribution. [OpenStax section 2.3](https://openstax.org/books/biology-2e/pages/2-3-carbon).
+
+The original course pie charts `organic-chemistry-pie.drawn.svg` and
+`reaction-magic-pie.drawn.svg` formerly occupied 03C:38.1 and 03C:39.1. Pages 9-10 of
+the archived 2024 carbon lecture supplied the hexagon and reaction jokes. The new sketches
+carry those jokes into the line-angle exercise with independently drawn artwork.

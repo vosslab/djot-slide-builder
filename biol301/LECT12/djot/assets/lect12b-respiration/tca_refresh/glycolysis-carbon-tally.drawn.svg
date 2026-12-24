@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="915" height="295" viewBox="35 7 915 295" role="img" aria-labelledby="tally-title tally-desc">
+  <title id="tally-title">Glycolysis carbon tally</title>
+  <desc id="tally-desc">The six carbon marks in one glucose feed into glycolysis. Each pyruvate has three carbon marks. The number of pyruvate molecules and the yields of net ATP and NADH are left blank.</desc>
+  <defs>
+    <circle id="carbon" r="19" fill="#CCFFF5" stroke="#00775F" stroke-width="3"/>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#333333" text-anchor="middle">
+    <text x="488" y="35" font-size="25" fill="#666666">Carbon tally · One mark per carbon</text>
+
+    <g id="glucose-tally">
+      <use xlink:href="#carbon" x="66" y="129"/>
+      <use xlink:href="#carbon" x="115" y="129"/>
+      <use xlink:href="#carbon" x="164" y="129"/>
+      <use xlink:href="#carbon" x="213" y="129"/>
+      <use xlink:href="#carbon" x="262" y="129"/>
+      <use xlink:href="#carbon" x="311" y="129"/>
+      <path d="M47 165 Q47 178 60 178 H317 Q330 178 330 165" fill="none" stroke="#00775F" stroke-width="3" stroke-linecap="round"/>
+      <text x="188.5" y="216" font-size="33" font-weight="700">1 glucose</text>
+    </g>
+
+    <path d="M386 129 H545 M527 114 L545 129 L527 144" fill="none" stroke="#666666" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g id="pyruvate-tally">
+      <text x="650" y="143" font-size="44" font-weight="700">? ×</text>
+      <use xlink:href="#carbon" x="727" y="129"/>
+      <use xlink:href="#carbon" x="776" y="129"/>
+      <use xlink:href="#carbon" x="825" y="129"/>
+      <path d="M708 165 Q708 178 721 178 H831 Q844 178 844 165" fill="none" stroke="#00775F" stroke-width="3" stroke-linecap="round"/>
+      <text x="776" y="216" font-size="33" font-weight="700">Pyruvate</text>
+    </g>
+
+    <g id="yield-blanks" font-size="29" text-anchor="start">
+      <text x="599" y="289">Net ATP</text>
+      <text x="796" y="289">NADH</text>
+      <path d="M715 290 H766 M887 290 H938" fill="none" stroke="#666666" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

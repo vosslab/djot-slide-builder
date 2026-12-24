@@ -8,6 +8,33 @@ OpenStax passages below are from *Biology 2e* by Mary Ann Clark, Jung Choi, and 
 design rationale. The two Lecture 16B decks are distinct. Response covers section 9.3. Cell Death
 centers on apoptosis in 9.3 and includes supplemental autophagy and necrosis.
 
+## December 24, 2026 course artwork
+
+- **16B5:2.1 and 16B5:3.1** use `interdigital-marked-foot-model.image.svg`. The micrograph is
+  OpenStax *Biology 2e* Figure 9.15, adapted from Michal Manas, CC BY-NC-SA 4.0. The resized
+  image preserves the payload and 500 &micro;m scale bar from the earlier course composite.
+  The BIOL 301 course team overlaid a landmark at the tissue bridge below the notch and
+  drew three explanatory states showing local cell death and a deeper gap. The micrograph
+  supplies one observed stage. Students compare it with the model and propose a time series
+  that could distinguish cells dying in place from their moving elsewhere. The earlier composite
+  `interdigital-evidence-model.svg` served 16B5:2.1.
+  [OpenStax Figure 9.15](https://openstax.org/books/biology-2e/pages/9-3-response-to-the-signal),
+  [interdigital apoptosis evidence](https://pubmed.ncbi.nlm.nih.gov/7604973/).
+- **16C:30.1** uses the original BIOL 301 `photosynthesis-atom-routes.drawn.svg` by Codex,
+  also used at 14D:18.1 and 14E:14.1. Independent paths trace water oxygen to O2 and the net
+  carbon contribution from CO2 to G3P. Ask what happens to fixed-carbon reduction if NADPH
+  delivery stops. The prior course model `carbon-and-carrier-routes.drawn.svg` served this slot.
+  [Lecture 14 provenance](../../LECT14/djot/SLIDE_DEVELOPMENT_NOTES.md#december-24-2026-course-artwork).
+- **16C:44.1** shares `rtk-model-recap.drawn.svg` with 15C:50.1. Follow the two bound receptors
+  through pairing and phosphorylation of the opposite tails to adaptor docking. **16C:45.1**
+  uses `lgic-model-recap.drawn.svg`, which reuses the closed, open and reset geometry from
+  15C:20-22 in one strip. Follow ligand binding at its lateral pocket and ions through
+  the open pore, then find the ions that remain below after closure. The original BIOL 301
+  mechanism models replace `re16-slide112-refresh.svg` and `re16-slide114-refresh.svg`, respectively.
+  OpenStax section 9.1 supplies concept context. The Spring 2024 review pp. 109 and 111 show
+  the earlier Campbell receptor figures.
+  [Lecture 15 provenance](../../LECT15/djot/SLIDE_DEVELOPMENT_NOTES.md#december-24-2026-course-artwork).
+
 ## [lect16b-cell_comm_4-response.djot](lect16b-cell_comm_4-response.djot)
 
 Section 9.3, "Response to the Signal," supports response, amplification, and termination.
@@ -107,7 +134,8 @@ note cue to identify them.
   article supplies the biological evidence. [Matheos et al. (2004)](https://doi.org/10.1083/jcb.200309089).
 - **16B5, Developmental Cell Death: Read the Evidence.** The original BIOL 301 diagram sits beside
   the resized OpenStax photograph. The current attribution specifies that OpenStax adapted the
-  image from Michal Manas and the course resized it. The 500 µm bar remains visible. The diagram
+  image from Michal Manas and the course resized it and added a landmark marker. The
+  500 &micro;m bar remains visible. The diagram
   summarizes an interpretation of tissue removal, and the light micrograph shows one stage.
   Slides ask for an additional observation, then address apoptosis, death triggers, the tumor
   example and autophagy. The original TEM Figure 4 remains with the two later crops. The A and D
@@ -152,10 +180,9 @@ note cue to identify them.
   and Rao and Ryan, Texas A&M, for `re16-slide043-refresh.png`
   ([OpenStax Figure 7.7](https://openstax.org/books/biology-2e/pages/7-2-glycolysis)). Both
   raster figures carry [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
-- **16C30, Two Stages of Photosynthesis.** The original BIOL 301 drawing
-  `carbon-and-carrier-routes.drawn.svg` comes from 14D18 via `repo:`. To revisit claim C, ask
-  students to trace both carrier arrows into the cycle and predict what happens to carbon
-  reduction if NADPH delivery stops while ATP is still available. The former image
+- **16C30, Two Stages of Photosynthesis.** The
+  [December 24 artwork record](#december-24-2026-course-artwork) credits the current shared
+  asset. In an earlier version of the review,
   `re16-slide069-refresh.jpg` was OpenStax *Biology 2e* Figure 8.7 by Rao, Ryan, Fletcher,
   Hawkins, and Tag, Texas A&M.
   [OpenStax section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis),

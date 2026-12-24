@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="832" height="488" viewBox="37 0 832 488" role="img" aria-labelledby="title description">
+<title id="title">Two antiparallel DNA strands and one folded tRNA strand</title>
+<desc id="description">The DNA duplex has separate solid and double backbones with opposite 5′ to 3′ directions. Its dotted links cross between strands. The tRNA backbone starts near the center top, follows the left arm, bottom arm and right arm in sequence, then returns toward the top and ends in CCA at 3′. Every dotted rung connects two points that can be reached along that same unbroken backbone. A selected highlighted rung joins A5 and U68.</desc>
+<metadata>Original BIOL 301 course diagram. Planar topology and residue order are based on yeast phenylalanine tRNA 1EHZ, DOI 10.2210/pdb1ehz/pdb, CC0 structural data. DNA sequence excerpt from 1BNA, DOI 10.2210/pdb1bna/pdb, CC0 structural data. Numbers in RNA residue IDs use deposited residue order.</metadata>
+<g font-family="Atkinson Hyperlegible Next, sans-serif">
+<text x="158.00" y="34.00" font-size="33" fill="#003366" font-weight="700" text-anchor="middle">DNA duplex</text>
+<line id="dna-backbone-one" x1="89.00" y1="140.00" x2="89.00" y2="339.00" stroke="#003366" stroke-width="8" stroke-linecap="round"/>
+<line id="dna-backbone-two" x1="226.00" y1="140.00" x2="226.00" y2="339.00" stroke="#003366" stroke-width="10" stroke-linecap="round"/>
+<line x1="226.00" y1="140.00" x2="226.00" y2="339.00" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+<polygon points="89.00,160.50 80.00,145.50 98.00,145.50" fill="#003366" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<polygon points="226.00,140.50 235.00,155.50 217.00,155.50" fill="#003366" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<text x="89.00" y="124.00" font-size="27" fill="#003366" font-weight="700" text-anchor="middle">5′</text>
+<text x="226.00" y="124.00" font-size="27" fill="#003366" font-weight="700" text-anchor="middle">3′</text>
+<text x="89.00" y="373.00" font-size="27" fill="#003366" font-weight="700" text-anchor="middle">3′</text>
+<text x="226.00" y="373.00" font-size="27" fill="#003366" font-weight="700" text-anchor="middle">5′</text>
+<line x1="89.00" y1="185.00" x2="107.00" y2="185.00" stroke="#003366" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="208.00" y1="185.00" x2="223.00" y2="185.00" stroke="#003366" stroke-width="2.8" stroke-linecap="round"/>
+<text x="121.00" y="193.00" font-size="24" fill="#333333" font-weight="700" text-anchor="middle">C</text>
+<text x="194.00" y="193.00" font-size="24" fill="#333333" font-weight="700" text-anchor="middle">G</text>
+<line x1="139.00" y1="185.00" x2="176.00" y2="185.00" stroke="#666666" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line x1="89.00" y1="224.00" x2="107.00" y2="224.00" stroke="#003366" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="208.00" y1="224.00" x2="223.00" y2="224.00" stroke="#003366" stroke-width="2.8" stroke-linecap="round"/>
+<text x="121.00" y="232.00" font-size="24" fill="#333333" font-weight="700" text-anchor="middle">G</text>
+<text x="194.00" y="232.00" font-size="24" fill="#333333" font-weight="700" text-anchor="middle">C</text>
+<line x1="139.00" y1="224.00" x2="176.00" y2="224.00" stroke="#666666" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line x1="89.00" y1="263.00" x2="107.00" y2="263.00" stroke="#003366" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="208.00" y1="263.00" x2="223.00" y2="263.00" stroke="#003366" stroke-width="2.8" stroke-linecap="round"/>
+<text x="121.00" y="271.00" font-size="24" fill="#333333" font-weight="700" text-anchor="middle">A</text>
+<text x="194.00" y="271.00" font-size="24" fill="#333333" font-weight="700" text-anchor="middle">T</text>
+<line x1="139.00" y1="263.00" x2="176.00" y2="263.00" stroke="#666666" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line x1="89.00" y1="302.00" x2="107.00" y2="302.00" stroke="#003366" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="208.00" y1="302.00" x2="223.00" y2="302.00" stroke="#003366" stroke-width="2.8" stroke-linecap="round"/>
+<text x="121.00" y="310.00" font-size="24" fill="#333333" font-weight="700" text-anchor="middle">A</text>
+<text x="194.00" y="310.00" font-size="24" fill="#333333" font-weight="700" text-anchor="middle">T</text>
+<line x1="139.00" y1="302.00" x2="176.00" y2="302.00" stroke="#666666" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line x1="52.00" y1="424.00" x2="81.00" y2="424.00" stroke="#00775F" stroke-width="5" stroke-linecap="round"/>
+<text x="93.00" y="433.00" font-size="26" fill="#333333" font-weight="400" text-anchor="start">Backbone</text>
+<line x1="52.00" y1="460.00" x2="81.00" y2="460.00" stroke="#666666" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 7"/>
+<text x="93.00" y="469.00" font-size="26" fill="#333333" font-weight="400" text-anchor="start">Base pair</text>
+<text x="599.00" y="34.00" font-size="33" fill="#00775F" font-weight="700" text-anchor="middle">Transfer RNA</text>
+<path id="rna-backbone-5-prime-to-3-prime" d="M564.00 100.00 L564.00 116.00 L564.00 132.00 L564.00 148.00 L564.00 164.00 L564.00 180.00 L564.00 196.00 L559.00 214.00 L546.00 227.00 L524.00 228.00 L506.00 228.00 L488.00 228.00 L470.00 228.00 L450.00 222.00 L424.00 220.00 L403.00 230.00 L393.00 248.00 L393.00 270.00 L402.00 288.00 L424.00 297.00 L450.00 294.00 L470.00 287.00 L488.00 287.00 L506.00 287.00 L524.00 287.00 L547.00 293.00 L564.00 309.00 L564.00 327.00 L564.00 345.00 L564.00 363.00 L564.00 381.00 L551.00 402.00 L545.00 430.00 L558.00 455.00 L596.00 472.00 L633.00 455.00 L647.00 430.00 L641.00 402.00 L630.00 381.00 L630.00 363.00 L630.00 345.00 L630.00 327.00 L630.00 309.00 L646.00 305.00 L661.00 321.00 L676.00 329.00 L691.00 318.00 L692.00 298.00 L708.00 287.00 L726.00 287.00 L744.00 287.00 L762.00 287.00 L780.00 287.00 L801.00 295.00 L824.00 297.00 L842.00 283.00 L850.00 258.00 L842.00 233.00 L824.00 219.00 L801.00 222.00 L780.00 228.00 L762.00 228.00 L744.00 228.00 L726.00 228.00 L708.00 228.00 L630.00 196.00 L630.00 180.00 L630.00 164.00 L630.00 148.00 L630.00 132.00 L630.00 116.00 L630.00 100.00 L639.00 81.00 L659.00 63.00 L687.00 52.00 L715.00 51.00" fill="none" stroke="#00775F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line id="rna-pair-1-72" x1="564.00" y1="100.00" x2="630.00" y2="100.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-2-71" x1="564.00" y1="116.00" x2="630.00" y2="116.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-3-70" x1="564.00" y1="132.00" x2="630.00" y2="132.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-4-69" x1="564.00" y1="148.00" x2="630.00" y2="148.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-5-68" x1="564.00" y1="164.00" x2="630.00" y2="164.00" stroke="#460A5C" stroke-width="3.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-6-67" x1="564.00" y1="180.00" x2="630.00" y2="180.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-7-66" x1="564.00" y1="196.00" x2="630.00" y2="196.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-10-25" x1="524.00" y1="228.00" x2="524.00" y2="287.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-11-24" x1="506.00" y1="228.00" x2="506.00" y2="287.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-12-23" x1="488.00" y1="228.00" x2="488.00" y2="287.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-13-22" x1="470.00" y1="228.00" x2="470.00" y2="287.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-27-43" x1="564.00" y1="309.00" x2="630.00" y2="309.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-28-42" x1="564.00" y1="327.00" x2="630.00" y2="327.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-29-41" x1="564.00" y1="345.00" x2="630.00" y2="345.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-30-40" x1="564.00" y1="363.00" x2="630.00" y2="363.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-49-65" x1="708.00" y1="287.00" x2="708.00" y2="228.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-50-64" x1="726.00" y1="287.00" x2="726.00" y2="228.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-51-63" x1="744.00" y1="287.00" x2="744.00" y2="228.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-52-62" x1="762.00" y1="287.00" x2="762.00" y2="228.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<line id="rna-pair-53-61" x1="780.00" y1="287.00" x2="780.00" y2="228.00" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1 7"/>
+<circle id="rna-residue-1" cx="564.00" cy="100.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-2" cx="564.00" cy="116.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-3" cx="564.00" cy="132.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-4" cx="564.00" cy="148.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-5" cx="564.00" cy="164.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-6" cx="564.00" cy="180.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-7" cx="564.00" cy="196.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-8" cx="559.00" cy="214.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-9" cx="546.00" cy="227.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-10" cx="524.00" cy="228.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-11" cx="506.00" cy="228.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-12" cx="488.00" cy="228.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-13" cx="470.00" cy="228.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-14" cx="450.00" cy="222.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-15" cx="424.00" cy="220.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-16" cx="403.00" cy="230.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-17" cx="393.00" cy="248.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-18" cx="393.00" cy="270.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-19" cx="402.00" cy="288.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-20" cx="424.00" cy="297.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-21" cx="450.00" cy="294.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-22" cx="470.00" cy="287.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-23" cx="488.00" cy="287.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-24" cx="506.00" cy="287.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-25" cx="524.00" cy="287.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-26" cx="547.00" cy="293.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-27" cx="564.00" cy="309.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-28" cx="564.00" cy="327.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-29" cx="564.00" cy="345.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-30" cx="564.00" cy="363.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-31" cx="564.00" cy="381.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-32" cx="551.00" cy="402.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-33" cx="545.00" cy="430.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-34" cx="558.00" cy="455.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-35" cx="596.00" cy="472.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-36" cx="633.00" cy="455.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-37" cx="647.00" cy="430.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-38" cx="641.00" cy="402.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-39" cx="630.00" cy="381.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-40" cx="630.00" cy="363.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-41" cx="630.00" cy="345.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-42" cx="630.00" cy="327.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-43" cx="630.00" cy="309.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-44" cx="646.00" cy="305.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-45" cx="661.00" cy="321.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-46" cx="676.00" cy="329.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-47" cx="691.00" cy="318.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-48" cx="692.00" cy="298.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-49" cx="708.00" cy="287.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-50" cx="726.00" cy="287.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-51" cx="744.00" cy="287.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-52" cx="762.00" cy="287.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-53" cx="780.00" cy="287.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-54" cx="801.00" cy="295.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-55" cx="824.00" cy="297.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-56" cx="842.00" cy="283.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-57" cx="850.00" cy="258.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-58" cx="842.00" cy="233.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-59" cx="824.00" cy="219.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-60" cx="801.00" cy="222.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-61" cx="780.00" cy="228.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-62" cx="762.00" cy="228.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-63" cx="744.00" cy="228.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-64" cx="726.00" cy="228.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-65" cx="708.00" cy="228.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-66" cx="630.00" cy="196.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-67" cx="630.00" cy="180.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-68" cx="630.00" cy="164.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-69" cx="630.00" cy="148.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-70" cx="630.00" cy="132.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-71" cx="630.00" cy="116.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-72" cx="630.00" cy="100.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-73" cx="639.00" cy="81.00" r="3.8" fill="#FFFFFF" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-74" cx="659.00" cy="63.00" r="6" fill="#CCFFF5" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-75" cx="687.00" cy="52.00" r="6" fill="#CCFFF5" stroke="#00775F" stroke-width="1.8"/>
+<circle id="rna-residue-76" cx="715.00" cy="51.00" r="6" fill="#CCFFF5" stroke="#00775F" stroke-width="1.8"/>
+<polygon points="446.93,294.35 433.06,305.01 431.00,287.13" fill="#00775F" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<polygon points="545.90,425.78 540.25,409.23 557.85,413.00" fill="#00775F" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<polygon points="692.00,298.01 700.24,313.44 682.26,312.54" fill="#00775F" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<polygon points="842.95,235.98 856.10,247.52 838.95,253.01" fill="#00775F" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<polygon points="659.75,208.20 677.04,205.57 670.21,222.22" fill="#00775F" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<polygon points="630.00,114.00 639.00,129.00 621.00,129.00" fill="#00775F" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<text x="559.00" y="89.00" font-size="26" fill="#00775F" font-weight="700" text-anchor="middle">5′</text>
+<text x="742.00" y="61.00" font-size="26" fill="#00775F" font-weight="700" text-anchor="middle">3′</text>
+<text x="541.00" y="172.00" font-size="25" fill="#460A5C" font-weight="700" text-anchor="middle">A</text>
+<text x="656.00" y="172.00" font-size="25" fill="#460A5C" font-weight="700" text-anchor="middle">U</text>
+<text id="terminal-base-74" x="659.00" y="94.00" font-size="25" fill="#00775F" font-weight="700" text-anchor="middle">C</text>
+<text id="terminal-base-75" x="687.00" y="83.00" font-size="25" fill="#00775F" font-weight="700" text-anchor="middle">C</text>
+<text id="terminal-base-76" x="715.00" y="82.00" font-size="25" fill="#00775F" font-weight="700" text-anchor="middle">A</text>
+</g>
+</svg>

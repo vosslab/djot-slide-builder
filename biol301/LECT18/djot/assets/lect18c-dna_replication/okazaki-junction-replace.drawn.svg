@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="978" height="505" viewBox="14 2 978 505" role="img" aria-labelledby="figure-title figure-desc" font-family="Atkinson Hyperlegible Next, sans-serif">
+<title id="figure-title">DNA polymerase I replaces the older RNA primer</title>
+<desc id="figure-desc">DNA fills every targeted template position. The older DNA ends at 5-prime phosphate and the replacement DNA starts at the neighboring 3-prime OH with no bond between them. The separate primer at the right remains. An inset contrasts an empty internal gap with a nick between two paired nucleotides.</desc>
+<g id="legend">
+<text x="28" y="53" fill="#333333" font-size="34" font-weight="700" text-anchor="start">Two neighboring fragments</text>
+<text x="28" y="87" fill="#935D00" font-size="23" font-weight="700" text-anchor="start">New DNA</text>
+<line x1="146" y1="80" x2="194" y2="80" stroke="#935D00" stroke-width="8" stroke-linecap="round"/>
+<text x="223" y="87" fill="#C80085" font-size="23" font-weight="700" text-anchor="start">RNA primer</text>
+<line x1="367" y1="80" x2="423" y2="80" stroke="#C80085" stroke-width="8" stroke-linecap="round"/>
+<circle cx="376" cy="80" r="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<circle cx="394" cy="80" r="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<circle cx="412" cy="80" r="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+</g>
+<g id="fork-locator">
+<rect x="556" y="12" width="426" height="133" rx="12" fill="#EEEEEE" stroke="none"/>
+<text x="575" y="41" fill="#333333" font-size="24" font-weight="700" text-anchor="start">Bacterial fork</text>
+<text x="575" y="69" fill="#666666" font-size="21" font-weight="400" text-anchor="start">Lagging side</text>
+<path d="M 742 64 H 841 Q 854 64 870 75 Q 882 83 899 83 H 957" fill="none" stroke="#076DAD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 742 109 H 841 Q 854 109 870 98 Q 882 91 899 91 H 957" fill="none" stroke="#076DAD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="747" y="94" width="92" height="23" rx="3" fill="none" stroke="#003366" stroke-width="2"/>
+<path d="M 747 118 L 747 143 M 839 118 L 839 143" fill="none" stroke="#003366" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="863" y1="119" x2="946" y2="119" stroke="#333333" stroke-width="3" stroke-linecap="round"/><polygon points="958,119 944,112 944,126" fill="#333333"/>
+<text x="910" y="138" fill="#333333" font-size="18" font-weight="400" text-anchor="middle">fork moves</text>
+</g>
+<g id="close-up-frame">
+<rect x="25" y="145" width="949" height="245" rx="12" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2"/>
+<rect x="382" y="242" width="137" height="107" rx="5" fill="#FFECCC" stroke="none"/>
+<path d="M 390 254 V 260 H 511 V 254" fill="none" stroke="#935D00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="451" y="228" fill="#333333" font-size="23" font-weight="700" text-anchor="middle">Replacement DNA</text>
+</g>
+<g id="parental-template">
+<line x1="134" y1="343" x2="864" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="round"/>
+<line x1="140" y1="318" x2="140" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<line x1="184" y1="318" x2="184" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<line x1="228" y1="318" x2="228" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<line x1="272" y1="318" x2="272" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<line x1="316" y1="318" x2="316" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<line x1="360" y1="318" x2="360" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<line x1="404" y1="318" x2="404" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<line x1="448" y1="318" x2="448" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<line x1="492" y1="318" x2="492" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<line x1="536" y1="318" x2="536" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<line x1="580" y1="318" x2="580" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<line x1="624" y1="318" x2="624" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<line x1="668" y1="318" x2="668" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<line x1="712" y1="318" x2="712" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<line x1="756" y1="318" x2="756" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<line x1="800" y1="318" x2="800" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<line x1="844" y1="318" x2="844" y2="343" stroke="#076DAD" stroke-width="9" stroke-linecap="butt"/>
+<text x="111" y="349" fill="#003366" font-size="25" font-weight="400" text-anchor="end">5&#8242;</text>
+<text x="886" y="349" fill="#003366" font-size="25" font-weight="400" text-anchor="start">3&#8242;</text>
+<text x="500" y="375" fill="#003366" font-size="23" font-weight="400" text-anchor="middle">Parental DNA template</text>
+</g>
+<g id="older-fragment">
+<line x1="140" y1="279" x2="140" y2="302" stroke="#935D00" stroke-width="9" stroke-linecap="butt"/>
+<line x1="140" y1="306" x2="140" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<line x1="184" y1="279" x2="184" y2="302" stroke="#935D00" stroke-width="9" stroke-linecap="butt"/>
+<line x1="184" y1="306" x2="184" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<line x1="228" y1="279" x2="228" y2="302" stroke="#935D00" stroke-width="9" stroke-linecap="butt"/>
+<line x1="228" y1="306" x2="228" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<line x1="272" y1="279" x2="272" y2="302" stroke="#935D00" stroke-width="9" stroke-linecap="butt"/>
+<line x1="272" y1="306" x2="272" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<line x1="316" y1="279" x2="316" y2="302" stroke="#935D00" stroke-width="9" stroke-linecap="butt"/>
+<line x1="316" y1="306" x2="316" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<line x1="360" y1="279" x2="360" y2="302" stroke="#935D00" stroke-width="9" stroke-linecap="butt"/>
+<line x1="360" y1="306" x2="360" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<text x="111" y="285" fill="#333333" font-size="25" font-weight="400" text-anchor="end">3&#8242;</text>
+<line x1="134" y1="279" x2="378" y2="279" stroke="#935D00" stroke-width="10" stroke-linecap="butt"/>
+<text x="365" y="268" fill="#333333" font-size="20" font-weight="400" text-anchor="end">5&#8242; P</text>
+<text x="252" y="203" fill="#333333" font-size="26" font-weight="700" text-anchor="middle">Older DNA</text>
+<text x="291" y="231" fill="#333333" font-size="23" font-weight="700" text-anchor="middle">Nick</text>
+<path d="M 318 225 H 344 L 382 274" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="newer-fragment">
+<line x1="404" y1="279" x2="404" y2="302" stroke="#935D00" stroke-width="9" stroke-linecap="butt"/>
+<line x1="404" y1="306" x2="404" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<line x1="448" y1="279" x2="448" y2="302" stroke="#935D00" stroke-width="9" stroke-linecap="butt"/>
+<line x1="448" y1="306" x2="448" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<line x1="492" y1="279" x2="492" y2="302" stroke="#935D00" stroke-width="9" stroke-linecap="butt"/>
+<line x1="492" y1="306" x2="492" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<line x1="536" y1="279" x2="536" y2="302" stroke="#935D00" stroke-width="9" stroke-linecap="butt"/>
+<line x1="536" y1="306" x2="536" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<line x1="580" y1="279" x2="580" y2="302" stroke="#935D00" stroke-width="9" stroke-linecap="butt"/>
+<line x1="580" y1="306" x2="580" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<line x1="624" y1="279" x2="624" y2="302" stroke="#935D00" stroke-width="9" stroke-linecap="butt"/>
+<line x1="624" y1="306" x2="624" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<line x1="668" y1="279" x2="668" y2="302" stroke="#935D00" stroke-width="9" stroke-linecap="butt"/>
+<line x1="668" y1="306" x2="668" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<line x1="712" y1="279" x2="712" y2="302" stroke="#935D00" stroke-width="9" stroke-linecap="butt"/>
+<line x1="712" y1="306" x2="712" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<line x1="756" y1="279" x2="756" y2="302" stroke="#935D00" stroke-width="9" stroke-linecap="butt"/>
+<line x1="756" y1="306" x2="756" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<line x1="388" y1="279" x2="778" y2="279" stroke="#935D00" stroke-width="10" stroke-linecap="butt"/>
+<text x="399" y="273" fill="#333333" font-size="19" font-weight="400" text-anchor="start">3&#8242; OH</text>
+<text x="632" y="177" fill="#333333" font-size="26" font-weight="700" text-anchor="middle">DNA polymerase I</text>
+<text x="632" y="208" fill="#333333" font-size="22" font-weight="400" text-anchor="middle">Extends the 3&#8242; end</text>
+<line x1="554" y1="258" x2="535" y2="258" stroke="#935D00" stroke-width="4" stroke-linecap="round"/><polygon points="523,258 537,251 537,265" fill="#935D00"/>
+</g>
+<g id="newer-primer">
+<line x1="800" y1="279" x2="800" y2="302" stroke="#660044" stroke-width="9" stroke-linecap="butt"/>
+<line x1="800" y1="306" x2="800" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<line x1="844" y1="279" x2="844" y2="302" stroke="#660044" stroke-width="9" stroke-linecap="butt"/>
+<line x1="844" y1="306" x2="844" y2="315" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4"/>
+<line x1="778" y1="279" x2="855" y2="279" stroke="#660044" stroke-width="10" stroke-linecap="round"/>
+<circle cx="800" cy="279" r="2.5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<circle cx="844" cy="279" r="2.5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="950" y="204" fill="#333333" font-size="23" font-weight="400" text-anchor="end">Other RNA primer</text>
+<path d="M 824 213 V 264" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="876" y="285" fill="#333333" font-size="25" font-weight="400" text-anchor="start">5&#8242;</text>
+</g>
+<g id="gap-versus-nick">
+<rect x="25" y="397" width="949" height="100" rx="12" fill="#EEEEEE" stroke="none"/>
+<text x="53" y="430" fill="#333333" font-size="24" font-weight="700" text-anchor="start">Internal gap</text>
+<text x="53" y="462" fill="#333333" font-size="21" font-weight="400" text-anchor="start">DNA sites are empty</text>
+<line x1="269" y1="466" x2="440" y2="466" stroke="#076DAD" stroke-width="6" stroke-linecap="round"/>
+<line x1="277" y1="452" x2="277" y2="466" stroke="#076DAD" stroke-width="6" stroke-linecap="butt"/>
+<line x1="306" y1="452" x2="306" y2="466" stroke="#076DAD" stroke-width="6" stroke-linecap="butt"/>
+<line x1="335" y1="452" x2="335" y2="466" stroke="#076DAD" stroke-width="6" stroke-linecap="butt"/>
+<line x1="364" y1="452" x2="364" y2="466" stroke="#076DAD" stroke-width="6" stroke-linecap="butt"/>
+<line x1="393" y1="452" x2="393" y2="466" stroke="#076DAD" stroke-width="6" stroke-linecap="butt"/>
+<line x1="422" y1="452" x2="422" y2="466" stroke="#076DAD" stroke-width="6" stroke-linecap="butt"/>
+<line x1="267" y1="430" x2="292" y2="430" stroke="#935D00" stroke-width="6" stroke-linecap="round"/>
+<line x1="393" y1="430" x2="440" y2="430" stroke="#935D00" stroke-width="6" stroke-linecap="round"/>
+<line x1="277" y1="430" x2="277" y2="446" stroke="#935D00" stroke-width="6" stroke-linecap="butt"/>
+<line x1="393" y1="430" x2="393" y2="446" stroke="#935D00" stroke-width="6" stroke-linecap="butt"/>
+<line x1="422" y1="430" x2="422" y2="446" stroke="#935D00" stroke-width="6" stroke-linecap="butt"/>
+<text x="393" y="419" fill="#333333" font-size="18" font-weight="700" text-anchor="middle">3&#8242; OH</text>
+<line x1="380" y1="430" x2="319" y2="430" stroke="#935D00" stroke-width="3" stroke-linecap="round"/><polygon points="307,430 321,423 321,437" fill="#935D00"/>
+<line x1="477" y1="415" x2="477" y2="479" stroke="#CCCCCC" stroke-width="2" stroke-linecap="round"/>
+<text x="502" y="430" fill="#333333" font-size="24" font-weight="700" text-anchor="start">Nick after filling</text>
+<text x="502" y="462" fill="#333333" font-size="21" font-weight="400" text-anchor="start">One backbone bond missing</text>
+<line x1="775" y1="466" x2="945" y2="466" stroke="#076DAD" stroke-width="6" stroke-linecap="round"/>
+<line x1="783" y1="452" x2="783" y2="466" stroke="#076DAD" stroke-width="6" stroke-linecap="butt"/>
+<line x1="812" y1="452" x2="812" y2="466" stroke="#076DAD" stroke-width="6" stroke-linecap="butt"/>
+<line x1="841" y1="452" x2="841" y2="466" stroke="#076DAD" stroke-width="6" stroke-linecap="butt"/>
+<line x1="870" y1="452" x2="870" y2="466" stroke="#076DAD" stroke-width="6" stroke-linecap="butt"/>
+<line x1="899" y1="452" x2="899" y2="466" stroke="#076DAD" stroke-width="6" stroke-linecap="butt"/>
+<line x1="928" y1="452" x2="928" y2="466" stroke="#076DAD" stroke-width="6" stroke-linecap="butt"/>
+<line x1="775" y1="430" x2="850" y2="430" stroke="#935D00" stroke-width="6" stroke-linecap="butt"/>
+<line x1="860" y1="430" x2="945" y2="430" stroke="#935D00" stroke-width="6" stroke-linecap="butt"/>
+<line x1="783" y1="430" x2="783" y2="446" stroke="#935D00" stroke-width="6" stroke-linecap="butt"/>
+<line x1="812" y1="430" x2="812" y2="446" stroke="#935D00" stroke-width="6" stroke-linecap="butt"/>
+<line x1="841" y1="430" x2="841" y2="446" stroke="#935D00" stroke-width="6" stroke-linecap="butt"/>
+<line x1="870" y1="430" x2="870" y2="446" stroke="#935D00" stroke-width="6" stroke-linecap="butt"/>
+<line x1="899" y1="430" x2="899" y2="446" stroke="#935D00" stroke-width="6" stroke-linecap="butt"/>
+<line x1="928" y1="430" x2="928" y2="446" stroke="#935D00" stroke-width="6" stroke-linecap="butt"/>
+</g>
+</svg>

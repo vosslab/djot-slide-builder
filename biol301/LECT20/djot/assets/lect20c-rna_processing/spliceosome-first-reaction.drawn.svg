@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="325" viewBox="143 5 930 325" role="img" aria-labelledby="title description">
+<title id="title">The first splicing reaction forms a lariat</title>
+<desc id="description">Exon 1 has been cut free and has a free 3′-OH. The intron 5′ end is linked to branch A, making a loop with a tail. The tail remains attached to Exon 2 at the 3′ splice site.</desc>
+<metadata>Original BIOL 301 course schematic by OpenAI Codex. Widths and positions
+are schematic. See course slide development notes for the teaching references.</metadata>
+<g font-family="Atkinson Hyperlegible Next, sans-serif">
+<path id="spliceosome" d="M335 151 C340 119 376 114 402 124 C460 146 498 167 554 157 C627 144 704 120 778 125 C836 130 854 160 843 190 C823 222 755 215 704 218 C617 221 520 251 451 216 C403 193 378 219 351 206 C328 194 325 179 335 151Z" fill="#EFD1FA"/>
+<text x="163" y="171" font-size="26" font-weight="400" text-anchor="middle" fill="#666666">5′</text>
+<rect x="203" y="138.5" width="170" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
+<text x="288.0" y="172" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">Exon 1</text>
+<g id="branched-intron">
+<path d="M404 140 C363 126 370 75 415 51 C470 22 544 54 544 108 C544 145 480 159 433 162 C465 213 536 224 601 190 C659 163 717 162 791 162" fill="none" stroke="#460A5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M404 140 Q414 148 433 162" fill="none" stroke="#603C00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="404" cy="140" r="4.3" fill="#FFFFFF" stroke="#603C00" stroke-width="2.2"/>
+<circle cx="433" cy="162" r="15.5" fill="#FFFFFF" stroke="#460A5C" stroke-width="3.2"/>
+<text x="433" y="170" font-size="22" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
+</g>
+<rect x="791" y="138.5" width="170" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
+<text x="876.0" y="172" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">Exon 2</text>
+<text x="1000" y="171" font-size="26" font-weight="400" text-anchor="middle" fill="#666666">3′</text>
+<path d="M791 128 V138" fill="none" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="791" y="110" font-size="27" font-weight="700" text-anchor="middle" fill="#333333">3′ splice site</text>
+<circle cx="373" cy="162" r="4.5" fill="#003366" stroke="#003366" stroke-width="1"/>
+<path d="M373 178 V231 H347" fill="none" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="335" y="239" font-size="27" font-weight="700" text-anchor="end" fill="#333333">Free 3′–OH</text>
+<path d="M416 156 L414 206 V270" fill="none" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="431" y="276" font-size="28" font-weight="700" text-anchor="start" fill="#460A5C">Intron 5′ end joins branch A</text>
+<path d="M716 229 V211" fill="none" stroke="#666666" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="734" y="238" font-size="26" font-weight="400" text-anchor="start" fill="#666666">Spliceosome</text>
+</g>
+</svg>

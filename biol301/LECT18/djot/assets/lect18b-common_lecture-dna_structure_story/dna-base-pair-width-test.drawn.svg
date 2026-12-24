@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1058" height="504" viewBox="34 1 1058 504" role="img" aria-labelledby="title description">
+<title id="title">Comparing three model DNA base-pair spans</title>
+<desc id="description">Three ring models share a left C1′ attachment and a fixed gap between base edges. T–T ends short of the right A–T sugar guide and A–A extends beyond it.</desc>
+<metadata>Original BIOL 301 course model. Ring and attachment positions are based on 1BNA A:DA5 and B:DT20, DOI 10.2210/pdb1bna/pdb, CC0 structural data. T–T and A–A are hypothetical placements in the shown pairing orientation. No mismatch structure or hydrogen bond is inferred.</metadata>
+<g font-family="Atkinson Hyperlegible Next, sans-serif">
+<text x="224.00" y="34.00" font-size="28" fill="#003366" font-weight="700" text-anchor="middle">Fixed sugar position</text>
+<text x="775.69" y="34.00" font-size="28" fill="#003366" font-weight="700" text-anchor="middle">A–T sugar position</text>
+<line id="fixed-sugar-guide" x1="224.00" y1="53.00" x2="224.00" y2="448.00" stroke="#003366" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="2 9"/>
+<line id="matching-sugar-guide" x1="775.69" y1="53.00" x2="775.69" y2="448.00" stroke="#003366" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="2 9"/>
+<g id="width-TT">
+<text x="81.00" y="143.00" font-size="38" fill="#333333" font-weight="700" text-anchor="middle">T–T</text>
+<polygon points="269.66,127.86 341.35,132.09 381.91,100.18 353.57,64.36 279.94,60.47 238.25,92.91" fill="#CEEBFD" stroke="#333333" stroke-linejoin="round" stroke-width="2.8"/>
+<line x1="224.00" y1="161.00" x2="269.66" y2="127.86" stroke="#333333" stroke-width="3" stroke-linecap="round"/>
+<polygon points="224.00,155.00 230.00,161.00 224.00,167.00 218.00,161.00" fill="#003366" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<polygon points="636.63,127.86 564.93,132.09 524.38,100.18 552.71,64.36 626.35,60.47 668.03,92.91" fill="#CEEBFD" stroke="#333333" stroke-linejoin="round" stroke-width="2.8"/>
+<line x1="682.29" y1="161.00" x2="636.63" y2="127.86" stroke="#333333" stroke-width="3" stroke-linecap="round"/>
+<polygon points="682.29,155.00 688.29,161.00 682.29,167.00 676.29,161.00" fill="#003366" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<line x1="224.00" y1="182.00" x2="682.29" y2="182.00" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+<line x1="224.00" y1="174.00" x2="224.00" y2="187.00" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+<line x1="682.29" y1="174.00" x2="682.29" y2="187.00" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+<text x="934.00" y="160.00" font-size="32" fill="#666666" font-weight="700" text-anchor="start">Short</text>
+</g>
+<g id="width-AT">
+<text x="81.00" y="273.00" font-size="38" fill="#333333" font-weight="700" text-anchor="middle">A–T</text>
+<polygon points="339.69,253.13 355.93,214.47 429.29,204.74 475.31,233.82 451.73,270.25 385.39,283.22" fill="#FFDFCC" stroke="#333333" stroke-linejoin="round" stroke-width="2.8"/>
+<polygon points="355.93,214.47 297.40,192.35 244.21,218.27 267.24,255.67 339.69,253.13" fill="#FFDFCC" stroke="#333333" stroke-linejoin="round" stroke-width="2.8"/>
+<line x1="224.00" y1="291.00" x2="267.24" y2="255.67" stroke="#333333" stroke-width="3" stroke-linecap="round"/>
+<polygon points="224.00,285.00 230.00,291.00 224.00,297.00 218.00,291.00" fill="#003366" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<polygon points="730.03,257.86 658.34,262.09 617.78,230.18 646.12,194.36 719.75,190.47 761.44,222.91" fill="#CEEBFD" stroke="#333333" stroke-linejoin="round" stroke-width="2.8"/>
+<line x1="775.69" y1="291.00" x2="730.03" y2="257.86" stroke="#333333" stroke-width="3" stroke-linecap="round"/>
+<polygon points="775.69,285.00 781.69,291.00 775.69,297.00 769.69,291.00" fill="#003366" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<line x1="224.00" y1="312.00" x2="775.69" y2="312.00" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+<line x1="224.00" y1="304.00" x2="224.00" y2="317.00" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+<line x1="775.69" y1="304.00" x2="775.69" y2="317.00" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+<text x="934.00" y="290.00" font-size="32" fill="#003366" font-weight="700" text-anchor="start">Fits</text>
+</g>
+<g id="width-AA">
+<text x="81.00" y="403.00" font-size="38" fill="#333333" font-weight="700" text-anchor="middle">A–A</text>
+<polygon points="339.69,383.13 355.93,344.47 429.29,334.74 475.31,363.82 451.73,400.25 385.39,413.22" fill="#FFDFCC" stroke="#333333" stroke-linejoin="round" stroke-width="2.8"/>
+<polygon points="355.93,344.47 297.40,322.35 244.21,348.27 267.24,385.67 339.69,383.13" fill="#FFDFCC" stroke="#333333" stroke-linejoin="round" stroke-width="2.8"/>
+<line x1="224.00" y1="421.00" x2="267.24" y2="385.67" stroke="#333333" stroke-width="3" stroke-linecap="round"/>
+<polygon points="224.00,415.00 230.00,421.00 224.00,427.00 218.00,421.00" fill="#003366" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<polygon points="753.40,383.13 737.16,344.47 663.80,334.74 617.78,363.82 641.37,400.25 707.70,413.22" fill="#FFDFCC" stroke="#333333" stroke-linejoin="round" stroke-width="2.8"/>
+<polygon points="737.16,344.47 795.69,322.35 848.89,348.27 825.86,385.67 753.40,383.13" fill="#FFDFCC" stroke="#333333" stroke-linejoin="round" stroke-width="2.8"/>
+<line x1="869.09" y1="421.00" x2="825.86" y2="385.67" stroke="#333333" stroke-width="3" stroke-linecap="round"/>
+<polygon points="869.09,415.00 875.09,421.00 869.09,427.00 863.09,421.00" fill="#003366" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<line x1="224.00" y1="442.00" x2="869.09" y2="442.00" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+<line x1="224.00" y1="434.00" x2="224.00" y2="447.00" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+<line x1="869.09" y1="434.00" x2="869.09" y2="447.00" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+<text x="934.00" y="420.00" font-size="32" fill="#666666" font-weight="700" text-anchor="start">Long</text>
+</g>
+<polygon points="218.00,480.00 224.00,474.00 230.00,480.00 224.00,486.00" fill="#003366" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<text x="247.00" y="488.00" font-size="26" fill="#333333" font-weight="400" text-anchor="start">C1′ of sugar</text>
+<text x="1080.00" y="488.00" font-size="26" fill="#666666" font-weight="400" text-anchor="end">Model with a fixed gap between base edges</text>
+</g>
+</svg>

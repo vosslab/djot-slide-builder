@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="461" viewBox="19 44 512 461" role="img" aria-labelledby="title desc">
+<title id="title">Local translation on one side of a cell</title><desc id="desc">A cutaway shows the nucleus toward the middle of a cell. Three nearby mRNAs, translating ribosomes, and newly made proteins cluster together on the right side of the cytoplasm.</desc>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<path d="M62 166 C118 116 235 104 325 115 C433 129 494 169 512 241 C533 321 499 388 430 420 C345 464 205 454 118 415 C22 371 10 243 62 166 Z" fill="#CEEBFD" stroke="#043E62" stroke-width="4.2"/>
+<path d="M305 156 C356 135 431 151 464 193 C505 249 505 327 466 376 C432 418 347 427 315 394 C296 371 318 350 318 304 C314 254 271 177 305 156 Z" fill="#CCFFF5" stroke="none" stroke-width="0"/>
+<ellipse cx="181" cy="276" rx="68" ry="53" fill="#FFFFFF" stroke="#043E62" stroke-width="3.3"/>
+<text x="181" y="284" fill="#043E62" font-size="25" font-weight="400" text-anchor="middle">Nucleus</text>
+<g id="localized-mrna-and-ribosomes">
+<path d="M321 191 C330 178 339 202 349 191 S365 179 375 191 Q386 200 393 190" fill="none" stroke="#00775F" stroke-width="4.5"/>
+<ellipse cx="357" cy="192" rx="15" ry="9" fill="#D8C3E0" stroke="#460A5C" stroke-width="2.6"/>
+<ellipse cx="359" cy="183" rx="18" ry="9" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.6"/>
+<path d="M368 200 q16 2 18 12 t12 8" fill="none" stroke="#935D00" stroke-width="3.4"/>
+<circle cx="399" cy="220" r="3.3" fill="#FFD080" stroke="#935D00" stroke-width="1.8"/>
+<path d="M342 270 C351 257 360 281 370 270 S386 258 396 270 Q407 279 414 269" fill="none" stroke="#00775F" stroke-width="4.5"/>
+<ellipse cx="378" cy="271" rx="15" ry="9" fill="#D8C3E0" stroke="#460A5C" stroke-width="2.6"/>
+<ellipse cx="380" cy="262" rx="18" ry="9" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.6"/>
+<path d="M389 279 q16 2 18 12 t12 8" fill="none" stroke="#935D00" stroke-width="3.4"/>
+<circle cx="420" cy="299" r="3.3" fill="#FFD080" stroke="#935D00" stroke-width="1.8"/>
+<path d="M328 354 C337 341 346 365 356 354 S372 342 382 354 Q393 363 400 353" fill="none" stroke="#00775F" stroke-width="4.5"/>
+<ellipse cx="364" cy="355" rx="15" ry="9" fill="#D8C3E0" stroke="#460A5C" stroke-width="2.6"/>
+<ellipse cx="366" cy="346" rx="18" ry="9" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.6"/>
+<path d="M375 363 q16 2 18 12 t12 8" fill="none" stroke="#935D00" stroke-width="3.4"/>
+<circle cx="406" cy="383" r="3.3" fill="#FFD080" stroke="#935D00" stroke-width="1.8"/>
+</g>
+<g id="local-protein-products">
+<g transform="rotate(-15 429 185)">
+<path d="M419 177 q5 -8 14 -4 q8 1 10 7 q4 9 -3 13 q-7 6 -17 3 q-9 -2 -4 -11 Z" fill="#FFD080" stroke="#935D00" stroke-width="2.8"/>
+<path d="M424 189 q5 -7 13 -5" fill="none" stroke="#935D00" stroke-width="2.0"/>
+</g>
+<g transform="rotate(30 449 242)">
+<path d="M439 234 q5 -8 14 -4 q8 1 10 7 q4 9 -3 13 q-7 6 -17 3 q-9 -2 -4 -11 Z" fill="#FFD080" stroke="#935D00" stroke-width="2.8"/>
+<path d="M444 246 q5 -7 13 -5" fill="none" stroke="#935D00" stroke-width="2.0"/>
+</g>
+<g transform="rotate(-20 441 285)">
+<path d="M431 277 q5 -8 14 -4 q8 1 10 7 q4 9 -3 13 q-7 6 -17 3 q-9 -2 -4 -11 Z" fill="#FFD080" stroke="#935D00" stroke-width="2.8"/>
+<path d="M436 289 q5 -7 13 -5" fill="none" stroke="#935D00" stroke-width="2.0"/>
+</g>
+<g transform="rotate(36 450 323)">
+<path d="M440 315 q5 -8 14 -4 q8 1 10 7 q4 9 -3 13 q-7 6 -17 3 q-9 -2 -4 -11 Z" fill="#FFD080" stroke="#935D00" stroke-width="2.8"/>
+<path d="M445 327 q5 -7 13 -5" fill="none" stroke="#935D00" stroke-width="2.0"/>
+</g>
+<g transform="rotate(-35 425 371)">
+<path d="M415 363 q5 -8 14 -4 q8 1 10 7 q4 9 -3 13 q-7 6 -17 3 q-9 -2 -4 -11 Z" fill="#FFD080" stroke="#935D00" stroke-width="2.8"/>
+<path d="M420 375 q5 -7 13 -5" fill="none" stroke="#935D00" stroke-width="2.0"/>
+</g>
+</g>
+<text x="73" y="75" fill="#00775F" font-size="27" font-weight="700" text-anchor="start">Localized mRNA</text>
+<path d="M291 70 H307 V132 L323 190" fill="none" stroke="#666666" stroke-width="2"/>
+<circle cx="323" cy="190" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
+<text x="375" y="76" fill="#460A5C" font-size="26" font-weight="700" text-anchor="start">Ribosome</text>
+<path d="M415 83 V116 L368 178" fill="none" stroke="#666666" stroke-width="2"/>
+<circle cx="368" cy="178" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
+<text x="314" y="490" fill="#935D00" font-size="27" font-weight="700" text-anchor="start">New protein</text>
+<path d="M461 480 H482 V411 L433 378" fill="none" stroke="#666666" stroke-width="2"/>
+<circle cx="433" cy="378" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
+<text x="103" y="356" fill="#043E62" font-size="23" font-weight="400" text-anchor="start">Cytoplasm</text>
+</g>
+</svg>

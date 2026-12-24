@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="222" viewBox="21 36 252 222" role="img" aria-labelledby="title desc">
+  <title id="title">Number the carbons in free β-D-ribofuranose</title>
+  <desc id="desc">Haworth projection of free β-D-ribofuranose. The ring has four carbon vertices and one labeled oxygen. Carbon 1-prime is marked at the right vertex next to the ring oxygen. The CH₂ carbon outside the ring is at the upper left. Hydroxyl groups are drawn on the two lower ring vertices, the right vertex, and the carbon outside the ring.</desc>
+  <metadata>Original artwork by the BIOL 301 course team.</metadata>
+  <polygon points="161,107 227,139 203,187 121,187 95,139" fill="#CCFFF5"/>
+  <g id="bonds">
+    <g id="r_c1-to-r_o4" stroke="#333333" stroke-width="2.9" stroke-linecap="round">
+      <line x1="226.32" y1="138.67" x2="172.48" y2="112.56"/>
+    </g>
+    <g id="r_o4-to-r_c4" stroke="#333333" stroke-width="2.9" stroke-linecap="round">
+      <line x1="149.52" y1="112.56" x2="95.68" y2="138.67"/>
+    </g>
+    <g id="r_c4-to-r_c3" stroke="#333333" stroke-width="2.9" stroke-linecap="round">
+      <line x1="95.36" y1="139.66" x2="120.64" y2="186.34"/>
+    </g>
+    <g id="r_c3-to-r_c2" stroke="#333333" stroke-width="6" stroke-linecap="round">
+      <line x1="121.75" y1="187.00" x2="202.25" y2="187.00"/>
+    </g>
+    <g id="r_c2-to-r_c1" stroke="#333333" stroke-width="2.9" stroke-linecap="round">
+      <line x1="203.34" y1="186.33" x2="226.66" y2="139.67"/>
+    </g>
+    <g id="r_c4-to-r_c5" stroke="#333333" stroke-width="2.9" stroke-linecap="round">
+      <line x1="95.00" y1="138.25" x2="95.00" y2="91.75"/>
+    </g>
+    <g id="r_c2-to-r_o2" stroke="#333333" stroke-width="2.9" stroke-linecap="round">
+      <line x1="203.00" y1="187.75" x2="203.00" y2="228.25"/>
+    </g>
+    <g id="r_c1-to-r_o1" stroke="#333333" stroke-width="2.9" stroke-linecap="round">
+      <line x1="227.00" y1="138.25" x2="227.00" y2="95.75"/>
+    </g>
+    <g id="r_c3-to-r_o3" stroke="#333333" stroke-width="2.9" stroke-linecap="round">
+      <line x1="121.00" y1="187.75" x2="121.00" y2="228.25"/>
+    </g>
+    <g id="r_c5-to-r_o5" stroke="#333333" stroke-width="2.9" stroke-linecap="round">
+      <line x1="77.25" y1="68.95" x2="59.91" y2="60.11"/>
+    </g>
+  </g>
+  <g id="atom-labels">
+    <g id="r_c5">
+      <text x="95" y="86.16" fill="#333333" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="700" text-anchor="middle">CH₂</text>
+    </g>
+    <g id="r_o4">
+      <text x="161" y="115.16" fill="#333333" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="700" text-anchor="middle">O</text>
+    </g>
+    <g id="r_o2">
+      <text x="203" y="250.16" fill="#333333" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="700" text-anchor="middle">OH</text>
+    </g>
+    <g id="r_o1">
+      <text x="227" y="90.16" fill="#333333" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="700" text-anchor="middle">OH</text>
+    </g>
+    <g id="r_o3">
+      <text x="121" y="250.16" fill="#333333" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="700" text-anchor="middle">OH</text>
+    </g>
+    <g id="r_o5">
+      <text x="44" y="60.16" fill="#333333" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="700" text-anchor="middle">HO</text>
+    </g>
+  </g>
+  <g id="position-labels">
+    <text x="256" y="148.16" fill="#004D3E" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="700" text-anchor="middle">1′</text>
+  </g>
+</svg>

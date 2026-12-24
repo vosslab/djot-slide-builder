@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="549" height="548" viewBox="7 6 549 548" role="img" aria-labelledby="title desc">
+<title id="title">H, A and B on a type 2 glycan chain</title><desc id="desc">The H terminus is Fuc alpha 1–2 on Gal beta 1–4 GlcNAc. A adds GalNAc alpha 1–3 to the same Gal, while B adds Gal alpha 1–3. The terminal A sugar carries an acetamido group at C2; the terminal B sugar has a hydroxyl there.</desc>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="277" y="40" fill="#935D00" font-size="31" font-weight="700" text-anchor="middle">Red-cell glycan termini</text>
+<g id="h-antigen">
+<text x="17" y="107" fill="#333333" font-size="25" font-weight="700" text-anchor="start">H antigen</text>
+<path d="M252 149 H434 M252 149 L175 112" fill="none" stroke="#333333" stroke-width="3.3"/>
+<path d="M434 149 H544" fill="none" stroke="#666666" stroke-width="3" stroke-dasharray="3 8"/>
+<text x="328" y="137" fill="#333333" font-size="20" font-weight="400" text-anchor="middle">β1→4</text>
+<text x="213" y="113" fill="#333333" font-size="20" font-weight="400" text-anchor="middle">α1→2</text>
+<circle cx="252" cy="149" r="22" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<text x="252" y="156" fill="#333333" font-size="20" font-weight="700" text-anchor="middle">Gal</text>
+<rect x="364" y="115" width="68" height="68" rx="0" fill="#809FFF" stroke="#043E62" stroke-width="2.7"/>
+<text x="398" y="156" fill="#333333" font-size="18" font-weight="700" text-anchor="middle">GlcNAc</text>
+<path d="M166 91 L150 118.52 H182 Z" fill="#FF8080" stroke="#660000" stroke-width="2.7"/>
+<text x="165" y="82" fill="#333333" font-size="21" font-weight="400" text-anchor="middle">Fuc</text>
+<text x="369" y="215" fill="#333333" font-size="22" font-weight="400" text-anchor="start">To carrier</text>
+<path d="M485 207 H497 L506 153" fill="none" stroke="#666666" stroke-width="2"/>
+<circle cx="506" cy="153" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
+</g>
+<g id="a-antigen">
+<text x="17" y="268" fill="#333333" font-size="25" font-weight="700" text-anchor="start">A antigen</text>
+<path d="M252 310 H434 M252 310 L175 273" fill="none" stroke="#333333" stroke-width="3.3"/>
+<path d="M252 310 L121 353" fill="none" stroke="#333333" stroke-width="3.3"/>
+<path d="M434 310 H544" fill="none" stroke="#666666" stroke-width="3" stroke-dasharray="3 8"/>
+<text x="328" y="298" fill="#333333" font-size="20" font-weight="400" text-anchor="middle">β1→4</text>
+<text x="213" y="274" fill="#333333" font-size="20" font-weight="400" text-anchor="middle">α1→2</text>
+<circle cx="252" cy="310" r="22" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<text x="252" y="317" fill="#333333" font-size="20" font-weight="700" text-anchor="middle">Gal</text>
+<rect x="364" y="276" width="68" height="68" rx="0" fill="#809FFF" stroke="#043E62" stroke-width="2.7"/>
+<text x="398" y="317" fill="#333333" font-size="18" font-weight="700" text-anchor="middle">GlcNAc</text>
+<path d="M166 252 L150 279.52 H182 Z" fill="#FF8080" stroke="#660000" stroke-width="2.7"/>
+<text x="165" y="243" fill="#333333" font-size="21" font-weight="400" text-anchor="middle">Fuc</text>
+<text x="206" y="350" fill="#333333" font-size="20" font-weight="400" text-anchor="middle">α1→3</text>
+<rect x="86" y="318" width="70" height="70" rx="0" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<text x="121" y="360" fill="#333333" font-size="18" font-weight="700" text-anchor="middle">GalNAc</text>
+<text x="265" y="373" fill="#935D00" font-size="24" font-weight="700" text-anchor="start">C2: –NH–C(=O)–CH₃</text>
+<path d="M254 369 H179 L157 365" fill="none" stroke="#666666" stroke-width="2"/>
+<circle cx="157" cy="365" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
+</g>
+<g id="b-antigen">
+<text x="17" y="431" fill="#333333" font-size="25" font-weight="700" text-anchor="start">B antigen</text>
+<path d="M252 473 H434 M252 473 L175 436" fill="none" stroke="#333333" stroke-width="3.3"/>
+<path d="M252 473 L121 516" fill="none" stroke="#333333" stroke-width="3.3"/>
+<path d="M434 473 H544" fill="none" stroke="#666666" stroke-width="3" stroke-dasharray="3 8"/>
+<text x="328" y="461" fill="#333333" font-size="20" font-weight="400" text-anchor="middle">β1→4</text>
+<text x="213" y="437" fill="#333333" font-size="20" font-weight="400" text-anchor="middle">α1→2</text>
+<circle cx="252" cy="473" r="22" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<text x="252" y="480" fill="#333333" font-size="20" font-weight="700" text-anchor="middle">Gal</text>
+<rect x="364" y="439" width="68" height="68" rx="0" fill="#809FFF" stroke="#043E62" stroke-width="2.7"/>
+<text x="398" y="480" fill="#333333" font-size="18" font-weight="700" text-anchor="middle">GlcNAc</text>
+<path d="M166 415 L150 442.52 H182 Z" fill="#FF8080" stroke="#660000" stroke-width="2.7"/>
+<text x="165" y="406" fill="#333333" font-size="21" font-weight="400" text-anchor="middle">Fuc</text>
+<text x="206" y="513" fill="#333333" font-size="20" font-weight="400" text-anchor="middle">α1→3</text>
+<circle cx="121" cy="516" r="26" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<text x="121" y="523" fill="#333333" font-size="20" font-weight="700" text-anchor="middle">Gal</text>
+<text x="265" y="536" fill="#935D00" font-size="24" font-weight="700" text-anchor="start">C2: –OH</text>
+<path d="M254 532 H167 L145 528" fill="none" stroke="#666666" stroke-width="2"/>
+<circle cx="145" cy="528" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
+</g>
+</g>
+</svg>

@@ -25,12 +25,10 @@ comparison or solo explanation, and 30 seconds for a check and revision before a
 feedback. Students track all five chain units and place H and OH at opposite new ends. The
 retained lipid question adapts the clue from
 `problems/matching_sets/biochemistry/macromolecules-biol301.yml`. Its following explanation
-identifies the preceding BPQ-derived question. OpenStax Figures 3.2 and 3.3 are new, unchanged
-images showing glucose dehydration to maltose and maltose hydrolysis to glucose. Their visible
-credits retain the OpenStax CC BY-NC-SA 4.0 attribution. The nutrition-label screenshot and generic polymer illustration are no longer placed; their
-legacy files remain as source history only. The archived source `biol301/old/Current-Unit_1-Spring_2024/lect04b-polymers.pdf`, pages 4-5
-and 8-9, provides concept and sequence context for dehydration synthesis and hydrolysis. Current
-placements are the course drawings and OpenStax figures referenced in the Djot deck above.
+identifies the preceding BPQ-derived question. The nutrition-label screenshot and generic
+polymer illustration remain as source history. The archived source
+`biol301/old/Current-Unit_1-Spring_2024/lect04b-polymers.pdf`, pages 4-5 and 8-9, provides
+concept and sequence context for dehydration synthesis and hydrolysis.
 
 The wording no longer implies that every carbohydrate is a polymer. The hydrolysis feedback
 tracks water-derived H and OH onto the two exposed ends. The final count conserves all five
@@ -248,8 +246,8 @@ sections 3.1-3.4 continue as the assigned readings. Campbell Biology, 12th ed., 
 
 - **04B** begins with the outcome of a single cut. The existing native A-E model retains
   the 45/60/30 s commitment, comparison, and check. The course diagrams provide the
-  H/OH convention first. The two existing OpenStax maltose figures supply the worked
-  molecular structure after the model answer. Illustration credits stay with the pair.
+  H/OH convention first. The two course atom maps supply the worked molecular structures
+  after the model answer. See the December 24 entries below.
 - **04C** places the original starch-in-plant and cellulose-microfibril diagrams side by side
   on A Starch Granule and a Cellulose Fiber. The figures are schematic and use different
   scales. Cellulose reappears as the molecular explanation for the wall fiber, with covalent
@@ -302,8 +300,7 @@ schematic rather than a structural formula: C1-C4 are counted from the omega end
 the first double bond is between C3 and C4. The carboxyl end remains indicated.
 OpenStax Biology 2e section 3.3 supports the orientation and numbering. Compare the
 archived lecture PDF pages 25 and 27 and the frozen/current render in
-`_temp/recording/assembled/0206/`. Original assets remain in place; 09B still uses
-the original bilayer asset. No slide text, sequence, reveal, or timing changed.
+`_temp/recording/assembled/0206/`. 09B reuses `bilayer-clear.drawn.svg` from 04D.
 
 ### Quaternary motion adoption (December 23, 2026)
 
@@ -326,3 +323,102 @@ with `illustrate` set to the native renderer executable. Selections, omitted ato
 and original verification are in `examples/quaternary/README.md` and
 `examples/showcase/README.md` there. The two turns are 150 frames at 10 fps and 300 at 20 fps,
 respectively. Browser comparison played both; simultaneous Impress GIF playback remains to check.
+
+## December 24, 2026 course artwork
+
+### [lect04b-polymers.djot](lect04b-polymers.djot)
+
+- **04B:15.1 and 16.1.** The BIOL 301 course team's
+  `maltose-formation-atom-map.drawn.svg` and `maltose-hydrolysis-atom-map.drawn.svg`
+  use matched Haworth views drawn with Ferrum. In the formation model, the oxygen attached
+  to the right C4 bonds to the left C1. The left C1 OH and the H from the right C4 OH
+  account for water. Hydrolysis restores those groups. Students compare the products with
+  the five-unit letter model by matching end groups, since the letter model faces the
+  opposite direction. The alpha linkage is at the left C1. Both drawings show the free right
+  C1 in its beta form for comparison. These models track the net reaction. The speaker notes
+  explain that cells can form glycosidic bonds with activated sugars and enzymes.
+- `openstax-maltose-dehydration.jpg` and `openstax-maltose-hydrolysis.jpg` formerly
+  occupied 04B:15.1 and 16.1, respectively. They remain as source history with their
+  OpenStax *Biology 2e* Figure 3.2 and 3.3 credits and CC BY-NC-SA 4.0 terms.
+  [Assigned synthesis and hydrolysis reading](https://openstax.org/books/biology-2e/pages/3-1-synthesis-of-biological-macromolecules).
+
+### [lect04c-carbs.djot](lect04c-carbs.djot)
+
+- **04C:28.1.** The BIOL 301 course team's `glucose-isomer-evidence.drawn.svg` uses
+  Ferrum-rendered Fischer geometry. A full open-chain D-glucose anchors two comparisons.
+  D-galactose shows the opposite C4 configuration with the same connectivity. D-fructose
+  places its carbonyl at C2, establishing a connectivity difference. Students use the
+  structures to distinguish epimers from constitutional isomers. The former `openstax-3.5.png`
+  is OpenStax *Biology 2e* Figure 3.5, CC BY-NC-SA 4.0.
+  [Assigned carbohydrate reading](https://openstax.org/books/biology-2e/pages/3-2-carbohydrates).
+- **04C:36.1.** The BIOL 301 course team's `starch-and-glycogen-branches.drawn.svg`
+  compares 45-residue models of amylose, amylopectin, and glycogen. All use alpha(1-4)
+  chains. The models use zero, two, and four alpha(1-6) branches to illustrate relative
+  frequency. The earlier `openstax-3.9.png`, OpenStax Figure 3.9 under CC BY-NC-SA 4.0,
+  compared amylose and amylopectin. [Brewer and Gentry on glycogen and starch branching](https://doi.org/10.1007/978-3-030-27480-1_2).
+- **04C:15.1, 35.1, 38.1, and 39.1.** The existing amylose, glycogen, cellulose, and
+  honey bee figures retain their credits. The revised glycogen alternative text at 35.1
+  describes the two repeat brackets and the single visible O-linked C1-to-C6 branch.
+
+### [lect04d-lipid.djot](lect04d-lipid.djot)
+
+- **04D:10.1.** The original BIOL 301 `glycerol-and-fatty-acid-structures.drawn.svg`
+  shows three glycerol carbons with their hydroxyl groups and palmitic acid with an
+  explicit carboxyl group and a 15-carbon skeletal tail.
+- **04D:11.1.** The original BIOL 301 `tripalmitin-condensation-model.drawn.svg` aligns
+  glycerol oxygens and fatty-acid carbonyl carbons before and after the formal condensation.
+  Each new O-C bond leaves the C=O intact, and each paired H and OH accounts for one of three
+  waters. RDKit validated the structures and formal atom balance. The speaking cue identifies
+  activated fatty-acyl transfer as the cellular route.
+- **04D:25.1.** The original BIOL 301 `tripalmitin-ester-connections.drawn.svg` expands
+  the three skeletal tails so students can trace O-C(=O) from each glycerol carbon. The RDKit
+  triacylglycerol specimen `classify-E-triacylglycerol.drawn.svg` remains at 04D:24.1.
+- The archived 2024 lipid lecture, pages 4-7, provides bond-tracing and water-accounting
+  context. Earlier course drawings `fatty-acid-course.drawn.svg`, `glycerol-course.drawn.svg`,
+  `triacylglycerol-formation.drawn.svg`, and `triacylglycerol-course.drawn.svg` record the
+  former placements at 04D:10.1, 10.2, 11.1, and 25.1.
+
+### [lect04e-protein.djot](lect04e-protein.djot)
+
+- **04E:49.2.** The BIOL 301 course team's `backbone-hydrogen-bonds.drawn.svg` replaces
+  `secondary-structure-pair.svg`. It projects backbone heavy atoms from the alpha helix in
+  myoglobin chain A, residues 21-31, and antiparallel strands in ubiquitin chain A,
+  residues 2-7 and 11-16. The two strands belong to one chain. Amide H positions are
+  modeled 1.01 angstroms from N on the exterior bisector, and selected side chains are
+  simplified to R stubs. Students trace O-to-H contacts within the helix at i and i+4
+  and across the sheet. Coordinate sources are H. C. Watson and J. C. Kendrew's
+  [PDB 1MBN](https://www.rcsb.org/structure/1MBN) and S. Vijay-Kumar, C. E. Bugg, and
+  W. J. Cook's [PDB 1UBQ](https://www.rcsb.org/structure/1UBQ).
+  [wwPDB data policy, CC0 1.0](https://www.rcsb.org/pages/usage-policy).
+- **04E:54.1.** The BIOL 301 course team's `ubiquitin-side-chain-accessibility.drawn.svg`
+  uses model 1, chain A of the 1.8-angstrom structure 1UBQ, CC0 1.0. The section plane passes
+  through the whole protein heavy-atom center and the side-chain heavy-atom centers of Ile23
+  and Lys63. Disks are intersections with van der Waals spheres, and the dashed boundary
+  projects all the spheres at the same scale. The Biopython Shrake-Rupley calculation uses a
+  1.4-angstrom probe and 2,048 samples per atom. It expresses the accessible side-chain
+  heavy-atom area in the chain as a percentage of the area for the same residue in isolation,
+  including its own backbone in both calculations. Crystallographic waters are excluded.
+  Six glycines lack heavy-atom side chains. Ile23 (0.319%) and Lys63 (69.249%) connect the
+  section to the plot. Students use the overlap among categories to qualify the trend toward
+  lower accessibility for nonpolar side chains. The earlier `protein-core-views.svg` is
+  course history. Page 47 of the 2024 lecture credits *Biochemistry: A Short Course*,
+  first edition, Figure 4.26 for its earlier illustration.
+  [Ubiquitin structure report](https://doi.org/10.1016/0022-2836(87)90679-6).
+- **04E:64.1-66.1.** The original BIOL 301 cutaways `groel-client-entry.drawn.svg`,
+  `groel-client-enclosed.drawn.svg`, and `groel-client-release.drawn.svg` mark both ends
+  of an illustrative client. Students predict where the ends will be when the cap binds,
+  see both enclosed, then trace the released chain outside the empty chamber. These are
+  qualitative models. At **04E:67.1**, the course Goodsell Oxillustrate render
+  `groes_1aon.webp` depicts the deposited assembly with its GroES cap and no visible
+  client. The archived 2024 lecture, pages 59-62, provides sequence context.
+  The previous course files were `chaperonin-entry.svg`, `chaperonin-closed.svg`, and
+  `chaperonin-release.svg`. [PDB 1AON, CC0 coordinates](https://www.rcsb.org/structure/1AON)
+  and [Xu, Horwich, and Sigler](https://doi.org/10.1038/41944).
+- **04E:69.1.** `xray-beamline.image.svg` pairs a BIOL 301 beamline schematic with
+  Del45's real lysozyme diffraction image. The schematic connects the crystal to detector
+  positions and shows the beam stop. Students identify the measured spot positions and
+  intensities before discussing estimated phases, electron density, and model fitting.
+  The embedded public-domain PNG is uncropped and is reused from
+  `diff22-lysozyme-diffraction.png` at 22B:52.1 and 93.1. The previous course drawing
+  was `xray-workflow.svg`. Page 65 of the archived 2024 lecture provides apparatus
+  context. [Del45's image and public-domain dedication](https://commons.wikimedia.org/wiki/File:Lysozym_diffraction.png).

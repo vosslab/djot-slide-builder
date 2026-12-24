@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="514" height="509" viewBox="21 1 514 509" role="img" aria-labelledby="title desc">
+<title id="title">Only the exposed receiver changes transcription</title><desc id="desc">One embryonic cell releases a local signal. The signal binds the left receiver’s membrane receptor, triggering a cytoplasmic relay and turning on a gene inside its nucleus. An equivalent neighbor with an empty receptor has the same gene but receives no signal.</desc>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="153" y="32" fill="#460A5C" font-size="27" font-weight="700" text-anchor="middle">Signal-sending cell</text>
+<path d="M62 66 C92 48 206 47 240 69 C262 87 252 128 222 138 Q151 153 87 137 C51 130 42 87 62 66 Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="3.7"/>
+<ellipse cx="139" cy="92" rx="41" ry="22" fill="#FFFFFF" stroke="#460A5C" stroke-width="2.7"/>
+<g id="exposed-receiver">
+<path d="M42 287 Q45 238 84 229 Q150 214 215 229 Q256 239 261 287 V410 Q257 456 211 465 Q150 479 88 465 Q41 456 42 409 Z" fill="#CEEBFD" stroke="#043E62" stroke-width="3.7"/>
+<path d="M139 208 V219 Q139 226 150 226 Q161 226 161 219 V208 M150 226 V242" fill="none" stroke="#00775F" stroke-width="5"/>
+<ellipse cx="150" cy="385" rx="78" ry="61" fill="#FFFFFF" stroke="#043E62" stroke-width="3"/>
+<path d="M103 367 H196" fill="none" stroke="#043E62" stroke-width="3"/>
+<rect x="122" y="362" width="19" height="10" rx="2" fill="#CEEBFD" stroke="#043E62" stroke-width="2"/>
+<circle cx="150" cy="255" r="7.2" fill="#80FFE5" stroke="#00775F" stroke-width="2.7"/>
+<circle cx="130" cy="281" r="7.2" fill="#80FFE5" stroke="#00775F" stroke-width="2.7"/>
+<circle cx="147" cy="306" r="7.2" fill="#80FFE5" stroke="#00775F" stroke-width="2.7"/>
+<path d="M150 243 V247 M143 260 l-8 12 M136 287 l7 11 M148 315 L148 346" fill="none" stroke="#00775F" stroke-width="3"/>
+<path d="M142 344 L148 355 154 344 Z" fill="#00775F" stroke="none" stroke-width="0"/>
+<path d="M159 367 Q168 373 165 379 Q161 386 171 390 Q179 395 175 400" fill="none" stroke="#00775F" stroke-width="3.4"/>
+<text x="150" y="424" fill="#00775F" font-size="26" font-weight="700" text-anchor="middle">Gene on</text>
+</g>
+<g id="unexposed-receiver">
+<path d="M304 287 Q307 238 346 229 Q412 214 477 229 Q518 239 523 287 V410 Q519 456 473 465 Q412 479 350 465 Q303 456 304 409 Z" fill="#CEEBFD" stroke="#043E62" stroke-width="3.7"/>
+<path d="M401 208 V219 Q401 226 412 226 Q423 226 423 219 V208 M412 226 V242" fill="none" stroke="#00775F" stroke-width="5"/>
+<ellipse cx="412" cy="385" rx="78" ry="61" fill="#FFFFFF" stroke="#043E62" stroke-width="3"/>
+<path d="M365 367 H458" fill="none" stroke="#043E62" stroke-width="3"/>
+<rect x="384" y="362" width="19" height="10" rx="2" fill="#CEEBFD" stroke="#043E62" stroke-width="2"/>
+<text x="412" y="424" fill="#043E62" font-size="26" font-weight="700" text-anchor="middle">Gene off</text>
+</g>
+<path d="M153 124 L161 132 153 140 145 132 Z" fill="#D78DF2" stroke="#460A5C" stroke-width="2.5"/>
+<path d="M162 147 L170 155 162 163 154 155 Z" fill="#D78DF2" stroke="#460A5C" stroke-width="2.5"/>
+<path d="M157 173 L165 181 157 189 149 181 Z" fill="#D78DF2" stroke="#460A5C" stroke-width="2.5"/>
+<path d="M150 201 L158 209 150 217 142 209 Z" fill="#D78DF2" stroke="#460A5C" stroke-width="2.5"/>
+<text x="35" y="183" fill="#460A5C" font-size="23" font-weight="700" text-anchor="start">Signal</text>
+<path d="M113 176 H134 L148 181" fill="none" stroke="#666666" stroke-width="2"/>
+<circle cx="148" cy="181" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
+<text x="266" y="212" fill="#00775F" font-size="23" font-weight="700" text-anchor="start">Receptor</text>
+<path d="M257 208 H179 L161 217" fill="none" stroke="#666666" stroke-width="2"/>
+<circle cx="161" cy="217" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
+<path d="M373 208 H383 L401 217" fill="none" stroke="#666666" stroke-width="2"/>
+<circle cx="401" cy="217" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
+<text x="171" y="281" fill="#00775F" font-size="22" font-weight="700" text-anchor="start">Relay</text>
+<path d="M163 277 H142" fill="none" stroke="#666666" stroke-width="2"/>
+<circle cx="142" cy="277" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
+<text x="150" y="502" fill="#00775F" font-size="25" font-weight="700" text-anchor="middle">Signal received</text>
+<text x="412" y="502" fill="#043E62" font-size="25" font-weight="700" text-anchor="middle">Signal absent</text>
+</g>
+</svg>

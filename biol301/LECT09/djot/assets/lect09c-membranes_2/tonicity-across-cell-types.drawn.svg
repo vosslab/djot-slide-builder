@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1242" height="590" viewBox="8 0 1242 590" role="img" aria-labelledby="tonicity-title tonicity-description">
+  <title id="tonicity-title">Animal and plant cells in hypotonic, isotonic, and hypertonic solutions</title>
+  <desc id="tonicity-description">Each row compares an animal and a plant cell in a solution of the labeled tonicity relative to the cells. Blue arrows show initial water movement. In hypotonic solution water enters both. The animal cell swells and may burst. The plant vacuole fills and presses the plasma membrane against the wall, which limits expansion. In isotonic solution water crosses each plasma membrane equally in both directions. The animal cell holds its normal volume and the plant cell has little turgor. In hypertonic solution both lose water. The animal cell shrivels. The plant cell wall retains its shape while the vacuole shrinks and the plasma membrane pulls away from the wall. The dashed outlines show the isotonic animal cell for comparison. This is a qualitative model.</desc>
+  <defs>
+    <path id="animal-isotonic-shape" d="M-70 0 C-69 -31 -42 -51 -7 -51 C30 -52 65 -35 69 -8 C75 22 50 47 14 51 C-26 57 -69 39 -70 0 Z"/>
+    <path id="plant-wall-outline" d="M-63 -49 Q-58 -58 -45 -59 L50 -59 Q62 -59 66 -47 L74 39 Q76 53 61 57 L-48 60 Q-62 60 -65 45 L-72 -35 Q-73 -46 -63 -49 Z"/>
+    <path id="plant-wall-interior" d="M-57 -42 Q-54 -51 -43 -51 L48 -51 Q56 -51 58 -43 L66 39 Q68 47 59 49 L-47 52 Q-55 52 -57 43 L-64 -35 Q-65 -41 -57 -42 Z"/>
+    <g id="plant-wall">
+      <use xlink:href="#plant-wall-outline" fill="#D1E3BF" stroke="#264D00" stroke-width="3.5"/>
+      <use xlink:href="#plant-wall-interior" fill="#CEEBFD" fill-opacity="0.6" stroke="#3B7600" stroke-width="2"/>
+    </g>
+    <marker id="water-arrowhead" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L13 7 L1 13 Z" fill="#003366"/>
+    </marker>
+    <style>
+      text { font-family: "Atkinson Hyperlegible Next", sans-serif; fill: #333333; }
+      .column-heading { font-size: 29px; font-weight: 700; }
+      .condition { font-size: 34px; font-weight: 700; }
+      .water-label { font-size: 25px; font-weight: 600; fill: #003366; }
+      .outcome { font-size: 31px; font-weight: 700; }
+      .explanation { font-size: 24px; }
+      .diagram-label { font-size: 21px; font-weight: 600; }
+      .legend-label { font-size: 23px; }
+      .animal-membrane { fill: #FFECCC; stroke: #603C00; stroke-width: 4; stroke-linejoin: round; }
+      .animal-reference { fill: none; stroke: #666666; stroke-width: 2.5; stroke-dasharray: 7 6; }
+      .plant-membrane { fill: #FFFFCC; stroke: #603C00; stroke-width: 3.5; stroke-linejoin: round; }
+      .vacuole { fill: #84CDFA; stroke: #043E62; stroke-width: 2; }
+      .water-arrow { fill: none; stroke: #003366; stroke-width: 4; stroke-linecap: round; marker-end: url(#water-arrowhead); }
+      .leader { fill: none; stroke: #333333; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <g id="headings-and-rules">
+    <text class="column-heading" x="18" y="31">Outside solution</text>
+    <text class="column-heading" x="371" y="31">Animal cell</text>
+    <text class="column-heading" x="794" y="31">Plant cell</text>
+    <line x1="18" y1="47" x2="1240" y2="47" stroke="#666666" stroke-width="2"/>
+    <path d="M18 217 H1240 M18 385 H1240 M18 553 H1240" stroke="#CCCCCC" stroke-width="1.5"/>
+  </g>
+
+  <g id="hypotonic">
+    <text class="condition" x="18" y="123">Hypotonic</text>
+    <text class="water-label" x="18" y="154">Water initially enters</text>
+    <g id="swollen-animal" transform="translate(438 133)">
+      <path class="animal-membrane" d="M-86 -3 C-86 -39 -61 -67 -24 -71 C5 -77 39 -65 61 -49 C87 -30 96 -4 85 25 C73 56 40 73 7 72 C-27 73 -63 59 -79 31 C-85 21 -87 8 -86 -3 Z"/>
+      <use xlink:href="#animal-isotonic-shape" class="animal-reference"/>
+      <path class="water-arrow" d="M-132 0 H-60"/>
+    </g>
+    <text class="outcome" x="545" y="125">Swells</text>
+    <text class="explanation" x="545" y="154">May burst</text>
+    <g id="turgid-plant" transform="translate(852 133)">
+      <use xlink:href="#plant-wall"/>
+      <use xlink:href="#plant-wall-interior" class="plant-membrane"/>
+      <path class="vacuole" d="M-46 -34 Q-42 -41 -33 -41 L39 -41 Q48 -41 49 -32 L55 32 Q56 37 48 39 L-36 42 Q-44 42 -45 34 L-52 -25 Q-53 -32 -46 -34 Z"/>
+      <path class="water-arrow" d="M-125 -14 H-57"/>
+      <text class="diagram-label" x="4" y="8" text-anchor="middle">Vacuole</text>
+    </g>
+    <text class="outcome" x="954" y="125">Turgid</text>
+    <text class="explanation" x="954" y="154">Wall limits expansion</text>
+  </g>
+
+  <g id="isotonic">
+    <text class="condition" x="18" y="291">Isotonic</text>
+    <text class="water-label" x="18" y="322">No net water movement</text>
+    <g id="normal-animal" transform="translate(438 301)">
+      <use xlink:href="#animal-isotonic-shape" class="animal-membrane"/>
+      <path class="water-arrow" d="M-110 -9 H-49"/>
+      <path class="water-arrow" d="M-49 9 H-110"/>
+    </g>
+    <text class="outcome" x="545" y="310">Unchanged</text>
+    <g id="flaccid-plant" transform="translate(852 301)">
+      <use xlink:href="#plant-wall"/>
+      <path class="plant-membrane" d="M-56 -41 Q-51 -52 -40 -51 L46 -51 Q56 -51 57 -43 L66 37 Q68 46 58 48 L-45 51 Q-53 52 -56 43 L-64 -31 Q-65 -38 -56 -41 Z"/>
+      <path class="vacuole" d="M-23 -26 C-3 -31 23 -26 36 -19 C44 -14 47 3 45 18 C43 33 30 36 10 36 C-11 38 -29 36 -34 22 C-38 10 -34 -3 -34 -12 C-34 -20 -30 -24 -23 -26 Z"/>
+      <path class="water-arrow" d="M-111 -9 H-50"/>
+      <path class="water-arrow" d="M-50 9 H-111"/>
+    </g>
+    <text class="outcome" x="954" y="293">Flaccid</text>
+    <text class="explanation" x="954" y="322">Little turgor</text>
+  </g>
+
+  <g id="hypertonic">
+    <text class="condition" x="18" y="459">Hypertonic</text>
+    <text class="water-label" x="18" y="490">Water initially leaves</text>
+    <g id="shriveled-animal" transform="translate(438 469)">
+      <use xlink:href="#animal-isotonic-shape" class="animal-reference"/>
+      <path class="animal-membrane" d="M-48 -1 C-45 -9 -37 -10 -38 -18 L-37 -25 Q-34 -31 -26 -27 L-18 -24 Q-14 -24 -11 -30 L-8 -36 Q-3 -41 3 -34 L10 -27 Q14 -22 19 -25 L27 -30 Q35 -34 37 -25 L36 -16 Q35 -11 41 -10 C49 -9 52 -1 47 5 L42 11 Q40 14 43 18 L47 24 Q50 30 43 32 L34 31 Q24 30 19 36 Q11 46 3 39 L-4 33 Q-10 28 -16 33 L-23 38 Q-28 41 -32 35 L-31 27 Q-31 21 -40 19 Q-51 17 -48 11 Q-45 4 -48 -1 Z"/>
+      <path class="water-arrow" d="M-23 0 H-112"/>
+    </g>
+    <text class="outcome" x="545" y="478">Shrivels</text>
+    <g id="plasmolyzed-plant" transform="translate(852 469)">
+      <use xlink:href="#plant-wall"/>
+      <path class="plant-membrane" d="M-37 -16 C-33 -29 -24 -34 -8 -35 C7 -36 12 -26 22 -27 C33 -28 40 -21 41 -11 C43 -2 37 6 43 15 C48 25 40 34 27 34 C16 34 12 38 0 38 C-10 38 -19 27 -27 27 C-36 27 -39 15 -36 6 C-31 -4 -41 -8 -37 -16 Z"/>
+      <path class="vacuole" d="M-15 -12 C-8 -19 3 -18 11 -14 C20 -11 26 -4 24 6 C23 17 14 21 3 21 C-8 21 -16 18 -18 9 C-20 3 -19 -8 -15 -12 Z"/>
+      <path class="water-arrow" d="M-24 0 H-111"/>
+      <path class="leader" d="M41 -11 L69 12 H91"/>
+      <circle cx="41" cy="-11" r="2.8" fill="#333333"/>
+      <path class="leader" d="M66 53 L80 64 H91"/>
+      <circle cx="66" cy="53" r="2.8" fill="#333333"/>
+    </g>
+    <text class="outcome" x="954" y="453">Plasmolyzed</text>
+    <text class="explanation" x="954" y="489">Membrane pulls away</text>
+    <text class="explanation" x="954" y="540">Cell wall stays in place</text>
+  </g>
+
+  <g id="reference-legend">
+    <path class="animal-reference" d="M20 574 H68"/>
+    <text class="legend-label" x="80" y="581">Isotonic animal outline</text>
+    <path d="M442 574 H490" stroke="#603C00" stroke-width="4"/>
+    <text class="legend-label" x="503" y="581">Plasma membrane</text>
+    <text class="legend-label" x="1240" y="581" text-anchor="end">Schematic</text>
+  </g>
+</svg>

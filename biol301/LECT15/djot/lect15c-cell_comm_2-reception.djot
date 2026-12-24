@@ -117,11 +117,15 @@ The bound ligand stays outside. When the receptor changes state, it can interact
 
 @image
 
-![GPCR membrane structure](assets/lect15c-cell_comm_2-reception/gpcr-seven-transmembrane.drawn.svg)
+![One GPCR chain crosses the membrane seven times, alternating cytosolic and extracellular loops. Its N terminus and ligand face outside. Its C terminus and G protein face the cytosol.](assets/lect15c-cell_comm_2-reception/gpcr-chain-topology.drawn.svg)
 
 @caption
 
 *GPCR structure:* the receptor binds a signaling molecule outside the cell and interacts with G proteins inside.
+
+@speaker-notes
+
+Trace the continuous chain from the N terminus through crossings 1–7 to the C terminus. The model spreads out the chain so the crossings are easy to count. In the next slide, find the same receptor and G protein in a folded structure.
 
 === layout: big-image
 
@@ -163,7 +167,7 @@ Follow the arrows across the four panels. The receptor helps the G protein excha
 
 @image
 
-![Ligand binds RTK monomers](assets/lect15c-cell_comm_2-reception/rtk-ligand-binding.drawn.svg)
+![Two separated receptor tyrosine kinases each bind an extracellular ligand. Their cytosolic tails each show one unmodified tyrosine site.](assets/lect15c-cell_comm_2-reception/rtk-model-bound-monomers.drawn.svg)
 
 @caption
 
@@ -173,31 +177,39 @@ The ligand binds to the part of the receptor outside the cell.
 
 @image
 
-![RTK dimerization](assets/lect15c-cell_comm_2-reception/rtk-dimerization.drawn.svg)
+![The two ligand-bound receptors touch at their extracellular domains and bring their cytosolic kinases close. Their tail tyrosines still have no phosphate.](assets/lect15c-cell_comm_2-reception/rtk-model-paired-receptors.drawn.svg)
 
 @caption
 
-In this model, the ligand brings receptor partners together.
+In this model, ligand binding brings receptor partners together.
 
 === layout: big-image
 
 @image
 
-![RTK autophosphorylation](assets/lect15c-cell_comm_2-reception/rtk-autophosphorylation.drawn.svg)
+![Both ligands stay bound. Kinase A targets the tyrosine on tail B and kinase B targets the tyrosine on tail A. ATP becomes ADP, and a phosphate is attached to each tail tyrosine.](assets/lect15c-cell_comm_2-reception/rtk-model-partner-phosphorylation.drawn.svg)
 
 @caption
 
 The kinase regions transfer phosphate from ATP to tyrosines on the partner receptor.
 
+@speaker-notes
+
+Trace each dashed arrow from a kinase to the partner's tail. Each site shown represents one possible tyrosine target. Locate both phosphates before moving to the docking step.
+
 === layout: big-image
 
 @image
 
-![Activated RTK recruits relay proteins](assets/lect15c-cell_comm_2-reception/rtk-relay-recruitment.drawn.svg)
+![Both extracellular ligands and both tail phosphates stay in place. An SH2 adaptor docks at the phosphorylated tyrosine on receptor A's tail.](assets/lect15c-cell_comm_2-reception/rtk-model-relay-docking.drawn.svg)
 
 @caption
 
 Phosphorylated tyrosines provide docking sites for relay proteins.
+
+@speaker-notes
+
+Point to the adaptor's SH2 domain and the phosphorylated tyrosine where it docks. Adaptors can recognize the phosphate and nearby amino acids. Different sites can recruit different partners.
 
 === layout: section
 
@@ -207,7 +219,7 @@ Phosphorylated tyrosines provide docking sites for relay proteins.
 
 @image
 
-![Ligand-gated channel closed](assets/lect15c-cell_comm_2-reception/lgic-closed-state.drawn.svg)
+![The free ligand is near a side pocket outside the cell. The two walls meet at the closed gate and prevent ions from crossing.](assets/lect15c-cell_comm_2-reception/lgic-model-closed.drawn.svg)
 
 @caption
 
@@ -217,7 +229,7 @@ Phosphorylated tyrosines provide docking sites for relay proteins.
 
 @image
 
-![Ligand opens an ion channel](assets/lect15c-cell_comm_2-reception/lgic-open-state.drawn.svg)
+![A ligand occupies the side pocket. The pore walls separate to leave a continuous opening through which ions pass into the cytosol.](assets/lect15c-cell_comm_2-reception/lgic-model-open.drawn.svg)
 
 @caption
 
@@ -227,7 +239,7 @@ Ligand binding opens the pore. Selected ions move down their electrochemical gra
 
 @image
 
-![Ligand-gated ion channel resets](assets/lect15c-cell_comm_2-reception/lgic-reset-state.drawn.svg)
+![The ligand leaves the side pocket. The gate closes and stops passage through the channel. Ions that already crossed remain in the cytosol in this model.](assets/lect15c-cell_comm_2-reception/lgic-model-reset.drawn.svg)
 
 @caption
 
@@ -649,7 +661,7 @@ A response may follow after several relays. Track receptor activation and the ta
 
 @image
 
-![Four stages of RTK activation](assets/lect15c-cell_comm_2-reception/rtk-activation-review.drawn.svg)
+![Ligands bind two receptor tyrosine kinases and the receptors pair. Each kinase adds phosphate to the partner tail. A relay docks on one phosphorylated tyrosine.](assets/lect15c-cell_comm_2-reception/rtk-model-recap.drawn.svg)
 
 @caption
 

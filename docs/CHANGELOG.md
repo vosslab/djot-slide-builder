@@ -1,3 +1,22 @@
+## 2026-12-24
+
+### Additions and New Features
+
+- Refresh BIOL 301 artwork with 139 figure files at 160 placements in 39 academic decks.
+  Use matched sarcomere views to compare overlap, paired tracheal cilia micrographs to distinguish
+  surfaces from sections, and ribosome density views to compare resolution. Add the offline gallery
+  `output/biol301_artwork/index.html` and `output/biol301_artwork/editable-figures.zip`.
+- Record the BIOL 301 independent design and evidence review. Retain suitable noncommercial figures
+  and reconcile 1,386 placements in the 73-deck academic and writing review with the updated
+  artwork catalog and credit reports. See the
+  [workstream plan](active_plans/workstreams/biol301_open_lecture_content.md#course-artwork).
+
+### Fixes and Maintenance
+
+- Use the same photosynthesis atom-route figure in slides 14D18, 14E14, and 16C30 and the offline
+  14D18 self-check, figure guide, and figure ZIP. Trace the carbon and oxygen routes separately.
+  On 16C30, use the carrier arrows to predict what happens when NADPH delivery stops.
+
 ## 2026-12-23
 
 ### Additions and New Features

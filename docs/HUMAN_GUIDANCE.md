@@ -46,6 +46,10 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   priority. I keep one authoritative set of BIOL 301 slides (December 23, 2026).
 - After 15 years teaching BIOL 301, I am tired of my original slides and want a fresh take. Keep
   my unique voice, learning objectives, and active learning (December 23, 2026).
+- For BIOL 301, I want suitable NC images kept unless a change improves teaching or reuse rights
+  are unclear. I want our own artwork to teach the concept clearly, use our visual style, and have
+  a distinct design. Many earlier drawings looked almost identical to their sources (December 24,
+  2026).
 - I expect almost all materials to be Creative Commons, CC0, public domain, or made by us. I want
   to avoid YouTube takedown notices. My channel is not monetized, and I expect explicit license
   terms to be followed (December 23, 2026).

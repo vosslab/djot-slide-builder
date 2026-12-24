@@ -354,16 +354,23 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 - An activator is a protein that binds an element and helps increase transcription.
 - DNA bending and mediator proteins can connect activators to promoter machinery.
 
-=== layout: one-panel
+=== layout: big-image
 
+@image
 
-@body
+![Two DNA loci each show an enhancer upstream of a promoter and transcribed region. Albumin has enhancer elements A, S and B. Crystallin has C, S and D. The circle S appears in both.](assets/lect24c-euk_gene_expression_1/albumin-crystallin-control-elements.drawn.svg)
 
-![A linear gene diagram places repeated control elements upstream and downstream of a start site](assets/lect24c-euk_gene_expression_1/enhance24-gene-control-elements.svg)
+@caption
+
+*Control Elements in Two Enhancers.* Find the shared element. Which elements are distinct?
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 model. See [OpenStax _Biology 2e_, section 16.4](https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcription-gene-regulation).
+
+@speaker-notes
+
+Follow each blue DNA track downward from enhancer to promoter and transcribed region. Each outlined shape is a control element within the enhancer. Letters and shapes identify model DNA sites. Both loci share S. Albumin also has elements A and B, and crystallin also has elements C and D. Use this example to locate an enhancer relative to a promoter. Enhancer position can vary from gene to gene.
 
 === layout: one-panel
 @body
@@ -451,34 +458,59 @@ What differs between nerve and pancreatic cells in one person?
 
 Nerve and pancreatic cells in one person generally share their genes and promoter sequences. They express different sets of regulatory proteins. Those proteins can bind control elements and help determine which genes each cell expresses.
 
-=== layout: one-panel
-@body
+=== layout: big-image
 
-![Control elements in two different genes](assets/lect24c-euk_gene_expression_1/enhance24-gene-control-elements.svg)
+@image
 
-@citation
+![Albumin and crystallin loci with their model enhancer sites. Albumin has triangle A, circle S and hexagon B. Crystallin has square C, circle S and diamond D. Both loci are present in both cell types.](assets/lect24c-euk_gene_expression_1/albumin-crystallin-control-elements.drawn.svg)
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+@caption
 
-=== layout: one-panel
-
-@body
-
-![Liver cell expression of albumin and crystallin](assets/lect24c-euk_gene_expression_1/enhance24-liver-expression.svg)
+*Same DNA in Both Cells.* A liver cell and a lens cell in this model both have the albumin and crystallin loci.
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 model. See [OpenStax _Biology 2e_, section 16.4](https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcription-gene-regulation).
 
-=== layout: one-panel
+@speaker-notes
 
-@body
+Recall S from the earlier figure. Ask students to name something that can differ between these cells even though the enhancer DNA is the same. Introduce the activator inventories on the next slide.
 
-![Lens cell expression of albumin and crystallin](assets/lect24c-euk_gene_expression_1/enhance24-lens-expression.svg)
+=== layout: big-image
+
+@image
+
+![The liver cell has activators B, A and S. The lens cell has S, D and C. Both cells have two enhancers, albumin with sites A, S and B and crystallin with sites C, S and D.](assets/lect24c-euk_gene_expression_1/albumin-crystallin-prediction.drawn.svg)
+
+@caption
+
+*Predict Transcription in Liver and Lens.* In this model, high transcription requires all three activators to match. Which gene will each cell transcribe more?
 
 @citation
 
-Neil R. Voss, Biology Problems (CC BY 4.0).
+Original BIOL 301 model. See [OpenStax _Biology 2e_, section 16.4](https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcription-gene-regulation).
+
+@speaker-notes
+
+Point to the filled protein shapes on the left and the outlined DNA elements on the tracks. The same letter and shape indicate a possible match. Give 30 seconds to write one prediction for each cell. Give 30 seconds to compare with a partner or recheck alone. Ask students to identify evidence from both the activator inventory and the corresponding enhancer before revealing.
+
+=== layout: big-image
+
+@image
+
+![In liver, A, S and B bind at the albumin enhancer and albumin transcription is high. In lens, C, S and D bind at the crystallin enhancer and crystallin transcription is high. In the other two cases only S binds and transcription is low in the model.](assets/lect24c-euk_gene_expression_1/albumin-crystallin-reveal.drawn.svg)
+
+@caption
+
+*Different Activators, Different Transcription.* Follow S. Which other activators complete a match in each cell?
+
+@citation
+
+Original BIOL 301 model. See [OpenStax _Biology 2e_, section 16.4](https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcription-gene-regulation).
+
+@speaker-notes
+
+Ask students to check their predictions and revise one explanation. Both cells have S. A and B complete the match at the albumin enhancer in liver. C and D complete the match at the crystallin enhancer in lens. The lettered factors and all-three rule are model assumptions. Actual genes can differ in how activators combine, and transcription can also depend on chromatin and other regulators. Carry the matching logic into the next five-gene puzzle.
 
 === layout: big-image
 
@@ -604,11 +636,13 @@ Chromatin modifications can change DNA accessibility and affect transcription. T
 
 @body
 
-![Processing a eukaryotic primary RNA transcript](assets/lect24c-euk_gene_expression_1/splice24-alternative-isoforms.svg)
+![DNA and pre-mRNA have exons 1, 2, and 3 in order. mRNA A joins 1–2–3. mRNA B skips exon 2, so exons 1 and 3 meet. Both messages have a 5′ cap and poly(A) tail.](assets/lect24c-euk_gene_expression_1/rna-exon-inclusion.drawn.svg)
+
+Compare which exons meet immediately after exon 1.
 
 @citation
 
-Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 model by OpenAI Codex. Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: section
 
@@ -892,14 +926,17 @@ Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 @body
 
-![Transcription and primary RNA processing](assets/lect24c-euk_gene_expression_1/splice24-rna-processing.svg)
+![Three exons line up in the DNA map and the capped pre-mRNA. The mature RNA joins exons 1, 2, and 3, retains the cap, and gains a poly(A) tail at the cleavage site. The discarded downstream RNA is separate.](assets/lect24c-euk_gene_expression_1/rna-primary-to-mature.drawn.svg)
 
-
-Cap addition, intron removal, exon joining, and 3&prime;-end processing.
+Trace the exon junctions and the new 3&prime; end in the mature mRNA.
 
 @citation
 
-Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 model by OpenAI Codex. Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+The cap forms early, so the pre-mRNA is already capped here. Follow the three exons from DNA into the pre-mRNA and then into the compact mature message. Cleavage creates a 3′ end where the poly(A) tail is added. The downstream RNA fragment separates. Splicing and 3′-end processing can overlap.
 
 === layout: one-panel
 
@@ -931,15 +968,19 @@ Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 @image
 
-![Troponin T exons and alternative RNA splicing](assets/lect24c-euk_gene_expression_1/splice24-troponin-t.svg)
+![A five-exon region of troponin T has blocks 1–2–3–4–5 in DNA and pre-mRNA. In the two mature mRNAs, this region contains joined blocks 1–2–3–5 or 1–2–4–5. Dots mark continuation on both sides.](assets/lect24c-euk_gene_expression_1/rna-troponin-splice-choice.drawn.svg)
 
 @caption
 
-*Troponin T Alternative Splicing*. The Troponin T gene is transcribed into primary RNA. Alternative splicing can produce mRNAs with different exon combinations; retained exons stay in order. The tracks are schematic.
+*A five-exon region of troponin T.* Compare the junction after exon block 2 in the two mRNAs. Dots show where each sequence continues.
 
 @citation
 
-Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 artwork by OpenAI Codex. Exon choices from Watson et al., _Molecular Biology of the Gene_, 7th ed., Fig. 14-14.
+
+@speaker-notes
+
+Compare the 2–3 and 2–4 junctions. Blocks 3 and 4 are mutually exclusive in this example. The labels number blocks within the displayed region. The dots indicate flanking sequence beyond the model. Contrast this case with skipping one block on the earlier Alternative Splicing slide.
 
 === layout: one-panel
 
@@ -1035,14 +1076,17 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-![A gene diagram shows two transcripts ending at different poly(A) sites within downstream exons](assets/lect24c-euk_gene_expression_1/splice24-poly-a-sites.svg)
+![Cuts A and B mark two cleavage sites on pre-mRNA aligned to a DNA map. Cleavage at A leaves a shorter exon 3. Cleavage at B retains the hatched segment. Both mRNAs receive a poly(A) tail at their new 3′ ends.](assets/lect24c-euk_gene_expression_1/rna-alternative-cleavage.drawn.svg)
 
-
-Both transcripts share upstream exons; RNA A ends earlier.
+Both mRNAs retain exons 1–3. Cutting the pre-mRNA at A leaves less of exon 3.
 
 @citation
 
-Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 model by OpenAI Codex. Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Cuts A and B are marked on the pre-mRNA. The DNA map aligns the coordinates. Both products have the same 1–2 and 2–3 junctions. Ask which product retains the hatched segment. Cleavage at B keeps this region and creates a new 3′ end for addition of the tail.
 
 === layout: one-panel
 
@@ -1050,14 +1094,17 @@ Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 @body
 
-![A gene diagram shows two cap sites and transcripts that start at different positions](assets/lect24c-euk_gene_expression_1/splice24-start-sites.svg)
+![Start A is upstream of start B in exon 1. RNA A includes the hatched upstream region. RNA B starts after it. The two capped mRNAs keep exons 2 and 3 and share the same 3′ cleavage site.](assets/lect24c-euk_gene_expression_1/rna-alternative-start.drawn.svg)
 
-
-The shared downstream exons can be transcribed from different start sites.
+Two transcription start sites produce different 5&prime; ends and the same downstream exon junctions.
 
 @citation
 
-Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 model by OpenAI Codex. Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Follow each start flag on DNA to the first transcribed base and its cap on RNA. The longer 5′ segment of mRNA A was transcribed from upstream of start B. Both messages retain the same downstream junctions. The flags mark transcription start sites.
 
 === layout: one-panel
 

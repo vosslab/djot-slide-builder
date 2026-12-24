@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="993" height="446" viewBox="3 4 993 446" role="img" aria-labelledby="title description">
+<title id="title">Seven membrane crossings of one GPCR chain</title>
+<desc id="description">Trace the continuous chain from its N terminus outside through numbered spans 1–7 to its C terminus in the cytosol. Loops alternate sides. An extracellular ligand is distinct from the G protein on the cytosolic face.</desc>
+<defs>
+<pattern id="bilayer-lipids" width="23" height="60" x="0" y="175" patternUnits="userSpaceOnUse">
+<path d="M10 9v11 l-3 5 M14 9v11 l3 4 M10 51v-11 l-3 -5 M14 51v-11 l3 -4" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="12" cy="4" r="4.6" fill="#FFFFFF" stroke="#999999" stroke-width="1.4"/>
+<circle cx="12" cy="56" r="4.6" fill="#FFFFFF" stroke="#999999" stroke-width="1.4"/>
+</pattern>
+<marker id="navy-arrow" markerWidth="12" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 5.5 L0 11 Z" fill="#003366" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="orange-arrow" markerWidth="12" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 5.5 L0 11 Z" fill="#B74300" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="purple-arrow" markerWidth="12" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 5.5 L0 11 Z" fill="#460A5C" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/></marker>
+</defs>
+<g font-family="Atkinson Hyperlegible Next, sans-serif">
+<g id="plasma-membrane" transform="">
+<rect x="14" y="171" width="972" height="68" rx="8" fill="#EEEEEE"/>
+<rect x="18" y="175" width="964" height="60" fill="url(#bilayer-lipids)"/>
+</g>
+<text x="19" y="32" text-anchor="start" font-size="23" font-weight="700" fill="#666666">Schematic model</text>
+<text x="19" y="146" text-anchor="start" font-size="28" font-weight="700" fill="#003366">Outside</text>
+<text x="19" y="435" text-anchor="start" font-size="28" font-weight="700" fill="#003366">Cytosol</text>
+<rect x="13" y="184" width="127" height="44" rx="5" fill="#EEEEEE"/>
+<text x="19" y="214" text-anchor="start" font-size="25" font-weight="700" fill="#333333">Membrane</text>
+<g id="continuous-receptor-chain" transform="">
+<path d="M255 104 C285 104 295 130 295 154 V256 Q330 329 365 256 V154 Q400 87 435 154 V256 Q470 329 505 256 V154 Q540 87 575 154 V256 Q610 329 645 256 V154 Q680 87 715 154 V256 C715 296 733 300 757 303" fill="none" stroke="#003366" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="255" cy="104" r="8" fill="#003366" stroke="none" stroke-width="0"/>
+<circle cx="757" cy="303" r="8" fill="#003366" stroke="none" stroke-width="0"/>
+<path d="M295 177V233" fill="none" stroke="#003366" stroke-width="34" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M287 180v50" fill="none" stroke="#80C0FF" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="297" y="215" text-anchor="middle" font-size="23" font-weight="700" fill="#FFFFFF">1</text>
+<path d="M365 177V233" fill="none" stroke="#003366" stroke-width="34" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M357 180v50" fill="none" stroke="#80C0FF" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="367" y="215" text-anchor="middle" font-size="23" font-weight="700" fill="#FFFFFF">2</text>
+<path d="M435 177V233" fill="none" stroke="#003366" stroke-width="34" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M427 180v50" fill="none" stroke="#80C0FF" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="437" y="215" text-anchor="middle" font-size="23" font-weight="700" fill="#FFFFFF">3</text>
+<path d="M505 177V233" fill="none" stroke="#003366" stroke-width="34" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M497 180v50" fill="none" stroke="#80C0FF" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="507" y="215" text-anchor="middle" font-size="23" font-weight="700" fill="#FFFFFF">4</text>
+<path d="M575 177V233" fill="none" stroke="#003366" stroke-width="34" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M567 180v50" fill="none" stroke="#80C0FF" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="577" y="215" text-anchor="middle" font-size="23" font-weight="700" fill="#FFFFFF">5</text>
+<path d="M645 177V233" fill="none" stroke="#003366" stroke-width="34" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M637 180v50" fill="none" stroke="#80C0FF" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="647" y="215" text-anchor="middle" font-size="23" font-weight="700" fill="#FFFFFF">6</text>
+<path d="M715 177V233" fill="none" stroke="#003366" stroke-width="34" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M707 180v50" fill="none" stroke="#80C0FF" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="717" y="215" text-anchor="middle" font-size="23" font-weight="700" fill="#FFFFFF">7</text>
+</g>
+<g id="interaction-surfaces" transform="">
+<g transform="translate(470 143) scale(1)"><path d="M-15 -8 Q-13 -17 -4 -16 L8 -13 Q17 -11 16 -2 L12 8 Q9 16 0 15 L-10 12 Q-17 10 -17 2 Z" fill="#FFAE80" stroke="#B74300" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M-6 -8 L5 -5" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+<path d="M520 366 C520 342 552 321 577 323 C597 323 595 306 613 300 C630 295 644 308 642 322 C663 326 680 340 680 364 C680 384 668 394 643 394 H554 C532 394 520 386 520 366 Z" fill="#CCFFF5" stroke="#00775F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="372" text-anchor="middle" font-size="26" font-weight="700" fill="#00775F">G protein</text>
+</g>
+<g id="callouts" transform="">
+<text x="193" y="70" text-anchor="start" font-size="26" font-weight="700" fill="#003366">N terminus</text>
+<path d="M251 78 v15" fill="none" stroke="#666666" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="813" y="321" text-anchor="start" font-size="26" font-weight="700" fill="#003366">C terminus</text>
+<path d="M803 312 H781 L768 305" fill="none" stroke="#666666" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="465" y="65" text-anchor="start" font-size="28" font-weight="700" fill="#B74300">Ligand</text>
+<path d="M491 74 V102 L474 123" fill="none" stroke="#B74300" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="797" y="91" text-anchor="start" font-size="28" font-weight="700" fill="#003366">One chain</text>
+<text x="797" y="122" text-anchor="start" font-size="25" font-weight="400" fill="#333333">Seven crossings</text>
+<path d="M788 130 H750 L704 128" fill="none" stroke="#666666" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+</svg>

@@ -2,7 +2,36 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
-## [lect07b-cells_4-cytoskeleton.djot]
+## December 24, 2026 course artwork
+
+- **07B:20.1**, `sarcomere-overlap.drawn.svg`, and **07B:21.1**,
+  `myosin-crossbridge-stroke.drawn.svg`, are original BIOL 301 course models.
+  Students trace equal-length actin filaments in both rows and see how greater overlap brings
+  the Z discs together. The next slide zooms into the left overlap and tracks one marked actin
+  subunit toward the M line while the myosin reference stays fixed. ATP binding detaches the
+  head, and hydrolysis resets it. The slide text describes calcium-dependent access to actin.
+  The geometry is schematic. Physiology follows Lodish et al., *Molecular Cell Biology*, 9th ed.,
+  chapter 17, text accompanying figs. 17-26, 17-29 to 17-30, and 17-33.
+- **07C:11.1** retains the re-encoded OpenStax JPEG `openstax-4-5.jpg`, *Biology 2e* figure
+  22.10, CC BY-NC-SA 4.0. Alt text and caption identify the generalized bacterial cell.
+  Students locate the long propulsive flagellum among the shorter pili.
+  [OpenStax figure 22.10](https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea).
+- **07C:15.1** retains `openstax-39-11.webp`, OpenStax figure 39.11, CC BY-NC-SA 4.0,
+  credited to Louisa Howard for modification of Dartmouth Electron Microscope Facility work.
+  The revised description identifies the 2 &micro;m bar and cilia projecting from airway
+  epithelium in the scanning electron micrograph.
+  [OpenStax figure 39.11](https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange).
+- **07D:7.1** retains `openstax_figure_4_30.png`, OpenStax figure 4.30, CC BY-NC-SA 4.0,
+  modified from public-domain artwork by Mariana Ruiz Villareal. The revised description
+  follows the structural link from cadherins across the junction through plaques to keratin
+  intermediate filaments.
+  [OpenStax figure 4.30](https://openstax.org/books/biology-2e/pages/4-6-connections-between-cells-and-cellular-activities).
+
+The earlier BIOL 301 `sarcomere_sliding.drawn.svg` and `crossbridge_cycle.drawn.svg` served
+07B:20.1 and 07B:21.1 before this pass. The 2024 PDF pp. 20-21 documents the earlier topic
+sequence.
+
+## [lect07b-cells_4-cytoskeleton.djot](lect07b-cells_4-cytoskeleton.djot)
 
 - Reading. OpenStax Biology 2e, Clark, Choi, and Douglas (2018), section 4.5, "The Cytoskeleton."
   It supports the three fiber classes, their structures, and support roles, but not every legacy
@@ -21,7 +50,7 @@
   keeps the microvillus surface-area claim tied to the side-view micrograph. Students trace the
   folded edge and explain how its projections expose more membrane than a flat edge. Speaker
   notes state the geometry-based response and actin-microfilament support fact.
-- New course-created diagrams by source slide: 9 `cytoskeleton.drawn.svg`; 17
+- Earlier course-created diagrams by then-slide: 9 `cytoskeleton.drawn.svg`; 17
   `microtubule_nucleation.drawn.svg`; 23 `actin_polarity.drawn.svg`; 24 `branching.drawn.svg`;
   25 `sarcomere_sliding.drawn.svg`; 27 `crossbridge_cycle.drawn.svg`; 28
   `motor_tracks.drawn.svg`; 31 `microvilli.drawn.svg`; 34 `if_assembly.drawn.svg`; 37
@@ -59,8 +88,8 @@
   The hypothetical broken-link question draws on Review the Concepts Q13 of the same chapter
   (`Molecular_Cell_Biology-2021.md:23960`). Students use the intact model for a 20-second diagnosis
   before the reveal identifies the intracellular connection.
-- The active OpenStax Figure 4.5 placement is the direct cited textbook figure described above;
-  legacy figure identifiers from the 2024 archive are source-tracking labels only.
+- The retained bacterial illustration is OpenStax Figure 22.10. Its legacy filename
+  `openstax-4-5.jpg` serves as a local identifier.
 - Course-created diagrams by source slide: 8 `bacterial-flagellum.drawn.svg`; 10
   `eukaryotic-flagellum.drawn.svg`; 12 `beating-patterns.drawn.svg`; 13
   `ciliary-fluid-flow.drawn.svg`; 16 `motion-compare.drawn.svg`; 18-19
@@ -96,8 +125,8 @@
   16 `apical-tight-junction.drawn.svg`; 20 `desmosome.drawn.svg`; 21
   `desmosome-molecular.drawn.svg`; 22 `desmosome-tissue-load.drawn.svg`; 26
   `gap-junction.drawn.svg`; 27 `gap-junction-cross-section.drawn.svg`. They are original course
-  models, not OpenStax art. The active OpenStax figures are 4.28 (source slide 8), 4.29 (14),
-  4.30 (19), and 4.31 (24), from [section 4.6](https://openstax.org/books/biology-2e/pages/4-6-connections-between-cells-and-cellular-activities).
+  models, not OpenStax art. The earlier figure map lists OpenStax figures 4.28 (then-slide 8),
+  4.29 (14), 4.30 (19), and 4.31 (24), from [section 4.6](https://openstax.org/books/biology-2e/pages/4-6-connections-between-cells-and-cellular-activities).
   Their supplied media are used unchanged under CC BY-NC-SA 4.0, including NC. Figure 4.28's
   caption has no individual artist credit; Figures 4.29-4.31 credit Mariana Ruiz Villareal for
   modified work.
@@ -116,7 +145,7 @@
 
 ## Recording evidence update (2026-12-23)
 
-07B source slide 4 is byte-identical (SHA-256 `85890c6caf0aac72cff9100a554cced360cca503e43320549acc281662a0dc43`) to Gerry Shaw's [Commons original](https://commons.wikimedia.org/wiki/File:HeLa_cells_stained_with_antibody_to_actin_(green)_,_vimentin_(red)_and_DNA_(blue).jpg), CC BY-SA 3.0; no changes. 07C source slide 7 uses the illustration in [Biology 2e section 22.2](https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea), CC BY-NC-SA 4.0. The local JPEG and current web rendition have the same 544 x 381 dimensions and matching composition; the JPEG was re-encoded. Exact earlier processing is not documented.
+07B source slide 4 is byte-identical (SHA-256 `85890c6caf0aac72cff9100a554cced360cca503e43320549acc281662a0dc43`) to Gerry Shaw's [Commons original](https://commons.wikimedia.org/wiki/File:HeLa_cells_stained_with_antibody_to_actin_(green)_,_vimentin_(red)_and_DNA_(blue).jpg), CC BY-SA 3.0; no changes. The illustration on 07C:11.1 (then-slide 7) comes from [Biology 2e section 22.2](https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea), CC BY-NC-SA 4.0. The local JPEG and current web rendition have the same 544 x 381 dimensions and matching composition; the JPEG was re-encoded. Exact earlier processing is not documented.
 
 ## Evidence for the revised teaching sequence
 

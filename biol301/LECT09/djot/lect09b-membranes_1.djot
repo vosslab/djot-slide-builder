@@ -110,14 +110,13 @@ Trace the route through the center using the same cross-section as 04D. A freely
 
 # Membrane Protein Mixing
 
-
 @top
 
-![Two cells with different membrane labels fuse. After one hour, both labels are spread across the fused cell.](assets/lect09b-membranes_1/course_marker_mixing.svg)
+![Schematic of a mouse cell labeled with blue circles and a human cell labeled with orange diamonds. The fused cell perimeter is laid flat in two views, each with ends that meet. Just after fusion, the two labels are on separate halves. Later, both labels occur on both halves of the same membrane surface.](assets/lect09b-membranes_1/membrane-marker-mixing.drawn.svg)
 
 @citation
 
-Original BIOL 301 course artwork.
+Original BIOL 301 course schematic. Experiment reported by Frye and Edidin (1970).
 
 @bottom
 
@@ -125,7 +124,7 @@ At first, Frye and Edidin saw two labels on separate sides of a fused cell. Late
 
 @speaker-notes
 
-Show where the two labels start and end before explaining what happened. Did they move across the bilayer or along the surface? The labels spread along one continuous membrane. At least some proteins can move sideways. That's the fluid part of the fluid mosaic model.
+Point out the two parent cells and the two views of the fused cell. The cut ends of each strip meet around the perimeter. Ask students to point to the pattern they would expect later if the labels stayed fixed. Then ask which markers in the later view rule out that pattern. Did the labels move across the bilayer or along the surface? The labels spread along one continuous membrane. At least some proteins can move sideways. That's the fluid part of the fluid mosaic model.
 
 === layout: one-panel
 
@@ -348,15 +347,23 @@ The small polar hydroxyl group sits near the phospholipid heads. The rigid rings
 
 === layout: two-panels
 
-# Transmembrane Alpha Helix
+# Trace an Alpha-Helical Membrane Protein
 
 @left
 
-![A folded protein made of several alpha helices crosses the phospholipid bilayer](assets/lect09b-membranes_1/multipass-protein.drawn.svg)
+![One chain starts at the N terminus outside the cell. Connected helices run down, up, down, up, then down through the lipid head rows to the C terminus in the cytoplasm.](assets/lect09b-membranes_1/five-pass-polypeptide.drawn.svg)
 
 @right
 
-The protein contains several transmembrane alpha helices. Its loops extend to both sides of the membrane.
+In this model, trace the chain from its N terminus to its C terminus. How many times does it cross the whole bilayer?
+
+@citation
+
+Original BIOL 301 course artwork.
+
+@speaker-notes
+
+Ask students to trace from the N terminus outside the cell to the C terminus in the cytoplasm. Count five crossings, one per alpha helix. Point to where the loops connect neighboring helices on alternating sides.
 
 === layout: one-panel
 
@@ -364,7 +371,7 @@ The protein contains several transmembrane alpha helices. Its loops extend to bo
 
 @body
 
-Use the diagram to compare how each protein contacts the membrane.
+Sketch a bilayer. Show a protein at the surface, one that enters just one leaflet, and one that crosses both.
 
 {table-style=standard}
 | Type | Membrane contact |
@@ -379,10 +386,21 @@ Ask students to sketch how the three protein types touch the membrane. Integral 
 
 === layout: one-panel
 
+# How Proteins Contact the Membrane
 
 @body
 
-![Diagram compares membrane proteins that span once or repeatedly and proteins attached by lipid anchors or interactions](assets/lect09b-membranes_1/protein-contact-types.drawn.svg)
+![Three proteins share one bilayer cross-section. The peripheral protein rests against the lower row of lipid heads. Under Integral, one helix sits sideways in the lower leaflet and both ends face the cytoplasm. The transmembrane helix extends past both rows of heads.](assets/lect09b-membranes_1/membrane-protein-contact-depth.drawn.svg)
+
+In this model, which proteins reach the lipid tail region?
+
+@citation
+
+Original BIOL 301 course artwork.
+
+@speaker-notes
+
+The center and right proteins reach the lipid tail region, so both are integral. The center helix enters one leaflet. The right helix crosses both. The peripheral protein at left touches the heads on the cytoplasmic side.
 
 === layout: multiple-choice
 
@@ -415,26 +433,39 @@ How do [*integral membrane proteins*]{color=orange} and [*peripheral membrane pr
 
 @left
 
-![Integral membrane protein examples](assets/lect09b-membranes_1/integral-protein-choice.drawn.svg)
+![Four numbered proteins in a bilayer cross-section. Protein 1 has one upright coil, protein 2 has three linked upright coils, and protein 3 is a hollow barrel of strands. These structures extend past both rows of lipid heads. Protein 4 has a sideways coil between the lower row of heads and the middle of the bilayer.](assets/lect09b-membranes_1/membrane-protein-geometry.drawn.svg)
 
 @right
 
-- A. #1, left-most protein with one alpha helix
-- B. #2 protein with three alpha helices
-- C. #3 beta-barrel protein
-- D. Right-most protein with one alpha helix
+- A. Protein 1, one alpha helix
+- B. Protein 2, three alpha helices
+- C. Protein 3, beta barrel
+- D. Protein 4, one alpha helix
 
 => appear
 [Answer\: D]{color=red}
+
+@citation
+
+Original BIOL 301 course artwork.
+
+@speaker-notes
+
+Before revealing, ask students to compare each protein's geometry with both rows of phospholipid heads. In protein 4, the helix is embedded in one leaflet and both ends of the chain are on the cytoplasmic side.
+
 === layout: one-panel
 
 # *Multiple alpha helices span a membrane*
 
 @body
 
-![Several alpha helices cross the membrane and loop above and below the phospholipid bilayer](assets/lect09b-membranes_1/multi-helix.drawn.svg)
+![One chain connects five helices across a bilayer. The N terminus faces outside and the C terminus faces the cytoplasm. Four loops alternate between the two sides.](assets/lect09b-membranes_1/five-pass-polypeptide.drawn.svg)
 
-One polypeptide, several membrane crossings. Loops alternate between extracellular and cytoplasmic sides.
+One chain crosses five times. Its loops alternate between the two sides.
+
+@citation
+
+Original BIOL 301 course artwork.
 
 === layout: two-panels
 
@@ -498,11 +529,21 @@ A ligand binds and activates a membrane receptor. The receptor starts a chain of
 
 @left
 
-A change in membrane voltage can open or close a gated channel. Here, Na^+^ passes through the open sodium channel. The potassium channel is closed.
+This model shows the same sodium channel at two voltages. In the right view, the cell interior is less negative.
+
+What changes in the channel? Trace the path a sodium ion can take.
 
 @right
 
-![An open sodium channel and a closed potassium channel span the membrane. Both gates are labeled.](assets/lect09b-membranes_1/voltage-gated-channels.drawn.svg)
+![Two views of the same sodium channel. At resting voltage, the gate blocks the pore near the cytoplasm. After depolarization, the channel has a continuous pore and an arrow shows sodium ions moving into the cell.](assets/lect09b-membranes_1/sodium-channel-voltage-states.drawn.svg)
+
+@citation
+
+Original BIOL 301 course artwork.
+
+@speaker-notes
+
+Ask students to trace the pore in both views. At resting voltage, the walls meet near the cytoplasm. Depolarization opens that gate and Na⁺ can move into the cell down its electrochemical gradient. This pair shows the opening step.
 
 === layout: two-panels
 
@@ -510,11 +551,21 @@ A change in membrane voltage can open or close a gated channel. Here, Na^+^ pass
 
 @left
 
-Acetylcholine binds and opens the selective channel. Na^+^ moves through it down its electrochemical gradient.
+This model shows one nicotinic receptor before and after acetylcholine (ACh) binds.
+
+Where does ACh bind? How does the pore change?
 
 @right
 
-![Acetylcholine binds a membrane channel, which changes from closed to open as sodium ions pass](assets/lect09b-membranes_1/ligand-gated-channel.drawn.svg)
+![Two views of the same nicotinic receptor. On the left, two acetylcholine molecules sit apart from the receptor and the pore is closed. On the right, both molecules sit in pockets on its extracellular surface. The pore connects outside to cytoplasm, and a sodium ion is shown moving inward.](assets/lect09b-membranes_1/nicotinic-receptor-binding-states.drawn.svg)
+
+@citation
+
+Original BIOL 301 course artwork.
+
+@speaker-notes
+
+Ask students to find the two binding pockets on the extracellular surface and trace the pore in both views. Binding changes the receptor's shape, opening a path across the membrane. Sodium is an example of a positive ion that crosses the open receptor. The muscle nicotinic acetylcholine receptor also conducts K⁺.
 
 === layout: one-panel
 

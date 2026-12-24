@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1032" height="330" viewBox="9 4 1032 330" role="img" aria-labelledby="figure-title figure-desc" font-family="Atkinson Hyperlegible Next, sans-serif">
+<title id="figure-title">One chromosome through S phase and condensation</title>
+<desc id="figure-desc">Extended G1 chromatin contains one DNA double helix. In S phase the DNA is copied. Two extended sister chromatids with matching loci are held together in G2. By metaphase the two sisters are condensed and still paired.</desc>
+<g id="phase-bands">
+<rect x="19" y="14" width="630" height="46" rx="12" fill="#CCE6FF" stroke="none"/>
+<rect x="731" y="14" width="300" height="46" rx="12" fill="#FFECCC" stroke="none"/>
+<text x="334" y="45" fill="#333333" font-size="25" font-weight="700" text-anchor="middle">INTERPHASE</text>
+<text x="881" y="45" fill="#333333" font-size="25" font-weight="700" text-anchor="middle">MITOSIS</text>
+</g>
+<g id="G1-one-copy">
+<text x="141" y="105" fill="#333333" font-size="30" font-weight="700" text-anchor="middle">G1</text>
+<g transform="translate(47 180)"><path d="M 0 14 C 16 -4 32 -4 47 14 S 77 32 94 14 S 124 -4 140 14 S 170 32 188 14" fill="none" stroke="#076DAD" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="47" cy="14" r="7" fill="#FFFFFF" stroke="#333333" stroke-width="2.5"/><polygon points="140,6 148,14 140,22 132,14" fill="#FFFFFF" stroke="#333333" stroke-width="2.5"/></g>
+<text x="141" y="287" fill="#333333" font-size="25" font-weight="400" text-anchor="middle">Extended chromatin</text>
+</g>
+<g id="replication-transition">
+<text x="324" y="164" fill="#333333" font-size="25" font-weight="700" text-anchor="middle">S phase</text>
+<line x1="265" y1="188" x2="371" y2="188" stroke="#333333" stroke-width="3" stroke-linecap="round"/><polygon points="383,188 369,181 369,195" fill="#333333"/>
+<text x="324" y="222" fill="#333333" font-size="23" font-weight="400" text-anchor="middle">DNA is copied</text>
+</g>
+<g id="G2-two-copies">
+<text x="526" y="105" fill="#333333" font-size="30" font-weight="700" text-anchor="middle">G2</text>
+<line x1="520" y1="168" x2="520" y2="210" stroke="#666666" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 6"/>
+<g transform="translate(432 151)"><path d="M 0 14 C 16 -4 32 -4 47 14 S 77 32 94 14 S 124 -4 140 14 S 170 32 188 14" fill="none" stroke="#076DAD" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="47" cy="14" r="7" fill="#FFFFFF" stroke="#333333" stroke-width="2.5"/><polygon points="140,6 148,14 140,22 132,14" fill="#FFFFFF" stroke="#333333" stroke-width="2.5"/></g>
+<g transform="translate(432 209)"><path d="M 0 14 C 16 -4 32 -4 47 14 S 77 32 94 14 S 124 -4 140 14 S 170 32 188 14" fill="none" stroke="#935D00" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="47" cy="14" r="7" fill="#FFFFFF" stroke="#333333" stroke-width="2.5"/><polygon points="140,6 148,14 140,22 132,14" fill="#FFFFFF" stroke="#333333" stroke-width="2.5"/></g>
+<text x="526" y="287" fill="#333333" font-size="25" font-weight="400" text-anchor="middle">Extended sisters</text>
+<text x="526" y="319" fill="#333333" font-size="23" font-weight="400" text-anchor="middle">held together</text>
+</g>
+<g id="condensation-transition">
+<line x1="661" y1="188" x2="760" y2="188" stroke="#333333" stroke-width="3" stroke-linecap="round"/><polygon points="772,188 758,181 758,195" fill="#333333"/>
+<text x="716" y="222" fill="#333333" font-size="22" font-weight="400" text-anchor="middle">Folds more tightly</text>
+</g>
+<g id="metaphase-two-copies">
+<text x="881" y="105" fill="#333333" font-size="30" font-weight="700" text-anchor="middle">Metaphase</text>
+<g transform="translate(800 107)"><line x1="70" y1="81" x2="93" y2="81" stroke="#666666" stroke-width="11" stroke-linecap="butt"/><path d="M 47 32 C 58 50 73 67 77 82 C 81 100 69 111 48 132" fill="none" stroke="#076DAD" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><path d="M 114 32 C 102 50 89 66 86 82 C 82 100 96 112 114 132" fill="none" stroke="#935D00" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><circle cx="55" cy="45" r="7" fill="#FFFFFF" stroke="#333333" stroke-width="2.5"/><circle cx="108" cy="44" r="7" fill="#FFFFFF" stroke="#333333" stroke-width="2.5"/><polygon points="60,111 68,119 60,127 52,119" fill="#FFFFFF" stroke="#333333" stroke-width="2.5"/><polygon points="103,112 111,120 103,128 95,120" fill="#FFFFFF" stroke="#333333" stroke-width="2.5"/></g>
+<text x="881" y="287" fill="#333333" font-size="25" font-weight="400" text-anchor="middle">Condensed sisters</text>
+<text x="881" y="319" fill="#333333" font-size="23" font-weight="400" text-anchor="middle">still held together</text>
+</g>
+</svg>

@@ -363,7 +363,7 @@ Original BIOL 301 course artwork.
 
 @caption
 
-The next cycle begins when a charged tRNA pairs with the codon in the A site.
+If the A site contains a sense codon, elongation continues when a charged tRNA pairs with it.
 
 @citation
 
@@ -388,15 +388,19 @@ Original BIOL 301 course artwork.
 
 @image
 
-![Polyribosomes translating one mRNA](assets/lect22c-translation_4-stages/tr22-polysome-schematic.svg)
+![Four ribosomes sit on one continuous mRNA. The visible polypeptides are progressively shorter from end A at left to end B at right.](assets/lect22c-translation_4-stages/tr22-polysome-inference.drawn.svg)
 
 @caption
 
-Several ribosomes can translate one mRNA at once, producing multiple growing polypeptides.
+In this model, several ribosomes translate one mRNA at once. Which end are they moving toward? Use the lengths of the growing polypeptides to explain.
 
 @citation
 
 Original BIOL 301 course artwork.
+
+@speaker-notes
+
+Give students time to choose A or B and explain what the chain lengths tell them. In this model, each ribosome started at the same position. The ribosomes closer to A have added more residues, so they are moving toward A. The mRNA is read 5&#8242; to 3&#8242;, from B toward A. On the next slide, ask which features can be seen in the electron micrograph. The clusters are visible, but the RNA path and nascent chains in the model cannot be traced in that image.
 
 === layout: one-panel
 
@@ -492,11 +496,11 @@ Ask students to explain why the probability drops as the chain gets longer. Remi
 
 @image
 
-![A stop codon reaches the ribosome A site](assets/lect22c-translation_4-stages/tr22-stop-codon-arrival.svg)
+![The E, P, and A sites line up over AUG, UUC, and UAA. E and A are empty. At P, a tRNA carries Met–Phe.](assets/lect22c-translation_4-stages/tr22-stop-in-a.drawn.svg)
 
 @caption
 
-The stop codon reaches the A site. No ordinary tRNA matches it.
+The next codon from the elongation example is UAA. It reaches the A site, where no ordinary tRNA matches it.
 
 @citation
 
@@ -508,7 +512,7 @@ Original BIOL 301 course artwork.
 
 @left
 
-![Stop codon reaches the ribosome](assets/lect22c-translation_4-stages/tr22-stop-codon-arrival.svg)
+![UAA is at A. A purple tRNA and two linked orange residues labeled Met and Phe are visible at P.](assets/lect22c-translation_4-stages/tr22-stop-in-a.drawn.svg)
 
 @right
 
@@ -555,11 +559,11 @@ Point out the stop codon in A. Then show hydrolysis and release, followed by dis
 
 @image
 
-![Release factor promotes polypeptide release](assets/lect22c-translation_4-stages/tr22-release-factor-hydrolysis.svg)
+![A release factor protein recognizes UAA in A. The inset shows water acting at the marked ester bond between Phe and the P-site tRNA. After hydrolysis, Met and Phe remain linked and are separate from the tRNA.](assets/lect22c-translation_4-stages/tr22-hydrolysis-at-p.drawn.svg)
 
 @caption
 
-Water breaks the bond to the P-site tRNA and frees the polypeptide.
+The release factor promotes hydrolysis of the bond linking the polypeptide to the P-site tRNA. The peptide bond between Met and Phe remains intact.
 
 @citation
 
@@ -570,19 +574,23 @@ Original BIOL 301 course artwork.
 
 @body
 
-![A release factor occupies the A site while the polypeptide remains attached to the P-site tRNA](assets/lect22c-translation_4-stages/tr22-release-factor-bound.svg)
+![The release factor protein contacts UAA at A and reaches toward the bond that links Met–Phe to the P-site tRNA.](assets/lect22c-translation_4-stages/tr22-factor-recognizes-stop.drawn.svg)
 
 Revisit this state before hydrolysis. The stop codon is in the A site, and the release factor is bound. The polypeptide is still attached to the P-site tRNA.
+
+@citation
+
+Original BIOL 301 course artwork.
 
 === layout: big-image
 
 @image
 
-![Hydrolysis releases the polypeptide. The ribosomal subunits, release factor, and mRNA then separate.](assets/lect22c-translation_4-stages/tr22-termination-dissociation.svg)
+![Six separated components are labeled: released Met–Phe, large ribosomal subunit, small ribosomal subunit, uncharged tRNA, release factor, and mRNA.](assets/lect22c-translation_4-stages/tr22-products-after-recycling.drawn.svg)
 
 @caption
 
-Hydrolysis frees the polypeptide from the P-site tRNA. The ribosomal subunits, release factor, and mRNA then separate.
+Hydrolysis frees Met–Phe from the P-site tRNA. After release and recycling, the ribosomal subunits, tRNA, release factor, and mRNA are separate.
 
 @citation
 
@@ -594,13 +602,17 @@ Original BIOL 301 course artwork.
 
 @body
 
-![Hydrolysis releases the polypeptide. The ribosomal subunits, release factor, and mRNA then separate.](assets/lect22c-translation_4-stages/tr22-termination-dissociation.svg)
+![After recycling, the released Met–Phe, large and small subunits, uncharged tRNA, release factor, and mRNA are separate.](assets/lect22c-translation_4-stages/tr22-products-after-recycling.drawn.svg)
 
 Which components can be reused for another round of translation? Name each component and say what must happen before it can be reused.
 
+@citation
+
+Original BIOL 301 course artwork.
+
 @speaker-notes
 
-Ask students which parts the cell can use again. A ribosome can translate the same mRNA again. Free subunits can assemble on another mRNA. The release factor can help end another round. The released polypeptide is the product of this round.
+Ask students which parts the cell can use again. A ribosome can translate the same mRNA again. Free subunits can assemble on another mRNA. The release factor can help end another round. The tRNA can be charged again with phenylalanine. The released polypeptide is the product of this round.
 
 The components must separate before the cell can reuse them. The next round needs initiation factors and energy.
 

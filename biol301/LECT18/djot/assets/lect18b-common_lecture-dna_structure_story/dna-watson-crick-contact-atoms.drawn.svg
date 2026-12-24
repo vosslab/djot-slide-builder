@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1154" height="431" viewBox="9 7 1154 431" role="img" aria-labelledby="title description">
+<title id="title">Atom-level Watson–Crick hydrogen-bond contacts</title>
+<desc id="description">Two skeletal base-pair diagrams show covalent bonds as solid lines and hydrogen bonds as dotted lines. Adenine N6–H contacts thymine O4 and thymine N3–H contacts adenine N1. Cytosine N4–H contacts guanine O6, guanine N1–H contacts cytosine N3, and guanine N2–H contacts cytosine O2. The sugars attach through C1′ to N9 in purines and N1 in pyrimidines.</desc>
+<metadata>Original course drawing from 1BNA A:DA5/B:DT20 and A:DG4/B:DC21, DOI 10.2210/pdb1bna/pdb, CC0 structural data. The plane is fit to the heavy ring atoms. H locations are modeled. C1′ labels mark sugar attachment.</metadata>
+<g font-family="Atkinson Hyperlegible Next, sans-serif">
+<g id="AT-pair">
+<text x="284.00" y="46.00" font-size="36" fill="#333333" font-weight="700" text-anchor="middle">Adenine–thymine</text>
+<line id="A-N6-T-O4-contact" x1="304.28" y1="138.63" x2="363.24" y2="138.52" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 10"/>
+<line id="T-N3-A-N1-contact" x1="326.71" y1="243.32" x2="276.23" y2="245.68" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 10"/>
+<polygon points="141.97,277.63 156.38,214.97 221.44,199.20 262.24,246.34 241.33,305.36 182.50,326.39" fill="#FFDFCC" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<polygon points="156.38,214.97 104.48,179.12 57.30,221.14 77.72,281.74 141.97,277.63" fill="#FFDFCC" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<line x1="241.33" y1="305.36" x2="257.13" y2="260.76" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="240.15" y1="302.07" x2="194.64" y2="318.33" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="242.51" y1="308.66" x2="197.00" y2="324.92" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="145.39" y1="278.41" x2="159.79" y2="215.76" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="138.56" y1="276.84" x2="152.97" y2="214.19" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="141.97" y1="277.63" x2="173.03" y2="314.99" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="141.97" y1="277.63" x2="91.70" y2="280.85" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="156.38" y1="214.97" x2="221.44" y2="199.20" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="156.38" y1="214.97" x2="116.35" y2="187.32" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="218.79" y1="201.49" x2="249.91" y2="237.44" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="224.08" y1="196.91" x2="255.21" y2="232.86" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="221.44" y1="199.20" x2="237.34" y2="153.22" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="59.63" y1="223.75" x2="95.90" y2="191.44" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="54.97" y1="218.52" x2="91.25" y2="186.21" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="57.30" y1="221.14" x2="72.83" y2="267.22" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="256.34" y1="138.72" x2="276.28" y2="138.69" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="230.95" y1="129.76" x2="216.10" y2="118.05" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="69.39" y1="294.18" x2="49.10" y2="324.49" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<text id="A-C1-prime" x="39.38" y="348.10" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">C1′</text>
+<text id="A-H6" x="290.28" y="147.76" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">H</text>
+<text id="A-H6b" x="204.70" y="118.16" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">H</text>
+<text id="A-N1" x="262.24" y="255.44" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">N</text>
+<text id="A-N3" x="182.50" y="335.49" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">N</text>
+<text id="A-N6" x="242.34" y="147.85" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">N</text>
+<text id="A-N7" x="104.48" y="188.22" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">N</text>
+<text id="A-N9" x="77.72" y="290.84" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">N</text>
+<polygon points="488.13,285.29 424.55,292.15 388.59,240.43 413.71,182.38 479.01,176.08 515.98,228.65" fill="#CEEBFD" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<line x1="424.55" y1="292.15" x2="474.19" y2="286.79" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="424.55" y1="292.15" x2="397.12" y2="252.71" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="421.39" y1="290.64" x2="403.42" y2="328.26" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="427.71" y1="293.66" x2="409.74" y2="331.27" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="413.71" y1="182.38" x2="479.01" y2="176.08" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="413.71" y1="182.38" x2="394.64" y2="226.46" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="416.40" y1="180.14" x2="389.40" y2="147.65" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="411.02" y1="184.61" x2="384.02" y2="152.13" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="476.15" y1="178.09" x2="513.11" y2="230.66" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="481.87" y1="174.06" x2="518.84" y2="226.63" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="479.01" y1="176.08" x2="502.65" y2="128.73" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="515.98" y1="228.65" x2="494.82" y2="271.68" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="497.09" y1="297.18" x2="517.85" y2="324.71" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="374.60" y1="241.09" x2="354.69" y2="242.02" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<text id="T-C1-prime" x="528.62" y="348.10" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">C1′</text>
+<text id="T-C7" x="510.09" y="122.92" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">CH₃</text>
+<text id="T-H3" x="340.70" y="251.77" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">H</text>
+<text id="T-N1" x="488.13" y="294.39" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">N</text>
+<text id="T-N3" x="388.59" y="249.53" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">N</text>
+<text id="T-O2" x="400.04" y="352.56" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">O</text>
+<text id="T-O4" x="377.24" y="147.59" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">O</text>
+</g>
+<g id="GC-pair">
+<text x="888.00" y="46.00" font-size="36" fill="#333333" font-weight="700" text-anchor="middle">Guanine–cytosine</text>
+<line id="C-N4-G-O6-contact" x1="921.69" y1="146.63" x2="876.73" y2="158.05" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 10"/>
+<line id="G-N1-C-N3-contact" x1="929.41" y1="253.52" x2="979.28" y2="242.35" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 10"/>
+<line id="G-N2-C-O2-contact" x1="946.97" y1="359.02" x2="993.24" y2="346.49" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 10"/>
+<polygon points="750.00,285.18 769.99,224.22 835.47,212.19 868.91,267.07 845.40,326.79 784.09,338.11" fill="#FFDFCC" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<polygon points="769.99,224.22 722.04,183.41 671.59,220.86 686.57,283.35 750.00,285.18" fill="#FFDFCC" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<line x1="845.40" y1="326.79" x2="863.32" y2="281.27" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="845.40" y1="326.79" x2="877.45" y2="364.03" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="844.76" y1="323.35" x2="797.26" y2="332.12" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="846.04" y1="330.24" x2="798.53" y2="339.01" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="753.33" y1="286.27" x2="773.32" y2="225.31" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="746.68" y1="284.09" x2="766.67" y2="223.13" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="750.00" y1="285.18" x2="775.97" y2="325.50" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="750.00" y1="285.18" x2="700.56" y2="283.76" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="769.99" y1="224.22" x2="835.47" y2="212.19" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="769.99" y1="224.22" x2="733.14" y2="192.85" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="835.47" y1="212.19" x2="861.08" y2="254.22" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="838.54" y1="213.86" x2="858.93" y2="176.46" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="832.39" y1="210.51" x2="852.79" y2="173.11" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="673.68" y1="223.67" x2="712.51" y2="194.85" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="669.50" y1="218.04" x2="708.33" y2="189.23" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="671.59" y1="220.86" x2="682.98" y2="268.37" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="882.63" y1="263.99" x2="901.97" y2="259.66" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="900.70" y1="371.56" x2="919.78" y2="366.39" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="880.98" y1="389.17" x2="873.94" y2="405.20" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="677.63" y1="295.28" x2="655.59" y2="324.70" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<text id="G-C1-prime" x="644.88" y="348.10" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">C1′</text>
+<text id="G-H1" x="915.69" y="265.69" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">H</text>
+<text id="G-H2" x="933.37" y="371.80" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">H</text>
+<text id="G-H2b" x="867.82" y="428.23" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">H</text>
+<text id="G-N1" x="868.91" y="276.17" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">N</text>
+<text id="G-N2" x="887.10" y="384.34" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">N</text>
+<text id="G-N3" x="784.09" y="347.21" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">N</text>
+<text id="G-N7" x="722.04" y="192.51" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">N</text>
+<text id="G-N9" x="686.57" y="292.45" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">N</text>
+<text id="G-O6" x="863.09" y="170.62" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">O</text>
+<polygon points="1092.40,283.90 1029.05,290.00 993.00,239.28 1019.01,182.77 1084.02,174.66 1121.26,227.33" fill="#CEEBFD" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<line x1="1029.05" y1="290.00" x2="1078.46" y2="285.24" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1029.05" y1="290.00" x2="1001.65" y2="251.45" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1025.82" y1="288.64" x2="1009.52" y2="327.40" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="1032.27" y1="291.36" x2="1015.97" y2="330.11" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="1019.01" y1="182.77" x2="1084.02" y2="174.66" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1015.84" y1="181.30" x2="996.17" y2="224.01" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="1022.19" y1="184.23" x2="1002.53" y2="226.94" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="1019.01" y1="182.77" x2="990.55" y2="143.45" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1081.17" y1="176.68" x2="1118.40" y2="229.35" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="1086.88" y1="172.64" x2="1124.12" y2="225.31" stroke="#333333" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="1121.26" y1="227.33" x2="1099.29" y2="270.41" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1101.00" y1="296.13" x2="1120.99" y2="324.58" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="968.15" y1="134.83" x2="948.98" y2="139.70" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="989.85" y1="118.69" x2="999.46" y2="103.57" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
+<text id="C-C1-prime" x="1131.12" y="348.10" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">C1′</text>
+<text id="C-H4" x="935.33" y="152.26" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">H</text>
+<text id="C-H4b" x="1007.52" y="100.00" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">H</text>
+<text id="C-N1" x="1092.40" y="293.00" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">N</text>
+<text id="C-N3" x="993.00" y="248.38" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">N</text>
+<text id="C-N4" x="981.80" y="140.46" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">N</text>
+<text id="C-O2" x="1006.83" y="351.90" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">O</text>
+</g>
+</g>
+</svg>

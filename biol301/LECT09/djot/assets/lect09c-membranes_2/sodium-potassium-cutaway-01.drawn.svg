@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="55 2 978 551" role="img" aria-labelledby="figure-title figure-desc" font-family="Atkinson Hyperlegible Next" width="978" height="551">
+  <title id="figure-title">Three sodium ions enter from the cytoplasm</title>
+  <desc id="figure-desc">The pocket opens to the cytoplasm on the left. Two sodium ions are bound and a third is entering. ATP is at the cytoplasmic domain and two potassium ions wait outside on the right. The illustration is a schematic cutaway.</desc>
+  <defs>
+    <linearGradient id="membrane-core">
+      <stop offset="0" stop-color="#CEEBFD"/>
+      <stop offset=".5" stop-color="#EEEEEE"/>
+      <stop offset="1" stop-color="#CEEBFD"/>
+    </linearGradient>
+    <linearGradient id="pump-section" x1=".24" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#FFDFCC"/>
+      <stop offset=".57" stop-color="#FFAE80"/>
+      <stop offset="1" stop-color="#E3CCBF"/>
+    </linearGradient>
+    <linearGradient id="domain-light" x1=".20" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#B74300" stop-opacity=".12"/>
+    </linearGradient>
+    <g id="lipid">
+      <path d="M7 -3 C20 -8 30 -4 39 -5 S53 -12 64 -9                M7 4 C19 7 29 6 38 10 S52 9 60 5" fill="none" stroke="#076DAD" stroke-opacity=".64" stroke-width="2.5" stroke-linecap="round"/>
+      <circle r="10" fill="#84CDFA" stroke="#043E62" stroke-width="1.6"/>
+      <path d="M-5 -3 Q-4 -6 .4 -6" fill="none" stroke="#FFFFFF" stroke-opacity=".82" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <path id="pump-outline" d="M453 177 C491 153 523 168 550 164 C580 153 609 168 621 187 C652 190 683 208 691 231 C710 255 701 277 698 298 C704 327 703 349 684 363 C662 390 636 399 607 393 C586 411 561 417 534 406 C508 418 491 410 472 400 C452 399 436 420 427 443 C418 469 392 491 363 482 C335 477 316 452 322 428 C322 399 357 390 356 368 C356 358 361 353 371 349 C403 338 419 348 448 355 C479 364 519 362 539 345 C564 332 578 309 575 286 C572 261 552 248 532 253 C509 252 515 226 486 225 C458 220 453 244 435 243 C416 242 398 235 375 231 C381 199 409 184 428 186 C437 183 442 179 453 177 Z" fill-rule="evenodd" clip-rule="evenodd"/>
+    <clipPath id="pump-clip"><use href="#pump-outline"/></clipPath>
+    <g id="sodium">
+      <circle r="23" fill="#CEEBFD" stroke="#043E62" stroke-width="2.8"/>
+      <path d="M-13 -11 Q-8 -17 0 -17" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linecap="round"/>
+      <text y="7.5" text-anchor="middle" font-size="23" font-weight="700" fill="#043E62">Na⁺</text>
+    </g>
+    <g id="potassium">
+      <path d="M-16 -22 H16 L22 -16 V16 L16 22 H-16 L-22 16 V-16 Z" fill="#CCFFF5" stroke="#004D3E" stroke-width="2.8"/>
+      <path d="M-16 -12 L-11 -17 H2" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linecap="round"/>
+      <text y="7.5" text-anchor="middle" font-size="25" font-weight="700" fill="#004D3E">K⁺</text>
+    </g>
+    <path id="phosphate" d="M0 -17 L14.7 -8.5 V8.5 L0 17 L-14.7 8.5 V-8.5 Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.4"/>
+    <marker id="sodium-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10">
+      <path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#043E62"/>
+    </marker>
+    <marker id="potassium-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10">
+      <path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#004D3E"/>
+    </marker>
+    <marker id="phosphate-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10">
+      <path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#460A5C"/>
+    </marker>
+  </defs>
+  <g id="bilayer">
+    <path d="M438 15 H598 V212 H438 Z M438 368 H598 V539 H438 Z" fill="url(#membrane-core)"/>
+    <use href="#lipid" x="438" y="24"/>
+    <use href="#lipid" transform="translate(598 24) scale(-1 1)"/>
+    <use href="#lipid" x="438" y="48"/>
+    <use href="#lipid" transform="translate(598 48) scale(-1 1)"/>
+    <use href="#lipid" x="438" y="72"/>
+    <use href="#lipid" transform="translate(598 72) scale(-1 1)"/>
+    <use href="#lipid" x="438" y="96"/>
+    <use href="#lipid" transform="translate(598 96) scale(-1 1)"/>
+    <use href="#lipid" x="438" y="120"/>
+    <use href="#lipid" transform="translate(598 120) scale(-1 1)"/>
+    <use href="#lipid" x="438" y="144"/>
+    <use href="#lipid" transform="translate(598 144) scale(-1 1)"/>
+    <use href="#lipid" x="438" y="168"/>
+    <use href="#lipid" transform="translate(598 168) scale(-1 1)"/>
+    <use href="#lipid" x="438" y="192"/>
+    <use href="#lipid" transform="translate(598 192) scale(-1 1)"/>
+    <use href="#lipid" x="438" y="386"/>
+    <use href="#lipid" transform="translate(598 386) scale(-1 1)"/>
+    <use href="#lipid" x="438" y="410"/>
+    <use href="#lipid" transform="translate(598 410) scale(-1 1)"/>
+    <use href="#lipid" x="438" y="434"/>
+    <use href="#lipid" transform="translate(598 434) scale(-1 1)"/>
+    <use href="#lipid" x="438" y="458"/>
+    <use href="#lipid" transform="translate(598 458) scale(-1 1)"/>
+    <use href="#lipid" x="438" y="482"/>
+    <use href="#lipid" transform="translate(598 482) scale(-1 1)"/>
+    <use href="#lipid" x="438" y="506"/>
+    <use href="#lipid" transform="translate(598 506) scale(-1 1)"/>
+    <use href="#lipid" x="438" y="530"/>
+    <use href="#lipid" transform="translate(598 530) scale(-1 1)"/>
+  </g>
+  <g id="pump">
+    <use href="#pump-outline" fill="url(#pump-section)"/>
+    <g clip-path="url(#pump-clip)" fill="url(#domain-light)" stroke="#935D00" stroke-opacity=".32" stroke-width="2">
+      <path d="M372 234 C412 192 452 190 490 184 C515 179 523 188 547 181                C576 172 593 181 621 202 C600 207 581 206 560 203                C506 214 447 189 413 238 C393 252 382 259 372 234 Z"/>
+      <path d="M618 194 C663 198 696 226 690 258 C685 278 680 286 680 309                C682 323 681 337 665 350 C637 370 621 375 608 393                C627 362 661 339 657 307 C654 273 679 257 667 233                C654 208 639 210 618 194 Z"/>
+      <path d="M349 410 C365 399 381 401 392 390 C403 378 420 373 443 379                C469 389 479 380 495 371 C515 362 536 361 548 371                C516 378 508 403 481 399 C450 392 426 413 420 438                C409 467 375 482 352 465 C328 451 330 425 349 410 Z"/>
+      <path d="M567 392 C581 385 588 369 605 357 C619 345 628 343 638 341                C633 365 607 386 587 397 C575 404 564 405 552 405 Z"/>
+      <path d="M368 435 C380 421 403 418 412 407                M474 187 C490 187 502 183 517 184                M627 376 C644 365 654 358 662 346" fill="none" stroke="#FFFFFF" stroke-opacity=".58" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <use href="#pump-outline" fill="none" stroke="#662500" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <g id="tracked-ions">
+    <path d="M337 294 C376 294 411 305 446 311" fill="none" stroke="#043E62" stroke-width="3.9" stroke-linecap="round" marker-end="url(#sodium-arrow)"/>
+    <use id="sodium-1" href="#sodium" x="480" y="264"/>
+    <use id="sodium-2" href="#sodium" x="535" y="289"/>
+    <use id="sodium-3" href="#sodium" x="303" y="294"/>
+    <use id="potassium-1" href="#potassium" x="834" y="352"/>
+    <use id="potassium-2" href="#potassium" x="925" y="392"/>
+  </g>
+  <g id="cytoplasmic-chemistry">
+    <text x="217" y="458" text-anchor="end" font-size="27" font-weight="700" fill="#460A5C">ATP</text>
+    <path d="M225 450 H279" stroke="#460A5C" stroke-width="2"/>
+    <circle cx="240" cy="450" r="7" fill="#EFD1FA" stroke="#460A5C" stroke-width="2"/>
+    <circle cx="261" cy="450" r="7" fill="#EFD1FA" stroke="#460A5C" stroke-width="2"/>
+    <use href="#phosphate" x="286" y="450"/>
+    <text x="286" y="456" fill="#460A5C" font-size="19" font-weight="700" text-anchor="middle">P</text>
+    <path d="M308 450 H320" stroke="#460A5C" stroke-width="2.4" stroke-dasharray="2 4"/>
+  </g>
+  <g id="compartments" fill="#333333" font-size="33" font-weight="700">
+    <text x="64" y="100">Cytoplasm</text>
+    <text x="748" y="100">Extracellular fluid</text>
+  </g>
+</svg>

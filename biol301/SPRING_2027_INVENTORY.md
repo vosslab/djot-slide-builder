@@ -46,37 +46,43 @@ under **Printable companions** in the local instructor calendar. The optional
 
 ## Open Lecture Content
 
-The goal is one authoritative set of openly usable lecture slides. The current scope is 63
-academic and ten writing masters. The 73 masters contain 1,386 image placements, including 1,367
-visible and 19 hidden. The academic decks account for 1,354 placements, including 1,335 visible
-and 19 hidden. The writing decks add 32 visible placements. These counts include repeats. The
-placements use 1,167 distinct asset digests and 1,252 evidence components, with 74 composite
-digests. The 99-source lint snapshot, including the 26 logistics decks, reports 3,356 physical
-slides and 1,516 image placements. The placements reconcile with no missing, unmatched, stale, or
-unresolved records.
+One authoritative set of Open Lecture Content spans 63 academic and ten writing masters. The 73
+masters contain 1,386 image placements, including 1,367 visible and 19 hidden. The academic decks
+account for 1,354 placements, including 1,335 visible and 19 hidden. The writing decks add 32
+visible placements. The placements include repeats and use 1,169 distinct asset hashes. The catalog
+has 1,268 evidence components and 83 hashes with multiple components. The 99-source snapshot,
+including the 26 logistics decks, has 3,356 physical slides and 1,516 image placements. The
+placement reconciliation found no missing, unmatched, stale, or unresolved records.
 
-The three units have 17 new or refined illustrated checks in 17 lecture decks. Eight adapt BPQ
+The December 24 collection contains 139 figure files at 160 placements in 39 academic decks,
+including one hidden repeat. It includes 135 drawn SVGs, three SVGs with embedded images, and one
+retained transmission electron micrograph as a JPEG. Open `output/biol301_artwork/index.html`
+to see the figures, credits, and slide locations. Download the files from
+`output/biol301_artwork/editable-figures.zip`. The
+[workstream plan](../docs/active_plans/workstreams/biol301_open_lecture_content.md#course-artwork)
+describes the review and teaching purpose. Keep suitable noncommercial (NC) figures. The current
+placement audit includes 118 visible and four hidden NC uses across 101 distinct hashes. The
+earlier audit counted 141 visible uses.
+
+The three units have 17 illustrated checks in 17 lecture decks. Eight adapt BPQ
 questions and nine are original BIOL 301 cases inspired by textbook learning targets. Sixteen
 fit within live teaching blocks. The 14D18 check is optional after class. Sixteen use click
 feedback, including 15B10 and 14D18. The tRNA check advances from 22C26 through 22C27 to feedback
-on 22C28. Eight new editable course drawings and seven revisions to existing drawings span 25
-placements on existing slides and replace 14 uses of external artwork. The 14C3/4 proton drawing
-challenge is a separate warm-up. Use the [teaching guide](SPRING_2027_TEACHING_GUIDE.md) for timing
-and the development notes linked by date below for question and figure sources.
+on 22C28. The 14D18 model traces carbon from CO2 to net G3P and oxygen from water to released O2.
+It also shows the carrier exchange between the light reactions and the Calvin cycle. The offline
+self-check, figure guide, and figure ZIP use the same new model in `output/biol301_knowledge_checks/`.
+The 14C3/4 proton drawing challenge is a separate warm-up. For timing and sources, use the
+development notes linked by date below and the [teaching guide](SPRING_2027_TEACHING_GUIDE.md).
 
 [artwork_evidence.tsv](artwork_evidence.tsv) is the authoritative artwork evidence catalog.
 The credit workflow rebuilds the public `output/biol301_image_credits.html` and per-master
 `output/biol301_credits/<stem>.md` reports together. It also writes
-`output/biol301_credits/placement_audit.tsv` for private placement-level review. Incomplete reviews
-are excluded from public credits. Verify the public reports before sharing. See the
+`output/biol301_credits/placement_audit.tsv` for private placement review. Use it for current
+placements. The optional `output/biol301_spring_2027_figures.tsv` describes an earlier academic-only
+snapshot. The artwork pass verified source placements and standalone figures. Review the final
+rendered decks, credits, applicable terms, and adaptations before recording or uploading. Use
+asset-specific evidence alongside BPQ question credits. For the report commands, see the
 [credit workflow](../docs/USAGE.md#review-open-lecture-content-image-credits).
-The optional
-`../output/biol301_spring_2027_figures.tsv` covers academic decks only and may need regeneration.
-Generated reports are local outputs, not proof that every credit or license is correct. Review
-current evidence, visible credits, license terms, adaptations, and the final rendered decks before
-recording or uploading. Noncommercial terms do not disqualify the planned nonmonetized use. There
-is no blanket license for all figures and no guarantee of upload
-clearance. BPQ question credits do not clear artwork rights.
 
 The [animation gallery](../docs/ANIMATION_GALLERY.md#biol-301-molecular-views) identifies seven
 fixed-structure views across six decks, the 18B B-DNA rotation, and the two 18C loops. The eight

@@ -2,6 +2,26 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## December 24, 2026 course artwork
+
+OpenAI Codex drew three original BIOL 301 spliceosome models. Fixed exon positions across the
+first two views help students follow the splice sites, the branch bond, and the point where
+the exons join. The drawings depict a local precursor segment and its products. The earlier
+Spring 2024 20C pp. 34-36 establishes the teaching sequence.
+[OpenStax, *Biology 2e*, section 15.4](https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes).
+
+- **20C:10.1**, `spliceosome-sites.drawn.svg`, shows the continuous 5'-to-3' path through
+  both splice sites, the intronic branch A, and the RNA and protein in an snRNP.
+- **20C:11.1**, `spliceosome-first-reaction.drawn.svg`, locates the free Exon 1 3'-OH and
+  shows the intron 5' end joined to branch A. The lariat tail still attaches to Exon 2.
+- **20C:12.1**, `spliceosome-products.drawn.svg`, locates the new exon junction and identifies
+  the lariat's free 3' tail. The branch and loop retain their geometry across the two views.
+
+The former placements used Neil R. Voss's CC BY 4.0 course drawings
+`proc20-36-splice-stage-1.svg`, `proc20-37-splice-stage-2.svg` and
+`proc20-38-splice-stage-3.svg`, respectively. The CALCA junction figure at 20C:3.1
+continues to illustrate adjacent joined exons in a documented tissue comparison.
+
 ## [lect20b-gmo.djot](lect20b-gmo.djot)
 
 "Selective Breeding in Poultry" uses an editable comparison of 56-day mixed-sex mean body masses: 905, 1,808, and 4,202 g for the 1957, 1978, and 2005 lines, respectively. The original course turkey illustration (`crop20c-46.svg`) is now in Study Reference. The numbers are reported by Zuidhof et al., "Growth, efficiency, and yield of commercial broilers from 1957, 1978, and 2005," *Poultry Science* 93 (2014), 2970-2982, https://doi.org/10.3382/ps.2014-04291 and independently by the [University of Alberta](https://www.ualberta.ca/en/agriculture-life-environment-sciences/news/ales-news-stories-archive/2015/january/geneticselectionkeytoremarkablegrowthofchickens.html). The two historical control lines and commercial 2005 line were raised on a current nutritional program. The earlier cropped photograph was removed: the publisher's header points to CC BY-NC-ND 4.0 while its footer refers to CC BY-NC 3.0. The table presents reported facts, not an adaptation of the image. USDA APHIS, *Poultry Industry Manual*, chapter 2, notes that natural mating remains possible though less efficient: https://www.aphis.usda.gov/animal_health/emergency_management/s/documents_manuals/poultry_ind_manual.pdf#page=62.
@@ -151,9 +171,10 @@ is not active.
 
 "Which Processed mRNA Is Impossible?" gives students 2 minutes to commit, 2 minutes to compare with a partner, and 1 minute to revise; feedback follows. It adapts `problems/molecular_biology-problems/exon_splicing.py` from the Biology Problems project: retained exons keep their original order, while exon omission may be possible. The activity now specifies a simple model with fixed terminal exons containing the UTRs and three optional internal exons, avoiding the ambiguity of omitting a numbered terminal exon while holding the UTRs constant. Feedback identifies D's reversed 2-1 order and limits A-C as patterns allowed by this model, without claiming any produces a functional protein. Visible credit names Neil R. Voss, Biology Problems (CC BY 4.0). The matching transfer is [20C - Exon order in a processed message](../../practice/UNIT_3_STUDENT.md#20c---exon-order-in-a-processed-message), with [instructor feedback](../../practice/UNIT_3_KEY.md#20c---exon-order-in-a-processed-message). The standalone transfer uses an A-B-C-D-E precursor and asks students to reconstruct two RNAs from their junctions, distinguish skipped internal exons from different endpoints, and assess what the evidence says about protein. OpenStax *Biology 2e* sections 15.4 and 16.5 support the eukaryotic RNA-processing and alternative-splicing context; see https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes and https://openstax.org/books/biology-2e/pages/16-5-eukaryotic-post-transcriptional-gene-regulation. Cassette exon skipping illustrates that selected exons can be omitted while retained ones remain in transcript order: https://pmc.ncbi.nlm.nih.gov/articles/PMC4360811/. Many bacterial mRNAs can be translated directly, but some are processed; see https://pmc.ncbi.nlm.nih.gov/articles/PMC3997798/.
 
-Current 20C figure provenance: original course diagrams on slides 4, 8, 11, 14-16, 18-19,
-21, 23, 26-27, 29, 31-33, 35-38, 40-41, 45, 48, and 52, and 57-59 are not OpenStax or Pearson
-figures. Their visible credit is CC BY 4.0. Slides 7-9 pair licensed micrograph evidence with a
+Earlier 20C figure provenance: course diagrams on then-slides 4, 8, 11, 14-16, 18-19,
+21, 23, 26-27, 29, 31-33, 35-38, 40-41, 45, 48, 52, and 57-59 carried CC BY 4.0 credits.
+See the [December 24 artwork record](#december-24-2026-course-artwork) for the current
+spliceosome series. Then-slides 7-9 paired licensed micrograph evidence with a
 separate course interpretation: slide 7 uses the *Chironomus pallidivittatus* rRNA transcription
 micrograph by Hans-Heinrich Trepte, annotated by Opabinia regalis, from
 [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Transcription_label_en.jpg), CC BY-SA
@@ -164,7 +185,7 @@ retains the 200 nm scale. The micrograph shows polysome clusters, not individual
 strands.
 
 The contemporaneous 20C production record identifies Neil R. Voss as creator of the original
-CC BY 4.0 schematics on slides 4, 8-9, 11, 15, 18-19, 21, 23, 26-27, 29, 33-34, 36-38,
+CC BY 4.0 schematics on then-slides 4, 8-9, 11, 15, 18-19, 21, 23, 26-27, 29, 33-34, 36-38,
 41, 45, 48, 52, and 57-58 (`_temp/biol301_refresh/public/full/20C/notes.md`). On slide 9,
 the course schematic and cropped Yi et al. micrograph are separate components with separate
 credits; the crop retains the scale bar. Slide 34's PDB rendering is separate from the schematic.

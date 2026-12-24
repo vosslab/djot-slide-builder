@@ -673,13 +673,19 @@ Use the coil to follow the shape of one chain in a helix. The model leaves out a
 
 @right
 
-![A comparison of alpha-helix and beta-sheet backbone patterns](assets/lect04e-protein/secondary-structure-pair.svg)
+![In one alpha helix, dashed hydrogen bonds connect backbone carbonyl oxygens to amide hydrogens four residues later. In the beta sheet, dashed bonds link two segments of one ubiquitin chain. From N to C, the upper strand runs right and the lower strand runs left. R labels mark side chains.](assets/lect04e-protein/backbone-hydrogen-bonds.drawn.svg)
 
 In both forms, hydrogen bonds connect backbone C=O and N-H groups. R groups point outward.
+
+@citation
+
+Original BIOL 301 drawing from PDB [1MBN](https://www.rcsb.org/structure/1MBN) and [1UBQ](https://www.rcsb.org/structure/1UBQ) coordinates (CC0).
 
 @speaker-notes
 
 If the coil is available, use it to show how one chain makes a helix. Then compare the helix and sheet diagrams. Trace a hydrogen bond between backbone groups. Point to an R group outside the backbone.
+
+Each dashed line connects a carbonyl O to the H on an amide N. In the helix, the two residues are four positions apart along the same chain. The sheet panel shows two antiparallel segments of one ubiquitin chain. The drawing models H positions and simplifies the side chains to R stubs.
 
 === layout: section
 
@@ -727,11 +733,19 @@ OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @image
 
-![Two views of a folded protein and its cross-section: hydrophobic side chains are yellow, charged side chains blue, and other side chains white](assets/lect04e-protein/protein-core-views.svg)
+![A slice through ubiquitin marks nonpolar Ile23 inside and basic Lys63 at the edge. A plot of individual side chains estimates less than 1% water accessibility for Ile23 and 69% for Lys63. Nonpolar circles tend to lie closer to 0% than acidic or basic diamonds. Polar uncharged side chains are squares, and the three groups overlap.](assets/lect04e-protein/ubiquitin-side-chain-accessibility.drawn.svg)
 
 @caption
 
-The cross-section shows the hydrophobic core and charged side chains near the protein surface.
+In ubiquitin, nonpolar side chains tend to be less accessible to water than acidic or basic side chains.
+
+@citation
+
+Course figure from Vijay-Kumar, Bugg and Cook, [PDB 1UBQ](https://www.rcsb.org/structure/1UBQ) coordinates (CC0 1.0).
+
+@speaker-notes
+
+Find Ile23 in the interior and Lys63 at the edge of the slice. Find the same side chains on the plot. The horizontal position estimates the side-chain area a water-sized probe can reach in the whole structure, as a percent of the area it can reach on the same residue in isolation. For the whole protein, ask which row has more marks near zero. Then ask students to find a nonpolar side chain farther right than an acidic or basic one.
 
 === layout: section
 
@@ -845,31 +859,43 @@ Some proteins refold when normal conditions return. Others stay denatured.
 
 @image
 
-![An unfolded polypeptide enters the chaperonin cylinder](assets/lect04e-protein/chaperonin-entry.svg)
+![Side cutaway of two GroEL rings with a purple chain entering the open right-hand chamber. The teal GroES cap is detached.](assets/lect04e-protein/groel-client-entry.drawn.svg)
 
 @caption
 
-Stage 1: an unfolded polypeptide enters the chaperonin chamber.
+Stage 1. The open GroEL ring captures an unfolded chain. Where will both marked ends be once GroES binds?
+
+@speaker-notes
+
+Give students time to predict before showing the next frame. The hollow and solid dots mark the two ends of one chain across all three cutaway models.
 
 === layout: big-image
 
 @image
 
-![An unfolded polypeptide enters the chamber and the cap closes over it](assets/lect04e-protein/chaperonin-closed.svg)
+![GroES seals the right-hand GroEL ring. One purple chain, including both marked ends, lies completely inside the folding chamber.](assets/lect04e-protein/groel-client-enclosed.drawn.svg)
 
 @caption
 
-Stage 2: the cap closes, isolating the polypeptide while it folds.
+Stage 2. GroES closes the ring. The entire chain is now inside a chamber where it can fold.
+
+@speaker-notes
+
+Point out both marked ends within the same chamber. GroES binding closes the ATP-bound GroEL ring and gives the client a protected space to fold.
 
 === layout: big-image
 
 @image
 
-![An unfolded chain enters, folds in the chamber, and is released after the cap opens](assets/lect04e-protein/chaperonin-release.svg)
+![The GroES cap has detached. An arrow leads out from the empty right-hand chamber to the compact purple chain, completely outside GroEL.](assets/lect04e-protein/groel-client-release.drawn.svg)
 
 @caption
 
-Stage 3: the cap opens and releases the folded protein.
+Stage 3. GroES detaches. In this cycle, a folded protein leaves through the reopened end.
+
+@speaker-notes
+
+The chamber is empty and both marked ends are outside. This is a successful folding cycle. Some released chains need another cycle. Use the next slide to orient students to the corresponding rings and cap in the 1AON molecular view.
 
 === layout: big-image
 
@@ -879,7 +905,7 @@ Stage 3: the cap opens and releases the folded protein.
 
 @caption
 
-The teal GroES cap temporarily closes the GroEL chamber around a folding polypeptide.
+In this 1AON view, the teal GroES cap closes one GroEL ring. No client is visible.
 
 @citation
 
@@ -904,11 +930,19 @@ The course rendering uses RCSB PDB [1AON](https://www.rcsb.org/structure/1AON), 
 
 @image
 
-![A schematic X-ray crystallography workflow from X-ray source through protein crystal to detector](assets/lect04e-protein/xray-workflow.svg)
+![In a schematic, an X-ray beam hits a protein crystal and diffracted rays reach different points on a detector. The adjacent lysozyme diffraction image shows spots in different positions and shades.](assets/lect04e-protein/xray-beamline.image.svg)
 
 @caption
 
-X-rays scatter from the protein crystal. A detector records the pattern. We use that pattern to work out the protein's structure.
+X-rays scatter from a protein crystal. What does the detector measure about each spot?
+
+@citation
+
+BIOL 301 beamline schematic. [Lysozyme diffraction image](https://commons.wikimedia.org/wiki/File:Lysozym_diffraction.png) by Del45 (public domain dedication).
+
+@speaker-notes
+
+Give students a moment to inspect the lysozyme image. The detector records where the diffracted X-rays arrive and how intense each spot is. The black oval in the schematic represents the beam stop, which blocks the straight-through beam. Researchers collect diffraction patterns at multiple crystal orientations. They use the measured intensities and estimated phases to calculate electron density, then fit and refine a model of the protein.
 
 === layout: big-image
 

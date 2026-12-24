@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1062" height="439" viewBox="0 9 1062 439">
+<title>Available activators and enhancer requirements in liver and lens</title>
+<desc>The liver cell has activators A, S and B. The lens cell has C, S and D. Both cells have the albumin enhancer with sites A, S and B and the crystallin enhancer with sites C, S and D. All sites are shown open for prediction.</desc>
+<g font-family="Atkinson Hyperlegible Next,Arial,sans-serif">
+<text x="20" y="45" font-size="29" text-anchor="start" fill="#333333" font-weight="700">Available activators</text>
+<text x="475" y="45" font-size="34" text-anchor="middle" fill="#333333" font-weight="700">Albumin enhancer</text>
+<text x="864" y="45" font-size="34" text-anchor="middle" fill="#333333" font-weight="700">Crystallin enhancer</text>
+<rect x="6" y="61" width="266" height="181" rx="18" fill="#EEEEEE" stroke="none" stroke-width="2"/>
+<text x="23" y="115" font-size="36" text-anchor="start" fill="#333333" font-weight="700">Liver cell</text>
+<g transform="translate(57 173) scale(1.1667)">
+<path d="M-13-22H13L25 0L13 22H-13L-25 0Z" fill="#BFFF80" stroke="#264D00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#264D00" font-weight="700">B</text>
+</g>
+<g transform="translate(134 173) scale(1.1667)">
+<path d="M0-24L24 20H-24Z" fill="#FFAE80" stroke="#662500" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="13" font-size="25" text-anchor="middle" fill="#662500" font-weight="700">A</text>
+</g>
+<g transform="translate(211 173) scale(1.1667)">
+<circle cx="0" cy="0" r="22" fill="#80C0FF" stroke="#003366" stroke-width="3"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#003366" font-weight="700">S</text>
+</g>
+<rect x="286" y="61" width="376" height="181" rx="18" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2"/>
+<path d="M334 152h280m-280 10h280" fill="none" stroke="#0067CC" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(389 157) scale(1.0417)">
+<path d="M0-24L24 20H-24Z" fill="#FFFFFF" stroke="#662500" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="13" font-size="25" text-anchor="middle" fill="#662500" font-weight="700">A</text>
+</g>
+<g transform="translate(474 157) scale(1.0417)">
+<circle cx="0" cy="0" r="22" fill="#FFFFFF" stroke="#003366" stroke-width="3"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#003366" font-weight="700">S</text>
+</g>
+<g transform="translate(559 157) scale(1.0417)">
+<path d="M-13-22H13L25 0L13 22H-13L-25 0Z" fill="#FFFFFF" stroke="#264D00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#264D00" font-weight="700">B</text>
+</g>
+<rect x="675" y="61" width="376" height="181" rx="18" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2"/>
+<path d="M723 152h280m-280 10h280" fill="none" stroke="#0067CC" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(778 157) scale(1.0417)">
+<path d="M-21-20H21V20H-21Z" fill="#FFFFFF" stroke="#460A5C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#460A5C" font-weight="700">C</text>
+</g>
+<g transform="translate(863 157) scale(1.0417)">
+<circle cx="0" cy="0" r="22" fill="#FFFFFF" stroke="#003366" stroke-width="3"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#003366" font-weight="700">S</text>
+</g>
+<g transform="translate(948 157) scale(1.0417)">
+<path d="M0-25L27 0L0 25L-27 0Z" fill="#FFFFFF" stroke="#660033" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#660033" font-weight="700">D</text>
+</g>
+<rect x="6" y="258" width="266" height="181" rx="18" fill="#EEEEEE" stroke="none" stroke-width="2"/>
+<text x="23" y="312" font-size="36" text-anchor="start" fill="#333333" font-weight="700">Lens cell</text>
+<g transform="translate(57 370) scale(1.1667)">
+<circle cx="0" cy="0" r="22" fill="#80C0FF" stroke="#003366" stroke-width="3"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#003366" font-weight="700">S</text>
+</g>
+<g transform="translate(134 370) scale(1.1667)">
+<path d="M0-25L27 0L0 25L-27 0Z" fill="#FF80BF" stroke="#660033" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#660033" font-weight="700">D</text>
+</g>
+<g transform="translate(211 370) scale(1.1667)">
+<path d="M-21-20H21V20H-21Z" fill="#D78DF2" stroke="#460A5C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#460A5C" font-weight="700">C</text>
+</g>
+<rect x="286" y="258" width="376" height="181" rx="18" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2"/>
+<path d="M334 349h280m-280 10h280" fill="none" stroke="#0067CC" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(389 354) scale(1.0417)">
+<path d="M0-24L24 20H-24Z" fill="#FFFFFF" stroke="#662500" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="13" font-size="25" text-anchor="middle" fill="#662500" font-weight="700">A</text>
+</g>
+<g transform="translate(474 354) scale(1.0417)">
+<circle cx="0" cy="0" r="22" fill="#FFFFFF" stroke="#003366" stroke-width="3"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#003366" font-weight="700">S</text>
+</g>
+<g transform="translate(559 354) scale(1.0417)">
+<path d="M-13-22H13L25 0L13 22H-13L-25 0Z" fill="#FFFFFF" stroke="#264D00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#264D00" font-weight="700">B</text>
+</g>
+<rect x="675" y="258" width="376" height="181" rx="18" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2"/>
+<path d="M723 349h280m-280 10h280" fill="none" stroke="#0067CC" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(778 354) scale(1.0417)">
+<path d="M-21-20H21V20H-21Z" fill="#FFFFFF" stroke="#460A5C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#460A5C" font-weight="700">C</text>
+</g>
+<g transform="translate(863 354) scale(1.0417)">
+<circle cx="0" cy="0" r="22" fill="#FFFFFF" stroke="#003366" stroke-width="3"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#003366" font-weight="700">S</text>
+</g>
+<g transform="translate(948 354) scale(1.0417)">
+<path d="M0-25L27 0L0 25L-27 0Z" fill="#FFFFFF" stroke="#660033" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#660033" font-weight="700">D</text>
+</g>
+</g>
+</svg>

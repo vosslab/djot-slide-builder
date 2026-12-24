@@ -782,13 +782,15 @@ Use the labels for these models. Allostery describes regulation through a separa
 
 @image
 
-![Four-subunit enzyme models show an activator and inhibitor stabilizing different conformations](assets/lect11b-enzymes/allosteric-states.drawn.svg)
+![Two states of a four-subunit enzyme. Hexagonal regulator A sits in a lower-left pocket and diamond-shaped regulator B sits in a lower-right pocket. The empty active sites have different contours for the same substrate.](assets/lect11b-enzymes/allosteric-regulators-fit.drawn.svg)
 
 @caption
 
-In this four-subunit enzyme, an activator stabilizes the active form. An inhibitor stabilizes the inactive form. Regulatory and active sites are distinct.
+Which regulator favors the form that binds the substrate more readily? Use the substrate shape and the active-site contours to support your answer.
 
-Which ligand stabilizes the active form? Which stabilizes the inactive form?
+@speaker-notes
+
+Have students compare the active-site contours with the substrate shape, then point to each occupied regulatory pocket. A is the activator in this model. The substrate outline is more complementary to the active site in state A. B is the inhibitor. Both regulators bind away from the active site.
 
 === layout: section
 
@@ -1024,17 +1026,21 @@ hidden: true
 
 *Allosteric cooperativity:* Substrate binding at one active site can change the enzyme's shape. This can make it easier for substrates to bind at other subunits.
 
-Use the curves: how does substrate binding change as concentration rises?
+How does the initial reaction rate change as substrate concentration rises? Compare the shapes of the two curves.
 
 === layout: big-image
 
 @image
 
-![Cooperativity stabilizes the active enzyme form](assets/lect11b-enzymes/cooperative-binding.drawn.svg)
+![A two-subunit enzyme starts with two empty shallow sites. One blue substrate occupies the left active site after binding. The right site has changed shape and is still empty.](assets/lect11b-enzymes/cooperative-first-substrate.drawn.svg)
 
 @caption
 
-*Cooperativity:* Substrate binding favors the active form. Substrates bind more easily at the other subunits.
+In *positive cooperativity*, binding at one active site makes substrate binding more favorable at another active site.
+
+@speaker-notes
+
+Ask students to point to the occupied site and the remaining empty site on the right. Both take the same blue substrate. Binding the first molecule favors a state with greater affinity at the other site. Use the previous slide's rate curves to discuss the expected response as substrate concentration rises.
 
 === layout: one-panel
 
@@ -1049,21 +1055,35 @@ Use the curves: how does substrate binding change as concentration rises?
 
 @image
 
-![An activator and an inhibitor bind at separate regulatory sites and favor different enzyme conformations](assets/lect11b-enzymes/allosteric-regulator-states.drawn.svg)
+![The same model enzyme without inhibitor, then with a diamond-shaped inhibitor seated at the lower-right regulatory pocket. The distant active site appears shallower in the bound state.](assets/lect11b-enzymes/allosteric-inhibitor-fit.drawn.svg)
 
 @caption
 
-Compare the active caspase with the inhibitor-bound form. What changed? The figure is a schematic.
+Which pocket does the inhibitor occupy, and what changes at the active site? Next, compare where inhibitors bind in two caspase-1 structures.
+
+@speaker-notes
+
+The orange diamond occupies the distal regulatory pocket. The remote active-site contour becomes shallower and fits the substrate less well in this generic model. The next slide uses caspase-1 structures to compare inhibitor positions relative to the active sites.
 
 === layout: big-image
 
 @image
 
-![Schematic caspase-1 states compare procaspase-1, an active-site ligand complex, and an engineered allosteric inhibitor complex](assets/lect11b-enzymes/caspase-states-v2.drawn.svg)
+![Two caspase-1 dimers are shown at the same scale and orientation. In 1ICE, each orange inhibitor is inside a dashed active-site outline. In engineered 2FQQ, the orange inhibitors sit between the two protein halves and both dashed active-site outlines are empty.](assets/lect11b-enzymes/caspase-inhibitor-sites.drawn.svg)
 
 @caption
 
-Compare active caspase 1, inhibitor-bound caspase 1, and the inactive form. Which forms resemble each other? The figure is a schematic.
+Which caspase-1 structure shows inhibitor in the active sites? Where does the inhibitor bind in the other structure?
+
+@citation
+
+Course projections from [PDB 1ICE](https://www.rcsb.org/structure/1ICE) (Wilson et al.) and [PDB 2FQQ](https://www.rcsb.org/structure/2FQQ) (Scheer et al.), CC0 coordinate data.
+
+@speaker-notes
+
+Give students time to trace the orange inhibitor shapes and the dashed active-site guides. Each colored half represents one p20/p10 pair. In 1ICE, the peptide inhibitor occupies both active sites. The dashed guides transfer those binding positions to the aligned 2FQQ view. There, the ligand binds in a central cavity at the dimer interface, about 15 Å from an active site. Both views contain inhibitors. [Scheer et al.](https://doi.org/10.1073/pnas.0602571103) used structural and biochemical evidence to connect interface binding to changes at the distant active sites.
+
+For precursor context, [PDB 3E4C](https://www.rcsb.org/structure/3E4C) is a structure of the procaspase-1 zymogen domain without its recruitment domain. The isolated domain formed a dimer in the crystal.
 
 === layout: multiple-choice
 

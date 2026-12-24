@@ -312,8 +312,10 @@ OpenStax Biology 2e sections and the page lookup.
   stroma, then trace the return carriers. **Keep the oxygen-source prediction unresolved.** Jump
   over `Leaf And Chloroplast Review After 13D` to `Key Takeaways`. Defer `Why Does Water Appear
   Twice?` and `Follow All Four Stages` until after the 13D reveal.
-- **9:30 continued | 13C, 42 min | 13C p. 25.** At `Which Peaks Line Up?`, have students cite
-  a wavelength and the kind of measurement. Distinguish absorption, action and photon energy.
+- **9:30 continued | 13C, 42 min | 13C p. 25.** At `Which Peaks Line Up?`, first have students
+  read the reported wavelengths and photons per CO2 fixed; then compare the observed peaks and
+  infer which range fixes more carbon per absorbed photon. Distinguish absorption, action and
+  photon energy.
   Use red/green transmission and Engelmann's indirect evidence. Stop on the reddish-yellow leaf
   multiple-choice (BPQ, 30 s solo and 45 s compare) before the clicked answer, blue and violet.
   Ask what a reflection or transmission measurement would test. Skip
@@ -349,8 +351,9 @@ OpenStax Biology 2e sections and the page lookup.
   One G3P leaves (3 C), five stay (15 C). If all six leave, ask what the next CO2 can attach to.
   Account separately for 6 ATP and 6 NADPH in reduction and 3 ATP in regeneration. Skip
   `Study Fixation, Reduction, And Regeneration` live. Offer `Light Reactions Supply The Calvin
-  Cycle` (14D18) as an optional after-class check. Students take 25 s to trace both routes before
-  clicking to confirm that G3P carbon comes from CO2 and released O2 comes from water.
+  Cycle` (14D18) as an optional after-class check. Have students follow its separate carbon and
+  oxygen tracer lines, state what each line shows before making the source inference, then click
+  to check: CO2 supplies G3P carbon; water supplies the oxygen in released O2.
 - **14E, 12 min | 14E p. 30.** Ask what happens when a hot leaf closes its stomata. Use the maize
   and saguaro examples, then stop at `Choose a Strategy for Each Garden Plot` before checking
   `Which Strategy Fits Each Plot?`. Listen for C4 separating steps in space and CAM in time. Ask
@@ -530,11 +533,15 @@ OpenStax Biology 2e sections and the page lookup.
   release hydrolysis from the modeled GTP cost.
 - **11:00 continued | 22D, 17 min | 22D p. 50.** At `Interpret the Observed Protein Sequences`,
   keep 6 min (2/3/1) to classify A unchanged, B missense, C nonsense, D frameshift. At
-  `Feedback: Sequence Effect and Function Are Different Claims`, ask for evidence of activity.
-  Keep the BPQ beginning `Which steps both help
-  translation add the correct amino acid?` closed until a choice and reason. Reveal C, pairing
-  and correct attachment. Use the one- versus three-base deletion figures, then go straight to
-  the takeaways. Ask what measured result would show an effect in the cell.
+  `Feedback: Sequence Effect and Function Are Different Claims`, separate the sequence labels
+  from a claim about activity. Keep the existing BPQ beginning `Which steps both help
+  translation add the correct amino acid?` closed until students choose and give a reason; reveal
+  C, pairing and correct attachment. Calibrate the fictional Glowzyme assay quickly: the blank
+  gives 0 nmol and the reference 8 nmol in one minute. Take the brief A/B and C/D predictions,
+  reveal each paired result, and ask students to revise from the controls. Finish with the
+  ungrouped one-base and three-base deletion strips: have students mark triplets, then compare
+  the shifted −1 frame with the preserved −3 grouping. Go straight to the takeaways and ask what
+  measured result in cells would show an effect.
 - **11:00 continued | 22E, 23 min | 22E p. 51.** Start the fictional colon epithelial lineage at
   `When Should a Cell Divide?`. Compare division and loss before `The Difference Was Cell Loss`.
   At `Cell-Division Control: Read the Evidence`, use the full 2/2/1 min before `Feedback: Follow

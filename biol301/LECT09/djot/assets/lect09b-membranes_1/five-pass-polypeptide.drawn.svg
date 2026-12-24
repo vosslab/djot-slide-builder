@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="675" height="306" viewBox="10 10 675 306" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">One polypeptide crosses a membrane five times</title>
+  <desc id="figure-description">A continuous chain starts at the N terminus outside the cell. It follows five coils down, up, down, up, and down through the same bilayer. Four loops connect the coils alternately below and above the bilayer. The C terminus ends in the cytoplasm.</desc>
+  <defs>
+    <g id="phospholipid" stroke="#935D00" stroke-width="1.65" stroke-linecap="round">
+      <path d="M-2 5Q-2 18-4 29T-4 53M2 5Q2 18 4 29T5 51" fill="none"/>
+      <circle r="5.5" fill="#FFD080"/>
+    </g>
+  </defs>
+  <g id="bilayer">
+    <path d="M18 100H662V232H18Z" fill="#FFECCC"/>
+    <g id="outer-leaflet" transform="translate(0 100) scale(1 1.07)">
+      <use xlink:href="#phospholipid" x="25"/>
+      <use xlink:href="#phospholipid" x="42"/>
+      <use xlink:href="#phospholipid" x="59"/>
+      <use xlink:href="#phospholipid" x="76"/>
+      <use xlink:href="#phospholipid" x="93"/>
+      <use xlink:href="#phospholipid" x="110"/>
+      <use xlink:href="#phospholipid" x="195"/>
+      <use xlink:href="#phospholipid" x="212"/>
+      <use xlink:href="#phospholipid" x="280"/>
+      <use xlink:href="#phospholipid" x="297"/>
+      <use xlink:href="#phospholipid" x="382"/>
+      <use xlink:href="#phospholipid" x="399"/>
+      <use xlink:href="#phospholipid" x="484"/>
+      <use xlink:href="#phospholipid" x="501"/>
+      <use xlink:href="#phospholipid" x="569"/>
+      <use xlink:href="#phospholipid" x="586"/>
+      <use xlink:href="#phospholipid" x="603"/>
+      <use xlink:href="#phospholipid" x="620"/>
+      <use xlink:href="#phospholipid" x="637"/>
+      <use xlink:href="#phospholipid" x="654"/>
+    </g>
+    <g id="inner-leaflet" transform="translate(0 232) scale(1 -1.07)">
+      <use xlink:href="#phospholipid" x="25"/>
+      <use xlink:href="#phospholipid" x="42"/>
+      <use xlink:href="#phospholipid" x="59"/>
+      <use xlink:href="#phospholipid" x="76"/>
+      <use xlink:href="#phospholipid" x="93"/>
+      <use xlink:href="#phospholipid" x="110"/>
+      <use xlink:href="#phospholipid" x="195"/>
+      <use xlink:href="#phospholipid" x="212"/>
+      <use xlink:href="#phospholipid" x="280"/>
+      <use xlink:href="#phospholipid" x="297"/>
+      <use xlink:href="#phospholipid" x="382"/>
+      <use xlink:href="#phospholipid" x="399"/>
+      <use xlink:href="#phospholipid" x="484"/>
+      <use xlink:href="#phospholipid" x="501"/>
+      <use xlink:href="#phospholipid" x="569"/>
+      <use xlink:href="#phospholipid" x="586"/>
+      <use xlink:href="#phospholipid" x="603"/>
+      <use xlink:href="#phospholipid" x="620"/>
+      <use xlink:href="#phospholipid" x="637"/>
+      <use xlink:href="#phospholipid" x="654"/>
+    </g>
+  </g>
+  <g id="polypeptide" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs><path id="polypeptide-trace" d="M110 53C129 54 134 70 134 88       C134 97.0 170 100.0 170 103       C170 106.2 134 109.4 134 119       C134 128.0 170 131.0 170 134       C170 137.2 134 140.4 134 150       C134 159.6 170 162.8 170 166       C170 169.0 134 172.0 134 181       C134 190.6 170 193.8 170 197       C170 200.0 134 203.0 134 212       C134 221.6 170 224.8 170 228       C170 231.2 134 234.4 134 244       C134 294 230 294 230 244       C230 240.8 266 237.6 266 228       C266 218.4 230 215.2 230 212       C230 209.0 266 206.0 266 197       C266 187.4 230 184.2 230 181       C230 178.0 266 175.0 266 166       C266 156.4 230 153.2 230 150       C230 146.8 266 143.6 266 134       C266 125.0 230 122.0 230 119       C230 115.8 266 112.6 266 103       C266 94.0 230 91.0 230 88       C230 39 326 39 326 88       C326 97.0 362 100.0 362 103       C362 106.2 326 109.4 326 119       C326 128.0 362 131.0 362 134       C362 137.2 326 140.4 326 150       C326 159.6 362 162.8 362 166       C362 169.0 326 172.0 326 181       C326 190.6 362 193.8 362 197       C362 200.0 326 203.0 326 212       C326 221.6 362 224.8 362 228       C362 231.2 326 234.4 326 244       C326 294 422 294 422 244       C422 240.8 458 237.6 458 228       C458 218.4 422 215.2 422 212       C422 209.0 458 206.0 458 197       C458 187.4 422 184.2 422 181       C422 178.0 458 175.0 458 166       C458 156.4 422 153.2 422 150       C422 146.8 458 143.6 458 134       C458 125.0 422 122.0 422 119       C422 115.8 458 112.6 458 103       C458 94.0 422 91.0 422 88       C422 39 518 39 518 88       C518 97.0 554 100.0 554 103       C554 106.2 518 109.4 518 119       C518 128.0 554 131.0 554 134       C554 137.2 518 140.4 518 150       C518 159.6 554 162.8 554 166       C554 169.0 518 172.0 518 181       C518 190.6 554 193.8 554 197       C554 200.0 518 203.0 518 212       C518 221.6 554 224.8 554 228       C554 231.2 518 234.4 518 244       C518 284 572 292 616 269"/></defs>
+    <use xlink:href="#polypeptide-trace" stroke="#004D3E" stroke-width="8.5"/>
+    <use xlink:href="#polypeptide-trace" stroke="#BFE3DC" stroke-width="5.0"/>
+    <path d="M134 88C134 97.0 170 100.0 170 103       M134 119C134 128.0 170 131.0 170 134       M134 150C134 159.6 170 162.8 170 166       M134 181C134 190.6 170 193.8 170 197       M134 212C134 221.6 170 224.8 170 228       M266 228C266 218.4 230 215.2 230 212       M266 197C266 187.4 230 184.2 230 181       M266 166C266 156.4 230 153.2 230 150       M266 134C266 125.0 230 122.0 230 119       M266 103C266 94.0 230 91.0 230 88       M326 88C326 97.0 362 100.0 362 103       M326 119C326 128.0 362 131.0 362 134       M326 150C326 159.6 362 162.8 362 166       M326 181C326 190.6 362 193.8 362 197       M326 212C326 221.6 362 224.8 362 228       M458 228C458 218.4 422 215.2 422 212       M458 197C458 187.4 422 184.2 422 181       M458 166C458 156.4 422 153.2 422 150       M458 134C458 125.0 422 122.0 422 119       M458 103C458 94.0 422 91.0 422 88       M518 88C518 97.0 554 100.0 554 103       M518 119C518 128.0 554 131.0 554 134       M518 150C518 159.6 554 162.8 554 166       M518 181C518 190.6 554 193.8 554 197       M518 212C518 221.6 554 224.8 554 228" stroke="#80FFE5" stroke-width="5.0"/>
+  </g>
+  <g id="chain-ends" fill="#004D3E">
+    <circle cx="110" cy="53" r="5.5"/>
+    <circle cx="616" cy="269" r="5.5"/>
+  </g>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24">
+    <g fill="#333333">
+      <text x="18" y="82">Outside</text>
+      <text x="18" y="283">Cytoplasm</text>
+    </g>
+    <g fill="#004D3E" font-weight="700" text-anchor="middle">
+      <text x="110" y="36">N terminus</text>
+      <text x="616" y="307">C terminus</text>
+    </g>
+  </g>
+</svg>

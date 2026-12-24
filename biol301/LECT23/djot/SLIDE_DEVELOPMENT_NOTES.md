@@ -2,6 +2,35 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## December 24, 2026 course artwork
+
+The BIOL 301 course team drew three explanatory colon sections that share the orientation
+of the colon-wall model at 23C:3.1. The sections follow the fictional lineage used in the class
+discussion. NCI supplies the general invasion and metastasis concepts.
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
+
+- **23C:14.2**, `spread23-colon-clone-variation.drawn.svg`, uses matched crypt sections to
+  show an altered epithelial cell, expansion of its descendants, and an additionally
+  altered subset. The basement membrane stays continuous. The qualitative incidence sketch
+  `spread23-age-pattern.svg` remains at 23C:14.1.
+- **23C:15.1**, `spread23-colon-boundary-comparison.drawn.svg`, locates a contained
+  cluster above the intact basement membrane and an invasive cluster crossing a local
+  breach into connective tissue. An additional tumor nest lies on the tissue side.
+- **23C:17.1**, `spread23-colon-blood-route.drawn.svg`, tracks one route through local
+  invasion, submucosal vessel entry, travel within the lumen, exit and distant growth.
+  Use the numbered stages to distinguish the presence of cells in blood from established
+  growth at a second site.
+- **23C:16.1** retains `spread23-histopathology-invasive-scc.jpg`, Mikael Haggstrom's H&E
+  micrograph of invasive squamous-cell carcinoma, CC0 1.0. It shows invasion in skin as a
+  separate specimen following the explanatory colon boundary comparison. An earlier
+  version placed it at 23C:17.1, and Lecture 22E previously used the same image.
+  [Source micrograph](https://commons.wikimedia.org/wiki/File:Histopathology_of_invasive_squamous_cell_carcinoma.jpg).
+
+The earlier course drawings `spread23-epithelial-progression.svg`,
+`spread23-contained-invading.svg` and `spread23-annotated-metastasis-route.svg` previously
+occupied 23C:14.2, 23C:15.1 and 23C:17.1, respectively. The 2024 boundary models and
+the breast-tumor storyboard on p. 22 supply historical teaching context.
+
 ## April 20, 2027 teaching sequence
 
 Use one fictional colon epithelial lineage throughout. 22E starts its record with division and
@@ -105,7 +134,7 @@ The active course diagrams on slides 12, 18, 20, 23, and 25 are original course 
 
 Sections 10.4, "Cancer and the Cell Cycle," and 16.7, "Cancer and Gene Regulation," give partial
 context for cell-cycle control and tumor development; they do not comprehensively teach
-metastasis. The original course diagram on slide 22 shows invasion, transport, and possible
+metastasis. The original course diagram on slide 17 shows invasion, transport, and possible
 distant establishment. In "Read the Route," students order three
 observations and explain why cells in blood alone do not establish successful metastasis: 60
 seconds to commit an order and reason, then 60 seconds to compare with a partner or revise solo.
@@ -113,20 +142,23 @@ Feedback gives C -> A -> B (local invasion, transport, established distant growt
 was used. The standalone transfer is 23C, "Read a tissue model of cancer spread," in the linked
 practice.
 
-Slides 8-9 distinguish T-cell recognition of a displayed tumor-cell fragment from a later
-inhibitory signal: PD-L1/PD-1 can reduce a response even when recognition occurs. Slide 8 replaces
+The earlier sequence on then-slides 8-9 distinguished T-cell recognition of a displayed tumor-cell
+fragment from a later inhibitory signal: PD-L1/PD-1 can reduce a response even when recognition
+occurs. Then-slide 8 replaced
 the ambiguous cluster of yellow cells with the scanning electron micrograph in [OpenStax,
 *Biology 2e*](https://openstax.org/details/books/biology-2e), section 42.2, figure 42.9
 ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). The original figure
 credits "(credit: modification of work by NCI; scale-bar data from Matt Russell)." The SEM
-supports a scale question and is identified only as a T lymphocyte; surface texture does not
-identify an antigen target or a T-cell subtype. The spoken debrief estimates roughly six 1 &micro;m
-bars, or about 6 &micro;m, across the cell. Slide 8 retains the NCI "What Is Cancer?" link and
-identifies MHC class I as the display protein without requiring students to memorize its name.
-Slide 9 cites NCI's "Immune Checkpoint Inhibitors." Slide 14 is the malignant-tumor/diffusion
-example; its approximate 1 million cells or 1-2 mm scale is qualified as context-dependent.
+supported a scale question with a generic T lymphocyte. The active SEM and size calculation
+are described under [current artwork changes and rights](#current-artwork-changes-and-rights).
+Then-slide 9 cited NCI's "Immune Checkpoint Inhibitors." Then-slide 14 qualified the
+malignant-tumor/diffusion scale of roughly 1 million cells or 1-2 mm as context-dependent.
 
-Current slides 7, 18, 20, 22, and 25 use original course diagrams. The current source does not establish an individual artist credit or license grant for these images. The diagrams preserve the colon-wall context, polyp and adenoma stages, invasion, and angiogenesis. Slide 18 states that vessel growth can support tumor growth but does not establish metastasis.
+The earlier course diagrams at then-slides 7, 18, 20, 22, and 25 depict colon-wall context,
+polyp and adenoma stages, invasion, and angiogenesis. No individual artist credit or separate
+license grant is documented. The angiogenesis example links vessel growth to tumor growth.
+The [December 24 artwork record](#december-24-2026-course-artwork) credits the current colon
+sections.
 
 ## [lect23d-cancer_3_types.djot](lect23d-cancer_3_types.djot)
 

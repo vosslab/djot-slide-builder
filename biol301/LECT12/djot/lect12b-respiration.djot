@@ -401,27 +401,49 @@ At steps 3, 4, and 8, NAD^+^ accepts electrons. How many NADH form per turn? Nam
 
 Three NADH form, in steps 3, 4, and 8. FADH~2~ forms in step 6. Step 8 regenerates oxaloacetate for another turn.
 
-=== layout: big-image
-
-@image
-
-![One six-carbon glucose yields three-carbon pyruvate. Fill in the pyruvate count and the net ATP and NADH yields.](assets/lect12b-respiration/tca_refresh/glycolysis-retrieval.drawn.svg)
-
-@caption
-
-Predict the pyruvate count and glycolysis yields per glucose. Write your carbon-count reasoning before checking the next slide.
-
-@speaker-notes
-
-Two three-carbon pyruvate form per six-carbon glucose. Glycolysis yields two net ATP and two NADH per glucose. This prompt leaves each answer blank so students can commit before feedback.
-
 === layout: one-panel
+
+# *Glycolysis Per Glucose*
 
 @body
 
-![The acetyl group joins the 4-carbon acceptor, giving 6 carbons. Two CO2 leave and the 4-carbon acceptor is regenerated. Predict the reduced carriers and ATP or GTP yields.](assets/lect12b-respiration/tca_refresh/turn-retrieval.drawn.svg)
+![One glucose has six carbon marks. Each pyruvate has three. The pyruvate count and the net ATP and NADH yields per glucose are blank.](assets/lect12b-respiration/tca_refresh/glycolysis-carbon-tally.drawn.svg)
 
-Predict the reduced carrier and ATP/GTP yields per turn, then identify which reaction steps produce them.
+Write the pyruvate, net ATP, and NADH yields per glucose. Use the carbon marks to explain your pyruvate count.
+
+=> appear
+
+2 pyruvate, 2 net ATP, and 2 NADH. The two pyruvates account for all six carbons.
+
+@citation
+
+Original BIOL 301 course illustration.
+
+@speaker-notes
+
+Ask students to write all three yields and a carbon-count explanation. Click once after they commit, and invite them to check their reasoning. Remind students that glycolysis uses 2 ATP and makes 4 ATP per glucose.
+
+=== layout: one-panel
+
+# *Citric Acid Cycle Per Turn*
+
+@body
+
+![Two acetyl carbons and four oxaloacetate carbons combine in citrate. In the first turn, two oxaloacetate-derived carbons leave as CO2. The regenerated oxaloacetate contains four carbons, including the incoming acetyl pair.](assets/lect12b-respiration/tca_refresh/citric-cycle-carbon-tally.drawn.svg)
+
+Predict the reduced carriers and ATP or GTP yield per turn. Write each quantity and the steps that produce it.
+
+=> appear
+
+3 NADH (steps 3, 4, and 8), 1 FADH~2~ (step 6), and 1 ATP or GTP (step 5).
+
+@citation
+
+Original BIOL 301 course illustration.
+
+@speaker-notes
+
+Ask students to commit to quantities and step numbers, then click once and have them check their answers. The diamonds track the two acetyl carbons. Both persist in the regenerated oxaloacetate on the first turn. The marks show carbon counts and origins. The return arrow shows that the regenerated molecule type can accept another acetyl group.
 
 === layout: big-image
 

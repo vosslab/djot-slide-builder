@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="969" height="319" viewBox="9 6 969 319" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">How three proteins contact a membrane</title>
+  <desc id="figure-description">Three proteins sit along the same phospholipid bilayer. The peripheral protein touches the heads on the cytoplasmic surface. Under Integral, one helix enters only the cytoplasmic leaflet and returns to that side, and the transmembrane helix crosses from outside to cytoplasm.</desc>
+  <defs>
+    <g id="phospholipid" stroke="#935D00" stroke-width="1.65" stroke-linecap="round">
+      <path d="M-2 5Q-2 18-4 29T-4 53M2 5Q2 18 4 29T5 51" fill="none"/>
+      <circle r="5.5" fill="#FFD080"/>
+    </g>
+  </defs>
+  <g id="protein-categories" font-family="Atkinson Hyperlegible Next, sans-serif" text-anchor="middle" fill="#004D3E">
+    <g font-size="31" font-weight="700">
+      <text x="218" y="38">Peripheral</text>
+      <text x="661" y="38">Integral</text>
+    </g>
+    <path d="M505 68V58H814V68M661 46V58" fill="none" stroke="#004D3E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-size="26" font-weight="600">
+      <text x="505" y="97">In one leaflet</text>
+      <text x="814" y="97">Transmembrane</text>
+    </g>
+  </g>
+  <g id="bilayer">
+    <path d="M18 146H970V258H18Z" fill="#FFECCC"/>
+    <g id="outer-leaflet" transform="translate(0 146) scale(1 0.92)">
+      <use xlink:href="#phospholipid" x="24"/>
+      <use xlink:href="#phospholipid" x="43"/>
+      <use xlink:href="#phospholipid" x="62"/>
+      <use xlink:href="#phospholipid" x="81"/>
+      <use xlink:href="#phospholipid" x="100"/>
+      <use xlink:href="#phospholipid" x="119"/>
+      <use xlink:href="#phospholipid" x="138"/>
+      <use xlink:href="#phospholipid" x="157"/>
+      <use xlink:href="#phospholipid" x="176"/>
+      <use xlink:href="#phospholipid" x="195"/>
+      <use xlink:href="#phospholipid" x="214"/>
+      <use xlink:href="#phospholipid" x="233"/>
+      <use xlink:href="#phospholipid" x="252"/>
+      <use xlink:href="#phospholipid" x="271"/>
+      <use xlink:href="#phospholipid" x="290"/>
+      <use xlink:href="#phospholipid" x="309"/>
+      <use xlink:href="#phospholipid" x="328"/>
+      <use xlink:href="#phospholipid" x="347"/>
+      <use xlink:href="#phospholipid" x="366"/>
+      <use xlink:href="#phospholipid" x="385"/>
+      <use xlink:href="#phospholipid" x="404"/>
+      <use xlink:href="#phospholipid" x="423"/>
+      <use xlink:href="#phospholipid" x="442"/>
+      <use xlink:href="#phospholipid" x="461"/>
+      <use xlink:href="#phospholipid" x="480"/>
+      <use xlink:href="#phospholipid" x="499"/>
+      <use xlink:href="#phospholipid" x="518"/>
+      <use xlink:href="#phospholipid" x="537"/>
+      <use xlink:href="#phospholipid" x="556"/>
+      <use xlink:href="#phospholipid" x="575"/>
+      <use xlink:href="#phospholipid" x="594"/>
+      <use xlink:href="#phospholipid" x="613"/>
+      <use xlink:href="#phospholipid" x="632"/>
+      <use xlink:href="#phospholipid" x="651"/>
+      <use xlink:href="#phospholipid" x="670"/>
+      <use xlink:href="#phospholipid" x="689"/>
+      <use xlink:href="#phospholipid" x="708"/>
+      <use xlink:href="#phospholipid" x="727"/>
+      <use xlink:href="#phospholipid" x="746"/>
+      <use xlink:href="#phospholipid" x="765"/>
+      <use xlink:href="#phospholipid" x="784"/>
+      <use xlink:href="#phospholipid" x="841"/>
+      <use xlink:href="#phospholipid" x="860"/>
+      <use xlink:href="#phospholipid" x="879"/>
+      <use xlink:href="#phospholipid" x="898"/>
+      <use xlink:href="#phospholipid" x="917"/>
+      <use xlink:href="#phospholipid" x="936"/>
+      <use xlink:href="#phospholipid" x="955"/>
+    </g>
+    <g id="inner-leaflet" transform="translate(0 258) scale(1 -0.92)">
+      <use xlink:href="#phospholipid" x="24"/>
+      <use xlink:href="#phospholipid" x="43"/>
+      <use xlink:href="#phospholipid" x="62"/>
+      <use xlink:href="#phospholipid" x="81"/>
+      <use xlink:href="#phospholipid" x="100"/>
+      <use xlink:href="#phospholipid" x="119"/>
+      <use xlink:href="#phospholipid" x="138"/>
+      <use xlink:href="#phospholipid" x="157"/>
+      <use xlink:href="#phospholipid" x="176"/>
+      <use xlink:href="#phospholipid" x="195"/>
+      <use xlink:href="#phospholipid" x="214"/>
+      <use xlink:href="#phospholipid" x="233"/>
+      <use xlink:href="#phospholipid" x="252"/>
+      <use xlink:href="#phospholipid" x="271"/>
+      <use xlink:href="#phospholipid" x="290"/>
+      <use xlink:href="#phospholipid" x="309"/>
+      <use xlink:href="#phospholipid" x="328"/>
+      <use xlink:href="#phospholipid" x="347"/>
+      <use xlink:href="#phospholipid" x="366"/>
+      <use xlink:href="#phospholipid" x="385"/>
+      <use xlink:href="#phospholipid" x="404"/>
+      <use xlink:href="#phospholipid" x="423"/>
+      <use xlink:href="#phospholipid" x="594"/>
+      <use xlink:href="#phospholipid" x="613"/>
+      <use xlink:href="#phospholipid" x="632"/>
+      <use xlink:href="#phospholipid" x="651"/>
+      <use xlink:href="#phospholipid" x="670"/>
+      <use xlink:href="#phospholipid" x="689"/>
+      <use xlink:href="#phospholipid" x="708"/>
+      <use xlink:href="#phospholipid" x="727"/>
+      <use xlink:href="#phospholipid" x="746"/>
+      <use xlink:href="#phospholipid" x="765"/>
+      <use xlink:href="#phospholipid" x="784"/>
+      <use xlink:href="#phospholipid" x="841"/>
+      <use xlink:href="#phospholipid" x="860"/>
+      <use xlink:href="#phospholipid" x="879"/>
+      <use xlink:href="#phospholipid" x="898"/>
+      <use xlink:href="#phospholipid" x="917"/>
+      <use xlink:href="#phospholipid" x="936"/>
+      <use xlink:href="#phospholipid" x="955"/>
+    </g>
+  </g>
+  <g id="surface-associated-protein" stroke="#004D3E" stroke-linejoin="round">
+    <path d="M167 286C166 276 178 270 192 268C204 267 212 263 216 263              C223 263 226 267 234 267C246 267 255 274 262 284              C272 300 254 312 241 312C228 312 218 305 209 310              C191 322 168 310 167 286Z" fill="#BFE3DC" stroke-width="3.5"/>
+    <path d="M185 294C185 285 197 281 208 285C219 290 231 298 242 292" fill="none" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g id="one-leaflet-helix" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs><path id="one-leaflet-helix-trace" d="M420 296C430 284 443 264 445 243       C452 243 454 221 457 221       C460 221 462 243 469 243       C476 243 478 221 481 221       C484 221 486 243 493 243       C500 243 502 221 505 221       C508 221 510 243 517 243       C524 243 526 221 529 221       C532 221 534 243 541 243       C548 243 550 221 553 221       C556 221 559 243 566 243       C581 243 580 282 599 290"/></defs>
+    <use xlink:href="#one-leaflet-helix-trace" stroke="#004D3E" stroke-width="8"/>
+    <use xlink:href="#one-leaflet-helix-trace" stroke="#BFE3DC" stroke-width="4.5"/>
+    <path d="M445 243C452 243 454 221 457 221       M469 243C476 243 478 221 481 221       M493 243C500 243 502 221 505 221       M517 243C524 243 526 221 529 221       M541 243C548 243 550 221 553 221" stroke="#80FFE5" stroke-width="4.5"/>
+  </g>
+  <g id="spanning-helix" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs><path id="spanning-helix-trace" d="M785 122C787 112 800 111 799 133       C799 141.4 829 144.2 829 147       C829 149.8 799 152.6 799 161       C799 169.4 829 172.2 829 175       C829 177.8 799 180.6 799 189       C799 197.4 829 200.2 829 203       C829 205.8 799 208.6 799 217       C799 225.4 829 228.2 829 231       C829 233.8 799 236.6 799 245       C799 253.4 829 256.2 829 259       C829 261.8 799 264.6 799 273       C797 292 811 305 829 304"/></defs>
+    <use xlink:href="#spanning-helix-trace" stroke="#004D3E" stroke-width="8"/>
+    <use xlink:href="#spanning-helix-trace" stroke="#BFE3DC" stroke-width="4.5"/>
+    <path d="M799 133C799 141.4 829 144.2 829 147       M799 161C799 169.4 829 172.2 829 175       M799 189C799 197.4 829 200.2 829 203       M799 217C799 225.4 829 228.2 829 231       M799 245C799 253.4 829 256.2 829 259" stroke="#80FFE5" stroke-width="4.5"/>
+  </g>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" fill="#333333">
+    <text x="18" y="127">Outside</text>
+    <text x="18" y="291">Cytoplasm</text>
+  </g>
+</svg>

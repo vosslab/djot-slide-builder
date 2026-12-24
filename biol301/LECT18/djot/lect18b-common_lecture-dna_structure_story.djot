@@ -224,45 +224,45 @@ Draw the rings for each pair. Cross out the model with pairs of different widths
 
 Give 45 seconds to draw and 45 seconds to compare. Working alone? Compare the widest and narrowest pairs in each model. Would A-C and G-T also pass the width test? Use that question to bring in the chemical evidence.
 
-=== layout: two-panels
+=== layout: one-panel
 
-# Like-with-Like Pairings Miss the Width Constraint
+# Mixed Ring Sizes Fit the Width
 
-@left
+@body
 
-![Purine-purine pairs are too wide, pyrimidine-pyrimidine pairs too narrow, and mixed pairs fit a consistent width](assets/lect18b-common_lecture-dna_structure_story/dna18-slide27-width-classes.drawn.svg)
+![Three model pairs share the same left sugar position. On the right, the T–T diamond falls short of the A–T guide and the A–A diamond goes beyond it. Each diamond marks carbon 1-prime of a sugar.](assets/lect18b-common_lecture-dna_structure_story/dna-base-pair-width-test.drawn.svg)
 
-@right
-
-- *Purine + purine\: too wide*
-
-- *Pyrimidine + pyrimidine\: too narrow*
-
-- *Purine + pyrimidine\: width consistent with X-ray data*
-
-=== layout: two-panels
-
-# Which Wide and Narrow Bases Pair?
-
-@left
-
-![Adenine-thymine has two hydrogen-bond contacts and guanine-cytosine has three](assets/lect18b-common_lecture-dna_structure_story/dna18-slide30-watson-crick-pairs.drawn.svg)
-
-@right
-
-A-T has two hydrogen bonds. G-C has three.
-
-Width tells us which sizes fit. Hydrogen-bond donors and acceptors have to line up, too.
-
-Jerry Donohue urged Watson to test the common chemical forms of the bases.
+With the left sugar fixed, compare the right diamonds. Only the pair with mixed ring sizes reaches the guide.
 
 @citation
 
-Watson and Crick, [Nature (1953)](https://doi.org/10.1038/171737a0). Original course schematic.
+Course width model based on [PDB 1BNA](https://doi.org/10.2210/pdb1bna/pdb).
 
 @speaker-notes
 
-Give students 20 seconds to count the dotted contacts. Donohue's advice concerned the predominant keto forms of guanine and thymine. Cross out like-with-like since those pairs vary in width. A-C and G-T show why we need more than width to choose the right pairs.
+Check the drawings from the previous slide. T–T is short in this pairing orientation, whereas A–A is long. A–T represents the mixed-size class, which also includes G–C. In the 1BNA structural examples, the C1-prime span is about 1 nm for both A–T and G–C. The ~2 nm diffraction-based value refers to the entire helix, including the backbones. Ask whether width alone would also allow A–C and G–T. This model holds the pairing-edge gap fixed to isolate the effect of ring size. The like-with-like placements illustrate the width constraint for these face-to-face geometries.
+
+=== layout: one-panel
+
+# How Do the Pairing Edges Line Up?
+
+@body
+
+![Adenine faces thymine and guanine faces cytosine. Solid lines show covalent bonds. Dotted lines link donor hydrogens to acceptor nitrogen or oxygen atoms. The sugars attach at the labeled C1-prime atoms.](assets/lect18b-common_lecture-dna_structure_story/dna-watson-crick-contact-atoms.drawn.svg)
+
+Count the dotted hydrogen bonds. For each one, which base supplies the H?
+
+=> appear
+
+*A–T:* one H from each base. *G–C:* two H from G and one from C.
+
+@citation
+
+Watson and Crick, [Nature (1953)](https://doi.org/10.1038/171737a0). Course diagram based on [PDB 1BNA](https://doi.org/10.2210/pdb1bna/pdb).
+
+@speaker-notes
+
+Give students 20 seconds to count contacts and trace each H back to the N covalently bonded to it. Then reveal the counts. The solid N–H bond identifies the donor. The dotted line leads to the acceptor N or O on the partner. A–T has two contacts and G–C has three. A–C and G–T have mixed ring sizes too. To explain the specificity of canonical pairing, compare where donors and acceptors sit on the facing edges. Jerry Donohue urged Watson to use the predominant keto forms of guanine and thymine. These drawings show those common chemical forms.
 
 === layout: one-panel
 

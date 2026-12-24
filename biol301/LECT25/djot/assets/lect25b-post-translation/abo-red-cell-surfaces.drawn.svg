@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="527" height="540" viewBox="17 7 527 540" role="img" aria-labelledby="title desc">
+<title id="title">Representative surface glycans of O, A, B and AB red cells</title><desc id="desc">Type O displays H antigen. Types A and B display modified versions of that scaffold. Type AB shows distinct A and B glycans on the same red cell. Each is representative rather than an antigen count.</desc>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="277" y="40" fill="#660000" font-size="31" font-weight="700" text-anchor="middle">Red-cell surfaces</text>
+<g id="type-o">
+<path d="M30 190 C31 159 130 148 199 160 C256 170 262 189 244 207 C211 234 66 232 38 207 Q27 199 30 190 Z" fill="#E3BFBF" stroke="#660000" stroke-width="3.7"/>
+<path d="M30 188 C33 159 122 152 194 160 C255 170 262 193 237 205 C199 224 80 219 45 201 Q32 196 30 188 Z" fill="#FFCCCC" stroke="#660000" stroke-width="3.0"/>
+<path d="M74 185 C96 172 179 169 204 183 C185 197 107 202 74 185 Z" fill="#E3BFBF" stroke="#D40000" stroke-width="2.1"/>
+<path d="M81 166 V104 L44 79" fill="none" stroke="#333333" stroke-width="2.7"/>
+<circle cx="81" cy="103" r="12" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<path d="M44 68 L32 88.64 H56 Z" fill="#FF8080" stroke="#660000" stroke-width="2.7"/>
+<rect x="70" y="121" width="22" height="22" rx="0" fill="#809FFF" stroke="#043E62" stroke-width="2.7"/>
+<circle cx="81" cy="162" r="4" fill="#FFECCC" stroke="#660000" stroke-width="2.2"/>
+<path d="M191 164 V102 L154 77" fill="none" stroke="#333333" stroke-width="2.7"/>
+<circle cx="191" cy="101" r="12" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<path d="M154 66 L142 86.64 H166 Z" fill="#FF8080" stroke="#660000" stroke-width="2.7"/>
+<rect x="180" y="119" width="22" height="22" rx="0" fill="#809FFF" stroke="#043E62" stroke-width="2.7"/>
+<circle cx="191" cy="160" r="4" fill="#FFECCC" stroke="#660000" stroke-width="2.2"/>
+<text x="139" y="258" fill="#660000" font-size="30" font-weight="700" text-anchor="middle">Type O</text>
+<text x="139" y="286" fill="#333333" font-size="24" font-weight="400" text-anchor="middle">H antigen</text>
+</g>
+<g id="type-a">
+<path d="M309 190 C310 159 409 148 478 160 C535 170 541 189 523 207 C490 234 345 232 317 207 Q306 199 309 190 Z" fill="#E3BFBF" stroke="#660000" stroke-width="3.7"/>
+<path d="M309 188 C312 159 401 152 473 160 C534 170 541 193 516 205 C478 224 359 219 324 201 Q311 196 309 188 Z" fill="#FFCCCC" stroke="#660000" stroke-width="3.0"/>
+<path d="M353 185 C375 172 458 169 483 183 C464 197 386 202 353 185 Z" fill="#E3BFBF" stroke="#D40000" stroke-width="2.1"/>
+<path d="M360 166 V104 L323 79" fill="none" stroke="#333333" stroke-width="2.7"/>
+<path d="M360 104 L397 78" fill="none" stroke="#333333" stroke-width="2.7"/>
+<rect x="384" y="65" width="26" height="26" rx="0" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<circle cx="360" cy="103" r="12" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<path d="M323 68 L311 88.64 H335 Z" fill="#FF8080" stroke="#660000" stroke-width="2.7"/>
+<rect x="349" y="121" width="22" height="22" rx="0" fill="#809FFF" stroke="#043E62" stroke-width="2.7"/>
+<circle cx="360" cy="162" r="4" fill="#FFECCC" stroke="#660000" stroke-width="2.2"/>
+<path d="M470 164 V102 L433 77" fill="none" stroke="#333333" stroke-width="2.7"/>
+<path d="M470 102 L507 76" fill="none" stroke="#333333" stroke-width="2.7"/>
+<rect x="494" y="63" width="26" height="26" rx="0" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<circle cx="470" cy="101" r="12" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<path d="M433 66 L421 86.64 H445 Z" fill="#FF8080" stroke="#660000" stroke-width="2.7"/>
+<rect x="459" y="119" width="22" height="22" rx="0" fill="#809FFF" stroke="#043E62" stroke-width="2.7"/>
+<circle cx="470" cy="160" r="4" fill="#FFECCC" stroke="#660000" stroke-width="2.2"/>
+<text x="418" y="258" fill="#660000" font-size="30" font-weight="700" text-anchor="middle">Type A</text>
+<text x="418" y="286" fill="#333333" font-size="24" font-weight="400" text-anchor="middle">A antigen</text>
+</g>
+<g id="type-b">
+<path d="M30 436 C31 405 130 394 199 406 C256 416 262 435 244 453 C211 480 66 478 38 453 Q27 445 30 436 Z" fill="#E3BFBF" stroke="#660000" stroke-width="3.7"/>
+<path d="M30 434 C33 405 122 398 194 406 C255 416 262 439 237 451 C199 470 80 465 45 447 Q32 442 30 434 Z" fill="#FFCCCC" stroke="#660000" stroke-width="3.0"/>
+<path d="M74 431 C96 418 179 415 204 429 C185 443 107 448 74 431 Z" fill="#E3BFBF" stroke="#D40000" stroke-width="2.1"/>
+<path d="M81 412 V350 L44 325" fill="none" stroke="#333333" stroke-width="2.7"/>
+<path d="M81 350 L118 324" fill="none" stroke="#333333" stroke-width="2.7"/>
+<circle cx="118" cy="324" r="13" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<circle cx="81" cy="349" r="12" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<path d="M44 314 L32 334.64 H56 Z" fill="#FF8080" stroke="#660000" stroke-width="2.7"/>
+<rect x="70" y="367" width="22" height="22" rx="0" fill="#809FFF" stroke="#043E62" stroke-width="2.7"/>
+<circle cx="81" cy="408" r="4" fill="#FFECCC" stroke="#660000" stroke-width="2.2"/>
+<path d="M191 410 V348 L154 323" fill="none" stroke="#333333" stroke-width="2.7"/>
+<path d="M191 348 L228 322" fill="none" stroke="#333333" stroke-width="2.7"/>
+<circle cx="228" cy="322" r="13" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<circle cx="191" cy="347" r="12" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<path d="M154 312 L142 332.64 H166 Z" fill="#FF8080" stroke="#660000" stroke-width="2.7"/>
+<rect x="180" y="365" width="22" height="22" rx="0" fill="#809FFF" stroke="#043E62" stroke-width="2.7"/>
+<circle cx="191" cy="406" r="4" fill="#FFECCC" stroke="#660000" stroke-width="2.2"/>
+<text x="139" y="504" fill="#660000" font-size="30" font-weight="700" text-anchor="middle">Type B</text>
+<text x="139" y="532" fill="#333333" font-size="24" font-weight="400" text-anchor="middle">B antigen</text>
+</g>
+<g id="type-ab">
+<path d="M309 436 C310 405 409 394 478 406 C535 416 541 435 523 453 C490 480 345 478 317 453 Q306 445 309 436 Z" fill="#E3BFBF" stroke="#660000" stroke-width="3.7"/>
+<path d="M309 434 C312 405 401 398 473 406 C534 416 541 439 516 451 C478 470 359 465 324 447 Q311 442 309 434 Z" fill="#FFCCCC" stroke="#660000" stroke-width="3.0"/>
+<path d="M353 431 C375 418 458 415 483 429 C464 443 386 448 353 431 Z" fill="#E3BFBF" stroke="#D40000" stroke-width="2.1"/>
+<path d="M360 412 V350 L323 325" fill="none" stroke="#333333" stroke-width="2.7"/>
+<path d="M360 350 L397 324" fill="none" stroke="#333333" stroke-width="2.7"/>
+<rect x="384" y="311" width="26" height="26" rx="0" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<circle cx="360" cy="349" r="12" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<path d="M323 314 L311 334.64 H335 Z" fill="#FF8080" stroke="#660000" stroke-width="2.7"/>
+<rect x="349" y="367" width="22" height="22" rx="0" fill="#809FFF" stroke="#043E62" stroke-width="2.7"/>
+<circle cx="360" cy="408" r="4" fill="#FFECCC" stroke="#660000" stroke-width="2.2"/>
+<path d="M470 410 V348 L433 323" fill="none" stroke="#333333" stroke-width="2.7"/>
+<path d="M470 348 L507 322" fill="none" stroke="#333333" stroke-width="2.7"/>
+<circle cx="507" cy="322" r="13" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<circle cx="470" cy="347" r="12" fill="#FFFF80" stroke="#935D00" stroke-width="2.7"/>
+<path d="M433 312 L421 332.64 H445 Z" fill="#FF8080" stroke="#660000" stroke-width="2.7"/>
+<rect x="459" y="365" width="22" height="22" rx="0" fill="#809FFF" stroke="#043E62" stroke-width="2.7"/>
+<circle cx="470" cy="406" r="4" fill="#FFECCC" stroke="#660000" stroke-width="2.2"/>
+<text x="418" y="504" fill="#660000" font-size="30" font-weight="700" text-anchor="middle">Type AB</text>
+<text x="418" y="532" fill="#333333" font-size="24" font-weight="400" text-anchor="middle">A and B antigens</text>
+</g>
+</g>
+</svg>

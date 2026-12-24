@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="26 12 1149 389" role="img" aria-labelledby="title desc" width="1149" height="389">
+<title id="title">The RNA 3′ end grows during elongation</title>
+<desc id="desc">RNA polymerase and its local opening have moved right. One continuous RNA extends from the free 5′ end to the growing 3′ end paired with lower template DNA.</desc>
+<g font-family="Atkinson Hyperlegible Next" fill="#333333">
+<g id="locus-landmarks">
+<text x="708" y="43" font-size="28" fill="#333333" text-anchor="middle" font-weight="700">Transcribed region</text>
+<path d="M380 66 V57 H1036 V66" fill="none" stroke="#666666" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380 67 V260" fill="none" stroke="#666666" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 7"/>
+<text x="392" y="111" font-size="27" fill="#333333" text-anchor="start" font-weight="700">+1 start</text>
+<rect x="183" y="167" width="134" height="91" rx="10" fill="#FFFFCC" stroke="#6C6C00" stroke-width="2.5"/>
+<text x="250" y="151" font-size="27" fill="#6C6C00" text-anchor="middle" font-weight="700">Promoter</text>
+</g>
+<g id="engaged-polymerase" transform="translate(638 101)">
+<path d="M0 71 Q0 51 21 41 L63 25 Q78 19 107 24 L176 37 Q202 42 213 61 L231 94 V150 Q231 174 204 183 H38 Q11 183 0 157 V144 L24 130 L24 118 L0 104 Z" fill="#FFECCC" stroke="#935D00" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="118" y="221" font-size="28" fill="#935D00" text-anchor="middle" font-weight="700">RNA polymerase</text>
+</g>
+<g id="dna-ladder">
+<path d="M96 181 V244 M117 181 V244 M138 181 V244 M159 181 V244 M180 181 V244 M201 181 V244 M222 181 V244 M243 181 V244 M264 181 V244 M285 181 V244 M306 181 V244 M327 181 V244 M348 181 V244 M369 181 V244 M390 181 V244 M411 181 V244 M432 181 V244 M453 181 V244 M474 181 V244 M495 181 V244 M516 181 V244 M537 181 V244 M558 181 V244 M579 181 V244 M600 181 V244 M621 181 V244 M873 181 V244 M894 181 V244 M915 181 V244 M936 181 V244 M957 181 V244 M978 181 V244 M999 181 V244 M1020 181 V244 M1041 181 V244 M1062 181 V244 M1083 181 V244 M1104 181 V244" fill="none" stroke="#999999" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 180 H635 C662 180 671 126 706 126 H790 C822 126 834 180 853 180 H1122" fill="none" stroke="#003366" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 245 H1122" fill="none" stroke="#004D3E" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M92 134 V176" fill="none" stroke="#003366" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="83" y="123" font-size="28" fill="#003366" text-anchor="start" font-weight="700">Coding DNA</text>
+<text x="83" y="288" font-size="28" fill="#004D3E" text-anchor="start" font-weight="700">Template DNA</text>
+<text x="60" y="188" font-size="27" fill="#003366" text-anchor="end" font-weight="700">5′</text>
+<text x="1140" y="188" font-size="27" fill="#003366" text-anchor="start" font-weight="700">3′</text>
+<text x="60" y="253" font-size="27" fill="#004D3E" text-anchor="end" font-weight="700">3′</text>
+<text x="1140" y="253" font-size="27" fill="#004D3E" text-anchor="start" font-weight="700">5′</text>
+</g>
+<g id="movement">
+<path d="M884 118 H1017" fill="none" stroke="#333333" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1029 118 L1016.2 110 V126 Z" fill="#333333"/>
+<text x="956" y="104" font-size="23" fill="#333333" text-anchor="middle" font-weight="700">Transcription direction</text>
+</g>
+<g id="nascent-rna">
+<path d="M690 222 V243 M708 222 V243 M726 222 V243 M744 222 V243 M762 222 V243" fill="none" stroke="#666666" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380 336 C436 331 449 358 502 347 C550 338 571 299 604 265 C631 237 648 222 686 222 H772" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380 336 C436 331 449 358 502 347 C550 338 571 299 604 265 C631 237 648 222 686 222 H772" fill="none" stroke="#C80085" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="380" cy="336" r="6" fill="#C80085"/>
+<circle cx="772" cy="222" r="6" fill="#C80085"/>
+<text x="362" y="346" font-size="26" fill="#660044" text-anchor="end" font-weight="700">5′</text>
+<text x="790" y="220" font-size="26" fill="#660044" text-anchor="start" font-weight="700">3′</text>
+<text x="548" y="376" font-size="27" fill="#660044" text-anchor="middle" font-weight="700">Growing RNA</text>
+</g>
+<text x="82" y="390" font-size="23" fill="#666666" text-anchor="start" font-weight="400">Schematic</text>
+</g>
+</svg>

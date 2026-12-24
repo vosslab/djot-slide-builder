@@ -2,6 +2,39 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## December 24, 2026 course artwork
+
+OpenAI Codex drew the following illustrative models for BIOL 301.
+
+- **25B:18.1 and 25B:18.2** use `surface-glycoprotein-anchor.drawn.svg` and
+  `asparagine-n-glycan-core.drawn.svg`. Match the GPI lipid tails in the outer leaflet to
+  the protein's C-terminal anchor and follow a separate glycan attachment to Asn. The
+  companion panel traces the Man3GlcNAc2 core and its branch linkages. Shapes and distances
+  are schematic. The archived 2024 slide p. 10, Rudd et al., and Kinoshita's *Biosynthesis
+  and biology of mammalian GPI-anchored proteins* supply scientific context.
+  [N-glycan core reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC3901393/).
+- **25B:19.1 and 25B:19.2** use `abo-red-cell-surfaces.drawn.svg` and
+  `abh-terminal-sugar-structures.drawn.svg`. Compare H, A and B termini on a type 2 chain.
+  The A and B sugars branch from the same galactose that carries fucose. At C2, GalNAc
+  carries an acetamido group and Gal carries a hydroxyl. The AB panel shows A and B on
+  separate chains. Surface counts are illustrative. The archived 2024 slide p. 11
+  taught compatibility. These models teach antigen structure.
+  [Cooling (2015)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4475644/),
+  [Australian Red Cross Lifeblood](https://www.lifeblood.com.au/blood/learn-about-blood/blood-types).
+- **25C:9.1**, `egg-cleavage-determinants.drawn.svg`, follows three round and two diamond
+  determinants through cleavage. Both daughter nuclei contain the same example genes.
+  The unequal partition supports the modeled expression difference.
+- **25C:10.1**, `induction-neighbor-signal.drawn.svg`, compares two receivers with the same
+  receptor and gene. Only the exposed receiver has the relay and the new RNA trace.
+- **25C:20.1**, `one-cell-local-translation.drawn.svg`, locates mRNA, ribosomes and their
+  protein products within one region of one cell. This example and the two preceding models
+  draw on Spring 2024 pp. 9, 11 and 13 and *Campbell Biology*, 12th ed., Concept 18.4.
+
+Earlier 25B:18.1-2 and 25B:19.1-2 used `mod25-glycoprotein.svg`, `mod25-nglycan.svg`,
+`mod25-blood-antigens.svg` and `mod25-abo-sugars.svg` in that order. Earlier 25C:9.1, 25C:10.1
+and 25C:20.1 used `develop25-egg-determinants.svg`, `develop25-induction-cascade.svg` and
+`develop25-mrna-polarity.svg`, respectively. These are earlier Codex-authored course assets.
+
 ## [Lecture 25B](lect25b-post-translation.djot)
 
 The live sequence follows the salivary secretory enzyme from Lecture 06D's ER/Golgi route and
@@ -29,10 +62,10 @@ stops and the phosphatase keeps working.
 
 ### Active course art
 
-The 25B refresh drew the signal routing, translation termini, N-terminal processing, glycan, and
-ABO schematics for BIOL 301. The N-linked glycan uses asparagine attachment and a GlcNAc core.
-The ABO examples distinguish the residual H scaffold from the added carbohydrate groups that
-form A and B antigens on red cells. Scientific references for these schematics are
+The 25B refresh drew signal routing, translation termini and N-terminal processing schematics
+for BIOL 301. The replacement glycan and ABO schematics are credited in the
+[December 24 artwork record](#december-24-2026-course-artwork). Scientific references for
+the earlier sequence are
 [Frottin et al. (2006)](https://pubmed.ncbi.nlm.nih.gov/16963780/),
 [Giglione et al. (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2906754/),
 [Rudd et al. (PMC3901393)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3901393/),
@@ -130,12 +163,12 @@ Establishing pluripotency would require evidence of what one cell can produce. N
   references are [Gastrulation, NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK554394/),
   [OpenStax, *Anatomy and Physiology*, §4.1](https://openstax.org/books/anatomy-and-physiology/pages/4-1-types-of-tissues),
   and [OpenStax, *Biology 2e*, §43.7](https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation).
-- `develop25-egg-determinants.svg`, `develop25-induction-cascade.svg`, `develop25-myod-off.svg`,
-  `develop25-myod-commitment.svg`, `develop25-myod-program.svg`, `develop25-neural-pattern.svg`, and
-  `develop25-mrna-polarity.svg` are course drawings authored in the earlier refresh with Codex.
-  The 2024 Pearson-credited course models informed the determinant, induction, and MyoD concepts.
-  The active drawings contain original SVG geometry. The neural pattern shows a schematic cue,
-  separate from the adult fish axis illustration and the reported newt experiment.
+- `develop25-myod-off.svg`, `develop25-myod-commitment.svg`, `develop25-myod-program.svg`,
+  and `develop25-neural-pattern.svg` are course drawings authored in the earlier refresh with
+  Codex. The 2024 Pearson-credited models informed the teaching concepts. The neural pattern
+  shows a schematic cue, separate from the adult fish axis illustration and the reported
+  newt experiment. See the [December 24 artwork record](#december-24-2026-course-artwork)
+  for the current determinant, induction and local translation drawings.
 - `develop25-openstax-43-29.jpg`, *Recognize Form in an Embryo*, is the OpenStax edition of
   [Ed Uthman's photo](https://commons.wikimedia.org/wiki/File%3AHuman_Embryo_%287th_week_of_pregnancy%29_%28304334264%29.jpg),
   under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). The local file is identical to

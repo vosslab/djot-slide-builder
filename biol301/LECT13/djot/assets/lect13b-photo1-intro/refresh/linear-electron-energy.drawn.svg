@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1178" height="525" viewBox="19 18 1178 525" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Electron energy in linear electron flow</title>
+  <desc id="figure-description">A qualitative vertical scale shows higher electron energy toward the top. A single solid navy route begins at water, the electron donor, and rises at photosystem II with light. Electron energy falls along the transport chain, rises at photosystem I with light, then falls as electrons reach NADP plus. NADP plus is the final electron acceptor and is reduced to NADPH.</desc>
+  <metadata>Original BIOL 301 course schematic authored with Codex. Checked against OpenStax Biology 2e, section 8.2, and Campbell Biology, 12th ed., Concept 10.3.</metadata>
+
+  <g font-family="Atkinson Hyperlegible Next, sans-serif">
+    <text x="32" y="64" fill="#003366" font-size="48" font-weight="700">Linear electron flow</text>
+    <text x="1168" y="61" fill="#333333" font-size="26" text-anchor="end">Qualitative model</text>
+
+    <g id="energy-scale" fill="#333333">
+      <path d="M87 479V133" fill="none" stroke="#333333" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="m87 119 -9 18h18Z"/>
+      <text x="51" y="302" font-size="29" font-weight="700" text-anchor="middle" transform="rotate(-90 51 302)">Relative electron energy</text>
+      <text x="107" y="139" font-size="26">Higher</text>
+      <text x="107" y="483" font-size="26">Lower</text>
+    </g>
+
+    <g id="electron-flow" fill="#003366">
+      <path d="M200 448 306 472Q314 474 314 466V151Q314 146 319 146H361                Q369 146 376 151L741 384Q753 392 753 378V116Q753 110 759 110H801                Q809 110 816 115L1061 272" fill="none" stroke="#003366" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M264 462.5 245.4 467.5 249.4 450Z"/>
+      <path d="m314 278 -12 21h24Z"/>
+      <path d="M555 265.3 533.9 264.8 545.8 246.3Z"/>
+      <path d="m753 195 -12 21h24Z"/>
+      <path d="M941 195.1 919.9 194.7 931.8 176.1Z"/>
+      <circle cx="200" cy="448" r="9"/>
+      <circle cx="1061" cy="272" r="9"/>
+      <circle cx="314" cy="472" r="12" fill="#BFE3BF" stroke="#004F00" stroke-width="5"/>
+      <circle cx="753" cy="387" r="12" fill="#C0D5E2" stroke="#043E62" stroke-width="5"/>
+    </g>
+
+    <g id="photon-inputs" fill="#603C00" text-anchor="middle" font-size="27" font-weight="700">
+      <text x="247" y="300">Photon</text>
+      <text x="685" y="239">Photon</text>
+      <path d="m213 337 17 -12 8 10 17 -12 8 10 17 -12 8 10 10 -7
+               M651 275l17 -12 8 10 17 -12 8 10 17 -12 8 10 10 -7"
+            fill="none" stroke="#935D00" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="m302 321 -14 3 8 10Z M740 259l-14 3 8 10Z" fill="#935D00"/>
+    </g>
+
+    <g id="stage-labels" text-anchor="middle">
+      <text x="202" y="391" fill="#004D3E" font-size="34" font-weight="700">Water</text>
+      <text x="202" y="421" fill="#333333" font-size="25">Electron donor</text>
+      <text x="314" y="532" fill="#004F00" font-size="34" font-weight="700">Photosystem II</text>
+      <text x="487" y="336" fill="#003366" font-size="30" font-weight="700">Electron transport</text>
+      <text x="487" y="370" fill="#003366" font-size="30" font-weight="700">chain</text>
+      <text x="753" y="447" fill="#043E62" font-size="34" font-weight="700">Photosystem I</text>
+      <text x="1061" y="326" fill="#004D3E" font-size="38" font-weight="700">NADP&#8314;</text>
+      <text x="1061" y="361" fill="#333333" font-size="25">Final electron acceptor</text>
+      <text x="1061" y="396" fill="#004D3E" font-size="30" font-weight="700">Forms NADPH</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" viewBox="5 20 1080 506" width="1080" height="506">
+<title id="title">Products of three independent substitutions</title>
+<desc id="description">Reference mRNA AUG CGA CUC GCA UAA gives Met Arg Leu Ala. That product is unchanged with CGG, while CAA replaces Arg with Gln. UGA in codon two ends translation after Met. The later bases are still in the mRNA.</desc>
+<metadata>Original BIOL 301 course artwork.</metadata>
+<text x="14" y="57" fill="#004D3E" text-anchor="start" font-family="Atkinson Hyperlegible Next" font-size="31" font-weight="700">Ref. mRNA</text>
+<text x="257" y="60" fill="#666666" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="28" font-weight="400">5′</text>
+<text x="320" y="60" fill="#004D3E" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="40" font-weight="700">AUG</text>
+<text x="490" y="60" fill="#004D3E" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="40" font-weight="700">CGA</text>
+<text x="660" y="60" fill="#004D3E" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="40" font-weight="700">CUC</text>
+<text x="830" y="60" fill="#004D3E" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="40" font-weight="700">GCA</text>
+<text x="1000" y="60" fill="#004D3E" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="40" font-weight="700">UAA</text>
+<text x="1063" y="60" fill="#666666" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="28" font-weight="400">3′</text>
+<path d="M430 32v50h120V32" fill="none" stroke="#B74300" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="490" y="111" fill="#B74300" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="27" font-weight="400">Edited codon</text>
+<text x="14" y="196" fill="#333333" text-anchor="start" font-family="Atkinson Hyperlegible Next" font-size="41" font-weight="700">Reference</text>
+<path d="M320 183H830" fill="none" stroke="#003366" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M873 183H971" fill="none" stroke="#460A5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8"/>
+<rect x="273" y="155" width="94" height="56" rx="28" fill="#CCE6FF" stroke="#003366" stroke-width="2.5"/>
+<text x="320" y="194" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="35" font-weight="700">Met</text>
+<rect x="443" y="155" width="94" height="56" rx="28" fill="#CCE6FF" stroke="#003366" stroke-width="2.5"/>
+<text x="490" y="194" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="35" font-weight="700">Arg</text>
+<rect x="613" y="155" width="94" height="56" rx="28" fill="#CCE6FF" stroke="#003366" stroke-width="2.5"/>
+<text x="660" y="194" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="35" font-weight="700">Leu</text>
+<rect x="783" y="155" width="94" height="56" rx="28" fill="#CCE6FF" stroke="#003366" stroke-width="2.5"/>
+<text x="830" y="194" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="35" font-weight="700">Ala</text>
+<path d="M989.0 161h22l11.0 11.0v22l-11.0 11.0h-22l-11.0 -11.0v-22z" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M989.0 183h22" fill="none" stroke="#460A5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="14" y="297" fill="#333333" text-anchor="start" font-family="Atkinson Hyperlegible Mono" font-size="41" font-weight="700">CGG</text>
+<path d="M320 284H830" fill="none" stroke="#003366" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M873 284H971" fill="none" stroke="#460A5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8"/>
+<rect x="273" y="256" width="94" height="56" rx="28" fill="#CCE6FF" stroke="#003366" stroke-width="2.5"/>
+<text x="320" y="295" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="35" font-weight="700">Met</text>
+<rect x="443" y="256" width="94" height="56" rx="28" fill="#CCE6FF" stroke="#003366" stroke-width="2.5"/>
+<text x="490" y="295" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="35" font-weight="700">Arg</text>
+<rect x="613" y="256" width="94" height="56" rx="28" fill="#CCE6FF" stroke="#003366" stroke-width="2.5"/>
+<text x="660" y="295" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="35" font-weight="700">Leu</text>
+<rect x="783" y="256" width="94" height="56" rx="28" fill="#CCE6FF" stroke="#003366" stroke-width="2.5"/>
+<text x="830" y="295" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="35" font-weight="700">Ala</text>
+<path d="M989.0 262h22l11.0 11.0v22l-11.0 11.0h-22l-11.0 -11.0v-22z" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M989.0 284h22" fill="none" stroke="#460A5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="14" y="398" fill="#333333" text-anchor="start" font-family="Atkinson Hyperlegible Mono" font-size="41" font-weight="700">CAA</text>
+<path d="M320 385H830" fill="none" stroke="#003366" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M873 385H971" fill="none" stroke="#460A5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8"/>
+<rect x="273" y="357" width="94" height="56" rx="28" fill="#CCE6FF" stroke="#003366" stroke-width="2.5"/>
+<text x="320" y="396" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="35" font-weight="700">Met</text>
+<rect x="443" y="357" width="94" height="56" rx="28" fill="#FFDFCC" stroke="#B74300" stroke-width="2.5"/>
+<text x="490" y="396" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="35" font-weight="700">Gln</text>
+<rect x="613" y="357" width="94" height="56" rx="28" fill="#CCE6FF" stroke="#003366" stroke-width="2.5"/>
+<text x="660" y="396" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="35" font-weight="700">Leu</text>
+<rect x="783" y="357" width="94" height="56" rx="28" fill="#CCE6FF" stroke="#003366" stroke-width="2.5"/>
+<text x="830" y="396" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="35" font-weight="700">Ala</text>
+<path d="M989.0 363h22l11.0 11.0v22l-11.0 11.0h-22l-11.0 -11.0v-22z" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M989.0 385h22" fill="none" stroke="#460A5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="14" y="499" fill="#333333" text-anchor="start" font-family="Atkinson Hyperlegible Mono" font-size="41" font-weight="700">UGA</text>
+<path d="M320 486H320" fill="none" stroke="#003366" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M363 486H461" fill="none" stroke="#460A5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8"/>
+<rect x="273" y="458" width="94" height="56" rx="28" fill="#CCE6FF" stroke="#003366" stroke-width="2.5"/>
+<text x="320" y="497" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="35" font-weight="700">Met</text>
+<path d="M479.0 464h22l11.0 11.0v22l-11.0 11.0h-22l-11.0 -11.0v-22z" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M479.0 486h22" fill="none" stroke="#460A5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="531" y="498" fill="#460A5C" text-anchor="start" font-family="Atkinson Hyperlegible Next" font-size="35" font-weight="700">Translation ends here</text>
+</svg>

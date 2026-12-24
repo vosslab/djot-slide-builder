@@ -133,19 +133,25 @@ Water molecules pass through the narrow, selective aquaporin channel.
 - A *hypertonic* solution has a higher effective concentration of noncrossing solutes than the cell. The cell loses water.
 - A *hypotonic* solution has a lower effective concentration of noncrossing solutes than the cell. The cell gains water.
 
-=== layout: two-panels
+@speaker-notes
 
-@left
+Before advancing, give students 20 seconds to sketch the direction of net water movement for an animal cell and a plant cell in hypotonic solutions. Ask them to predict how the wall changes the plant cell's response. Pause here in the recording.
 
-![Animal-cell responses to hypotonic, isotonic, and hypertonic solutions.](assets/lect09c-membranes_2/refreshed/animal-tonicity.drawn.svg)
+=== layout: one-panel
 
-@right
+# A Cell Wall Changes the Response
 
-![Plant-cell responses to hypertonic, isotonic, and hypotonic conditions.](assets/lect09c-membranes_2/refreshed/plant-tonicity.drawn.svg)
+@body
+
+![In hypotonic solutions, water initially enters both cells. The animal cell swells and may burst. In the plant cell, the vacuole fills and the wall limits expansion. In isotonic solutions there is no net flow. The animal cell stays the same size and the plant cell is flaccid. In hypertonic solutions water initially leaves both cells. The animal cell shrivels. The plant vacuole shrinks and the plasma membrane pulls away from the wall, which stays in place.](assets/lect09c-membranes_2/tonicity-across-cell-types.drawn.svg)
+
+@citation
+
+Original BIOL 301 course diagram. Reading [OpenStax, _Biology 2e_, section 5.2](https://openstax.org/books/biology-2e/pages/5-2-passive-transport).
 
 @speaker-notes
 
-In these examples, water moves toward the higher effective solute concentration. In plant cells, water gain or loss changes vacuole size and turgor pressure.
+Reveal after students commit to a prediction. Each solution is labeled relative to the cell before it gains or loses water. The arrows show the initial net direction in the hypotonic and hypertonic cases. The paired arrows show that water still crosses in both directions in the isotonic case. Trace the brown plasma membrane in all three plant cells. Water entry fills the vacuole and builds turgor as the wall resists expansion. That pressure can balance the osmotic drive and stop net entry. In the hypertonic case the vacuole and cell contents shrink, pulling the plasma membrane away from the wall. This separation is plasmolysis.
 
 
 === layout: two-panels
@@ -183,12 +189,12 @@ A solute can move downhill through either protein without an energy input from t
 
 @body
 
-![Step 1. Three sodium ions bind to the pump on the cytoplasmic side.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-01.drawn.svg)
+![The pocket opens toward the cytoplasm. Two sodium ions are bound and a third enters. ATP docks on the cytoplasmic side.](assets/lect09c-membranes_2/sodium-potassium-cutaway-01.drawn.svg)
 
 
 @speaker-notes
 
-Advance the six steps by hand. Keep inside and outside in the same places on screen. Ask which ions leave the pump on each side. In each cycle, the pump uses one ATP to move three Na^+^ out and two K^+^ in. Ask which protein uses the ATP.
+Advance the six steps by hand. Ask which ions will leave the pump on each side. Have students trace the opening back to a labeled compartment before they answer. The five symbols track the ions in one pump cycle.
 
 === layout: one-panel
 
@@ -196,7 +202,11 @@ Advance the six steps by hand. Keep inside and outside in the same places on scr
 
 @body
 
-![Step 2. The pump receives a phosphate from ATP and releases three sodium ions outside.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-02.drawn.svg)
+![The pump closes around three sodium ions. A phosphate from ATP attaches to the pump and ADP leaves into the cytoplasm.](assets/lect09c-membranes_2/sodium-potassium-cutaway-02.drawn.svg)
+
+@speaker-notes
+
+Ask which protein uses ATP. Pause before revealing Step 3. Have students predict which side will open and where the three sodium ions will go.
 
 
 === layout: one-panel
@@ -205,7 +215,7 @@ Advance the six steps by hand. Keep inside and outside in the same places on scr
 
 @body
 
-![Step 3. Two potassium ions bind to the outward-facing pump.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-03.drawn.svg)
+![The phosphorylated pump opens to the extracellular fluid and releases all three sodium ions there.](assets/lect09c-membranes_2/sodium-potassium-cutaway-03.drawn.svg)
 
 
 === layout: one-panel
@@ -214,7 +224,11 @@ Advance the six steps by hand. Keep inside and outside in the same places on scr
 
 @body
 
-![Step 4. The pump loses its phosphate and starts to open inward.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-04.drawn.svg)
+![Two extracellular potassium ions bind in the outward-facing pocket. The phosphate is still attached to the pump.](assets/lect09c-membranes_2/sodium-potassium-cutaway-04.drawn.svg)
+
+@speaker-notes
+
+Ask which opening has to close before the potassium ions can be released inside. Have students point to that opening. Advance one step to show the sealed pocket.
 
 
 === layout: one-panel
@@ -223,7 +237,7 @@ Advance the six steps by hand. Keep inside and outside in the same places on scr
 
 @body
 
-![Step 5. The pump moves the two bound potassium ions toward the cytoplasm.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-05.drawn.svg)
+![The pump seals the two potassium ions in its pocket and releases inorganic phosphate into the cytoplasm.](assets/lect09c-membranes_2/sodium-potassium-cutaway-05.drawn.svg)
 
 
 === layout: one-panel
@@ -232,7 +246,7 @@ Advance the six steps by hand. Keep inside and outside in the same places on scr
 
 @body
 
-![Step 6. The pump releases the two potassium ions into the cytoplasm.](assets/lect09c-membranes_2/refreshed/sodium-potassium-pump-step-06.drawn.svg)
+![The pump reopens to the cytoplasm and releases both potassium ions. The three sodium ions remain outside.](assets/lect09c-membranes_2/sodium-potassium-cutaway-06.drawn.svg)
 
 
 @speaker-notes
@@ -407,11 +421,15 @@ Hydrophilic heads face water. Hydrophobic tails meet in the bilayer core.
 
 @body
 
-![A phospholipid bilayer separates molecule groups labeled by polarity and charge, with arrows showing paths across](assets/lect09c-membranes_2/refreshed/openstax-5-8-diffusion.jpg)
+![Across a protein-free lipid bilayer, small nonpolar oxygen crosses readily and small polar water crosses slowly. Larger polar glucose crosses poorly, and charged sodium crosses very poorly. The oxygen arrow shows net movement from the side with more oxygen to the side with less.](repo:biol301/LECT09/djot/assets/lect09c-membranes_2/protein-free-permeability.drawn.svg)
 
 @citation
 
-After [Mariana Ruiz Villareal](https://commons.wikimedia.org/wiki/File:Scheme_simple_diffusion_in_cell_membrane-en.svg) (public domain); [OpenStax](https://openstax.org/books/biology-2e/pages/5-2-passive-transport), CC BY-NC-SA 4.0 (NonCommercial). Access for free at openstax.org.
+Original BIOL 301 course diagram. Reading: [OpenStax Biology 2e, section 5.2](https://openstax.org/books/biology-2e/pages/5-2-passive-transport).
+
+@speaker-notes
+
+Compare O~2~ and Na^+^ to revisit why charge and polarity matter. Water can also cross the bare bilayer, and aquaporins make its passage much faster. Trace the O~2~ arrow from higher to lower concentration. Individual molecules cross both ways, with more crossings toward the side with less O~2~.
 
 === layout: two-panels
 

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1107" height="370" viewBox="8 0 1107 370" role="img" aria-labelledby="title description">
+<title id="title">How one myosin head moves actin</title>
+<desc id="description">A magnified left half sarcomere shows four steps with the myosin backbone fixed. A myosin head holding ADP and phosphate binds an exposed site. The lever swings and slides actin right toward the M line, as a marked actin subunit shows. A fresh ATP detaches the head from actin. Hydrolysis of ATP to ADP and phosphate resets the head for another attachment. The actin filament does not slide back during reset.</desc>
+<metadata>Original BIOL 301 course artwork, December 24, 2026.</metadata>
+<g font-family="Atkinson Hyperlegible Next">
+<defs>
+<g id="actin-segment">
+<path d="M18 148H174M18 159H174" stroke="#076DAD" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="31" cy="147" r="10.5" fill="#84CDFA" stroke="#076DAD" stroke-width="1.8"/>
+<circle cx="57" cy="147" r="10.5" fill="#84CDFA" stroke="#076DAD" stroke-width="1.8"/>
+<circle cx="83" cy="147" r="10.5" fill="#84CDFA" stroke="#076DAD" stroke-width="1.8"/>
+<circle cx="109" cy="147" r="10.5" fill="#84CDFA" stroke="#076DAD" stroke-width="1.8"/>
+<circle cx="135" cy="147" r="10.5" fill="#84CDFA" stroke="#076DAD" stroke-width="1.8"/>
+<circle cx="161" cy="147" r="10.5" fill="#84CDFA" stroke="#076DAD" stroke-width="1.8"/>
+<circle cx="18" cy="160" r="12" fill="#CEEBFD" stroke="#076DAD" stroke-width="2"/>
+<circle cx="44" cy="160" r="12" fill="#CEEBFD" stroke="#076DAD" stroke-width="2"/>
+<circle cx="70" cy="160" r="12" fill="#CEEBFD" stroke="#076DAD" stroke-width="2"/>
+<circle cx="96" cy="160" r="12" fill="#CEEBFD" stroke="#076DAD" stroke-width="2"/>
+<circle cx="122" cy="160" r="12" fill="#CEEBFD" stroke="#076DAD" stroke-width="2"/>
+<circle cx="148" cy="160" r="12" fill="#CEEBFD" stroke="#076DAD" stroke-width="2"/>
+<circle cx="174" cy="160" r="12" fill="#CEEBFD" stroke="#076DAD" stroke-width="2"/>
+<circle cx="96" cy="160" r="12" fill="#043E62" stroke="#043E62" stroke-width="2"/>
+<path d="M96 155L101 160L96 165L91 160Z" stroke="#FFFFFF" stroke-width="1" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="motor-domain">
+<path d="M-11 0Q-3 -9 8 -5Q21 -1 15 12Q12 20 2 21Q-7 22 -14 14Q-18 7 -11 0Z" stroke="#662500" stroke-width="2.1" fill="#FFAE80" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 5Q-3 -1 7 1" stroke="#FFDFCC" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="thick-backbone">
+<path d="M17 238Q32 232 51 232H194Q214 233 226 239V252Q212 257 194 257H51Q29 257 17 251Z" stroke="#B74300" stroke-width="2" fill="#FFAE80" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 241H220" stroke="#FFDFCC" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 249H220" stroke="#B74300" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</defs>
+<text x="17" y="26" fill="#333333" font-size="23" font-weight="600" text-anchor="start">Left half of the sarcomere</text>
+<text x="1056" y="26" fill="#333333" font-size="23" font-weight="600" text-anchor="end">Toward the M line</text>
+<path d="M1066 18H1106M1096 11L1106 18L1096 25" stroke="#333333" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="bind" transform="translate(15 0)">
+<text x="120" y="76" fill="#333333" font-size="30" font-weight="700" text-anchor="middle">Bind</text>
+<path d="M122 240Q122 231 96 193" stroke="#B74300" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M122 236Q118 226 94 193" stroke="#FFAE80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#motor-domain" xlink:href="#motor-domain" transform="translate(96 177)"/>
+<use href="#thick-backbone" xlink:href="#thick-backbone"/>
+<circle cx="122" cy="240" r="5" fill="#FFDFCC" stroke="#662500" stroke-width="1.6"/>
+<use href="#actin-segment" xlink:href="#actin-segment" transform="translate(0 0)"/>
+<text x="120" y="289" fill="#333333" font-size="23" font-weight="500" text-anchor="middle">Myosin with ADP + Pᵢ</text>
+<text x="120" y="317" fill="#333333" font-size="23" font-weight="500" text-anchor="middle">binds an exposed site.</text>
+<text x="8" y="117" fill="#043E62" font-size="21" font-weight="600" text-anchor="start">Actin</text>
+<path d="M31 122V135" stroke="#076DAD" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="211" fill="#662500" font-size="21" font-weight="600" text-anchor="start">Myosin</text>
+<path d="M49 217V228" stroke="#B74300" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M254 204H289M279 197L289 204L279 211" stroke="#666666" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="stroke" transform="translate(294 0)">
+<text x="120" y="76" fill="#333333" font-size="30" font-weight="700" text-anchor="middle">Power stroke</text>
+<path d="M122 240Q122 231 148 193" stroke="#B74300" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M122 236Q118 226 146 193" stroke="#FFAE80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#motor-domain" xlink:href="#motor-domain" transform="translate(148 177)"/>
+<use href="#thick-backbone" xlink:href="#thick-backbone"/>
+<circle cx="122" cy="240" r="5" fill="#FFDFCC" stroke="#662500" stroke-width="1.6"/>
+<use href="#actin-segment" xlink:href="#actin-segment" transform="translate(52 0)"/>
+<text x="120" y="289" fill="#333333" font-size="23" font-weight="500" text-anchor="middle">The lever swings and</text>
+<text x="120" y="317" fill="#333333" font-size="23" font-weight="500" text-anchor="middle">pulls actin toward M.</text>
+<path d="M96 116V136M148 116V136" stroke="#076DAD" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<path d="M96 110H148M138 103L148 110L138 117" stroke="#043E62" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M533 204H568M558 197L568 204L558 211" stroke="#666666" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="detach" transform="translate(573 0)">
+<text x="120" y="76" fill="#333333" font-size="30" font-weight="700" text-anchor="middle">Detach</text>
+<path d="M122 240Q122 231 166 208" stroke="#B74300" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M122 236Q118 226 164 208" stroke="#FFAE80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#motor-domain" xlink:href="#motor-domain" transform="translate(166 192)"/>
+<use href="#thick-backbone" xlink:href="#thick-backbone"/>
+<circle cx="122" cy="240" r="5" fill="#FFDFCC" stroke="#662500" stroke-width="1.6"/>
+<use href="#actin-segment" xlink:href="#actin-segment" transform="translate(52 0)"/>
+<text x="120" y="289" fill="#333333" font-size="23" font-weight="500" text-anchor="middle">Fresh ATP binds myosin.</text>
+<text x="120" y="317" fill="#333333" font-size="23" font-weight="500" text-anchor="middle">The head releases actin.</text>
+</g>
+<path d="M812 204H847M837 197L847 204L837 211" stroke="#666666" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="reset" transform="translate(852 0)">
+<text x="120" y="76" fill="#333333" font-size="30" font-weight="700" text-anchor="middle">Reset</text>
+<path d="M122 240Q122 231 78 208" stroke="#B74300" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M122 236Q118 226 76 208" stroke="#FFAE80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#motor-domain" xlink:href="#motor-domain" transform="translate(78 192)"/>
+<use href="#thick-backbone" xlink:href="#thick-backbone"/>
+<circle cx="122" cy="240" r="5" fill="#FFDFCC" stroke="#662500" stroke-width="1.6"/>
+<use href="#actin-segment" xlink:href="#actin-segment" transform="translate(52 0)"/>
+<text x="120" y="289" fill="#333333" font-size="23" font-weight="500" text-anchor="middle">Myosin splits ATP into</text>
+<text x="120" y="317" fill="#333333" font-size="23" font-weight="500" text-anchor="middle">ADP + Pᵢ and resets.</text>
+</g>
+<path d="M972 333V354H805M329 354H135V334L127 343M135 334L143 343" stroke="#666666" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="567" y="361" fill="#333333" font-size="23" font-weight="600" text-anchor="middle">Repeat while binding sites are exposed</text>
+</g>
+</svg>

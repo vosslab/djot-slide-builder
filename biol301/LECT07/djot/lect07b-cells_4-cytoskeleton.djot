@@ -222,17 +222,38 @@ A typical microtubule wall has 13 protofilaments. Gamma-tubulin ring complexes h
 ![Course schematic shows an Arp2/3-associated actin branch emerging at about 70 degrees](assets/lect07b-cells_4-cytoskeleton/branching.drawn.svg)
 
 === layout: one-panel
+
+# How a Sarcomere Shortens
+
 @body
 
-![Course schematic shows thin actin and thick myosin sliding between Z discs during sarcomere shortening](assets/lect07b-cells_4-cytoskeleton/sarcomere_sliding.drawn.svg)
+![In a shortened sarcomere, the Z discs are closer and the thin actin filaments overlap the thick myosin filament more. The filaments are the same length in both rows.](repo:biol301/LECT07/djot/assets/lect07b-cells_4-cytoskeleton/sarcomere-overlap.drawn.svg)
+
+@citation
+
+Original BIOL 301 course model.
+
+@speaker-notes
+
+Ask students to trace one actin filament from its Z disc to its free tip in both rows. What changed? Compare the Z-to-Z distance and the overlap at the bracket. The filaments keep their lengths as actin slides toward the M line from both sides. The next slide zooms in on one myosin head in the left overlap.
 
 === layout: one-panel
 
-# The Anatomy of a Muscle
+# How One Myosin Head Pulls Actin
 
 @body
 
-![Course schematic traces calcium-regulated myosin binding, the power stroke, and ATP-driven reset](assets/lect07b-cells_4-cytoskeleton/crossbridge_cycle.drawn.svg)
+Ca^2+^ binds troponin. Tropomyosin shifts to expose myosin-binding sites on actin.
+
+![In the left half of a sarcomere, a myosin head grips an exposed actin site and pivots. A marked actin subunit slides toward the M line. ATP binding detaches the head, and ATP hydrolysis resets it.](repo:biol301/LECT07/djot/assets/lect07b-cells_4-cytoskeleton/myosin-crossbridge-stroke.drawn.svg)
+
+@citation
+
+Original BIOL 301 course model.
+
+@speaker-notes
+
+Follow the marked actin subunit while the thick filament stays fixed in this view. The swinging lever moves actin toward the M line on the right. Phosphate release is coupled to the stroke. ADP leaves afterward. Fresh ATP binding detaches this head. ATP hydrolysis resets it. Other myosin heads cycle at different times, so one head can detach while others still grip actin.
 
 === layout: section
 

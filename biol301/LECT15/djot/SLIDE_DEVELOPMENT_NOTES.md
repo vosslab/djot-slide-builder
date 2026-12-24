@@ -7,6 +7,54 @@ OpenStax passages below are by Mary Ann Clark, Jung Choi, and Matthew Douglas (2
 "Asking Students Questions," grounds individual commitment, peer explanation, and revision as
 design rationale.
 
+## December 24, 2026 course artwork
+
+### Receptor models
+
+The BIOL 301 course team drew the receptor models in
+[assets/lect15c-cell_comm_2-reception/](assets/lect15c-cell_comm_2-reception/). They use a common
+membrane cross-section and independently drawn receptor shapes. [OpenStax *Biology 2e*, section 9.1](https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors)
+supplies the concepts. Spring 2024 Lecture 15C pp. 35, 56-60, and 63-65 and Lecture 16C pp. 109 and
+111 supply the earlier GPCR, receptor tyrosine kinase (RTK), and ligand-gated ion channel (LGIC)
+comparisons.
+
+| Current placement | Original BIOL 301 model | What to trace |
+| --- | --- | --- |
+| 15C:11.1 | `gpcr-chain-topology.drawn.svg` | Follow one chain through seven numbered crossings from its extracellular N terminus to its cytosolic C terminus. |
+| 15C:15.1 | `rtk-model-bound-monomers.drawn.svg` | Each separated receptor binds a ligand outside. |
+| 15C:16.1 | `rtk-model-paired-receptors.drawn.svg` | The ligand-bound pair brings the kinase domains close. |
+| 15C:17.1 | `rtk-model-partner-phosphorylation.drawn.svg` | Each kinase transfers phosphate from ATP to an example tyrosine on the partner tail. |
+| 15C:18.1 | `rtk-model-relay-docking.drawn.svg` | An SH2 adaptor docks on one of the phosphorylated tyrosines. |
+| 15C:20.1-22.1 | `lgic-model-closed.drawn.svg`, `lgic-model-open.drawn.svg`, `lgic-model-reset.drawn.svg` | Ligand binding at a side pocket opens a continuous ion path. Ions that crossed remain in the cytosol after closure. |
+| 15C:50.1 and 16C:44.1 | `rtk-model-recap.drawn.svg` | Review the four RTK states in one membrane strip. |
+
+15C:12.1 follows with a folded structure, the BIOL 301 Goodsell Oxillustrate rendering of
+the beta2-adrenergic receptor-Gs complex [PDB 3SN6](https://www.rcsb.org/structure/3SN6).
+The deposited coordinates are CC0 1.0. 16C:45.1 applies the same three LGIC states to a
+[course recap](../../LECT16/djot/assets/lect16c-chapter_8-11-review/lgic-model-recap.drawn.svg).
+
+The earlier course models occupied the same 15C slots. They were `gpcr-seven-transmembrane.drawn.svg`
+(11), `rtk-ligand-binding.drawn.svg`, `rtk-dimerization.drawn.svg`, `rtk-autophosphorylation.drawn.svg`,
+and `rtk-relay-recruitment.drawn.svg` (15-18), `lgic-closed-state.drawn.svg`, `lgic-open-state.drawn.svg`,
+and `lgic-reset-state.drawn.svg` (20-22), and `rtk-activation-review.drawn.svg` (50).
+
+### Phosphate switches
+
+- **15D:3.1, A Phosphate Changes Protein Activity.** OpenAI Codex drew
+  [phosphorylation-opposite-activity.drawn.svg](assets/lect15d-cell_comm_3-transduction/phosphorylation-opposite-activity.drawn.svg)
+  for BIOL 301. Compare increased activity of relay kinase 2 with decreased activity of
+  glycogen synthase after phosphorylation. The model uses qualitative activity states. Discuss
+  free energy for the full coupled reaction. [Glycogen metabolism reference](https://www.ncbi.nlm.nih.gov/books/NBK534820/).
+- **15D:4.1 and 23.1, kinase and phosphatase reactions.** OpenAI Codex drew
+  [phosphate-transfer-and-release.drawn.svg](assets/lect15d-cell_comm_3-transduction/phosphate-transfer-and-release.drawn.svg)
+  for BIOL 301. Follow ATP into and ADP out of the kinase reaction, then water into and inorganic
+  phosphate out of the phosphatase reaction. The same model returns in Study Figures.
+  [OpenStax *Biology 2e*, section 9.2](https://openstax.org/books/biology-2e/pages/9-2-propagation-of-the-signal).
+
+These models replace Neil R. Voss's `phosphorylation-energy.drawn.svg` and `kinase-transfer.drawn.svg`
+at 15D:3.1 and 4.1, and the course team's `phosphorylation-cycle.drawn.svg` at 15D:23.1.
+Spring 2024 Lecture 15D pp. 4-5 and 8 supplied context for the earlier teaching sequence.
+
 ## [lect15b-cell_comm_1-intro.djot](lect15b-cell_comm_1-intro.djot)
 
 Section 9.1, "Signaling Molecules and Cellular Receptors," supports signal types and
@@ -99,7 +147,11 @@ https://www.ncbi.nlm.nih.gov/sites/books/NBK279157/,
 https://pmc.ncbi.nlm.nih.gov/articles/PMC11105013/, and
 https://www.ncbi.nlm.nih.gov/books/NBK11039/. Slide 20 now uses a new calcium-reset drawing to distinguish ATP-powered calcium export and ER
 uptake from mitochondrial uptake driven by inner membrane potential. The linked concept reference is the 2021 Physiological Reviews article, https://journals.physiology.org/doi/10.1152/physrev.00041.2020.
-Slides 22-24 show the staged IP~3~/ER sequence: the ER channel remains closed after IP~3~ forms; IP~3~ binding opens the channel and releases calcium; downstream protein activation produces cellular responses. Slide 21 uses the exact OpenStax *Biology 2e* Figure 9.13 image from the section 9.2 source DOCX (`word/media/rId56.so`; SHA-256
+The earlier source used slides 22-24 for the staged IP~3~/ER sequence. In the live sequence,
+the ER channel remains closed after IP~3~ forms and opens when IP~3~ binds. The subsequent
+channel-block prediction tests which downstream effects depend on calcium release. The preceding
+cleavage slide uses the exact OpenStax *Biology 2e* Figure 9.13 image from the section 9.2 source
+DOCX (`word/media/rId56.so`; SHA-256
 `028778fb1a549260cc3449408508eb508ab40ace86c62bcd8c220cd9405b06ab`); the slide displays the
 OpenStax attribution and license.
 
@@ -111,8 +163,8 @@ OpenStax attribution and license.
 
 ## Spring 2027 course pass
 
-The numbered placements above identify the earlier source. The current sequence uses the headings
-below. Recordings pause before the feedback slides. Students can write, type, work with a
+The deck-by-deck notes and earlier provenance use the previous source order. Find those topics by
+the headings below. Recordings pause before the feedback slides. Students can write, type, work with a
 partner, or check their own written evidence. The question sequence follows Barkley and Major,
 *Interactive Lecturing: A Handbook for College Faculty* (2018), section "Asking Students Questions."
 

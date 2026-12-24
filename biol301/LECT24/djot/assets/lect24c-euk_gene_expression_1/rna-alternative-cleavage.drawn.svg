@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1058" height="370" viewBox="20 48 1058 370" role="img" aria-labelledby="title description">
+<title id="title">Alternative cleavage and polyadenylation</title>
+<desc id="description">A DNA map aligns with a capped pre-mRNA. The cleavage marks are on pre-mRNA at alternative sites in the exon 3 region. Cut A gives mRNA A a shorter final exon. Cut B retains the hatched segment in mRNA B. Both products have a poly(A) tail added to their new 3′ ends.</desc>
+<metadata>Original BIOL 301 course schematic by OpenAI Codex. Widths and positions
+are schematic. See course slide development notes for the teaching references.</metadata>
+
+<defs>
+  <pattern id="variable-hatch" width="13" height="13" patternUnits="userSpaceOnUse">
+    <rect width="13" height="13" fill="#FFD080"/>
+    <path d="M-4 4L4 -4 M0 13L13 0 M9 17L17 9" stroke="#603C00" stroke-width="2" opacity=".65"/>
+  </pattern>
+</defs>
+<g font-family="Atkinson Hyperlegible Next, sans-serif">
+<g id="dna-reference">
+<text x="31" y="92" font-size="28" font-weight="700" text-anchor="start" fill="#333333">DNA</text>
+<path d="M163 79 H1015 M163 87 H1015" fill="none" stroke="#666666" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="232" y="59.5" width="112" height="47" rx="0" fill="#EEEEEE" stroke="#333333" stroke-width="2.6"/>
+<text x="288.0" y="93" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">1</text>
+<rect x="421" y="59.5" width="112" height="47" rx="0" fill="#EEEEEE" stroke="#333333" stroke-width="2.6"/>
+<text x="477.0" y="93" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">2</text>
+<rect x="604" y="59.5" width="335" height="47" rx="0" fill="#EEEEEE" stroke="#333333" stroke-width="2.6"/>
+<text x="674" y="93" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">3</text>
+<rect x="745.4" y="60.9" width="192.2" height="44.2" rx="0" fill="url(#variable-hatch)" stroke="none" stroke-width="2.6"/>
+</g>
+<g id="coordinate-guides">
+<path d="M232 108 V126" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7" opacity=".65"/>
+<path d="M344 108 V126" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7" opacity=".65"/>
+<path d="M421 108 V126" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7" opacity=".65"/>
+<path d="M533 108 V126" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7" opacity=".65"/>
+<path d="M604 108 V126" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7" opacity=".65"/>
+<path d="M939 108 V126" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7" opacity=".65"/>
+</g>
+<path d="M744 108 V126" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7" opacity=".65"/>
+<g id="pre-mrna">
+<text x="31" y="160" font-size="25" font-weight="700" text-anchor="start" fill="#333333">Pre-mRNA</text>
+<text x="184" y="160" font-size="26" font-weight="400" text-anchor="middle" fill="#666666">5′</text>
+<path d="M204 151 L218 138 L232 151 L218 164Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="3.2"/>
+<path d="M232 151 H1015" fill="none" stroke="#460A5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="232" y="127.5" width="112" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
+<text x="288.0" y="161" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">1</text>
+<rect x="421" y="127.5" width="112" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
+<text x="477.0" y="161" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">2</text>
+<rect x="604" y="127.5" width="335" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
+<text x="674" y="161" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">3</text>
+<text x="1040" y="160" font-size="26" font-weight="400" text-anchor="middle" fill="#666666">3′</text>
+<rect x="745.4" y="128.9" width="192.2" height="44.2" rx="0" fill="url(#variable-hatch)" stroke="none" stroke-width="2.6"/>
+<g id="rna-cleavage-a">
+<path d="M736 161 L752 141" fill="none" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M744 172 V180" fill="none" stroke="#460A5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="744" y="204" font-size="25" font-weight="700" text-anchor="middle" fill="#460A5C">Cut A</text>
+</g>
+<g id="rna-cleavage-b">
+<path d="M931 161 L947 141" fill="none" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M939 172 V180" fill="none" stroke="#460A5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="939" y="204" font-size="25" font-weight="700" text-anchor="middle" fill="#460A5C">Cut B</text>
+</g>
+</g>
+<path d="M31 215 H1067" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="early-cut">
+<text x="31" y="260" font-size="25" font-weight="700" text-anchor="start" fill="#333333">mRNA A</text>
+<text x="184" y="260" font-size="26" font-weight="400" text-anchor="middle" fill="#666666">5′</text>
+<path d="M204 251 L218 238 L232 251 L218 264Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="3.2"/>
+<rect x="232" y="227.5" width="112" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
+<text x="288.0" y="261" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">1</text>
+<rect x="344" y="227.5" width="112" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
+<text x="400.0" y="261" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">2</text>
+<rect x="456" y="227.5" width="140" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
+<text x="526.0" y="261" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">3</text>
+<path d="M596 251 H695" fill="none" stroke="#460A5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="611" y="259" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
+<text x="634" y="259" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
+<text x="657" y="259" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
+<text x="680" y="259" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
+<text x="720" y="260" font-size="26" font-weight="400" text-anchor="middle" fill="#666666">3′</text>
+</g>
+<g id="late-cut">
+<text x="31" y="342" font-size="25" font-weight="700" text-anchor="start" fill="#333333">mRNA B</text>
+<text x="184" y="342" font-size="26" font-weight="400" text-anchor="middle" fill="#666666">5′</text>
+<path d="M204 333 L218 320 L232 333 L218 346Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="3.2"/>
+<rect x="232" y="309.5" width="112" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
+<text x="288.0" y="343" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">1</text>
+<rect x="344" y="309.5" width="112" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
+<text x="400.0" y="343" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">2</text>
+<rect x="456" y="309.5" width="335" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
+<text x="526" y="343" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">3</text>
+<rect x="597.4" y="310.9" width="192.2" height="44.2" rx="0" fill="url(#variable-hatch)" stroke="none" stroke-width="2.6"/>
+<path d="M791 333 H890" fill="none" stroke="#460A5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="806" y="341" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
+<text x="829" y="341" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
+<text x="852" y="341" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
+<text x="875" y="341" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
+<text x="915" y="342" font-size="26" font-weight="400" text-anchor="middle" fill="#666666">3′</text>
+</g>
+<path d="M218 347 V376" fill="none" stroke="#666666" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="218" y="403" font-size="25" font-weight="700" text-anchor="middle" fill="#460A5C">5′ cap</text>
+<path d="M841 347 V376" fill="none" stroke="#666666" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="841" y="403" font-size="25" font-weight="700" text-anchor="middle" fill="#460A5C">Poly(A) tail</text>
+</g>
+</svg>

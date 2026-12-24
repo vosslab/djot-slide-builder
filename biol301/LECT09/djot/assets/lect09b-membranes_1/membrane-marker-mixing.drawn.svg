@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="300" viewBox="17 8 1090 300">
+  <title>Mouse and human membrane labels before and after cell fusion</title>
+  <desc>Blue circles label mouse proteins and orange diamonds label human proteins. Two unrolled views of the same fused cell's membrane have matching ends. Right after fusion, circles occupy one half and diamonds occupy the other. Later, both types appear in both halves along the same surface.</desc>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif">
+    <text x="24" y="38" font-size="29" font-weight="700" fill="#333333" text-anchor="start">Before fusion</text>
+    <text x="400" y="38" font-size="29" font-weight="700" fill="#333333" text-anchor="start">Fused cell membrane</text>
+    <text x="400" y="72" font-size="25" font-weight="400" fill="#666666" text-anchor="start">Perimeter laid flat (ends meet)</text>
+    <g id="mouse-cell">
+    <circle cx="85" cy="157" r="46" fill="#EEEEEE" stroke="#666666" stroke-width="3"/>
+    <circle class="mouse-marker" cx="131.0" cy="157.0" r="11" fill="#003FFF"/>
+    <circle class="mouse-marker" cx="117.5" cy="189.5" r="11" fill="#003FFF"/>
+    <circle class="mouse-marker" cx="85.0" cy="203.0" r="11" fill="#003FFF"/>
+    <circle class="mouse-marker" cx="52.5" cy="189.5" r="11" fill="#003FFF"/>
+    <circle class="mouse-marker" cx="39.0" cy="157.0" r="11" fill="#003FFF"/>
+    <circle class="mouse-marker" cx="52.5" cy="124.5" r="11" fill="#003FFF"/>
+    <circle class="mouse-marker" cx="85.0" cy="111.0" r="11" fill="#003FFF"/>
+    <circle class="mouse-marker" cx="117.5" cy="124.5" r="11" fill="#003FFF"/>
+    <text x="85" y="241" font-size="25" font-weight="400" fill="#333333" text-anchor="middle">Mouse cell</text>
+    </g>
+    <text x="161" y="169" font-size="35" font-weight="400" fill="#666666" text-anchor="middle">+</text>
+    <g id="human-cell">
+    <circle cx="238" cy="157" r="46" fill="#EEEEEE" stroke="#666666" stroke-width="3"/>
+    <path class="human-marker" transform="translate(284.0 157.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(270.5 189.5)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(238.0 203.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(205.5 189.5)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(192.0 157.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(205.5 124.5)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(238.0 111.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(270.5 124.5)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <text x="238" y="241" font-size="25" font-weight="400" fill="#333333" text-anchor="middle">Human cell</text>
+    </g>
+    <path d="M310 157h54m-14 -10 14 10-14 10" fill="none" stroke="#333333" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="immediate-hybrid">
+    <text x="400" y="128" font-size="25" font-weight="700" fill="#333333" text-anchor="start">Immediately after fusion</text>
+    <path d="M400 157H1090v22H400Z" fill="#EEEEEE"/>
+    <path d="M400 157H1090M400 179H1090" fill="none" stroke="#666666" stroke-width="3"/>
+    <path d="M403 148l-10 40M1097 148l-10 40" fill="none" stroke="#333333" stroke-width="3"/>
+    <circle class="mouse-marker" cx="420.0" cy="157.0" r="11" fill="#003FFF"/>
+    <circle class="mouse-marker" cx="462.0" cy="157.0" r="11" fill="#003FFF"/>
+    <circle class="mouse-marker" cx="504.0" cy="157.0" r="11" fill="#003FFF"/>
+    <circle class="mouse-marker" cx="547.0" cy="157.0" r="11" fill="#003FFF"/>
+    <circle class="mouse-marker" cx="589.0" cy="157.0" r="11" fill="#003FFF"/>
+    <circle class="mouse-marker" cx="631.0" cy="157.0" r="11" fill="#003FFF"/>
+    <circle class="mouse-marker" cx="674.0" cy="157.0" r="11" fill="#003FFF"/>
+    <circle class="mouse-marker" cx="716.0" cy="157.0" r="11" fill="#003FFF"/>
+    <path class="human-marker" transform="translate(774.0 157.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(816.0 157.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(859.0 157.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(901.0 157.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(943.0 157.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(986.0 157.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(1028.0 157.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(1070.0 157.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    </g>
+    <g id="later-hybrid">
+    <text x="400" y="239" font-size="25" font-weight="700" fill="#333333" text-anchor="start">Later</text>
+    <path d="M400 268H1090v22H400Z" fill="#EEEEEE"/>
+    <path d="M400 268H1090M400 290H1090" fill="none" stroke="#666666" stroke-width="3"/>
+    <path d="M403 259l-10 40M1097 259l-10 40" fill="none" stroke="#333333" stroke-width="3"/>
+    <circle class="mouse-marker" cx="422.0" cy="268.0" r="11" fill="#003FFF"/>
+    <circle class="mouse-marker" cx="456.0" cy="268.0" r="11" fill="#003FFF"/>
+    <path class="human-marker" transform="translate(510.0 268.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <circle class="mouse-marker" cx="550.0" cy="268.0" r="11" fill="#003FFF"/>
+    <circle class="mouse-marker" cx="578.0" cy="268.0" r="11" fill="#003FFF"/>
+    <path class="human-marker" transform="translate(630.0 268.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <circle class="mouse-marker" cx="674.0" cy="268.0" r="11" fill="#003FFF"/>
+    <path class="human-marker" transform="translate(713.0 268.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <circle class="mouse-marker" cx="769.0" cy="268.0" r="11" fill="#003FFF"/>
+    <path class="human-marker" transform="translate(809.0 268.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(844.0 268.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <circle class="mouse-marker" cx="894.0" cy="268.0" r="11" fill="#003FFF"/>
+    <path class="human-marker" transform="translate(925.0 268.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(981.0 268.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <path class="human-marker" transform="translate(1022.0 268.0)" d="M0 -13 13 0 0 13 -13 0Z" fill="#B74300"/>
+    <circle class="mouse-marker" cx="1071.0" cy="268.0" r="11" fill="#003FFF"/>
+    </g>
+  </g>
+</svg>

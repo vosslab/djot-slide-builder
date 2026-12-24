@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1171" height="434" viewBox="1 2 1171 434" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Direct passage through a protein-free lipid bilayer</title>
+  <desc id="figure-description">Four solutes encounter the same lipid bilayer. Small,
+  nonpolar oxygen crosses readily. The example shows net oxygen movement toward the
+  side with lower oxygen concentration. Small, polar water crosses slowly. Larger,
+  polar glucose crosses poorly, and charged sodium ions cross very poorly. The
+  relative crossing rates are schematic.</desc>
+  <defs>
+    <g id="lipid">
+      <path d="M-4 6 C-6 20 -2 32 -6 46 M4 6 C6 22 2 32 7 46" fill="none" stroke="#935D00" stroke-width="2.4" stroke-linecap="round"/>
+      <circle r="8.6" fill="#FFD080" stroke="#935D00" stroke-width="1.75"/>
+    </g>
+    <pattern id="lipid-pairs" width="26" height="120" patternUnits="userSpaceOnUse" x="174" y="178">
+      <use xlink:href="#lipid" transform="translate(13 11)"/>
+      <use xlink:href="#lipid" transform="translate(13 109) scale(1 -1)"/>
+    </pattern>
+    <g id="oxygen" fill="#BFE3DC" stroke="#00775F" stroke-width="2.1">
+      <circle cx="-6.3" r="8.3"/>
+      <circle cx="6.3" r="8.3"/>
+    </g>
+    <g id="water" stroke="#076DAD" stroke-width="1.8">
+      <path d="M-10 7 L0 -1 L10 7" fill="none" stroke-width="3.5"/>
+      <circle cy="-2" r="7.2" fill="#84CDFA"/>
+      <circle cx="-10" cy="7" r="4.6" fill="#FFFFFF"/>
+      <circle cx="10" cy="7" r="4.6" fill="#FFFFFF"/>
+    </g>
+    <g id="glucose">
+      <rect x="-23" y="-16" width="46" height="32" rx="8" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.2"/>
+      <text y="6" fill="#460A5C" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Glc</text>
+    </g>
+    <g id="sodium">
+      <circle r="13.8" fill="#FFDFCC" stroke="#B74300" stroke-width="2.1"/>
+      <path d="M-5 0 H5 M0 -5 V5" fill="none" stroke="#662500" stroke-width="2.7" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#333333">
+    <g id="lane-dividers">
+      <path d="M421 93 V184 M668 93 V184 M915 93 V184 M421 291 V381 M668 291 V381 M915 291 V381" fill="none" stroke="#999999" stroke-width="1.65" stroke-dasharray="4 7"/>
+    </g>
+
+    <g id="same-bilayer">
+      <rect x="174" y="189" width="988" height="98" fill="#FFECCC"/>
+      <rect x="174" y="178" width="988" height="120" fill="url(#lipid-pairs)"/>
+      <path d="M168 180 H158 V297 H168" fill="none" stroke="#935D00" stroke-width="2.3"/>
+      <text x="10" y="232" font-size="25" font-weight="700" fill="#603C00">Protein-free</text>
+      <text x="10" y="261" font-size="25" font-weight="700" fill="#603C00">lipid bilayer</text>
+    </g>
+
+    <g id="oxygen-lane">
+      <text x="297.5" y="38" font-size="34" font-weight="700" text-anchor="middle">O₂</text>
+      <text x="297.5" y="73" font-size="26" fill="#666666" text-anchor="middle">Small, nonpolar</text>
+      <use xlink:href="#oxygen" transform="translate(228 126) rotate(-19)"/>
+      <use xlink:href="#oxygen" transform="translate(252 164) rotate(24)"/>
+      <use xlink:href="#oxygen" transform="translate(270 132) rotate(-25)"/>
+      <use xlink:href="#oxygen" transform="translate(328 135) rotate(24)"/>
+      <use xlink:href="#oxygen" transform="translate(375 123) rotate(-12)"/>
+      <use xlink:href="#oxygen" transform="translate(365 160) rotate(26)"/>
+      <use xlink:href="#oxygen" transform="translate(252 321) rotate(-26)"/>
+      <use xlink:href="#oxygen" transform="translate(361 341) rotate(16)"/>
+      <path d="M298 131 V334" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+      <path d="M298 131 V334" fill="none" stroke="#00775F" stroke-width="6" stroke-linecap="round"/>
+      <path d="M286 330 H310 L298 352 Z" fill="#00775F" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" paint-order="stroke fill"/>
+      <text x="297.5" y="373" font-size="22" font-weight="700" fill="#00775F" text-anchor="middle">Net O₂ movement</text>
+      <text x="297.5" y="421" font-size="29" font-weight="700" fill="#00775F" text-anchor="middle">Crosses readily</text>
+    </g>
+
+    <g id="water-lane">
+      <text x="544.5" y="38" font-size="34" font-weight="700" text-anchor="middle">H₂O</text>
+      <text x="544.5" y="73" font-size="26" fill="#666666" text-anchor="middle">Small, polar</text>
+      <use xlink:href="#water" transform="translate(498 158) rotate(-21)"/>
+      <use xlink:href="#water" transform="translate(580 141) rotate(9)"/>
+      <use xlink:href="#water" transform="translate(614 164) rotate(21)"/>
+      <use xlink:href="#water" transform="translate(492 332) rotate(-14)"/>
+      <use xlink:href="#water" transform="translate(594 329) rotate(14)"/>
+      <path d="M545 132 V336" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-dasharray="8 13"/>
+      <path d="M545 132 V336" fill="none" stroke="#076DAD" stroke-width="5" stroke-linecap="round" stroke-dasharray="8 13"/>
+      <path d="M534 330 H556 L545 350 Z" fill="#076DAD" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" paint-order="stroke fill"/>
+      <text x="544.5" y="421" font-size="29" font-weight="700" fill="#076DAD" text-anchor="middle">Crosses slowly</text>
+    </g>
+
+    <g id="glucose-lane">
+      <text x="791.5" y="38" font-size="34" font-weight="700" text-anchor="middle">Glucose</text>
+      <text x="791.5" y="73" font-size="26" fill="#666666" text-anchor="middle">Larger, polar</text>
+      <use xlink:href="#glucose" transform="translate(716 154)"/>
+      <use xlink:href="#glucose" transform="translate(792 132)"/>
+      <use xlink:href="#glucose" transform="translate(861 156)"/>
+      <path d="M798 157 V337" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-dasharray="5 13" stroke-linecap="round"/>
+      <path d="M798 157 V337" fill="none" stroke="#460A5C" stroke-width="4.5" stroke-dasharray="5 13" stroke-linecap="round"/>
+      <path d="M790 337 L798 347 L806 337" fill="none" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="791.5" y="421" font-size="29" font-weight="700" fill="#460A5C" text-anchor="middle">Little crosses</text>
+    </g>
+
+    <g id="sodium-lane">
+      <text x="1038.5" y="38" font-size="34" font-weight="700" text-anchor="middle">Na⁺</text>
+      <text x="1038.5" y="73" font-size="26" fill="#666666" text-anchor="middle">Charged ion</text>
+      <use xlink:href="#sodium" transform="translate(971 155)"/>
+      <use xlink:href="#sodium" transform="translate(1039 132)"/>
+      <use xlink:href="#sodium" transform="translate(1102 155)"/>
+      <path d="M1032 157 V337" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-dasharray="1 19" stroke-linecap="round"/>
+      <path d="M1032 157 V337" fill="none" stroke="#B74300" stroke-width="4" stroke-dasharray="1 19" stroke-linecap="round"/>
+      <path d="M1026 339 L1032 347 L1038 339" fill="none" stroke="#B74300" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="1038.5" y="421" font-size="29" font-weight="700" fill="#B74300" text-anchor="middle">Barely crosses</text>
+    </g>
+  </g>
+</svg>

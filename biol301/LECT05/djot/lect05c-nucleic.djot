@@ -144,15 +144,25 @@ Look again at the opening pictures. Both have phosphate. Find a base and sugar o
 
 @left
 
-![OpenStax diagram of nucleotide components, five-carbon sugar positions, and DNA and RNA bases](assets/lect05c-nucleic/openstax-3-31.jpg)
+![Haworth projection of free β-D-ribofuranose. Carbon 1′ is marked at the right vertex beside the ring oxygen. The CH₂ carbon outside the ring is at the upper left. Hydroxyls extend from the right vertex, both front vertices, and the carbon outside the ring.](assets/lect05c-nucleic/ribofuranose-numbering.drawn.svg)
 
 @right
 
-- D-ribose in beta-furanose form.
+Start at 1′. Take 15 seconds to number the other carbons in this free β-D-ribofuranose. Follow the carbon–carbon bonds around the ring, then find the carbon outside it.
+
+Which numbered carbons carry OH groups?
+
+=> appear
+
+1′, 2′, 3′, and 5′ each carry an OH.
 
 @citation
 
-OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Access for free at openstax.org.
+BIOL 301 course artwork. See OpenStax, *Biology 2e*, §3.5 for reading.
+
+@speaker-notes
+
+Ask everyone to write the numbers before revealing the answer. Starting at the marked 1′ carbon, trace the carbon–carbon bonds through 2′ and 3′ at the front edge and then to 4′ above them. The CH₂ attached to 4′ is carbon 5′. Point out the ring oxygen as students check their numbering.
 
 === layout: multiple-choice
 
@@ -365,11 +375,25 @@ A base and sugar make a nucleoside. As the chain grows, the 5' phosphate of the 
 
 === layout: one-panel
 
+# Trace A Phosphodiester Linkage
+
 @body
 
-![Two nucleotide sugars connected by a phosphodiester linkage from 3-prime oxygen to 5-prime oxygen](assets/lect05c-nucleic/phosphodiester-linkage.drawn.svg)
+![Two RNA sugars with bases attached at 1′. Both lower right carbons, labeled 2′, have a branch ending in OH. The lower left carbon of the first sugar has a branch through O, P, and O to the CH₂ outside the second ring. A terminal phosphate marks the left 5′ end, and an OH marks the right 3′ end.](assets/lect05c-nucleic/rna-phosphodiester-trace.drawn.svg)
 
-In each link, phosphate connects the 3' oxygen of one sugar to the 5' oxygen of the next.
+Trace the two downward branches from 2′ and 3′ on the first sugar. Which one reaches the second sugar? Write the atoms in order, starting and ending with the numbered carbons.
+
+=> appear
+
+*C3′–O–P–O–C5′.* Both 2′ hydroxyls remain free.
+
+@citation
+
+BIOL 301 course artwork.
+
+@speaker-notes
+
+Give students 15 seconds to write the sequence. Before revealing it, ask a student to point out where the path from 2′ stops. After the reveal, trace the 5′ end to the 3′ end and identify the free OH on carbon 3′ of the second sugar.
 
 === layout: two-panels
 
@@ -457,18 +481,27 @@ Each base pairs with its complement. The strands run in opposite directions, so 
 - RNA uses uracil (U) where DNA uses thymine (T). In RNA, A can pair with U.
 - RNA molecules vary in shape. Transfer RNA folds into a recognizable form.
 
-=== layout: two-panels
+=== layout: one-panel
 
-# DNA And Transfer RNA Show Complementary Pairing
+# Trace the Backbone Through the Fold
 
-@left
+@body
 
-![Schematic DNA duplex and folded transfer RNA with paired regions](assets/lect05c-nucleic/dna-and-trna.drawn.svg)
+![The DNA rails have opposite directions. The tRNA trace starts at 5-prime, runs around the left, lower, and right arms in order, then ends at a 3-prime CCA tail. Dotted lines indicate base pairs. A highlighted rung joins A and U near the top.](assets/lect05c-nucleic/dna-duplex-and-trna-backbone.drawn.svg)
 
-@right
+Trace the tRNA from 5′ to 3′. Do you reach both ends of the highlighted A–U pair along the same backbone?
 
-- *DNA:* the strands run in opposite 5' to 3' directions. Hydrogen bonds join complementary bases.
-- *Transfer RNA:* hydrogen bonds join complementary regions of the same strand. Follow the sugar-phosphate backbone around the fold.
+=> appear
+
+In this DNA duplex, bases pair across two antiparallel strands. In this tRNA, bases pair within one strand.
+
+@citation
+
+Course diagrams based on [PDB 1BNA](https://doi.org/10.2210/pdb1bna/pdb) and [PDB 1EHZ](https://doi.org/10.2210/pdb1ehz/pdb).
+
+@speaker-notes
+
+Give students 20 seconds to trace. Ask them to point to or describe the route before revealing the comparison. Starting at 5-prime, follow the left side of the acceptor stem past A5. Continue around the left, lower, and right arms, then up the right side of the acceptor stem past U68 to the CCA tail. The dotted rungs show pairs held by hydrogen bonds. The tRNA is a flattened model of yeast phenylalanine tRNA that shows selected stem pairs. The terminal A attaches to an amino acid during translation. Point out the opposite 5-prime to 3-prime directions of the two DNA rails.
 
 === layout: one-panel
 

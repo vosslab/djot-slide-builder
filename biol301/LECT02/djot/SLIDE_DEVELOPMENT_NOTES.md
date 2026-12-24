@@ -86,7 +86,7 @@ structures, and reaction atom counts. The traceable production records are the a
 | "Ions In Biology" | [Alessandro e Damiano, Crystals of NaCl][salt-micro], CC BY 4.0, resized to the Wikimedia 1280 x 1268 rendition. |
 | "How Does A Gecko Stick To Glass?" | [Bjørn Christian Tørrissen, Gecko foot on glass][gecko], CC BY-SA 3.0, resized to the Wikimedia 1280 x 1337 rendition. |
 | "Atomic Mass And Electric Charge" | [Johannes Maximilian, Audi e-tron][audi], CC BY-SA 4.0, resized to the Wikimedia 1920 x 1280 rendition of the 3229 x 2153 original. The adjacent study card uses a separate course battery schematic. |
-| "Counting Radiation From A Sample" | [Dean Calma / IAEA Imagebank, scintillation counter][scint], CC BY 2.0, resized to the Wikimedia 1280 x 853 rendition. The tracer workflow and count signal are original course diagrams. |
+| "Counting Radiation From A Sample" | [Dean Calma / IAEA Imagebank, scintillation counter][scint], CC BY 2.0, resized to the Wikimedia 1280 x 853 rendition. This is the real instrument photograph between the course's conceptual tracer readout and illustrative count plot. The former tracer workflow and count-signal diagrams are historical course artwork with no current Djot placements. |
 | "What Does A PET Scanner Detect?" | [Sebastian Gutschmayer et al., research PET/CT Figure 6][pet], CC BY 4.0, cropped from the article. Correct DOI 10.1038/s41597-025-05997-4. The healthy participant study tracks a fluorine-18 tracer. |
 
 In the original PET placement the adjoining gadolinium tile could imply an incorrect tracer.
@@ -99,7 +99,10 @@ Wikimedia rendition matches against the copied originals in `_temp/recording/ear
 The 2024 02B source also provides sequence context for electron shells (pages 26-27 and 41),
 tracers (36-38), hydrogen bonding (55-57), ionic transfer and lattices (68-70 and 76),
 molecular representations and receptors (65 and 85-87), and the water reaction (93).
-The tracer count plot is a model of instrument signal associated with labeled material.
+The tracer readout is a conceptual comparison of label-associated radiation and background;
+the count plot uses illustrative course-model values, not measurements. The retired
+`tracer-lab-workflow.drawn.svg` and `ctx02b39-count-signal.drawn.svg` remain historical
+course sources with no current Djot placements.
 The study route retains the original historical iron distractors alongside the correct
 classification of [spinach as a nonheme-iron source][iron].
 
@@ -188,16 +191,55 @@ in context. The current specimen diagram has no rate or scale claim.
 
 The 2024 02C source documents plant water transport and cells (pages 21 and 24), polarity
 (51), oil, nonpolar contacts, and biomolecule polarity (59-63), ionization (67), solutions
-(73), pH (75), and buffering (80). The new route preserves these ideas. The oil-comparison
-schematic has 14 total water markers in each arrangement. Fewer markers contact the
-associated nonpolar pair. The comparison shows how reducing exposed nonpolar area can
-free surrounding waters. The count belongs to the model.
+(73), pH (75), and buffering (80). The previous course oil-comparison schematic showed fewer
+water markers beside the associated pair than beside the separated units.
+The [current comparison](#december-24-2026-course-artwork) counts exposed edges instead.
 
 The scale illustration in "What Counts As Water Evidence?" is original course artwork
 built around NASA-reported crater size, field width, dates, and the qualitative decrease
 in exposed ice. [Mars PIA12217][mars] documents the crater and [NASA Webb][webb] documents
 atmospheric water vapor on WASP-96 b. The observation evidence supports water in distinct
 forms in those two settings.
+
+## December 24, 2026 course artwork
+
+- **02B:53.1, What Could A Tracer Tell Us?** The BIOL 301 course team drew
+  [tracer-label-readout.drawn.svg](assets/lect02b-ch02-elements/tracer-label-readout.drawn.svg)
+  as a conceptual comparison: matched DNA samples show radiation from a radioactive label
+  adding to the background count, while an unlabeled reference shows background alone. The
+  readouts have no numeric scale. This replaces the historical
+  `tracer-lab-workflow.drawn.svg` placement. Spring 2024 02B pp. 36-38 supply teaching context.
+- **02B:54.1, Counting Radiation From A Sample.** The real liquid scintillation counter
+  photograph remains in use, credited to Dean Calma / IAEA Imagebank, CC BY 2.0, resized.
+  It grounds the conceptual comparison on 02B:53 and precedes the illustrative graph on 02B:55.
+- **02B:55.1, Reading A Count Signal.** The BIOL 301 course team drew
+  [tracer-signal-temperature.drawn.svg](assets/lect02b-ch02-elements/tracer-signal-temperature.drawn.svg)
+  from the nine existing illustrative values at 10-50 °C in 5 °C steps: 1, 2, 1, 7, 16,
+  28, 18, 10, and 1 thousand counts per minute. These are a classroom model, not measured
+  results. The retired `ctx02b39-count-signal.drawn.svg` remains the historical source of
+  those model values and has no current Djot placement.
+- **02B:59.1, Same Element, Different Structures.** The BIOL 301 course team constructed
+  [carbon-bond-patterns.drawn.svg](assets/lect02b-ch02-elements/carbon-bond-patterns.drawn.svg)
+  from atomic coordinates and bonds. Students match the two offset graphite sheets, C60 cage
+  with five- and six-membered rings, and connected diamond lattice with four bonds highlighted
+  at one interior atom. Each projection uses its own scale. The former BIOL 301
+  `carbon-allotropes.drawn.svg` occupied this slot. Spring 2024 02B p. 44 supplies teaching context.
+- **02C:55.1-56.1, Which Arrangement Exposes Less Surface?** The BIOL 301 course team built the
+  [prompt](assets/lect02c-ch03-water/water-facing-edges-prompt.drawn.svg) and
+  [feedback](assets/lect02c-ch03-water/water-facing-edges-reveal.drawn.svg) from equal square units.
+  The separated squares expose 16 unit edges to water. The cluster exposes 8 because each of
+  its four shared sides buries two edges. Heavy solid strokes and dashed seams distinguish
+  exposed edges and buried contacts in the feedback. The perimeter represents solvent-exposed
+  area in this flat model. This activity follows the oil-and-water prediction and replaces the
+  former course `nonpolar-contacts.drawn.svg` in both slots. Spring 2024 02C pp. 61-62 supply context.
+- **02B:40.1 and 47.1, atom and shell diagrams.** The same [OpenStax *Biology 2e* Figures 2.2
+  and 2.6][os21] show two helium electrons in the first Bohr shell and one hydrogen electron in
+  the innermost shell, respectively. The revised descriptions identify the shells, and 02B:47
+  names hydrogen's first-period position. Both figures retain the book's CC BY-NC-SA 4.0 credit.
+- **02C:6.1 and 40.1, water surface observations.** Tim Vickers's water strider and Cory Zanker's
+  needle remain in use as [OpenStax *Biology 2e* Figures 2.18 and 2.16][os22], CC BY-NC-SA 4.0.
+  Vickers also released his [original photograph into the public domain](https://commons.wikimedia.org/w/index.php?title=File:Water_strider.jpg&oldid=1297669187).
+  The slide at 02C:40 now defines surface tension as resistance to increasing surface area.
 
 [checklist]: ../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md
 [os21]: https://openstax.org/books/biology-2e/pages/2-1-atoms-isotopes-ions-and-molecules-the-building-blocks

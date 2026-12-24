@@ -27,37 +27,41 @@ color-theme: genetics
 
 [OpenStax _Biology 2e_, section 9.2](https://openstax.org/books/biology-2e/pages/9-2-propagation-of-the-signal). Access for free at openstax.org.
 
-=== layout: two-panels
+=== layout: big-image
 
-# A Phosphate Changes Protein State
+@image
 
-@left
+![In this model, attaching one phosphate increases the activity of kinase 2 in the relay and decreases glycogen synthase activity.](assets/lect15d-cell_comm_3-transduction/phosphorylation-opposite-activity.drawn.svg)
 
-- In this cascade, adding phosphate activates a kinase.
-- In glycogen synthesis, phosphorylation can reduce glycogen synthase activity.
-- Kinases use ATP. Phosphatases remove phosphate.
+@caption
 
-@right
+*A Phosphate Changes Protein Activity.* A kinase couples phosphate transfer to the conversion of ATP to ADP. Compare the effect on each target.
 
-![Relative free-energy levels of unphosphorylated and phosphorylated protein](assets/lect15d-cell_comm_3-transduction/phosphorylation-energy.drawn.svg)
+@citation
+
+Original BIOL 301 model. Glycogen synthase example from [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK534820/).
 
 @speaker-notes
 
-Ask what happens to enzyme activity when a kinase adds phosphate in each example. Why do the predictions go in opposite directions? The plot compares relative free energies for a model protein. It gives no numerical free energies or activity measurements. Recall energy coupling in Lecture 10B. The effect depends on the protein and where the phosphate goes. Glycogen synthase example: https://www.ncbi.nlm.nih.gov/books/NBK534820/.
+Ask what happens to enzyme activity when a kinase adds phosphate in each example. Why do the activity changes go in opposite directions? Kinase 2 is the relay protein in the model on the upcoming cascade slides. The single P is a symbolic modification and the activity labels are qualitative. Glycogen synthase can be regulated at more than one site. Recall energy coupling in Lecture 10B. Discuss the free-energy change for the full reaction, protein plus ATP to phosphoprotein plus ADP, under the cellular conditions. The change in activity depends on the target and the modified site.
 
-=== layout: two-panels
+=== layout: big-image
 
-# Kinases and Phosphatases
+@image
 
-@left
+![The kinase arrow takes ATP in and releases ADP as the protein gains phosphate. The phosphatase arrow takes water in and releases inorganic phosphate as the protein loses phosphate.](assets/lect15d-cell_comm_3-transduction/phosphate-transfer-and-release.drawn.svg)
 
-![A kinase transfers ATP's terminal phosphate to a protein](assets/lect15d-cell_comm_3-transduction/kinase-transfer.drawn.svg)
+@caption
 
-@right
+*Kinases and Phosphatases.* A kinase transfers ATP's terminal phosphate to a protein. A phosphatase uses water to release inorganic phosphate.
 
-- *Protein kinases* transfer a phosphate from ATP to a protein. This is phosphorylation.
-- *Protein phosphatases* remove a phosphate from a protein. This is dephosphorylation.
-- Whether phosphorylation activates or inhibits a target depends on that protein.
+@citation
+
+Original BIOL 301 model. See [OpenStax _Biology 2e_, section 9.2](https://openstax.org/books/biology-2e/pages/9-2-propagation-of-the-signal).
+
+@speaker-notes
+
+Trace the two reactions. On the kinase arrow, point to ATP entering, ADP leaving, and the attached phosphate. On the phosphatase arrow, point to water entering and inorganic phosphate leaving. Name the two steps phosphorylation and dephosphorylation.
 
 === layout: big-image
 
@@ -313,18 +317,15 @@ Point to the ATP use in the calcium reset drawing. Ligand release or receptor in
 
 # Study Figures for Transduction
 
-=== layout: two-panels
+=== layout: big-image
 
-# Phosphorylation
+@image
 
-@left
+![Kinase transfers phosphate from ATP to a protein and releases ADP. Phosphatase uses water to remove the phosphate and release it as inorganic phosphate.](assets/lect15d-cell_comm_3-transduction/phosphate-transfer-and-release.drawn.svg)
 
-- Many pathways pass the signal through a cascade of protein phosphorylations.
-- Adding or removing a phosphate can switch a protein's activity on or off.
+@caption
 
-@right
-
-![Kinase adds a phosphate to a protein using ATP, and a phosphatase removes it](assets/lect15d-cell_comm_3-transduction/phosphorylation-cycle.drawn.svg)
+*Phosphorylation.* Many pathways pass signals along a cascade of protein phosphorylations. Adding or removing phosphate can increase or decrease a protein's activity.
 
 === layout: two-panels
 

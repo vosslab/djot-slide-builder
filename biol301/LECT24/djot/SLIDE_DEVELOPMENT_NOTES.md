@@ -2,6 +2,60 @@
 
 [IMAGE_REPLACEMENT_CHECKLIST.md](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## December 24, 2026 course artwork
+
+OpenAI Codex drew these original BIOL 301 models. Placement numbers follow the current 24C Djot.
+
+### Albumin and crystallin expression
+
+- **24C:26.1 and 34.1.** `albumin-crystallin-control-elements.drawn.svg` introduces the enhancer,
+  promoter and transcribed region, then asks students to compare the two enhancers. Both include S.
+- **24C:35.1.** `albumin-crystallin-prediction.drawn.svg` supplies different liver and lens
+  activator sets and the same enhancer sites. Give students 30 seconds to predict and 30 seconds
+  to compare or recheck. Ask them to support their answer using the activator inventory and
+  the matching enhancer sites.
+- **24C:36.1.** `albumin-crystallin-reveal.drawn.svg` shows the four possible cell and gene
+  pairings. All three sites are occupied at albumin in liver and crystallin in lens. Only S is
+  occupied in each other pairing. The all-three rule and the high and low transcription
+  outcomes are assumptions and results of this model.
+
+The albumin and crystallin teaching case comes from the Campbell example used on Spring 2024
+24C pp. 37-39. The drawing geometry and element sets were authored for this course. The
+separate five-gene Biology Problems matching exercise reuses `enhance24-matching-genes.svg`
+on 24C:37.1, 39.1, 40.1 and 78.1.
+[OpenStax _Biology 2e_, section 16.4](https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcription-gene-regulation).
+
+The earlier `enhance24-gene-control-elements.svg`, `enhance24-liver-expression.svg`, and
+`enhance24-lens-expression.svg` placements are retired.
+
+### RNA processing and transcript endpoints
+
+- **24C:43.1, Alternative Splicing.** `rna-exon-inclusion.drawn.svg` aligns the exon positions
+  in DNA and pre-mRNA. Compare the 1-2 junction in the 1-2-3 product with 1-3 in the product
+  that skips exon 2.
+- **24C:65.1, Primary RNA Processing.** `rna-primary-to-mature.drawn.svg` aligns the DNA map
+  and capped precursor. Its mature product shows joined exons and a poly(A) tail at the new
+  3&prime; end. The RNA fragment downstream of the cut is separate.
+- **24C:68.1, Troponin T.** `rna-troponin-splice-choice.drawn.svg` shows mature block choices
+  1-2-3-5 and 1-2-4-5 in a five-exon region. Dots mark continuation past each end of the region.
+  Ask students to compare the 2-3 and 2-4 junctions, then contrast mutually exclusive blocks
+  with the generic exon-skipping example on 43. Exon choices follow Watson et al.,
+  _Molecular Biology of the Gene_, 7th ed. (2013), Fig. 14-14, also used in Spring 2024 24C p. 55.
+- **24C:74.1, Alternative Poly-A Tailing.** `rna-alternative-cleavage.drawn.svg` aligns two
+  marked cuts in the precursor to the DNA map. Only the later cut retains the hatched sequence
+  in exon 3. Both products keep the same exon junctions and receive a tail at the cleavage end.
+- **24C:75.1, Alternative Start Sites.** `rna-alternative-start.drawn.svg` traces each DNA start
+  to its RNA cap. The earlier start adds a hatched exon 1 extension. Both products share the
+  downstream junctions and 3&prime; cleavage site.
+
+Spring 2024 24C pp. 47-49 and 57-58 supplied context for primary processing and variable
+endpoints. [OpenStax _Biology 2e_, section 16.5](https://openstax.org/books/biology-2e/pages/16-5-eukaryotic-post-transcriptional-gene-regulation).
+
+The retired `splice24-alternative-isoforms.svg`, `splice24-rna-processing.svg`,
+`splice24-troponin-t.svg`, `splice24-poly-a-sites.svg`, and `splice24-start-sites.svg`
+were course artwork by Neil R. Voss, CC BY 4.0. The current troponin T model uses numbered
+blocks within the displayed region.
+
 ## Active artwork credit inventory
 
 The 24B entries use source slide numbers. The 24C entries use headings and filenames. Artwork
@@ -11,7 +65,11 @@ artwork only.
 
 - **24B course diagrams:** Slides 10, 20, 22-25, 32, 35, 38-39, 43-45, 47-48, 51, and 56-63 use course artwork. The ten active 2026 trp/lac schematics were newly authored by OpenAI Codex for BIOL 301 with `svg-creative-tools/illustrations/biol301/operons.py` and `svg_tools/operons.py`; the legacy artwork remains in the asset folder. Their concepts follow [OpenStax section 16.2](https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation) and [Brown](https://www.ncbi.nlm.nih.gov/sites/books/NBK21115/?report=classic), which are concept sources, not figure licenses. The reproducibility and comparison records are in `_temp/recording/operons/report.md`; no personal license grant is asserted. The diagrams use schematic geometry, a single operator, and relative RNA counts; the lac-on state leaves CAP and glucose unspecified. The prediction graphics leave answers unassigned; the lactose-cleavage and X-Gal reaction drawings were authored for the course refresh, with no personal byline or license grant asserted.
 - **24B external artwork:** Slide 15 uses OpenStax Figure 16.4. Slide 33 uses Figure 16.6. Both are from OpenStax, *Biology 2e*, [book page](https://openstax.org/details/books/biology-2e), CC BY-NC-SA 4.0 (NonCommercial; ShareAlike applies to adaptations). The slide credits identify this license. Slide 36 uses Rich0's "Lac repressor protein bound to DNA," [direct Commons source](https://commons.wikimedia.org/wiki/File:Lac_repressor_protein_bound_to_DNA.png), CC BY-SA 3.0, unchanged. Slide 50 uses NEUROtiker's "X-Gal.svg," [direct Commons source](https://commons.wikimedia.org/wiki/File:X-Gal.svg), public domain as a formula ineligible for copyright, unchanged. Slide 52 uses Stefan Walkowski (Navaho), "Blue-white test," [direct Commons source](https://commons.wikimedia.org/wiki/File:Blue-white_test.jpg), CC BY-SA 4.0, unchanged.
-- **24C course diagrams:** The `enhance24-*` and `splice24-*` assets illustrate transcription, enhancer matching, RNA processing, and other regulation. For the `splice24-*` diagrams, the contemporaneous `_temp/biol301_refresh/public/full/24Csplice/notes.md` explicitly credits Neil R. Voss, CC BY 4.0. For enhancer geometry and labels, `_temp/biol301_refresh/public/full/24Cenhancer/notes.md` records authorship by OpenAI Codex for BIOL 301. The enhancer exercise uses data from Neil R. Voss, Biology Problems, [exercise](https://biologyproblems.org/) and [license](https://biologyproblems.org/license/), CC BY 4.0. OpenStax supplies concept readings.
+- **24C course diagrams:** The active `splice24-*` drawings credit Neil R. Voss, CC BY 4.0.
+  The `enhance24-matching-genes.svg` geometry and labels were authored by OpenAI Codex for
+  BIOL 301. Its exercise data credit Neil R. Voss, Biology Problems, CC BY 4.0.
+  [Biology Problems exercise source](https://biologyproblems.org/),
+  [license](https://biologyproblems.org/license/).
 - **24C chromatin diagrams:** *Euchromatin and Heterochromatin*, *Histone Acetylation*,
   *Chromatin Structure Regulation*, and *Histone Tails and Chromatin Acetylation* use
   original BIOL 301 vectors from
@@ -96,7 +154,7 @@ copied. The standalone transfer task and key are in
 
 Older archive comparisons traced some previous 24C figures to Pearson pages, but those source-page crops are not the active course diagrams documented above. Current active artwork and source gaps are described in the credit inventory.
 
-The RNA-processing sequence uses `splice24-nuclear-stages.svg`, `splice24-mrna-fates.svg`, and `splice24-regulation-summary.svg`. They connect chromatin access, transcription, RNA processing, mRNA degradation or translation, protein processing, and protein degradation. The figures are schematic: ordering organizes concepts while regulatory and molecular activities can overlap. Neil R. Voss authored these diagrams under CC BY 4.0, as recorded in `_temp/biol301_refresh/public/full/24Csplice/notes.md`.
+The RNA-processing sequence uses `splice24-nuclear-stages.svg`, `splice24-mrna-fates.svg`, and `splice24-regulation-summary.svg`. They connect chromatin access, transcription, RNA processing, mRNA degradation or translation, protein processing, and protein degradation. The figures are schematic and the regulatory and molecular activities can overlap. Neil R. Voss authored these diagrams under CC BY 4.0.
 
 The lead-in, the Cell 1 and Cell 2 tasks, and the study block reuse `enhance24-matching-genes.svg`. The pattern data come from the cited Biology Problems exercise under CC BY 4.0; the diagram geometry and labels were authored by OpenAI Codex for BIOL 301, with no additional license grant asserted. The RNA-processing sequence uses `splice24-splice-comparisons.svg` to compare exon skipping and intron retention. OpenStax section 16.5 supports the concept.
 

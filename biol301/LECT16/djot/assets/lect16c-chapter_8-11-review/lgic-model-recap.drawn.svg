@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1176" height="475" viewBox="4 0 1176 475" role="img" aria-labelledby="title description">
+<title id="title">Closed, open, and reset states of a ligand-gated ion channel</title>
+<desc id="description">A free ligand leaves the pore shut. The ligand binds to a lateral pocket and ions pass through the opened pore. The ligand leaves, the pore closes, and previously passed ions remain below the membrane.</desc>
+<defs>
+<pattern id="bilayer-lipids" width="23" height="60" x="0" y="185" patternUnits="userSpaceOnUse">
+<path d="M10 9v11 l-3 5 M14 9v11 l3 4 M10 51v-11 l-3 -5 M14 51v-11 l3 -4" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="12" cy="4" r="4.6" fill="#FFFFFF" stroke="#999999" stroke-width="1.4"/>
+<circle cx="12" cy="56" r="4.6" fill="#FFFFFF" stroke="#999999" stroke-width="1.4"/>
+</pattern>
+<marker id="navy-arrow" markerWidth="12" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 5.5 L0 11 Z" fill="#003366" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="orange-arrow" markerWidth="12" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 5.5 L0 11 Z" fill="#B74300" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="purple-arrow" markerWidth="12" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 5.5 L0 11 Z" fill="#460A5C" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/></marker>
+</defs>
+<g font-family="Atkinson Hyperlegible Next, sans-serif">
+<g id="plasma-membrane" transform="">
+<rect x="14" y="181" width="115.54000000000002" height="68" rx="8" fill="#EEEEEE"/>
+<rect x="18" y="185" width="107.54000000000002" height="60" fill="url(#bilayer-lipids)"/>
+<rect x="320.46" y="181" width="173.08000000000004" height="68" rx="8" fill="#EEEEEE"/>
+<rect x="324.46" y="185" width="165.08000000000004" height="60" fill="url(#bilayer-lipids)"/>
+<rect x="684.46" y="181" width="173.07999999999993" height="68" rx="8" fill="#EEEEEE"/>
+<rect x="688.46" y="185" width="165.07999999999993" height="60" fill="url(#bilayer-lipids)"/>
+<rect x="1048.46" y="181" width="121.53999999999996" height="68" rx="8" fill="#EEEEEE"/>
+<rect x="1052.46" y="185" width="113.53999999999996" height="60" fill="url(#bilayer-lipids)"/>
+</g>
+<text x="19" y="28" text-anchor="start" font-size="25" font-weight="700" fill="#666666">Schematic model</text>
+<text x="19" y="86" text-anchor="start" font-size="26" font-weight="700" fill="#003366">Outside</text>
+<text x="19" y="372" text-anchor="start" font-size="26" font-weight="700" fill="#003366">Cytosol</text>
+<g id="stage-1" transform="translate(-205.0 39) scale(0.86)">
+<path d="M464 104 C450 87 431 83 419 84 C410 83 405 88 400 93 C412 98 425 102 422 114 C420 127 408 132 396 127 L383 122 C360 140 355 173 365 194 C375 215 371 238 366 259 C356 292 375 317 404 324 C429 331 454 320 468 303 C483 284 484 267 488 247 C493 230 500 228 500 220 V204 C500 192 487 184 481 165 C477 140 474 115 464 104 Z" fill="#CCE6FF" stroke="#003366" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M536 104 C550 88 572 81 590 88 C621 99 643 132 641 161 C640 177 637 186 633 197 C625 218 629 239 634 259 C644 292 625 317 596 324 C571 331 546 320 532 303 C517 284 516 267 512 247 C507 230 500 228 500 220 V204 C500 192 513 184 519 165 C523 140 526 115 536 104 Z" fill="#80C0FF" stroke="#003366" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M370 163 C369 176 372 185 375 194" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M628 158 C628 171 626 181 622 192" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="487" cy="59" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M482 59h10 M487 54v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="545" cy="45" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M540 45h10 M545 40v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="579" cy="70" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M574 70h10 M579 65v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(351 82) scale(1)"><path d="M-15 -8 Q-13 -17 -4 -16 L8 -13 Q17 -11 16 -2 L12 8 Q9 16 0 15 L-10 12 Q-17 10 -17 2 Z" fill="#FFAE80" stroke="#B74300" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M-6 -8 L5 -5" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+</g>
+<g id="stage-2" transform="translate(159.0 39) scale(0.86)">
+<path d="M464 104 C450 87 431 83 419 84 C410 83 405 88 400 93 C412 98 425 102 422 114 C420 127 408 132 396 127 L383 122 C360 140 355 173 365 194 C375 215 371 238 366 259 C356 292 375 317 404 324 C429 331 454 320 468 303 C462 289 462 269 464 248 C466 222 466 205 464 188 C462 170 472 148 471 132 C470 120 468 111 464 104 Z" fill="#CCE6FF" stroke="#003366" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M536 104 C550 88 572 81 590 88 C621 99 643 132 641 161 C640 177 637 186 633 197 C625 218 629 239 634 259 C644 292 625 317 596 324 C571 331 546 320 532 303 C538 289 538 269 536 248 C534 222 534 205 536 188 C538 170 528 148 529 132 C530 120 532 111 536 104 Z" fill="#80C0FF" stroke="#003366" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M370 163 C369 176 372 185 375 194" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M628 158 C628 171 626 181 622 192" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="487" cy="59" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M482 59h10 M487 54v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="545" cy="45" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M540 45h10 M545 40v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="579" cy="70" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M574 70h10 M579 65v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(400 108) scale(1)"><path d="M-15 -8 Q-13 -17 -4 -16 L8 -13 Q17 -11 16 -2 L12 8 Q9 16 0 15 L-10 12 Q-17 10 -17 2 Z" fill="#FFAE80" stroke="#B74300" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M-6 -8 L5 -5" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+<path d="M489 99 V338" fill="none" stroke="#460A5C" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#purple-arrow)"/>
+<circle cx="513" cy="151" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M508 151h10 M513 146v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="511" cy="215" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M506 215h10 M511 210v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="511" cy="273" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M506 273h10 M511 268v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="485" cy="365" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M480 365h10 M485 360v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="534" cy="391" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M529 391h10 M534 386v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="568" cy="350" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M563 350h10 M568 345v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="stage-3" transform="translate(523.0 39) scale(0.86)">
+<path d="M464 104 C450 87 431 83 419 84 C410 83 405 88 400 93 C412 98 425 102 422 114 C420 127 408 132 396 127 L383 122 C360 140 355 173 365 194 C375 215 371 238 366 259 C356 292 375 317 404 324 C429 331 454 320 468 303 C483 284 484 267 488 247 C493 230 500 228 500 220 V204 C500 192 487 184 481 165 C477 140 474 115 464 104 Z" fill="#CCE6FF" stroke="#003366" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M536 104 C550 88 572 81 590 88 C621 99 643 132 641 161 C640 177 637 186 633 197 C625 218 629 239 634 259 C644 292 625 317 596 324 C571 331 546 320 532 303 C517 284 516 267 512 247 C507 230 500 228 500 220 V204 C500 192 513 184 519 165 C523 140 526 115 536 104 Z" fill="#80C0FF" stroke="#003366" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M370 163 C369 176 372 185 375 194" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M628 158 C628 171 626 181 622 192" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="487" cy="59" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M482 59h10 M487 54v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="545" cy="45" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M540 45h10 M545 40v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="579" cy="70" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M574 70h10 M579 65v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(330 55) scale(1)"><path d="M-15 -8 Q-13 -17 -4 -16 L8 -13 Q17 -11 16 -2 L12 8 Q9 16 0 15 L-10 12 Q-17 10 -17 2 Z" fill="#FFAE80" stroke="#B74300" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M-6 -8 L5 -5" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+<path d="M375 96 Q354 72 349 61" fill="none" stroke="#B74300" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#orange-arrow)" stroke-dasharray="8 6"/>
+<circle cx="485" cy="365" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M480 365h10 M485 360v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="534" cy="391" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M529 391h10 M534 386v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="568" cy="350" r="13.5" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.8"/><path d="M563 350h10 M568 345v10" fill="none" stroke="#460A5C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M369 129 H439" fill="none" stroke="#003366" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#navy-arrow)"/>
+<path d="M731 129 H801" fill="none" stroke="#003366" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#navy-arrow)"/>
+<text x="225" y="425" text-anchor="middle" font-size="36" font-weight="700" fill="#003366">Closed</text>
+<text x="225" y="459" text-anchor="middle" font-size="28" font-weight="400" fill="#333333">Ligand free</text>
+<text x="589" y="425" text-anchor="middle" font-size="36" font-weight="700" fill="#003366">Open</text>
+<text x="589" y="459" text-anchor="middle" font-size="28" font-weight="400" fill="#333333">Ligand bound</text>
+<text x="953" y="425" text-anchor="middle" font-size="36" font-weight="700" fill="#003366">Closed again</text>
+<text x="953" y="459" text-anchor="middle" font-size="28" font-weight="400" fill="#333333">Ligand released</text>
+</g>
+</svg>

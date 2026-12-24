@@ -2,6 +2,79 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## December 24, 2026 course artwork
+
+- **13B:21.1, linear electron flow.** The BIOL 301 course team drew
+  [linear-electron-energy.drawn.svg](assets/lect13b-photo1-intro/refresh/linear-electron-energy.drawn.svg)
+  with Codex as a qualitative energy plot. Students follow one route from water to NADP&#8314;
+  through two photon-driven rises and predict where sustained flow stalls if only PSII receives
+  light. The fall between the photosystems supplies energy for the proton gradient. The adjacent
+  membrane schematic locates the reactions. The references are *Campbell Biology*, 12th ed.,
+  Concept 10.3, Fig. 10.14 (pp. 197-198), and [OpenStax *Biology 2e*, section 8.2][os82].
+- **13C:12.1, 13.1, 19.1, and 20.1, Engelmann's experiment.** The BIOL 301 course team
+  drew [engelmann-observation.drawn.svg](assets/lect13c-photo2-light/engelmann-observation.drawn.svg)
+  as the updated qualitative model of prism-separated light along one algal filament, with
+  illustrative aerobic bacteria gathered near blue-violet and red and scattered elsewhere.
+  The same image supports the observation, explanation, relationship, and no-prism prediction prompts at all
+  four positions. Ask students to locate the clusters before inferring what the alga released;
+  the answer remains in the following vote. The former `engelmann-filament.drawn.svg` is
+  historical course artwork and has no current Djot placements. Engelmann's early-1880s
+  action-spectrum studies and 1883 account used motile, oxygen-seeking bacteria as indirect
+  evidence of relative oxygen release, not bacterial growth (see the retained historical
+  references below and the Spring 2024 lecture context, pp. 20-25). This qualitative model
+  is separate from 13C:21.1, which plots measured pigment absorption data and selected values.
+- **13C:21.1, pigment absorption at 480 nm.** The BIOL 301 course team's
+  [measured-pigment-absorption.drawn.svg](assets/lect13c-photo2-light/refresh/measured-pigment-absorption.drawn.svg)
+  gives students a shared scale and a guide at 480 nm. They read the dotted beta-carotene and
+  solid chlorophyll *a* curves, compare estimates, and explain why D is correct after the click.
+  The dashed curve represents chlorophyll *b*. Alt text and speaker notes give selected values
+  for verbal graph reading. The plotted standards were measured in acetone solutions, so a leaf
+  action spectrum requires separate photosynthesis measurements.
+
+### Pigment data and processing
+
+Lesley A. Clementson and Bozena Wojtasiewicz (2019), *Dataset on the absorption characteristics
+of extracted phytoplankton pigments*, *Data in Brief* 24, 103875, supplies the measurements.
+Appendix A gives chlorophyll *a* and *b* in 90% acetone and beta-carotene in 100% acetone.
+The authors used a Cintra 404 dual-beam UV-visible spectrophotometer with 1 cm quartz cuvettes
+and a corresponding solvent blank. The original course graph uses the article's
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) data. The accompanying
+[clementson-wojtasiewicz-2019-pigment-absorption.csv](assets/lect13c-photo2-light/refresh/clementson-wojtasiewicz-2019-pigment-absorption.csv)
+is a CC BY 4.0 subset of the same dataset, DOI [10.1016/j.dib.2019.103875](https://doi.org/10.1016/j.dib.2019.103875).
+
+The CSV keeps the source wavelength and mass-specific absorption pairs from 399-752 nm for
+`Chlorophyll-a` and `Chlorophyll-b` in the [chlorophyll table (mmc3.txt)](https://ars.els-cdn.com/content/image/1-s2.0-S2352340919302264-mmc3.txt)
+and `B,B-carotene` in the [carotenoid table (mmc2.txt)](https://ars.els-cdn.com/content/image/1-s2.0-S2352340919302264-mmc2.txt).
+The plot sorts each series by wavelength, subtracts its linearly interpolated value at 750 nm,
+and connects the observations within the 400-720 nm plotting window using straight segments.
+The window boundaries and 480 nm readings also use linear interpolation. All three series use
+the same absorption coefficient per unit mass concentration (m&sup2;/mg), with 0-0.06 m&sup2;/mg
+ticks and the original relative amplitudes. At 480 nm, chlorophyll *a*, chlorophyll *b*, and
+beta-carotene give 0.00034, 0.00573, and 0.04916 m&sup2;/mg, respectively.
+
+### Earlier placements and retained credits
+
+- **13B:21.1.** The retired `photosystem-energy.drawn.svg` adapted A. Rao, K. Ryan, and S.
+  Fletcher (Texas A&M University), [OpenStax *Biology 2e*, Figure 8.17][os82],
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The new energy plot
+  has independent geometry and uses the textbook section as a conceptual reference.
+- **OpenStax Figure 8.14.** The 480 nm question formerly used this artwork at 13C:21.1.
+  The full figure remains on 13C:5.1 (*Which Pigments Absorb Which Wavelengths?*), 13D:18.1
+  (*Pigments Broaden Light Capture*), and 16C:33.1 (review), in each deck's local asset folder.
+  13D:17.1 (*Chlorophyll Structure*) retains its separately credited crop of panel a.
+  Those placements credit A. Rao, K. Ryan, A. Tag, S. Fletcher, and A. Hawkins (Texas A&M
+  University), [OpenStax *Biology 2e*, section 8.2][os82] (local PDF p. 243),
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+  Plants in Action remains the source for the separate leaf-action comparison.
+- **13C:12.1, 13.1, 19.1, and 20.1.** The retained current image is the original BIOL 301
+  course illustration `engelmann-observation.drawn.svg`, with independent artwork and a
+  qualitative distribution of aerobic bacteria along prism-separated light bands. The retired
+  `engelmann-filament.drawn.svg` remains as historical course artwork with no current Djot
+  placements. Engelmann's early-1880s action-spectrum studies and 1883 account used clusters
+  of motile, oxygen-seeking bacteria as indirect evidence of relative oxygen release, not
+  bacterial growth (https://www.life.illinois.edu/govindjee/Part3/35_HangarterStarchPics.pdf;
+  https://onlinelibrary.wiley.com/doi/10.1002/lob.10470).
+
 ## December 23, 2026 course revision
 
 The current decks use OpenStax *Biology 2e* sections 8.1-8.2. Campbell Biology, 12th ed.,
@@ -47,11 +120,8 @@ sequence and its slide numbers. Use the headings in this section to locate curre
   with photoautotrophs. The revision keeps the organism comparison and distinguishes
   vent microbes that get energy by oxidizing inorganic chemicals. The two examples use CO&#x2082;
   as a carbon source. [NOAA Ocean Exploration, Chemosynthesis Fact Sheet](https://oceanexplorer.noaa.gov/wp-content/uploads/2023/02/chemosynthesis-fact-sheet.pdf).
-- **13B, Photosystem Energy.** `photosystem-energy.drawn.svg` is a course schematic of electron
-  energy changes adapted from Rao, Ryan, and Fletcher, Texas A&M University, in [OpenStax,
-  *Biology 2e*, section 8.2, Figure 8.17](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis),
-  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at
-  openstax.org.
+- **13B, Photosystem Energy.** The December 23 schematic and its Figure 8.17 credit are recorded
+  in the [December 24 artwork entry](#december-24-2026-course-artwork).
 - **13B, Light Reactions After The Isotope Evidence.** Slide 22 and 14C slide 8 share the original
   BIOL 301 vector `refresh/thylakoid-light-reactions.drawn.svg`, authored with Codex. Its lumen is
   above the membrane, and the aqueous stroma is below it. The solid electron route connects
@@ -102,13 +172,9 @@ sequence and its slide numbers. Use the headings in this section to locate curre
   amplitude and progressively shorter periods. It preserves the old classroom image's
   color ordering and wavelength relationship. The old raster and BPQ generator contain no
   image artwork used in the new paths. The BPQ question credit applies to the exercise text.
-- **13C and 13D, Figure 8.14.** The OpenStax pigment structure/absorption artwork is by Rao,
-  Ryan, Tag, Fletcher, and Hawkins, Texas A&M, CC BY-NC-SA 4.0. In 13C it appears on
-  "Which Pigments Absorb Which Wavelengths?" and one study question with the
-  spectrum. In 13D it appears on "Pigments Broaden Light Capture" with a separately credited
-  cropped structure detail on "Chlorophyll Structure." Plants in Action supplies values
-  for the adjoining course action-spectrum diagrams and receives its own citation.
-  [OpenStax, section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis).
+- **13C and 13D, Figure 8.14.** The December 23 sequence used the OpenStax figure for the
+  480 nm study question as well as the overview, study, and review placements recorded in the
+  [December 24 artwork entry](#december-24-2026-course-artwork).
 - **13D, Which Molecule Supplies Released O&#x2082;?** The post-break comparison summarizes the
   tracer inference in two rows. It compares enrichment above the ordinary oxygen-18
   abundance and is a teaching summary. Oxygen-18 labels the oxygen atoms. The existing
@@ -182,7 +248,10 @@ sequence and its slide numbers. Use the headings in this section to locate curre
 
 ## [lect13c-photo2-light.djot](lect13c-photo2-light.djot)
 
-The pigment-spectrum question asks students to compare the OpenStax Figure 8.14 curves: carotenoids absorb near 480 nm where chlorophyll *a* absorbs little. Its click-reveal gives that observation. The separate leaf quantum-yield peak numbers were removed from this question because they do not establish the cause of differences between spectra; the following wavelength-band question retains its own Plants in Action source and values.
+The earlier pigment-spectrum question used OpenStax Figure 8.14 to compare carotenoid and
+chlorophyll *a* absorption at 480 nm, then revealed the answer on a click. The
+[December 24 revision](#december-24-2026-course-artwork) retains the comparison with measured
+pigment data. The following wavelength-band question retains its own Plants in Action values.
 
 The peak comparison identifies 437 and 672 nm as photosystem II reaction-center chlorophyll *a* values, with leaf action results from separate measurements. [Plants in Action 2e section 1.2.2](https://asps.org.au/publications/plants-in-action/edition2/content/122-chlorophyll-absorption-and-photosynthetic-action-spectra.html) reports different values for purified chlorophyll in ether. The comparison remains a student prompt followed by separate feedback.
 
@@ -209,20 +278,13 @@ The peak comparison identifies 437 and 672 nm as photosystem II reaction-center 
   oxygen-seeking bacteria as indirect evidence of relative oxygen release, not bacterial growth
   (https://www.life.illinois.edu/govindjee/Part3/35_HangarterStarchPics.pdf;
   https://onlinelibrary.wiley.com/doi/10.1002/lob.10470).
-- Figures and decisions - The Spring 2024 PDF was consulted for teaching order. The
-  recovered Pearson transmittance figure is not referenced by current Djot. Current spectra
-  artwork is listed below; OpenStax Figure 8.13 is the figure used for the visible spectrum.
-  The Djot's approximate wavelength labels and the OpenStax image endpoints are preserved as
-  described above.
+- Figures and decisions - The Spring 2024 PDF supplied the teaching order and a recovered
+  Pearson transmittance figure for reference. The earlier visible-spectrum slide used OpenStax
+  Figure 8.13 and was replaced in the December 23 revision.
 - Transfer - "13C - What light does a leaf absorb?" and its worked answer are in
   [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md) and
   [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md). Its supplied transmittance data support a
   pigment inference, not a photosynthetic-rate claim. Its stages total 5 minutes.
-- Active spectra artwork - Current Djot slides 15 and 21-22, 28-29 use OpenStax images
-  `assets/lect13c-photo2-light/openstax-8-13.jpg` and
-  `openstax-8-14-absorption-spectra.jpg`, plus course-drawn comparisons. The former recovered
-  Pearson transmittance figure is not referenced. The OpenStax and Plants in Action credits
-  and data limits are recorded below.
 
 ## [lect13d-photo3-light_reactions.djot](lect13d-photo3-light_reactions.djot)
 
@@ -261,7 +323,7 @@ The peak comparison identifies 437 and 672 nm as photosystem II reaction-center 
   electron transport slide used Figure 7.12 under the same license. Both source files remain
   in the asset archive.
 
-### Active artwork credits
+### Earlier artwork credits
 
 - 13B OpenStax images: Figure 8.2 (source slide 4), Figure 4.8b (slide 8), and Figure 8.6 (slides 10 and repeated placements 13 and 22) are credited OpenStax, *Biology 2e*, CC BY-NC-SA 4.0 including NonCommercial. Direct sources: [section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis) and [section 4.3](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells). Figure 8.2 retains its source panel credits: Steve Hillebrand/USFWS; "eutrophication&hypoxia"/Flickr; NASA; University of Washington/NOAA; Mark Amend/UAF/NOAA. These extracted images are unchanged. Figure 8.6 was extracted from the local figure source and is unmodified. Other external 13B images used unchanged: Juan Carlos Fonseca Mata, Elodea chloroplast micrograph, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Chloroplasts_-_Microscopic_view_of_Elodea_canadensis.jpg), CC BY-SA 4.0 (slide 7); and3k and caper437, Anemone chloroplast TEM, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Chloroplast_in_leaf_of_Anemone_sp_TEM_30000x.png), CC BY-SA 3.0 (slides 12-13); KarlGaff, Canadian Pond Weed Leaf Tip, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Canadian_Pond_Weed_Leaf_Tip.jpg), CC BY 4.0 (slide 27). The slide 13 composite pairs unchanged source images; the composite layout is course artwork.
 - In the earlier 13B deck, slides 6, 9, and 11 used `leaf-cutaway.drawn.svg`,
@@ -269,13 +331,14 @@ The peak comparison identifies 437 and 672 nm as photosystem II reaction-center 
   `photosynthesis-stage-1.drawn.svg` through `photosynthesis-stage-4.drawn.svg`. The inventory
   lists these as new drawings, which is the evidence for treating these placements as course
   diagrams; OpenStax section 8.1 informed facts only.
-- 13C external artwork: current Djot slide 15 uses unchanged OpenStax Figure 8.13, adapted
-  from NASA; current slides 21-22 and 28-29 use unchanged OpenStax Figure 8.14, CC BY-NC-SA
-  4.0 including NonCommercial. Sources: [section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis)
-  and [NASA spectrum chart](https://imagine.gsfc.nasa.gov/science/toolbox/spectrum_chart.html).
+- 13C external artwork: the earlier sequence used unchanged OpenStax Figure 8.13 (slide 15),
+  adapted from NASA, and Figure 8.14 among the spectra slides (21-22 and 28-29), CC BY-NC-SA
+  4.0. The earlier inventory also lists Figure 8.14 at 13D:6 and 16C:78. The December 24 entry
+  records the new placements. Sources are [OpenStax section 8.2][os82] and the
+  [NASA spectrum chart](https://imagine.gsfc.nasa.gov/science/toolbox/spectrum_chart.html).
   Plants in Action 2e section 1.2.2, [source page](https://asps.org.au/publications/plants-in-action/edition2/content/122-chlorophyll-absorption-and-photosynthetic-action-spectra.html),
   supplies reported peak locations for course-drawn graphics; no graph artwork or continuous
-  data is copied. Current Djot course graphics include `wave-properties.drawn.svg`,
+  data is copied. Course graphics in the earlier sequence include `wave-properties.drawn.svg`,
   `wavelength-energy.drawn.svg`, `red-light-leaf.drawn.svg`, `green-light-leaf.drawn.svg`,
   `chloroplast-light-paths.drawn.svg`, `transmittance-method.drawn.svg`,
   `three-panel-wavelength-evidence.drawn.svg`, and `engelmann-filament.drawn.svg` (slides
@@ -300,3 +363,5 @@ The peak comparison identifies 437 and 672 nm as photosystem II reaction-center 
   [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md) and
   [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md). Its individual, comparison, and revision
   stages total 5 minutes.
+
+[os82]: https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis

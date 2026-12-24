@@ -2,6 +2,25 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## December 24, 2026 course artwork
+
+The BIOL 301 course team drew both ATP teaching models. The cited readings support mechanisms.
+Ion marks and the slide's thermodynamic values are illustrative.
+
+- **10B:18.1** uses `atp-pump-ion-transfer.drawn.svg`. Find where ATP acts and follow one
+  ringed ion from lower to higher concentration as the carrier changes shape. The released
+  ADP and pump-bound phosphate remain on the ATP side. The 09C pump sequence gives the
+  mechanism context. The 10B:19 feedback covers pump reset and compares separate ATPase action.
+- **10B:20.1** uses `atp-energy-and-matter.drawn.svg`. Follow energy from food breakdown to
+  cellular work and out as heat. A parallel route tracks ATP to hydrolysis and returns ADP
+  and inorganic phosphate to ATP synthesis.
+  [OpenStax, *Biology 2e*, section 6.3](https://openstax.org/books/biology-2e/pages/6-3-the-laws-of-thermodynamics),
+  [section 6.4](https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate).
+
+The earlier course drawings `cellular_work.drawn.svg` and `energy_cycle.drawn.svg` preserve the
+former 10B:18.1 and 10B:20.1 placements. Spring 2024 pp. 61-62 document the earlier sequence.
+The adjacent glutamine coupling drawing `atp_coupling.drawn.svg` remains in use at 10B:17.1.
+
 ## [lect10b-energy.djot](lect10b-energy.djot)
 
 ### December 2026 fresh course pass
@@ -68,9 +87,10 @@ to apply to the named assets where they are used in the new sequence.
   figures. The free-energy-system and energy-examples figures are active original course diagrams
   at `assets/lect10b-energy/free-energy-system.drawn.svg` and
   `assets/lect10b-energy/free-energy-examples.drawn.svg`; they replace older Pearson figures whose
-  SVG source files remain inactive in the assets folder. The adapted glutamine-coupling and
-  transport/mechanical-work figures are also replaced by active original course diagrams,
-  `atp_coupling.drawn.svg` and `cellular_work.drawn.svg`; the older Pearson SVGs are inactive.
+  SVG source files remain inactive in the assets folder. The earlier refresh replaced two
+  Pearson figures with the course drawings `atp_coupling.drawn.svg` and
+  `cellular_work.drawn.svg`. See the
+  [December 24 artwork record](#december-24-2026-course-artwork) for current placements.
   ATP hydrolysis uses the labeled OpenStax Biology 2e Figure 6.13 image from the archived section
   6.4 DOCX media; its bytes match the local figure index SHA-256
   `fd03f4a0d3bdfcf1da066ad7e85359e1d357731b70baf8a628775379cd5db69c`.
@@ -87,9 +107,18 @@ to apply to the named assets where they are used in the new sequence.
 
 ### Active figure provenance by source slide
 
-Current Djot uses 30 placements across 28 unique assets. Source slide groups are 4-11, 15, 18, 22-23, 27-29, 38-43, 47-48, 53-55, 59-61, 63, and 65-66. The figures in these groups are original course diagrams by Neil R. Voss, except for the identified textbook image below. The original diagrams are not copied OpenStax figures; the OpenStax sections are conceptual reading sources. Course-drawn topics include energy definition and pathways, metabolism, polymer dehydration/hydrolysis, diver/bear/sled/coaster examples, entropy and living order, free-energy examples, reaction-coordinate plots, respiration/photosynthesis, water reservoirs, ATP structure and coupling, cellular work, and energy cycles. Repeated uses of an asset share one provenance record. The original polymer drawings remain course artwork.
+The earlier source used 30 placements across 28 unique assets. Then-slide groups were 4-11, 15,
+18, 22-23, 27-29, 38-43, 47-48, 53-55, 59-61, 63, and 65-66. The refresh records credit Neil R.
+Voss for the course illustrations in this sequence and OpenStax for Figure 6.13. Course-drawn
+topics include energy definition and pathways, metabolism, polymer dehydration and hydrolysis,
+entropy, free energy, reaction-coordinate plots, respiration and photosynthesis, ATP coupling,
+and cellular work.
 
-- Source slide 65: `openstax-atp-figure-6-13.jpg`, the OpenStax Biology 2e Figure 6.13 image, extracted from the local section 6.4 DOCX. SHA-256 `fd03f4a0d3bdfcf1da066ad7e85359e1d357731b70baf8a628775379cd5db69c` matches `_temp/biol301_refresh/book-contact/figure_index.tsv`. Direct source: [OpenStax Biology 2e, section 6.4](https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate). The source index reports no separate art credit in the supplied caption. It is an exact-byte textbook image; no image alteration is recorded beyond placement scaling. The credit identifies OpenStax and CC BY-NC-SA 4.0, including NonCommercial, and access at openstax.org.
+- Source slide 65 now corresponds to 10B:16.1. The OpenStax *Biology 2e* Figure 6.13 image,
+  `openstax-atp-figure-6-13.jpg`, also appears on 05C:19.1. Its SHA-256 is
+  `fd03f4a0d3bdfcf1da066ad7e85359e1d357731b70baf8a628775379cd5db69c`. The supplied caption has
+  no separate artist credit. OpenStax is credited under CC BY-NC-SA 4.0. The file preserves
+  the textbook pixels. [OpenStax, *Biology 2e*, section 6.4](https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate).
 - Original course illustrations were informed by assigned OpenStax sections [6.1](https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism), [6.2](https://openstax.org/books/biology-2e/pages/6-2-potential-kinetic-free-and-activation-energy), [6.3](https://openstax.org/books/biology-2e/pages/6-3-the-laws-of-thermodynamics), and [6.4](https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate). Those links support concepts and do not imply the drawings reproduce OpenStax artwork.
 - Two reaction-coordinate SVGs on source slides 41 and 47 are original course drawings. OpenStax Biology 2e section 6.2, Figure 6.9 informed the reaction-coordinate concept only; neither SVG copies that figure. Reaction progress is the horizontal axis, not time; no numerical values or reaction mechanism are implied. Matching plots use shared axes and labels, and distinguish activation energy from signed endpoint free-energy change.
 

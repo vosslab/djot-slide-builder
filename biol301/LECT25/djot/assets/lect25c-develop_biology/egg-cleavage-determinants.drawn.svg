@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="523" height="565" viewBox="10 5 523 565" role="img" aria-labelledby="title desc">
+<title id="title">Cytoplasmic determinants at the first cleavage</title><desc id="desc">Model of a fertilized egg with three round determinants left of the cleavage plane and two diamond-shaped determinants right of it. The daughter cells retain all five determinants at matching positions. Their nuclei carry the same genes and can express different ones.</desc>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="19" y="37" fill="#043E62" font-size="29" font-weight="700" text-anchor="start">Fertilized egg</text>
+<ellipse cx="279" cy="149" rx="191" ry="89" fill="#CEEBFD" stroke="#043E62" stroke-width="4"/>
+<path d="M279 54 V244" fill="none" stroke="#666666" stroke-width="2.5" stroke-dasharray="5 6"/>
+<text x="357" y="44" fill="#333333" font-size="23" font-weight="700" text-anchor="start">Cleavage plane</text>
+<path d="M349 40 H315 L279 72" fill="none" stroke="#666666" stroke-width="2"/>
+<circle cx="279" cy="72" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
+<ellipse cx="279" cy="149" rx="45" ry="39" fill="#FFFFFF" stroke="#043E62" stroke-width="2.9"/>
+<path d="M255 141 H303" fill="none" stroke="#666666" stroke-width="2.2"/>
+<rect x="276" y="138" width="12" height="6" rx="1" fill="#FFFFFF" stroke="#666666" stroke-width="1.7"/>
+<path d="M255 157 H303" fill="none" stroke="#666666" stroke-width="2.2"/>
+<rect x="276" y="154" width="12" height="6" rx="1" fill="#FFFFFF" stroke="#666666" stroke-width="1.7"/>
+<circle cx="134" cy="129" r="10" fill="#80FFE5" stroke="#00775F" stroke-width="3"/>
+<circle cx="166" cy="107" r="10" fill="#80FFE5" stroke="#00775F" stroke-width="3"/>
+<circle cx="150" cy="176" r="10" fill="#80FFE5" stroke="#00775F" stroke-width="3"/>
+<path d="M399 100 L410 111 399 122 388 111 Z" fill="#FFD080" stroke="#935D00" stroke-width="3"/>
+<path d="M421 162 L432 173 421 184 410 173 Z" fill="#FFD080" stroke="#935D00" stroke-width="3"/>
+<text x="338" y="207" fill="#043E62" font-size="22" font-weight="700" text-anchor="start">Nucleus</text>
+<path d="M331 200 H319 L313 174" fill="none" stroke="#666666" stroke-width="2"/>
+<circle cx="313" cy="174" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
+<path d="M279 248 V286" fill="none" stroke="#043E62" stroke-width="3.3"/>
+<path d="M272 282 L279 294 286 282 Z" fill="#043E62" stroke="none" stroke-width="0"/>
+<text x="298" y="274" fill="#043E62" font-size="23" font-weight="400" text-anchor="start">First division</text>
+<text x="19" y="317" fill="#043E62" font-size="29" font-weight="700" text-anchor="start">Daughter cells</text>
+<g id="two-cell-embryo">
+<path d="M279 327 C236 311 169 324 133 343 C74 372 75 427 126 455 C165 476 238 489 279 469 Z" fill="#CEEBFD" stroke="#043E62" stroke-width="4"/>
+<path d="M279 327 C322 311 389 324 425 343 C484 372 483 427 432 455 C393 476 320 489 279 469 Z" fill="#CEEBFD" stroke="#043E62" stroke-width="4"/>
+<circle cx="134" cy="379" r="10" fill="#80FFE5" stroke="#00775F" stroke-width="3"/>
+<circle cx="166" cy="357" r="10" fill="#80FFE5" stroke="#00775F" stroke-width="3"/>
+<circle cx="150" cy="426" r="10" fill="#80FFE5" stroke="#00775F" stroke-width="3"/>
+<path d="M399 350 L410 361 399 372 388 361 Z" fill="#FFD080" stroke="#935D00" stroke-width="3"/>
+<path d="M421 412 L432 423 421 434 410 423 Z" fill="#FFD080" stroke="#935D00" stroke-width="3"/>
+<ellipse cx="211" cy="399" rx="45" ry="39" fill="#FFFFFF" stroke="#043E62" stroke-width="2.9"/>
+<path d="M187 391 H235" fill="none" stroke="#043E62" stroke-width="3.8"/>
+<rect x="208" y="388" width="12" height="6" rx="1" fill="#CEEBFD" stroke="#043E62" stroke-width="1.7"/>
+<path d="M187 407 H235" fill="none" stroke="#666666" stroke-width="2.2"/>
+<rect x="208" y="404" width="12" height="6" rx="1" fill="#FFFFFF" stroke="#666666" stroke-width="1.7"/>
+<ellipse cx="347" cy="399" rx="45" ry="39" fill="#FFFFFF" stroke="#043E62" stroke-width="2.9"/>
+<path d="M323 391 H371" fill="none" stroke="#666666" stroke-width="2.2"/>
+<rect x="344" y="388" width="12" height="6" rx="1" fill="#FFFFFF" stroke="#666666" stroke-width="1.7"/>
+<path d="M323 407 H371" fill="none" stroke="#043E62" stroke-width="3.8"/>
+<rect x="344" y="404" width="12" height="6" rx="1" fill="#CEEBFD" stroke="#043E62" stroke-width="1.7"/>
+<text x="173" y="516" fill="#00775F" font-size="26" font-weight="700" text-anchor="middle">Gene A on</text>
+<text x="385" y="516" fill="#935D00" font-size="26" font-weight="700" text-anchor="middle">Gene B on</text>
+<path d="M173 490 V480 L193 436" fill="none" stroke="#666666" stroke-width="2"/>
+<circle cx="193" cy="436" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
+<path d="M385 490 V480 L365 436" fill="none" stroke="#666666" stroke-width="2"/>
+<circle cx="365" cy="436" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
+</g>
+<text x="279" y="556" fill="#333333" font-size="23" font-weight="400" text-anchor="middle">Same genome in both cells</text>
+</g>
+</svg>

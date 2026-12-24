@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="644" height="530" viewBox="74 15 644 530" role="img" aria-labelledby="title desc">
+  <title id="title">Membranes in an animal cell section</title>
+  <desc id="desc">The plasma membrane traces the whole cell. Within it, a double nuclear envelope surrounds the DNA-bearing nucleus. Cytosol fills the space around the nucleus and the folded mitochondrion.</desc>
+  <metadata>BIOL 301 course illustration. Animal-cell contour and mitochondrion adapted from animal-cell-section-guide.drawn.svg. Anatomy reference: OpenStax Biology 2e, section 4.3.</metadata>
+  <g id="anatomy" stroke-linecap="round" stroke-linejoin="round">
+    <path id="plasma-membrane" d="M108 123 C158 57 243 43 325 52 C420 60 486 87 564 118 C629 143 662 201 668 278 C674 339 653 379 654 430 C654 499 650 548 603 585 C556 622 461 632 381 619 C295 605 244 625 173 598 C102 572 68 522 66 453 C64 404 76 373 71 324 C63 247 70 178 108 123 Z" transform="translate(20 36) scale(1 0.8)" fill="#EEEEEE" stroke="#003366" stroke-width="7"/>
+    <g id="nucleus">
+      <path id="outer-nuclear-membrane" d="M134 203 C132 157 161 124 207 118 C253 110 290 132 307 166 C318 186 320 210 310 232 C295 264 266 280 225 282 C171 286 137 257 134 203 Z" fill="#BFE3DC" stroke="#004D3E" stroke-width="4.8"/>
+      <path id="inner-nuclear-membrane" d="M146 202 C144 164 168 134 209 129 C248 123 281 141 296 172 C306 190 308 208 300 226 C287 252 262 268 224 271 C177 274 150 249 146 202 Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="4"/>
+      <path id="chromatin" d="M171 181 C178 173 184 174 191 181 S204 189 212 179 S225 167 230 172 M168 198 C175 195 182 203 184 212 M188 226 C196 231 205 224 209 216 M209 199 C209 206 214 209 220 211 M250 229 C255 222 264 225 270 219" fill="none" stroke="#460A5C" stroke-width="4"/>
+    </g>
+    <g id="mitochondrion" transform="translate(542 389) rotate(-13) scale(1.55)">
+      <path id="outer-mitochondrial-membrane" d="M-53 0 C-51 -17 -31 -29 -12 -25 C7 -21 13 -18 30 -22 C46 -25 56 -14 54 2 C51 20 31 27 12 25 C-6 23 -17 18 -30 21 C-45 23 -55 14 -53 0 Z" fill="#FFDFCC" stroke="#662500" stroke-width="3.5"/>
+      <path id="folded-inner-mitochondrial-membrane" d="M-45 0 C-44 -8 -34 -19 -23 -18 C-18 -18 -16 -15 -18 -9 L-22 1 C-24 7 -18 10 -14 5 L-7 -12 Q-5 -18 -1 -15 L5 -13 C8 -12 9 -9 7 -6 L3 6 C1 11 7 13 10 9 L18 -8 C20 -13 24 -13 28 -14 C32 -15 35 -14 33 -10 L29 0 C28 5 33 7 36 3 L40 -7 Q42 -10 45 -8 Q48 -4 46 3 C42 15 27 19 13 17 C-4 15 -15 12 -29 14 C-38 15 -46 10 -45 0 Z" fill="#FFD080" stroke="#662500" stroke-width="2.6"/>
+    </g>
+  </g>
+  <g id="leaders" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path id="plasma-membrane-leader" d="M550 55 L584 130.4" stroke="#003366"/>
+    <path id="nuclear-envelope-leader" d="M355 159 H343 L307 166" stroke="#004D3E"/>
+    <path id="dna-leader" d="M224 198 H215 L209 199" stroke="#460A5C"/>
+    <path id="mitochondrion-leader" d="M565 443 L568.85 422.57" stroke="#662500"/>
+  </g>
+  <g id="labels" font-family="Atkinson Hyperlegible Next" font-weight="650" font-size="30">
+    <text x="445" y="45" fill="#003366">Plasma membrane</text>
+    <text x="367" y="168" fill="#004D3E">Nuclear envelope</text>
+    <text x="234" y="206" font-size="25" fill="#460A5C">DNA</text>
+    <text x="274" y="353" text-anchor="middle" fill="#333333">Cytosol</text>
+    <text x="545" y="472" text-anchor="middle" fill="#662500">Mitochondrion</text>
+  </g>
+</svg>

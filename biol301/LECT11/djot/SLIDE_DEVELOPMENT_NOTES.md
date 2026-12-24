@@ -115,16 +115,20 @@
   ATP formed, net ATP, NADH, and pyruvate and correct the claim that 6 invested plus 12 formed
   means 18 net ATP. They write for 3 minutes, compare for 3, and revise for 2. Adjacent
   "Glycolysis ATP Balance: Feedback" gives 6 ATP used, 12 formed, 6 net, 6 NADH, and 6
-  pyruvate, explaining why investment is subtracted. On slide 65, let students predict the
+  pyruvate, explaining why investment is subtracted. On 11C20, let students predict the
   first-half accounting before the on-click reveal, then check that steps 1 and 3 spend 2 ATP,
   all six carbons are in two GAP, and no payoff ATP has yet been made. The slide's ledger is
   deliberately simplified to carbon and ATP/ADP accounting; it does not balance protons.
 - Figures and decisions - the local 2024 PDF supports the original sequence and question/reveal order. Recovered legacy figures remain only where named below; replaced Pearson figures are not the provenance of current art. The molecule-order key retains the DHAP-to-GAP branch. PFK, not enolase, is named as the main rate-limiting control point. The cover maps to OpenStax Chapter 7.
-- Step 9 figure - source slide 80 uses `enolase_highlights.drawn.svg`, a course-original Ferrum static still, labeling 2-phosphoglycerate, phosphoenolpyruvate, enolase, water, and the reaction arrow. The source PDF page 72 supports the step-9 sequence and two-molecule-per-glucose stoichiometry. No Pearson image pixels are in the new figure and no external art license is claimed. Water leaves each 2-phosphoglycerate while phosphate remains on PEP; per glucose, 2 PEP and 2 H2O form. ATP is made at step 10 when pyruvate kinase transfers phosphate from PEP to ADP. This is energetic bookkeeping, not an organic reaction mechanism.
+- Step 9 figure. 11C86 uses `enolase_highlights.drawn.svg`, an original course Ferrum illustration
+  of 2-phosphoglycerate dehydration. The 2024 lecture PDF, p. 72, documents the sequence and
+  two-molecule-per-glucose stoichiometry. The drawing shows the net reaction, with phosphate
+  remaining on PEP and one water released per 2-phosphoglycerate. Both molecules of PEP continue
+  to step 10, where pyruvate kinase transfers phosphate to ADP.
 
 ### Active figure provenance by source slide
 
-- “Glycolysis ATP Balance: Feedback” pairs the class's three-glucose table with
+- "Glycolysis ATP Balance: Feedback" (11C27) pairs the class's three-glucose table with
   [an original BIOL 301 diagram](assets/lect11c-glycolysis/carbon-split-atp.drawn.svg) drawn
   from the one-glucose accounting in this deck. Each circle counts a carbon. The fork groups
   cleavage and the DHAP-to-GAP conversion. The two investment reactions together spend two ATP
@@ -133,9 +137,20 @@
   drawing on source slides 41, 45, 47, and 49. It compares carbon oxidation numbers from methane
   to carbon dioxide with molecular structures at each position. [Glycolysis net yield](assets/lect11c-glycolysis/glycolysis-net-yield.drawn.svg)
   is an original BIOL 301 drawing on source slides 9, 57, 60, and 93. It tracks carbon through
-  the split and accounts for ATP, NADH, and pyruvate per glucose. The drawings use no external
-  artwork. Lecture 16C reuses both drawings.
-- Earlier OpenStax inventory: source slides 4-5, 7-10, 22-23, 26-28, 30-34, 43, 45-46, 49-50, 52-53, 55-58, 60-61, 63-64, 66, 68-69, 71, 73-75, 77-79, and 82 were recorded as repeated, focused, or summary views of OpenStax Chapter 7 artwork. Identified figure sources include Figure 7.19 (respiration-stage overview; no individual creator credit in the current caption) and Figures 7.8-7.9 (step pathway figures; no separate art credit in indexed captions). The direct source for glycolysis figures is [OpenStax Biology 2e, section 7.2](https://openstax.org/books/biology-2e/pages/7-2-glycolysis), and for Figure 7.19 it is [section 7.6](https://openstax.org/books/biology-2e/pages/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways). SHA-256 values for extracted 7.2, 7.7, 7.8, and 7.9 match `_temp/biol301_refresh/book-contact/figure_index.tsv`. The extracted source media are textbook art with CC BY-NC-SA 4.0 attribution, including NonCommercial and OpenStax access attribution. Focus wrappers add step-specific focus rings to the underlying OpenStax artwork.
+  the split and accounts for ATP, NADH, and pyruvate per glucose. Identical copies appear on
+  16C19 and 16C20, respectively.
+- Retained OpenStax artwork. Figure 7.3 is the NAD redox illustration at 11C13. Figures 7.8
+  and 7.9 give phase context at 11C18 and 61 (investment) and 11C21 (payoff). Figure 7.19 is
+  the respiration overview at 11C7, with hidden repeats at 11C31, 32, 58, and 59. The indexed
+  captions give no separate figure artist for these assets. The live slides retain OpenStax
+  credits and free-access attribution. [Section 7.1](https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems),
+  [section 7.2](https://openstax.org/books/biology-2e/pages/7-2-glycolysis),
+  [section 7.6](https://openstax.org/books/biology-2e/pages/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways),
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- The earlier OpenStax inventory used prior slide numbering. It recorded repeated, focused,
+  or summary views on slides 4-5, 7-10, 22-23, 26-28, 30-34, 43, 45-46, 49-50, 52-53, 55-58,
+  60-61, 63-64, 66, 68-69, 71, 73-75, 77-79, and 82. The archival SHA-256 matches for extracted
+  Figures 7.2, 7.7, 7.8, and 7.9 are in `_temp/biol301_refresh/book-contact/figure_index.tsv`.
 - Historical raster credits for the eight replaced placements: `openstax-figure7-2-redox.png`
   was Figure 7.2, credited to Ryan, Rao, and Fletcher, Texas A&M, from
   [OpenStax Biology 2e, section 7.1](https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems).
@@ -143,11 +158,18 @@
   from [section 7.2](https://openstax.org/books/biology-2e/pages/7-2-glycolysis). Both carry
   [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 - New course diagrams: `redox-leo.drawn.svg`, `sodium-chlorine-transfer.drawn.svg`, `isomerase-industry.drawn.svg`, `gap-energy-profile.drawn.svg`, and `thioester-coupling.drawn.svg` are original course drawings. They explain the redox mnemonic, ionic transfer, industry process, free-energy profile, and coupling, respectively; no third-party artwork is embedded. No license is claimed for a source concept alone.
-- Molecule figures on slides 36 and 95-97: first-party vector renderings, not published figure art. Quiz intermediates were rendered from exact SMILES chemistry inputs in Ferrum and saved as CDML; stereobonds were added from SMILES stereochemistry. The structures preserve near-neutral carboxylates/phosphate oxyanions, the 1,3-bisphosphoglycerate acyl phosphate, and matching alpha anomers. Nicotine, NAD+/NADH, and FAD/FADH2 use RDKit renderings; only the redox-active cofactor ring is shown for NAD and FAD, with R indicating the attached ribose/ribityl remainder. No PubChem image pixels were copied. PubChem CIDs are structure references; source-specific terms for cached records were not verified, so these redraws are not described as CC licensed. Exact direct links and each CID are in `assets/lect11c-glycolysis/mol11-notes.md` and `mol11-redox-notes.md`.
-- The remaining focus views, Figures 7.8-7.9 step panels, respiration-stage view, and NAD redox
-  view use OpenStax-derived raster or vector wrapper media with on-slide citations. The nine
-  embedded-image SVG wrappers retain source media and transparent canvas. Steps 1-8 and 10 carry
-  OpenStax attribution. Step 9 remains the course drawing.
+- The molecule practice at 11C24 and 97-102 uses original Ferrum drawings from exact SMILES
+  inputs. Editable CDML and added stereobonds record the inputs. The structures show near-neutral
+  carboxylates and phosphate oxyanions, the 1,3-bisphosphoglycerate acyl phosphate, and matching
+  alpha anomers. At 11C52, the original nicotine and FAD/FADH2 vectors use RDKit geometry.
+  The center NAD+/NADH panel is the [December 24 course drawing](#december-24-2026-course-artwork).
+  The two cofactor panels show their redox-active rings, with R marking the remainder of the
+  cofactor. PubChem CIDs identify chemical structures. The source-specific terms for the cached
+  records were unverified. [mol11-notes.md](assets/lect11c-glycolysis/mol11-notes.md).
+- The nine former `openstax-stageNN-focus.image.svg` wrappers for steps 1-8 and 10 embedded
+  Figures 7.8-7.9 on transparent canvases and overlaid step-specific focus rings. Their
+  placements are retired. The local source files preserve OpenStax's textbook artwork under
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 - Step 7 and 10 comparisons are new course-authored prompts using only the relevant donor and ATP hydrolysis values from Lucien Bettendorff and Pierre Wins (2026), [Table 2](https://doi.org/10.3390/molecules31020242), *Molecules* 31, 242 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Values are standard biochemical hydrolysis free energies at pH 7 and 298 K, not actual cellular free energies. Reversing ATP hydrolysis and adding donor hydrolysis estimates standard transfer changes of -18.9 kJ/mol for step 7 and -31.4 kJ/mol for step 10; actual values depend on conditions. Each prompt precedes its step figure and answer. The familiar course practice and instructor key below provide the standalone transfer.
 
 - Transfer - the 11C case and key are in [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md)
@@ -158,7 +180,10 @@
 
 - Live route: in 11B, teach through "Feedback Inhibition In A Pathway" and the next isoleucine figure, then jump to "Key Takeaways." The intervening "Study Route: Enzyme Extensions" contains chemical-reaction review, cooperativity and caspase extensions, and additional summary figures. In 11C, teach through the quiz-preparation cue, then jump over "Study Route: Redox and Glycolysis Steps" to "Summary." That block retains redox review, all ten individual reaction-step figures and the molecule-matching activity for independent study. The live sequence retains the first-half ledger, PFK, GAPDH, the three-glucose exercise and its feedback, and the missing-branch transfer. The initial first-half prediction precedes the payoff figure. These routes are planning estimates, not observed delivery times; the study block is still visible in distributed slides.
 - 11B course art: the four `cycle-owned-stage-{1,2,3,4}.drawn.svg` files are original course schematics. The prior figure was inspected for the sequence; the enzyme and substrate shapes are schematic, not molecular structures. `chemical-reaction.drawn.svg`, `isobutane.drawn.svg`, and `n-butane.drawn.svg` are course drawings based on the reaction concept and known connectivity; restored butane images were inspected for identity, not traced. `energy-lettered.drawn.svg` adapts the course `energy-paired` curve with axis titles and barrier/change arrows, without numeric values.
-- The following other SVGs were created for the course or recovered from local course drafts, informed by the slide text and restored course illustrations. First-half files were normalized and the footer was removed from `maltase-cycle` so its caption stays editable. Recovered drafts have no separately recorded external license. The list does not include the historical cat schematic. The allosteric cooperativity graph uses source-style V0 and S labels without numeric ticks; the caspase-state drawing is schematic, not an atomic rendering, and identifies PDB entries 3E4C, 1ICE, and 2FQQ.
+- The following December 23 inventory records SVGs created for the course or recovered from local
+  course drafts. First-half files were normalized and the footer was removed from `maltase-cycle`
+  so its caption stays editable. Recovered drafts have no separately recorded external license.
+  Four listed placements were [retired on December 24](#december-24-2026-course-artwork).
 
   `maltase-cycle`, `substrate-approaches`, `competitive-inhibitor`, `sucrose-sucrase`, `energy-barrier`, `energy-paired`, `product-formation`, `temperature-ph`, `pepsin-chymotrypsin-ph`, `ph-optimum`, `temperature-optimum`, `temperature-denaturation`, `albumen-denaturation-sequence`, `protein-refolding`, `allosteric-site`, `inhibitor-comparison`, `pathway-regulation`, `metabolic-network-v2`, `protein-association-allosteric`, `allosteric-states`, `allosteric-cooperativity-source-labels`, `cooperative-binding`, `allosteric-regulator-states`, `caspase-states-v2`, `feedback-control`, `branched-feedback`, `metabolic-network-organisms-v2`, `metabolic-network-human-v2` (all `.drawn.svg` in `assets/lect11b-enzymes/`). Production records: `_temp/biol301_refresh/public/full/11Bfirst/notes.md`, `11Blast/notes.md`, and `11Bcycle/notes.md`. The records support course authorship, not an individual byline; some art predates this pass.
 - The two cat placements use the unmodified photograph "Siamés gata" by AnuPrieto, Wikimedia Commons, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Siam%C3%A9s_gata.jpg. It replaces the previously held schematic based on an unidentified source photo. The visible face, ears, forelimb and tail are described; not all paws are visible. See `_temp/recording/res11/report.md` for verified provenance.
@@ -171,3 +196,72 @@
   [OpenStax section 7.4](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation),
   [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 - Correction to the earlier Figure 7.19 note: the current 7.19 caption has no individual creator credit. Mikael Häggström is credited for Figure 7.18, not 7.19. The earlier caption corrections also credited Rao and Ryan for Figure 7.7, Ryan, Rao, and Fletcher for Figure 7.2, and Rao, Ryan, Tag, Hawkins, and Fletcher for the former Figure 6.21 placement, all Texas A&M. See `_temp/recording/OS69/report.md`.
+
+## December 24, 2026 course artwork
+
+### Enzyme regulation and structures
+
+- 11B:65.1, 11B:87.1, and 11B:89.1 use original BIOL 301 course team models. At 11B65,
+  `allosteric-regulators-fit.drawn.svg` lets students compare how one substrate fits two empty
+  active sites when separate distal pockets are occupied. At 11B87,
+  `cooperative-first-substrate.drawn.svg` shows the first binding event and the resulting contour
+  change at the second, still empty site. The 11B86 curves illustrate qualitative initial-rate
+  responses to substrate concentration. The cupincin dots at 11B48-49 come from measured assays.
+  At 11B89, `allosteric-inhibitor-fit.drawn.svg` compares the 11B65 enzyme model with and without
+  its distal inhibitor. The prompt leads from a change in the model's remote active-site contour
+  to observed ligand positions in caspase-1 at 11B90. The 11B73-74 branch and isoleucine examples
+  give feedback-inhibition context. [OpenStax, *Biology 2e*, section 6.5](https://openstax.org/books/biology-2e/pages/6-5-enzymes).
+- 11B:90.1 uses the BIOL 301 course team's `caspase-inhibitor-sites.drawn.svg`. It aligns assembly 1
+  of two inhibitor-bound human caspase-1 structures at the same scale and orientation. Deposited
+  heavy atoms determine the smoothed protein outlines and the inhibitor footprints. 1ICE
+  (K. P. Wilson, J. P. Griffith, E. E. Kim, and M. A. Navia) has Ac-Tyr-Val-Ala-Asp-aldehyde
+  at the active sites. Engineered 2FQQ (J. M. Scheer, J. A. Wells, and M. J. Romanowski) has F1G
+  in the dimer interface. The dashed guides transfer the aligned 1ICE ligand footprints into
+  both views. The 2FQQ paper reports the
+  interface cavity about 15 &Aring; from an active site. The notes mention 3E4C as procaspase-1
+  zymogen-domain context. The two views use only 1ICE and 2FQQ coordinates under
+  [wwPDB's CC0 1.0 data policy](https://www.wwpdb.org/about/usage-policies).
+  [1ICE](https://www.rcsb.org/structure/1ICE), [Wilson et al.](https://doi.org/10.1038/370270a0),
+  [2FQQ](https://www.rcsb.org/structure/2FQQ),
+  [Scheer et al.](https://doi.org/10.1073/pnas.0602571103),
+  [3E4C](https://www.rcsb.org/structure/3E4C).
+- The December 23 placements of `allosteric-states.drawn.svg`, `cooperative-binding.drawn.svg`,
+  `allosteric-regulator-states.drawn.svg`, and `caspase-states-v2.drawn.svg` at 11B65, 87, 89, and
+  90 are retired. The former caspase panel used schematic states and referenced the PDB entries
+  as context. The old assets and Spring 2024 lecture pages 71 and 73 document the teaching sequence.
+
+### Glycolysis reactions and redox
+
+Steps 1-8 and 10 use original BIOL 301 course team figures in `assets/lect11c-glycolysis/`.
+The authors laid out molecules in Ferrum from chemical structures and added carbon numbering,
+reaction cues, and stoichiometry. The open-chain Fischer views align carbon positions, while
+the molecule quiz also shows cyclic forms. The payoff examples distinguish the chemistry of
+one three-carbon molecule from yield per glucose. The new reaction illustrations retain a
+textbook reading credit for the sequence. [OpenStax, *Biology 2e*, section 7.2](https://openstax.org/books/biology-2e/pages/7-2-glycolysis).
+
+| Reaction figure | Source slots | What students can trace |
+| --- | --- | --- |
+| `glycolysis-step-01.drawn.svg` | 11C:17.1, 11C:63.1 | ATP phosphate becomes the C6 ester. |
+| `glycolysis-step-02.drawn.svg` | 11C:65.1 | The carbonyl moves from C1 to C2. |
+| `glycolysis-step-03.drawn.svg` | 11C:69.1 | ATP supplies the second phosphate at C1. |
+| `glycolysis-step-04.drawn.svg` | 11C:71.1, 11C:72.1 | C1-C3 form DHAP and C4-C6 form GAP after cleavage. |
+| `glycolysis-step-05.drawn.svg` | 11C:74.1 | DHAP becomes a second GAP. Both GAP enter the payoff phase. |
+| `glycolysis-step-06.drawn.svg` | 11C:22.1, 11C:23.1, 11C:77.1 (hidden) | GAP oxidation reduces NAD+ while inorganic phosphate supplies the C1 acyl phosphate. |
+| `glycolysis-step-07.drawn.svg` | 11C:82.1 | The C1 acyl phosphate supplies ATP. The C3 phosphate remains. |
+| `glycolysis-step-08.drawn.svg` | 11C:84.1 | The phosphate position changes from C3 to C2 in the net reaction. |
+| `enolase_highlights.drawn.svg` (retained) | 11C:86.1 | Water leaves. Phosphate stays on PEP. |
+| `glycolysis-step-10.drawn.svg` | 11C:90.1 | PEP supplies phosphate for ATP. Pyruvate has a C2 ketone. |
+
+- The new figures occupy 13 former focus-wrapper slots, including the hidden step 6 repeat.
+  The 2024 lecture PDF, pp. 47, 60, and 72, and the former OpenStax wrappers document the earlier
+  teaching sequence. The current phase overviews, BPQ molecule prompt at 11C24, accounting
+  feedback at 11C27, and the step 7 and 10 standard free-energy comparisons retain their own
+  provenance above.
+- At 11C:52.2, `nad-nicotinamide-pair.drawn.svg` is an original BIOL 301 course team drawing.
+  Both nicotinamide rings have the carboxamide at C3. NAD+ gains a hydride at C4 and the ring
+  nitrogen becomes neutral in NADH. Teal locates C4 and orange tracks the added hydrogen.
+  OpenStax Figure 7.3 at 11C13 and the PubChem structure references in the molecule notes
+  corroborate the chemistry. The former `nad-ring-redox-pair-vector.drawn.svg` misplaced the
+  NAD+ carboxamide at C4. Its placement is retired and the old file remains local.
+  [OpenStax, *Biology 2e*, section 7.1](https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems),
+  [mol11-notes.md](assets/lect11c-glycolysis/mol11-notes.md).

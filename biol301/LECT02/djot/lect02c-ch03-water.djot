@@ -587,7 +587,7 @@ Pearson-Scott Foresman, [public-domain capillary diagram](https://commons.wikime
 
 @left
 
-- Surface tension measures how hard it is to break a liquid's surface.
+- Surface tension describes how strongly a liquid's surface resists being stretched to cover more area.
 - It results from cohesion among surface molecules.
 
 @right
@@ -813,33 +813,33 @@ Give students a moment to write their own prediction. Oil is mostly nonpolar and
 
 @image
 
-![Schematic compares separated amber nonpolar molecules in A with an associated amber pair in B; blue water dots cluster near the amber molecules, with some farther away in B.](assets/lect02c-ch03-water/nonpolar-contacts.drawn.svg)
+![Four equal purple squares represent nonpolar material in blue water. In A, the four squares are separated. In B, the same four squares touch in a two-by-two cluster.](assets/lect02c-ch03-water/water-facing-edges-prompt.drawn.svg)
 
 @caption
 
 *Which Arrangement Exposes Less Surface?*
 
-Count the nearby blue dots in A and B. Which arrangement leaves fewer waters near the nonpolar molecules? Record A or B and one reason.
+In this flat model, count one for each square edge that touches water. Which arrangement exposes less surface? Record A or B and explain with your counts.
 
 @speaker-notes
 
-Have students count and commit before revealing the comparison. The dots are a teaching schematic, not fixed positions or a literal cage of water molecules.
+Ask students to count and commit before revealing the comparison. Use the same four nonpolar units in each arrangement. Count along the edges, since contact at a corner has zero length.
 
 === layout: big-image
 
 @image
 
-![Schematic compares separated amber nonpolar molecules in A with an associated amber pair in B; blue water dots cluster near the amber molecules, with some farther away in B.](assets/lect02c-ch03-water/nonpolar-contacts.drawn.svg)
+![Thick blue strokes mark 16 water-facing square edges in arrangement A and 8 in arrangement B. Inside the cluster in B, four dashed seams show where neighboring squares touch each other.](assets/lect02c-ch03-water/water-facing-edges-reveal.drawn.svg)
 
 @caption
 
 *Feedback: Less Nonpolar Surface Faces Water*
 
-When nonpolar molecules cluster, less of their surface touches water. Fewer nearby water molecules are constrained, so the water's entropy can rise.
+Clustering buries some edges and reduces the surface touching water. With less exposed surface, fewer nearby water molecules are constrained and the water's entropy can rise.
 
 @speaker-notes
 
-In this model, A has 7 x 2 = 14 nearby waters; B has 9 nearby and 5 more distant. Clarify that this simplified comparison illustrates one contribution to hydrophobic association. Water positions are not fixed; there are no stable rigid cages and no water is lost. The five dots drawn farther away are still part of the same fourteen-water model.
+A has four exposed edges per square, for a total of 16. Each of the cluster's four internal contacts buries two edges, leaving 8 water-facing edges. The flat model uses perimeter to represent solvent-exposed surface area. The counts describe unit edges in this model. Water molecules continue moving and exchanging hydrogen bonds as the interface changes. The entropy change in the water illustrates one contribution to hydrophobic association.
 
 === layout: one-panel
 

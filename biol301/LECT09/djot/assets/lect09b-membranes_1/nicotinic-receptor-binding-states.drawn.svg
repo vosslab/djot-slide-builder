@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="700" height="344" viewBox="10 16 700 344" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">One nicotinic acetylcholine receptor before and after ligand binding</title>
+  <desc id="figure-description">Schematic cross-sections show the same receptor in the same orientation. With acetylcholine unbound, the pore is closed. Two acetylcholine molecules sit in pockets outside the cell in the bound view. The open pore connects outside to cytoplasm and sodium is shown passing inward as one example of cation flow.</desc>
+  <defs>
+    <g id="leaflet-pair">
+      <path d="M0 4 C-2 15 2 25 -3 34 M7 4 C9 17 5 26 10 34" fill="none" stroke="#935D00" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="3.5" cy="0" r="6.1" fill="#FFD080" stroke="#935D00" stroke-width="1.65"/>
+    </g>
+    <g id="half-bilayer">
+      <path d="M-163 171 H-65 V251 H-163 Z" fill="#FFECCC"/>
+      <g id="outer-leaflet">
+        <use xlink:href="#leaflet-pair" transform="translate(-157 171)"/>
+        <use xlink:href="#leaflet-pair" transform="translate(-138 171)"/>
+        <use xlink:href="#leaflet-pair" transform="translate(-119 171)"/>
+        <use xlink:href="#leaflet-pair" transform="translate(-100 171)"/>
+        <use xlink:href="#leaflet-pair" transform="translate(-81 171)"/>
+      </g>
+      <use xlink:href="#outer-leaflet" transform="translate(0 422) scale(1 -1)"/>
+    </g>
+    <g id="bilayer-section">
+      <use xlink:href="#half-bilayer"/>
+      <use xlink:href="#half-bilayer" transform="scale(-1 1)"/>
+    </g>
+    <g id="sodium-ion">
+      <circle r="18" fill="#FFDFCC" stroke="#B74300" stroke-width="2.35"/>
+      <text y="6" fill="#662500" font-size="19" font-weight="700" text-anchor="middle">Na⁺</text>
+    </g>
+    <g id="closed-wall">
+      <path d="M-37 108 C-51 95 -74 96 -89 109 L-94 114 L-78 114 L-70 126 L-82 141 H-95 C-91 153 -81 161 -75 174 C-71 191 -72 217 -74 240 C-76 259 -69 276 -53 282 Q-40 288 -31 280 C-22 272 -21 258 -23 246 C-24 233 -14 219 0 216 V201 C-14 199 -22 189 -23 177 C-26 159 -30 144 -34 128 Q-38 115 -37 108 Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="3.3" stroke-linejoin="round"/>
+      <path d="M-67 105 C-55 104 -45 109 -43 119 M-82 147          C-78 158 -69 170 -66 185 C-62 205 -66 225 -66 244 Q-67 264 -56 271" fill="none" stroke="#D78DF2" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+    <g id="open-wall">
+      <path d="M-37 108 C-51 95 -74 96 -89 109 L-94 114 L-78 114 L-70 126 L-82 141 H-95 C-91 153 -81 161 -75 174 C-71 191 -72 217 -74 240 C-76 259 -69 276 -53 282 Q-40 288 -31 280 C-24 271 -23 256 -24 243 C-25 226 -22 207 -23 177 C-26 159 -30 144 -34 128 Q-38 115 -37 108 Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="3.3" stroke-linejoin="round"/>
+      <path d="M-67 105 C-55 104 -45 109 -43 119 M-82 147          C-78 158 -69 170 -66 185 C-62 205 -66 225 -66 244 Q-67 264 -56 271" fill="none" stroke="#D78DF2" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+    <path id="acetylcholine" d="M-94 114 H-78 L-70 126 L-82 141 H-95       Q-102 136 -103 127 Q-102 119 -94 114 Z" fill="#80FFE5" stroke="#004D3E" stroke-width="2.7" stroke-linejoin="round"/>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#333333">
+    <path id="state-transition" d="M331 35 H386 M376 27 L386 35 L376 43" fill="none" stroke="#666666" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="closed-state" transform="translate(181 0)">
+      <text y="43" font-size="26" font-weight="700" text-anchor="middle">ACh unbound</text>
+      <g id="closed-membrane-and-channel">
+        <use xlink:href="#bilayer-section"/>
+        <use xlink:href="#closed-wall"/>
+        <use xlink:href="#closed-wall" transform="scale(-1 1)"/>
+      </g>
+      <g id="free-ligands">
+        <use xlink:href="#acetylcholine" transform="translate(-32 -39)"/>
+        <use xlink:href="#acetylcholine" transform="scale(-1 1) translate(-32 -39)"/>
+      </g>
+      <use xlink:href="#sodium-ion" transform="translate(-28 76)"/>
+      <use xlink:href="#sodium-ion" transform="translate(28 76)"/>
+      <text y="347" font-size="26" font-weight="700" text-anchor="middle">Closed</text>
+    </g>
+    <g id="open-state" transform="translate(539 0)">
+      <text y="43" font-size="26" font-weight="700" text-anchor="middle">ACh bound</text>
+      <g id="open-membrane-and-channel">
+        <use xlink:href="#bilayer-section"/>
+        <use xlink:href="#open-wall"/>
+        <use xlink:href="#open-wall" transform="scale(-1 1)"/>
+      </g>
+      <g id="bound-ligands">
+        <use xlink:href="#acetylcholine"/>
+        <use xlink:href="#acetylcholine" transform="scale(-1 1)"/>
+      </g>
+      <use xlink:href="#sodium-ion" transform="translate(0 76)"/>
+      <g id="sodium-passage">
+        <path d="M0 99 V174 M0 220 V305 M-8 295 L0 305 L8 295" fill="none" stroke="#B74300" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <use xlink:href="#sodium-ion" transform="translate(0 198)"/>
+      </g>
+      <text y="347" font-size="26" font-weight="700" text-anchor="middle">Open</text>
+    </g>
+    <g id="compartments" fill="#666666" font-size="22" text-anchor="middle">
+      <text x="360" y="151">Outside</text>
+      <text x="360" y="285">Cytoplasm</text>
+    </g>
+  </g>
+</svg>

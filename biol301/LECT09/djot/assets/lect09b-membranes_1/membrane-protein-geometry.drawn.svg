@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="260" viewBox="1 34 670 260">
+  <title>Four proteins in a bilayer cross-section</title>
+  <desc>A phospholipid bilayer has two rows of heads and inward-facing tails. Protein 1 has one upright helix. Protein 2 has three connected upright helices. Protein 3 is a hollow cylinder made of beta strands. The ends of 1, 2, and 3 lie beyond the upper and lower rows of heads. Protein 4 has a sideways helix between the lower row of heads and the middle of the bilayer.</desc>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif">
+    <text x="12" y="85" font-size="18" font-weight="400" fill="#666666" text-anchor="start">Outside</text>
+    <text x="12" y="239" font-size="18" font-weight="400" fill="#666666" text-anchor="start">Cytoplasm</text>
+    <g id="bilayer">
+    <path d="M10 104H663V214H10Z" fill="#FFECCC"/>
+    <g fill="#FFD080" stroke="#935D00" stroke-width="1.7" stroke-linecap="round">
+    <path d="M14 109l-2 38m6 -38l2 38"/>
+    <path d="M32 109l-2 38m6 -38l2 38"/>
+    <path d="M50 109l-2 38m6 -38l2 38"/>
+    <path d="M68 109l-2 38m6 -38l2 38"/>
+    <path d="M140 109l-2 38m6 -38l2 38"/>
+    <path d="M158 109l-2 38m6 -38l2 38"/>
+    <path d="M176 109l-2 38m6 -38l2 38"/>
+    <path d="M194 109l-2 38m6 -38l2 38"/>
+    <path d="M338 109l-2 38m6 -38l2 38"/>
+    <path d="M356 109l-2 38m6 -38l2 38"/>
+    <path d="M482 109l-2 38m6 -38l2 38"/>
+    <path d="M500 109l-2 38m6 -38l2 38"/>
+    <path d="M518 109l-2 38m6 -38l2 38"/>
+    <path d="M536 109l-2 38m6 -38l2 38"/>
+    <path d="M554 109l-2 38m6 -38l2 38"/>
+    <path d="M572 109l-2 38m6 -38l2 38"/>
+    <path d="M590 109l-2 38m6 -38l2 38"/>
+    <path d="M608 109l-2 38m6 -38l2 38"/>
+    <path d="M626 109l-2 38m6 -38l2 38"/>
+    <path d="M644 109l-2 38m6 -38l2 38"/>
+    <circle cx="16" cy="104" r="5.5"/>
+    <circle cx="34" cy="104" r="5.5"/>
+    <circle cx="52" cy="104" r="5.5"/>
+    <circle cx="70" cy="104" r="5.5"/>
+    <circle cx="142" cy="104" r="5.5"/>
+    <circle cx="160" cy="104" r="5.5"/>
+    <circle cx="178" cy="104" r="5.5"/>
+    <circle cx="196" cy="104" r="5.5"/>
+    <circle cx="340" cy="104" r="5.5"/>
+    <circle cx="358" cy="104" r="5.5"/>
+    <circle cx="484" cy="104" r="5.5"/>
+    <circle cx="502" cy="104" r="5.5"/>
+    <circle cx="520" cy="104" r="5.5"/>
+    <circle cx="538" cy="104" r="5.5"/>
+    <circle cx="556" cy="104" r="5.5"/>
+    <circle cx="574" cy="104" r="5.5"/>
+    <circle cx="592" cy="104" r="5.5"/>
+    <circle cx="610" cy="104" r="5.5"/>
+    <circle cx="628" cy="104" r="5.5"/>
+    <circle cx="646" cy="104" r="5.5"/>
+    </g>
+    <g fill="#FFD080" stroke="#935D00" stroke-width="1.7" stroke-linecap="round">
+    <path d="M14 209l-2 -38m6 38l2 -38"/>
+    <path d="M32 209l-2 -38m6 38l2 -38"/>
+    <path d="M50 209l-2 -38m6 38l2 -38"/>
+    <path d="M68 209l-2 -38m6 38l2 -38"/>
+    <path d="M140 209l-2 -38m6 38l2 -38"/>
+    <path d="M158 209l-2 -38m6 38l2 -38"/>
+    <path d="M176 209l-2 -38m6 38l2 -38"/>
+    <path d="M194 209l-2 -38m6 38l2 -38"/>
+    <path d="M338 209l-2 -38m6 38l2 -38"/>
+    <path d="M356 209l-2 -38m6 38l2 -38"/>
+    <path d="M482 209l-2 -38m6 38l2 -38"/>
+    <path d="M500 209l-2 -38m6 38l2 -38"/>
+    <path d="M626 209l-2 -38m6 38l2 -38"/>
+    <path d="M644 209l-2 -38m6 38l2 -38"/>
+    <circle cx="16" cy="214" r="5.5"/>
+    <circle cx="34" cy="214" r="5.5"/>
+    <circle cx="52" cy="214" r="5.5"/>
+    <circle cx="70" cy="214" r="5.5"/>
+    <circle cx="142" cy="214" r="5.5"/>
+    <circle cx="160" cy="214" r="5.5"/>
+    <circle cx="178" cy="214" r="5.5"/>
+    <circle cx="196" cy="214" r="5.5"/>
+    <circle cx="340" cy="214" r="5.5"/>
+    <circle cx="358" cy="214" r="5.5"/>
+    <circle cx="484" cy="214" r="5.5"/>
+    <circle cx="502" cy="214" r="5.5"/>
+    <circle cx="628" cy="214" r="5.5"/>
+    <circle cx="646" cy="214" r="5.5"/>
+    </g>
+    </g>
+    <g id="protein-1">
+    <path d="M94 75C88 57 105 41 113 51M94 219C100 234 121 238 121 254" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M94 75C88 57 105 41 113 51M94 219C100 234 121 238 121 254" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M12.00,12.00 11.59,11.45 10.39,11.00 8.49,10.76 6.00,10.80 3.11,11.20 0.00,12.00 -3.11,13.20 -6.00,14.80 -8.49,16.76 -10.39,19.00 -11.59,21.45 -12.00,24.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M12.00,12.00 11.59,11.45 10.39,11.00 8.49,10.76 6.00,10.80 3.11,11.20 0.00,12.00 -3.11,13.20 -6.00,14.80 -8.49,16.76 -10.39,19.00 -11.59,21.45 -12.00,24.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M12.00,36.00 11.59,35.45 10.39,35.00 8.49,34.76 6.00,34.80 3.11,35.20 0.00,36.00 -3.11,37.20 -6.00,38.80 -8.49,40.76 -10.39,43.00 -11.59,45.45 -12.00,48.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M12.00,36.00 11.59,35.45 10.39,35.00 8.49,34.76 6.00,34.80 3.11,35.20 0.00,36.00 -3.11,37.20 -6.00,38.80 -8.49,40.76 -10.39,43.00 -11.59,45.45 -12.00,48.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M12.00,60.00 11.59,59.45 10.39,59.00 8.49,58.76 6.00,58.80 3.11,59.20 0.00,60.00 -3.11,61.20 -6.00,62.80 -8.49,64.76 -10.39,67.00 -11.59,69.45 -12.00,72.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M12.00,60.00 11.59,59.45 10.39,59.00 8.49,58.76 6.00,58.80 3.11,59.20 0.00,60.00 -3.11,61.20 -6.00,62.80 -8.49,64.76 -10.39,67.00 -11.59,69.45 -12.00,72.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M12.00,84.00 11.59,83.45 10.39,83.00 8.49,82.76 6.00,82.80 3.11,83.20 0.00,84.00 -3.11,85.20 -6.00,86.80 -8.49,88.76 -10.39,91.00 -11.59,93.45 -12.00,96.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M12.00,84.00 11.59,83.45 10.39,83.00 8.49,82.76 6.00,82.80 3.11,83.20 0.00,84.00 -3.11,85.20 -6.00,86.80 -8.49,88.76 -10.39,91.00 -11.59,93.45 -12.00,96.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M12.00,108.00 11.59,107.45 10.39,107.00 8.49,106.76 6.00,106.80 3.11,107.20 0.00,108.00 -3.11,109.20 -6.00,110.80 -8.49,112.76 -10.39,115.00 -11.59,117.45 -12.00,120.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M12.00,108.00 11.59,107.45 10.39,107.00 8.49,106.76 6.00,106.80 3.11,107.20 0.00,108.00 -3.11,109.20 -6.00,110.80 -8.49,112.76 -10.39,115.00 -11.59,117.45 -12.00,120.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M12.00,132.00 11.59,131.45 10.39,131.00 8.49,130.76 6.00,130.80 3.11,131.20 0.00,132.00 -3.11,133.20 -6.00,134.80 -8.49,136.76 -10.39,139.00 -11.59,141.45 -12.00,144.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M12.00,132.00 11.59,131.45 10.39,131.00 8.49,130.76 6.00,130.80 3.11,131.20 0.00,132.00 -3.11,133.20 -6.00,134.80 -8.49,136.76 -10.39,139.00 -11.59,141.45 -12.00,144.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M-12.00,0.00 -11.59,2.55 -10.39,5.00 -8.49,7.24 -6.00,9.20 -3.11,10.80 0.00,12.00 3.11,12.80 6.00,13.20 8.49,13.24 10.39,13.00 11.59,12.55 12.00,12.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M-12.00,0.00 -11.59,2.55 -10.39,5.00 -8.49,7.24 -6.00,9.20 -3.11,10.80 0.00,12.00 3.11,12.80 6.00,13.20 8.49,13.24 10.39,13.00 11.59,12.55 12.00,12.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M-12.00,24.00 -11.59,26.55 -10.39,29.00 -8.49,31.24 -6.00,33.20 -3.11,34.80 -0.00,36.00 3.11,36.80 6.00,37.20 8.49,37.24 10.39,37.00 11.59,36.55 12.00,36.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M-12.00,24.00 -11.59,26.55 -10.39,29.00 -8.49,31.24 -6.00,33.20 -3.11,34.80 -0.00,36.00 3.11,36.80 6.00,37.20 8.49,37.24 10.39,37.00 11.59,36.55 12.00,36.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M-12.00,48.00 -11.59,50.55 -10.39,53.00 -8.49,55.24 -6.00,57.20 -3.11,58.80 -0.00,60.00 3.11,60.80 6.00,61.20 8.49,61.24 10.39,61.00 11.59,60.55 12.00,60.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M-12.00,48.00 -11.59,50.55 -10.39,53.00 -8.49,55.24 -6.00,57.20 -3.11,58.80 -0.00,60.00 3.11,60.80 6.00,61.20 8.49,61.24 10.39,61.00 11.59,60.55 12.00,60.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M-12.00,72.00 -11.59,74.55 -10.39,77.00 -8.49,79.24 -6.00,81.20 -3.11,82.80 -0.00,84.00 3.11,84.80 6.00,85.20 8.49,85.24 10.39,85.00 11.59,84.55 12.00,84.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M-12.00,72.00 -11.59,74.55 -10.39,77.00 -8.49,79.24 -6.00,81.20 -3.11,82.80 -0.00,84.00 3.11,84.80 6.00,85.20 8.49,85.24 10.39,85.00 11.59,84.55 12.00,84.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M-12.00,96.00 -11.59,98.55 -10.39,101.00 -8.49,103.24 -6.00,105.20 -3.11,106.80 -0.00,108.00 3.11,108.80 6.00,109.20 8.49,109.24 10.39,109.00 11.59,108.55 12.00,108.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M-12.00,96.00 -11.59,98.55 -10.39,101.00 -8.49,103.24 -6.00,105.20 -3.11,106.80 -0.00,108.00 3.11,108.80 6.00,109.20 8.49,109.24 10.39,109.00 11.59,108.55 12.00,108.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M-12.00,120.00 -11.59,122.55 -10.39,125.00 -8.49,127.24 -6.00,129.20 -3.11,130.80 -0.00,132.00 3.11,132.80 6.00,133.20 8.49,133.24 10.39,133.00 11.59,132.55 12.00,132.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(106 75) rotate(0)" d="M-12.00,120.00 -11.59,122.55 -10.39,125.00 -8.49,127.24 -6.00,129.20 -3.11,130.80 -0.00,132.00 3.11,132.80 6.00,133.20 8.49,133.24 10.39,133.00 11.59,132.55 12.00,132.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="106" y="285" font-size="25" font-weight="700" fill="#333333" text-anchor="middle">1</text>
+    </g>
+    <g id="protein-2">
+    <path d="M215 75C208 56 219 45 226 47M215 219C222 244 253 246 253 219M253 75C247 48 288 42 292 75M292 219C295 237 311 240 313 254" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M215 75C208 56 219 45 226 47M215 219C222 244 253 246 253 219M253 75C247 48 288 42 292 75M292 219C295 237 311 240 313 254" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M12.00,12.00 11.59,11.45 10.39,11.00 8.49,10.76 6.00,10.80 3.11,11.20 0.00,12.00 -3.11,13.20 -6.00,14.80 -8.49,16.76 -10.39,19.00 -11.59,21.45 -12.00,24.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M12.00,12.00 11.59,11.45 10.39,11.00 8.49,10.76 6.00,10.80 3.11,11.20 0.00,12.00 -3.11,13.20 -6.00,14.80 -8.49,16.76 -10.39,19.00 -11.59,21.45 -12.00,24.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M12.00,36.00 11.59,35.45 10.39,35.00 8.49,34.76 6.00,34.80 3.11,35.20 0.00,36.00 -3.11,37.20 -6.00,38.80 -8.49,40.76 -10.39,43.00 -11.59,45.45 -12.00,48.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M12.00,36.00 11.59,35.45 10.39,35.00 8.49,34.76 6.00,34.80 3.11,35.20 0.00,36.00 -3.11,37.20 -6.00,38.80 -8.49,40.76 -10.39,43.00 -11.59,45.45 -12.00,48.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M12.00,60.00 11.59,59.45 10.39,59.00 8.49,58.76 6.00,58.80 3.11,59.20 0.00,60.00 -3.11,61.20 -6.00,62.80 -8.49,64.76 -10.39,67.00 -11.59,69.45 -12.00,72.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M12.00,60.00 11.59,59.45 10.39,59.00 8.49,58.76 6.00,58.80 3.11,59.20 0.00,60.00 -3.11,61.20 -6.00,62.80 -8.49,64.76 -10.39,67.00 -11.59,69.45 -12.00,72.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M12.00,84.00 11.59,83.45 10.39,83.00 8.49,82.76 6.00,82.80 3.11,83.20 0.00,84.00 -3.11,85.20 -6.00,86.80 -8.49,88.76 -10.39,91.00 -11.59,93.45 -12.00,96.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M12.00,84.00 11.59,83.45 10.39,83.00 8.49,82.76 6.00,82.80 3.11,83.20 0.00,84.00 -3.11,85.20 -6.00,86.80 -8.49,88.76 -10.39,91.00 -11.59,93.45 -12.00,96.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M12.00,108.00 11.59,107.45 10.39,107.00 8.49,106.76 6.00,106.80 3.11,107.20 0.00,108.00 -3.11,109.20 -6.00,110.80 -8.49,112.76 -10.39,115.00 -11.59,117.45 -12.00,120.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M12.00,108.00 11.59,107.45 10.39,107.00 8.49,106.76 6.00,106.80 3.11,107.20 0.00,108.00 -3.11,109.20 -6.00,110.80 -8.49,112.76 -10.39,115.00 -11.59,117.45 -12.00,120.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M12.00,132.00 11.59,131.45 10.39,131.00 8.49,130.76 6.00,130.80 3.11,131.20 0.00,132.00 -3.11,133.20 -6.00,134.80 -8.49,136.76 -10.39,139.00 -11.59,141.45 -12.00,144.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M12.00,132.00 11.59,131.45 10.39,131.00 8.49,130.76 6.00,130.80 3.11,131.20 0.00,132.00 -3.11,133.20 -6.00,134.80 -8.49,136.76 -10.39,139.00 -11.59,141.45 -12.00,144.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M-12.00,0.00 -11.59,2.55 -10.39,5.00 -8.49,7.24 -6.00,9.20 -3.11,10.80 0.00,12.00 3.11,12.80 6.00,13.20 8.49,13.24 10.39,13.00 11.59,12.55 12.00,12.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M-12.00,0.00 -11.59,2.55 -10.39,5.00 -8.49,7.24 -6.00,9.20 -3.11,10.80 0.00,12.00 3.11,12.80 6.00,13.20 8.49,13.24 10.39,13.00 11.59,12.55 12.00,12.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M-12.00,24.00 -11.59,26.55 -10.39,29.00 -8.49,31.24 -6.00,33.20 -3.11,34.80 -0.00,36.00 3.11,36.80 6.00,37.20 8.49,37.24 10.39,37.00 11.59,36.55 12.00,36.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M-12.00,24.00 -11.59,26.55 -10.39,29.00 -8.49,31.24 -6.00,33.20 -3.11,34.80 -0.00,36.00 3.11,36.80 6.00,37.20 8.49,37.24 10.39,37.00 11.59,36.55 12.00,36.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M-12.00,48.00 -11.59,50.55 -10.39,53.00 -8.49,55.24 -6.00,57.20 -3.11,58.80 -0.00,60.00 3.11,60.80 6.00,61.20 8.49,61.24 10.39,61.00 11.59,60.55 12.00,60.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M-12.00,48.00 -11.59,50.55 -10.39,53.00 -8.49,55.24 -6.00,57.20 -3.11,58.80 -0.00,60.00 3.11,60.80 6.00,61.20 8.49,61.24 10.39,61.00 11.59,60.55 12.00,60.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M-12.00,72.00 -11.59,74.55 -10.39,77.00 -8.49,79.24 -6.00,81.20 -3.11,82.80 -0.00,84.00 3.11,84.80 6.00,85.20 8.49,85.24 10.39,85.00 11.59,84.55 12.00,84.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M-12.00,72.00 -11.59,74.55 -10.39,77.00 -8.49,79.24 -6.00,81.20 -3.11,82.80 -0.00,84.00 3.11,84.80 6.00,85.20 8.49,85.24 10.39,85.00 11.59,84.55 12.00,84.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M-12.00,96.00 -11.59,98.55 -10.39,101.00 -8.49,103.24 -6.00,105.20 -3.11,106.80 -0.00,108.00 3.11,108.80 6.00,109.20 8.49,109.24 10.39,109.00 11.59,108.55 12.00,108.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M-12.00,96.00 -11.59,98.55 -10.39,101.00 -8.49,103.24 -6.00,105.20 -3.11,106.80 -0.00,108.00 3.11,108.80 6.00,109.20 8.49,109.24 10.39,109.00 11.59,108.55 12.00,108.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M-12.00,120.00 -11.59,122.55 -10.39,125.00 -8.49,127.24 -6.00,129.20 -3.11,130.80 -0.00,132.00 3.11,132.80 6.00,133.20 8.49,133.24 10.39,133.00 11.59,132.55 12.00,132.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(227 75) rotate(0)" d="M-12.00,120.00 -11.59,122.55 -10.39,125.00 -8.49,127.24 -6.00,129.20 -3.11,130.80 -0.00,132.00 3.11,132.80 6.00,133.20 8.49,133.24 10.39,133.00 11.59,132.55 12.00,132.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M12.00,12.00 11.59,11.45 10.39,11.00 8.49,10.76 6.00,10.80 3.11,11.20 0.00,12.00 -3.11,13.20 -6.00,14.80 -8.49,16.76 -10.39,19.00 -11.59,21.45 -12.00,24.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M12.00,12.00 11.59,11.45 10.39,11.00 8.49,10.76 6.00,10.80 3.11,11.20 0.00,12.00 -3.11,13.20 -6.00,14.80 -8.49,16.76 -10.39,19.00 -11.59,21.45 -12.00,24.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M12.00,36.00 11.59,35.45 10.39,35.00 8.49,34.76 6.00,34.80 3.11,35.20 0.00,36.00 -3.11,37.20 -6.00,38.80 -8.49,40.76 -10.39,43.00 -11.59,45.45 -12.00,48.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M12.00,36.00 11.59,35.45 10.39,35.00 8.49,34.76 6.00,34.80 3.11,35.20 0.00,36.00 -3.11,37.20 -6.00,38.80 -8.49,40.76 -10.39,43.00 -11.59,45.45 -12.00,48.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M12.00,60.00 11.59,59.45 10.39,59.00 8.49,58.76 6.00,58.80 3.11,59.20 0.00,60.00 -3.11,61.20 -6.00,62.80 -8.49,64.76 -10.39,67.00 -11.59,69.45 -12.00,72.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M12.00,60.00 11.59,59.45 10.39,59.00 8.49,58.76 6.00,58.80 3.11,59.20 0.00,60.00 -3.11,61.20 -6.00,62.80 -8.49,64.76 -10.39,67.00 -11.59,69.45 -12.00,72.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M12.00,84.00 11.59,83.45 10.39,83.00 8.49,82.76 6.00,82.80 3.11,83.20 0.00,84.00 -3.11,85.20 -6.00,86.80 -8.49,88.76 -10.39,91.00 -11.59,93.45 -12.00,96.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M12.00,84.00 11.59,83.45 10.39,83.00 8.49,82.76 6.00,82.80 3.11,83.20 0.00,84.00 -3.11,85.20 -6.00,86.80 -8.49,88.76 -10.39,91.00 -11.59,93.45 -12.00,96.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M12.00,108.00 11.59,107.45 10.39,107.00 8.49,106.76 6.00,106.80 3.11,107.20 0.00,108.00 -3.11,109.20 -6.00,110.80 -8.49,112.76 -10.39,115.00 -11.59,117.45 -12.00,120.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M12.00,108.00 11.59,107.45 10.39,107.00 8.49,106.76 6.00,106.80 3.11,107.20 0.00,108.00 -3.11,109.20 -6.00,110.80 -8.49,112.76 -10.39,115.00 -11.59,117.45 -12.00,120.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M12.00,132.00 11.59,131.45 10.39,131.00 8.49,130.76 6.00,130.80 3.11,131.20 0.00,132.00 -3.11,133.20 -6.00,134.80 -8.49,136.76 -10.39,139.00 -11.59,141.45 -12.00,144.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M12.00,132.00 11.59,131.45 10.39,131.00 8.49,130.76 6.00,130.80 3.11,131.20 0.00,132.00 -3.11,133.20 -6.00,134.80 -8.49,136.76 -10.39,139.00 -11.59,141.45 -12.00,144.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M-12.00,0.00 -11.59,2.55 -10.39,5.00 -8.49,7.24 -6.00,9.20 -3.11,10.80 0.00,12.00 3.11,12.80 6.00,13.20 8.49,13.24 10.39,13.00 11.59,12.55 12.00,12.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M-12.00,0.00 -11.59,2.55 -10.39,5.00 -8.49,7.24 -6.00,9.20 -3.11,10.80 0.00,12.00 3.11,12.80 6.00,13.20 8.49,13.24 10.39,13.00 11.59,12.55 12.00,12.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M-12.00,24.00 -11.59,26.55 -10.39,29.00 -8.49,31.24 -6.00,33.20 -3.11,34.80 -0.00,36.00 3.11,36.80 6.00,37.20 8.49,37.24 10.39,37.00 11.59,36.55 12.00,36.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M-12.00,24.00 -11.59,26.55 -10.39,29.00 -8.49,31.24 -6.00,33.20 -3.11,34.80 -0.00,36.00 3.11,36.80 6.00,37.20 8.49,37.24 10.39,37.00 11.59,36.55 12.00,36.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M-12.00,48.00 -11.59,50.55 -10.39,53.00 -8.49,55.24 -6.00,57.20 -3.11,58.80 -0.00,60.00 3.11,60.80 6.00,61.20 8.49,61.24 10.39,61.00 11.59,60.55 12.00,60.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M-12.00,48.00 -11.59,50.55 -10.39,53.00 -8.49,55.24 -6.00,57.20 -3.11,58.80 -0.00,60.00 3.11,60.80 6.00,61.20 8.49,61.24 10.39,61.00 11.59,60.55 12.00,60.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M-12.00,72.00 -11.59,74.55 -10.39,77.00 -8.49,79.24 -6.00,81.20 -3.11,82.80 -0.00,84.00 3.11,84.80 6.00,85.20 8.49,85.24 10.39,85.00 11.59,84.55 12.00,84.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M-12.00,72.00 -11.59,74.55 -10.39,77.00 -8.49,79.24 -6.00,81.20 -3.11,82.80 -0.00,84.00 3.11,84.80 6.00,85.20 8.49,85.24 10.39,85.00 11.59,84.55 12.00,84.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M-12.00,96.00 -11.59,98.55 -10.39,101.00 -8.49,103.24 -6.00,105.20 -3.11,106.80 -0.00,108.00 3.11,108.80 6.00,109.20 8.49,109.24 10.39,109.00 11.59,108.55 12.00,108.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M-12.00,96.00 -11.59,98.55 -10.39,101.00 -8.49,103.24 -6.00,105.20 -3.11,106.80 -0.00,108.00 3.11,108.80 6.00,109.20 8.49,109.24 10.39,109.00 11.59,108.55 12.00,108.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M-12.00,120.00 -11.59,122.55 -10.39,125.00 -8.49,127.24 -6.00,129.20 -3.11,130.80 -0.00,132.00 3.11,132.80 6.00,133.20 8.49,133.24 10.39,133.00 11.59,132.55 12.00,132.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(265 75) rotate(0)" d="M-12.00,120.00 -11.59,122.55 -10.39,125.00 -8.49,127.24 -6.00,129.20 -3.11,130.80 -0.00,132.00 3.11,132.80 6.00,133.20 8.49,133.24 10.39,133.00 11.59,132.55 12.00,132.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M12.00,12.00 11.59,11.45 10.39,11.00 8.49,10.76 6.00,10.80 3.11,11.20 0.00,12.00 -3.11,13.20 -6.00,14.80 -8.49,16.76 -10.39,19.00 -11.59,21.45 -12.00,24.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M12.00,12.00 11.59,11.45 10.39,11.00 8.49,10.76 6.00,10.80 3.11,11.20 0.00,12.00 -3.11,13.20 -6.00,14.80 -8.49,16.76 -10.39,19.00 -11.59,21.45 -12.00,24.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M12.00,36.00 11.59,35.45 10.39,35.00 8.49,34.76 6.00,34.80 3.11,35.20 0.00,36.00 -3.11,37.20 -6.00,38.80 -8.49,40.76 -10.39,43.00 -11.59,45.45 -12.00,48.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M12.00,36.00 11.59,35.45 10.39,35.00 8.49,34.76 6.00,34.80 3.11,35.20 0.00,36.00 -3.11,37.20 -6.00,38.80 -8.49,40.76 -10.39,43.00 -11.59,45.45 -12.00,48.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M12.00,60.00 11.59,59.45 10.39,59.00 8.49,58.76 6.00,58.80 3.11,59.20 0.00,60.00 -3.11,61.20 -6.00,62.80 -8.49,64.76 -10.39,67.00 -11.59,69.45 -12.00,72.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M12.00,60.00 11.59,59.45 10.39,59.00 8.49,58.76 6.00,58.80 3.11,59.20 0.00,60.00 -3.11,61.20 -6.00,62.80 -8.49,64.76 -10.39,67.00 -11.59,69.45 -12.00,72.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M12.00,84.00 11.59,83.45 10.39,83.00 8.49,82.76 6.00,82.80 3.11,83.20 0.00,84.00 -3.11,85.20 -6.00,86.80 -8.49,88.76 -10.39,91.00 -11.59,93.45 -12.00,96.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M12.00,84.00 11.59,83.45 10.39,83.00 8.49,82.76 6.00,82.80 3.11,83.20 0.00,84.00 -3.11,85.20 -6.00,86.80 -8.49,88.76 -10.39,91.00 -11.59,93.45 -12.00,96.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M12.00,108.00 11.59,107.45 10.39,107.00 8.49,106.76 6.00,106.80 3.11,107.20 0.00,108.00 -3.11,109.20 -6.00,110.80 -8.49,112.76 -10.39,115.00 -11.59,117.45 -12.00,120.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M12.00,108.00 11.59,107.45 10.39,107.00 8.49,106.76 6.00,106.80 3.11,107.20 0.00,108.00 -3.11,109.20 -6.00,110.80 -8.49,112.76 -10.39,115.00 -11.59,117.45 -12.00,120.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M12.00,132.00 11.59,131.45 10.39,131.00 8.49,130.76 6.00,130.80 3.11,131.20 0.00,132.00 -3.11,133.20 -6.00,134.80 -8.49,136.76 -10.39,139.00 -11.59,141.45 -12.00,144.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M12.00,132.00 11.59,131.45 10.39,131.00 8.49,130.76 6.00,130.80 3.11,131.20 0.00,132.00 -3.11,133.20 -6.00,134.80 -8.49,136.76 -10.39,139.00 -11.59,141.45 -12.00,144.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M-12.00,0.00 -11.59,2.55 -10.39,5.00 -8.49,7.24 -6.00,9.20 -3.11,10.80 0.00,12.00 3.11,12.80 6.00,13.20 8.49,13.24 10.39,13.00 11.59,12.55 12.00,12.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M-12.00,0.00 -11.59,2.55 -10.39,5.00 -8.49,7.24 -6.00,9.20 -3.11,10.80 0.00,12.00 3.11,12.80 6.00,13.20 8.49,13.24 10.39,13.00 11.59,12.55 12.00,12.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M-12.00,24.00 -11.59,26.55 -10.39,29.00 -8.49,31.24 -6.00,33.20 -3.11,34.80 -0.00,36.00 3.11,36.80 6.00,37.20 8.49,37.24 10.39,37.00 11.59,36.55 12.00,36.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M-12.00,24.00 -11.59,26.55 -10.39,29.00 -8.49,31.24 -6.00,33.20 -3.11,34.80 -0.00,36.00 3.11,36.80 6.00,37.20 8.49,37.24 10.39,37.00 11.59,36.55 12.00,36.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M-12.00,48.00 -11.59,50.55 -10.39,53.00 -8.49,55.24 -6.00,57.20 -3.11,58.80 -0.00,60.00 3.11,60.80 6.00,61.20 8.49,61.24 10.39,61.00 11.59,60.55 12.00,60.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M-12.00,48.00 -11.59,50.55 -10.39,53.00 -8.49,55.24 -6.00,57.20 -3.11,58.80 -0.00,60.00 3.11,60.80 6.00,61.20 8.49,61.24 10.39,61.00 11.59,60.55 12.00,60.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M-12.00,72.00 -11.59,74.55 -10.39,77.00 -8.49,79.24 -6.00,81.20 -3.11,82.80 -0.00,84.00 3.11,84.80 6.00,85.20 8.49,85.24 10.39,85.00 11.59,84.55 12.00,84.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M-12.00,72.00 -11.59,74.55 -10.39,77.00 -8.49,79.24 -6.00,81.20 -3.11,82.80 -0.00,84.00 3.11,84.80 6.00,85.20 8.49,85.24 10.39,85.00 11.59,84.55 12.00,84.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M-12.00,96.00 -11.59,98.55 -10.39,101.00 -8.49,103.24 -6.00,105.20 -3.11,106.80 -0.00,108.00 3.11,108.80 6.00,109.20 8.49,109.24 10.39,109.00 11.59,108.55 12.00,108.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M-12.00,96.00 -11.59,98.55 -10.39,101.00 -8.49,103.24 -6.00,105.20 -3.11,106.80 -0.00,108.00 3.11,108.80 6.00,109.20 8.49,109.24 10.39,109.00 11.59,108.55 12.00,108.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M-12.00,120.00 -11.59,122.55 -10.39,125.00 -8.49,127.24 -6.00,129.20 -3.11,130.80 -0.00,132.00 3.11,132.80 6.00,133.20 8.49,133.24 10.39,133.00 11.59,132.55 12.00,132.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(304 75) rotate(0)" d="M-12.00,120.00 -11.59,122.55 -10.39,125.00 -8.49,127.24 -6.00,129.20 -3.11,130.80 -0.00,132.00 3.11,132.80 6.00,133.20 8.49,133.24 10.39,133.00 11.59,132.55 12.00,132.00" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="265" y="285" font-size="25" font-weight="700" fill="#333333" text-anchor="middle">2</text>
+    </g>
+    <g id="protein-3">
+    <path d="M377 102C377 87 472 87 472 102L468 215C467 238 382 238 381 215Z" fill="#BFE3DC" stroke="#004D3E" stroke-width="4"/>
+    <g fill="#00775F" stroke="#004D3E" stroke-width="1.3" stroke-linejoin="round"><path d="M393 110 402 111 396 205 401 205 390 222 384 203 388 204Z"/><path d="M409 226 418 228 430 134 435 135 428 117 415 133 420 134Z"/><path d="M443 117 452 115 443 211 448 210 437 229 431 212 435 212Z"/><path d="M451 225 459 222 468 126 471 125 467 108 458 127 461 127Z"/></g>
+    <ellipse cx="424.5" cy="102" rx="47.5" ry="17" fill="#80FFE5" stroke="#004D3E" stroke-width="4"/>
+    <ellipse cx="424.5" cy="101.5" rx="35" ry="10.5" fill="#004D3E"/>
+    <path d="M395 105Q424 96 454 105Q443 111 424 111Q405 111 395 105Z" fill="#00775F"/>
+    <text x="424" y="285" font-size="25" font-weight="700" fill="#333333" text-anchor="middle">3</text>
+    </g>
+    <g id="protein-4">
+    <path d="M529 205C524 233 542 247 555 246M613 205C617 223 604 239 590 249" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M529 205C524 233 542 247 555 246M613 205C617 223 604 239 590 249" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(529 193) rotate(-90)" d="M12.00,10.50 11.59,9.82 10.39,9.25 8.49,8.88 6.00,8.80 3.11,9.08 0.00,9.75 -3.11,10.83 -6.00,12.30 -8.49,14.13 -10.39,16.25 -11.59,18.57 -12.00,21.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(529 193) rotate(-90)" d="M12.00,10.50 11.59,9.82 10.39,9.25 8.49,8.88 6.00,8.80 3.11,9.08 0.00,9.75 -3.11,10.83 -6.00,12.30 -8.49,14.13 -10.39,16.25 -11.59,18.57 -12.00,21.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(529 193) rotate(-90)" d="M12.00,31.50 11.59,30.82 10.39,30.25 8.49,29.88 6.00,29.80 3.11,30.08 0.00,30.75 -3.11,31.83 -6.00,33.30 -8.49,35.13 -10.39,37.25 -11.59,39.57 -12.00,42.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(529 193) rotate(-90)" d="M12.00,31.50 11.59,30.82 10.39,30.25 8.49,29.88 6.00,29.80 3.11,30.08 0.00,30.75 -3.11,31.83 -6.00,33.30 -8.49,35.13 -10.39,37.25 -11.59,39.57 -12.00,42.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(529 193) rotate(-90)" d="M12.00,52.50 11.59,51.82 10.39,51.25 8.49,50.88 6.00,50.80 3.11,51.08 0.00,51.75 -3.11,52.83 -6.00,54.30 -8.49,56.13 -10.39,58.25 -11.59,60.57 -12.00,63.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(529 193) rotate(-90)" d="M12.00,52.50 11.59,51.82 10.39,51.25 8.49,50.88 6.00,50.80 3.11,51.08 0.00,51.75 -3.11,52.83 -6.00,54.30 -8.49,56.13 -10.39,58.25 -11.59,60.57 -12.00,63.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(529 193) rotate(-90)" d="M12.00,73.50 11.59,72.82 10.39,72.25 8.49,71.88 6.00,71.80 3.11,72.08 0.00,72.75 -3.11,73.83 -6.00,75.30 -8.49,77.13 -10.39,79.25 -11.59,81.57 -12.00,84.00" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(529 193) rotate(-90)" d="M12.00,73.50 11.59,72.82 10.39,72.25 8.49,71.88 6.00,71.80 3.11,72.08 0.00,72.75 -3.11,73.83 -6.00,75.30 -8.49,77.13 -10.39,79.25 -11.59,81.57 -12.00,84.00" fill="none" stroke="#BFE3DC" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(529 193) rotate(-90)" d="M-12.00,0.00 -11.59,2.43 -10.39,4.75 -8.49,6.87 -6.00,8.70 -3.11,10.17 0.00,11.25 3.11,11.92 6.00,12.20 8.49,12.12 10.39,11.75 11.59,11.18 12.00,10.50" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(529 193) rotate(-90)" d="M-12.00,0.00 -11.59,2.43 -10.39,4.75 -8.49,6.87 -6.00,8.70 -3.11,10.17 0.00,11.25 3.11,11.92 6.00,12.20 8.49,12.12 10.39,11.75 11.59,11.18 12.00,10.50" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(529 193) rotate(-90)" d="M-12.00,21.00 -11.59,23.43 -10.39,25.75 -8.49,27.87 -6.00,29.70 -3.11,31.17 -0.00,32.25 3.11,32.92 6.00,33.20 8.49,33.12 10.39,32.75 11.59,32.18 12.00,31.50" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(529 193) rotate(-90)" d="M-12.00,21.00 -11.59,23.43 -10.39,25.75 -8.49,27.87 -6.00,29.70 -3.11,31.17 -0.00,32.25 3.11,32.92 6.00,33.20 8.49,33.12 10.39,32.75 11.59,32.18 12.00,31.50" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(529 193) rotate(-90)" d="M-12.00,42.00 -11.59,44.43 -10.39,46.75 -8.49,48.87 -6.00,50.70 -3.11,52.17 -0.00,53.25 3.11,53.92 6.00,54.20 8.49,54.12 10.39,53.75 11.59,53.18 12.00,52.50" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(529 193) rotate(-90)" d="M-12.00,42.00 -11.59,44.43 -10.39,46.75 -8.49,48.87 -6.00,50.70 -3.11,52.17 -0.00,53.25 3.11,53.92 6.00,54.20 8.49,54.12 10.39,53.75 11.59,53.18 12.00,52.50" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(529 193) rotate(-90)" d="M-12.00,63.00 -11.59,65.43 -10.39,67.75 -8.49,69.87 -6.00,71.70 -3.11,73.17 -0.00,74.25 3.11,74.92 6.00,75.20 8.49,75.12 10.39,74.75 11.59,74.18 12.00,73.50" fill="none" stroke="#004D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(529 193) rotate(-90)" d="M-12.00,63.00 -11.59,65.43 -10.39,67.75 -8.49,69.87 -6.00,71.70 -3.11,73.17 -0.00,74.25 3.11,74.92 6.00,75.20 8.49,75.12 10.39,74.75 11.59,74.18 12.00,73.50" fill="none" stroke="#80FFE5" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="571" y="285" font-size="25" font-weight="700" fill="#333333" text-anchor="middle">4</text>
+    </g>
+  </g>
+</svg>

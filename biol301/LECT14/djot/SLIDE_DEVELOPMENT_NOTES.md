@@ -7,6 +7,43 @@ OpenStax passages below are by Mary Ann Clark, Jung Choi, and Matthew Douglas (2
 "Asking Students Questions," grounds individual commitment, peer explanation, and revision as
 design rationale. It does not evaluate these activities.
 
+## December 24, 2026 course artwork
+
+- **14D:7.1 and 14D:20.1** use `calvin-reduction-carbon-bonds.drawn.svg`, an original BIOL 301
+  connectivity model by Codex. Each row represents six molecules across three turns. At C1,
+  the single bond to oxygen in the carboxylate is a single bond to hydrogen in the aldehyde.
+  C2 keeps its hydroxyl, C3 keeps its phosphate ester, and the eighteen carbons remain.
+  The first use connects the bond change to ATP and NADPH. The second asks students to
+  locate the change and explain what stays constant. OpenStax section 8.3 and the Lecture 11
+  course chemistry informed the composition.
+  [OpenStax, *Biology 2e*, section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).
+- **14D:16.1 and 14D:16.2** pair original BIOL 301 anatomy models,
+  `chloroplast-membrane-boundaries.drawn.svg` and
+  `mitochondrion-membrane-continuity.drawn.svg`, the second shared with 06D:71.1.
+  Students distinguish thylakoids in the stroma from the two chloroplast envelope membranes,
+  then find the inner mitochondrial membrane and its folds. The answer locates ATP synthase
+  at the thylakoid membrane and the inner mitochondrial membrane. The drawings simplify
+  shape and spacing. OpenStax sections 8.1 and 8.3 support the comparison.
+  [Lecture 06 provenance](../../LECT06/djot/SLIDE_DEVELOPMENT_NOTES.md#december-24-2026-course-artwork).
+- **14D:18.1, 14E:14.1 and 16C:30.1** share `photosynthesis-atom-routes.drawn.svg`, an original
+  BIOL 301 model by Codex. It traces two marked water oxygens into one released O2 and
+  separately traces the net balance of three CO2 carbons to one net G3P across three cycle
+  turns. ATP and NADPH reach the cycle from the light reactions. ADP and inorganic phosphate
+  and NADP+ return on separate arrows. In 14D, students check both origins before the answer.
+  In 14E, connect the carbon route to the leaf and its sucrose and starch. In 16C, use the
+  carrier paths to predict the effect of losing NADPH delivery.
+  [OpenStax, *Biology 2e*, section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis).
+
+Earlier 14D artwork includes `calvin-reduction.drawn.svg` at 14D:7.1, the OpenStax
+`calvin-net-output.png` crop at 14D:20.1, and OpenStax Figures 8.6 and 8.21
+(`openstax-8-6-chloroplast.png` and `openstax-8-21-cell-energy-flow.png`) at 14D:16.1-2.
+The crop from Figure 8.19 shows G3P output and regeneration and credits Rao, Ryan, Tag,
+Fletcher and Hawkins (Texas A&M). Figure 8.21 credits Rao, Ryan and Tag (Texas A&M).
+Figure 8.6 carries the OpenStax credit. All three textbook assets are CC BY-NC-SA 4.0.
+Other copies of 8.6 are active at 14C:10.1 and 16C:29.1, and 8.21 remains at 14E:16.1.
+The prior course drawing `carbon-and-carrier-routes.drawn.svg` served 14D:18.1, 14E:14.1 and
+16C:30.1. The archived OpenStax Figure 8.7 credit remains below.
+
 ## December 23, 2026 course revision
 
 The current decks use OpenStax *Biology 2e* sections 8.2-8.3. Campbell Biology, 12th ed.,
@@ -158,10 +195,10 @@ Section 8.3, "Using Light Energy to Make Organic Molecules," supports fixation, 
 regeneration. The local OpenStax passage was checked for carbon accounting and cycle stages.
 
 Three original vector panels replaced the imported art on then-slides 12, 14, and 15.
-They now appear on slides 4, 7, and 14 as `.drawn.svg` assets:
+This refresh placed them at 14D:4.1, 14D:7.1 and 14D:14.1 as `.drawn.svg` assets:
 `calvin-fixation.drawn.svg` isolates one event (5 C RuBP + 1 C CO2 -> a
 short-lived 6 C intermediate -> two 3 C 3-PGA); the slide's native text retains the three-turn
-scale. `calvin-reduction.drawn.svg` shows six 3-PGA becoming six G3P with 6 ATP and 6 NADPH,
+scale. The former `calvin-reduction.drawn.svg` showed six 3-PGA becoming six G3P with 6 ATP and 6 NADPH,
 yielding 6 ADP and 6 NADP+, then distinguishes the one net G3P exported from the five retained.
 `calvin-regeneration.drawn.svg` counts five retained 3-C G3P (15 C) regrouped as three 5-C RuBP
 (15 C) with 3 ATP becoming 3 ADP. Beads count carbon atoms within each displayed molecule;
@@ -181,12 +218,10 @@ image credits Rao, Ryan, Fletcher, Hawkins, and Tag of Texas A&M and OpenStax
 *Biology 2e*, CC BY-NC-SA 4.0. It labels the cycle output generically as sugar.
 The adjacent native text specifies one net G3P in three turns.
 
-Current slide 18 uses an original course schematic, `carbon-and-carrier-routes.drawn.svg`.
-The 13B27 course overview supplied the starting set of routes. The new drawing places
-the Calvin cycle in the stroma beside interconnected thylakoid stacks. ATP and NADPH
-travel from the stromal side of the thylakoid membranes to the cycle. Separate arrows
-show the return of ADP plus inorganic phosphate and NADP+. The net product arrow
-labels G3P directly. The drawing simplifies scale and membrane transport.
+The earlier `carbon-and-carrier-routes.drawn.svg` used the 13B27 course overview as its
+starting point. It placed the Calvin cycle beside the thylakoid stacks and separately
+traced the outgoing and returning carriers. The
+[December 24 artwork record](#december-24-2026-course-artwork) credits its successor on 14D:18.1.
 
 The optional 25-second check asks students to repair a student's claim about the origins
 of carbon in G3P and of released oxygen. Give students time to trace both paths before
@@ -205,11 +240,9 @@ course vector loop diagrams. Slide 5 asks
 students to draw the loop and label 3 RuBP (5 C each), 3 CO2, and 6 G3P (3 C each) after fixation
 and reduction, with one G3P exported and five retained. Allow 60 seconds to write, 45 to compare,
 and 30 to revise. On slide 6, one G3P (3 C) leaves and five G3P (15 C) rebuild three
-RuBP (15 C), using 3 ATP. Current slide 20, formerly slide 29, uses
-`assets/lect14d-photo6-dark_reactions/calvin-net-output.png`; the current Djot image list does
-not include the historical `calvin_cycle_carbon_balance.svg`. Speaker notes retain the 18-C
-accounting before branching. Historical Pearson footer and textbook-ID details refer to archived
-artwork and are not assigned to the current slide asset.
+RuBP (15 C), using 3 ATP. Slide 20, formerly slide 29, uses the current reduction bond model
+for a written comparison. Its speaker notes retain the 18-carbon accounting before branching.
+The historical `calvin_cycle_carbon_balance.svg` and textbook crop remain in the assets.
 
 The separate "14D - Balance a Calvin-cycle carbon budget" practice case gives the one-batch
 carbon and energy values, then asks students to scale the carbon ledger to four batches and
@@ -223,29 +256,19 @@ defense. The case and worked answer are in [UNIT_2_STUDENT.md](../../practice/UN
 
 ### LECT14B and LECT14C
 
-- LECT14B source slides 5, 7, 9, 12, and 20 use original BIOL 301 electron-flow schematics; slides 10, 13, and 14 use original course diagrams. These drawings replace legacy figures and do not copy their artwork. OpenStax section 8.2 is a concept source only: [OpenStax Biology 2e, section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis). No OpenStax figure is borrowed in 14B.
-- LECT14C source slides 6, 9, 11, and 12 use original course diagrams. Slide 10 uses unchanged OpenStax Figure 8.17, credited to Rao, Ryan, and Fletcher, Texas A&M University, CC BY-NC-SA 4.0 including NonCommercial; direct source: [OpenStax section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis). The separate OpenStax Figure 8.6 placement is also unchanged and credited CC BY-NC-SA 4.0; direct source: [OpenStax section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis). Course art on the comparison slide was composed with the OpenStax structure image; it adds proton-location color blocks and explanatory text without altering the source image.
+- LECT14B uses original BIOL 301 electron-flow schematics and an RDKit-drawn NADP adenosine fragment. The course schematics replace legacy figures and do not copy their artwork. OpenStax section 8.2 is a concept source only: [OpenStax Biology 2e, section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis). No OpenStax figure is borrowed in 14B.
+- LECT14C source slides 6, 11, and 12 use original course diagrams. Slide 9 uses unchanged OpenStax Figure 8.17, credited to Rao, Ryan, and Fletcher, Texas A&M University, CC BY-NC-SA 4.0 including NonCommercial; direct source: [OpenStax section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis). Slide 10 uses unchanged OpenStax Figure 8.6, credited CC BY-NC-SA 4.0; direct source: [OpenStax section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis). Course art on slide 10 was composed with the OpenStax structure image; it adds proton-location color blocks and explanatory text without altering the source image.
 
 ### LECT14D
 
-- Current slides 4, 7, and 14 use `calvin-fixation.drawn.svg`, `calvin-reduction.drawn.svg`,
-  and `calvin-regeneration.drawn.svg` respectively. Slides 5 and 6 use
+- Slides 4 and 14 use `calvin-fixation.drawn.svg` and `calvin-regeneration.drawn.svg`.
+  See the [December 24 artwork record](#december-24-2026-course-artwork) for the new
+  reduction, organelle, and atom route models. Slides 5 and 6 use
   `carbon-loop-question.drawn.svg` and `carbon-loop-answer.drawn.svg`. Slide 19 uses
   `assets/lect14b-photo4-electron_flow/electron-linear.drawn.svg`. The inventory marks
   these SVG placements as new drawings, which is the evidence for classifying them as course
   diagrams. The historical full-cycle map and old image-015 credit statements are not active
   placements and are omitted here.
-- The current Djot also places `calvin-net-output.png`, a crop of the lower part of OpenStax
-  Figure 8.19, credited to Rao, Ryan, Tag, Fletcher and Hawkins (Texas A&M), CC BY-NC-SA 4.0.
-- Current slide 18 uses the original BIOL 301 course schematic
-  `assets/lect14d-photo6-dark_reactions/carbon-and-carrier-routes.drawn.svg` by Codex.
-  The formerly placed Figure 8.7 remains in the local assets with its archived provenance.
-  [OpenStax section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis).
-- Unchanged OpenStax Figures 8.6 and 8.21 appear together at current slide 16. Figure 8.21
-  credits Rao, Ryan, and Tag, Texas A&M. Figure 8.6 has no creator credit printed in the
-  supplied image. Both are CC BY-NC-SA 4.0 including NonCommercial.
-  [Section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis) and
-  [section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).
 - The spinach RuBisCO structure on slide 13 uses RCSB PDB 1RCX, Taylor and Andersson
   (1997), rendered with Goodsell OXillustrate. [RCSB PDB 1RCX](https://doi.org/10.2210/pdb1rcx/pdb).
 
@@ -261,9 +284,8 @@ defense. The case and worked answer are in [UNIT_2_STUDENT.md](../../practice/UN
   uses unchanged Figure 8.21, `openstax-8-21-cell-energy-flow.png`. The two
   figures are CC BY-NC-SA 4.0 including NonCommercial.
   [OpenStax section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).
-- Current slide 14 uses the original BIOL 301 course schematic by Codex. It links to
-  the shared 14D asset, `assets/lect14d-photo6-dark_reactions/carbon-and-carrier-routes.drawn.svg`,
-  through a `repo:` reference. Then-slide 18 used unchanged OpenStax Figure 8.7,
+- Current slide 14 uses the shared BIOL 301 atom route model
+  [credited above](#december-24-2026-course-artwork). Then-slide 18 used unchanged OpenStax Figure 8.7,
   `openstax-8-7-photosynthesis.jpg`. That archived file matches 14D's archived Figure 8.7
   and retains the same source and credit.
   [OpenStax section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis).

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="464" height="441" viewBox="33 24 464 441" role="img" aria-labelledby="figure-title figure-desc" font-family="Atkinson Hyperlegible Next, sans-serif">
+<title id="figure-title">One chain of chromatin folds into loops</title>
+<desc id="figure-desc">A continuous chromatin path leaves and returns to an axis at several places. This drawing illustrates the classic looped-domain model.</desc>
+<g id="reference-axis">
+<line x1="249" y1="64" x2="249" y2="434" stroke="#CCCCCC" stroke-width="28" stroke-linecap="round"/>
+</g>
+<g id="continuous-chromatin">
+<path d="M 245 72 C 156 18 64 40 68 113 C 72 157 170 127 243 124 C 341 123 438 46 445 116 C 450 167 345 177 245 182 C 172 187 96 156 81 214 C 67 267 156 265 247 240 C 321 222 431 200 451 254 C 465 313 329 308 247 302 C 175 297 101 283 100 332 C 97 384 199 398 250 362 C 288 339 348 332 398 350 C 446 369 413 411 250 410 L 249 431" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 245 72 C 156 18 64 40 68 113 C 72 157 170 127 243 124 C 341 123 438 46 445 116 C 450 167 345 177 245 182 C 172 187 96 156 81 214 C 67 267 156 265 247 240 C 321 222 431 200 451 254 C 465 313 329 308 247 302 C 175 297 101 283 100 332 C 97 384 199 398 250 362 C 288 339 348 332 398 350 C 446 369 413 411 250 410 L 249 431" fill="none" stroke="#00775F" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="43" y="454" fill="#00775F" font-size="29" font-weight="700" text-anchor="start">Continuous chain</text>
+<path d="M 59 421 V 369 L 99 337" fill="none" stroke="#00775F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="337" y="451" fill="#333333" font-size="27" font-weight="700" text-anchor="start">Protein axis</text>
+<path d="M 331 425 H 282 L 257 393" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

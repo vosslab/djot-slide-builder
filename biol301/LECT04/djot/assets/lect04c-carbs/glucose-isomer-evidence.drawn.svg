@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1162" height="419" viewBox="38 9 1162 419" role="img" aria-labelledby="title description">
+  <title id="title">Two ways to differ from glucose</title>
+  <desc id="description">An open-chain D-glucose Fischer projection anchors two zooms. D-fructose has its carbonyl on C2 instead of C1, so glucose and fructose differ in atom connectivity. D-galactose differs from D-glucose at C4 alone. Its OH points left instead of right in the Fischer projection. All three have molecular formula C6H12O6.</desc>
+  <metadata>Original artwork by the BIOL 301 course team. Molecular bond geometry rendered with Ferrum Chemical Forge 26.9.0 from positioned CDML.</metadata>
+  <g id="guides">
+    <path d="M519 232 L1188 232" fill="none" stroke="#CCCCCC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+    <rect x="112" y="267" width="182" height="46" fill="#FFECCC" rx="5"/>
+    <path d="M103 270 H97 V313 H103" fill="none" stroke="#935D00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+    <path d="M260 91 H317 Q336 91 352 101 L485 158 H525" fill="none" stroke="#00775F" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+    <path d="M299 290 H519" fill="none" stroke="#935D00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 8"/>
+    <path d="M637 178 V211" fill="none" stroke="#666666" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 7"/>
+    <rect x="540" y="267" width="205" height="46" fill="#FFECCC" rx="5"/>
+    <path d="M637 250 V269 M637 311 V342" fill="none" stroke="#666666" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 7"/>
+  </g>
+  <g id="ferrum-bonds">
+    <g id="reference-glucose-fischer">
+      <path d="M175.22 112.4 L148.78 97.6" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M198.13 110.48 L223.92 96.03" fill="none" stroke="#00775F" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M200.08 113.97 L225.87 99.52" fill="none" stroke="#00775F" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M175.13 176.0 L132.87 176.0" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M198.87 176.0 L233.01 176.0" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M187.0 133.67 L187.0 161.33" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M175.13 233.0 L140.99 233.0" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M198.87 233.0 L241.13 233.0" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M187.0 190.67 L187.0 218.33" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M175.13 290.0 L132.87 290.0" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M198.87 290.0 L233.01 290.0" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M187.0 247.67 L187.0 275.33" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M175.13 347.0 L132.87 347.0" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M198.87 347.0 L233.01 347.0" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M187.0 304.67 L187.0 332.33" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M187.0 361.67 L187.0 384.25" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+    </g>
+    <g id="fructose-fischer-c1-c2">
+      <path d="M649.25 156.0 L693.75 156.0" fill="none" stroke="#00775F" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M649.25 160.0 L693.75 160.0" fill="none" stroke="#00775F" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M637.0 120.75 L637.0 143.33" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+    </g>
+    <g id="galactose-fischer-c4">
+      <path d="M625.13 290.0 L590.99 290.0" fill="none" stroke="#935D00" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+      <path d="M648.87 290.0 L691.13 290.0" fill="none" stroke="#935D00" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+    </g>
+  </g>
+  <g id="labels" font-family="Atkinson Hyperlegible Next">
+    <text x="47" y="42" font-size="32" fill="#333333" font-weight="700" text-anchor="start">D-Glucose</text>
+    <text x="47" y="72" font-size="23" fill="#666666" font-weight="400" text-anchor="start">Open-chain reference</text>
+    <text x="787" y="110" font-size="32" fill="#333333" font-weight="700" text-anchor="start">D-Fructose</text>
+    <text x="787" y="142" font-size="26" fill="#00775F" font-weight="700" text-anchor="start">Carbonyl on C2</text>
+    <text x="787" y="174" font-size="25" fill="#333333" font-weight="400" text-anchor="start">Different atom connections</text>
+    <text x="787" y="205" font-size="23" fill="#666666" font-weight="400" text-anchor="start">Constitutional isomer  ·  C1–C2 shown</text>
+    <text x="787" y="284" font-size="32" fill="#333333" font-weight="700" text-anchor="start">D-Galactose</text>
+    <text x="787" y="316" font-size="26" fill="#935D00" font-weight="700" text-anchor="start">OH on the left at C4</text>
+    <text x="787" y="348" font-size="25" fill="#333333" font-weight="400" text-anchor="start">Other stereocenters match</text>
+    <text x="787" y="379" font-size="23" fill="#666666" font-weight="400" text-anchor="start">C4 epimer  ·  C4 shown</text>
+    <text x="187" y="128.52" font-size="28" fill="#00775F" font-weight="700" text-anchor="middle">C</text>
+    <text x="137" y="100.52" font-size="28" fill="#333333" font-weight="700" text-anchor="middle">H</text>
+    <text x="237" y="100.52" font-size="28" fill="#00775F" font-weight="700" text-anchor="middle">O</text>
+    <text x="187" y="185.52" font-size="28" fill="#333333" font-weight="700" text-anchor="middle">C</text>
+    <text x="121" y="185.52" font-size="28" fill="#333333" font-weight="700" text-anchor="middle">H</text>
+    <text x="253" y="185.52" font-size="28" fill="#333333" font-weight="700" text-anchor="middle">OH</text>
+    <text x="187" y="242.52" font-size="28" fill="#333333" font-weight="700" text-anchor="middle">C</text>
+    <text x="121" y="242.52" font-size="28" fill="#333333" font-weight="700" text-anchor="middle">HO</text>
+    <text x="253" y="242.52" font-size="28" fill="#333333" font-weight="700" text-anchor="middle">H</text>
+    <text x="187" y="299.52" font-size="28" fill="#333333" font-weight="700" text-anchor="middle">C</text>
+    <text x="121" y="299.52" font-size="28" fill="#333333" font-weight="700" text-anchor="middle">H</text>
+    <text x="253" y="299.52" font-size="28" fill="#333333" font-weight="700" text-anchor="middle">OH</text>
+    <text x="187" y="356.52" font-size="28" fill="#333333" font-weight="700" text-anchor="middle">C</text>
+    <text x="121" y="356.52" font-size="28" fill="#333333" font-weight="700" text-anchor="middle">H</text>
+    <text x="253" y="356.52" font-size="28" fill="#333333" font-weight="700" text-anchor="middle">OH</text>
+    <text x="187" y="413.52" font-size="28" fill="#333333" font-weight="700" text-anchor="middle">CH₂OH</text>
+    <text x="54" y="128" font-size="23" fill="#00775F" font-weight="700" text-anchor="start">C1</text>
+    <text x="54" y="185" font-size="23" fill="#666666" font-weight="400" text-anchor="start">C2</text>
+    <text x="54" y="242" font-size="23" fill="#666666" font-weight="400" text-anchor="start">C3</text>
+    <text x="54" y="299" font-size="23" fill="#935D00" font-weight="700" text-anchor="start">C4</text>
+    <text x="54" y="356" font-size="23" fill="#666666" font-weight="400" text-anchor="start">C5</text>
+    <text x="54" y="413" font-size="23" fill="#666666" font-weight="400" text-anchor="start">C6</text>
+    <text x="358" y="77" font-size="24" fill="#00775F" font-weight="700" text-anchor="middle">C=O position</text>
+    <text x="405" y="274" font-size="24" fill="#935D00" font-weight="700" text-anchor="middle">C4 OH side</text>
+    <text x="637" y="110.52" font-size="28" fill="#333333" font-weight="700" text-anchor="middle">CH₂OH</text>
+    <text x="637" y="167.52" font-size="28" fill="#00775F" font-weight="700" text-anchor="middle">C</text>
+    <text x="706" y="167.52" font-size="28" fill="#00775F" font-weight="700" text-anchor="middle">O</text>
+    <text x="548" y="110" font-size="23" fill="#666666" font-weight="700" text-anchor="start">C1</text>
+    <text x="548" y="167" font-size="23" fill="#00775F" font-weight="700" text-anchor="start">C2</text>
+    <text x="637" y="299.52" font-size="28" fill="#935D00" font-weight="700" text-anchor="middle">C</text>
+    <text x="571" y="299.52" font-size="28" fill="#935D00" font-weight="700" text-anchor="middle">HO</text>
+    <text x="703" y="299.52" font-size="28" fill="#935D00" font-weight="700" text-anchor="middle">H</text>
+  </g>
+</svg>

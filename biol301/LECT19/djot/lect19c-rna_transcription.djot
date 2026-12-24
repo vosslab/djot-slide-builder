@@ -138,11 +138,11 @@ Mark the start just to the right of the promoter. Draw the RNA polymerase arrow 
 
 @image
 
-![Promoter, transcription unit, start point, and DNA strand orientation](assets/lect19c-rna_transcription/tx19-promoter.svg)
+![The promoter lies to the left of the +1 start. Transcription points right along the lower DNA template, from its 3-prime end toward its 5-prime end.](assets/lect19c-rna_transcription/tx19-promoter-map.drawn.svg)
 
 @caption
 
-The promoter sets the start and direction. The lower strand is read 3' to 5' toward the right.
+The promoter sets the start and direction. Polymerase reads the lower DNA strand 3&prime; to 5&prime; toward the right.
 
 @citation
 
@@ -154,7 +154,7 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 @body
 
-![Transcription initiation](assets/lect19c-rna_transcription/tx19-begin-rna.svg)
+![RNA begins at +1 in the DNA opening. Its 5-prime end is at left and its growing 3-prime end is paired with the lower DNA template.](assets/lect19c-rna_transcription/tx19-initiation-track.drawn.svg)
 
 @citation
 
@@ -166,7 +166,7 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 @body
 
-![Transcription elongation](assets/lect19c-rna_transcription/tx19-elongation.svg)
+![RNA polymerase has moved right. The longer RNA extends from the free 5-prime end to the growing 3-prime end paired with the lower DNA template.](assets/lect19c-rna_transcription/tx19-elongation-track.drawn.svg)
 
 @citation
 
@@ -178,7 +178,7 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 @body
 
-![Transcription termination](assets/lect19c-rna_transcription/tx19-termination.svg)
+![The DNA strands have re-paired. The released RNA lies below them with its 5-prime end at left and its 3-prime end at right. RNA polymerase is detached.](assets/lect19c-rna_transcription/tx19-release-track.drawn.svg)
 
 @citation
 
@@ -202,17 +202,19 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 @left
 
-![Three panels show RNA polymerase transcription, RNA folding, and release at a terminator](assets/lect19c-rna_transcription/tx19-terminator-rna.svg)
+![In a bacterial termination model, the RNA 3-prime U-rich tail pairs with A bases on the lower DNA template. The RNA folds upstream into a hairpin. The same hairpin and U-rich tail are then shown free below the re-paired DNA.](assets/lect19c-rna_transcription/tx19-intrinsic-release.drawn.svg)
 
 @right
 
-- A terminator sequence marks the end of transcription.
-- In this example, the transcribed inverted repeat forms an RNA hairpin.
-- The RNA ends in a U-rich tail.
+- This example shows intrinsic termination in bacteria.
+- An inverted repeat in the RNA folds into a hairpin. The U-rich 3&prime; tail pairs with A's on the DNA template.
+- The hairpin and weak U–A pairs help the RNA come free.
 
 @citation
 
 Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
+
+Mechanism: [You et al., Nature (2023)](https://doi.org/10.1038/s41586-022-05604-1).
 
 === layout: one-panel
 

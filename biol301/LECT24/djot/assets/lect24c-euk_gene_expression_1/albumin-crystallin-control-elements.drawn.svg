@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="450" viewBox="0 0 1080 450">
+<title>Shared and distinct control elements at two DNA loci</title>
+<desc>Two vertical DNA loci show an enhancer, promoter and transcribed region each. The albumin enhancer has a triangle A, circle S and hexagon B. The crystallin enhancer has a square C, circle S and diamond D.</desc>
+<g font-family="Atkinson Hyperlegible Next,Arial,sans-serif">
+<rect x="7" y="9" width="524" height="432" rx="23" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2"/>
+<text x="269" y="60" font-size="37" text-anchor="middle" fill="#333333" font-weight="700">Albumin locus</text>
+<text x="140" y="115" font-size="25" text-anchor="middle" fill="#003366" font-weight="700">DNA</text>
+<path d="M134 130V414M146 130V414" fill="none" stroke="#0067CC" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M187 130h13v152h-13" fill="none" stroke="#666666" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="222" y="197" font-size="32" text-anchor="start" fill="#333333" font-weight="700">Enhancer</text>
+<text x="222" y="235" font-size="26" text-anchor="start" fill="#333333">Three control elements</text>
+<rect x="116" y="308" width="48" height="31" rx="6" fill="#CCE6FF" stroke="#003366" stroke-width="3"/>
+<path d="M165 323H201" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="222" y="335" font-size="31" text-anchor="start" fill="#333333" font-weight="700">Promoter</text>
+<rect x="118" y="366" width="44" height="50" rx="6" fill="#003366" stroke="#003366" stroke-width="3"/>
+<path d="M163 391H201" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="222" y="402" font-size="28" text-anchor="start" fill="#333333" font-weight="700">Transcribed region</text>
+<g transform="translate(140 153) scale(1.0000)">
+<path d="M0-24L24 20H-24Z" fill="#FFFFFF" stroke="#662500" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="13" font-size="25" text-anchor="middle" fill="#662500" font-weight="700">A</text>
+</g>
+<g transform="translate(140 207) scale(1.0000)">
+<circle cx="0" cy="0" r="22" fill="#FFFFFF" stroke="#003366" stroke-width="3"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#003366" font-weight="700">S</text>
+</g>
+<g transform="translate(140 261) scale(1.0000)">
+<path d="M-13-22H13L25 0L13 22H-13L-25 0Z" fill="#FFFFFF" stroke="#264D00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#264D00" font-weight="700">B</text>
+</g>
+<rect x="549" y="9" width="524" height="432" rx="23" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2"/>
+<text x="811" y="60" font-size="37" text-anchor="middle" fill="#333333" font-weight="700">Crystallin locus</text>
+<text x="682" y="115" font-size="25" text-anchor="middle" fill="#003366" font-weight="700">DNA</text>
+<path d="M676 130V414M688 130V414" fill="none" stroke="#0067CC" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M729 130h13v152h-13" fill="none" stroke="#666666" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="764" y="197" font-size="32" text-anchor="start" fill="#333333" font-weight="700">Enhancer</text>
+<text x="764" y="235" font-size="26" text-anchor="start" fill="#333333">Three control elements</text>
+<rect x="658" y="308" width="48" height="31" rx="6" fill="#CCE6FF" stroke="#003366" stroke-width="3"/>
+<path d="M707 323H743" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="764" y="335" font-size="31" text-anchor="start" fill="#333333" font-weight="700">Promoter</text>
+<rect x="660" y="366" width="44" height="50" rx="6" fill="#003366" stroke="#003366" stroke-width="3"/>
+<path d="M705 391H743" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="764" y="402" font-size="28" text-anchor="start" fill="#333333" font-weight="700">Transcribed region</text>
+<g transform="translate(682 153) scale(1.0000)">
+<path d="M-21-20H21V20H-21Z" fill="#FFFFFF" stroke="#460A5C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#460A5C" font-weight="700">C</text>
+</g>
+<g transform="translate(682 207) scale(1.0000)">
+<circle cx="0" cy="0" r="22" fill="#FFFFFF" stroke="#003366" stroke-width="3"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#003366" font-weight="700">S</text>
+</g>
+<g transform="translate(682 261) scale(1.0000)">
+<path d="M0-25L27 0L0 25L-27 0Z" fill="#FFFFFF" stroke="#660033" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="9" font-size="25" text-anchor="middle" fill="#660033" font-weight="700">D</text>
+</g>
+</g>
+</svg>

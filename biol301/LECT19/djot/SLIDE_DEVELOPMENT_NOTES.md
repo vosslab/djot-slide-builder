@@ -2,13 +2,63 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## December 24, 2026 course artwork
+
+### Gene spans and information transfer
+
+**19B:30.1, Gene Size.** The BIOL 301 course team's
+[gene19-human-locus-spans.drawn.svg](assets/lect19b-genes/gene19-human-locus-spans.drawn.svg)
+uses three annotated human loci from NCBI RefSeq GRCh38.p14, release RS_2025_08. Each point
+measures the entire annotated gene span, including any introns. The preceding slide's rough
+mean refers to protein-coding sequence. The [published description of DMD's genomic structure](https://pmc.ncbi.nlm.nih.gov/articles/PMC7175933/)
+supports the note that most of its span is intronic.
+
+| Human locus | RefSeq accession | Inclusive coordinates | Strand | Span (bp) |
+| --- | --- | --- | --- | ---: |
+| [TRY-GTA1-1](https://www.ncbi.nlm.nih.gov/gene/100189272) | NC_000006.12 | 26,568,858-26,568,948 | Forward | 91 |
+| [HBB](https://www.ncbi.nlm.nih.gov/gene/3043) | NC_000011.10 | 5,225,464-5,227,071 | Reverse | 1,608 |
+| [DMD](https://www.ncbi.nlm.nih.gov/gene/1756) | NC_000023.11 | 31,119,222-33,339,388 | Reverse | 2,220,167 |
+
+Subtract the smaller coordinate from the larger one and add one, regardless of strand.
+The plot positions equal-size points at `x = 58 + 120 * (log10(bp) - 1)`, with equal spacing
+between tenfold ticks. This replaces the example bars and unscoped 29 kb average from the
+former `gene19-size-comparison.drawn.svg` placement.
+
+**19B:31.1, The Central Dogma.** The BIOL 301 course team's
+[gene19-information-transfers.drawn.svg](assets/lect19b-genes/gene19-information-transfers.drawn.svg)
+draws four labeled routes from template to product. Students trace DNA replication, transcription,
+reverse transcription, and translation from template to product. Retroviruses remain an
+example in the speaker notes. This replaces `gene19-central-dogma-reverse.drawn.svg`.
+The companion course `gene19-central-dogma-flow.drawn.svg` is still at 19B:32.1.
+[Conceptual reference](https://www.ncbi.nlm.nih.gov/books/NBK9842/).
+
+### Transcription and transcript release
+
+The BIOL 301 course team drew the new models in
+[assets/lect19c-rna_transcription/](assets/lect19c-rna_transcription/). At **19C:10.1-13.1**,
+`tx19-promoter-map.drawn.svg`, `tx19-initiation-track.drawn.svg`, `tx19-elongation-track.drawn.svg`,
+and `tx19-release-track.drawn.svg` follow one locus at fixed coordinates. Students first predict
+the start and direction. The promoter stays upstream of +1, and the lower DNA strand templates
+the growing 3&prime; RNA end. The released RNA aligns with the transcribed region, beneath the
+re-paired DNA and detached polymerase. [OpenStax *Biology 2e*, section 15.2](https://openstax.org/books/biology-2e/pages/15-2-prokaryotic-transcription).
+
+At **19C:15.1, Terminator Sequence**, `tx19-intrinsic-release.drawn.svg` models a bacterial
+intrinsic terminator in three states. A short illustrative U-rich RNA tract pairs with template
+DNA while an upstream hairpin forms. Students follow the same hairpin and tail into the free RNA
+below the re-paired DNA. [You et al., *Nature* (2023)](https://doi.org/10.1038/s41586-022-05604-1).
+
+The previous course drawings in these slots were `tx19-promoter.svg`, `tx19-begin-rna.svg`,
+`tx19-elongation.svg`, `tx19-termination.svg`, and `tx19-terminator-rna.svg`. The separate
+eukaryotic initiation model `tx19-euk-initiation.svg` remains at 19C:14.1. The archived
+Spring 2024 lectures supply the teaching sequence (19B pp. 27 and 31, 19C pp. 24-27 and 62).
+
 ## [lect19b-genes.djot](lect19b-genes.djot)
 
 The deck's cover crosswalk lists OpenStax *Biology 2e* sections 14.3-14.5 and 15.1-15.5. Sections 14.3-14.5 are prior DNA-replication context; the gene-to-protein and transcription material here chiefly connects to 15.1-15.3. The broader 15.1-15.5 range is a course sequence, not a claim that this deck teaches every section in equal depth.
 
 "Infer the Block from Rescue" gives 2 minutes for an individual response and 2 minutes for partner comparison or solo revision, followed immediately by feedback. It adapts the ordered-pathway rescue pattern in `problems/molecular_biology-problems/beadle_tatum-metabolic_pathway.py` from the Biology Problems project. The slide credits Neil R. Voss, Biology Problems (CC BY 4.0). The matching practice transfer is [19B - Trace a pigment pathway block](../../practice/UNIT_3_STUDENT.md#19b---trace-a-pigment-pathway-block); its teaching key is [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md#19b---trace-a-pigment-pathway-block).
 
-The active figures on source slides 6-22, 29, 32-33, 35-36, 38, 41-42, 45-49, and 51 are
+In the earlier source, slides 6-22, 29, 32-33, 35-36, 38, 41-42, 45-49, and 51 used
 original course diagrams replacing the recovered raster figures. They cover the flower cross,
 pathway overview and rescue sequence, gene organization, central-dogma examples, and prokaryotic
 and eukaryotic expression. They are not OpenStax or Pearson figures; no external figure is copied
@@ -23,12 +73,15 @@ OpenStax *Biology 2e* sections 15.2, "Prokaryotic Transcription," and 15.3, "Euk
 
 "Practice: Follow Strand Polarity" takes 5 minutes: 2 individual, 2 partner comparison, and 1 revision. Students identify the template and write RNA 5' to 3'; immediate feedback explains antiparallel reading and U-for-T. The prompt adapts the transcription pattern in `problems/molecular_biology-problems/rna_transcribe.py` and `rna_transcribe_lib.py` from Biology Problems, with visible Neil R. Voss, Biology Problems (CC BY 4.0) credit. The matching transfer is [19C - Identify the transcription template](../../practice/UNIT_3_STUDENT.md#19c---identify-the-transcription-template), with [instructor feedback](../../practice/UNIT_3_KEY.md#19c---identify-the-transcription-template).
 
-Slide 27 keeps the three stages of transcription and adds a brief diagram prediction before the following orientation figure: students sketch the start point and transcription arrow, then compare with the diagram. The expected reasoning is that the promoter is upstream, the lower template strand is read 3' to 5' toward the right, and RNA is synthesized 5' to 3' in that direction.
+The earlier source introduced the three stages of transcription at slide 27. Its diagram
+prediction now precedes the orientation figure at 19C:10.1. Students sketch the start point
+and transcription arrow, then compare with the diagram. The promoter lies upstream, the lower
+template strand is read 3' to 5' toward the right, and RNA is made 5' to 3' in that direction.
 
-The active figures on source slides 4-22, 28-33, 35-48, 51, and 53-55 are original BIOL 301
-concept diagrams, not copied or adapted OpenStax or Pearson figures. The local recipes in
+The earlier source used original BIOL 301 concept diagrams on slides 4-22, 28-33, 35-48, 51,
+and 53-55. The local recipes in
 `~/nsh/svg-creative-tools/illustrations/biol301/` generate the promoter-map, transcription
-initiation and stage, RNA-product, and RNA-release diagrams used in this deck. OpenStax
+initiation and stage, RNA-product, and RNA-release diagrams from that pass. OpenStax
 *Biology 2e* sections 15.2 and 15.3 support the scientific concepts. The on-slide OpenStax
 citations identify the reading and its CC BY-NC-SA 4.0 terms; that license, including its
 noncommercial condition, applies to OpenStax material and does not license the separately made
@@ -69,7 +122,7 @@ is asserted.
 
 ## April 6 course-design pass
 
-Slide numbers above describe the art-integration source order. Find live items by heading.
+The deck-by-deck notes use the earlier art-integration source order. Find those topics by heading.
 
 - **19B, Where Is the Block?** An editable display of the historical *Neurospora* rescue pattern
   replaces the staged matrix as the first live task. The compact interpretation assumes a linear

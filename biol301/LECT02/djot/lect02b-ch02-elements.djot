@@ -590,7 +590,7 @@ Top row: sodium (Na), chlorine (Cl); lower left: sodium chloride (NaCl). The ele
 
 @right
 
-![Labeled helium atom schematic with two protons and two neutrons in the nucleus and two electrons in an orbital](assets/lect02b-ch02-elements/openstax-2-2.jpg)
+![Labeled helium atom schematic with two protons and two neutrons in the nucleus and two electrons in the first Bohr shell](assets/lect02b-ch02-elements/openstax-2-2.jpg)
 
 - Helium's two protons and two electrons balance charge; its two neutrons also add mass.
 
@@ -710,10 +710,12 @@ The discovery helps explain why atomic nuclei have more mass than their protons 
 
 === layout: one-panel
 
-# Reading The Periodic Table
+# Hydrogen In The First Period
 @body
 
-![OpenStax Figure 2.6 shows one proton and alternative neutron counts for hydrogen isotopes](assets/lect02b-ch02-elements/openstax-figure-2-6.jpg)
+![A Bohr diagram shows hydrogen's single electron on the innermost of three rings labeled 1n, 2n, and 3n.](assets/lect02b-ch02-elements/openstax-figure-2-6.jpg)
+
+The rings mark energy levels in the Bohr model. In ground-state hydrogen, the first shell holds the atom's only electron.
 
 @citation
 
@@ -785,7 +787,7 @@ Some MRI exams use a gadolinium-based contrast agent to change how tissue appear
 # What Could A Tracer Tell Us?
 @body
 
-![Diagram of pipetting, separating, and measuring a radiolabeled DNA sample. A scintillation counter measures radiation from the label and reports a count.](assets/lect02b-ch02-elements/tracer-lab-workflow.drawn.svg)
+![Tracer signal model comparing two samples of newly made DNA. Radiation from the labeled DNA adds to the background count. The unlabeled reference shows the background count alone.](assets/lect02b-ch02-elements/tracer-label-readout.drawn.svg)
 
 Prediction: If newly made DNA carries a radioactive label, what could that label tell us about DNA synthesis?
 
@@ -810,17 +812,17 @@ Prediction: If newly made DNA carries a radioactive label, what could that label
 # Reading A Count Signal
 @left
 
-![Original illustrative count-signal model, with a low baseline, rise, peak, and fall across 10-50 °C](assets/lect02b-ch02-elements/ctx02b39-count-signal.drawn.svg)
+![Classroom model of count signal versus temperature during DNA synthesis. From 10 to 50 °C in 5 °C steps, the signals are 1, 2, 1, 7, 16, 28, 18, 10, and 1 thousand counts per minute, respectively.](assets/lect02b-ch02-elements/tracer-signal-temperature.drawn.svg)
 
 @right
 
-- Horizontal axis: temperature (&#176;C), 10-50. Vertical axis: count signal (counts per minute x 1,000), 0-30.
-- Illustrative classroom model, not measured data.
+- In this model, cells made DNA at different temperatures.
+- Only label incorporated into DNA contributes above background. Counting conditions are the same for every sample.
 - As temperature rises, how does the count signal change?
 
 @speaker-notes
 
-The model signal stays low, rises to a peak near 35&#176;C, then falls. This qualitative classroom curve is not a measured data series. In the radioactive-tracer example, a count signal is a proxy for labeled material associated with newly made DNA; it is not a direct count of DNA molecules or cells.
+The model signal stays low, rises to a peak at 35&#176;C, then falls. These are illustrative values. With counting conditions held constant, the signal above background is a proxy for how much label the cells incorporated into DNA. Counting DNA molecules or cells would require a separate measurement.
 
 === layout: subsection
 
@@ -870,21 +872,21 @@ OpenStax, Biology 2e, Figure 2.7.
 
 [OpenStax, Biology 2e](https://openstax.org/books/biology-2e/pages/2-1-atoms-isotopes-ions-and-molecules-the-building-blocks), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
-=== layout: two-panels
+=== layout: big-image
 
-# Same Element, Different Structures
+@image
 
-@left
+![Three carbon bond models. A shows two flat honeycomb sheets with a gap between them. B shows a closed shell of five- and six-sided rings. C shows a three-dimensional lattice with four bonds highlighted at one interior carbon.](assets/lect02b-ch02-elements/carbon-bond-patterns.drawn.svg)
 
-![Eight labeled structural sketches include diamond, graphite, a fullerene cage, and a carbon nanotube.](assets/lect02b-ch02-elements/carbon-allotropes.drawn.svg)
+@caption
 
-@right
+*Same Element, Different Structures*
 
-Diamond, graphite, and a buckyball contain carbon. Their carbon atoms are connected differently. Find a network, a layered solid, and a cage in the drawing.
+Dots are carbon atoms. Lines show bonds. Match A, B, and C to diamond, graphite, and a buckyball. Point to a structural clue for each match.
 
 @speaker-notes
 
-Panels a, b, and d show diamond, graphite, and a fullerene cage, respectively. Panel h shows a nanotube.
+Give students time to match each structure before discussing the clues. A is graphite. The hexagonal networks lie in sheets, with no covalent bonds across the gap. B is a buckyball (C~60~). Its pentagons and hexagons close into a cage. C is diamond. The four emphasized bonds of one interior carbon point in different directions within a continuous three-dimensional network. The graphite and diamond models show patches of extended solids. Each model is scaled to make its bonding pattern visible.
 
 === layout: two-panels
 

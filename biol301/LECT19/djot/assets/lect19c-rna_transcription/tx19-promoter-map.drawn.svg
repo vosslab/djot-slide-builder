@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="26 12 1149 389" role="img" aria-labelledby="title desc" width="1149" height="389">
+<title id="title">Promoter and transcription start</title>
+<desc id="desc">The promoter sits left of +1. The coding strand runs 5′ to 3′ toward the right, and the lower template runs 3′ to 5′. RNA polymerase moves right.</desc>
+<g font-family="Atkinson Hyperlegible Next" fill="#333333">
+<g id="locus-landmarks">
+<text x="708" y="43" font-size="28" fill="#333333" text-anchor="middle" font-weight="700">Transcribed region</text>
+<path d="M380 66 V57 H1036 V66" fill="none" stroke="#666666" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380 67 V260" fill="none" stroke="#666666" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 7"/>
+<text x="392" y="111" font-size="27" fill="#333333" text-anchor="start" font-weight="700">+1 start</text>
+<rect x="183" y="167" width="134" height="91" rx="10" fill="#FFFFCC" stroke="#6C6C00" stroke-width="2.5"/>
+<text x="250" y="151" font-size="27" fill="#6C6C00" text-anchor="middle" font-weight="700">Promoter</text>
+</g>
+<g id="dna-ladder">
+<path d="M96 181 V244 M117 181 V244 M138 181 V244 M159 181 V244 M180 181 V244 M201 181 V244 M222 181 V244 M243 181 V244 M264 181 V244 M285 181 V244 M306 181 V244 M327 181 V244 M348 181 V244 M369 181 V244 M390 181 V244 M411 181 V244 M432 181 V244 M453 181 V244 M474 181 V244 M495 181 V244 M516 181 V244 M537 181 V244 M558 181 V244 M579 181 V244 M600 181 V244 M621 181 V244 M642 181 V244 M663 181 V244 M684 181 V244 M705 181 V244 M726 181 V244 M747 181 V244 M768 181 V244 M789 181 V244 M810 181 V244 M831 181 V244 M852 181 V244 M873 181 V244 M894 181 V244 M915 181 V244 M936 181 V244 M957 181 V244 M978 181 V244 M999 181 V244 M1020 181 V244 M1041 181 V244 M1062 181 V244 M1083 181 V244 M1104 181 V244" fill="none" stroke="#999999" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 180 H1122" fill="none" stroke="#003366" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 245 H1122" fill="none" stroke="#004D3E" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M92 134 V176" fill="none" stroke="#003366" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="83" y="123" font-size="28" fill="#003366" text-anchor="start" font-weight="700">Coding DNA</text>
+<text x="83" y="288" font-size="28" fill="#004D3E" text-anchor="start" font-weight="700">Template DNA</text>
+<text x="60" y="188" font-size="27" fill="#003366" text-anchor="end" font-weight="700">5′</text>
+<text x="1140" y="188" font-size="27" fill="#003366" text-anchor="start" font-weight="700">3′</text>
+<text x="60" y="253" font-size="27" fill="#004D3E" text-anchor="end" font-weight="700">3′</text>
+<text x="1140" y="253" font-size="27" fill="#004D3E" text-anchor="start" font-weight="700">5′</text>
+</g>
+<g id="movement">
+<path d="M884 118 H1017" fill="none" stroke="#333333" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1029 118 L1016.2 110 V126 Z" fill="#333333"/>
+<text x="956" y="104" font-size="23" fill="#333333" text-anchor="middle" font-weight="700">Transcription direction</text>
+</g>
+<text x="82" y="390" font-size="23" fill="#666666" text-anchor="start" font-weight="400">Schematic</text>
+</g>
+</svg>

@@ -864,19 +864,21 @@ No image on this section divider.
 
 @image
 
-![Conceptual four-panel comparison of detail at 1.0, 2.0, 2.7, and 3.0 angstroms](assets/lect22b-diff22/diff22-resolution.svg)
+![Same-scale electron-density sections through 23S rRNA. At 5.0 angstroms the center shows one continuous region. At 2.5 angstroms it shows two bands with a gap between them. Both views use the same contour level.](assets/lect22b-diff22/rna-density-cutoffs.drawn.svg)
 
 @caption
 
-Which panel resolves finer detail? What does the smaller value in angstroms mean?
+Look at the center of each map. Which cutoff lets you distinguish the two stacked RNA bases? What feature supports your answer?
 
 @citation
 
-Original BIOL 301 schematic; conceptual comparison.
+BIOL 301 sections through the filtered [1FFK](https://www.rcsb.org/structure/1FFK) model-weighted validation map. PDB data CC0, Ban et al. (2000).
 
 @speaker-notes
 
-Look at the top left first. At 1.0 angstrom, you can see the finest detail. The bottom right shows the least detail at 3.0 angstroms. A smaller resolution value means finer detail.
+Give students time to compare the center of each view. The 2.5 Å map shows two bands of electron density with a gap between them. At the 5.0 Å cutoff, the map merges the two into one continuous region, so the shape gives less support for placing two separate bases. A smaller resolution cutoff retains finer detail.
+
+These sections cut through the same stacked adenines, A766 and A767 of 23S rRNA (chain 0 in [1FFK](https://www.rcsb.org/structure/1FFK)). Both views use the same scale and contour at 1.5 times the RMS variation of each whole map. Both maps come from the same model-weighted validation coefficients. Their resolution cutoffs differ because the calculation excludes reflections with smaller spacings than the labeled cutoff.
 
 === layout: one-panel
 

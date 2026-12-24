@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="723" height="503" viewBox="10 6 723 503" role="img" aria-labelledby="title description">
+  <title id="title">Model tracer count signal by temperature during DNA synthesis</title>
+  <desc id="description">Illustrative classroom model with the same counting conditions for each sample. At DNA synthesis temperatures of 10, 15, 20, 25, 30, 35, 40, 45 and 50 degrees Celsius, the signals are 1, 2, 1, 7, 16, 28, 18, 10 and 1 respectively, in thousands of counts per minute.</desc>
+  <defs>
+    <path id="reading-mark" d="M0 -8 L8 0 L0 8 L-8 0 Z" fill="#B74300" stroke="#FFFFFF" stroke-width="1.5"/>
+    <style>
+      text { font-family: 'Atkinson Hyperlegible Next', Arial, sans-serif; fill: #333333; }
+      .model { font-size: 26px; font-weight: 700; fill: #B74300; }
+      .axis-label { font-size: 30px; font-weight: 700; }
+      .tick-label { font-size: 28px; }
+      .reading-stem { stroke: #B74300; stroke-width: 4; }
+    </style>
+  </defs>
+
+  <text x="20" y="35" class="model">Classroom model</text>
+  <text x="20" y="82" class="axis-label">Count signal (×1,000 counts/min)</text>
+
+  <g id="count-axis">
+    <rect x="72" y="113" width="651" height="300" fill="#EEEEEE" fill-opacity="0.55"/>
+    <path d="M72 113H723 M72 213H723 M72 313H723" fill="none" stroke="#CCCCCC" stroke-width="2"/>
+    <path d="M72 110V413H723 M65 113H72 M65 213H72 M65 313H72 M65 413H72" fill="none" stroke="#333333" stroke-width="2.5"/>
+    <g text-anchor="end" class="tick-label">
+      <text x="54" y="123">30</text>
+      <text x="54" y="223">20</text>
+      <text x="54" y="323">10</text>
+      <text x="54" y="423">0</text>
+    </g>
+  </g>
+
+  <g id="temperature-readings">
+    <g id="sample-10c">
+      <line x1="109" y1="413" x2="109" y2="403" class="reading-stem"/>
+      <use xlink:href="#reading-mark" x="109" y="403"/>
+    </g>
+    <g id="sample-15c">
+      <line x1="181" y1="413" x2="181" y2="393" class="reading-stem"/>
+      <use xlink:href="#reading-mark" x="181" y="393"/>
+    </g>
+    <g id="sample-20c">
+      <line x1="253" y1="413" x2="253" y2="403" class="reading-stem"/>
+      <use xlink:href="#reading-mark" x="253" y="403"/>
+    </g>
+    <g id="sample-25c">
+      <line x1="325" y1="413" x2="325" y2="343" class="reading-stem"/>
+      <use xlink:href="#reading-mark" x="325" y="343"/>
+    </g>
+    <g id="sample-30c">
+      <line x1="397" y1="413" x2="397" y2="253" class="reading-stem"/>
+      <use xlink:href="#reading-mark" x="397" y="253"/>
+    </g>
+    <g id="sample-35c">
+      <line x1="469" y1="413" x2="469" y2="133" class="reading-stem"/>
+      <use xlink:href="#reading-mark" x="469" y="133"/>
+    </g>
+    <g id="sample-40c">
+      <line x1="541" y1="413" x2="541" y2="233" class="reading-stem"/>
+      <use xlink:href="#reading-mark" x="541" y="233"/>
+    </g>
+    <g id="sample-45c">
+      <line x1="613" y1="413" x2="613" y2="313" class="reading-stem"/>
+      <use xlink:href="#reading-mark" x="613" y="313"/>
+    </g>
+    <g id="sample-50c">
+      <line x1="685" y1="413" x2="685" y2="403" class="reading-stem"/>
+      <use xlink:href="#reading-mark" x="685" y="403"/>
+    </g>
+  </g>
+
+  <g id="temperature-axis" text-anchor="middle">
+    <path d="M109 413v8 M181 413v8 M253 413v8 M325 413v8 M397 413v8              M469 413v8 M541 413v8 M613 413v8 M685 413v8" fill="none" stroke="#333333" stroke-width="2.5"/>
+    <g class="tick-label">
+      <text x="109" y="452">10</text>
+      <text x="181" y="452">15</text>
+      <text x="253" y="452">20</text>
+      <text x="325" y="452">25</text>
+      <text x="397" y="452">30</text>
+      <text x="469" y="452">35</text>
+      <text x="541" y="452">40</text>
+      <text x="613" y="452">45</text>
+      <text x="685" y="452">50</text>
+    </g>
+    <text x="397" y="493" class="axis-label">Temperature during DNA synthesis (°C)</text>
+  </g>
+</svg>

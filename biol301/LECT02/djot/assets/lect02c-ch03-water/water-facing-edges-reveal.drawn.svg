@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="413" viewBox="0 11 1120 413" stroke-linecap="round" stroke-linejoin="round">
+<title>Water-facing edges</title>
+<desc>A two-dimensional model compares four separate nonpolar squares in A with the same four squares touching in a two-by-two group in B. All squares have equal sides and share the same blue water field. Thick blue strokes mark the 16 exposed edges in A and the eight in B. Dashed seams show the four contacts between tiles in B.</desc>
+<rect x="10" y="66" width="1100" height="302" rx="16" fill="#CEEBFD"/>
+<text x="276" y="47" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="36" font-weight="700" fill="#333333">A · Separate</text>
+<text x="838" y="47" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="36" font-weight="700" fill="#333333">B · Clustered</text>
+<polygon points="134.00,85.00 220.00,85.00 220.00,171.00 134.00,171.00" fill="#EFD1FA"/>
+<polygon points="333.00,85.00 419.00,85.00 419.00,171.00 333.00,171.00" fill="#EFD1FA"/>
+<polygon points="134.00,219.00 220.00,219.00 220.00,305.00 134.00,305.00" fill="#EFD1FA"/>
+<polygon points="333.00,219.00 419.00,219.00 419.00,305.00 333.00,305.00" fill="#EFD1FA"/>
+<line x1="134.00" y1="85.00" x2="134.00" y2="171.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="134.00" y1="85.00" x2="220.00" y2="85.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="134.00" y1="171.00" x2="220.00" y2="171.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="134.00" y1="219.00" x2="134.00" y2="305.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="134.00" y1="219.00" x2="220.00" y2="219.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="134.00" y1="305.00" x2="220.00" y2="305.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="220.00" y1="85.00" x2="220.00" y2="171.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="220.00" y1="219.00" x2="220.00" y2="305.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="333.00" y1="85.00" x2="333.00" y2="171.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="333.00" y1="85.00" x2="419.00" y2="85.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="333.00" y1="171.00" x2="419.00" y2="171.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="333.00" y1="219.00" x2="333.00" y2="305.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="333.00" y1="219.00" x2="419.00" y2="219.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="333.00" y1="305.00" x2="419.00" y2="305.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="419.00" y1="85.00" x2="419.00" y2="171.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="419.00" y1="219.00" x2="419.00" y2="305.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="134.00" y1="94.00" x2="134.00" y2="162.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="143.00" y1="85.00" x2="211.00" y2="85.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="143.00" y1="171.00" x2="211.00" y2="171.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="134.00" y1="228.00" x2="134.00" y2="296.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="143.00" y1="219.00" x2="211.00" y2="219.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="143.00" y1="305.00" x2="211.00" y2="305.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="220.00" y1="94.00" x2="220.00" y2="162.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="220.00" y1="228.00" x2="220.00" y2="296.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="333.00" y1="94.00" x2="333.00" y2="162.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="342.00" y1="85.00" x2="410.00" y2="85.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="342.00" y1="171.00" x2="410.00" y2="171.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="333.00" y1="228.00" x2="333.00" y2="296.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="342.00" y1="219.00" x2="410.00" y2="219.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="342.00" y1="305.00" x2="410.00" y2="305.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="419.00" y1="94.00" x2="419.00" y2="162.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="419.00" y1="228.00" x2="419.00" y2="296.00" stroke="#076DAD" stroke-width="8"/>
+<text x="276" y="347" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="27" font-weight="700" fill="#043E62">16 exposed edges</text>
+<polygon points="752.00,109.00 838.00,109.00 838.00,195.00 752.00,195.00" fill="#EFD1FA"/>
+<polygon points="838.00,109.00 924.00,109.00 924.00,195.00 838.00,195.00" fill="#EFD1FA"/>
+<polygon points="752.00,195.00 838.00,195.00 838.00,281.00 752.00,281.00" fill="#EFD1FA"/>
+<polygon points="838.00,195.00 924.00,195.00 924.00,281.00 838.00,281.00" fill="#EFD1FA"/>
+<line x1="752.00" y1="109.00" x2="752.00" y2="195.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="752.00" y1="109.00" x2="838.00" y2="109.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="752.00" y1="195.00" x2="752.00" y2="281.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="752.00" y1="195.00" x2="838.00" y2="195.00" stroke="#460A5C" stroke-width="3.2" stroke-dasharray="5 7"/>
+<line x1="752.00" y1="281.00" x2="838.00" y2="281.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="838.00" y1="109.00" x2="838.00" y2="195.00" stroke="#460A5C" stroke-width="3.2" stroke-dasharray="5 7"/>
+<line x1="838.00" y1="109.00" x2="924.00" y2="109.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="838.00" y1="195.00" x2="838.00" y2="281.00" stroke="#460A5C" stroke-width="3.2" stroke-dasharray="5 7"/>
+<line x1="838.00" y1="195.00" x2="924.00" y2="195.00" stroke="#460A5C" stroke-width="3.2" stroke-dasharray="5 7"/>
+<line x1="838.00" y1="281.00" x2="924.00" y2="281.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="924.00" y1="109.00" x2="924.00" y2="195.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="924.00" y1="195.00" x2="924.00" y2="281.00" stroke="#460A5C" stroke-width="2.6"/>
+<line x1="752.00" y1="118.00" x2="752.00" y2="186.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="761.00" y1="109.00" x2="829.00" y2="109.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="752.00" y1="204.00" x2="752.00" y2="272.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="761.00" y1="281.00" x2="829.00" y2="281.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="847.00" y1="109.00" x2="915.00" y2="109.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="847.00" y1="281.00" x2="915.00" y2="281.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="924.00" y1="118.00" x2="924.00" y2="186.00" stroke="#076DAD" stroke-width="8"/>
+<line x1="924.00" y1="204.00" x2="924.00" y2="272.00" stroke="#076DAD" stroke-width="8"/>
+<text x="838" y="347" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="27" font-weight="700" fill="#043E62">8 exposed edges</text>
+<rect x="270" y="388" width="26" height="26" rx="3" fill="#EFD1FA" stroke="#460A5C" stroke-width="2"/>
+<text x="393" y="410" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="26" font-weight="400" fill="#333333">Nonpolar unit</text>
+<rect x="658" y="388" width="26" height="26" rx="3" fill="#CEEBFD" stroke="#043E62" stroke-width="2"/>
+<text x="727" y="410" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="26" font-weight="400" fill="#333333">Water</text>
+</svg>

@@ -88,12 +88,6 @@
   microscope photograph, credited to GcG and public domain. The Section 4.1 and Figure 4.2
   source is [OpenStax](https://openstax.org/books/biology-2e/pages/4-1-studying-cells); individual
   photo record: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Optical_microscope_nikon_alphaphot.jpg).
-  "Which Image Is SEM?" uses OpenStax Figures 4.10 and 4.3(b), CC BY-NC-SA 4.0 including NC.
-  Louisa Howard and Katherine Connolly are credited for the TEM photo and NIAID/NIH for the SEM
-  photo. The figures come from
-  [section 4.1](https://openstax.org/books/biology-2e/pages/4-1-studying-cells) and
-  [section 4.3](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells). Original 100 nm
-  and 1 um bars remain in those textbook panels.
 - New external microscopy figures include: slide 14, Jaramillo and Punyasena et al. (2025), fig. 1,
   [paper](https://doi.org/10.1002/ppp3.70073), CC BY 4.0, matched BF/DIC/confocal rows and 10 um
   bars retained; slide 15, Richard Facklam via OpenStax Microbiology, [source](https://commons.wikimedia.org/wiki/File:OSC_Microbio_09_05_saureus.jpg),
@@ -158,7 +152,7 @@
   `cryo-enclosure.drawn.svg`, `cryo-service-bay.drawn.svg`, `em-paths.drawn.svg`,
   `serial-section-stack-concept.png`, `bacterial-anatomy.drawn.svg`,
   `bacterial-envelope-focus.drawn.svg`, `bacterial-cross-section.drawn.svg`,
-  `eukaryotic-cell-model.drawn.svg`, and `membrane-bilayer.drawn.svg`. The bilayer appears
+  `animal-cell-boundaries.drawn.svg`, and `membrane-bilayer.drawn.svg`. The bilayer appears
   by itself on "The Cell Membrane" and beside the credited TEM on "Membrane Surface and Section."
 - "A Larval Nerve Cord in Serial Sections" presents published data: 77,000 image tiles, 462
   sections, and 91 x 73 x 21 um. The slide cites Schneider-Mizell et al. (2016), _eLife_
@@ -209,8 +203,7 @@ pressure in the bottom row. The endpoint labels agree.
  - Instructor reference. The [shared organelle presentation](https://docs.google.com/presentation/d/1Gd_--O7rBcgY3yFjZ3OSptuBxLGXzV7AohawvpOpjWs/edit?usp=sharing) is retained for instructor use.
    Verify current access and permission to redistribute student work before use. Supply the current class presentation separately.
   have not been verified. Supply the current class presentation separately.
-- Course-created models by source slide: 7 `animal-cell-compartments.drawn.svg`; 9 and 61
-  `plant-cell-compartments.drawn.svg`; 13 `crowded-cytosol.drawn.svg`; 16, 19, and 24
+- Other course-created models by source slide: 13 `crowded-cytosol.drawn.svg`; 16, 19, and 24
   `nucleus-overview.drawn.svg`; 18 `nucleolus-rRNA.drawn.svg`; 21-23 and 26
   `nuclear-envelope.drawn.svg`; 29 `ribosome-locations.drawn.svg`; 33
   `rough-smooth-er.drawn.svg`; 36 `er-stage1.drawn.svg`; 37 `golgi-stage2.drawn.svg`; 38 and 50
@@ -258,8 +251,7 @@ pressure in the bottom row. The endpoint labels agree.
 - Retrieval restorations. Slide 68 uses the course-created endosymbiosis sequence for a
   sketch-before-reveal prompt; the evidence does not support an exact date. Slides 76-77 use the
   course-created chloroplast DNA/thylakoid schematic for the distinction between genome and
-  membrane function. Slides 91 and 96 use the active course-created animal-cell map. Speaker notes
-  provide feedback for the Golgi-disruption inference and final mitochondrion/lysosome comparison.
+  membrane function. The December 24 entries below describe the recall art on slides 91 and 96.
 
 ### December 2026 course redesign placement notes
 
@@ -275,3 +267,68 @@ is course artwork. The contemporaneous production record is
 Preserve the distinction in both decks. The local El Fatimy polysome crop remains soft; its
 50 nm bar and original image are retained, and a higher-resolution or clearer evidence image
 requires separate verification before substitution.
+
+## December 24, 2026 course artwork
+
+### [lect06c-cells_2-microscopy.djot](lect06c-cells_2-microscopy.djot)
+
+- **06C:35.1.** The BIOL 301 course team composed `tracheal-cilia-comparison.image.svg`
+  from two micrographs of wild-type mouse tracheal epithelium by Maria E. Teves et al. (2014),
+  *PLOS ONE* 9:e107271. The authors used separate preparations of the same tissue type.
+  Panel A is a rectangular crop of the TEM axoneme sections and retains the 250 nm bar and
+  red central-pair orientation marks. Panel B is a rectangular crop of the ciliated surface
+  SEM and retains the 2 &micro;m bar. The course SVG adds A/B labels and repeats the printed
+  scales outside the lossless crops. Students name a visual clue before the B reveal.
+  [Figure 4C, TEM](https://doi.org/10.1371/journal.pone.0107271.g004),
+  [Figure 3C, SEM](https://doi.org/10.1371/journal.pone.0107271.g003), and
+  [article and CC BY 4.0 license notice](https://doi.org/10.1371/journal.pone.0107271).
+- The former `openstax-sem-tem-interpretation.jpg` at 06C:35.1 combined OpenStax *Biology 2e*
+  Figures 4.10 and 4.3(b), CC BY-NC-SA 4.0. It credited Louisa Howard and Katherine Connolly
+  for the 100 nm-bar TEM and NIAID/NIH for the 1 &micro;m-bar SEM. The separate cilia surface
+  and section teaching slides retain their own specimens and credits.
+  [OpenStax section 4.1](https://openstax.org/books/biology-2e/pages/4-1-studying-cells) and
+  [section 4.3](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells).
+- **06C:52.1.** The BIOL 301 course team's `animal-cell-boundaries.drawn.svg` adapts the
+  plasma membrane outline and folded mitochondrion from `animal-cell-section-guide.drawn.svg`
+  at 06D:9.1 and 92.1. Its redrawn nuclear envelope has two traces around chromosomal DNA,
+  with the gap widened for clarity. After slide 51 introduces eukaryotic features, students
+  have 15 seconds to trace both boundaries and name what each separates. The plasma membrane
+  separates the cell interior from its environment. The nuclear envelope separates the
+  nucleus from the cytosol. Slide 53 turns to plasma membrane structure.
+  [OpenStax *Biology 2e* anatomy reference](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells).
+- The former `eukaryotic-cell-model.drawn.svg` remains as BIOL 301 course history. Page 46
+  of the 2024 lecture shows the earlier multi-organelle animal cutaway. The course section guide
+  below carries the larger organelle inventory.
+
+### [lect06d-cells_3-organelles.djot](lect06d-cells_3-organelles.djot)
+
+- **06D:9.1 and 92.1.** The BIOL 301 course team's `animal-cell-section-guide.drawn.svg`
+  locates structures by number and function. Dots attached to rough ER cisternae and separate
+  free ribosomes make the two locations comparable.
+- **06D:11.1 and 93.1.** `plant-cell-section-guide.drawn.svg` carries over the key numbers
+  and shapes for shared structures. It separates the wall from the plasma membrane and
+  traces membrane lining and cytosolic continuity through the plasmodesmata.
+- **06D:61.1 and 80.1.** `plant-cell-section-vacuole.drawn.svg` labels the central vacuole,
+  tonoplast, and adjacent compartments. `plant-cell-section-metabolism.drawn.svg` locates
+  the chloroplast, peroxisome, and mitochondrion in the same qualitative plant-cell model.
+- **06D:91.1 and 96.1.** `animal-cell-section-recall.drawn.svg` uses the guide's anatomy in
+  an unlabeled section. At 91 students find the Golgi and predict a sorting effect, then
+  check its position on 92. At 96 students use the visible membrane profiles and interiors
+  to locate and compare the mitochondrion and lysosome. The alternative describes the
+  two small rounded profiles by their shapes and marks. After predictions, the speaking
+  cue locates the lysosome below the Golgi.
+- These five original BIOL 301 sections use illustrative positions and spacing. The former
+  `animal-cell-compartments.drawn.svg` and `plant-cell-compartments.drawn.svg` remain as
+  course history. The archived 2024 lecture shows Pearson's angled or sectional cell maps
+  on pages 6-7 and 83-87. Its separate TEMs at pages 55 and 72 have 5 &micro;m and 1 &micro;m
+  bars, respectively. [OpenStax anatomy reading, sections 4.3-4.6](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells).
+- **06D:71.1 and 71.2.** The original BIOL 301 section
+  `mitochondrion-membrane-continuity.drawn.svg` lets students trace the intermembrane space
+  into a crista without crossing either membrane. The matrix remains on the other side of the
+  continuous inner membrane. The same model is reused at 14D:16.2. Students then find a
+  comparable fold in `openstax-figure-4-14-mitochondrion.jpg`, the unchanged JPEG from the
+  former `mitochondrion-structure-evidence.svg` composite. The image preserves the textbook
+  labels and 200 nm bar. OpenStax adapted Matthew Britton's micrograph, credits Matt Russell
+  for scale-bar data, and provides the figure under CC BY-NC-SA 4.0. The 2024 lecture used a
+  different TEM with a 0.1 &micro;m bar alongside a Pearson cutaway.
+  [OpenStax *Biology 2e* Figure 4.14](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells).

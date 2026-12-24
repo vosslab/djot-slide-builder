@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1088" height="282" viewBox="11 6 1088 282" role="img" aria-labelledby="chart-title chart-description">
+  <title id="chart-title">Illustrative virus genome and particle size spans</title>
+  <desc id="chart-description">The same logarithmic scale compares the larger endpoint to the smaller endpoint of each row. Genome length spans about 400-fold, from 3,000 nucleotides to 1,200,000 base pairs. Particle diameter spans about 50-fold, from 20 to 1,000 nanometers.</desc>
+  <g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#333333">
+    <g id="fold-axis">
+      <text x="763" y="38" font-size="29" font-weight="700" text-anchor="middle">Multiple of the smaller endpoint (log scale)</text>
+      <g fill="none" stroke="#CCCCCC" stroke-width="2">
+        <path d="M478 63V236 M668 63V236 M858 63V236 M1048 63V236"/>
+      </g>
+      <path d="M478 236H1048 M478 236V244 M668 236V244 M858 236V244 M1048 236V244" fill="none" stroke="#666666" stroke-width="2"/>
+      <g font-size="27" text-anchor="middle">
+        <text x="478" y="274">1×</text>
+        <text x="668" y="274">10×</text>
+        <text x="858" y="274">100×</text>
+        <text x="1048" y="274">1,000×</text>
+      </g>
+    </g>
+    <g id="endpoint-labels">
+      <text x="20" y="38" font-size="29" font-weight="700">Illustrative endpoints</text>
+      <text x="20" y="103" font-size="36" font-weight="700" fill="#003366">Genome length</text>
+      <text x="20" y="139" font-size="31">≈3,000 nt to ≈1,200,000 bp</text>
+      <text x="20" y="190" font-size="36" font-weight="700" fill="#935D00">Particle diameter</text>
+      <text x="20" y="226" font-size="31">≈20 nm to ≈1,000 nm</text>
+    </g>
+    <g id="genome-span" fill="#003366">
+      <line x1="478" y1="109" x2="972.391" y2="109" stroke="#003366" stroke-width="9"/>
+      <circle cx="478" cy="109" r="9"/>
+      <circle cx="972.391" cy="109" r="9"/>
+      <text x="972.391" y="86" font-size="33" font-weight="700" text-anchor="middle">400×</text>
+    </g>
+    <g id="diameter-span" fill="#935D00">
+      <line x1="478" y1="196" x2="800.804" y2="196" stroke="#935D00" stroke-width="9"/>
+      <path d="M478 184 L490 196 L478 208 L466 196 Z M800.804 184 L812.804 196 L800.804 208 L788.804 196 Z"/>
+      <text x="800.804" y="173" font-size="33" font-weight="700" text-anchor="middle">50×</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1105" height="720" viewBox="0 0 1105 720" role="img" aria-labelledby="title desc">
+  <title id="title">Animal cell section guide</title>
+  <desc id="desc">Numbered leaders connect the cell boundary, organelles and cytoskeleton to a functional key. A nucleus and endoplasmic reticulum are at upper left, a Golgi stack is at upper right, and energy and oxidation compartments are below.</desc>
+  <metadata>Original BIOL 301 course section model. Anatomy reference: OpenStax Biology 2e, sections 4.3–4.6.</metadata>
+<g id="cell-anatomy">
+
+<g id="animal-cell-boundary">
+  <path id="plasma-membrane" d="M108 123 C158 57 243 43 325 52 C420 60 486 87 564 118 C629 143 662 201 668 278 C674 339 653 379 654 430 C654 499 650 548 603 585 C556 622 461 632 381 619 C295 605 244 625 173 598 C102 572 68 522 66 453 C64 404 76 373 71 324 C63 247 70 178 108 123 Z" fill="#EEEEEE" stroke="#003366" stroke-width="6"/>
+</g>
+<g id="cytoskeleton" fill="none" stroke="#666666" stroke-width="3.2" stroke-linecap="round">
+  <path d="M265 373 C218 354 164 362 118 388 M270 382 C228 390 194 422 151 436 M276 385 C259 415 269 462 239 494 M283 387 C305 410 298 443 332 475 M290 379 C340 380 377 402 418 421 M287 370 C331 345 363 338 394 340"/>
+  <path d="M128 483 C147 521 179 546 221 558 M356 591 C398 598 447 599 491 589" stroke-width="2.6" opacity="0.78"/>
+</g>
+<g id="centrosome" fill="#FFD080" stroke="#603C00" stroke-width="3.2" stroke-linecap="round">
+  <rect x="249" y="365" width="54" height="20" rx="6" transform="rotate(-18 276 375)"/>
+  <path d="M259 376 L292 365 M259 381 L293 370"/>
+  <rect x="283" y="354" width="15" height="39" rx="5" transform="rotate(-16 290 373)"/>
+  <path d="M288 362 L295 384"/>
+</g>
+<g id="lysosome">
+  <path d="M512 310 C508 292 523 279 540 281 C556 282 569 294 569 309 C567 328 554 340 537 338 C522 336 515 327 512 310 Z" fill="#FFCCE6" stroke="#660033" stroke-width="4"/>
+  <path d="M529 301 q6 -6 12 0 t9 1 m-20 14 q6 8 13 3 m5 -8 l6 2" fill="none" stroke="#CC0066" stroke-width="3.6" stroke-linecap="round"/>
+</g><g id="second-mitochondrion" transform="translate(390 443) rotate(15)">
+<path d="M-53 0 C-51 -17 -31 -29 -12 -25 C7 -21 13 -18 30 -22 C46 -25 56 -14 54 2 C51 20 31 27 12 25 C-6 23 -17 18 -30 21 C-45 23 -55 14 -53 0 Z" fill="#FFDFCC" stroke="#662500" stroke-width="4.2"/>
+<path d="M-45 0 C-44 -8 -34 -19 -23 -18 C-18 -18 -16 -15 -18 -9 L-22 1 C-24 7 -18 10 -14 5 L-7 -12 Q-5 -18 -1 -15 L5 -13 C8 -12 9 -9 7 -6 L3 6 C1 11 7 13 10 9 L18 -8 C20 -13 24 -13 28 -14 C32 -15 35 -14 33 -10 L29 0 C28 5 33 7 36 3 L40 -7 Q42 -10 45 -8 Q48 -4 46 3 C42 15 27 19 13 17 C-4 15 -15 12 -29 14 C-38 15 -46 10 -45 0 Z" fill="#FFD080" stroke="#662500" stroke-width="3.2" stroke-linejoin="round"/></g>
+<g id="nucleus-and-er" stroke-linecap="round" stroke-linejoin="round">
+  <g id="smooth-er" fill="none">
+    <path d="M324 211 C354 213 392 207 387 185 C382 168 349 179 340 162 C332 147 347 136 365 144 C386 153 409 152 414 133 C419 116 400 105 383 107 M386 184 C400 171 417 181 421 166 M341 161 C326 169 308 158 311 145" stroke="#004D3E" stroke-width="17"/>
+    <path d="M324 211 C354 213 392 207 387 185 C382 168 349 179 340 162 C332 147 347 136 365 144 C386 153 409 152 414 133 C419 116 400 105 383 107 M386 184 C400 171 417 181 421 166 M341 161 C326 169 308 158 311 145" stroke="#BFE3DC" stroke-width="10"/>
+  </g>
+  <g id="rough-er" fill="#BFE3DC" stroke="#004D3E" stroke-width="4">
+    <path d="M130 243 C161 246 177 254 217 251 C261 247 286 231 322 234 C333 235 340 242 331 247 C314 254 298 249 272 258 C229 273 190 270 169 264 C149 258 136 263 125 253 C119 249 121 242 130 243 Z"/>
+    <path d="M145 278 C157 277 179 288 212 286 C259 284 284 267 305 269 C315 270 317 280 310 283 C300 287 292 286 278 291 C228 310 186 302 157 292 C142 287 135 280 145 278 Z"/>
+  </g>
+  <path id="outer-nuclear-membrane" d="M117 160 C119 121 144 99 185 98 C231 94 269 116 280 150 C288 172 280 193 268 205 C293 202 314 202 332 207 C339 209 341 220 333 223 C324 227 307 222 287 227 C262 233 248 241 222 244 C163 252 115 219 117 160 Z" fill="#BFE3DC" stroke="#004D3E" stroke-width="4.6"/>
+  <path id="nucleus" d="M125 158 C129 125 151 107 187 106 C228 104 261 122 272 153 C283 193 252 229 218 233 C170 238 121 208 125 158 Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="3.8"/>
+  <path id="chromatin" d="M148 163 C154 154 160 155 166 160 S181 169 189 157 S207 144 213 152 M148 173 C157 178 161 188 156 195 M229 139 C238 137 245 143 245 151 M225 212 C237 206 247 207 252 198 M165 145 C168 134 182 129 192 134" fill="none" stroke="#A719DB" stroke-width="3" opacity="0.62"/>
+  <path id="nucleolus" d="M193 192 C188 180 194 169 211 168 C225 166 239 174 238 187 C239 199 228 207 213 207 C204 207 196 200 193 192 Z" fill="#D78DF2" stroke="#460A5C" stroke-width="3.5"/>
+  <path d="M204 187 Q210 179 223 183 M205 195 Q216 198 226 192" fill="none" stroke="#460A5C" stroke-width="2.4"/>
+  <g id="bound-ribosomes" fill="#003366">
+    <circle cx="281" cy="199" r="4.5"/><circle cx="296" cy="197" r="4.5"/><circle cx="311" cy="197" r="4.5"/><circle cx="325" cy="200" r="4.5"/>
+    <circle cx="136" cy="259" r="4.5"/><circle cx="152" cy="264" r="4.5"/><circle cx="172" cy="269" r="4.5"/><circle cx="191" cy="274" r="4.5"/><circle cx="210" cy="275" r="4.5"/><circle cx="229" cy="273" r="4.5"/><circle cx="248" cy="269" r="4.5"/><circle cx="267" cy="264" r="4.5"/><circle cx="285" cy="259" r="4.5"/><circle cx="304" cy="256" r="4.5"/>
+    <circle cx="151" cy="295" r="4.5"/><circle cx="167" cy="300" r="4.5"/><circle cx="187" cy="305" r="4.5"/><circle cx="206" cy="307" r="4.5"/><circle cx="225" cy="307" r="4.5"/><circle cx="245" cy="304" r="4.5"/><circle cx="263" cy="299" r="4.5"/><circle cx="280" cy="294" r="4.5"/>
+  </g>
+</g>
+<g id="free-ribosomes" fill="#003366">
+  <circle cx="360" cy="121" r="4.5"/><circle cx="347" cy="112" r="4.5"/><circle cx="327" cy="124" r="4.5"/>
+  <circle cx="325" cy="258" r="4.5"/><circle cx="346" cy="246" r="4.5"/><circle cx="358" cy="240" r="4.5"/>
+</g>
+<g id="golgi-apparatus" stroke="#660044" stroke-width="3.5" stroke-linejoin="round">
+  <path d="M446 147 C457 143 473 127 493 128 C512 129 532 142 544 145 C549 147 548 152 542 152 C526 152 509 138 493 138 C474 137 465 151 449 153 C443 153 442 149 446 147 Z" fill="#E3BFD7"/>
+  <path d="M440 168 C452 164 471 147 493 147 C514 146 532 162 552 164 C557 165 559 171 552 173 C533 175 514 158 493 157 C476 157 458 172 442 175 C436 176 434 170 440 168 Z" fill="#FFCCEE"/>
+  <path d="M446 188 C463 183 475 167 495 168 C514 168 527 184 549 185 C555 186 554 192 548 194 C527 196 510 179 494 179 C477 178 462 193 449 195 C441 195 441 190 446 188 Z" fill="#E3BFD7"/>
+  <path d="M458 203 C469 198 480 186 495 188 C508 189 523 203 537 203 C542 203 541 210 535 211 C520 214 508 200 495 198 C478 197 472 207 459 210 C452 210 453 206 458 203 Z" fill="#FFCCEE"/>
+  <circle cx="439" cy="129" r="6" fill="#FFCCEE"/><circle cx="554" cy="135" r="8" fill="#FFCCEE"/>
+  <circle cx="557" cy="204" r="6.5" fill="#FFCCEE"/><circle cx="529" cy="218" r="5.5" fill="#FFCCEE"/>
+</g>
+<g id="peroxisome">
+  <circle cx="584" cy="424" r="25" fill="#FFFFCC" stroke="#464600" stroke-width="4"/>
+  <g fill="#6C6C00"><circle cx="574" cy="415" r="3.4"/><circle cx="585" cy="411" r="2.7"/><circle cx="596" cy="416" r="3.5"/><circle cx="579" cy="424" r="3.2"/><circle cx="592" cy="426" r="3.4"/><circle cx="572" cy="431" r="2.6"/><circle cx="584" cy="436" r="3.4"/></g>
+</g><g id="mitochondrion" transform="translate(572 507) rotate(-13)">
+<path d="M-53 0 C-51 -17 -31 -29 -12 -25 C7 -21 13 -18 30 -22 C46 -25 56 -14 54 2 C51 20 31 27 12 25 C-6 23 -17 18 -30 21 C-45 23 -55 14 -53 0 Z" fill="#FFDFCC" stroke="#662500" stroke-width="4.2"/>
+<path d="M-45 0 C-44 -8 -34 -19 -23 -18 C-18 -18 -16 -15 -18 -9 L-22 1 C-24 7 -18 10 -14 5 L-7 -12 Q-5 -18 -1 -15 L5 -13 C8 -12 9 -9 7 -6 L3 6 C1 11 7 13 10 9 L18 -8 C20 -13 24 -13 28 -14 C32 -15 35 -14 33 -10 L29 0 C28 5 33 7 36 3 L40 -7 Q42 -10 45 -8 Q48 -4 46 3 C42 15 27 19 13 17 C-4 15 -15 12 -29 14 C-38 15 -46 10 -45 0 Z" fill="#FFD080" stroke="#662500" stroke-width="3.2" stroke-linejoin="round"/></g>
+</g>
+<g id="numbered-locators">
+<g id="locator-1"><path d="M615 100 L591 130" stroke="#003366" stroke-width="2.8"/><circle cx="591" cy="130" r="3.7" fill="#003366"/><circle cx="615" cy="100" r="13.8" fill="#FFFFFF" stroke="#003366" stroke-width="2.8"/><text x="615" y="106.4" font-family="Atkinson Hyperlegible Next" font-size="19" font-weight="750" fill="#003366" text-anchor="middle">1</text></g>
+<g id="locator-2"><path d="M468 544 L450 520" stroke="#003366" stroke-width="2.8"/><circle cx="450" cy="520" r="3.7" fill="#003366"/><circle cx="468" cy="544" r="13.8" fill="#FFFFFF" stroke="#003366" stroke-width="2.8"/><text x="468" y="550.4" font-family="Atkinson Hyperlegible Next" font-size="19" font-weight="750" fill="#003366" text-anchor="middle">2</text></g>
+<g id="locator-13"><path d="M255 342 L271 372" stroke="#003366" stroke-width="2.8"/><circle cx="271" cy="372" r="3.7" fill="#003366"/><circle cx="255" cy="342" r="13.8" fill="#FFFFFF" stroke="#003366" stroke-width="2.8"/><text x="255" y="348.4" font-family="Atkinson Hyperlegible Next" font-size="19" font-weight="750" fill="#003366" text-anchor="middle">13</text></g>
+<g id="locator-14"><path d="M163 475 L190 418.5" stroke="#003366" stroke-width="2.8"/><circle cx="190" cy="418.5" r="3.7" fill="#003366"/><circle cx="163" cy="475" r="13.8" fill="#FFFFFF" stroke="#003366" stroke-width="2.8"/><text x="163" y="481.4" font-family="Atkinson Hyperlegible Next" font-size="19" font-weight="750" fill="#003366" text-anchor="middle">14</text></g>
+<g id="locator-3"><path d="M150 187 L172 190" stroke="#460A5C" stroke-width="2.8"/><circle cx="172" cy="190" r="3.7" fill="#460A5C"/><circle cx="150" cy="187" r="13.8" fill="#FFFFFF" stroke="#460A5C" stroke-width="2.8"/><text x="150" y="193.4" font-family="Atkinson Hyperlegible Next" font-size="19" font-weight="750" fill="#460A5C" text-anchor="middle">3</text></g>
+<g id="locator-4"><path d="M232 77 L215 101" stroke="#460A5C" stroke-width="2.8"/><circle cx="215" cy="101" r="3.7" fill="#460A5C"/><circle cx="232" cy="77" r="13.8" fill="#FFFFFF" stroke="#460A5C" stroke-width="2.8"/><text x="232" y="83.4" font-family="Atkinson Hyperlegible Next" font-size="19" font-weight="750" fill="#460A5C" text-anchor="middle">4</text></g>
+<g id="locator-5"><path d="M247 162 L225 180" stroke="#460A5C" stroke-width="2.8"/><circle cx="225" cy="180" r="3.7" fill="#460A5C"/><circle cx="247" cy="162" r="13.8" fill="#FFFFFF" stroke="#460A5C" stroke-width="2.8"/><text x="247" y="168.4" font-family="Atkinson Hyperlegible Next" font-size="19" font-weight="750" fill="#460A5C" text-anchor="middle">5</text></g>
+<g id="locator-8"><path d="M314 98 L327 124" stroke="#460A5C" stroke-width="2.8"/><circle cx="327" cy="124" r="3.7" fill="#460A5C"/><circle cx="314" cy="98" r="13.8" fill="#FFFFFF" stroke="#460A5C" stroke-width="2.8"/><text x="314" y="104.4" font-family="Atkinson Hyperlegible Next" font-size="19" font-weight="750" fill="#460A5C" text-anchor="middle">8</text></g>
+<g id="locator-6"><path d="M104 268 L145 254" stroke="#004D3E" stroke-width="2.8"/><circle cx="145" cy="254" r="3.7" fill="#004D3E"/><circle cx="104" cy="268" r="13.8" fill="#FFFFFF" stroke="#004D3E" stroke-width="2.8"/><text x="104" y="274.4" font-family="Atkinson Hyperlegible Next" font-size="19" font-weight="750" fill="#004D3E" text-anchor="middle">6</text></g>
+<g id="locator-7"><path d="M416 218 L385 200" stroke="#004D3E" stroke-width="2.8"/><circle cx="385" cy="200" r="3.7" fill="#004D3E"/><circle cx="416" cy="218" r="13.8" fill="#FFFFFF" stroke="#004D3E" stroke-width="2.8"/><text x="416" y="224.4" font-family="Atkinson Hyperlegible Next" font-size="19" font-weight="750" fill="#004D3E" text-anchor="middle">7</text></g>
+<g id="locator-9"><path d="M588 175 L541 169" stroke="#004D3E" stroke-width="2.8"/><circle cx="541" cy="169" r="3.7" fill="#004D3E"/><circle cx="588" cy="175" r="13.8" fill="#FFFFFF" stroke="#004D3E" stroke-width="2.8"/><text x="588" y="181.4" font-family="Atkinson Hyperlegible Next" font-size="19" font-weight="750" fill="#004D3E" text-anchor="middle">9</text></g>
+<g id="locator-12"><path d="M586 270 L554 294" stroke="#004D3E" stroke-width="2.8"/><circle cx="554" cy="294" r="3.7" fill="#004D3E"/><circle cx="586" cy="270" r="13.8" fill="#FFFFFF" stroke="#004D3E" stroke-width="2.8"/><text x="586" y="276.4" font-family="Atkinson Hyperlegible Next" font-size="19" font-weight="750" fill="#004D3E" text-anchor="middle">12</text></g>
+<g id="locator-10"><path d="M610 553 L592 513" stroke="#662500" stroke-width="2.8"/><circle cx="592" cy="513" r="3.7" fill="#662500"/><circle cx="610" cy="553" r="13.8" fill="#FFFFFF" stroke="#662500" stroke-width="2.8"/><text x="610" y="559.4" font-family="Atkinson Hyperlegible Next" font-size="19" font-weight="750" fill="#662500" text-anchor="middle">10</text></g>
+<g id="locator-11"><path d="M624 383 L599 412" stroke="#662500" stroke-width="2.8"/><circle cx="599" cy="412" r="3.7" fill="#662500"/><circle cx="624" cy="383" r="13.8" fill="#FFFFFF" stroke="#662500" stroke-width="2.8"/><text x="624" y="389.4" font-family="Atkinson Hyperlegible Next" font-size="19" font-weight="750" fill="#662500" text-anchor="middle">11</text></g>
+</g>
+<g id="functional-key">
+<path d="M708 25 V52" stroke="#003366" stroke-width="6"/>
+<text x="723" y="47" font-family="Atkinson Hyperlegible Next" font-size="27" font-weight="750" fill="#003366" text-anchor="start">Cell boundary and support</text>
+<text x="742" y="83" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="750" fill="#003366" text-anchor="end">1</text>
+<text id="key-1" x="755" y="83" font-family="Atkinson Hyperlegible Next" font-size="29.5" font-weight="600" fill="#333333" text-anchor="start">Plasma membrane</text>
+<text x="742" y="117" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="750" fill="#003366" text-anchor="end">2</text>
+<text id="key-2" x="755" y="117" font-family="Atkinson Hyperlegible Next" font-size="29.5" font-weight="600" fill="#333333" text-anchor="start">Cytosol</text>
+<text x="742" y="151" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="750" fill="#003366" text-anchor="end">13</text>
+<text id="key-13" x="755" y="151" font-family="Atkinson Hyperlegible Next" font-size="29.5" font-weight="600" fill="#333333" text-anchor="start">Centrosome</text>
+<text x="742" y="185" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="750" fill="#003366" text-anchor="end">14</text>
+<text id="key-14" x="755" y="185" font-family="Atkinson Hyperlegible Next" font-size="29.5" font-weight="600" fill="#333333" text-anchor="start">Cytoskeleton</text>
+<path d="M708 211 V238" stroke="#460A5C" stroke-width="6"/>
+<text x="723" y="233" font-family="Atkinson Hyperlegible Next" font-size="27" font-weight="750" fill="#460A5C" text-anchor="start">Gene expression</text>
+<text x="742" y="269" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="750" fill="#460A5C" text-anchor="end">3</text>
+<text id="key-3" x="755" y="269" font-family="Atkinson Hyperlegible Next" font-size="29.5" font-weight="600" fill="#333333" text-anchor="start">Nucleus</text>
+<text x="742" y="303" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="750" fill="#460A5C" text-anchor="end">4</text>
+<text id="key-4" x="755" y="303" font-family="Atkinson Hyperlegible Next" font-size="29.5" font-weight="600" fill="#333333" text-anchor="start">Nuclear envelope</text>
+<text x="742" y="337" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="750" fill="#460A5C" text-anchor="end">5</text>
+<text id="key-5" x="755" y="337" font-family="Atkinson Hyperlegible Next" font-size="29.5" font-weight="600" fill="#333333" text-anchor="start">Nucleolus</text>
+<text x="742" y="371" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="750" fill="#460A5C" text-anchor="end">8</text>
+<text id="key-8" x="755" y="371" font-family="Atkinson Hyperlegible Next" font-size="29.5" font-weight="600" fill="#333333" text-anchor="start">Free ribosomes</text>
+<path d="M708 397 V424" stroke="#004D3E" stroke-width="6"/>
+<text x="723" y="419" font-family="Atkinson Hyperlegible Next" font-size="27" font-weight="750" fill="#004D3E" text-anchor="start">Endomembrane system</text>
+<text x="742" y="455" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="750" fill="#004D3E" text-anchor="end">6</text>
+<text id="key-6" x="755" y="455" font-family="Atkinson Hyperlegible Next" font-size="29.5" font-weight="600" fill="#333333" text-anchor="start">Rough ER + ribosomes</text>
+<text x="742" y="489" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="750" fill="#004D3E" text-anchor="end">7</text>
+<text id="key-7" x="755" y="489" font-family="Atkinson Hyperlegible Next" font-size="29.5" font-weight="600" fill="#333333" text-anchor="start">Smooth ER</text>
+<text x="742" y="523" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="750" fill="#004D3E" text-anchor="end">9</text>
+<text id="key-9" x="755" y="523" font-family="Atkinson Hyperlegible Next" font-size="29.5" font-weight="600" fill="#333333" text-anchor="start">Golgi apparatus</text>
+<text x="742" y="557" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="750" fill="#004D3E" text-anchor="end">12</text>
+<text id="key-12" x="755" y="557" font-family="Atkinson Hyperlegible Next" font-size="29.5" font-weight="600" fill="#333333" text-anchor="start">Lysosome</text>
+<path d="M708 583 V610" stroke="#662500" stroke-width="6"/>
+<text x="723" y="605" font-family="Atkinson Hyperlegible Next" font-size="27" font-weight="750" fill="#662500" text-anchor="start">Energy and oxidation</text>
+<text x="742" y="641" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="750" fill="#662500" text-anchor="end">10</text>
+<text id="key-10" x="755" y="641" font-family="Atkinson Hyperlegible Next" font-size="29.5" font-weight="600" fill="#333333" text-anchor="start">Mitochondrion</text>
+<text x="742" y="675" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="750" fill="#662500" text-anchor="end">11</text>
+<text id="key-11" x="755" y="675" font-family="Atkinson Hyperlegible Next" font-size="29.5" font-weight="600" fill="#333333" text-anchor="start">Peroxisome</text>
+</g>
+<text x="75" y="669" font-family="Atkinson Hyperlegible Next" font-size="25" font-weight="550" fill="#333333" text-anchor="start">Section model · not to scale</text>
+</svg>

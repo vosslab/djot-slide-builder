@@ -26,6 +26,33 @@ section "Asking Students Questions," describes individual response, peer discuss
 response. The two in-class tasks use that sequence as a teaching design choice. Their timings and
 prompts are local decisions.
 
+## December 24, 2026 course artwork
+
+The BIOL 301 course team drew three structural models for 05C.
+
+- **05C:10.1** uses `ribofuranose-numbering.drawn.svg`, a Ferrum Haworth projection of free
+  beta-D-ribofuranose with C1' marked. Students follow the carbon bonds past the ring oxygen
+  to find the four ring carbons, the exocyclic C5', and the hydroxyl positions before the
+  answer reveal. The primed labels prepare students for RNA numbering. The paired free
+  pentose drawings on 05C:15-17 extend the comparison to deoxyribose.
+  [OpenStax, *Biology 2e*, section 3.5](https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids).
+- **05C:24.1** uses `rna-phosphodiester-trace.drawn.svg`, a Ferrum bond drawing of two RNA
+  residues in the same sugar orientation. Students trace C3'-O-P-O-C5', compare the free
+  2'-OH branches, and identify the terminal 5' phosphate and 3'-OH. The base labels summarize
+  the attachments at C1'. The Spring 2024 05C diagram on p. 21 gives the strand polarity context.
+- **05C:31.1** uses `dna-duplex-and-trna-backbone.drawn.svg`. The flattened course drawing
+  uses four contiguous DNA pairs from Drew et al. and 76 ordered yeast phenylalanine tRNA
+  residues from Shi and Moore, both CC0 PDB datasets. Students follow one continuous backbone
+  past both sides of the selected A5-U68 pair to the 3' CCA tail, then compare it with
+  pairing between two antiparallel DNA strands. The model shows selected stem contacts and
+  simplifies spatial geometry. [PDB 1BNA](https://doi.org/10.2210/pdb1bna/pdb),
+  [PDB 1EHZ](https://doi.org/10.2210/pdb1ehz/pdb).
+
+The former 05C:10.1 placement of `openstax-3-31.jpg` is retired. Figure 3.31 remains at 05C:22.1
+with its textbook attribution and CC BY-NC-SA 4.0 terms. The original course drawings
+`phosphodiester-linkage.drawn.svg` and `dna-and-trna.drawn.svg` remain as records of the former
+05C:24.1 and 05C:31.1 placements.
+
 ## [lect05a-2027_biol301_announcements.djot](lect05a-2027_biol301_announcements.djot)
 
 The dated announcements deck remains a course and schedule deck, not chapter instruction.
@@ -82,7 +109,7 @@ graphs derived from Ferrum: N6-methyladenine, N2-methylguanine, 5-methylcytosine
 5-hydroxymethylcytosine. Magenta groups mark modification sites. The structures were checked
 against the previous archive.
 
-The OpenStax Figure 3.31 images on slides 10 and 22 use the exact
+The OpenStax Figure 3.31 image on slide 22, previously also used on slide 10, uses the exact
 `word/media/rId28.so` member from `biol301/old/OpenStax/biology-2e/3-5-nucleic-acids.docx`,
 sourced from [OpenStax, *Biology 2e*, Section 3.5](https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids).
 Its CC BY-NC-SA 4.0 license includes the NonCommercial term. The visible credit is OpenStax,
@@ -92,14 +119,12 @@ slides.
 The gene-expression overview uses `central-dogma.drawn.svg`, `transcription-nucleus.drawn.svg`,
 `mrna-export.drawn.svg` and `translation-ribosome.drawn.svg`, conceptually based on archived
 course PDF pages 4-6. The strand-direction prompt uses
-`strand-direction-connected.drawn.svg` (repaired from `strand-direction-prompt.drawn.svg`),
-the phosphodiester slide uses `phosphodiester-linkage.drawn.svg`, `Antiparallel Means Opposite
-Directions` uses `antiparallel-dna-attachments.drawn.svg`, and
-`DNA And Transfer RNA Show Complementary Pairing` uses `dna-and-trna.drawn.svg`. The course PDF
-pages 21 and 24-28 provide chain-direction,
-base-pairing, and antiparallel-strand concept references; page 29 provides the DNA/tRNA
-comparison reference. These are local course drawings; no external creator or license is inferred for them. The
-current Djot slide blocks do not use `image_017.jpg`.
+`strand-direction-connected.drawn.svg` (repaired from `strand-direction-prompt.drawn.svg`), and
+`Antiparallel Means Opposite Directions` uses `antiparallel-dna-attachments.drawn.svg`. The
+course PDF pages 21 and 24-28 provide chain-direction, base-pairing, and antiparallel-strand
+concept references. Page 29 provides the historical DNA/tRNA comparison reference. The current
+strand trace and pairing diagrams are credited in the
+[December 24 artwork record](#december-24-2026-course-artwork).
 
 The December 23, 2026 BIOL 301 redraw `antiparallel-dna-attachments.drawn.svg` extends the
 connected duplex with 1' labels on both sugars in the A:T row. Its A:T and G:C rows and the

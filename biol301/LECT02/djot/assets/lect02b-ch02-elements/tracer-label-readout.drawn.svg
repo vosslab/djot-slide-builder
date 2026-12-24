@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="986" height="366" viewBox="7 8 986 366" role="img" aria-labelledby="title description">
+  <title id="title">Tracer signal model</title>
+  <desc id="description">Two samples contain newly made DNA. A radioactive label in one sample contributes radiation to the counter reading, in addition to background. The unlabeled reference contributes no tracer signal and shows background alone. The readout lengths are schematic.</desc>
+  <defs>
+    <g id="dna" fill="none" stroke-linecap="round">
+      <path d="M18 -4V28 M37 -11V35 M55 -4V28 M92 -4V28 M111 -11V35 M129 -4V28                M166 -4V28 M185 -11V35 M203 -4V28 M240 -4V28 M259 -11V35 M277 -4V28" stroke="#076DAD" stroke-opacity="0.65" stroke-width="3"/>
+      <path d="M0 12 C25 -20 49 -20 74 12 S124 44 148 12 S198 -20 222 12 S272 44 296 12" stroke="#043E62" stroke-width="5"/>
+      <path d="M0 12 C25 44 49 44 74 12 S124 -20 148 12 S198 44 222 12 S272 -20 296 12" stroke="#076DAD" stroke-width="5"/>
+    </g>
+    <path id="diamond" d="M0 -12 L12 0 L0 12 L-12 0 Z" fill="#B74300"/>
+    <g id="background-signal">
+      <rect width="119" height="28" rx="2" fill="#CCCCCC"/>
+      <path d="M13 22l8 -16m12 16l8 -16m12 16l8 -16m12 16l8 -16m12 16l8 -16" fill="none" stroke="#666666" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <style>
+      text { font-family: 'Atkinson Hyperlegible Next', Arial, sans-serif; fill: #333333; }
+      .heading { font-size: 31px; font-weight: 700; }
+      .label { font-size: 27px; font-weight: 600; }
+      .relation { font-size: 25px; }
+      .accent { fill: #B74300; }
+      .secondary { fill: #666666; }
+    </style>
+  </defs>
+
+  <text x="20" y="41" class="label accent">Tracer signal model</text>
+  <text x="20" y="92" class="heading">Newly made DNA</text>
+  <text x="629" y="92" class="heading">Counter reading</text>
+
+  <g id="labeled-comparison">
+    <rect x="20" y="108" width="333" height="115" rx="12" fill="#CEEBFD"/>
+    <text x="38" y="143" class="label">With radioactive label</text>
+    <use xlink:href="#dna" x="38" y="176"/>
+    <use xlink:href="#diamond" x="223" y="164" stroke="#FFFFFF" stroke-width="2.5"/>
+
+    <text x="491" y="163" class="relation accent" text-anchor="middle">Radiation from label</text>
+    <path d="M378 187H602 M592 178l10 9-10 9" fill="none" stroke="#B74300" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="629" y="108" width="351" height="115" rx="12" fill="#FFECCC"/>
+    <text x="648" y="143" class="label">Background + tracer</text>
+    <use xlink:href="#background-signal" x="648" y="172"/>
+    <rect x="774" y="172" width="160" height="28" rx="2" fill="#FFAE80"/>
+    <use xlink:href="#diamond" x="854" y="186"/>
+  </g>
+
+  <g id="reference-comparison">
+    <rect x="20" y="246" width="333" height="115" rx="12" fill="#CEEBFD"/>
+    <text x="38" y="281" class="label">Unlabeled reference</text>
+    <use xlink:href="#dna" x="38" y="314"/>
+
+    <text x="491" y="301" class="relation secondary" text-anchor="middle">No tracer contribution</text>
+    <path d="M378 325H600" fill="none" stroke="#666666" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="2 10"/>
+    <path d="M592 316l10 9-10 9" fill="none" stroke="#666666" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="629" y="246" width="351" height="115" rx="12" fill="#EEEEEE"/>
+    <text x="648" y="281" class="label">Background only</text>
+    <use xlink:href="#background-signal" x="648" y="310"/>
+  </g>
+</svg>

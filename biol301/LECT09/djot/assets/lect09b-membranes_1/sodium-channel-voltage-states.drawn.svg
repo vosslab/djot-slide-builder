@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="700" height="345" viewBox="10 15 700 345" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">One voltage-gated sodium channel before and after depolarization</title>
+  <desc id="figure-description">Schematic cross-sections show the same sodium channel in the same orientation. At resting voltage, the gate near the cytoplasm is closed. After depolarization, the gate opens and sodium can travel through the pore from outside to cytoplasm.</desc>
+  <defs>
+    <g id="leaflet-pair">
+      <path d="M0 4 C-2 15 2 25 -3 34 M7 4 C9 17 5 26 10 34" fill="none" stroke="#935D00" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="3.5" cy="0" r="6.1" fill="#FFD080" stroke="#935D00" stroke-width="1.65"/>
+    </g>
+    <g id="half-bilayer">
+      <path d="M-163 171 H-65 V251 H-163 Z" fill="#FFECCC"/>
+      <g id="outer-leaflet">
+        <use xlink:href="#leaflet-pair" transform="translate(-157 171)"/>
+        <use xlink:href="#leaflet-pair" transform="translate(-138 171)"/>
+        <use xlink:href="#leaflet-pair" transform="translate(-119 171)"/>
+        <use xlink:href="#leaflet-pair" transform="translate(-100 171)"/>
+        <use xlink:href="#leaflet-pair" transform="translate(-81 171)"/>
+      </g>
+      <use xlink:href="#outer-leaflet" transform="translate(0 422) scale(1 -1)"/>
+    </g>
+    <g id="bilayer-section">
+      <use xlink:href="#half-bilayer"/>
+      <use xlink:href="#half-bilayer" transform="scale(-1 1)"/>
+    </g>
+    <g id="sodium-ion">
+      <circle r="18" fill="#FFDFCC" stroke="#B74300" stroke-width="2.35"/>
+      <text y="6" fill="#662500" font-size="19" font-weight="700" text-anchor="middle">Na⁺</text>
+    </g>
+    <g id="closed-wall">
+      <path d="M-37 121 C-48 111 -66 113 -76 126 C-85 138 -84 153 -77 170 C-73 185 -70 194 -71 215 L-73 244 C-75 263 -68 278 -55 284 C-47 288 -35 287 -29 282 C-20 275 -16 265 -8 260 Q-3 257 0 257 V237 C-10 237 -22 230 -25 216 C-28 204 -26 188 -27 176 C-28 159 -34 144 -34 133 Q-34 125 -37 121 Z" fill="#BFE3DC" stroke="#004D3E" stroke-width="3.3" stroke-linejoin="round"/>
+      <path d="M-69 135 C-74 147 -67 164 -64 177 C-58 194 -60 218 -63 240          C-65 256 -60 268 -54 273" fill="none" stroke="#80FFE5" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="open-wall">
+      <path d="M-37 121 C-48 111 -66 113 -76 126 C-85 138 -84 153 -77 170 C-73 185 -70 194 -71 215 L-73 244 C-75 263 -68 278 -55 284 C-47 288 -35 287 -29 282 C-24 275 -23 264 -24 251 C-26 239 -24 231 -25 216 C-28 204 -26 188 -27 176 C-28 159 -34 144 -34 133 Q-34 125 -37 121 Z" fill="#BFE3DC" stroke="#004D3E" stroke-width="3.3" stroke-linejoin="round"/>
+      <path d="M-69 135 C-74 147 -67 164 -64 177 C-58 194 -60 218 -63 240          C-65 256 -60 268 -54 273" fill="none" stroke="#80FFE5" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#333333">
+    <path id="state-transition" d="M331 35 H386 M376 27 L386 35 L376 43" fill="none" stroke="#666666" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="closed-state" transform="translate(181 0)">
+      <text y="43" font-size="26" font-weight="700" text-anchor="middle">Resting voltage</text>
+      <g id="closed-membrane-and-channel">
+        <use xlink:href="#bilayer-section"/>
+        <use xlink:href="#closed-wall"/>
+        <use xlink:href="#closed-wall" transform="scale(-1 1)"/>
+      </g>
+
+      <use xlink:href="#sodium-ion" transform="translate(-28 76)"/>
+      <use xlink:href="#sodium-ion" transform="translate(28 76)"/>
+      <text y="347" font-size="26" font-weight="700" text-anchor="middle">Closed</text>
+    </g>
+    <g id="open-state" transform="translate(539 0)">
+      <text y="43" font-size="26" font-weight="700" text-anchor="middle">Depolarized</text>
+      <g id="open-membrane-and-channel">
+        <use xlink:href="#bilayer-section"/>
+        <use xlink:href="#open-wall"/>
+        <use xlink:href="#open-wall" transform="scale(-1 1)"/>
+      </g>
+
+      <use xlink:href="#sodium-ion" transform="translate(0 76)"/>
+      <g id="sodium-passage">
+        <path d="M0 99 V174 M0 220 V305 M-8 295 L0 305 L8 295" fill="none" stroke="#B74300" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <use xlink:href="#sodium-ion" transform="translate(0 198)"/>
+      </g>
+      <text y="347" font-size="26" font-weight="700" text-anchor="middle">Open</text>
+    </g>
+    <g id="compartments" fill="#666666" font-size="22" text-anchor="middle">
+      <text x="360" y="151">Outside</text>
+      <text x="360" y="285">Cytoplasm</text>
+    </g>
+  </g>
+</svg>

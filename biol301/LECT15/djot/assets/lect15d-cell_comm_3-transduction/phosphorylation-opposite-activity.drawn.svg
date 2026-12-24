@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1069" height="373" viewBox="5 19 1069 373">
+<title>Opposite activity responses to phosphorylation</title>
+<desc>Phosphate transfer increases activity of the example relay kinase and reduces glycogen synthase activity in this model. Identical P symbols indicate attached phosphate.</desc>
+<defs>
+<marker id="transfer" viewBox="0 0 12 12" markerWidth="16" markerHeight="16" refX="10" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#333333"/></marker>
+</defs>
+<g font-family="Atkinson Hyperlegible Next,Arial,sans-serif">
+<text x="370" y="52" font-size="31" text-anchor="middle" fill="#333333" font-weight="700">Before phosphate transfer</text>
+<text x="812" y="52" font-size="31" text-anchor="middle" fill="#333333" font-weight="700">After phosphate transfer</text>
+<path d="M16 78H1063" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M16 240H1063" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="22" y="135" font-size="33" text-anchor="start" fill="#333333" font-weight="700">Kinase 2</text>
+<text x="22" y="173" font-size="26" text-anchor="start" fill="#333333">in this relay</text>
+<g transform="translate(370 143)">
+<path d="M-70 2C-76-28-52-46-32-36C-8-24 3-28 14-36C42-51 63-26 71-10C85 14 52 36 25 31C11 28 2 22-15 31C-41 44-64 26-70 2Z" fill="#CCE6FF" stroke="#003366" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(792 143)">
+<path d="M-70 2C-76-28-52-46-32-36C-8-24 3-28 14-36C42-51 63-26 71-10C85 14 52 36 25 31C11 28 2 22-15 31C-41 44-64 26-70 2Z" fill="#CCE6FF" stroke="#003366" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70 1H92" fill="none" stroke="#603C00" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="113" cy="1" r="23" fill="#FFD080" stroke="#603C00" stroke-width="3"/>
+<text x="113" y="10" font-size="27" text-anchor="middle" fill="#603C00" font-weight="700">P</text>
+</g>
+<path d="M503 143H667" fill="none" stroke="#333333" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#transfer)"/>
+<text x="370" y="211" font-size="32" text-anchor="middle" fill="#333333" font-weight="700">Lower activity</text>
+<text x="792" y="211" font-size="32" text-anchor="middle" fill="#333333" font-weight="700">↑  Higher activity</text>
+<text x="22" y="299" font-size="33" text-anchor="start" fill="#333333" font-weight="700">Glycogen</text>
+<text x="22" y="337" font-size="33" text-anchor="start" fill="#333333" font-weight="700">synthase</text>
+<g transform="translate(370 307)">
+<path d="M-72-2C-74-28-53-42-32-35C-12-29 2-33 20-39C43-45 62-20 70 0C79 24 53 42 27 34C7 29-1 22-18 32C-48 49-71 24-72-2Z" fill="#CCFFF5" stroke="#004D3E" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(792 307)">
+<path d="M-72-2C-74-28-53-42-32-35C-12-29 2-33 20-39C43-45 62-20 70 0C79 24 53 42 27 34C7 29-1 22-18 32C-48 49-71 24-72-2Z" fill="#CCFFF5" stroke="#004D3E" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70 1H92" fill="none" stroke="#603C00" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="113" cy="1" r="23" fill="#FFD080" stroke="#603C00" stroke-width="3"/>
+<text x="113" y="10" font-size="27" text-anchor="middle" fill="#603C00" font-weight="700">P</text>
+</g>
+<path d="M503 307H667" fill="none" stroke="#333333" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#transfer)"/>
+<text x="370" y="375" font-size="32" text-anchor="middle" fill="#333333" font-weight="700">Higher activity</text>
+<text x="792" y="375" font-size="32" text-anchor="middle" fill="#333333" font-weight="700">↓  Lower activity</text>
+</g>
+</svg>

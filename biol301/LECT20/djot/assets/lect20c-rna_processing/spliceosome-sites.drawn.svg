@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="325" viewBox="143 5 930 325" role="img" aria-labelledby="title description">
+<title id="title">Splice sites and branch A in a precursor RNA</title>
+<desc id="description">From 5′ to 3′, a continuous segment runs through Exon 1, the 5′ splice site, the intron with branch A, the 3′ splice site, and Exon 2. An snRNP contains snRNA and protein. Other proteins also contribute.</desc>
+<metadata>Original BIOL 301 course schematic by OpenAI Codex. Widths and positions
+are schematic. See course slide development notes for the teaching references.</metadata>
+<g font-family="Atkinson Hyperlegible Next, sans-serif">
+<g id="pre-mrna">
+<text x="582" y="35" font-size="29" font-weight="700" text-anchor="middle" fill="#333333">Pre-mRNA segment</text>
+<text x="163" y="171" font-size="26" font-weight="400" text-anchor="middle" fill="#666666">5′</text>
+<path d="M373 162 H791" fill="none" stroke="#460A5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="203" y="138.5" width="170" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
+<text x="288.0" y="172" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">Exon 1</text>
+<rect x="791" y="138.5" width="170" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
+<text x="876.0" y="172" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">Exon 2</text>
+<text x="1000" y="171" font-size="26" font-weight="400" text-anchor="middle" fill="#666666">3′</text>
+<path d="M373 128 V138" fill="none" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M791 128 V138" fill="none" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="373" y="110" font-size="27" font-weight="700" text-anchor="middle" fill="#333333">5′ splice site</text>
+<text x="791" y="110" font-size="27" font-weight="700" text-anchor="middle" fill="#333333">3′ splice site</text>
+<circle cx="688" cy="162" r="15.5" fill="#FFFFFF" stroke="#460A5C" stroke-width="3.2"/>
+<text x="688" y="170" font-size="22" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
+<path d="M688 179 V196" fill="none" stroke="#666666" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="688" y="222" font-size="26" font-weight="700" text-anchor="middle" fill="#333333">Branch A</text>
+<text x="512" y="197" font-size="26" font-weight="400" text-anchor="middle" fill="#460A5C">Intron</text>
+</g>
+<g id="spliceosome-parts">
+<path d="M203 242 H961" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="204" y="264" width="124" height="54" rx="25" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.6"/>
+<path d="M218 289 H234 Q241 289 241 280 V276 Q247 271 254 276 V300 Q261 306 268 299 V284 Q275 278 281 284 V289 H314" fill="none" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="347" y="288" font-size="27" font-weight="700" text-anchor="start" fill="#333333">snRNP</text>
+<text x="347" y="316" font-size="24" font-weight="400" text-anchor="start" fill="#666666">snRNA + protein</text>
+<path d="M653 281 Q653 270 665 268 L686 268 Q696 268 700 276 L704 295 Q706 307 693 312 H666 Q653 311 652 299Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.6"/>
+<path d="M711 288 L725 269 Q731 263 739 269 L753 280 Q760 287 756 295 L751 308 Q746 316 735 312 L719 306 Q710 301 711 288Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.6"/>
+<text x="775" y="298" font-size="26" font-weight="400" text-anchor="start" fill="#333333">Other proteins</text>
+</g>
+</g>
+</svg>

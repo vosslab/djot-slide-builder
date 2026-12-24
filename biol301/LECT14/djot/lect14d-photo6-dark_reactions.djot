@@ -99,19 +99,25 @@ Have students record their own carbon count in 60 seconds. Give partners 45 seco
 
 Five G3P remain, carrying 15 C. They regenerate three five-carbon RuBP molecules, using 3 ATP. RuBP must be present to accept the next batch of CO~2~.
 
-=== layout: two-panels
+=== layout: one-panel
 
-# Reduction Uses ATP And NADPH To Make G3P
+# Reduction Uses ATP And NADPH
 
-@left
+@body
 
-![Six 3-carbon 3-PGA become six G3P using six ATP and six NADPH; one G3P leaves and five remain](assets/lect14d-photo6-dark_reactions/calvin-reduction.drawn.svg)
+![Six 3-PGA before reduction and six G3P after reduction. Each has three carbons. C1 changes from a carboxylate to an aldehyde. C2 keeps its hydroxyl and C3 keeps its phosphate ester.](repo:biol301/LECT14/djot/assets/lect14d-photo6-dark_reactions/calvin-reduction-carbon-bonds.drawn.svg)
 
-@right
+- 6 ATP transfer phosphate and become 6 ADP.
+- 6 NADPH supply electrons and become 6 NADP^+^.
+- The C1 carboxylate becomes an aldehyde. One net G3P leaves and five stay.
 
-- In the reduction phase, 6 3-PGA become 6 G3P.
-- This step uses 6 ATP and 6 NADPH and produces ADP and NADP^+^.
-- One of the six G3P leaves as the net product. The other five stay in the cycle.
+@citation
+
+Original BIOL 301 course model by Codex.
+
+@speaker-notes
+
+Each row displays one structure for the six molecules at that stage across three turns. Compare the bonds at C1, C2, and C3. All 18 carbons are still present after reduction. ATP transfers a phosphate during activation. NADPH supplies the electrons for reduction, and the added phosphate is released. One G3P is the net product. The other five stay to regenerate RuBP.
 
 === layout: one-panel
 
@@ -251,22 +257,22 @@ Cyclic flow sends electrons from photosystem I back through the electron transpo
 
 @top-right
 
-![OpenStax Biology 2e chloroplast cross-section with stroma and thylakoids.](assets/lect14d-photo6-dark_reactions/openstax-8-6-chloroplast.png)
+![Chloroplast model with labeled outer and inner membranes around the stroma. Stacks of thylakoid membranes lie inside the stroma.](assets/lect14d-photo6-dark_reactions/chloroplast-membrane-boundaries.drawn.svg)
 
 @bottom-right
 
-![OpenStax Biology 2e overview showing chloroplast and mitochondrial energy conversion.](assets/lect14d-photo6-dark_reactions/openstax-8-21-cell-energy-flow.png)
+![Mitochondrion model with labeled outer and inner membranes. The inner membrane forms folds called cristae and surrounds the matrix.](repo:biol301/LECT06/djot/assets/lect06d-cells_3-organelles/mitochondrion-membrane-continuity.drawn.svg)
 
 => appear
 - [Answer\: A,E]{color=red}
 
 @citation
 
-Fig. 8.6 and Fig. 8.21, [OpenStax, _Biology 2e_](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules). Fig. 8.21: Rao, Ryan, and Tag, Texas A&M. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
+BIOL 301 course models. See [OpenStax, _Biology 2e_, section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis) and [section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).
 
 @speaker-notes
 
-Full credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org. Figures 8.6 and 8.21; Figure 8.21 credit: Rao, Ryan, and Tag (Texas A&M).
+Have students point to each organelle's outer and inner membranes, then locate the separate thylakoid membrane before choosing. Reveal A and E after students commit. During ATP synthesis, protons flow into the stroma across the thylakoid membrane and into the matrix across the inner mitochondrial membrane.
 
 === layout: multiple-choice
 
@@ -290,7 +296,7 @@ Which statement best describes the relationship between photosynthesis and respi
 
 @body
 
-![A chloroplast has stacked thylakoid membranes at left and a Calvin cycle in the stroma at right. Light and water arrows enter the light reactions, and an oxygen arrow exits. A carbon dioxide arrow enters the Calvin cycle, and a net G3P arrow exits. ATP and NADPH arrows point toward the cycle. ADP plus inorganic phosphate and NADP+ arrows point toward the thylakoid membranes.](assets/lect14d-photo6-dark_reactions/carbon-and-carrier-routes.drawn.svg)
+![Marked oxygen atoms in two water molecules lead through the light reactions at the thylakoid membrane to the two marked atoms in O₂. Light enters from above. A separate row traces three marked carbons from three CO₂ through the Calvin cycle in the stroma to the carbon skeleton of one net G3P. ATP and NADPH arrows point down to the Calvin cycle. ADP plus inorganic phosphate and NADP+ arrows point up to the light reactions.](assets/lect14d-photo6-dark_reactions/photosynthesis-atom-routes.drawn.svg)
 
 A student traces both the carbon in G3P and the released O~2~ back to CO~2~. Which route needs a correction? Trace both paths. (25 seconds)
 
@@ -329,21 +335,21 @@ Trace electrons from H~2~O to NADPH. Mark the proton gradient that drives ATP sy
 
 @image
 
-![One net G3P exits after three turns; five G3P remain to regenerate RuBP.](assets/lect14d-photo6-dark_reactions/calvin-net-output.png)
+![One structure represents each set of six molecules. In 3-PGA, C1 is bonded to O by a double bond and to O minus by a single bond. In G3P, C1 is bonded to O by a double bond and to H by a single bond. Both structures show CH bonded to OH at C2 and CH2 bonded through O to phosphate at C3.](repo:biol301/LECT14/djot/assets/lect14d-photo6-dark_reactions/calvin-reduction-carbon-bonds.drawn.svg)
 
 @caption
 
-The six 3-carbon molecules appear before reduction here. What changes during reduction, and what stays constant?
+Which bond changes during reduction, and what stays the same? Use the numbered carbons and the molecule counts as evidence.
 
 @citation
 
-Crop of Fig. 8.19: Rao, Ryan, Tag, Fletcher & Hawkins; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 course model by Codex.
 
 @speaker-notes
 
-Full credit: Rao, Ryan, Tag, Fletcher, and Hawkins (Texas A&M). OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org.
+Give students time to compare the same carbon positions across both rows. Ask them to name a bond that changes and a feature that stays the same. C1 keeps its carbonyl but changes from a carboxylate to an aldehyde. The single bond to O minus in 3-PGA and the single bond to H in G3P show the difference. C2 keeps its hydroxyl and C3 keeps its phosphate ester. Both rows have six molecules with three carbons each, so each row represents 18 carbons.
 
-The cycle uses ATP and NADPH to turn six 3-PGA molecules into six G3P molecules. Each has three carbons. The carbon count stays at 18 through reduction. Across three turns, 3 CO~2~ (3 C) and 3 RuBP (15 C) yield 6 G3P (18 C). One G3P (3 C) leaves as the net product. Five (15 C) stay to rebuild three five-carbon RuBP molecules. Regeneration uses 3 ATP. RuBP can now accept the next batch of CO~2~.
+Across three turns, 3 CO~2~ (3 C) and 3 RuBP (15 C) supply the 18 carbons in the six molecules. After reduction, one G3P (3 C) leaves as the net product. Five G3P (15 C) stay and the cycle uses 3 ATP to rebuild three five-carbon RuBP molecules, which can accept the next batch of CO~2~.
 
 === layout: bookend
 

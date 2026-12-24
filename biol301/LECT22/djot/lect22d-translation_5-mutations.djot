@@ -171,7 +171,7 @@ Ed Uthman, CC BY 2.0; OpenStax Biology 2e, CC BY-NC-SA 4.0; scale-bar data Matt 
 
 @citation
 
-Original BIOL 301 summary; sequence outcomes shown on slides 15-17.
+Original BIOL 301 summary using the standard genetic code.
 
 @speaker-notes
 
@@ -221,81 +221,47 @@ True or False? A mutation always causes a mutant phenotype.
 
 These labels describe sequence changes. They do not, by themselves, measure protein function.
 
-=== layout: two-panels
+=== layout: big-image
 
-# Silent Mutation
+@image
 
-@left
+![A reference mRNA codon, CGA, branches to three one-base edits: CGG, CAA, and UGA. Code key: CGA and CGG specify Arg, CAA specifies Gln, and UGA signals stop.](assets/lect22d-translation_5-mutations/mut22-codon-choices.drawn.svg)
 
-![Reference and variant coding DNA, mRNA, and protein rows show GGC changing to GGU while Gly remains Gly](assets/lect22d-translation_5-mutations/mut22-silent-substitution.drawn.svg)
+@caption
 
-@right
-
-- Wild type: coding DNA, mRNA, and protein
-- Coding DNA changes from GGC to GGT. The mRNA codon changes from GGC to GGU.
-- The translated amino-acid sequence remains Met-Lys-Phe-Gly
-- A stop codon still marks the end of translation
-
-@citation
-
-OpenStax Biology 2e, 14.6 (CC BY-NC-SA 4.0); original sequence diagram.
+Which edit is silent, missense, or nonsense? Use the code key. Write one label for each codon.
 
 @speaker-notes
 
-Types of point mutations diagram
+Give students 20 seconds to commit. Each branch starts from CGA. These are three separate substitutions in the same codon. The raised orange tab marks the edited base. Ask students to point to one codon that supports their answer before advancing.
 
-Both codons specify glycine, so the substitution is silent in this example. Gene expression or protein abundance could still change. In the template strand, G changes to A.
+=== layout: big-image
 
-=== layout: two-panels
+@image
 
-# Missense Mutation
+![CGA to CGG is silent because both specify Arg. CGA to CAA is missense because Gln replaces Arg. CGA to UGA is nonsense because translation stops.](assets/lect22d-translation_5-mutations/mut22-codon-outcomes.drawn.svg)
 
-@left
+@caption
 
-![Reference and variant coding DNA, mRNA, and protein rows show GGC changing to AGC and Gly to Ser](assets/lect22d-translation_5-mutations/mut22-missense-substitution.drawn.svg)
-
-@right
-
-- Wild-type protein sequence: Met-Lys-Phe-Gly
-- One DNA base substitution changes the mRNA codon
-- The observed protein sequence becomes Met-Lys-Phe-Ser
-- This missense mutation replaces Gly with Ser.
-
-@citation
-
-OpenStax Biology 2e, 14.6 (CC BY-NC-SA 4.0); original sequence diagram.
+Trace the nonsense case back to DNA. Coding DNA changes from 5'-CGA-3' to 5'-TGA-3'. The matching mRNA changes from CGA to UGA.
 
 @speaker-notes
 
-Types of point mutations diagram
+Confirm all three classifications. CGA and CGG both specify arginine. CAA specifies glutamine. UGA is a termination signal in the standard code. The matching template triplet changes from 3'-GCT-5' to 3'-ACT-5'. Ask where the corresponding base changes in the codon, then advance to the peptide tracks.
 
-Point to Gly and Ser at the same position. That's the difference the word missense describes. The figure gives us the sequences. We'd need a functional test to compare the proteins.
+=== layout: big-image
 
-=== layout: two-panels
+@image
 
-# Nonsense Mutation
+![Reference mRNA AUG CGA CUC GCA UAA yields Met-Arg-Leu-Ala. CGG gives the same peptide. CAA replaces Arg with Gln. UGA stops translation after Met.](assets/lect22d-translation_5-mutations/mut22-peptide-runs.drawn.svg)
 
-@left
+@caption
 
-![Reference and variant rows show a Lys codon changed to a stop codon and translation ending early](assets/lect22d-translation_5-mutations/mut22-nonsense-substitution.drawn.svg)
-
-@right
-
-- Wild-type protein sequence: Met-Lys-Phe-Gly
-- A DNA base substitution changes an mRNA codon to a stop codon
-- Translation stops after Met in the example
-- This is a nonsense mutation and produces a shorter sequence
-- Downstream codons are not translated after the stop codon
-
-@citation
-
-OpenStax Biology 2e, 14.6 (CC BY-NC-SA 4.0); original sequence diagram.
+Follow each peptide to its first stop. In the UGA case, the mRNA still has bases beyond the stop. What could tell us whether an altered protein works?
 
 @speaker-notes
 
-Types of point mutations diagram
-
-Stop codons end translation. A shorter sequence often disrupts protein function. Here we can see the shorter sequence. We'd need an experiment to tell how well the protein works.
+The octagon marks a stop signal. The dashed leader ends at that signal. No amino acid is added there. The first stop in the UGA case comes before CUC and GCA. The sequence establishes the translated product in this model. Ask for an activity measurement before advancing to the BPQ.
 
 === layout: multiple-choice
 
@@ -331,139 +297,113 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @image
 
-![Reference sequence Met-Gly-Ser-Trp beside a complete toy chair model](assets/lect22d-translation_5-mutations/mut22-chair-reference.drawn.svg)
+![Fictional Glowzyme assay. After one minute the blank with no enzyme gives 0 nmol of dye and the reference gives 8 nmol. The reference enzyme tail is Met-Gly-Ser-Trp.](assets/lect22d-translation_5-mutations/mut22-glowzyme-setup.drawn.svg)
 
 @caption
 
-The reference sequence is Met-Gly-Ser-Trp. What can you compare with the chair model? What would you still need to find out about the real protein?
+Imagine our four sequence patterns as the tails of a fictional enzyme. Use equal molar amounts of each version in the same conditions. Measure the dye after 1 min.
 
 @speaker-notes
 
-The sequence is on the left. The imaginary chair is on the right. Ask what the analogy helps students compare. What would they still need to measure about the protein's structure or function?
+The dots before Met stand for the earlier part of a larger enzyme. Glowzyme and the readings are invented for class. The no-enzyme blank checks background dye production. The reference establishes activity under the assay conditions. Explain what one nmol measures here: amount of product. Ask what each control lets us compare.
 
 === layout: big-image
 
 @image
 
-![Silent case A sequence Met-Gly-Ser-Trp beside a complete toy chair model](assets/lect22d-translation_5-mutations/mut22-chair-silent.drawn.svg)
+![Fictional Glowzyme assay, with only control data shown. A keeps the reference tail Met-Gly-Ser-Trp. B replaces Ser with Thr. Blank is 0 nmol and reference is 8 nmol at one minute.](assets/lect22d-translation_5-mutations/mut22-glowzyme-ab-predict.drawn.svg)
 
 @caption
 
-Case A keeps Met-Gly-Ser-Trp. What does the matching chair show? What do we still need to know about expression or function?
+Predict the dye output for A and B. For each, write lower, same, or higher than the reference. Which part of your answer is a guess?
 
 @speaker-notes
 
-The sequence on the left matches the reference. So does the chair model on the right. We'd still need to test whether expression or function changed.
+Give students 15 seconds to commit and a few seconds to compare with a neighbor or check alone. Ask for the evidence behind one prediction. They can read the peptide change. Hold the dye results for the next slide.
 
 === layout: big-image
 
 @image
 
-![Missense case B sequence Met-Gly-Thr-Trp beside a toy chair with a broken leg](assets/lect22d-translation_5-mutations/mut22-chair-missense.drawn.svg)
+![Fictional Glowzyme results at one minute. A, B, and the reference each give 8 nmol of dye. The no-enzyme blank gives 0 nmol.](assets/lect22d-translation_5-mutations/mut22-glowzyme-ab-results.drawn.svg)
 
 @caption
 
-In case B, Thr replaces Ser in Met-Gly-Ser-Trp. What does the broken chair leg suggest? What evidence would show whether the protein still works?
+A and B each made 8 nmol, matching the reference. B has a different amino acid. Which claim about B comes from the dye measurements?
 
 @speaker-notes
 
-Thr replaces Ser in the sequence. The model has a broken leg. Ask how they would test the protein itself. A missense change can have different effects depending on the protein and the residue.
+Ask students to revise their predictions. B retained activity in this assay despite the substitution. A has the same peptide sequence, but a silent change could still alter how much protein a cell makes. Equal molar amounts in this comparison give no information about protein abundance in cells.
 
 === layout: big-image
 
 @image
 
-![Nonsense case C sequence Met-Gly-Ser followed by stop beside a shorter toy stool model](assets/lect22d-translation_5-mutations/mut22-chair-stop.drawn.svg)
+![Fictional Glowzyme assay, with only control data shown. C stops after Ser. D keeps Met-Gly in the displayed tail and changes downstream. Blank is 0 nmol and reference is 8 nmol at one minute.](assets/lect22d-translation_5-mutations/mut22-glowzyme-cd-predict.drawn.svg)
 
 @caption
 
-Case C stops after Met-Gly-Ser. What ends early? Can the shorter stool tell us how well the protein works?
+C stops early. D has a new reading frame after Gly. Predict which sample, if either, will make more dye than the blank. Record your prediction.
 
 @speaker-notes
 
-The sequence stops after Met-Gly-Ser. The toy stool stands for a shorter protein. Ask what they would measure to find out whether the protein still works.
+Give students 15 seconds. Could a change near the end leave enough of the enzyme working? Ask students to distinguish the sequence observations from what they are predicting about function. The altered residues in D are unspecified in this case. Hold the dye results until students commit.
 
 === layout: big-image
 
 @image
 
-![Frameshift case D sequence retains its first two residues and differs downstream beside a fanciful rubber duck model](assets/lect22d-translation_5-mutations/mut22-chair-frame.drawn.svg)
+![Fictional Glowzyme results at one minute. The blank and C give 0 nmol dye, D gives 4 nmol, and the reference gives 8 nmol.](assets/lect22d-translation_5-mutations/mut22-glowzyme-cd-results.drawn.svg)
 
 @caption
 
-In case D, the first two residues stay the same. The sequence changes after that. Which part stays the same in the model? Does the sequence change tell us to expect a rubber duck?
+C matched the blank. D still made dye. What would you measure in cells to find out whether either mutation changes a phenotype?
 
 @speaker-notes
 
-Case D keeps its first two residues and changes the sequence after them. The diagram leaves those later residues unspecified. The rubber duck is a joke. Ask what evidence would tell us about the new protein's shape or function.
+Ask students to revise their predictions using the blank and reference. D retains some activity in this assay with equal enzyme amounts. Ask whether C might behave differently under other conditions. For function in a cell, students could compare product output, protein abundance, or a downstream cellular trait with an appropriate reference. A sequence change or an assay result alone gives limited information about cellular phenotype.
 
-=== layout: two-panels
+=== layout: big-image
 
-# One-Base Insertion: Frameshift
+@image
 
-@left
+![Both mRNA strips read 5' to 3'. The reference AUGGUGACCGAGUAGCUAAGUAA translates Met-Val-Thr-Glu and stops at UAG. Inserting U after base 7 gives AUGGUGAUCCGAGUAGCUAAGUAA, which translates Met-Val-Ile-Arg-Val-Ala-Lys and stops at UAA. Pale connectors link matching bases.](assets/lect22d-translation_5-mutations/mut22-triplet-insert.drawn.svg)
 
-![Reference and after-insertion mRNA and protein sequences show altered grouping after one added base](assets/lect22d-translation_5-mutations/mut22-one-base-insertion.drawn.svg)
+@caption
 
-@right
-
-- Read mRNA from 5' to 3'. Its DNA template runs from 3' to 5'.
-- The extra U in mRNA corresponds to an extra A in the template.
-- The insertion shifts the reading frame. UAA now stops translation after Met.
-
-@citation
-
-OpenStax Biology 2e, 14.6 (CC BY-NC-SA 4.0); original sequence diagram.
+Start at AUG. Slide a three-base window one codon at a time. Which window first changes when U is added? Which stop does the ribosome reach?
 
 @speaker-notes
 
-Types of point mutations diagram
+Start at AUG on both model mRNAs and read 5' to 3'. Trace a pair of identical bases across the pale connectors. The added U is mRNA base 8 and comes after the original A in ACC. In DNA the template gains A and coding DNA gains T at the same position. AUG and GUG stay together. ACC becomes AUC, and the grouping shifts thereafter. The reference stops at UAG. Its bases remain in the edited mRNA but straddle two new codons. UAA is the first in-frame stop in the edited strip.
 
-=== layout: two-panels
+=== layout: big-image
 
-# One-Base Deletion: Frameshift
+@image
 
-@left
+![All three mRNA strips read 5' to 3'. Reference AUGGUGACCGAGUAGCUAAGUAA. Removing the A in ACC gives AUGGUGCCGAGUAGCUAAGUAA. Removing all of ACC gives AUGGUGGAGUAGCUAAGUAA. Both edited strips have no gaps or codon brackets.](assets/lect22d-translation_5-mutations/mut22-triplet-delete-predict.drawn.svg)
 
-![Reference and after-deletion coding DNA, mRNA, and protein rows show changed downstream grouping](assets/lect22d-translation_5-mutations/mut22-one-base-deletion.drawn.svg)
+@caption
 
-@right
-
-- The diagram shows a missing T in coding DNA and a missing U in mRNA.
-- The corresponding template base is A.
-- The reading frame changes after the deletion
-- In the new frame, Leu and Ala replace Phe and Gly.
-
-@citation
-
-OpenStax Biology 2e, 14.6 (CC BY-NC-SA 4.0); original sequence diagram.
+Start again at AUG. Mark the triplets on both edited strips. Which deletion keeps GAG together in a window? Commit to an answer before you check.
 
 @speaker-notes
 
-Types of point mutations diagram
+Give students 20 seconds. Students can write the first new triplet after GUG for each strip. Read the bases aloud if needed. The minus-one and minus-three strips are separate edits to the same reference, and both are already gap-closed. Advance when students can point to where they drew the next window.
 
-=== layout: two-panels
+=== layout: big-image
 
-# Three-Base Deletion: No Frameshift
+@image
 
-@left
+![Deleting one base gives AUG GUG CCG AGU AGC UAA and stops after Met-Val-Pro-Ser-Ser. Deleting ACC gives AUG GUG GAG UAG and stops after Met-Val-Glu. GAG and UAG keep their reference grouping after the three-base deletion.](assets/lect22d-translation_5-mutations/mut22-triplet-delete-compare.drawn.svg)
 
-![Reference and after-deletion sequence rows show one missing codon while later codons remain aligned](assets/lect22d-translation_5-mutations/mut22-three-base-deletion.drawn.svg)
+@caption
 
-@right
-
-- AAG is missing from both the coding DNA and the mRNA.
-- The missing template triplet is TTC.
-- The protein is one amino acid shorter. The downstream frame stays the same.
-- A one-base deletion shifts the downstream frame.
-
-@citation
-
-OpenStax Biology 2e, 14.6 (CC BY-NC-SA 4.0); original sequence diagram.
+Removing the whole ACC window drops Thr and keeps GAG together. Removing one base shifts the windows. Follow each frame to its first stop.
 
 @speaker-notes
 
-Types of point mutations diagram
+The original A in ACC is base 7. After removing it, the two remaining C bases group into CCG. The next codons are AGU and AGC, then UAA. Removing the full ACC eliminates bases 7-9. GAG and the first stop UAG now sit one triplet earlier and preserve their grouping. Because this three-base edit removes an entire codon, it removes one amino acid from this peptide. An in-frame deletion across a codon boundary can also change a residue at the junction.
 
 === layout: section
 

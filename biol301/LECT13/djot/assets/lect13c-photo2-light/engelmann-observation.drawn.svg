@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="927" height="316" viewBox="11 7 927 316" role="img" aria-labelledby="title description">
+  <title id="title">Engelmann’s experiment: qualitative model</title>
+  <desc id="description">Light dispersed by a prism illuminates different parts of one algal filament. Dark rods represent aerobic bacteria outside the filament. They cluster near the blue-violet and red light. Rod positions are illustrative.</desc>
+  <metadata>Original course artwork by OpenAI Codex for BIOL 301. Schematic of the reported observation. Geometry and marks are illustrative.</metadata>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#333333">
+    <text x="23" y="41" font-size="31" font-weight="700">Light dispersed by a prism</text>
+    <text x="927" y="41" font-size="28" text-anchor="end">Qualitative model</text>
+
+    <g id="light-bands" text-anchor="middle" font-weight="700" font-size="29">
+      <rect x="23" y="61" width="148" height="120" fill="#EFD1FA"/>
+      <rect x="174" y="61" width="148" height="120" fill="#CCD9FF"/>
+      <rect x="325" y="61" width="148" height="120" fill="#CCFFCC"/>
+      <rect x="476" y="61" width="148" height="120" fill="#FFFFCC"/>
+      <rect x="627" y="61" width="148" height="120" fill="#FFDFCC"/>
+      <rect x="778" y="61" width="148" height="120" fill="#FFCCCC"/>
+      <path d="M23 64h148" stroke="#A719DB" stroke-width="6"/>
+      <path d="M174 64h148" stroke="#003FFF" stroke-width="6"/>
+      <path d="M325 64h148" stroke="#007A00" stroke-width="6"/>
+      <path d="M476 64h148" stroke="#6C6C00" stroke-width="6"/>
+      <path d="M627 64h148" stroke="#B74300" stroke-width="6"/>
+      <path d="M778 64h148" stroke="#D40000" stroke-width="6"/>
+      <text x="97" y="101">Violet</text>
+      <text x="248" y="101">Blue</text>
+      <text x="399" y="101">Green</text>
+      <text x="550" y="101">Yellow</text>
+      <text x="701" y="101">Orange</text>
+      <text x="852" y="101">Red</text>
+    </g>
+
+    <g id="algal-filament" stroke="#004F00" fill="none">
+      <rect x="23" y="176" width="903" height="47" rx="22" fill="#BFE3BF" stroke-width="4"/>
+      <path d="M104 178q8 20 0 43 M195 178q-7 21 0 43 M287 178q7 23 0 43 M380 178q-7 22 0 43 M471 178q7 20 0 43 M563 178q-8 23 0 43 M653 178q7 20 0 43 M744 178q-7 21 0 43 M835 178q7 24 0 43" stroke-width="3.5"/>
+    </g>
+
+    <g id="aerobic-bacteria" fill="none" stroke="#333333" stroke-width="7.5" stroke-linecap="round">
+      <path id="blue-violet-cluster" d="M93 151l10 6 M124 168l11 -4 M131 140l8 -7 M153 153l12 2 M171 126l9 6 M174 169l5 -9 M193 141l10 -4 M203 163l12 1 M219 123l8 6 M233 146l6 9 M254 169l10 -3 M270 145l9 -4 M112 237l8 5 M135 260l13 -2 M151 236l8 -2 M165 247l8 8 M187 266l11 -6 M192 233l12 2 M209 251l8 7 M225 235l8 5 M240 259l11 -3 M261 240l6 -7"/>
+      <path id="red-cluster" d="M781 167l11 -4 M799 141l7 7 M821 161l9 6 M835 122l11 4 M845 149l12 -4 M859 168l6 -8 M875 132l10 5 M884 158l11 1 M793 239l10 5 M806 258l8 -6 M823 234l11 2 M839 252l10 8 M855 237l7 -6 M865 268l11 -3 M874 248l10 -4 M895 234l11 4"/>
+      <path id="scattered-bacteria" d="M371 152l9 -4 M465 237l9 6 M528 136l12 1 M646 251l8 -5 M707 162l9 -8"/>
+    </g>
+
+    <g id="identification" font-size="30" font-weight="700">
+      <path d="M25 300l15 -6" stroke="#333333" stroke-width="7.5" stroke-linecap="round"/>
+      <text x="55" y="307">Aerobic bacteria</text>
+      <path d="M562 224v56" stroke="#004F00" stroke-width="3"/>
+      <text x="562" y="307" text-anchor="middle">Algal filament</text>
+    </g>
+  </g>
+</svg>

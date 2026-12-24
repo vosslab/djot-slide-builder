@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="34 23 778 388" role="img" aria-labelledby="title desc" width="778" height="388">
+<title id="title">Three annotated human gene spans</title>
+<desc id="desc">Three points share a base-10 logarithmic axis. The full GRCh38.p14 genomic spans are 91 base pairs for tyrosine tRNA locus TRY-GTA1-1, 1,608 for beta-globin HBB, and 2,220,167 for dystrophin DMD.</desc>
+<g font-family="Atkinson Hyperlegible Next" fill="#333333">
+<g id="log-axis">
+<path d="M58 307 H778" fill="none" stroke="#333333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58 34 V307" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58 307 v9" fill="none" stroke="#333333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58" y="342" font-size="27" fill="#333333" text-anchor="middle" font-weight="400">10</text>
+<path d="M178 34 V307" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M178 307 v9" fill="none" stroke="#333333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="178" y="342" font-size="27" fill="#333333" text-anchor="middle" font-weight="400">100</text>
+<path d="M298 34 V307" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M298 307 v9" fill="none" stroke="#333333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="298" y="342" font-size="27" fill="#333333" text-anchor="middle" font-weight="400">1k</text>
+<path d="M418 34 V307" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M418 307 v9" fill="none" stroke="#333333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="418" y="342" font-size="27" fill="#333333" text-anchor="middle" font-weight="400">10k</text>
+<path d="M538 34 V307" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M538 307 v9" fill="none" stroke="#333333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="538" y="342" font-size="27" fill="#333333" text-anchor="middle" font-weight="400">100k</text>
+<path d="M658 34 V307" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M658 307 v9" fill="none" stroke="#333333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="658" y="342" font-size="27" fill="#333333" text-anchor="middle" font-weight="400">1M</text>
+<path d="M778 34 V307" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M778 307 v9" fill="none" stroke="#333333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="778" y="342" font-size="27" fill="#333333" text-anchor="middle" font-weight="400">10M</text>
+<text x="418" y="394" font-size="32" fill="#333333" text-anchor="middle" font-weight="700">Gene span (bp, log scale)</text>
+</g>
+<g id="try-gta1-1">
+<circle cx="173.085" cy="79" r="9" fill="#003366"/>
+<text x="193.085" y="77" font-size="33" fill="#333333" text-anchor="start" font-weight="700">Tyrosine tRNA</text>
+<text x="193.085" y="108" font-size="27" fill="#003366" text-anchor="start" font-weight="700">91 bp</text>
+</g>
+<g id="hbb">
+<circle cx="322.754" cy="160" r="9" fill="#003366"/>
+<text x="342.754" y="158" font-size="33" fill="#333333" text-anchor="start" font-weight="700">HBB (β-globin)</text>
+<text x="342.754" y="189" font-size="27" fill="#003366" text-anchor="start" font-weight="700">1,608 bp</text>
+</g>
+<g id="dmd">
+<circle cx="699.566" cy="241" r="9" fill="#003366"/>
+<text x="679.566" y="239" font-size="33" fill="#333333" text-anchor="end" font-weight="700">DMD (dystrophin)</text>
+<text x="679.566" y="270" font-size="27" fill="#003366" text-anchor="end" font-weight="700">2,220,167 bp</text>
+</g>
+</g>
+</svg>
