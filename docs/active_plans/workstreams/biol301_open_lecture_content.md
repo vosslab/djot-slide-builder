@@ -110,6 +110,16 @@ five human models contain no modeled Na+ or K+. The six cutaways use schematic i
 the worked 8D3W recipe in
 [BIOCHEMISTRY_IMAGE_TOOLS.md](../../slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md).
 
+The standalone study set at `output/biol301_structure_studies/` includes an offline
+`index.html` gallery comparing 12 candidate drawings with their Goodsell projections, a
+12-question `protein-structures.pdf` with a two-page key, and a `protein-structures.zip` with
+12 editable SVGs, notes, and projection files. The studies are excluded from the 147-figure
+and 18-check counts and have no live slide placements. Start with the 19C:32 candidate to locate
+the growing 3′ end of RNA. The 25B:20 candidate shows a substrate serine where the current image
+shows an inhibitor. In the 24B:34 candidate, compare the regulatory pockets with the distant
+DNA-binding heads.
+Keep the 22C:7 exit drawing because model 6QNR has no nascent chain.
+
 ## Illustrated knowledge checks
 
 Eighteen illustrated checks span 18 lecture decks across all three units. Teach 17 within the

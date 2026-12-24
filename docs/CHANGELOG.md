@@ -15,6 +15,10 @@
   Use matched sarcomere views to compare overlap, paired tracheal cilia micrographs to distinguish
   surfaces from sections, and ribosome density views to compare resolution. Add the offline gallery
   `output/biol301_artwork/index.html` and `output/biol301_artwork/editable-figures.zip`.
+- Add the standalone protein-structure study set at `output/biol301_structure_studies/`, with an
+  offline gallery comparing 12 candidate drawings with their Goodsell projections, a 12-question
+  PDF with a two-page key, and a ZIP of 12 editable SVGs, notes, and projections. The studies stay
+  outside the live figure and check counts and have no live slide placements.
 - Illustrate six sodium-potassium pump steps in 09C:12-17 from five PDB-based conformations,
   with pauses before Steps 3 and 5. On 09C:11, compare K+ movement through the channel and pump
   under the same gradient at 0 mV and identify which arrow needs ATP. Add
