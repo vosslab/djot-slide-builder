@@ -131,9 +131,9 @@ continues to apply where the figures are used in the new sequence.
 
 ### December 2026 fresh course pass
 
-- The opening uses native text for the dough observation and holds the pathway
-  art for the feedback. It separates a dough observation from evidence of
-  cell-free fermentation. [Buchner's 1907 Nobel
+- The opening compares dough rise with gas release from sparkling water, then
+  separates that observation from evidence of cell-free fermentation.
+  [Buchner's 1907 Nobel
   lecture, pages 10-11 of the PDF](https://www.nobelprize.org/uploads/2018/06/buchner-lecture.pdf#page=10)
   describes ethanol and carbon dioxide production and the controls for intact
   yeast. The slide does not reproduce the lecture's artwork or wording.
@@ -147,6 +147,11 @@ continues to apply where the figures are used in the new sequence.
   is retained in assets with its provenance below. The two old athletics photo placements
   are inactive.
 
+### Gas in dough and sparkling water
+
+- Slide 4 uses the course-original schematic [gas-in-dough-and-water.drawn.svg](assets/lect12c-fermentation/gas-in-dough-and-water.drawn.svg). It compares gas pockets trapped in risen yeast dough with CO~2~ bubbles escaping sparkling water. The starting height is a visual reference, not measured data. The drawing shows gas retention and release; it cannot identify how the yeast produced CO~2~.
+- The slide adapts the fermentation classification bank at `problems/multiple_choice_statements/biotechnology/fermentation.yml`. Students identify the sample that traps gas and rises, then judge whether bubbles establish alcoholic fermentation and name another supporting product. Ethanol supports alcoholic fermentation because yeast can also release CO~2~ by respiration. The slide's Biology Problems adaptation credit is separate from this course-original figure.
+
 ### Pre-redesign reference and provenance
 
 Older slide numbers below refer to the pre-redesign source.
@@ -158,9 +163,6 @@ Older slide numbers below refer to the pre-redesign source.
   Technique 19, "Think-Pair-Share," sections "Description and Purpose" and "Procedures."
   The prompt uses an individual model, peer comparison, and revision. Timings are a local
   design choice.
-- BPQ decision - `problems/multiple_choice_statements/biotechnology/fermentation.yml` concerns
-  fermentation-product classification, not the NAD+/ATP mechanism, so no BPQ question was
-  adapted.
 - Activity - "Where Does ATP Come From?" asks students to sketch glucose -> pyruvate -> lactate
   and label where ATP is made and how NAD^+^ and NADH cycle. Students commit individually for
   1 minute, compare ATP source and electron-transfer explanations with a partner for 1 minute,

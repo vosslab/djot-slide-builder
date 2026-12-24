@@ -91,6 +91,16 @@
 - BPQ decision - the match index assigns `problems/matching_sets/biochemistry/respiration.yml`
   to Lecture 12B for stage, location, and result matching. It is not a glycolysis arithmetic
   match. This prompt is instructor-written and makes no BPQ adaptation claim.
+- BPQ adaptation - `GAPDH in BIOL 301` (11C24) follows the step-6 image. Its four-panel task
+  places original BIOL 301 structure drawings for 3-PG, GAP, and 1,3-BPG above an editable
+  prompt to write their abbreviations in pathway order with arrows and circle the arrow where
+  NADH forms. This adapts the glycolysis structure-order task in
+  `problems/ordering/biochemistry/glycolysis.yml`. The key orders GAP -> 1,3-BPG -> 3-PG and
+  identifies the first arrow as the step where NADH forms. At this step, GAPDH oxidizes GAP to
+  1,3-BPG as NAD+ is reduced to NADH. The question adaptation credits Neil R. Voss and Biology
+  Problems under CC BY 4.0. The structure references and drawing checks are recorded in
+  `assets/lect11c-glycolysis/mol11-notes.md`. Speaker notes retain the GAPDH expansion, its
+  BIOL 301 semester-long sequencing project connection, and a 20-30-second timing.
 - Activity - "Check the Glycolysis ATP Balance" gives a 3-glucose case. Students show ATP used,
   ATP formed, net ATP, NADH, and pyruvate and correct the claim that 6 invested plus 12 formed
   means 18 net ATP. They write for 3 minutes, compare for 3, and revise for 2. Adjacent

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="321" viewBox="24 45 480 321">
+<title>Water molecules at a liquid surface</title>
+<desc>A simplified snapshot of two bent water molecules below the liquid surface. An arrow shows one molecule moving toward vapor. Leaders A and B point to a solid connection and a dashed connection.</desc>
+<defs>
+  <marker id="escape-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4.5 L0 9 Z" fill="#30445c"/></marker>
+</defs>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#172b45">
+  <text x="350" y="75" font-size="25" font-weight="700">vapor</text>
+  <path d="M35 153 C95 143 140 163 200 153 S305 143 365 153 S455 163 490 153" fill="none" stroke="#347f9f" stroke-width="4"/>
+  <text x="428" y="258" font-size="25" font-weight="700">liquid</text>
+  <path d="M115 211 C91 174 89 118 99 65" fill="none" stroke="#30445c" stroke-width="5" stroke-linecap="round" marker-end="url(#escape-arrow)"/>
+  <g stroke="#34495e" stroke-width="7" stroke-linecap="round">
+    <path d="M160 260 L237 260 M160 260 L141 334 M350 260 L398 200 M350 260 L398 320"/>
+  </g>
+  <path d="M258 260 L316 260" fill="none" stroke="#347f9f" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 10"/>
+  <g fill="#df604f" stroke="#9d3a35" stroke-width="3"><circle cx="160" cy="260" r="32"/><circle cx="350" cy="260" r="32"/></g>
+  <g fill="#f6f3ed" stroke="#66717c" stroke-width="3"><circle cx="237" cy="260" r="20"/><circle cx="141" cy="334" r="20"/><circle cx="398" cy="200" r="20"/><circle cx="398" cy="320" r="20"/></g>
+  <g font-size="23" font-weight="700" text-anchor="middle" dominant-baseline="central"><text x="160" y="260" fill="#fff">O</text><text x="350" y="260" fill="#fff">O</text><text x="237" y="260">H</text><text x="141" y="334">H</text><text x="398" y="200">H</text><text x="398" y="320">H</text></g>
+  <g fill="none" stroke="#172b45" stroke-width="2.5" stroke-linecap="round"><path d="M202 211 L205 253"/><path d="M287 211 L287 253"/></g>
+  <g font-size="27" font-weight="700" text-anchor="middle"><text x="202" y="204">A</text><text x="287" y="204">B</text></g>
+</g>
+</svg>

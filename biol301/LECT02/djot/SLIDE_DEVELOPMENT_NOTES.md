@@ -115,6 +115,16 @@ orientations before showing the course hydration schematic. Practice page 2 uses
 The slide's two-concentration feedback includes values in mol/L before calculating the 100-fold
 ratio. Record the prompt and answer on different pages.
 
+- Slide 9, "Why Does Sweat Cool You?" adapts the distinction in
+  `problems/matching_sets/biochemistry/bond_types.yml`: students identify the intermolecular
+  hydrogen bond that gives way while the polar covalent O-H bonds stay intact. The feedback
+  connects escaping faster-moving molecules to energy lost from the liquid and cooling sweat.
+  The [original BIOL 301 molecular snapshot](assets/lect02c-ch03-water/evaporation-bonds.drawn.svg)
+  is a simplified illustration: A marks a covalent O-H bond and B marks the hydrogen bond to a
+  neighboring oxygen. The arrow shows the intact donor molecule escaping toward vapor. Figure
+  credit is distinct from the question credit for Neil R. Voss, Biology Problems, CC BY 4.0.
+  Students get 25 seconds to choose, point, compare, and revise before the reveal.
+
 ### Ice, solution, and buffer evidence
 
 - **Thursday lake graph**. Samuel E. Tuttle, Steven R. Roof, Michael J. Retelle, Alan Werner,

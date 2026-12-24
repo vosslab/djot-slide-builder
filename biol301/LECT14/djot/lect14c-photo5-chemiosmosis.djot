@@ -32,43 +32,35 @@ OpenStax, _Biology 2e_, section 8.2.
 
 @body
 
-An organelle sketch shows H^+^ flowing from low to high through ATP synthase. It puts ATP on the high-H^+^ side.
+![Proposed routes in words. In the mitochondrion, the arrow goes up through ATP synthase from the matrix (lower H+) to the intermembrane space (higher H+), where the sketch places ATP. In the chloroplast, the arrow goes down through ATP synthase from the stroma (lower H+) to the thylakoid lumen (higher H+), where the sketch places ATP. The H+ symbols are schematic.](assets/lect14c-photo5-chemiosmosis/proton-route-challenge.drawn.svg)
 
-{table-style=comparison}
-| Organelle | Membrane | High-H^+^ side | Other side |
-| --- | --- | --- | --- |
-| Mitochondrion | Inner membrane | Intermembrane space | Matrix |
-| Chloroplast | Thylakoid membrane | Lumen | Stroma |
+Correct both proton arrows and mark where ATP forms in each organelle.
 
-Correct the proton arrow in each organelle. Use the form high-H^+^ side &#8594; membrane &#8594; side where ATP forms.
+@citation
+
+Proton-route challenge: original BIOL 301 course artwork.
 
 @speaker-notes
 
-Give students 45 seconds to draw or type both routes and mark where ATP forms. Give them 60 seconds to compare with a partner or check on their own. Allow 30 seconds to revise. H^+^ flows down its electrochemical gradient. The table shows where H^+^ concentration is higher while these organelles make ATP.
+Give students 45 seconds to mark both routes and ATP locations. Give them 60 seconds to compare with a partner or check on their own. Allow 30 seconds to revise. H+ flows down its electrochemical gradient. The diagrams show the compartments and membranes for both organelles.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Follow Protons To The ATP Side
 
-@left
+@body
 
-## Mitochondrion
+![Corrected schematic shows protons moving from the mitochondrial intermembrane space to the matrix and from the thylakoid lumen to the stroma through ATP synthase, with ATP forming on the low-H+ sides](assets/lect14c-photo5-chemiosmosis/proton-route-correction.drawn.svg)
 
-Intermembrane space &#8594; ATP synthase &#8594; matrix
+As H+ flows down its electrochemical gradient through ATP synthase, the enzyme uses that energy to form ATP in the matrix or stroma.
 
-ADP + P~i~ &#8594; ATP in the matrix.
+@citation
 
-@right
-
-## Chloroplast
-
-Thylakoid lumen &#8594; ATP synthase &#8594; stroma
-
-ADP + P~i~ &#8594; ATP in the stroma.
+Proton-route correction: original BIOL 301 course artwork.
 
 @speaker-notes
 
-ATP synthase spans the membrane. It makes ATP on the side where protons exit. The sketch reverses proton flow in both organelles. Follow protons from the intermembrane space into the matrix. In chloroplasts, follow them from the thylakoid lumen into the stroma. The gradient stores potential energy. ATP synthase uses that energy to phosphorylate ADP.
+The challenge and correction use the same orientation: the mitochondrial intermembrane space is above the inner membrane, while the chloroplast thylakoid lumen is below its membrane. ATP synthase makes ATP on the side where protons exit. Follow the route into the matrix or stroma, then connect that flow to ADP phosphorylation.
 
 === layout: one-panel
 
@@ -78,15 +70,18 @@ ATP synthase spans the membrane. It makes ATP on the side where protons exit. Th
 
 ![In both organelles, protons build up above the membrane and move down through ATP synthase. ATP forms below in the matrix or stroma](assets/lect14c-photo5-chemiosmosis/refresh/chemiosmosis-organelles.drawn.svg)
 
-H^+^ concentration is higher above each membrane. Follow the downward arrow through ATP synthase. Where does ATP form?
+At pH 6 in the lumen and pH 8 in the stroma, how many times as concentrated are H^+^ ions in the lumen? (20 seconds)
+
+=> appear
+100 times as concentrated. Each unit drop in pH multiplies the H^+^ concentration by 10.
 
 @citation
 
-Original BIOL 301 course diagram.
+Question adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) (CC BY 4.0). Figure: original BIOL 301 course diagram.
 
 @speaker-notes
 
-Recall the same orientation from 12B. Both diagrams are membrane cross sections. In a human muscle mitochondrion, oxygen accepts electrons and forms water. In the chloroplast, the light-driven system gets electrons from water oxidation. The electron pathways differ. ATP synthase uses a proton gradient in both organelles.
+The mitochondrion keeps the 12B orientation. Compared with slides 3-4, the chloroplast cross section is flipped here: the thylakoid lumen is above the membrane and the stroma is below. The high-H+ side is still the lumen. In a human muscle mitochondrion, oxygen accepts electrons and forms water. In the chloroplast, the light-driven system gets electrons from water oxidation. The electron pathways differ. ATP synthase uses a proton gradient in both organelles.
 
 === layout: one-panel
 

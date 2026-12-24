@@ -47,13 +47,25 @@ under **Printable companions** in the local instructor calendar. The optional
 ## Open Lecture Content
 
 The goal is one authoritative set of openly usable lecture slides. The current scope is 63
-academic and ten writing masters. The 73 masters contain 1,380 image placements, including 1,361
-visible and 19 hidden. The academic decks account for 1,348 placements, including 1,329 visible
+academic and ten writing masters. The 73 masters contain 1,386 image placements, including 1,367
+visible and 19 hidden. The academic decks account for 1,354 placements, including 1,335 visible
 and 19 hidden. The writing decks add 32 visible placements. These counts include repeats. The
-placements use 1,166 distinct asset digests and 1,251 evidence components, with 74 composite
-digests. The latest reconciliation found no missing, unmatched, stale, or unresolved placements.
-The 99-source lint snapshot, including the 26 logistics decks, reported 3,356 physical slides and
-1,510 image placements.
+placements use 1,169 distinct asset digests and 1,254 evidence components, with 74 composite
+digests. The 99-source lint snapshot, including the 26 logistics decks, reports 3,356 physical
+slides and 1,516 image placements. The placements reconcile with no missing, unmatched, stale, or
+unresolved records.
+
+Seven BPQ questions with figures are integrated into live lecture slides across all three units.
+Six show the answer on a click. In 22C, students predict the amino acid on slide 26 and check it on
+slide 28. The questions ask students to identify the bond that gives way in sweat evaporation
+(02C9), trace a plasmodesma and compare it to a gap junction (07D10), order three glycolysis
+intermediates (11C24), distinguish fermentation evidence from bubbles (12C4), calculate a
+100-fold proton concentration ratio at pH 6 vs. 8 (14C5), match UUC in the A site to Phe (22C26/28),
+and repair a germ-layer trio (25C7). New original drawings cover evaporation, the 12C4 gas-in-dough-
+and-water schematic `gas-in-dough-and-water.drawn.svg`, and the proton challenge and correction.
+The GAPDH question reuses three Ferrum
+structures. Optional [proton-flow practice](practice/TRACE_PROTON_FLOW.md) includes a key. These
+additions do not change packet IDs or counts.
 
 [artwork_evidence.tsv](artwork_evidence.tsv) is the authoritative artwork evidence catalog.
 The credit workflow rebuilds the public `output/biol301_image_credits.html` and per-master
@@ -65,7 +77,8 @@ The optional
 `../output/biol301_spring_2027_figures.tsv` covers academic decks only and may need regeneration.
 Generated reports are local outputs, not proof that every credit or license is correct. Review
 current evidence, visible credits, license terms, adaptations, and the final rendered decks before
-recording or uploading. There is no blanket license for all figures and no guarantee of upload
+recording or uploading. Noncommercial terms do not disqualify the planned nonmonetized use. There
+is no blanket license for all figures and no guarantee of upload
 clearance. BPQ question credits do not clear artwork rights.
 
 The [animation gallery](../docs/ANIMATION_GALLERY.md#biol-301-molecular-views) identifies seven

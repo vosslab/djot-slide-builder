@@ -75,7 +75,9 @@ OpenStax Biology 2e sections and the page lookup.
   particles the dotted line joins. Use one isotope application and the gecko. Jump past
   `Study Route: Atoms, Bonds, And Tracers`.
 - **9:30 continued | 02C, 20 min | 02C p. 2.** Use the strider or the plant and a quick sweating
-  example to connect water's attractions to surface behavior and heat. Use `Why Ice Floats` and
+  example to connect water's attractions to surface behavior and heat. At `Why Does Sweat Cool You?`,
+  give 25 seconds to identify which bond breaks. Bond B, the hydrogen bond between molecules,
+  breaks while bond A, the covalent O-H bond, stays intact. Use `Why Ice Floats` and
   `Same Glass, Two Density Comparisons` to revisit the first answers. Give the lake temperature
   graph 3.5 min. Trace the 3 m and 35 m lines. They spread under ice and come together around
   ice-out. The deeper water stays liquid under the ice. **Stop at `If Pond Ice Sank`.** Leave the
@@ -188,8 +190,11 @@ OpenStax Biology 2e sections and the page lookup.
 - **07D, 20 min | 07D p. 15.** At `Diagnose The Junction From The Evidence` (90 s solo, 2 min
   compare/revise), have students mark seal, anchor and signal. Leakage picks tight junction,
   separation under stress picks desmosome, and a stopped signal between attached cells picks gap
-  junction. Use one image per mechanism, then compare plant channels. Finish at `Mark the Route
-  Between Cells` and save that route for 09B. In each 07 deck, skip `Study Reference` live.
+  junction. Use one image per mechanism, then compare plant channels. At the quick check, give
+  25 seconds to compare a gap junction with a plant channel. Both connect neighboring cell
+  interiors, but the plant micrograph shows the channel, not material flowing through it. Finish at
+  `Mark the Route Between Cells` and save that route for 09B. In each 07 deck, skip
+  `Study Reference` live.
 
 ### 08 - Thu Feb 11
 
@@ -249,7 +254,9 @@ OpenStax Biology 2e sections and the page lookup.
   **Stop at `THE END`.**
 - **11:00 | 11C, 45 min | 11C p. 21.** Resume at the 11C title and `One Glucose, Two Branches`.
   Set up the carbon, electron and ATP ledger, check the investment first, then show the payoff
-  and GAPDH. Protect **8 min** for `Check the Glycolysis ATP Balance` and **2 min** for the
+  and GAPDH. At `GAPDH in BIOL 301`, give 20-30 seconds to order the structures GAP -> 1,3-BPG
+  -> 3-PG and mark the step where GAP oxidation reduces NAD+ to NADH. Protect **8 min** for
+  `Check the Glycolysis ATP Balance` and **2 min** for the
   adjacent `Glycolysis ATP Balance: Feedback`. Students write all five totals for three glucose:
   6 ATP used, 12 formed, 6 net, 6 NADH, and 6 pyruvate. If used ATP gets added, ask which column
   spends it. Test the ledger with one missing branch, and hand off the carriers to 12B. Jump from
@@ -266,8 +273,13 @@ OpenStax Biology 2e sections and the page lookup.
   low ATP, while Y fits a block. Ask for a heat measurement before discussing brown fat. At
   `What If Oxygen Is Unavailable?`, jump to 12C. Leave `Study Route: From Pyruvate To The Chain`
   for later.
-- **12C, 23 min | 12C p. 23.** Use bread dough and Buchner's evidence to set up the carrier
-  question. At `Where Does ATP Come From?`, give 1 min each to write, compare/check, and revise.
+- **12C, 23 min | 12C p. 23.** At `Why Does Bread Dough Rise?`, use the dough and sparkling-water
+  cross sections. Give 20-30 seconds to identify which traps gas and rises, then ask whether
+  bubbles alone establish alcoholic fermentation and what other product could support it. Dough
+  traps gas while sparkling water releases dissolved CO~2~. Yeast can also release CO~2~ by
+  respiration, so ethanol supports alcoholic fermentation. Use bread dough and Buchner's evidence
+  to set up the carrier question. At `Where Does ATP Come From?`, give 1 min each to write,
+  compare/check, and revise.
   On `Check the Balance`, trace where glycolysis makes ATP and where fermentation returns NAD+.
   If the fermentation step gets an ATP arrow, have students point to the ATP-producing reaction.
   Compare lactate and an electron transport chain with another acceptor, then use the muscle
@@ -303,9 +315,14 @@ OpenStax Biology 2e sections and the page lookup.
 - **14B, 11 min | 14B p. 27.** Follow the electron in each route. At `Which outputs can this route
   sustain?` (45/60/30 s), ask where the cyclic electron ends. Reveal `Feedback: B) ATP only` and
   contrast the products of linear flow. Skip `Study The Electron Carriers`.
-- **14C, 9 min | 14C p. 28.** At `Trace The Proton Route Backward` (45/60/30 s), correct both
-  arrows. Use `Follow Protons To The ATP Side` to check matrix and stroma. Ask how a lit thylakoid
-  with a leak can still pass electrons yet make less ATP. Skip `Study The Thylakoid Membrane`.
+- **14C, 9 min | 14C p. 28.** At `Trace The Proton Route Backward`, give 45 seconds to mark both
+  routes, 60 seconds to compare, and 30 seconds to revise. Use `Follow Protons To The ATP Side`
+  to check the matrix and stroma routes. At `Proton Gradients Drive ATP Synthesis In Both
+  Organelles`, give 20 seconds to compare pH 6 in the lumen with pH 8 in the stroma. The lumen has
+  100 times the H+ concentration. Note that this chloroplast drawing flips the lumen above the
+  membrane, unlike slides 3-4. Then use `Would A Proton Leak Stop ATP Production?` to ask how a lit
+  thylakoid can keep passing electrons yet make less ATP. See the optional
+  [proton practice](practice/TRACE_PROTON_FLOW.md). Skip `Study The Thylakoid Membrane`.
 - **14D, 13 min | 14D p. 29.** At `Carbon-Balance Check: What Must Stay In The Cycle?`, give
   60 s solo, 45 s to compare counts, 30 s to revise. Reveal `Feedback: Five G3P Rebuild Three RuBP`.
   One G3P leaves (3 C), five stay (15 C). If all six leave, ask what the next CO2 can attach to.
@@ -470,9 +487,11 @@ OpenStax Biology 2e sections and the page lookup.
   Take the last 2 min to check both roles and finish at `Key Takeaways`. Leave the extended
   crystallography, model history and extra comparisons in `Study Reference: Stop Live Here`.
 - **9:30 continued | 22C, 47 min | 22C p. 49.** Use the oriented initiation, elongation, and
-  termination frames. Track the incoming tRNA at A, chain-bearing tRNA moving to P, and empty
-  tRNA leaving from E. Compare one polysome
-  view with its model. At `Predict: Failed Release`, give the 3-minute decision before
+  termination frames. On slide 26, give 20-30 seconds to identify the mRNA codon at A and use
+  the lookup to name the incoming tRNA's amino acid. Advance through the step divider on slide
+  27. On slide 28, confirm that UUC specifies Phe. Track the incoming tRNA at A, chain-bearing
+  tRNA moving to P, and empty tRNA leaving from E. Compare one polysome view with its model. At
+  `Predict: Failed Release`, give the 3-minute decision before
   `Feedback: Release the Polypeptide`. **Stop after the hydrolysis image under
   `Release: Water Frees the Polypeptide`**, before 10:40 logistics. Save dissociation and reuse
   for study.
@@ -553,8 +572,10 @@ OpenStax Biology 2e sections and the page lookup.
 - **25C, 24 min | 25C p. 59.** At `Read a Cell Lineage Carefully` (90 s solo, 2 min compare, 45 s
   revise), separate ancestry and outcome from the time of commitment. On `Feedback: Lineage Shows
   Ancestry and Outcome`, ask what changing the surroundings of equivalent precursors would test.
-  Use one germ-layer example, `From MyoD to Muscle Proteins`, and the fish axes before comparing
-  the newt organizer observations. Ask which tissue the host contributes. Jump from
+  At `Three Germ Layers, Many Cell Types`, give 20-30 seconds to name the missing layer, swap one
+  example, and explain the swap from the figure. Reveal which swaps supply endoderm. Use
+  `From MyoD to Muscle Proteins` and the fish axes before comparing the newt organizer
+  observations. Ask which tissue the host contributes. Jump from
   `Key Takeaways` to `THE END`.
 
 ### 26 - Thu Apr 29

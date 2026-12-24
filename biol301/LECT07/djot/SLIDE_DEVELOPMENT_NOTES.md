@@ -69,8 +69,14 @@
   Cells and Cellular Activities." It supports plasmodesmata, tight junction seals, desmosome
   anchoring, and gap-junction communication. It states that vascular tissue carries most water
   and nutrients long distances. That limit remains clear. OpenStax sections do not support the
-  legacy claim that every skin-cell change passes immediately to the next cell. No close BPQ
-  match is listed and no BPQ material was adapted.
+  legacy claim that every skin-cell change passes immediately to the next cell.
+- Slide 10, "Plasmodesmata Under The Microscope," adapts the gap-junction/plasmodesmata
+  structure-function distinction in `problems/matching_sets/cell_biology/intercellular_junctions.yml`.
+  Students trace a channel through the cell wall, identify the animal junction that also links
+  cytoplasms, and distinguish the imaged structure from movement the TEM does not show. The
+  200 nm scale bars and Leijon et al. (2018) image credit remain. A separate visible line credits
+  the question adaptation to Neil R. Voss, Biology Problems, CC BY 4.0. The 25-second response
+  pause includes individual tracing, a quick comparison, and revision before feedback.
 - Activity. "Diagnose The Junction From The Evidence" asks students to distinguish leakage, cell
   separation, and lost communication, then compare and revise before adjacent feedback.
   Barkley and Major (2018), Active Learning Technique 19, "Think-Pair-Share," informs this format.

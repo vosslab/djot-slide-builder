@@ -33,8 +33,8 @@ sequence and slide numbers. Use the headings here to locate the current placemen
   or placement of 12B's held leak illustration. The full OpenStax Figure 8.6 remains
   unmodified on "The Membrane Sits Inside The Chloroplast."
   [OpenStax, section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis).
-- **14C, Proton Route Feedback And Membrane Study.** Slide 4 gives a short route and an ATP
-  formation equation for each organelle. Slide 8 uses the
+- **14C, Proton Route Feedback And Membrane Study.** Slide 4 connects downhill proton flow
+  through ATP synthase to ADP + P~i~ forming ATP in the matrix or stroma. Slide 8 uses the
   same full-width original BIOL 301 thylakoid vector as 13B slide 22. The lumen remains above
   the membrane as on slide 5. A dashed arrow crosses the ATP synthase channel, clear of the
   enzyme label on its stroma-facing head. The next slide retains OpenStax Figure 8.17 with its
@@ -69,6 +69,30 @@ sequence and slide numbers. Use the headings here to locate the current placemen
   The feedback traces the gases through the open pore. Arrow lengths are qualitative.
   Campbell *Biology*, 12th ed., concept 36.4, describes the joined tips and the way turgid
   guard cells bow outward. All contours and annotations were drawn for these slides.
+
+## Proton routes and pH
+
+In 14C, `Trace The Proton Route Backward` and `Follow Protons To The ATP Side` use the paired
+original BIOL 301 figures `assets/lect14c-photo5-chemiosmosis/proton-route-challenge.drawn.svg`
+and `proton-route-correction.drawn.svg`. The challenge intentionally sends protons from low to high
+H+ concentration through ATP synthase and places ATP on each high-H+ side. The correction
+reverses both arrows and moves both ATP labels to the low-H+ sides, where ADP + Pi is converted
+to ATP. The schematic keeps the mitochondrial intermembrane space above its inner membrane and
+the chloroplast thylakoid lumen below its membrane. It is an original simplified course drawing,
+not a copied source illustration.
+
+The following pH slide keeps its existing comparison diagram with both high-H+ compartments
+above their membranes. Its chloroplast cross section is flipped relative to the new route pair:
+the lumen is above the membrane and the stroma is below. The slide notes call out that change in
+orientation while keeping the lumen as the high-H+ compartment.
+
+The pH check on `Proton Gradients Drive ATP Synthesis In Both Organelles` asks for
+[H+] in the lumen divided by [H+] in the stroma when pH is 6 in the lumen and 8 in the stroma.
+The 100-fold answer follows from the concentration-ratio exercise by Neil R. Voss in Biology
+Problems, `problems/biochemistry-problems/buffers/ph_h_concentration_ratio.py` (educational
+content CC BY 4.0; see the Biology Problems repository README). The pH 6 versus pH 8 example
+applies the tenfold [H+] change per pH unit: a two-unit difference gives a 100-fold concentration
+ratio. That concentration ratio does not state a membrane voltage.
 
 ## Earlier Refresh Record
 
@@ -115,17 +139,18 @@ preserving answer letters and concepts. Source PDF pages 3-18 support the retain
 
 Sections 7.4, "Oxidative Phosphorylation," and 8.2, "The Light-Dependent Reactions of
 Photosynthesis," support contrasting proton routes and ATP synthase compartments.
-"Infer The Proton Route Backward" asks students to draw both routes from ATP locations, label
-the high-proton compartment, check with a peer, and revise (45, 60, and 30 seconds). The next
-slide gives the two routes. The standalone "14C - How does a proton leak reduce ATP?" case and
-its worked answer are in [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md) and
-[UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md). The nearby BPQ is respiration-focused and
-unsuitable.
+"Trace The Proton Route Backward" asks students to correct both arrows and mark ATP formation
+in the paired course diagrams, then compare and revise (45, 60, and 30 seconds). "Follow Protons
+To The ATP Side" gives the corrected routes and connects proton flow to ADP phosphorylation.
+The next pH prompt adapts a Biology Problems concentration-ratio generator; see
+[Proton routes and pH](#proton-routes-and-ph). The standalone "14C - How does a proton leak
+reduce ATP?" case and its worked answer are in [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md)
+and [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md).
 
-Current Djot source slide 6 uses `assets/lect14c-photo5-chemiosmosis/fig-10-16-chemiosmosis.image.svg`;
-source slide 10 uses `openstax-figure-8-17.jpg`, the unchanged OpenStax Figure 8.17 with its
-slide credit (Rao, Ryan, and Fletcher; CC BY-NC-SA 4.0). The native numbered explanation is
-separate from the image. The historical PDF was used to check sequence and context.
+Current Djot source slide 6 is the proton-leak question. Slide 9 places `openstax-figure-8-17.jpg`,
+the unchanged OpenStax Figure 8.17, with its slide credit (Rao, Ryan, and Fletcher; CC BY-NC-SA 4.0).
+Slide 10 places the OpenStax Figure 8.6 image. The historical PDF was used to check sequence and
+context.
 
 ## [lect14d-photo6-dark_reactions.djot](lect14d-photo6-dark_reactions.djot)
 

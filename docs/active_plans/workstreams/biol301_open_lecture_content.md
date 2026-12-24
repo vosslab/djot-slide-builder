@@ -15,8 +15,9 @@ voice and active learning, including BPQ problems. Avoid repeating the same read
 slides.
 The fresh course manager should use the active-learning-expert skill. Prefer source material that
 meets its license terms and is suitable for the intended use, including
-noncommercial terms for the planned nonmonetized YouTube channel. The course inventory gives
-teaching context but does not establish rights for an individual asset.
+noncommercial terms for the planned nonmonetized YouTube channel. A noncommercial term does not
+disqualify that planned use. The course inventory gives teaching context but does not establish
+rights for an individual asset.
 
 ## Current state
 
@@ -24,14 +25,14 @@ The editorial pass spans 63 academic and ten writing masters. The academic decks
 physical slides, including 2,520 visible and 22 hidden. The writing decks contain 320 physical
 slides, including 306 visible and 14 hidden. The 26 introductory and announcement decks contain
 494 slides for course logistics. Some announcements still have placeholders. The latest 99-source
-snapshot has 3,356 physical slides and 1,510 image placements. The 26 logistics decks account for
+snapshot has 3,356 physical slides and 1,516 image placements. The 26 logistics decks account for
 130 of those placements, with four shared course illustrations and one class QR per deck.
 
-The academic and writing masters contain 1,380 image placements, including 1,361 visible and
-19 hidden, across 1,166 distinct digests and 1,251 evidence components, with 74 composite digests.
-The academic masters account for 1,348 placements, including 1,329 visible and 19 hidden. The
-writing masters add 32 visible placements. The reconciliation found
-no missing, unmatched, stale, or unresolved placements. The
+The 73 academic and writing masters contain 1,386 image placements, including 1,367 visible and
+19 hidden, across 1,169 distinct digests and 1,254 evidence components, with 74 composite digests.
+The academic masters account for 1,354 placements, including 1,335 visible and 19 hidden. The
+writing masters add 32 visible placements. The reconciliation found no missing, unmatched, stale,
+or unresolved placements. The
 [artwork evidence catalog](../../../biol301/artwork_evidence.tsv) records component evidence.
 The repeatable credit workflow generates public `output/biol301_image_credits.html` and per-master
 Markdown reports in `output/biol301_credits/`. The placement audit TSV is for private review.
@@ -72,6 +73,55 @@ readable five-node branch. Portable handouts can be rebuilt with
 For Spring 2027 W2, students must run their chosen paper through
 [Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). They email one PDF for
 approval. The instructor also checks submitted papers with Paper snapshot.
+
+## Original illustrations and BPQ checks
+
+Seven BPQ questions with figures are integrated into live lecture slides across all three units.
+Six show the answer on a click. In 22C, students predict the amino acid on slide 26 and check it on
+slide 28. Students identify the bond that gives way in sweat evaporation (02C9), trace a
+plasmodesma and compare it to a gap junction (07D10), order three glycolysis intermediates (11C24),
+distinguish fermentation evidence
+from bubbles (12C4), calculate the 100-fold proton concentration ratio at pH 6 vs. 8 (14C5), read
+5' to 3' to match UUC in the A site to Phe (22C26/28), and repair a germ-layer trio (25C7).
+New original drawings cover evaporation, the 12C4 gas-in-dough-and-water schematic
+`gas-in-dough-and-water.drawn.svg`, and the proton challenge and correction. The GAPDH check reuses
+three Ferrum structures. The optional
+[proton-flow practice](../../../biol301/practice/TRACE_PROTON_FLOW.md) includes its key. These
+changes do not alter packet IDs or counts.
+
+Use the 14C challenge and correction as the model. Students correct the arrows and locate ATP
+formation by naming compartments, then connect downhill H+ flow to ATP synthesis. The
+[14C3 challenge SVG](../../../biol301/LECT14/djot/assets/lect14c-photo5-chemiosmosis/proton-route-challenge.drawn.svg),
+[14C4 correction SVG](../../../biol301/LECT14/djot/assets/lect14c-photo5-chemiosmosis/proton-route-correction.drawn.svg),
+and the optional proton-flow practice use the same model.
+
+The next three briefs cover nine visible placements and four distinct image digests. Keep
+credited OpenStax figures where they teach the idea better. Use real research figures for
+questions about observed evidence.
+
+- **Respiration owner.** Draw one inner-membrane SVG for the Fig. 7.14 comparison on 11C55, 12B11,
+  and 16C18 (two digests). Start from 12B33's electron-transport diagram and 12B10's gradient
+  diagram. Ask students to trace electrons from NADH and succinate to coenzyme Q and mark the
+  proton routes. They should show H+ pumping by complexes I, III, and IV, electron transfer
+  through II without H+ pumping, and H+ returning through ATP synthase to the matrix. Keep the
+  12B leak diagnosis.
+- **Feedback inhibition owner.** Draw one SVG of threonine-to-isoleucine feedback for the Fig. 6.21
+  comparison on 11B74, 24B10, and 16C16. Show the first enzyme's allosteric site apart from its
+  catalytic site. Ask what changes first when isoleucine builds up. Students should point to
+  allosteric binding and explain why enzyme activity falls while enzyme amount stays the same.
+  If 11B73 needs a branch prediction, adapt the local BPQ `feedback_splitting_pathway.py` there.
+- **Photosynthesis owner.** Draw one chloroplast SVG from 13B27's completed overview for the
+  Fig. 8.7 comparison on 14D18, 14E14, and 16C30. Distinguish the thylakoid and stroma. Ask
+  students to trace carbon to G3P and mark the source of released O2. They should identify CO2
+  as the carbon source, ATP as the energy input, NADPH as the electron donor to the cycle,
+  and H2O as the source of O2.
+
+Each subject owner delivers their SVG and a prompt with feedback for their lecture slides. One
+integrator handles the shared 16C deck, Lecture 11 notes, and the credit and placement audit.
+At handoff, check that the prompt and figure appear first and the feedback appears after
+students have time to give an answer and point to a mark that supports it. Keep the figure
+visible for feedback and compare legibility with the current figure. Record artwork credit
+separately from BPQ credit.
 
 ## Review before release
 

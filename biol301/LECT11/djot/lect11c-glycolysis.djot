@@ -246,13 +246,43 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-=== layout: one-panel
+=== layout: four-panels
 
 # GAPDH in BIOL 301
 
-@body
+@top-left
 
-GAPDH stands for glyceraldehyde-3-phosphate dehydrogenase. It is a protein example in the BIOL 301 semester-long sequencing project.
+## 3-PG
+
+![3-phosphoglycerate: a three-carbon chain with a carboxylate, a middle hydroxyl, and a terminal phosphate](assets/lect11c-glycolysis/mol11-3-phosphoglycerate.drawn.svg)
+
+@top-right
+
+## GAP
+
+![Glyceraldehyde-3-phosphate: a three-carbon chain with an aldehyde, a middle hydroxyl, and a terminal phosphate](assets/lect11c-glycolysis/mol11-glyceraldehyde-3-phosphate.drawn.svg)
+
+@bottom-left
+
+## 1,3-BPG
+
+![1,3-bisphosphoglycerate: a three-carbon chain with an acyl phosphate, a middle hydroxyl, and a terminal phosphate](assets/lect11c-glycolysis/mol11-1-3-bisphosphoglycerate.drawn.svg)
+
+@bottom-right
+
+Write the abbreviations in pathway order with arrows between them. Circle the arrow where NADH forms.
+
+=> appear
+
+GAP &#8594; 1,3-BPG &#8594; 3-PG. NADH forms as GAPDH oxidizes GAP to 1,3-BPG.
+
+@citation
+
+Original BIOL 301 structure drawings. Question adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) (CC BY 4.0).
+
+@speaker-notes
+
+GAPDH stands for glyceraldehyde-3-phosphate dehydrogenase. It is a protein example in the BIOL 301 semester-long sequencing project. Give students 20-30 seconds to write the abbreviations in order with arrows and circle the arrow where NADH forms. The order is GAP, 1,3-BPG, then 3-PG. At the first arrow, GAPDH oxidizes GAP to 1,3-BPG as NAD^+^ is reduced to NADH.
 
 === layout: one-panel
 

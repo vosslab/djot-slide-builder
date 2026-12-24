@@ -14,6 +14,8 @@
 
 22C 7-9, 20-21, 24, 26, 28, 30, 32, 34-35 use original BIOL 301 artwork authored for this lecture with `svg-creative-tools/illustrations/biol301/translation.py` and `svg-creative-tools/svg_tools/ribosome.py`. No publisher artwork or coordinate data are embedded. Production and stage verification are recorded in `_temp/recording/ribosome/report.md` and `_temp/recording/translation_fix/report.md`; the latter supersedes the former for slide 20. The schematic eukaryotic initiation sequence places the initiator tRNA on the small subunit before scanning; factors and cap are omitted. The retrieval image gives letters only; the subsequent first cycle retains AUG/Met and UUC/Phe and moves mRNA and tRNAs together. Mechanism: [Hinnebusch and Lorsch 2012](https://cshperspectives.cshlp.org/content/4/10/a011544.full), [eukaryotic initiation review](https://pmc.ncbi.nlm.nih.gov/articles/PMC4461372/), and [OpenStax Biology 2e section 15.5](https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis). The shapes and bead counts are schematic.
 
+The codon-reading prompt names mRNA as the strand read 5' to 3' and asks learners to identify the A-site codon and the amino acid its matching tRNA carries. Feedback identifies UUC/Phe, retains AUG with initiator tRNA carrying Met in P, places GCU before the start, and notes that peptide-bond formation has not yet occurred.
+
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
 OpenStax readings are from *Biology 2e* by Mary Ann Clark, Jung Choi, and Matthew Douglas
@@ -131,9 +133,18 @@ next slide explains that failed cleavage leaves the polypeptide linked to the P-
 The editable 100-residue accounting gives 400 ATP equivalents: ATP-to-AMP activation costs 2
 equivalents per residue, and the table separately counts initiation, delivery, translocation,
 and one modeled bacterial RF3 GTPase cycle. Peptide-release hydrolysis is not that GTP cost.
-Other costs and organismal variation are excluded. BPQ material appears only in the standalone
-22C transfer task, not as the stop-codon prompt: `~/nsh/PROBLEMS/biology-problems/problems/multiple_choice_statements/molecular_biology/translation_accuracy.yml`.
+Other costs and organismal variation are excluded. The standalone 22C transfer task adapts
+`PROBLEMS/biology-problems/problems/multiple_choice_statements/molecular_biology/translation_accuracy.yml`.
 The practice task credits Neil R. Voss, *Biology Problems* (CC BY 4.0).
+
+Slide 26 asks students to read the mRNA 5' to 3' from AUG, identify the mRNA codon at A, and
+use a three-codon lookup to name the amino acid the incoming tRNA should carry. The original
+figure and its text alternative present the same site and triplet order. Slide 27 is the step
+divider. On slide 28, UUC specifies Phe, AUG pairs with the initiator tRNA carrying Met in P, and
+GCU is upstream of the start codon. This is codon recognition before peptide-bond formation.
+The question adapts
+`PROBLEMS/biology-problems/problems/molecular_biology-problems/translate_genetic_code.py`.
+The BPQ question-text license is CC BY 4.0, separate from the original BIOL 301 diagrams.
 
 The old Spring 2024 PDF pages 4-6, 18, 23, 25, 27, 29, 34, 36, 42-43, 45, 53, and 54 are
 source context; the current 22C map uses original course diagrams. The failed-release prompt is
@@ -152,7 +163,7 @@ observed sequence outcomes and mark a limit on functional claims: 2 minutes alon
 comparing evidence with a partner or solo, and 1 minute revising. Feedback distinguishes
 unchanged sequence, amino-acid replacement, early stop, and downstream frameshift from unmeasured
 function. The in-deck retrieval question adapts the translation-accuracy BPQ at
-`~/nsh/PROBLEMS/biology-problems/problems/multiple_choice_statements/molecular_biology/translation_accuracy.yml`;
+`PROBLEMS/biology-problems/problems/multiple_choice_statements/molecular_biology/translation_accuracy.yml`;
 its visible credit is "Adapted from Neil R. Voss, Biology Problems (CC BY 4.0)." The standalone
 22D coding-sequence task is in the linked practice.
 

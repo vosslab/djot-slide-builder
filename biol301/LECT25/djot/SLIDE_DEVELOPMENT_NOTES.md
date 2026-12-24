@@ -82,6 +82,10 @@ induction stronger than a map or a record of descendants in one setting. [Speman
 (1924), English translation](https://pubmed.ncbi.nlm.nih.gov/39079784/) and
 [Gilbert, *Developmental Biology*, amphibian axis formation](https://www.ncbi.nlm.nih.gov/books/NBK10101/).
 
+The germ-layer question asks for one trio and one reason before feedback. Its answer maps a neuron
+to ectoderm, skeletal muscle to mesoderm, and intestinal epithelium to endoderm. The distractors
+each repeat a mesoderm example.
+
 The reading is OpenStax §§16.4 and 43.6-43.7, with §27.2 for animal-axis terms. Campbell 12e,
 Concept 18.4, "Cytoplasmic Determinants and Inductive Signals" and "Sequential Regulation of Gene
 Expression During Cellular Differentiation," supports distinctions among determinants, induction,
@@ -94,7 +98,14 @@ The two earlier MyoD states, localized mRNA, and a human embryo photograph are a
 `Study Reference: Developmental Evidence`. Compare Lecture 16B Part 5's mouse foot histology and
 model when discussing what body shape and a snapshot can establish. The [student practice p. 59](../../practice/UNIT_3_STUDENT.md)
 and [key](../../practice/UNIT_3_KEY.md) remain aligned. The practice case reports two lineage
-outcomes. No developmental-biology BPQ match was found.
+outcomes. The germ-layer slide now adapts the stem-cell-potency matching set at
+`PROBLEMS/biology-problems/problems/matching_sets/biotechnology/stem_cell_potency.yml`.
+Students use the diagram to find the missing layer in a trio of derivatives. Feedback accepts
+either intestinal or lung epithelium in place of either skeletal muscle or the red blood cell.
+The activity checks whether students can identify derivatives across three germ layers.
+Establishing pluripotency would require evidence of what one cell can produce. Neil R. Voss,
+*Biology Problems*, is credited for the question text (CC BY 4.0). The diagram is original BIOL
+301 course artwork.
 
 ### Active art and reuse
 

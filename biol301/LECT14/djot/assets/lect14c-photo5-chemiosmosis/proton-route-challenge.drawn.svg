@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1059" height="394" viewBox="20 0 1059 394" role="img" aria-labelledby="title desc">
+<title id="title">Find the errors: proton routes</title><desc id="desc">Two proposed proton routes pass through ATP synthase. In the mitochondrion, the arrow goes from the matrix (lower H+) to the intermembrane space (higher H+), where ATP is labeled. In the chloroplast, the arrow goes from the stroma (lower H+) to the thylakoid lumen (higher H+), where ATP is labeled. The H+ symbols are schematic.</desc>
+<defs><marker id="arrow" viewBox="0 0 26 28" refX="26" refY="14" markerWidth="26" markerHeight="28" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L26 14 L0 28 Z" fill="#B74300"/></marker></defs>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#333333">
+<text x="550" y="26" text-anchor="middle" font-size="23" font-weight="700" fill="#D40000">Find the errors</text>
+<g id="mitochondrion" transform="translate(20 0)">
+<text x="250" y="57" font-size="26" font-weight="700" text-anchor="middle" fill="#003366">Mitochondrion</text>
+<text x="20" y="91" font-size="23" font-weight="700">Intermembrane space</text><text x="20" y="119" font-size="21">higher H&#8314;</text>
+<text x="24" y="153" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text><text x="49" y="153" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text><text x="74" y="153" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text><text x="99" y="153" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text><text x="124" y="153" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text><text x="149" y="153" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text><text x="174" y="153" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text><text x="199" y="153" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text>
+<rect x="12" y="181" width="485" height="55" rx="5" fill="#BFD1E3" stroke="#003366" stroke-width="3"/>
+<text x="25" y="214" font-size="19" font-weight="700">Inner membrane</text>
+<rect x="382" y="178" width="54" height="61" rx="14" fill="#CCE6FF" stroke="#003366" stroke-width="3"/>
+<rect x="400" y="208" width="18" height="55" fill="#CCE6FF" stroke="#003366" stroke-width="3"/>
+<ellipse cx="409" cy="263" rx="43" ry="20" fill="#CCE6FF" stroke="#003366" stroke-width="3"/>
+<path d="M409 305 V115" fill="none" stroke="#B74300" stroke-width="7" marker-end="url(#arrow)"/>
+<text x="315" y="269" text-anchor="end" font-size="18" font-weight="700" fill="#003366">ATP synthase</text>
+<text x="250" y="130" font-size="23" font-weight="700" fill="#B74300">ATP forms</text>
+<text x="24" y="282" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text><text x="49" y="282" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text>
+<text x="20" y="352" font-size="23" font-weight="700">Matrix</text><text x="20" y="380" font-size="21">lower H&#8314;</text>
+</g><g id="chloroplast" transform="translate(570 0)">
+<text x="250" y="57" font-size="26" font-weight="700" text-anchor="middle" fill="#003366">Chloroplast</text>
+<text x="20" y="91" font-size="23" font-weight="700">Stroma</text><text x="20" y="119" font-size="21">lower H&#8314;</text>
+<text x="24" y="153" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text><text x="49" y="153" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text>
+<rect x="12" y="181" width="485" height="55" rx="5" fill="#BFD1E3" stroke="#003366" stroke-width="3"/>
+<text x="25" y="214" font-size="19" font-weight="700">Thylakoid membrane</text>
+<rect x="382" y="178" width="54" height="61" rx="14" fill="#CCE6FF" stroke="#003366" stroke-width="3"/>
+<rect x="400" y="157" width="18" height="51" fill="#CCE6FF" stroke="#003366" stroke-width="3"/>
+<ellipse cx="409" cy="157" rx="43" ry="20" fill="#CCE6FF" stroke="#003366" stroke-width="3"/>
+<path d="M409 115 V305" fill="none" stroke="#B74300" stroke-width="7" marker-end="url(#arrow)"/>
+<text x="315" y="163" text-anchor="end" font-size="18" font-weight="700" fill="#003366">ATP synthase</text>
+<text x="250" y="320" font-size="23" font-weight="700" fill="#B74300">ATP forms</text>
+<text x="24" y="282" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text><text x="49" y="282" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text><text x="74" y="282" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text><text x="99" y="282" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text><text x="124" y="282" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text><text x="149" y="282" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text><text x="174" y="282" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text><text x="199" y="282" font-size="17" font-weight="700" fill="#00775F">H&#8314;</text>
+<text x="20" y="352" font-size="23" font-weight="700">Thylakoid lumen</text><text x="20" y="380" font-size="21">higher H&#8314;</text>
+</g>
+</g></svg>
