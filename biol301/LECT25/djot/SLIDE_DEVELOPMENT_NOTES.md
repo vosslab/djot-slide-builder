@@ -20,6 +20,13 @@ Use the [student practice](../../practice/UNIT_3_STUDENT.md) and [key](../../pra
 for the p. 58 transfer. The Unit 3 Biology Problems match review found no close ready-to-use
 post-translational regulation problem. The lecture and practice data tables are original examples.
 
+The phosphate check takes inspiration from Harvey Lodish et al., *Molecular Cell Biology*, 7th ed.
+(W. H. Freeman, 2013), chapter 3, "Protein Structure and Function," Review the Concepts, question 7
+(`Molecular_Cell_Biology-Lodish_Berk_Kaiser_et_al-2013.md`, lines 904-906). The book asks students to
+explain several ways to regulate protein function. The BIOL 301 prompt asks students to follow one
+arrow in the original course diagram and predict what happens to a bound phosphate when the kinase
+stops and the phosphatase keeps working.
+
 ### Active course art
 
 The 25B refresh drew the signal routing, translation termini, N-terminal processing, glycan, and

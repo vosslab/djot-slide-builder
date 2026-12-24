@@ -50,22 +50,19 @@ The goal is one authoritative set of openly usable lecture slides. The current s
 academic and ten writing masters. The 73 masters contain 1,386 image placements, including 1,367
 visible and 19 hidden. The academic decks account for 1,354 placements, including 1,335 visible
 and 19 hidden. The writing decks add 32 visible placements. These counts include repeats. The
-placements use 1,169 distinct asset digests and 1,254 evidence components, with 74 composite
+placements use 1,167 distinct asset digests and 1,252 evidence components, with 74 composite
 digests. The 99-source lint snapshot, including the 26 logistics decks, reports 3,356 physical
 slides and 1,516 image placements. The placements reconcile with no missing, unmatched, stale, or
 unresolved records.
 
-Seven BPQ questions with figures are integrated into live lecture slides across all three units.
-Six show the answer on a click. In 22C, students predict the amino acid on slide 26 and check it on
-slide 28. The questions ask students to identify the bond that gives way in sweat evaporation
-(02C9), trace a plasmodesma and compare it to a gap junction (07D10), order three glycolysis
-intermediates (11C24), distinguish fermentation evidence from bubbles (12C4), calculate a
-100-fold proton concentration ratio at pH 6 vs. 8 (14C5), match UUC in the A site to Phe (22C26/28),
-and repair a germ-layer trio (25C7). New original drawings cover evaporation, the 12C4 gas-in-dough-
-and-water schematic `gas-in-dough-and-water.drawn.svg`, and the proton challenge and correction.
-The GAPDH question reuses three Ferrum
-structures. Optional [proton-flow practice](practice/TRACE_PROTON_FLOW.md) includes a key. These
-additions do not change packet IDs or counts.
+The three units have 17 new or refined illustrated checks in 17 lecture decks. Eight adapt BPQ
+questions and nine are original BIOL 301 cases inspired by textbook learning targets. Sixteen
+fit within live teaching blocks. The 14D18 check is optional after class. Sixteen use click
+feedback, including 15B10 and 14D18. The tRNA check advances from 22C26 through 22C27 to feedback
+on 22C28. Eight new editable course drawings and seven revisions to existing drawings span 25
+placements on existing slides and replace 14 uses of external artwork. The 14C3/4 proton drawing
+challenge is a separate warm-up. Use the [teaching guide](SPRING_2027_TEACHING_GUIDE.md) for timing
+and the development notes linked by date below for question and figure sources.
 
 [artwork_evidence.tsv](artwork_evidence.tsv) is the authoritative artwork evidence catalog.
 The credit workflow rebuilds the public `output/biol301_image_credits.html` and per-master

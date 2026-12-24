@@ -656,11 +656,15 @@ Two FAD molecules form two FADH~2~ molecules, accepting four protons overall. Th
 
 @body
 
-![Electron carriers feed electrons into the mitochondrial transport chain, which builds a proton gradient used to make ATP](assets/lect11c-glycolysis/openstax-figure-7.14-current-source.png)
+![NADH feeds Complex I. Succinate transfers electrons through FAD bound in Complex II. Both routes meet at Q and continue through III, cytochrome c, and IV to oxygen. I, III, and IV pump protons into the intermembrane space. Protons return through ATP synthase, which makes ATP on the matrix side.](repo:biol301/LECT12/djot/assets/lect12b-respiration/drawn/respiration-routes.drawn.svg)
 
 @citation
 
-A. Rao, K. Ryan, S. Fletcher, and A. Tag, Texas A&M; OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 course illustration.
+
+@speaker-notes
+
+Recall the flavin from the previous slides. Ask students to find where FAD accepts electrons from succinate and trace them to the first carrier shared with the NADH route. Wait for students to trace and answer. Point to FAD inside II and follow the arrow to Q. FAD cycles between oxidized and reduced forms while it stays bound to II.
 
 === layout: one-panel
 

@@ -200,24 +200,25 @@ What evidence would show whether photorespiration protects the cell?
 
 Photorespiration costs carbon and energy. Under some stresses, it can protect some leaf processes. What would count as protection? Look for less damage at the same light and carbon supply. How much carbon it costs depends on the plant and conditions.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # From Leaf to Sugar: A Photosynthesis Overview
 
-@left
+@body
 
-![OpenStax Biology 2e overview linking light reactions and the Calvin cycle.](assets/lect14e-photo7-c3_c4_plants/openstax-8-7-photosynthesis.jpg)
+![A chloroplast has stacked thylakoid membranes at left and a Calvin cycle in the stroma at right. Light and water arrows enter the light reactions, and an oxygen arrow exits. A carbon dioxide arrow enters the Calvin cycle, and a net G3P arrow exits. ATP and NADPH arrows point toward the cycle. ADP plus inorganic phosphate and NADP+ arrows point toward the thylakoid membranes.](repo:biol301/LECT14/djot/assets/lect14d-photo6-dark_reactions/carbon-and-carrier-routes.drawn.svg)
+
+Stomata admit CO~2~. Roots supply water to the leaf.
+
+The plant uses the carbon in G3P to make sucrose for transport and starch for storage.
 
 @citation
 
-Rao, Ryan, Fletcher, Hawkins, and Tag, Texas A&M. [OpenStax, _Biology 2e_](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis), Fig. 8.7. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
+Original BIOL 301 course schematic by Codex.
 
-@right
+@speaker-notes
 
-- Stomata admit CO~2~. Roots supply H~2~O.
-- Thylakoid light reactions release O~2~ and make ATP and NADPH.
-- In the stroma, the Calvin cycle uses CO~2~, ATP, and NADPH to make G3P.
-- The plant can export carbon as sucrose and store it as starch.
+Ask students to trace a carbon atom from the air to G3P. It enters the leaf as CO~2~ through a stoma. The Calvin cycle fixes the CO~2~ in the chloroplast stroma and produces G3P.
 
 === layout: one-panel
 

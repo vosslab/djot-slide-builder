@@ -57,6 +57,16 @@ protein-coding prediction count. Norway spruce's 19.6 Gbp and 28,354 **well-supp
 are from [Nystedt et al. (2013)](https://www.diva-portal.org/smash/get/diva2%3A636198/FULLTEXT01.pdf).
 Those criteria differ, so students may compare the reported values without inferring true counts.
 
+### Chromosome counts and DNA amount
+
+*Human and Mouse Chromosome Sets* uses an original museum-caption check with the course rod
+diagram. Students trace 15% to the difference in chromosome counts relative to the mouse count.
+They identify total base pairs per complete set as the measure for a genome-size comparison.
+The learning target comes from Robert F. Schleif, *Genetics and Molecular Biology*, 2nd ed.
+(Johns Hopkins University Press, 1993), chapter 2, "Nucleic Acid and Chromosome Structure,"
+problem 2.3 (`Genetics_and_Molecular_Biology-1993.md`, lines 2284-2285). Schleif's problem uses
+base-pair count to estimate DNA length.
+
 ### Figure sources and roles
 
 - `17B-slide-52.drawn.svg`, *Feedback: More DNA, Fewer Genes*. Original course chart by Codex

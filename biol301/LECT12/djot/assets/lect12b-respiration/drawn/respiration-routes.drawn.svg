@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520"
+     role="img" aria-labelledby="route-title route-description">
+  <title id="route-title">Electron and proton routes at the inner mitochondrial membrane</title>
+  <desc id="route-description">NADH donates electrons to Complex I. Succinate donates through FAD bound inside Complex II. Both routes lead to coenzyme Q in the inner membrane, then to Complex III, cytochrome c on the intermembrane-space side, and Complex IV. Complex IV uses the electrons to reduce oxygen to water on the matrix side. Complexes I, III, and IV pump protons from the matrix to the intermembrane space. Complex II does not pump. Protons flow back to the matrix through ATP synthase. Its head on the matrix side forms ATP from ADP and inorganic phosphate. The arrows indicate directions.</desc>
+  <defs>
+    <marker id="electron-arrow" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="16"
+            viewBox="0 0 15 16" refX="14" refY="8" orient="auto">
+      <path d="M0 0 15 8 0 16Z" fill="#a13f18"/>
+    </marker>
+    <marker id="proton-arrow" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="18"
+            viewBox="0 0 16 18" refX="15" refY="9" orient="auto">
+      <path d="M1 2 15 9 1 16" fill="none" stroke="#155a7e" stroke-linecap="round"
+            stroke-linejoin="round" stroke-width="3.5"/>
+    </marker>
+    <pattern id="bilayer" patternUnits="userSpaceOnUse" width="22" height="126" x="8" y="184">
+      <g fill="#9d8d72" stroke="#9d8d72" stroke-width="1.6" stroke-linecap="round">
+        <circle cx="11" cy="7" r="3.3"/>
+        <path d="M9 12v6m4-6v6M9 108v6m4-6v6"/>
+        <circle cx="11" cy="119" r="3.3"/>
+      </g>
+    </pattern>
+  </defs>
+
+  <g font-family="Atkinson Hyperlegible Next, Arial, Liberation Sans, sans-serif" fill="#1a2838">
+    <g id="compartments">
+      <path d="M30 6h1220q22 0 22 22v156H8V28Q8 6 30 6Z" fill="#eaf4f9"/>
+      <path d="M8 310h1264v182q0 22-22 22H30q-22 0-22-22Z" fill="#f1f4f5"/>
+      <path d="M8 184h1264v126H8Z" fill="#f1e9d8"/>
+      <path d="M8 184h1264v126H8Z" fill="url(#bilayer)"/>
+      <text x="32" y="51" font-size="34" font-weight="700">Intermembrane space</text>
+      <text x="33" y="84" font-size="23" fill="#374957">Higher H⁺ concentration</text>
+      <text x="28" y="243" font-size="23" font-weight="700">Inner<tspan x="28" dy="26">membrane</tspan></text>
+      <text x="32" y="463" font-size="34" font-weight="700">Matrix</text>
+      <text x="33" y="492" font-size="23" fill="#374957">Lower H⁺ concentration</text>
+    </g>
+
+    <g id="complexes" stroke="#56687e" stroke-width="3.5" stroke-linejoin="round">
+      <path id="complex-i"
+            d="M155 173q0-18 18-18h99q17 0 17 18v30h13q13 0 13 13v55q0 17-17 17h-11v31q0 18-18 18h-97q-17 0-17-17Z"
+            fill="#d9e5ef"/>
+      <path id="complex-ii"
+            d="M328 321q0-15 14-15h15v-22q0-14 14-14h62q15 0 15 15v11h8q16 0 16 16v39q0 21-21 21H348q-20 0-20-20Z"
+            fill="#d9e5ef"/>
+      <path id="complex-iii"
+            d="M622 169q0-20 20-20h60q19 0 19 19v108q0 17-17 17h-9v26q0 16-16 16h-33q-18 0-18-18v-42h-6Z"
+            fill="#d9e5ef"/>
+      <path id="complex-iv"
+            d="M890 171q0-25 25-25h60q19 0 19 19v115q0 20-20 20h-23v21q0 15-15 15h-23q-18 0-18-18v-78h-5Z"
+            fill="#d9e5ef"/>
+    </g>
+
+    <g id="mobile-carriers" fill="#fff9ec" stroke="#925332" stroke-width="3.5">
+      <rect x="445" y="222" width="150" height="54" rx="27"/>
+      <rect x="746" y="126" width="118" height="49" rx="24.5"/>
+    </g>
+
+    <g id="atp-synthase" stroke="#39655f" stroke-width="3.5" stroke-linejoin="round">
+      <rect x="1143" y="300" width="30" height="68" rx="13" fill="#a8d1c6"/>
+      <rect x="1114" y="178" width="88" height="132" rx="24" fill="#cbe4dc"/>
+      <path d="M1104 378q0-27 27-27h54q27 0 27 27v11q0 22-22 22h-64q-22 0-22-22Z"
+            fill="#cbe4dc"/>
+      <path d="M1136 369q-8 11-2 24m46-24q8 11 2 24" fill="none" stroke="#80a59d"
+            stroke-linecap="round" stroke-width="2.5"/>
+    </g>
+
+    <g id="electron-routes" fill="none" stroke="#a13f18" stroke-width="5" stroke-linecap="round"
+       stroke-linejoin="round" marker-end="url(#electron-arrow)">
+      <path id="nadh-to-i" d="M255 386v-45"/>
+      <path id="i-to-q" d="M316 224h92q22 0 37 15"/>
+      <path id="succinate-to-ii" d="M399 417v-42"/>
+      <path id="ii-to-q" d="M474 322h14q14 0 20-14l13-29"/>
+      <path id="q-to-iii" d="M598 248h20"/>
+      <path id="iii-to-cyt-c" d="M723 160q10-1 20-5"/>
+      <path id="cyt-c-to-iv" d="M867 151q13 1 21 9"/>
+      <path id="iv-to-oxygen" d="M923 338v39"/>
+      <path d="M739 44h42"/>
+    </g>
+
+    <g id="proton-routes" fill="none" stroke="#155a7e" stroke-width="4.7" stroke-dasharray="10 8"
+       stroke-linecap="round" stroke-linejoin="round" marker-end="url(#proton-arrow)">
+      <path id="pump-i" d="M183 358V111"/>
+      <path id="pump-iii" d="M649 359V111"/>
+      <path id="pump-iv" d="M965 357V111"/>
+      <path id="return-through-atp-synthase" d="M1158 121v174q0 28-28 28h-14q-34 0-34 34v10"/>
+      <path d="M1000 44h44"/>
+    </g>
+
+    <g id="map-labels" text-anchor="middle">
+      <g font-size="34" font-weight="700">
+        <text x="246" y="267">I</text>
+        <text x="400" y="312">II</text>
+        <text x="686" y="263">III</text>
+        <text x="926" y="263">IV</text>
+      </g>
+      <text x="400" y="347" font-size="24" font-weight="700">bound FAD</text>
+      <g font-size="26" font-weight="700" fill="#8f3615">
+        <text x="520" y="257" font-size="21">Coenzyme <tspan font-size="25">Q</tspan></text>
+        <text x="805" y="159">cyt <tspan font-style="italic">c</tspan></text>
+        <text x="255" y="417">NADH</text>
+        <text x="399" y="447">Succinate</text>
+        <text x="923" y="410">O₂ → H₂O</text>
+      </g>
+      <text x="1158" y="447" font-size="26" font-weight="700">ATP synthase</text>
+      <text x="1158" y="480" font-size="25">ADP + Pᵢ → <tspan font-weight="700">ATP</tspan></text>
+    </g>
+
+    <g font-size="24" font-weight="700">
+      <text x="794" y="52" fill="#8f3615">Electron transfer</text>
+      <text x="1057" y="52" fill="#155a7e">H⁺ movement</text>
+    </g>
+  </g>
+</svg>

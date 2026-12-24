@@ -138,15 +138,25 @@ Draw the downhill arrow from 09C's Proton Pump And The H+ Gradient and Proton-Po
 
 @body
 
-![OpenStax depicts electron transport and chemiosmosis at the inner mitochondrial membrane. Electrons flow to oxygen, complexes pump protons, and protons return through ATP synthase.](assets/lect12b-respiration/openstax-7-4-oxidative-phosphorylation.png)
+![Solid arrows run from NADH through I and from succinate through FAD bound in II. The routes meet at coenzyme Q and continue through III, cytochrome c, and IV to make water from oxygen. Dashed H+ arrows point up from the matrix at I, III, and IV and down to the matrix at ATP synthase.](assets/lect12b-respiration/drawn/respiration-routes.drawn.svg)
+
+Trace an electron pair from NADH and one from succinate to Q. Which route drives less H^+^ pumping on the way to O~2~? Point to the pump it skips. (25 seconds)
+
+=> appear
+
+Succinate enters at II and skips pump I. Both routes use III and IV.
 
 @citation
 
-Rao, Ryan, Fletcher, and Tag (Texas A&M). [OpenStax 7.4](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation). [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). [Access for free at openstax.org](https://openstax.org/books/biology-2e/pages/1-introduction).
+Original BIOL 301 course illustration.
 
 @speaker-notes
 
+Wait 25 seconds for students to trace both routes. Ask them to point to the skipped pump and compare with a neighbor or check their own trace before revealing the answer. Invite viewers to pause the recording here.
+
 Trace electrons from NADH to Complex I and from succinate through bound FAD in Complex II. Both routes pass through coenzyme Q, Complex III, cytochrome c, and Complex IV. Oxygen accepts electrons and protons to form water. Complexes I, III, and IV pump protons into the intermembrane space. Complex II transfers electrons without pumping. Oxidative phosphorylation couples electron transport to ATP synthesis through the gradient. ATP synthase makes the ATP. Oxidizing NADH frees NAD^+^ for reuse. Shuttles move reducing equivalents from cytosolic NADH into mitochondria. The ATP yield depends on which shuttle is used. ATP demand changes how much ADP is available and can change respiration rate. Connect this regulation to 11B and assigned section 7.7.
+
+Carry the distinction between the two kinds of arrows into the next slide. Let students predict the effects of the new return path.
 
 === layout: one-panel
 

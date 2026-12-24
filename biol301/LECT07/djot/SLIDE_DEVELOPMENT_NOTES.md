@@ -51,6 +51,14 @@
   students predict. Barkley and Major (2018), Table 1.2,
   "Examples of Active Learning Methods," provides the think-pair-share / snapshot rationale. One
   hidden source slide (20) remains hidden. The PDF has no physical page for it.
+- 07C9, "Support Outside the Cell," uses the original course schematic `ecm-linkage.drawn.svg`.
+  The simplified drawing shows the intact route from collagen through fibronectin,
+  membrane-spanning integrin, and an intracellular adaptor to actin. Lodish et al.,
+  *Molecular Cell Biology*, 9th ed. (W. H. Freeman, 2021), chapter 20, "Integrating Cells into
+  Tissues," describes these contacts in the text accompanying Figures 20-9 and 20-34.
+  The hypothetical broken-link question draws on Review the Concepts Q13 of the same chapter
+  (`Molecular_Cell_Biology-2021.md:23960`). Students use the intact model for a 20-second diagnosis
+  before the reveal identifies the intracellular connection.
 - The active OpenStax Figure 4.5 placement is the direct cited textbook figure described above;
   legacy figure identifiers from the 2024 archive are source-tracking labels only.
 - Course-created diagrams by source slide: 8 `bacterial-flagellum.drawn.svg`; 10
@@ -119,8 +127,8 @@ Slide numbers above refer to the earlier source order. Use slide headings for th
   the exposed edge; the schematic supplies the support mechanism. The structural failure and
   nucleus drift models give two different applications of the three-filament comparison.
 - 07C uses the existing fluid-flow and free-sliding drawings to set up a comparison of intact
-  and severed cross-links with the base anchor held fixed. `Support Outside the Cell` reuses the
-  two course drawings `wall-cross-section.drawn.svg` and `ecm-linkage.drawn.svg` side by side.
+  and severed cross-links with the base anchor held fixed. `Support Outside the Cell` (07C9)
+  pairs `wall-cross-section.drawn.svg` with the redrawn `ecm-linkage.drawn.svg`.
   The source study images, hidden review question and bacterial re-encoding credit are retained.
 - 07D starts with the three tissue observations and reveals their functions in the same row
   order. The animal diagrams follow in exposed-edge-to-basal orientation. The OpenStax figures

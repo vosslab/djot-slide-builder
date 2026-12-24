@@ -11,10 +11,21 @@ sequence and its slide numbers. Use the headings in this section to locate curre
 
 - **13B, How Does A Leaf Turn Light Into Sugar?** The same equation supports two separate
   source arrows and an oxygen-source prediction for 13D. Use the existing course leaf
-  cutaway, Elodea micrograph, chloroplast zoom, and Figure 8.6 to locate the thylakoid membrane
-  and stroma. Figure 8.6 remains the full transparent 544 x 364 image. A white compositing
+  cutaway, Elodea micrograph, and chloroplast zoom to locate the thylakoid membrane and stroma.
+  The local OpenStax Figure 8.6 PNG is the full transparent 544 x 364 image. A white compositing
   comparison to the current OpenStax PDF found identical pixels, including every label.
   [OpenStax, section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis).
+- **13B, Chloroplast (slide 13).** `carbon-fixation-label.drawn.svg` is an original BIOL 301
+  course schematic. The zoom enlarges one thylakoid and exaggerates membrane thickness
+  so students can see the boundary. Take 25 seconds to move the student's proposed label
+  from the lumen to the stroma and identify the thylakoid membrane between them. Steven Daniel
+  Garber, *Biology&#58; A Self-Teaching Guide*, 2nd ed. (Wiley, 2002), chapter 6, "Photosynthesis,"
+  "History, Chloroplasts, Pigments, Autotrophs, and Nutrients," question 13, associates the
+  stroma with carbon fixation. The course case gives the enzyme's location in words and uses
+  a misplaced label to check whether students can read the compartment boundary. The local text
+  is `general_biology/Biology_A_Self-Teaching_Guide-Garber-2002.md`, lines 1183-1185.
+  For this slot, the full OpenStax Figure 8.6 PNG (`openstax-8-6-chloroplast.png`) remains
+  on disk as an archive. Other slides and composites may still show Figure 8.6.
 - **13B, slide 19.** The revised course drawing `granum-detail.drawn.svg` uses an intact granum
   beside a sectioned granum. The cut face exposes each lumen. A single stroma lamella between
   the stacks gives students a connection to trace.
@@ -103,6 +114,19 @@ sequence and its slide numbers. Use the headings in this section to locate curre
   abundance and is a teaching summary. Oxygen-18 labels the oxygen atoms. The existing
   photosystem images explain how water also supplies electrons for linear flow.
   [Ruben, Randall, Kamen, and Hyde (1941)](https://doi.org/10.1021/ja01848a512).
+- **13D, Photosystem II diagrams (slides 6, 8, 23, and 24).** Two original BIOL 301
+  drawings in `assets/lect13d-photo3-light_reactions/` use a common cross-section of the
+  thylakoid. `psii-structural-context.drawn.svg` shows excitation energy reaching P680 and
+  one electron leaving for the primary acceptor on slides 6 and 24. The same source is
+  shared with 16C. `psii-light-harvesting.drawn.svg` adds the lumen-side water oxidation
+  complex, replacement electron route via donors, and release of O&#x2082; and H&#x207A;
+  on slides 8 and 23. The isotope feedback equation accounts for the products across all four
+  photoacts. The scientific reference is Lodish et al., *Molecular Cell Biology*, 9th ed.,
+  chapter 12, stage 1 and Figures 12-34, 12-37, and 12-38.
+- **13D, Mitochondrial Electron Transport Chain (slide 22).** This slide links to the
+  original BIOL 301 drawing `respiration-routes.drawn.svg` in Lecture 12B. It shows succinate
+  donating electrons through FAD bound to complex II. The teaching cue follows O&#x2082; as a
+  reactant at complex IV and as a product of water oxidation at PS II.
 - **13D, When Does More Light Help Most? and More Light Helps Most at Low Light.** The Thursday
   graph exercise follows the crop-biomass feedback and precedes the study divider. Students
   trace *A. hybridus* in 90 seconds and sketch or describe where its net CO&#x2082; uptake rises
@@ -230,10 +254,13 @@ The peak comparison identifies 437 and 672 nm as photosystem II reaction-center 
   photosynthesis to sustainably meet global food and bioenergy demand," *PNAS* 112(28),
   8529-8536, [doi:10.1073/pnas.1424031112](https://doi.org/10.1073/pnas.1424031112).
 - Figures and decisions - The Spring 2024 PDF was checked for historical sequence and positions.
-  The earlier refresh notes record OpenStax Figure 8.16 on slides 15 and 19. In the live deck,
-  `openstax-8-2-photosystem-harvesting-light.png` follows the antenna-pigment question and
-  reappears on "P680 And The Primary Acceptor" with the source credit and
-  CC BY-NC-SA 4.0 attribution.
+  The earlier refresh notes record OpenStax Figure 8.16 on slides 15 and 19. A prior version
+  used `openstax-8-2-photosystem-harvesting-light.png` after the antenna-pigment question and on
+  "P680 And The Primary Acceptor." That figure was drawn by Rao, Ryan, Fletcher, and Hawkins
+  of Texas A&M for OpenStax, *Biology 2e*, under CC BY-NC-SA 4.0. The earlier mitochondrial
+  electron transport slide used Figure 7.12 under the same license. Both source files remain
+  in the asset archive.
+
 ### Active artwork credits
 
 - 13B OpenStax images: Figure 8.2 (source slide 4), Figure 4.8b (slide 8), and Figure 8.6 (slides 10 and repeated placements 13 and 22) are credited OpenStax, *Biology 2e*, CC BY-NC-SA 4.0 including NonCommercial. Direct sources: [section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis) and [section 4.3](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells). Figure 8.2 retains its source panel credits: Steve Hillebrand/USFWS; "eutrophication&hypoxia"/Flickr; NASA; University of Washington/NOAA; Mark Amend/UAF/NOAA. These extracted images are unchanged. Figure 8.6 was extracted from the local figure source and is unmodified. Other external 13B images used unchanged: Juan Carlos Fonseca Mata, Elodea chloroplast micrograph, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Chloroplasts_-_Microscopic_view_of_Elodea_canadensis.jpg), CC BY-SA 4.0 (slide 7); and3k and caper437, Anemone chloroplast TEM, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Chloroplast_in_leaf_of_Anemone_sp_TEM_30000x.png), CC BY-SA 3.0 (slides 12-13); KarlGaff, Canadian Pond Weed Leaf Tip, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Canadian_Pond_Weed_Leaf_Tip.jpg), CC BY 4.0 (slide 27). The slide 13 composite pairs unchanged source images; the composite layout is course artwork.
@@ -256,10 +283,10 @@ The peak comparison identifies 437 and 672 nm as photosystem II reaction-center 
   evidence for identifying these as new course diagrams. Their reported values/locations are
   qualitative comparisons, not a newly measured continuous curve.
 - 13D external artwork: OpenStax figures are in `assets/lect13d-photo3-light_reactions/`.
-  "Bigger is Better" uses the NASA Arecibo photograph `nasa-arecibo-observatory.jpg`.
-  OpenStax images retain their printed source credits and CC BY-NC-SA 4.0 attribution; source
-  sections are [8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis)
-  and [7.4](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation).
+  "Bigger is Better" uses the NASA Arecibo photograph `nasa-arecibo-observatory.jpg`. The
+  current OpenStax pigment figures retain their printed credits and CC BY-NC-SA 4.0 attribution
+  from [section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis).
+  The earlier mitochondrial artwork came from [section 7.4](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation).
   Arecibo source record: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Black_and_White.jpg).
   The earlier refresh inventory lists course diagrams `fluorescence-energy.drawn.svg`,
   `blue-green-fluorescence.drawn.svg`, `excitation-state.drawn.svg`,

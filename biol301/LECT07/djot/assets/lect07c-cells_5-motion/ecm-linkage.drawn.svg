@@ -1,1 +1,109 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="570" viewBox="75 66 1080 570"><g font-family="Arial,sans-serif" font-size="32" fill="#172a3a" stroke="#172a3a" stroke-width="5"><path d="M90 150C180 210 120 290 220 350S280 480 150 550M330 120C230 230 360 310 270 420S350 500 410 560" fill="none" stroke="#5887b2" stroke-width="18"/><path d="M110 250Q200 220 300 270M140 450Q230 400 350 450" fill="none" stroke="#d39b3e" stroke-width="18"/><rect x="540" y="100" width="90" height="470" rx="30" fill="#9bc6d9"/><path d="M560 180H610M560 250H610M560 320H610M560 390H610M560 460H610" stroke="#fff"/><path d="M630 320H770" stroke="#765ca5" stroke-width="16"/><path d="M760 280V360M790 280V360" stroke="#765ca5" stroke-width="13"/><path d="M810 320H1090" stroke="#4a8c67" stroke-width="15"/><text x="90" y="100" stroke="none">Collagen</text><text x="150" y="600" stroke="none">Fibronectin</text><text x="525" y="625" stroke="none">Plasma membrane</text><text x="685" y="250" stroke="none">Integrin</text><text x="850" y="290" stroke="none">Cytoskeletal filament</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="872" height="400" viewBox="4 4 872 400"
+     role="img" aria-labelledby="ecm-linkage-title" aria-describedby="ecm-linkage-desc">
+  <title id="ecm-linkage-title">Intact animal cell matrix-to-actin linkage</title>
+  <desc id="ecm-linkage-desc">Outside the cell, a collagen fiber binds fibronectin, which contacts
+    the outer end of an integrin. Both integrin subunits cross the plasma membrane. Inside the cell,
+    an adaptor joins an integrin tail to an actin filament. The drawing is schematic.</desc>
+  <defs>
+    <pattern id="ecm-lipid-pair" x="421" y="65" width="55" height="25" patternUnits="userSpaceOnUse">
+      <path d="m9 10 12-4m-12 6 12 4m25-6-12-4m12 6-12 4"
+            fill="none" stroke="#7590a2" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="8" cy="11" r="5.8" fill="#f2f7fa" stroke="#7590a2" stroke-width="1.8"/>
+      <circle cx="47" cy="11" r="5.8" fill="#f2f7fa" stroke="#7590a2" stroke-width="1.8"/>
+    </pattern>
+  </defs>
+
+  <g id="ecm-compartments">
+    <path d="M421 16H34q-18 0-18 18v286q0 18 18 18h387Z" fill="#edf5fb"/>
+    <path d="M476 16h370q18 0 18 18v286q0 18-18 18H476Z" fill="#eef6f0"/>
+  </g>
+  <g id="ecm-plasma-membrane">
+    <rect x="421" y="16" width="55" height="322" fill="#d5e2ea"/>
+    <rect x="421" y="16" width="55" height="322" fill="url(#ecm-lipid-pair)"/>
+    <path d="M421 16v322m55-322v322" fill="none" stroke="#617c90" stroke-width="2.5"/>
+  </g>
+
+  <g id="ecm-collagen-fiber" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M53 171C106 169 96 208 130 224S151 272 184 281"
+          stroke="#2a547b" stroke-width="18"/>
+    <path d="M64 185C97 191 101 223 125 233S141 267 172 290"
+          stroke="#467eab" stroke-width="15"/>
+    <path d="M67 160C105 157 108 195 132 209S160 255 190 263"
+          stroke="#5b92be" stroke-width="14"/>
+    <path d="M70 157C104 159 111 196 134 207S162 253 188 260"
+          stroke="#a6cbe3" stroke-width="3.5"/>
+  </g>
+
+  <path id="ecm-fibronectin"
+        d="M116 211C123 202 138 204 150 208
+           C166 212 175 205 188 201C204 196 217 201 226 208
+           C237 218 249 220 261 215C277 208 292 209 303 217
+           C315 226 326 224 336 219C349 213 360 213 374 217
+           L377 228C363 229 354 225 343 232C329 240 311 240 297 229
+           C288 222 279 222 267 228C248 236 234 230 217 219
+           C209 213 198 213 189 216C173 223 159 227 146 222
+           C134 218 123 222 116 217Z"
+        fill="#eab065" stroke="#9a531d" stroke-width="2.8" stroke-linejoin="round"/>
+
+  <g id="ecm-integrin" stroke="#563783" stroke-width="2.8" stroke-linejoin="round">
+    <path id="ecm-integrin-alpha"
+          d="M367 218C360 206 370 190 385 187
+             C403 183 407 198 422 201H473
+             C490 201 500 194 507 199C514 205 503 215 489 217
+             C480 219 475 217 467 217H423
+             C408 217 401 222 390 225C381 228 372 225 367 218Z"
+          fill="#c6afe2"/>
+    <path id="ecm-integrin-beta"
+          d="M369 222C376 215 388 216 399 221
+             C408 226 415 225 425 225H480
+             C496 225 506 231 514 235L531 238
+             L529 248L513 249C499 249 489 240 478 240H424
+             C410 240 406 241 396 245C383 249 375 241 369 234
+             C366 230 366 226 369 222Z"
+          fill="#956abd"/>
+  </g>
+
+  <path id="ecm-adaptor"
+        d="M524 235c8-6 17-8 27-6s16 9 28 8l21-3 6 16-21 4
+           c-13 2-22-3-30-5s-19 1-28 1c-7-3-8-10-3-15Z"
+        fill="#d384a0" stroke="#873b58" stroke-width="2.8" stroke-linejoin="round"/>
+
+  <g id="ecm-actin-filament" stroke="#1f624d" stroke-width="2.5">
+    <path d="M601 238H813m-195-17h211" stroke="#1f624d" stroke-width="10" stroke-linecap="round"/>
+    <g fill="#65a78a">
+      <ellipse cx="617" cy="221" rx="15" ry="13"/>
+      <ellipse cx="647" cy="221" rx="15" ry="13"/>
+      <ellipse cx="677" cy="221" rx="15" ry="13"/>
+      <ellipse cx="707" cy="221" rx="15" ry="13"/>
+      <ellipse cx="737" cy="221" rx="15" ry="13"/>
+      <ellipse cx="767" cy="221" rx="15" ry="13"/>
+      <ellipse cx="797" cy="221" rx="15" ry="13"/>
+      <ellipse cx="827" cy="221" rx="15" ry="13"/>
+    </g>
+    <g fill="#9ccdb0">
+      <ellipse cx="601" cy="238" rx="15" ry="13"/>
+      <ellipse cx="631" cy="238" rx="15" ry="13"/>
+      <ellipse cx="661" cy="238" rx="15" ry="13"/>
+      <ellipse cx="691" cy="238" rx="15" ry="13"/>
+      <ellipse cx="721" cy="238" rx="15" ry="13"/>
+      <ellipse cx="751" cy="238" rx="15" ry="13"/>
+      <ellipse cx="781" cy="238" rx="15" ry="13"/>
+      <ellipse cx="811" cy="238" rx="15" ry="13"/>
+    </g>
+  </g>
+
+  <g id="ecm-label-leaders" fill="none" stroke="#4b6171" stroke-width="2.5" stroke-linecap="round">
+    <path d="M128 128v19l-32 24m185 63v53m67-160v45l37 12m174 73v27m155-156v76m-266 142v19"/>
+  </g>
+  <g id="ecm-labels" fill="#172a3a" font-family="Atkinson Hyperlegible Next, Arial, sans-serif"
+     font-size="32" font-weight="600" text-anchor="middle">
+    <text x="215" y="58" font-size="30">Outside the cell</text>
+    <text x="670" y="58" font-size="30">Inside the cell</text>
+    <text x="128" y="116">Collagen fiber</text>
+    <text x="281" y="319">Fibronectin</text>
+    <text x="348" y="116">Integrin</text>
+    <text x="559" y="316">Adaptor</text>
+    <text x="714" y="116">Actin filament</text>
+    <text x="448" y="391">Plasma membrane</text>
+  </g>
+</svg>

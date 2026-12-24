@@ -18,7 +18,21 @@ a hormone's blood route from receptor-dependent response. A bridge leads to Lect
 Original flow remains: direct connections and recognition, paracrine, synaptic, and endocrine
 signals, hormone examples, yeast mating-factor exchange and fusion, and bacterial aggregation.
 
-Slide 10 replaces a tiny panel of three stacked legacy diagrams with one unchanged OpenStax
+Slide 10 revises Neil R. Voss's original BIOL 301 course drawing to show separate cell membranes.
+The drawing widens the synaptic cleft for readability. The impulse arrow ends inside the axon
+terminal, and free transmitter dots sit between the two cells. Receptors span the target cell's
+membrane with empty binding pockets facing the cleft. In "Can the Transmitter Still Bind?" (slide
+10), students have 20 seconds to point to a binding pocket and make a prediction. The answer
+appears on the same slide as the drawing. Matching transmitter already in the gap can still bind
+when vesicle release stops. Slide 11, "Read the Rest of the Route," then traces signal movement
+and relay. Bolsover et al.,
+*Cell Biology: A Short Course*, 2nd ed. (Wiley, 2004),
+chapter 16, "Intracellular Signaling," Review Questions Q5
+(`Cell_Biology_A_Short_Course_Second_Edition-Bolsover-2004.md:11411`) prompted the distinction
+between electrical arrival and the presynaptic events it triggers. The course question uses a
+new release-block case to test access to the target receptors.
+
+Slide 9 replaces a tiny panel of three stacked legacy diagrams with one unchanged OpenStax
 *Biology 2e* section 9.1, Figure 9.2 image in a two-panel overview. The visual shows autocrine,
 gap-junction, paracrine, and endocrine signaling; concise text groups the first three as local
 routes and endocrine signaling as long-distance. This restores the four forms while preserving

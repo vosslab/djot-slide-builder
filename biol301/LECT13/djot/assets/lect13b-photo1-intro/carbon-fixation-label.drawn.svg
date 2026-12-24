@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1140" height="421" viewBox="0 0 1140 421" role="img"
+     aria-labelledby="carbon-fixation-title carbon-fixation-desc">
+  <title id="carbon-fixation-title">Where should the carbon-fixing enzyme label go?</title>
+  <desc id="carbon-fixation-desc">A chloroplast has a double envelope around stacks of
+    thylakoids. An enlarged thylakoid cutaway shows the membrane between the pale lumen
+    and the surrounding stroma. The student's proposed enzyme label sits inside the lumen.</desc>
+  <defs>
+    <g id="carbon-fixation-disc" stroke="#285c43" stroke-width="3" stroke-linejoin="round">
+      <path d="M-48 0 C-48 15 48 15 48 0 V12 C48 27 -48 27 -48 12 Z" fill="#519767"/>
+      <ellipse cx="0" cy="0" rx="48" ry="11" fill="#9cca84"/>
+    </g>
+  </defs>
+  <g id="chloroplast-envelope">
+    <ellipse cx="251" cy="219" rx="233" ry="153" fill="#d9ebbf" stroke="#345e43" stroke-width="5"/>
+    <ellipse cx="251" cy="219" rx="218" ry="139" fill="#f2f6df" stroke="#5b8259" stroke-width="3.5"/>
+  </g>
+  <g id="chloroplast-thylakoids">
+    <path d="M170 198 C211 195 233 240 263 247 L260 257 C227 252 204 208 169 209 Z
+             M294 246 C328 233 340 204 364 202 L365 213 C342 214 328 244 298 256 Z"
+          fill="#79b67b" stroke="#285c43" stroke-width="3" stroke-linejoin="round"/>
+    <g id="left-thylakoid-stack">
+      <use xlink:href="#carbon-fixation-disc" x="138" y="246"/>
+      <use xlink:href="#carbon-fixation-disc" x="138" y="223"/>
+      <use xlink:href="#carbon-fixation-disc" x="138" y="200"/>
+      <use xlink:href="#carbon-fixation-disc" x="138" y="177"/>
+    </g>
+    <g id="front-thylakoid-stack">
+      <use xlink:href="#carbon-fixation-disc" x="268" y="291"/>
+      <use xlink:href="#carbon-fixation-disc" x="268" y="268"/>
+      <use xlink:href="#carbon-fixation-disc" x="268" y="245"/>
+    </g>
+    <g id="selected-thylakoid-stack">
+      <use xlink:href="#carbon-fixation-disc" x="381" y="235"/>
+      <use xlink:href="#carbon-fixation-disc" x="381" y="212"/>
+      <use xlink:href="#carbon-fixation-disc" x="381" y="189"/>
+      <use xlink:href="#carbon-fixation-disc" x="381" y="166"/>
+    </g>
+  </g>
+  <g id="cutaway-magnification" fill="none" stroke="#557265" stroke-width="2.5"
+     stroke-linecap="round" stroke-dasharray="5 6">
+    <path d="M436 151 L555 73 M436 186 L555 349"/>
+    <rect x="326" y="151" width="110" height="35" rx="6"/>
+  </g>
+  <g id="enlarged-thylakoid">
+    <rect x="549" y="62" width="581" height="308" rx="15" fill="#f2f6df"/>
+    <path d="M578 160 C578 92 1102 92 1102 160 Q840 174 578 160 Z"
+          fill="#9cca84" stroke="#285c43" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M578 160 Q840 174 1102 160 V270 Q840 284 578 270 Z"
+          fill="#519767" stroke="#285c43" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M592 176 Q840 188 1088 176 V256 Q840 268 592 256 Z"
+          fill="#ffe7a1" stroke="#285c43" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <g id="anatomy-leaders" fill="none" stroke="#233d34" stroke-width="2.75"
+     stroke-linecap="round" stroke-linejoin="round">
+    <path d="M147 46 L153 77 L132 88 M153 77 L150 96"/>
+    <path d="M88 167 H76 V268 H88 M76 238 L44 369"/>
+    <path d="M973 313 L951 269"/>
+  </g>
+  <g fill="#233d34">
+    <circle cx="132" cy="88" r="3.5"/>
+    <circle cx="150" cy="96" r="3.5"/>
+    <circle cx="951" cy="269" r="3.5"/>
+  </g>
+  <g id="anatomy-labels" font-family="Atkinson Hyperlegible Next, sans-serif"
+     font-size="30" font-weight="600" fill="#203c32">
+    <text x="12" y="33">Chloroplast envelope</text>
+    <text x="12" y="405">Thylakoid stack</text>
+    <text x="570" y="102">Stroma</text>
+    <text x="615" y="225">Lumen</text>
+    <text x="962" y="345" text-anchor="middle">Thylakoid membrane</text>
+  </g>
+  <g id="student-proposal" fill="#684321" font-family="Atkinson Hyperlegible Next, sans-serif"
+     text-anchor="middle">
+    <path d="M790 187 H1054 Q1062 187 1062 195 V232 Q1062 240 1054 240
+             H938 L925 250 L912 240 H790 Q782 240 782 232 V195 Q782 187 790 187 Z"
+          fill="#fff8df" stroke="#684321" stroke-width="2.75" stroke-linejoin="round"/>
+    <text x="922" y="208" font-size="21" font-weight="700">Student’s label</text>
+    <text x="922" y="232" font-size="27" font-weight="700">CO₂-fixing enzyme?</text>
+  </g>
+</svg>

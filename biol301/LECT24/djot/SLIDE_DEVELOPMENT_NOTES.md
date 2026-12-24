@@ -10,7 +10,7 @@ separate. Course diagrams without documented individual creator or license are c
 artwork only.
 
 - **24B course diagrams:** Slides 10, 20, 22-25, 32, 35, 38-39, 43-45, 47-48, 51, and 56-63 use course artwork. The ten active 2026 trp/lac schematics were newly authored by OpenAI Codex for BIOL 301 with `svg-creative-tools/illustrations/biol301/operons.py` and `svg_tools/operons.py`; the legacy artwork remains in the asset folder. Their concepts follow [OpenStax section 16.2](https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation) and [Brown](https://www.ncbi.nlm.nih.gov/sites/books/NBK21115/?report=classic), which are concept sources, not figure licenses. The reproducibility and comparison records are in `_temp/recording/operons/report.md`; no personal license grant is asserted. The diagrams use schematic geometry, a single operator, and relative RNA counts; the lac-on state leaves CAP and glucose unspecified. The prediction graphics leave answers unassigned; the lactose-cleavage and X-Gal reaction drawings were authored for the course refresh, with no personal byline or license grant asserted.
-- **24B external artwork:** Slides 8 and 11 use OpenStax Figure 6.21; slide 15 uses Figure 16.4; slide 33 uses Figure 16.6. Each source is OpenStax, *Biology 2e*, [book page](https://openstax.org/details/books/biology-2e), CC BY-NC-SA 4.0 (NonCommercial; ShareAlike applies to adaptations). The slide credits identify this license. Slide 36 uses Rich0's "Lac repressor protein bound to DNA," [direct Commons source](https://commons.wikimedia.org/wiki/File:Lac_repressor_protein_bound_to_DNA.png), CC BY-SA 3.0, unchanged. Slide 50 uses NEUROtiker's "X-Gal.svg," [direct Commons source](https://commons.wikimedia.org/wiki/File:X-Gal.svg), public domain as a formula ineligible for copyright, unchanged. Slide 52 uses Stefan Walkowski (Navaho), "Blue-white test," [direct Commons source](https://commons.wikimedia.org/wiki/File:Blue-white_test.jpg), CC BY-SA 4.0, unchanged.
+- **24B external artwork:** Slide 15 uses OpenStax Figure 16.4. Slide 33 uses Figure 16.6. Both are from OpenStax, *Biology 2e*, [book page](https://openstax.org/details/books/biology-2e), CC BY-NC-SA 4.0 (NonCommercial; ShareAlike applies to adaptations). The slide credits identify this license. Slide 36 uses Rich0's "Lac repressor protein bound to DNA," [direct Commons source](https://commons.wikimedia.org/wiki/File:Lac_repressor_protein_bound_to_DNA.png), CC BY-SA 3.0, unchanged. Slide 50 uses NEUROtiker's "X-Gal.svg," [direct Commons source](https://commons.wikimedia.org/wiki/File:X-Gal.svg), public domain as a formula ineligible for copyright, unchanged. Slide 52 uses Stefan Walkowski (Navaho), "Blue-white test," [direct Commons source](https://commons.wikimedia.org/wiki/File:Blue-white_test.jpg), CC BY-SA 4.0, unchanged.
 - **24C course diagrams:** The `enhance24-*` and `splice24-*` assets illustrate transcription, enhancer matching, RNA processing, and other regulation. For the `splice24-*` diagrams, the contemporaneous `_temp/biol301_refresh/public/full/24Csplice/notes.md` explicitly credits Neil R. Voss, CC BY 4.0. For enhancer geometry and labels, `_temp/biol301_refresh/public/full/24Cenhancer/notes.md` records authorship by OpenAI Codex for BIOL 301. The enhancer exercise uses data from Neil R. Voss, Biology Problems, [exercise](https://biologyproblems.org/) and [license](https://biologyproblems.org/license/), CC BY 4.0. OpenStax supplies concept readings.
 - **24C chromatin diagrams:** *Euchromatin and Heterochromatin*, *Histone Acetylation*,
   *Chromatin Structure Regulation*, and *Histone Tails and Chromatin Acetylation* use
@@ -41,11 +41,24 @@ key.
 
 No close Biology Problems question matches this operon focus; no BPQ item is adapted. Current 24B image placements and source-specific credits are listed above. Earlier Pearson figure and Fig. 18-2 credit notes refer to the archived slide source and do not describe the active artwork inventory.
 
-Slide 8 replaces its incomplete Pearson feedback figure with the unchanged OpenStax Figure 6.21
-already taught in Lecture 11B. The local JPEG copy matches the 11B image byte for byte; both 24B slides credit Rao, Ryan, Tag, Hawkins, and Fletcher of Texas A&M and OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). The original 24B feedback SVG remains in the asset
-folder for the archive. Speaker notes recall that isoleucine first changes the activity of the
-existing first enzyme, then contrast that with operon control of enzyme production without claiming
-that the allosteric response is controlled solely by one operon.
+Slide 10 uses the [original BIOL 301 isoleucine drawing](../../LECT11/djot/assets/lect11b-enzymes/isoleucine-feedback.drawn.svg)
+from Lecture 11B. Students have 25 seconds to locate the usual binding site and predict the immediate
+effect before one click reveals the answer. In this case, threonine deaminase still uses threonine
+but has lost the ability to bind isoleucine. The usual allosteric slowdown is lost. The following
+operon comparison shifts from activity of existing enzymes to regulation of enzyme production.
+Tryptophan is the signal in the _trp_ example.
+
+The original isoleucine case takes its theme of sensing a pathway's end product from Lodish et al.,
+_Molecular Cell Biology_, 9th ed. (2021), chapter 10, “Biomembrane Structure,” Review the Concepts
+question 16. That exercise asks how a cholesterol biosynthesis enzyme senses cellular cholesterol
+levels. The isoleucine case uses a different molecule, pathway, and mechanism and adds a prediction
+about a selective loss of binding. This reference documents the teaching inspiration. The
+slide credits the original course artwork.
+
+An earlier pass replaced the incomplete Pearson figure with an unchanged copy of OpenStax
+Figure 6.21, credited to A. Rao, K. Ryan, A. Tag, J. Hawkins, and S. Fletcher of Texas A&M and
+OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). The superseded `feedback-inhibition-openstax-6-21.jpg`
+and the earlier `feedback-inhibition.svg` remain in the 24B assets.
 
 The two compact comparisons on slides 15 and 33 use exact extractions from
 `biol301/old/OpenStax/biology-2e/16-2-prokaryotic-gene-regulation.docx`, section 16.2 of OpenStax
@@ -123,6 +136,6 @@ The blue-white plate on 24B slide 52 uses the unchanged 800 x 800 direct Commons
 
 The matching-gene diagram is reused in the live matching exercise and the study block. Its visible
 credit now separates artwork by OpenAI Codex for BIOL 301 from Neil R. Voss, Biology Problems,
-CC BY 4.0 exercise data. The assets and their bytes are unchanged. The OpenStax isoleucine feedback
-image credit retains the five named Texas A&M authors and CC BY-NC-SA 4.0 with a shortened link.
+CC BY 4.0 exercise data. The matching-gene asset is unchanged. The earlier course pass retained
+the five named Texas A&M authors and CC BY-NC-SA 4.0 credit on its OpenStax isoleucine figure.
 The historical mRNA table moved near the opening and is revisited at the end. Berg et al., _Biochemistry_ (2019), Table 33.1 attributes pancreas to Velculescu et al. (1995), liver to Yamashita et al. (2000), and embryonic stem cells to Richards et al. (2004). The first two are tissue samples and the third is a stem-cell sample; these separate studies are not a controlled cross-sample experiment, same-person comparison, or replicates. The numbers are within-sample mRNA proportions, not protein quantities. The study-route enhancer figure looks back to the earlier matching tasks; it precedes the summary.

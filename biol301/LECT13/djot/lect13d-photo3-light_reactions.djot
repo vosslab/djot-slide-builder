@@ -88,19 +88,19 @@ Return to the color observation after the isotope reveal. Ask students to choose
 
 @image
 
-![Photosystem with light-harvesting complexes, reaction center, and primary electron acceptor](assets/lect13d-photo3-light_reactions/openstax-8-2-photosystem-harvesting-light.png)
+![Dashed arrows trace excitation energy among antenna pigments to P680. One solid arrow shows an electron moving from P680 to the primary acceptor on the stromal side of Photosystem II.](assets/lect13d-photo3-light_reactions/psii-structural-context.drawn.svg)
 
 @caption
 
-Energy moves among pigments to the reaction center. An excited electron moves to the primary acceptor.
+Answer B. Energy reaches P680 from the antenna. One excited electron moves from P680 to the primary acceptor.
 
 @citation
 
-Rao, Ryan, Fletcher, and Hawkins, Texas A&M. [OpenStax, _Biology 2e_](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis), Fig. 8.16. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
+Original BIOL 301 artwork.
 
 @speaker-notes
 
-Full figure credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org. Figure art credit: Rao, A., Ryan, K., Fletcher, S., and Hawkins, A., Department of Biology, Texas A&M University.
+Point to where the photon is absorbed. Follow the dashed arrows to P680. The antenna pigments keep their electrons. When P680 is excited, follow the solid arrow to the acceptor.
 
 === layout: two-over-one-panels
 
@@ -130,19 +130,19 @@ Use the dish to show how a larger area collects more of the incoming signal. The
 
 @image
 
-![Original schematic shows PS II membrane context, antenna pigments, P680, and the primary electron acceptor](assets/lect13d-photo3-light_reactions/psii-structural-context.drawn.svg)
+![Antenna pigments pass energy to P680, which transfers one electron to the primary acceptor. On the lumen side, the water oxidation complex sends a replacement electron toward P680 and releases oxygen and protons over a series of reactions.](assets/lect13d-photo3-light_reactions/psii-light-harvesting.drawn.svg)
 
 @caption
 
-Antenna pigments pass energy to P680. P680 transfers an excited electron to the primary electron acceptor.
+The antenna captures light. Water supplies replacement electrons to PS II.
 
 @citation
 
-Original course diagram; simplified protein context, not to scale.
+Original BIOL 301 artwork.
 
 @speaker-notes
 
-Trace energy from antenna pigments to P680. Then follow the excited electron to the primary acceptor. The drawing is schematic. Pigment counts and positions are illustrative.
+Return to the dish analogy. More pigments give PS II more chances to capture light. Follow one excited electron to the acceptor. Then trace its replacement from water to P680. Point back to the overall equation on the isotope feedback slide. One O~2~ molecule takes four rounds of light-driven electron transfer.
 
 === layout: one-panel
 
@@ -372,11 +372,15 @@ Both drawings show an electron in the pigment molecule. Absorbing light raises i
 
 @bottom
 
-![OpenStax mitochondrial electron transport diagram shows electron flow to oxygen and proton pumping into the intermembrane space](assets/lect13d-photo3-light_reactions/openstax-7-12-mitochondrial-electron-transport.jpg)
+![NADH supplies electrons to complex I. Succinate supplies electrons through FAD bound to complex II. The routes meet at coenzyme Q and continue through III and IV to oxygen. I, III, and IV pump protons out of the matrix. Protons return through ATP synthase.](repo:biol301/LECT12/djot/assets/lect12b-respiration/drawn/respiration-routes.drawn.svg)
 
 @citation
 
-OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 artwork.
+
+@speaker-notes
+
+Point out the FAD bound to complex II. Trace electrons from succinate through FAD to coenzyme Q. Complex IV uses O~2~ to make water. PS II releases O~2~ when it oxidizes water.
 
 === layout: two-panels
 
@@ -384,17 +388,21 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @left
 
-![Original cross-section places antenna pigments and the P680 reaction center across a thylakoid membrane, with the primary electron acceptor on the stromal side](assets/lect13d-photo3-light_reactions/psii-light-harvesting.drawn.svg)
+![The water oxidation complex on the lumen side of Photosystem II supplies replacement electrons to P680 through intermediate donors. Oxygen and protons enter the thylakoid lumen. The primary electron acceptor sits on the stromal side.](assets/lect13d-photo3-light_reactions/psii-light-harvesting.drawn.svg)
 
 @right
 
-- Light-harvesting pigments absorb photons and transfer energy to the reaction center.
-- The reaction center's special pair of chlorophyll *a* molecules transfers an excited electron to the primary electron acceptor.
-- The complex sits in the thylakoid membrane, between the stroma and thylakoid lumen.
+- Water supplies replacement electrons to P680 through the water oxidation complex and intermediate donors.
+- Water oxidation releases O~2~ and H^+^ into the thylakoid lumen.
+- Releasing one O~2~ molecule takes four rounds of light-driven electron transfer.
+
+@citation
+
+Original BIOL 301 artwork.
 
 @speaker-notes
 
-Follow energy from the antenna pigments to the reaction center. There, the reaction center transfers an electron to the primary acceptor.
+First trace the electron from excited P680 to the primary acceptor. Then follow a replacement electron from the lumen side to P680. Use the isotope feedback equation to count the water molecules, protons, electrons, and oxygen across all four rounds.
 
 === layout: two-panels
 
@@ -402,23 +410,21 @@ Follow energy from the antenna pigments to the reaction center. There, the react
 
 @left
 
-![OpenStax photosystem diagram shows light harvesting at P680 and electron transfer toward a primary acceptor](assets/lect13d-photo3-light_reactions/openstax-8-2-photosystem-harvesting-light.png)
+![P680 is labeled inside Photosystem II. Dashed arrows point toward it from the antenna pigments. One solid arrow leads from P680 to the primary electron acceptor near the stroma.](assets/lect13d-photo3-light_reactions/psii-structural-context.drawn.svg)
 
 @right
 
-- Energy from the antenna pigments excites P680 in the reaction center.
-- P680 transfers an excited electron to the primary acceptor.
-- The excited electron carries energy from P680. Water supplies replacement electrons to P680.
+- The dashed arrows show excitation energy moving from the antenna to P680.
+- P680 is the reaction center's chlorophyll *a* pair.
+- One excited electron moves from P680 to the primary electron acceptor on the stromal side.
 
 @citation
 
-Rao, Ryan, Fletcher, and Hawkins, Texas A&M. [OpenStax, _Biology 2e_](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis), Fig. 8.16. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
+Original BIOL 301 artwork.
 
 @speaker-notes
 
-Full figure credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at https://openstax.org. Figure art credit: Rao, A., Ryan, K., Fletcher, S., and Hawkins, A., Department of Biology, Texas A&M University.
-
-Point to P680 and the primary electron acceptor. Ask students to trace the excited electron and distinguish this photoact from the full water-splitting sequence.
+Point to P680 and the primary electron acceptor. Ask students to trace the one electron moving between them. Review where its energy came from and where its replacement comes from.
 
 === layout: one-panel
 

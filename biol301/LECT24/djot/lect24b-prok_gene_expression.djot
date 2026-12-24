@@ -104,24 +104,26 @@ Cells may make more lactose-use proteins when lactose is available. Return to th
 - Feedback inhibition changes existing enzyme activity. Gene regulation changes how much enzyme a cell makes.
 - [*Operons*]{underline=true} coordinate regulation of related bacterial genes.
 
-=== layout: big-image
+=== layout: one-panel
 
+# When Isoleucine Can No Longer Bind
 
-@image
+@body
 
-![A pathway leads from threonine to isoleucine. A feedback arrow links isoleucine to an allosteric site on the first enzyme.](assets/lect24b-prok_gene_expression/feedback-inhibition-openstax-6-21.jpg)
+The figure shows the usual pathway. An altered enzyme still uses threonine, but isoleucine can no longer bind. Point to the site where isoleucine normally binds. What happens to the rapid slowdown when isoleucine builds up? (25 seconds)
 
-@caption
+![Threonine occupies the catalytic site of threonine deaminase. Solid arrows lead through an intermediate to isoleucine. A dashed arrow shows isoleucine binding a separate allosteric site on the same enzyme.](repo:biol301/LECT11/djot/assets/lect11b-enzymes/isoleucine-feedback.drawn.svg)
 
-Isoleucine binds the first enzyme and slows the pathway. Has enzyme activity or enzyme amount changed?
+=> appear
+Isoleucine no longer binds the allosteric site, so the rapid slowdown is gone. This feedback normally changes enzyme activity while enzyme amount stays the same.
 
 @citation
 
-Rao, Ryan, Tag, Hawkins, and Fletcher, Texas A&M University; [OpenStax 6.5](https://openstax.org/books/biology-2e/pages/6-5-enzymes), CC BY-NC-SA 4.0. Access for free at openstax.org.
+Original BIOL 301 course illustration.
 
 @speaker-notes
 
-Recall Chapter 6: which part of the pathway responds first to isoleucine? Isoleucine binds the allosteric site on threonine deaminase, changing the enzyme's activity. The pathway can slow even though the cell has not changed how much enzyme it makes. Compare this with operon regulation, which changes enzyme production. This example does not show that one operon alone controls the allosteric response.
+Give students 25 seconds to point and predict before you click. In Chapter 6, isoleucine bound the allosteric site on threonine deaminase, slowing the enzyme already there. Ask what the cell changes when it regulates transcription instead. In the upcoming _trp_ example, tryptophan helps repress transcription and reduces production of tryptophan synthesis enzymes.
 
 === layout: section
 

@@ -1,2 +1,78 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="750" viewBox="45 25 1310 750"><defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#17324d" /></marker><marker id="g" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#23865d" /></marker></defs><g font-family="Arial,sans-serif" fill="#17324d"><rect x="55" y="170" width="1290" height="100" rx="14" fill="#d9ece6" /><rect x="55" y="570" width="1290" height="110" rx="14" fill="#dcebf3" /><rect x="55" y="360" width="1290" height="150" fill="#f5e5bc" /><text x="75" y="150" font-size="27" font-weight="700">Stroma</text><text x="75" y="725" font-size="27" font-weight="700">Thylakoid lumen</text><text x="1080" y="535" font-size="24" fill="#725c2f">membrane</text><rect x="270" y="235" width="665" height="340" rx="90" fill="#6a9b85" stroke="#17324d" stroke-width="5" /><g fill="#d9f063" stroke="#17324d" stroke-width="3"><circle cx="370" cy="385" r="25" /><circle cx="465" cy="470" r="25" /><circle cx="550" cy="370" r="25" /><circle cx="620" cy="500" r="25" /></g><rect x="665" y="305" width="145" height="205" rx="25" fill="#f3c969" stroke="#17324d" stroke-width="4" /><text x="698" y="390" font-size="31" font-weight="700">P680</text><text x="683" y="425" font-size="23">reaction</text><text x="692" y="455" font-size="23">center</text><rect x="1000" y="320" width="250" height="130" rx="22" fill="#f3e6d4" stroke="#17324d" stroke-width="4" /><text x="1028" y="374" font-size="25" font-weight="700">Primary electron</text><text x="1082" y="410" font-size="25" font-weight="700">acceptor</text><path d="M400 390C480 350 560 345 655 375" fill="none" stroke="#23865d" stroke-width="7" stroke-dasharray="12 8" marker-end="url(#g)" /><path d="M820 365H980" stroke="#17324d" stroke-width="7" marker-end="url(#a)" /><circle cx="900" cy="365" r="13" fill="#17324d" /><path d="M205 125l16 23 16-23 16 23 16-23" fill="none" stroke="#e6b844" stroke-width="7" /><path d="M260 145L365 355" stroke="#e6b844" stroke-width="5" marker-end="url(#g)" /></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410"
+     role="img" aria-labelledby="psii-energy-title psii-energy-description">
+  <title id="psii-energy-title">Photosystem II: from light absorption to electron transfer</title>
+  <desc id="psii-energy-description">Schematic cross-section of a thylakoid membrane. Stroma is above, and lumen is below. A photon is absorbed by an antenna pigment. Dashed arrows show excitation energy passing among pigments to the P680 reaction center. A solid arrow shows one electron moving from excited P680 to the primary electron acceptor near the stromal face of photosystem II.</desc>
+  <defs>
+    <marker id="psii-energy-light" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="18"
+            refX="15" refY="9" orient="auto" viewBox="0 0 16 18">
+      <path d="M0 0 16 9 0 18Z" fill="#956200"/>
+    </marker>
+    <marker id="psii-energy-excitation" markerUnits="userSpaceOnUse" markerWidth="14"
+            markerHeight="16" refX="13" refY="8" orient="auto" viewBox="0 0 14 16">
+      <path d="M1 1 13 8 1 15" fill="none" stroke="#603781" stroke-width="3"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="psii-energy-electron" markerUnits="userSpaceOnUse" markerWidth="18"
+            markerHeight="20" refX="17" refY="10" orient="auto" viewBox="0 0 18 20">
+      <path d="M0 0 18 10 0 20Z" fill="#a13f18"/>
+    </marker>
+    <pattern id="psii-energy-bilayer" patternUnits="userSpaceOnUse" width="24" height="192"
+             x="8" y="148">
+      <g fill="#9d8d72" stroke="#9d8d72" stroke-width="1.6" stroke-linecap="round">
+        <circle cx="12" cy="7" r="3"/>
+        <path d="M10 12v7m4-7v7m-4 154v7m4-7v7"/>
+        <circle cx="12" cy="185" r="3"/>
+      </g>
+    </pattern>
+  </defs>
+
+  <g font-family="Atkinson Hyperlegible Next, Arial, Liberation Sans, sans-serif" fill="#1a2838">
+    <g id="psii-energy-compartments">
+      <rect x="8" y="148" width="984" height="192" rx="6" fill="#f1e9d8"/>
+      <rect x="8" y="148" width="984" height="192" rx="6" fill="url(#psii-energy-bilayer)"/>
+      <g font-size="34" font-weight="700">
+        <text x="23" y="47">Stroma</text>
+        <text x="23" y="396">Thylakoid lumen</text>
+      </g>
+      <text x="23" y="226" font-size="27" font-weight="700" fill="#584b34">Thylakoid<tspan x="23" dy="31">membrane</tspan></text>
+    </g>
+
+    <g id="psii-energy-proteins" stroke="#39655f" stroke-width="3.5" stroke-linejoin="round">
+      <path id="psii-energy-core" fill="#dcefe8"
+            d="M519 131Q532 85 588 78l288-13q64-3 78 53l16 81q9 39-12 64l-9 59q-6 46-58 46H543q-53 0-60-45l-12-58q-19-44 4-76Z"/>
+      <path id="psii-energy-antenna" fill="#edf3d9" stroke="#65754d"
+            d="M182 192q10-35 54-35h172q45 0 59 37l18 48q9 24-3 48l-17 33q-11 22-47 22H259q-41 0-55-29l-28-57q-11-23 6-67Z"/>
+      <rect x="510" y="230" width="165" height="68" rx="24" fill="#b7ddcb"/>
+      <rect x="676" y="104" width="270" height="90" rx="20" fill="#fffaf0" stroke="#765837"/>
+      <g id="psii-energy-pigments" fill="#bcd477" stroke="#49663d">
+        <circle cx="229" cy="259" r="18"/>
+        <circle cx="333" cy="270" r="18"/>
+        <circle cx="435" cy="248" r="18"/>
+      </g>
+    </g>
+
+    <g id="psii-energy-light-path" fill="none" stroke="#956200" stroke-width="5.5"
+       stroke-linecap="round" marker-end="url(#psii-energy-light)">
+      <path d="M150 98c-12 17 24 17 13 34s23 17 13 34 23 17 13 34q-7 13 28 41"/>
+    </g>
+    <g id="psii-energy-transfer-path" fill="none" stroke="#603781" stroke-width="5"
+       stroke-dasharray="9 7" stroke-linecap="round" marker-end="url(#psii-energy-excitation)">
+      <path d="M248 261 313 268"/>
+      <path d="M352 266 415 252"/>
+      <path d="M454 249 506 258"/>
+    </g>
+    <path id="psii-energy-electron-path" d="M641 228q13-27 33-45" fill="none"
+          stroke="#a13f18" stroke-width="6" stroke-linecap="round"
+          marker-end="url(#psii-energy-electron)"/>
+
+    <g id="psii-energy-labels" font-size="31" font-weight="700">
+      <text x="110" y="84" fill="#795000">Light</text>
+      <text x="329" y="205" font-size="28" text-anchor="middle">Antenna pigments</text>
+      <text x="336" y="321" font-size="29" text-anchor="middle" fill="#603781">Excitation energy</text>
+      <text x="592" y="274" font-size="36" text-anchor="middle">P680</text>
+      <text x="811" y="140" text-anchor="middle">Primary electron<tspan x="811" dy="34">acceptor</tspan></text>
+      <text x="709" y="249" fill="#8f3615">1 e⁻ to acceptor</text>
+      <text x="798" y="331" font-size="33" text-anchor="middle">Photosystem II</text>
+    </g>
+  </g>
+</svg>

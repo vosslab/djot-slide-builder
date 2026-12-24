@@ -266,14 +266,21 @@ Different labels let you tell selected structures apart in the same cell. The co
 
 @left
 
-- *(f) Confocal:* Optical imaging that improves contrast and optical sectioning by rejecting out-of-focus light.
-- A pinhole blocks out-of-focus light from thick specimens.
+A confocal microscope uses a pinhole to reject out-of-focus light.
+
+Keep the focus fixed and widen the pinhole. Would you see more or less blur? Take 25 seconds to choose and use the labels A, B, and C to explain your prediction.
+
+=> appear
+
+*More blur.* A wider opening lets more light from A and C outside the outlined slice reach the detector. B still looks sharp.
 
 @right
 
-![Concept model showing how rejecting out-of-focus light sharpens one optical section](assets/lect06c-cells_2-microscopy/confocal-result-model.drawn.svg)
+![Schematic cross-section of a thick specimen with three fluorescent points. A is above the outlined slice, B is in the selected focal plane, and C is below the slice.](assets/lect06c-cells_2-microscopy/confocal-result-model.drawn.svg)
 
 ![Confocal fluorescent-protein micrograph of E. coli; no scale bar is supplied](assets/lect06c-cells_2-microscopy/method-confocal-ecoli.jpg)
+
+Separate confocal micrograph of _E. coli_.
 
 @citation
 
@@ -283,7 +290,7 @@ Confocal: Federici and Haseloff, CC BY 4.0; model: BIOL 301.
 
 Confocal: Fernan Federici and Jim Haseloff, CC BY 4.0: https://wellcomecollection.org/works/vw2vgdnp. Model: original BIOL 301 schematic.
 
-The model illustrates rejection of out-of-focus light; the *E. coli* micrograph is an example, not a scale or sharp/blurred comparison.
+Give students 25 seconds before the reveal. Ask them to point to the labels that support their prediction. The three points belong to the model only. The _E. coli_ image is a separate example of confocal microscopy.
 
 === layout: two-panels
 
@@ -291,9 +298,9 @@ The model illustrates rejection of out-of-focus light; the *E. coli* micrograph 
 
 @left
 
-![Confocal diagram showing a pinhole that blocks out-of-focus light.](assets/lect06c-cells_2-microscopy/confocal-pinhole.drawn.svg)
+![Two schematic front views of the same pinhole opening. The small spot from B fits through. The broader spot from A or C overlaps the opaque plate, which blocks the outer part while light through the center passes.](assets/lect06c-cells_2-microscopy/confocal-pinhole.drawn.svg)
 
-The pinhole lets fluorescence from the selected focal plane pass through. It blocks out-of-focus light. The diagram is a schematic.
+Light from A, B, and C reaches the detection pinhole. B forms a compact spot that fits through the opening. The plate blocks the outer light from A and C, while light near the center still passes through.
 
 @right
 

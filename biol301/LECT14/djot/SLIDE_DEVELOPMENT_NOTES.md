@@ -157,8 +157,8 @@ context.
 Section 8.3, "Using Light Energy to Make Organic Molecules," supports fixation, reduction, and
 regeneration. The local OpenStax passage was checked for carbon accounting and cycle stages.
 
-Three original vector panels replace the imported art at the existing left-panel positions on
-slides 12, 14, and 15. Their original assets are retained and now use the `.drawn.svg` suffix:
+Three original vector panels replaced the imported art on then-slides 12, 14, and 15.
+They now appear on slides 4, 7, and 14 as `.drawn.svg` assets:
 `calvin-fixation.drawn.svg` isolates one event (5 C RuBP + 1 C CO2 -> a
 short-lived 6 C intermediate -> two 3 C 3-PGA); the slide's native text retains the three-turn
 scale. `calvin-reduction.drawn.svg` shows six 3-PGA becoming six G3P with 6 ATP and 6 NADPH,
@@ -173,21 +173,39 @@ footer remains a credit to the archive artwork and is not attributed to these ne
 license or artwork origin is asserted for the archive figures. No borrowed art appears in the
 new panels.
 
-Slide 25 replaces the former unlabeled chloroplast overview with the unmodified OpenStax Figure
-8.7 image from `8-1-overview-of-photosynthesis.docx`, `word/media/rId65.so` (SHA-256
-`287fdce8a789d3ff19b55eb082feac4710f45b341c24491d6ffc69609f92cdc6`). The visible credit names
-Rao, Ryan, Fletcher, Hawkins, and Tag of Texas A&M and OpenStax *Biology 2e*, CC BY-NC-SA 4.0.
-Native slide text links light-reaction inputs and products to Calvin-cycle location and inputs.
-The source diagram labels its exported compound generically as sugar; adjacent native text
-specifies one net G3P as product after three turns.
+An earlier refresh at then-slide 25 used the unchanged OpenStax Figure 8.7 in
+`openstax-8-7-photosynthesis.jpg`. Its source was
+`8-1-overview-of-photosynthesis.docx`, `word/media/rId65.so` (SHA-256
+`287fdce8a789d3ff19b55eb082feac4710f45b341c24491d6ffc69609f92cdc6`). The archived
+image credits Rao, Ryan, Fletcher, Hawkins, and Tag of Texas A&M and OpenStax
+*Biology 2e*, CC BY-NC-SA 4.0. It labels the cycle output generically as sugar.
+The adjacent native text specifies one net G3P in three turns.
 
-Slide 26 reuses `assets/lect14b-photo4-electron_flow/electron-linear.drawn.svg`, retaining the
-four numbered electron-flow facts. Current Djot slides 27 and 28 use matched course vector loop diagrams: a blank five-label
-annotation prompt, then its labeled carbon-balance answer. Slide 27 asks
+Current slide 18 uses an original course schematic, `carbon-and-carrier-routes.drawn.svg`.
+The 13B27 course overview supplied the starting set of routes. The new drawing places
+the Calvin cycle in the stroma beside interconnected thylakoid stacks. ATP and NADPH
+travel from the stromal side of the thylakoid membranes to the cycle. Separate arrows
+show the return of ADP plus inorganic phosphate and NADP+. The net product arrow
+labels G3P directly. The drawing simplifies scale and membrane transport.
+
+The optional 25-second check asks students to repair a student's claim about the origins
+of carbon in G3P and of released oxygen. Give students time to trace both paths before
+revealing the answer, then have them point to the two starting molecules. Lodish et al.,
+*Molecular Cell Biology*, 9th ed. (2021), Chapter 12, “Cellular Energetics,”
+“Review the Concepts,” questions 16 and 17, supplied the learning targets. Question 16
+addresses oxygen as a by-product of oxygenic photosynthesis. Question 17 addresses
+where photosynthesis stages occur and where sucrose forms. Sections 12.8–12.10 also
+support the compartment locations and reactions. The course scenario, wording, and
+artwork are original.
+
+Current slide 19, formerly slide 26, reuses
+`assets/lect14b-photo4-electron_flow/electron-linear.drawn.svg`, retaining the
+four numbered electron-flow facts. Current slides 5 and 6, formerly 27 and 28, use matched
+course vector loop diagrams. Slide 5 asks
 students to draw the loop and label 3 RuBP (5 C each), 3 CO2, and 6 G3P (3 C each) after fixation
 and reduction, with one G3P exported and five retained. Allow 60 seconds to write, 45 to compare,
-and 30 to revise. Slide 28 gives feedback: one G3P (3 C) leaves; five G3P (15 C) rebuild three
-RuBP (15 C), using 3 ATP. Later in the deck, current Djot source slide 29 uses
+and 30 to revise. On slide 6, one G3P (3 C) leaves and five G3P (15 C) rebuild three
+RuBP (15 C), using 3 ATP. Current slide 20, formerly slide 29, uses
 `assets/lect14d-photo6-dark_reactions/calvin-net-output.png`; the current Djot image list does
 not include the historical `calvin_cycle_carbon_balance.svg`. Speaker notes retain the 18-C
 accounting before branching. Historical Pearson footer and textbook-ID details refer to archived
@@ -210,35 +228,46 @@ defense. The case and worked answer are in [UNIT_2_STUDENT.md](../../practice/UN
 
 ### LECT14D
 
-- Current Djot course diagrams: slides 12, 14-15 use `calvin-fixation.drawn.svg`,
-  `calvin-reduction.drawn.svg`, and `calvin-regeneration.drawn.svg`; slides 26-28 use
-  `assets/lect14b-photo4-electron_flow/electron-linear.drawn.svg`,
-  `carbon-loop-question.drawn.svg`, and `carbon-loop-answer.drawn.svg`. The inventory marks
+- Current slides 4, 7, and 14 use `calvin-fixation.drawn.svg`, `calvin-reduction.drawn.svg`,
+  and `calvin-regeneration.drawn.svg` respectively. Slides 5 and 6 use
+  `carbon-loop-question.drawn.svg` and `carbon-loop-answer.drawn.svg`. Slide 19 uses
+  `assets/lect14b-photo4-electron_flow/electron-linear.drawn.svg`. The inventory marks
   these SVG placements as new drawings, which is the evidence for classifying them as course
   diagrams. The historical full-cycle map and old image-015 credit statements are not active
   placements and are omitted here.
 - The current Djot also places `calvin-net-output.png`, a crop of the lower part of OpenStax
   Figure 8.19, credited to Rao, Ryan, Tag, Fletcher and Hawkins (Texas A&M), CC BY-NC-SA 4.0.
-  Current source slide 25 uses
-  `assets/lect14d-photo6-dark_reactions/openstax-8-7-photosynthesis.jpg`, unchanged OpenStax
-  Figure 8.7 (SHA-256 matched in the refresh inventory), CC BY-NC-SA 4.0 including
-  NonCommercial. Source: [OpenStax section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis).
-- Unchanged OpenStax images: Figures 8.6 and 8.21 appear together at source slide 20 (Figure 8.21 credit: Rao, Ryan, and Tag, Texas A&M); Figure 8.7 appears at source slide 25. Each is CC BY-NC-SA 4.0 including NonCommercial. Direct sources: [section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis) and [section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules). Figure 8.6 has no creator credit printed in the supplied image.
-- Spinach RuBisCO at source slide 11 uses RCSB PDB 1RCX, Taylor and Andersson (1997), rendered with Goodsell OXillustrate; [RCSB PDB 1RCX](https://doi.org/10.2210/pdb1rcx/pdb). This is a rendered structure view, not source figure artwork.
+- Current slide 18 uses the original BIOL 301 course schematic
+  `assets/lect14d-photo6-dark_reactions/carbon-and-carrier-routes.drawn.svg` by Codex.
+  The formerly placed Figure 8.7 remains in the local assets with its archived provenance.
+  [OpenStax section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis).
+- Unchanged OpenStax Figures 8.6 and 8.21 appear together at current slide 16. Figure 8.21
+  credits Rao, Ryan, and Tag, Texas A&M. Figure 8.6 has no creator credit printed in the
+  supplied image. Both are CC BY-NC-SA 4.0 including NonCommercial.
+  [Section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis) and
+  [section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).
+- The spinach RuBisCO structure on slide 13 uses RCSB PDB 1RCX, Taylor and Andersson
+  (1997), rendered with Goodsell OXillustrate. [RCSB PDB 1RCX](https://doi.org/10.2210/pdb1rcx/pdb).
 
 ### LECT14E
 
-- Current Djot slides 7-8 use `assets/lect14e-photo7-c3_c4_plants/c4-spatial-capture.drawn.svg`;
-  slide 13 uses `c4-cam-when-where.drawn.svg`. These are current source references, with no
-  personal byline asserted; OpenStax sections 8.2-8.3 are process sources, not copied artwork.
-  Sources: [section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis)
+- Current slide 6 uses `assets/lect14e-photo7-c3_c4_plants/c4-spatial-capture.drawn.svg`.
+  Slide 9 uses `c4-cam-when-where.drawn.svg`. OpenStax sections 8.2–8.3 are process sources
+  for these course diagrams.
+  [Section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis)
   and [section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).
-- Current Djot source slides 12 and 14 use unchanged OpenStax Figure 8.20,
-  `openstax-8-20-cam-cacti.jpg`, photograph by Piotr Wojtkowski; slide 18 uses unchanged Figure
-  8.7, `openstax-8-7-photosynthesis.jpg`; slide 20 uses unchanged Figure 8.21,
-  `openstax-8-21-cell-energy-flow.png`. They are CC BY-NC-SA 4.0 including NonCommercial.
-  Source: [OpenStax section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).
-- Current Djot slide 9 uses `zea-leaf-bundle-sheath-400x-bcc.jpg`, the unchanged "Bundle Sheaths
+- An earlier source used unchanged OpenStax Figure 8.20 on then-slides 12 and 14,
+  `openstax-8-20-cam-cacti.jpg`, photograph by Piotr Wojtkowski. Current slide 16
+  uses unchanged Figure 8.21, `openstax-8-21-cell-energy-flow.png`. The two
+  figures are CC BY-NC-SA 4.0 including NonCommercial.
+  [OpenStax section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).
+- Current slide 14 uses the original BIOL 301 course schematic by Codex. It links to
+  the shared 14D asset, `assets/lect14d-photo6-dark_reactions/carbon-and-carrier-routes.drawn.svg`,
+  through a `repo:` reference. Then-slide 18 used unchanged OpenStax Figure 8.7,
+  `openstax-8-7-photosynthesis.jpg`. That archived file matches 14D's archived Figure 8.7
+  and retains the same source and credit.
+  [OpenStax section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis).
+- Current slide 7 uses `zea-leaf-bundle-sheath-400x-bcc.jpg`, the unchanged "Bundle Sheaths
   in Zea Leaf" micrograph by Berkshire Community College Bioscience Image Library, CC0;
   [Wikimedia source record](https://commons.wikimedia.org/wiki/File:Angiosperm_Morphology_Bundle_Sheaths_in_Zea_Leaf_(36808119403).jpg).
 
@@ -255,13 +284,18 @@ Prediction" feedback preserves conditional reasoning about water and temperature
 implying a universal C3/C4 yield ranking. Barkley and Major's question sequence grounds
 individual commitment, discussion, and revision.
 
-Current Djot artwork references are `c4-spatial-capture.drawn.svg` on source slides 7-8,
+The earlier reviewed artwork references were `c4-spatial-capture.drawn.svg` on source slides 7-8,
 `zea-leaf-bundle-sheath-400x-bcc.jpg` on slide 9,
 `openstax-8-20-cam-cacti.jpg` on slides 12 and 14,
 `c4-cam-when-where.drawn.svg` on slide 13,
 `openstax-8-7-photosynthesis.jpg` on slide 18, and
-`openstax-8-21-cell-energy-flow.png` on slide 20. These are the active filenames; the older
-`image_001.png` / `image_00*_recovered.*` archive references do not describe current Djot.
+`openstax-8-21-cell-energy-flow.png` on slide 20. Those filenames superseded the older
+`image_001.png` / `image_00*_recovered.*` archive references.
 The source review used PDF pages 2-6, 8-11, and 13-17 to check sequence and comparisons.
-Slide 19's comparison is native Djot text/table content; the former `image_006.jpg` and its
-Pearson footer are not current slide artwork.
+The comparison on current slide 15, formerly slide 19, uses a native Djot table.
+The earlier `image_006.jpg` carries a Pearson footer.
+
+Current slide 14 connects the shared diagram to the whole plant. Native text keeps
+CO2 entry through stomata, water supply from roots, and the use of fixed carbon for
+sucrose transport and starch storage. An optional oral recall cue asks students to trace
+one carbon atom from air through a stoma to G3P in the chloroplast stroma.

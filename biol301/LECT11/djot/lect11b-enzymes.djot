@@ -864,11 +864,20 @@ Response reduces the original deviation and returns the condition toward its reg
 
 @body
 
-![A hand-drawn pathway branches from O toward P and R, with red return arrows over earlier steps](assets/lect11b-enzymes/branched-feedback.drawn.svg)
+Q is abundant, but the cell still needs S. Point to the first enzyme used only to make Q. Why spare the shared step? (25 seconds)
 
-Dashed red loops mark end-product inhibition of earlier pathway enzymes.
+![E3 converts M to O. From O, the upper branch uses E4 to make P and E5 to make Q. The lower branch uses E6 to make R and E7 to make S.](assets/lect11b-enzymes/branched-feedback.drawn.svg)
+
+=> appear
+E4 converts O to P. Slowing E3 would cut the supply of O to both branches, including the one that makes S.
+
+@citation
+
+Original BIOL 301 course illustration. Question adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) (CC BY 4.0).
 
 @speaker-notes
+
+Give students 25 seconds to point before revealing the answer. If they choose E5, have them trace back to the first step on the Q branch.
 
 Show the next isoleucine figure. Then jump to Key Takeaways. The Study Route has chemical reactions, cooperativity, and extra summary figures for later.
 
@@ -876,15 +885,19 @@ Show the next isoleucine figure. Then jump to Key Takeaways. The Study Route has
 
 @image
 
-![Feedback inhibition by isoleucine](assets/lect11b-enzymes/feedback-inhibition-openstax-6-21.jpg)
+![Threonine occupies the catalytic site of threonine deaminase. Solid arrows lead through an intermediate to isoleucine. A dashed arrow shows isoleucine binding a separate allosteric site on the same enzyme.](assets/lect11b-enzymes/isoleucine-feedback.drawn.svg)
 
 @caption
 
-The pathway diagram shows how end-product feedback limits further production of isoleucine.
+In allosteric feedback, isoleucine binds threonine deaminase and slows its activity. The amount of enzyme stays the same.
 
 @citation
 
-A. Rao, K. Ryan, A. Tag, J. Hawkins, and S. Fletcher, Texas A&M; OpenStax, _Biology 2e_, CC BY-NC-SA 4.0. Access for free at openstax.org.
+Original BIOL 301 course illustration.
+
+@speaker-notes
+
+Ask students to point to the site that responds first as isoleucine builds up. Wait 20 seconds. Isoleucine binds at the allosteric site. Binding lowers the activity of the enzyme already there.
 
 === layout: section
 

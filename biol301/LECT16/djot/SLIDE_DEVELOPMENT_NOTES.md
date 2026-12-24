@@ -74,7 +74,7 @@ for College Faculty*, "Asking Students Questions."
 
 The source PDF locator is `lect16c-Chapter_8-11-REVIEW.pdf` in
 `biol301/old/Current-Unit_2-Spring_2024/`. It provides historical slide sequence and source
-context; active image placements and credits are listed in the 2026 reconciliation below.
+context. The Spring 2027 course pass below records the active OpenStax placements and credits.
 Galluzzi et al. (2018), NCCD recommendations, *Cell Death & Differentiation* 25:486-541,
 [terminology review](https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/), supports the cell-death
 terminology. Autophagy is recycling that often supports survival; vacuole counts alone do not
@@ -120,13 +120,27 @@ note cue to identify them.
   The electron transfer claim now requires a gradient prediction, and the messenger claim asks
   what happens when the measured response needs an inactive kinase. The reference section
   retains selected energy, pathway and update examples with exact figure credits from the
-  current OpenStax captions. Active figures 6.21, 7.14, 8.6, 8.7, 8.14, 8.16, 8.17 and
-  8.19 carry linked CC BY-NC-SA 4.0 and access text. Figure 8.14's alt text now describes the
+  current OpenStax captions. Active figures 8.6, 8.14, 8.17 and 8.19 carry linked
+  CC BY-NC-SA 4.0 and access text. Figure 8.14's alt text now describes the
   pigment structures and absorption curves. The former 7.7-7.9 composite and uncited NAD redox
   screenshot are retired from this review. The diagnostic claims and timing data use editable
   Djot tables. The PLOS panel A appears in 16B5 only. Assets from the earlier review are
   retained locally. The assembled figure placements, including image captions and answer
   visibility, remain for joint ODP/PDF review.
+- **16C16, Feedback Inhibition.** The original BIOL 301 drawing `isoleucine-feedback.drawn.svg`
+  comes from 11B74 via `repo:`. Have students use the allosteric binding arrow to explain why
+  the first reaction slows before the amount of enzyme changes. Return to claim A and connect
+  enzyme activity to the activation barrier. The former image `re16-slide026-refresh.jpg` was
+  OpenStax *Biology 2e* Figure 6.21 by Rao, Ryan, Tag, Hawkins, and Fletcher, Texas A&M.
+  [OpenStax section 6.5](https://openstax.org/books/biology-2e/pages/6-5-enzymes),
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- **16C18, Electron Transport and the Proton Gradient.** The original BIOL 301 drawing
+  `respiration-routes.drawn.svg` comes from 12B11 via `repo:`. To revisit claim B, ask students
+  to trace the route through ATP synthase and predict ATP output if protons return through a
+  leak while oxygen use continues. The former image `re16-slide051-refresh.png` was OpenStax
+  *Biology 2e* Figure 7.14 by Rao, Ryan, Fletcher, and Tag, Texas A&M.
+  [OpenStax section 7.4](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation),
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 - **16C, Carbon Oxidation and Glycolysis.** Source slides 19 and 20 use original BIOL 301
   drawings shared with [Lecture 11C](../../LECT11/djot/SLIDE_DEVELOPMENT_NOTES.md).
   [Carbon oxidation](assets/lect16c-chapter_8-11-review/carbon-oxidation.drawn.svg) shows the
@@ -138,4 +152,21 @@ note cue to identify them.
   and Rao and Ryan, Texas A&M, for `re16-slide043-refresh.png`
   ([OpenStax Figure 7.7](https://openstax.org/books/biology-2e/pages/7-2-glycolysis)). Both
   raster figures carry [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- **16C30, Two Stages of Photosynthesis.** The original BIOL 301 drawing
+  `carbon-and-carrier-routes.drawn.svg` comes from 14D18 via `repo:`. To revisit claim C, ask
+  students to trace both carrier arrows into the cycle and predict what happens to carbon
+  reduction if NADPH delivery stops while ATP is still available. The former image
+  `re16-slide069-refresh.jpg` was OpenStax *Biology 2e* Figure 8.7 by Rao, Ryan, Fletcher,
+  Hawkins, and Tag, Texas A&M.
+  [OpenStax section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis),
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- **16C34, Photosystem II.** The original BIOL 301 drawing `psii-structural-context.drawn.svg`
+  comes from 13D6 via `repo:` and also appears on 13D24. It shows one photon absorbed by an
+  antenna pigment, a dashed excitation path to P680, and a solid electron transfer to the primary
+  acceptor. Ask students to identify the step that would stop if the acceptor could not receive
+  the electron, then connect that step to the source of NADPH in claim C. The former image
+  `re16-slide081-refresh.png` was OpenStax *Biology 2e* Figure 8.16 by Rao, Ryan, Fletcher,
+  and Hawkins, Texas A&M.
+  [OpenStax section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis),
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 

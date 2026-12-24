@@ -56,11 +56,20 @@
 - Figure provenance - source PDF pages 29, 31, and 44 support the recovered activation-energy and
   temperature/pH figures. The four progressive `cycle-owned-stage-{1,2,3,4}.drawn.svg` graphics
   are original course drawings retained as separate editable placements. Current course-authored
-  SVGs replace earlier legacy raster placements. The isoleucine figure immediately after
-  "Feedback Inhibition In A Pathway" is `feedback-inhibition-openstax-6-21.jpg`, OpenStax
-  Biology 2e Figure 6.21, "Feedback Inhibition." Its credit names Rao, Ryan, Tag, Hawkins, and
-  Fletcher, Department of Biology, Texas A&M University, under CC BY-NC-SA 4.0, including
-  NonCommercial. [OpenStax Biology 2e, section 6.5](https://openstax.org/books/biology-2e/pages/6-5-enzymes).
+  SVGs replace earlier legacy raster placements.
+- On 11B73, "Feedback Inhibition In A Pathway" gives students 25 seconds to point to E4, the first
+  enzyme on the Q branch, and explain why slowing E3 also limits S. Show the feedback on a click.
+  The question adapts the committed-step item in Neil R. Voss's *Biology Problems*,
+  `problems/biochemistry-problems/enzymes/feedback_splitting_pathway.py`, lines 98-143
+  ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The simplified branch schematic
+  `branched-feedback.drawn.svg` is an independent original BIOL 301 drawing.
+- On 11B74, `isoleucine-feedback.drawn.svg` is an original BIOL 301 drawing of threonine deaminase
+  with a catalytic site and a separate allosteric pocket. Use the binding arrow to explain why
+  isoleucine reduces activity of existing enzyme. 24B10 and 16C16 use the same SVG via `repo:`.
+  The former 11B74 image, `feedback-inhibition-openstax-6-21.jpg`, was OpenStax *Biology 2e*
+  Figure 6.21, by Rao, Ryan, Tag, Hawkins, and Fletcher, Department of Biology, Texas A&M
+  University. [OpenStax section 6.5](https://openstax.org/books/biology-2e/pages/6-5-enzymes),
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 - Transfer - the 11B case and key are in [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md)
   and [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md).
 
@@ -92,9 +101,10 @@
   to Lecture 12B for stage, location, and result matching. It is not a glycolysis arithmetic
   match. This prompt is instructor-written and makes no BPQ adaptation claim.
 - BPQ adaptation - `GAPDH in BIOL 301` (11C24) follows the step-6 image. Its four-panel task
-  places original BIOL 301 structure drawings for 3-PG, GAP, and 1,3-BPG above an editable
-  prompt to write their abbreviations in pathway order with arrows and circle the arrow where
-  NADH forms. This adapts the glycolysis structure-order task in
+  places original BIOL 301 structure drawings for 3-PG, GAP, and 1,3-BPG around an editable
+  lower-right prompt. It asks students to write their abbreviations in pathway order with
+  arrows and circle the arrow where NADH forms. This adapts the glycolysis structure-order
+  task in
   `problems/ordering/biochemistry/glycolysis.yml`. The key orders GAP -> 1,3-BPG -> 3-PG and
   identifies the first arrow as the step where NADH forms. At this step, GAPDH oxidizes GAP to
   1,3-BPG as NAD+ is reduced to NADH. The question adaptation credits Neil R. Voss and Biology
@@ -134,10 +144,10 @@
   [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 - New course diagrams: `redox-leo.drawn.svg`, `sodium-chlorine-transfer.drawn.svg`, `isomerase-industry.drawn.svg`, `gap-energy-profile.drawn.svg`, and `thioester-coupling.drawn.svg` are original course drawings. They explain the redox mnemonic, ionic transfer, industry process, free-energy profile, and coupling, respectively; no third-party artwork is embedded. No license is claimed for a source concept alone.
 - Molecule figures on slides 36 and 95-97: first-party vector renderings, not published figure art. Quiz intermediates were rendered from exact SMILES chemistry inputs in Ferrum and saved as CDML; stereobonds were added from SMILES stereochemistry. The structures preserve near-neutral carboxylates/phosphate oxyanions, the 1,3-bisphosphoglycerate acyl phosphate, and matching alpha anomers. Nicotine, NAD+/NADH, and FAD/FADH2 use RDKit renderings; only the redox-active cofactor ring is shown for NAD and FAD, with R indicating the attached ribose/ribityl remainder. No PubChem image pixels were copied. PubChem CIDs are structure references; source-specific terms for cached records were not verified, so these redraws are not described as CC licensed. Exact direct links and each CID are in `assets/lect11c-glycolysis/mol11-notes.md` and `mol11-redox-notes.md`.
-- The remaining focus views, Figures 7.8-7.9 step panels, respiration-stage view, NAD redox view,
-  and electron-transport view use OpenStax-derived raster or vector wrapper media with on-slide
-  citations. The nine embedded-image SVG wrappers retain source media and transparent canvas.
-  Steps 1-8 and 10 carry OpenStax attribution. Step 9 remains the course drawing.
+- The remaining focus views, Figures 7.8-7.9 step panels, respiration-stage view, and NAD redox
+  view use OpenStax-derived raster or vector wrapper media with on-slide citations. The nine
+  embedded-image SVG wrappers retain source media and transparent canvas. Steps 1-8 and 10 carry
+  OpenStax attribution. Step 9 remains the course drawing.
 - Step 7 and 10 comparisons are new course-authored prompts using only the relevant donor and ATP hydrolysis values from Lucien Bettendorff and Pierre Wins (2026), [Table 2](https://doi.org/10.3390/molecules31020242), *Molecules* 31, 242 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Values are standard biochemical hydrolysis free energies at pH 7 and 298 K, not actual cellular free energies. Reversing ATP hydrolysis and adding donor hydrolysis estimates standard transfer changes of -18.9 kJ/mol for step 7 and -31.4 kJ/mol for step 10; actual values depend on conditions. Each prompt precedes its step figure and answer. The familiar course practice and instructor key below provide the standalone transfer.
 
 - Transfer - the 11C case and key are in [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md)
@@ -152,5 +162,12 @@
 
   `maltase-cycle`, `substrate-approaches`, `competitive-inhibitor`, `sucrose-sucrase`, `energy-barrier`, `energy-paired`, `product-formation`, `temperature-ph`, `pepsin-chymotrypsin-ph`, `ph-optimum`, `temperature-optimum`, `temperature-denaturation`, `albumen-denaturation-sequence`, `protein-refolding`, `allosteric-site`, `inhibitor-comparison`, `pathway-regulation`, `metabolic-network-v2`, `protein-association-allosteric`, `allosteric-states`, `allosteric-cooperativity-source-labels`, `cooperative-binding`, `allosteric-regulator-states`, `caspase-states-v2`, `feedback-control`, `branched-feedback`, `metabolic-network-organisms-v2`, `metabolic-network-human-v2` (all `.drawn.svg` in `assets/lect11b-enzymes/`). Production records: `_temp/biol301_refresh/public/full/11Bfirst/notes.md`, `11Blast/notes.md`, and `11Bcycle/notes.md`. The records support course authorship, not an individual byline; some art predates this pass.
 - The two cat placements use the unmodified photograph "Siamés gata" by AnuPrieto, Wikimedia Commons, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Siam%C3%A9s_gata.jpg. It replaces the previously held schematic based on an unidentified source photo. The visible face, ears, forelimb and tail are described; not all paws are visible. See `_temp/recording/res11/report.md` for verified provenance.
-- The electron transport placement uses the complete OpenStax Biology 2e section 7.4 Figure 7.14 by A. Rao, K. Ryan, S. Fletcher, and A. Tag, Texas A&M, CC BY-NC-SA 4.0, https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation. The current source image and its mask were extracted from local official PDF page 222 and combined without crop, redraw or label changes. The ATP glow at the extreme right appears clipped in the source; inspect it at actual presentation size.
-- Correction to the earlier Figure 7.19 note: the current 7.19 caption has no individual creator credit. Mikael Häggström is credited for Figure 7.18, not 7.19. Figure 7.7 credits Rao and Ryan, Figure 7.2 Ryan, Rao, and Fletcher, and Figure 6.21 Rao, Ryan, Tag, Hawkins, and Fletcher, all Texas A&M; the corresponding visible credits were corrected. See `_temp/recording/OS69/report.md`.
+- On 11C55, students find the FAD bound inside Complex II and trace electrons from succinate to
+  coenzyme Q, the first carrier shared with the NADH route. The original BIOL 301 illustration
+  `respiration-routes.drawn.svg` comes from 12B11 via `repo:` and also appears on 16C18.
+  The former 11C55 image was OpenStax *Biology 2e* Figure 7.14 by A. Rao, K. Ryan, S. Fletcher,
+  and A. Tag, Texas A&M. Its image and mask came from page 222 of the local official PDF and were
+  combined without crop, redraw or label changes.
+  [OpenStax section 7.4](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation),
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- Correction to the earlier Figure 7.19 note: the current 7.19 caption has no individual creator credit. Mikael Häggström is credited for Figure 7.18, not 7.19. The earlier caption corrections also credited Rao and Ryan for Figure 7.7, Ryan, Rao, and Fletcher for Figure 7.2, and Rao, Ryan, Tag, Hawkins, and Fletcher for the former Figure 6.21 placement, all Texas A&M. See `_temp/recording/OS69/report.md`.

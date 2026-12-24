@@ -29,7 +29,7 @@ snapshot has 3,356 physical slides and 1,516 image placements. The 26 logistics 
 130 of those placements, with four shared course illustrations and one class QR per deck.
 
 The 73 academic and writing masters contain 1,386 image placements, including 1,367 visible and
-19 hidden, across 1,169 distinct digests and 1,254 evidence components, with 74 composite digests.
+19 hidden, across 1,167 distinct digests and 1,252 evidence components, with 74 composite digests.
 The academic masters account for 1,354 placements, including 1,335 visible and 19 hidden. The
 writing masters add 32 visible placements. The reconciliation found no missing, unmatched, stale,
 or unresolved placements. The
@@ -74,54 +74,47 @@ For Spring 2027 W2, students must run their chosen paper through
 [Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). They email one PDF for
 approval. The instructor also checks submitted papers with Paper snapshot.
 
-## Original illustrations and BPQ checks
+## Illustrated knowledge checks
 
-Seven BPQ questions with figures are integrated into live lecture slides across all three units.
-Six show the answer on a click. In 22C, students predict the amino acid on slide 26 and check it on
-slide 28. Students identify the bond that gives way in sweat evaporation (02C9), trace a
-plasmodesma and compare it to a gap junction (07D10), order three glycolysis intermediates (11C24),
-distinguish fermentation evidence
-from bubbles (12C4), calculate the 100-fold proton concentration ratio at pH 6 vs. 8 (14C5), read
-5' to 3' to match UUC in the A site to Phe (22C26/28), and repair a germ-layer trio (25C7).
-New original drawings cover evaporation, the 12C4 gas-in-dough-and-water schematic
-`gas-in-dough-and-water.drawn.svg`, and the proton challenge and correction. The GAPDH check reuses
-three Ferrum structures. The optional
-[proton-flow practice](../../../biol301/practice/TRACE_PROTON_FLOW.md) includes its key. These
-changes do not alter packet IDs or counts.
+The pass adds or refines 17 illustrated checks in 17 lecture decks across all three units. Teach
+16 within the timed blocks and offer 14D18 as an optional after-class self-check. Give students time
+to commit and point to evidence. Sixteen answers appear on a click, including the synapse answer
+on 15B10 and the optional 14D18 answer. For tRNA, advance from 22C26 through the divider on 22C27
+to the feedback on 22C28.
 
-Use the 14C challenge and correction as the model. Students correct the arrows and locate ATP
-formation by naming compartments, then connect downhill H+ flow to ATP synthesis. The
-[14C3 challenge SVG](../../../biol301/LECT14/djot/assets/lect14c-photo5-chemiosmosis/proton-route-challenge.drawn.svg),
-[14C4 correction SVG](../../../biol301/LECT14/djot/assets/lect14c-photo5-chemiosmosis/proton-route-correction.drawn.svg),
-and the optional proton-flow practice use the same model.
+- Eight BPQ adaptations cover sweat evaporation (02C9), cell junctions (07D10), branch-specific
+  enzyme inhibition (11B73), glycolysis intermediates (11C24), fermentation evidence (12C4), the
+  100-fold H+ concentration ratio (14C5), UUC and Phe (22C26/28), and germ layers (25C7).
+- Nine original BIOL 301 cases use learning targets from local textbook questions. Students
+  predict confocal blur (06C19), locate a break on the intracellular side (07C9), compare NADH
+  and succinate entry (12B11), move an enzyme label to the stroma (13B13), trace carbon in G3P
+  and the source of O2 (14D18), predict binding after transmitter release stops (15B10),
+  distinguish chromosome count from genome size (17B11), predict the loss of allosteric
+  inhibition (24B10), and trace phosphate after a kinase stops (25B9).
 
-The next three briefs cover nine visible placements and four distinct image digests. Keep
-credited OpenStax figures where they teach the idea better. Use real research figures for
-questions about observed evidence.
+Eight new editable course drawings and seven revisions to existing drawings span 25 placements
+on existing slides. Course art replaces 14 external artwork placements. On the separate 14C3/4
+warm-up, have students correct the arrows before connecting downhill H+ flow to ATP synthesis.
+The optional [proton-flow practice](../../../biol301/practice/TRACE_PROTON_FLOW.md) uses the same
+model and includes a key. The deck development notes document question sources and figure credits.
 
-- **Respiration owner.** Draw one inner-membrane SVG for the Fig. 7.14 comparison on 11C55, 12B11,
-  and 16C18 (two digests). Start from 12B33's electron-transport diagram and 12B10's gradient
-  diagram. Ask students to trace electrons from NADH and succinate to coenzyme Q and mark the
-  proton routes. They should show H+ pumping by complexes I, III, and IV, electron transfer
-  through II without H+ pumping, and H+ returning through ATP synthase to the matrix. Keep the
-  12B leak diagnosis.
-- **Feedback inhibition owner.** Draw one SVG of threonine-to-isoleucine feedback for the Fig. 6.21
-  comparison on 11B74, 24B10, and 16C16. Show the first enzyme's allosteric site apart from its
-  catalytic site. Ask what changes first when isoleucine builds up. Students should point to
-  allosteric binding and explain why enzyme activity falls while enzyme amount stays the same.
-  If 11B73 needs a branch prediction, adapt the local BPQ `feedback_splitting_pathway.py` there.
-- **Photosynthesis owner.** Draw one chloroplast SVG from 13B27's completed overview for the
-  Fig. 8.7 comparison on 14D18, 14E14, and 16C30. Distinguish the thylakoid and stroma. Ask
-  students to trace carbon to G3P and mark the source of released O2. They should identify CO2
-  as the carbon source, ATP as the energy input, NADPH as the electron donor to the cycle,
-  and H2O as the source of O2.
+- **Feedback inhibition.** The shared isoleucine diagram on 11B74, 16C16, and 24B10 shows
+  threonine at the catalytic site and isoleucine at a separate allosteric site. Ask how binding
+  changes the activity of the enzyme already present.
+- **Respiration.** The shared inner-membrane diagram on 11C55, 12B11, 13D22, and 16C18 uses
+  solid arrows for electrons and dashed arrows for H+. The electron paths join at Q. FAD remains
+  bound in Complex II, and O2 accepts electrons at Complex IV to form water. I, III, and IV pump
+  H+, and ATP synthase is the route back to the matrix. Use this distinction in the 12B leak case.
+- **Photosynthesis.** The shared chloroplast diagram on 14D18, 14E14, and 16C30 traces carbon
+  from CO2 to one net G3P and O2 back to water. It places the Calvin cycle in the stroma and shows
+  ATP and NADPH delivery from the thylakoid. ADP plus inorganic phosphate and NADP+ return on
+  separate paths.
+- **Photosystem II.** Two revised course drawings cover 13D6, 13D8, 13D23, 13D24, and 16C34.
+  On 13D6, 13D24, and 16C34, follow excitation energy to P680 and one electron to the primary
+  acceptor. On 13D8 and 13D23, trace replacement electrons from water.
 
-Each subject owner delivers their SVG and a prompt with feedback for their lecture slides. One
-integrator handles the shared 16C deck, Lecture 11 notes, and the credit and placement audit.
-At handoff, check that the prompt and figure appear first and the feedback appears after
-students have time to give an answer and point to a mark that supports it. Keep the figure
-visible for feedback and compare legibility with the current figure. Record artwork credit
-separately from BPQ credit.
+During a review, ask students to sketch the NADH and succinate entry points from memory. Check
+whether they keep the proton routes distinct before showing the shared figure again.
 
 ## Review before release
 

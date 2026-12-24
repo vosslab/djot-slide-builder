@@ -35,10 +35,24 @@
   (2016)](https://pubmed.ncbi.nlm.nih.gov/27508873/). Porter's follow-up
   ["Do humans have functional UCP1 in BAT mitochondria?" section (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5477712/)
   supplies context for the assay.
-- Figure 7.14 is unchanged and now appears under "Where Do The Electrons Go?"
-  with Rao, Ryan, Fletcher and Tag credited. The slides link to the free book.
-  Full OpenStax attribution: Access for free at
-  https://openstax.org/books/biology-2e/pages/1-introduction.
+
+### Electron routes at 12B11
+
+- "Where Do The Electrons Go?" gives students 25 seconds to trace equal electron
+  pairs from NADH and succinate to coenzyme Q. They identify which route drives
+  less proton pumping and point to the pump it skips. The click reveals that
+  succinate enters at II and skips pump I. Both routes use III and IV. The proton
+  leak case comes next.
+- The prompt takes its learning goal from Lodish et al. (2021), *Molecular Cell
+  Biology*, 9th ed., chapter 12, "Cellular Energetics," Review the Concepts,
+  question 10. The course question asks for qualitative evidence from the new
+  diagram. Sections 12.6 and 12.7 support the route and coupling. The question
+  uses original wording and omits the textbook exercise's ATP yield estimates.
+- The diagram separates solid electron-transfer arrows from dashed proton
+  arrows. FAD stays inside Complex II. Both inputs feed membrane-soluble Q.
+  Cytochrome c sits on the intermembrane-space side, and ATP forms at the
+  matrix-facing head of ATP synthase. The schematic shows directions and
+  compartments. Arrow counts carry no stoichiometric information.
 
 ### Pre-redesign reference and provenance
 
@@ -80,19 +94,22 @@ continues to apply where the figures are used in the new sequence.
   pyruvate-processing and citric-acid-cycle placements are rebuilt with the named `tca_refresh`
   assets listed below. The [active artwork credits](#active-artwork-credits) record the cycle
   drawings' scientific reference and the fitted cards' current placements.
-  The deck retains its source slots, hidden glycolysis activity, prompts, and reveal. OpenStax
-  Figure 7.14 remains at source slide 37. The free-energy profile was replaced by
-  `assets/lect12b-respiration/drawn/free-energy-staircase.drawn.svg`.
+  The deck retains its source slots, hidden glycolysis activity, prompts, and reveal.
+  OpenStax Figure 7.14 appeared at historical source slide 37 and then at 12B11
+  before the course's electron-route drawing replaced it. The file remains at
   `assets/lect12b-respiration/openstax-7-4-oxidative-phosphorylation.png`. Its source is
   `biol301/old/OpenStax/biology-2e/7-4-oxidative-phosphorylation.docx`, member
   `word/media/rId46.so` (SHA-256
   `525f58c1542452491affc59a648a33c59449b3745eebc4deac9ece2bff8eb7e5`). The local
   `biol301/old/OpenStax/Biology-2e_-_WEB.pdf`, page 222 (printed page 202), identifies it as
   Figure 7.14 and credits Rao, Ryan, Fletcher, and Tag of Texas A&M University; page 4 gives
-  the CC BY-NC-SA 4.0 attribution terms.
+  the CC BY-NC-SA 4.0 attribution terms. Access for free at
+  https://openstax.org/books/biology-2e/pages/1-introduction.
+  The free-energy profile was replaced by
+  `assets/lect12b-respiration/drawn/free-energy-staircase.drawn.svg`.
 - Current Djot source references include the 11 active glycolysis cards under
   `assets/lect12b-respiration/original/`, pyruvate and cycle refresh diagrams under
-  `assets/lect12b-respiration/tca_refresh/`, OpenStax Figure 7.14, electron transport and
+  `assets/lect12b-respiration/tca_refresh/`, electron transport and
   chemiosmosis diagrams under `drawn/`, and the ATP synthase structure under `original/`.
   The `12Btca` refresh inventory maps slide placements and files; the formerly recovered
   Pearson cycle and pyruvate figures are not the current active references.
@@ -103,10 +120,12 @@ continues to apply where the figures are used in the new sequence.
   original schematic labels F0 in the membrane and the F1 catalytic head on the matrix side.
 ### Active artwork credits
 
-- Current Djot source slide 37 uses `assets/lect12b-respiration/openstax-7-4-oxidative-phosphorylation.png`,
-  unchanged OpenStax *Biology 2e* Figure 7.14, credited to Rao, Ryan, Fletcher, and Tag
-  (Texas A&M University), CC BY-NC-SA 4.0 including NonCommercial. Source:
-  [OpenStax section 7.4](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation).
+- Current Djot source slide 11 uses the original BIOL 301 illustration
+  [respiration-routes.drawn.svg](assets/lect12b-respiration/drawn/respiration-routes.drawn.svg).
+  SHA-256 `f97fecc0d8d46ba993580e645e26c8885e4571243033b71d2794f199317c8079`.
+  The diagram develops the course's electron transport and gradient schematics.
+  All marks are original vectors and editable SVG text. The figure was inspected
+  at 760 and 1180 pixels wide with librsvg. The course credit covers this drawing.
 - Current Djot source slides 9-15, 17-22, 24-26, and 28-30 use course diagrams including
   `assets/lect12b-respiration/tca_refresh/pyruvate-oxidation.drawn.svg`,
   `cycle-overview.drawn.svg`, `carbon-fate.drawn.svg`, `step-1.drawn.svg` through
@@ -149,8 +168,17 @@ continues to apply where the figures are used in the new sequence.
 
 ### Gas in dough and sparkling water
 
-- Slide 4 uses the course-original schematic [gas-in-dough-and-water.drawn.svg](assets/lect12c-fermentation/gas-in-dough-and-water.drawn.svg). It compares gas pockets trapped in risen yeast dough with CO~2~ bubbles escaping sparkling water. The starting height is a visual reference, not measured data. The drawing shows gas retention and release; it cannot identify how the yeast produced CO~2~.
-- The slide adapts the fermentation classification bank at `problems/multiple_choice_statements/biotechnology/fermentation.yml`. Students identify the sample that traps gas and rises, then judge whether bubbles establish alcoholic fermentation and name another supporting product. Ethanol supports alcoholic fermentation because yeast can also release CO~2~ by respiration. The slide's Biology Problems adaptation credit is separate from this course-original figure.
+- Slide 4 uses the course-original schematic
+  [gas-in-dough-and-water.drawn.svg](assets/lect12c-fermentation/gas-in-dough-and-water.drawn.svg).
+  It compares gas pockets trapped in risen yeast dough with CO2 bubbles escaping sparkling
+  water. The starting height is a visual reference, not measured data. The schematic shows
+  gas retention and release; it does not identify how yeast produced the gas.
+- The slide adapts the fermentation classification bank at
+  `problems/multiple_choice_statements/biotechnology/fermentation.yml`. Students identify the
+  sample that traps gas and rises, then judge whether bubbles establish alcoholic fermentation
+  and name another supporting product. Yeast respiration can also yield CO2, while ethanol
+  provides additional evidence for alcoholic fermentation. The slide's Biology Problems
+  adaptation credit is separate from this course-original figure.
 
 ### Pre-redesign reference and provenance
 

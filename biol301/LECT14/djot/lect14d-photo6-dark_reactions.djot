@@ -284,27 +284,29 @@ Which statement best describes the relationship between photosynthesis and respi
 
 [Answer\: B]{color=red}
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Light Reactions Supply The Calvin Cycle
 
-@left
+@body
 
-![Chloroplast overview with light reactions and Calvin cycle](assets/lect14d-photo6-dark_reactions/openstax-8-7-photosynthesis.jpg)
+![A chloroplast has stacked thylakoid membranes at left and a Calvin cycle in the stroma at right. Light and water arrows enter the light reactions, and an oxygen arrow exits. A carbon dioxide arrow enters the Calvin cycle, and a net G3P arrow exits. ATP and NADPH arrows point toward the cycle. ADP plus inorganic phosphate and NADP+ arrows point toward the thylakoid membranes.](assets/lect14d-photo6-dark_reactions/carbon-and-carrier-routes.drawn.svg)
 
-@right
+A student traces both the carbon in G3P and the released O~2~ back to CO~2~. Which route needs a correction? Trace both paths. (25 seconds)
 
-- *Light reactions* split water, release oxygen and produce ATP and NADPH.
-- In the stroma, the cycle fixes 3 CO~2~ in three turns. It yields one net G3P.
-- ADP and NADP^+^ return to the light reactions.
+=> appear
+
+Three CO~2~ supply the carbon in one net G3P. The released O~2~ comes from H~2~O split in the light reactions.
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org. Rao, Ryan, Tag, Fletcher & Hawkins.
+Original BIOL 301 course schematic by Codex.
 
 @speaker-notes
 
-Full credit: Rao, Ryan, Fletcher, Hawkins, Tag (Texas A&M). OpenStax Biology 2e (CC BY-NC-SA 4.0). Access for free at https://openstax.org.
+Use this as an optional self-check. Give students 25 seconds to trace both routes before revealing the answer. Keep the figure visible and have students point to both starting molecules. The Calvin cycle fixes three CO~2~ in three turns. It yields one net G3P.
+
+ATP supplies energy to the cycle. NADPH supplies electrons. ADP, P~i~, and NADP^+^ return to the light reactions. ATP and NADPH form on the stromal side of the thylakoid membrane.
 
 === layout: big-image
 

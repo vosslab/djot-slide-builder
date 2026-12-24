@@ -1,13 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1086" height="576" viewBox="7 7 1086 576" role="img" aria-labelledby="title desc">
-<title id="title">Confocal optical sectioning with a pinhole</title><desc id="desc">A schematic path shows fluorescence from the focal plane passing through a pinhole to a detector. Out-of-focus light is blocked. The specimen model is not microscopy evidence.</desc>
-<defs><marker id="ab" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#266da2"/></marker></defs><style>text{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#172b3a}.label{font-size:23px}.small{font-size:19px}</style>
-<rect x="18" y="18" width="1064" height="554" rx="18" fill="#f7fafb" stroke="#c8d7dc" stroke-width="2"/>
-<rect x="60" y="150" width="250" height="310" rx="14" fill="#e9f2f4" stroke="#6f8b96" stroke-width="3"/><text x="104" y="132" class="label" font-weight="700">Thick specimen</text>
-<line x1="82" y1="240" x2="288" y2="240" stroke="#9ab1ba" stroke-width="2" stroke-dasharray="8 7"/><line x1="82" y1="350" x2="288" y2="350" stroke="#9ab1ba" stroke-width="2" stroke-dasharray="8 7"/><rect x="78" y="288" width="214" height="48" rx="10" fill="#d7eeee" stroke="#187c8d" stroke-width="3"/><text x="96" y="318" class="small" font-weight="700">selected focal plane</text>
-<g fill="#d28d26" stroke="#955f19" stroke-width="2"><circle cx="128" cy="205" r="9"/><circle cx="224" cy="270" r="9"/><circle cx="180" cy="314" r="9"/><circle cx="256" cy="392" r="9"/></g><text x="91" y="491" class="small">Fluorescent labels emit light</text>
-<path d="M180 314L412 222L446 222M180 314L412 360L446 360" fill="none" stroke="#266da2" stroke-width="5" marker-end="url(#ab)"/><path d="M128 205L415 155L474 155M256 392L415 428L474 428" fill="none" stroke="#c16b33" stroke-width="4" stroke-dasharray="10 8"/>
-<text x="329" y="192" class="small" fill="#266da2">in focus</text><text x="328" y="139" class="small" fill="#c16b33">out of focus</text><rect x="450" y="130" width="26" height="330" rx="6" fill="#dbe5e8" stroke="#476572" stroke-width="3"/><rect x="445" y="286" width="36" height="51" fill="#f7fafb" stroke="#476572" stroke-width="3"/><text x="407" y="492" class="label" font-weight="700">Pinhole</text>
-<path d="M480 311L718 311" fill="none" stroke="#266da2" stroke-width="6" marker-end="url(#ab)"/><text x="520" y="290" class="small" fill="#266da2">focused light passes</text><path d="M477 172L626 221M477 417L626 368" fill="none" stroke="#c16b33" stroke-width="4" stroke-dasharray="10 8"/><line x1="657" y1="92" x2="657" y2="497" stroke="#c16b33" stroke-width="5"/><path d="M626 295L688 327M688 295L626 327" stroke="#c16b33" stroke-width="5"/><text x="587" y="531" class="small" fill="#a6532a">out-of-focus light blocked</text>
-<rect x="768" y="246" width="78" height="130" rx="12" fill="#d8e5f0" stroke="#266da2" stroke-width="3"/><path d="M786 343L828 279L828 343Z" fill="#8eb5d1" stroke="#266da2" stroke-width="2"/><text x="755" y="411" class="label" font-weight="700">Detector</text><path d="M718 311L763 311" fill="none" stroke="#266da2" stroke-width="5" marker-end="url(#ab)"/>
-<text x="878" y="267" class="small">Scan the specimen</text><text x="878" y="294" class="small">plane by plane to</text><text x="878" y="321" class="small">build a clearer</text><text x="878" y="348" class="small">3-D view.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="595" height="292" viewBox="5 2 595 292" role="img" aria-labelledby="confocal-opening-title confocal-opening-desc">
+  <title id="confocal-opening-title">Light spots at the detection pinhole</title>
+  <desc id="confocal-opening-desc">Two front views of the same pinhole size. The compact spot
+    from B fits inside the opening. The broader spot from A or C overlaps the opaque plate.
+    Its center passes through the opening and its outer part is blocked.</desc>
+  <style>
+    text { font-family: 'Atkinson Hyperlegible Next', sans-serif; font-size: 23px; fill: #172b3a; }
+    .point-label { font-size: 26px; font-weight: 700; }
+    .plate { fill: #375361; }
+    .opening { fill: #ffffff; stroke: #172b3a; stroke-width: 2.5; }
+    .leader { fill: none; stroke: #476572; stroke-width: 2.5; }
+  </style>
+  <defs>
+    <radialGradient id="confocal-opening-focused-light">
+      <stop offset="0" stop-color="#c4640b"/>
+      <stop offset="0.6" stop-color="#f0a64b"/>
+      <stop offset="1" stop-color="#f0a64b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="confocal-opening-defocused-light">
+      <stop offset="0" stop-color="#f0a64b"/>
+      <stop offset="1" stop-color="#f0a64b" stop-opacity="0.1"/>
+    </radialGradient>
+    <clipPath id="confocal-opening-defocused-aperture">
+      <circle cx="449" cy="164" r="32"/>
+    </clipPath>
+  </defs>
+
+  <text x="300" y="29" text-anchor="middle">Facing the detection pinhole (schematic)</text>
+
+  <g id="confocal-opening-in-focus">
+    <text class="point-label" x="151" y="72" text-anchor="middle">B in focus</text>
+    <rect class="plate" x="15" y="87" width="272" height="156" rx="11"/>
+    <circle class="opening" cx="151" cy="164" r="32"/>
+    <circle cx="151" cy="164" r="23" fill="url(#confocal-opening-focused-light)"/>
+    <path class="leader" d="M 150,199 V 251" style="stroke:#f2f7f8"/>
+    <path class="leader" d="M 150,243 V 254"/>
+    <text x="151" y="279" text-anchor="middle">Pinhole opening</text>
+  </g>
+
+  <g id="confocal-opening-out-of-focus">
+    <text class="point-label" x="449" y="72" text-anchor="middle">A or C out of focus</text>
+    <rect class="plate" x="313" y="87" width="272" height="156" rx="11"/>
+    <circle cx="449" cy="164" r="63" fill="#9b7d61" stroke="#ffcc85" stroke-width="2.5" stroke-dasharray="7 5"/>
+    <circle class="opening" cx="449" cy="164" r="32"/>
+    <circle cx="449" cy="164" r="63" fill="url(#confocal-opening-defocused-light)" clip-path="url(#confocal-opening-defocused-aperture)"/>
+    <path class="leader" d="M 475,207 L 485,227 H 503 V 251" style="stroke:#f2f7f8"/>
+    <path class="leader" d="M 503,243 V 254"/>
+    <text x="449" y="279" text-anchor="middle">Outer light hits opaque plate</text>
+  </g>
 </svg>

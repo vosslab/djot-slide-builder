@@ -6,6 +6,15 @@
   for evaporation, the 12C4 gas-in-dough-and-water schematic
   `gas-in-dough-and-water.drawn.svg`, and the proton challenge and correction. Link the optional
   [proton-flow practice](../biol301/practice/TRACE_PROTON_FLOW.md) and its key.
+- Follow the BIOL 301 BPQ pilot with six original checks based on textbook learning targets. Add a
+  chloroplast label drawing, timed teaching cues, and source notes. Revise two confocal diagrams,
+  the integrin linkage drawing, and the synapse drawing to support the checks.
+- Extend the BIOL 301 illustrated checks with one adaptation from Neil R. Voss's Biology Problems
+  and three original textbook-inspired cases. Add three shared BIOL 301 course drawings for
+  isoleucine feedback, respiration, and chloroplast routes. Revise the course branch diagram and
+  two photosystem II drawings, and display synapse feedback beside the diagram on a click. Add
+  offline self-checks, an editable figure archive, a figure guide, and separate student and key
+  sheets in `output/biol301_knowledge_checks/`.
 - Add 12 BIOL 301 Thursday figure-reading exercises using research graphs tied to the day's lecture.
 - Record the instructor's graphical literacy preference and document a worked figure-reading
   activity in the [slide pedagogy guide](slide-specs/PEDAGOGY_GUIDE.md#read-a-research-graph).

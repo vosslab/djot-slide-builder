@@ -219,11 +219,15 @@ Original BIOL 301 course illustration.
 
 @body
 
-![Feedback inhibition halts an enzyme pathway](assets/lect16c-chapter_8-11-review/re16-slide026-refresh.jpg)
+![Threonine occupies the catalytic site of threonine deaminase. Solid arrows lead through the first intermediate to isoleucine. A dashed arrow shows isoleucine binding a separate allosteric site on the same enzyme.](repo:biol301/LECT11/djot/assets/lect11b-enzymes/isoleucine-feedback.drawn.svg)
 
 @citation
 
-OpenStax, _Biology 2e_, Fig. 6.21, Rao, Ryan, Tag, Hawkins and Fletcher, Texas A&M ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Access for free at openstax.org.
+Original BIOL 301 course illustration.
+
+@speaker-notes
+
+As isoleucine builds up, would the first reaction slow before the amount of threonine deaminase changes? Pause for a prediction and ask students to point to the evidence. The dashed arrow shows isoleucine binding an enzyme already there, so its activity falls right away. Use this rate change to revisit claim A. Enzymes speed reactions by lowering the activation barrier.
 
 === layout: section
 
@@ -233,15 +237,17 @@ OpenStax, _Biology 2e_, Fig. 6.21, Rao, Ryan, Tag, Hawkins and Fletcher, Texas A
 
 # Electron Transport and the Proton Gradient
 
-
 @body
 
-![The electron transport chain passes electrons to oxygen. Some complexes pump protons to build the gradient that drives ATP synthase.](assets/lect16c-chapter_8-11-review/re16-slide051-refresh.png)
-
+![Solid arrows trace electrons from NADH through I and from succinate through FAD bound in II. The routes meet at coenzyme Q and continue through III, cytochrome c, and IV to oxygen. Dashed arrows show I, III, and IV pumping protons out of the matrix and ATP synthase letting them flow back as it makes ATP.](repo:biol301/LECT12/djot/assets/lect12b-respiration/drawn/respiration-routes.drawn.svg)
 
 @citation
 
-OpenStax, _Biology 2e_, Fig. 7.14, Rao, Ryan, Fletcher and Tag, Texas A&M ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Access for free at openstax.org.
+Original BIOL 301 course illustration.
+
+@speaker-notes
+
+Return to claim B. Ask students to point to the normal proton return route and show where a leak could bypass it. Pause for a prediction about ATP output if oxygen use continues. Protons that bypass ATP synthase weaken the gradient and can lower ATP output even as electrons continue to reach oxygen.
 
 === layout: one-panel
 # *Sources of Cellular Energy*
@@ -379,11 +385,15 @@ OpenStax, _Biology 2e_, Fig. 8.6 ([CC BY-NC-SA 4.0](https://creativecommons.org/
 
 @body
 
-![The light reactions supply ATP and NADPH to the Calvin cycle. Water enters the light reactions, carbon dioxide enters the cycle, and oxygen and sugars leave at different stages.](assets/lect16c-chapter_8-11-review/re16-slide069-refresh.jpg)
+![Light and water enter the light reactions at the thylakoid membrane and oxygen leaves. The Calvin cycle in the stroma takes in carbon dioxide and releases net G3P. The ATP and NADPH arrows point toward the cycle. The ADP plus inorganic phosphate and NADP+ arrows point back toward the thylakoids.](repo:biol301/LECT14/djot/assets/lect14d-photo6-dark_reactions/carbon-and-carrier-routes.drawn.svg)
 
 @citation
 
-OpenStax, _Biology 2e_, Fig. 8.7, Rao, Ryan, Fletcher, Hawkins and Tag, Texas A&M ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Access for free at openstax.org.
+Original BIOL 301 course illustration.
+
+@speaker-notes
+
+Return to claim C. Have students point to the two carrier arrows into the cycle. Ask what would happen to the reduction step if NADPH stopped arriving while ATP still reached the cycle. Pause for a prediction. ATP supplies energy, and NADPH donates the electrons needed to reduce fixed carbon toward G3P.
 
 === layout: one-panel
 
@@ -428,11 +438,15 @@ OpenStax, _Biology 2e_, Fig. 8.14, Rao, Ryan, Tag, Fletcher and Hawkins, Texas A
 
 @body
 
-![Light-harvesting complex and reaction center](assets/lect16c-chapter_8-11-review/re16-slide081-refresh.png)
+![One photon is absorbed by an antenna pigment in photosystem II. Dashed arrows show excitation energy passing among pigments to P680. A solid arrow shows one electron moving from P680 to the primary acceptor on the stroma side of the thylakoid membrane.](repo:biol301/LECT13/djot/assets/lect13d-photo3-light_reactions/psii-structural-context.drawn.svg)
 
 @citation
 
-OpenStax, _Biology 2e_, Fig. 8.16, Rao, Ryan, Fletcher and Hawkins, Texas A&M ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Access for free at openstax.org.
+Original BIOL 301 artwork.
+
+@speaker-notes
+
+Suppose excitation energy reaches P680 but the primary acceptor cannot receive an electron. Which arrow shows the blocked step, and what would normally travel along it? Pause for students to point and answer. The solid arrow is electron transfer from excited P680 to the acceptor. Blocking that step interrupts electron flow that helps make the NADPH in claim C.
 
 === layout: one-panel
 

@@ -53,6 +53,13 @@ changes show fixed structures; the fork activity shows drawn DNA with separate D
 views. The [animation gallery](../docs/ANIMATION_GALLERY.md#biol-301-molecular-views) links the
 views and process activity to their sources.
 
+For offline review of the 17 illustrated knowledge checks, open the locally generated
+`output/biol301_knowledge_checks/index.html`. The same folder has the printable `proton-flow.pdf`,
+the instructor's `proton-flow-key.pdf`, and the editable drawings in `course-figures.zip`.
+The five-page `figure-guide.pdf` flags two student proposals for correction. At 13B13, students
+move the carbon-fixing enzyme label to the stroma. At 14C3, they reverse both proton arrows and
+move the ATP labels.
+
 Practice IDs match deck labels. Pages are numbered across all three units in both the student
 set and the key. See [SPRING_2027_READING_MAP.md](practice/SPRING_2027_READING_MAP.md) for assigned
 OpenStax Biology 2e sections and the page lookup.
@@ -162,10 +169,13 @@ OpenStax Biology 2e sections and the page lookup.
   Point to the dark-rimmed yeast cell below ruler mark 6. Give 45 s to estimate from the ruler,
   then 30 s to compare. At `Check the Yeast Measurement`, use 6 of 10 spaces across an
   11-micrometre interval to get about 7 micrometres. Keep the light-microscopy comparison and
-  fluorescence example brief. After the confocal optical section, give the nuclear volume graph
-  3.5 min. Match the first and last M6 circles to slices with the same pressures. A stack gives a
-  volume estimate. The higher-pressure circle sits lower on the volume axis. Compare surface and
-  section views of cilia and one serial tissue example. Use one prokaryote/eukaryote comparison
+  fluorescence example brief. At `Confocal Microscopy Uses a Pinhole`, give 25 s to predict what a
+  wider pinhole does and point to the source of the blur. Reveal that more light from outside
+  the slice reaches the detector and increases blur. After the confocal optical section, give the
+  nuclear volume graph 3.5 min. Match the first and last M6 circles to slices with the same
+  pressures. A stack gives a volume estimate. The higher-pressure circle sits lower on the volume
+  axis. Compare surface and section views of cilia and one serial tissue example. Use one
+  prokaryote/eukaryote comparison
   and one membrane image. Leave equipment, extra modality images, and the full stack for study.
   **Stop at `THE END`.**
 - **11:00 | 06D, 45 min | 06D p. 12.** Resume with `A Cell Is a Set of Working Compartments`.
@@ -187,6 +197,9 @@ OpenStax Biology 2e sections and the page lookup.
 - **07C, 14 min | 07C p. 14.** At `Predict: Sliding or Bending?` (45/45 s), keep the base anchor
   fixed and ask what removing links does. Check that linked doublets bend as dynein slides them.
   Contrast bending with bacterial rotation, then compare plant wall and animal matrix support.
+  At `Support Outside the Cell` (07C9), give 20 s to name the side where a break would let
+  a tug on collagen move integrin while actin stays still. Reveal the intracellular segment.
+  Either adaptor contact could be broken.
 - **07D, 20 min | 07D p. 15.** At `Diagnose The Junction From The Evidence` (90 s solo, 2 min
   compare/revise), have students mark seal, anchor and signal. Leakage picks tight junction,
   separation under stress picks desmosome, and a stopped signal between attached cells picks gap
@@ -249,8 +262,10 @@ OpenStax Biology 2e sections and the page lookup.
   energy. After denaturation, give cupincin's temperature graph 3 min. Ask whether the curve peaks
   at a measured dot. The 60 &deg;C dot is the highest measured point. The curve peaks to its left.
   Return to the cat and label its example curve as an illustration.
-  Teach cofactor, allostery and the branched pathway through `Feedback Inhibition In A Pathway`
-  and its isoleucine figure, then jump over `Study Route: Enzyme Extensions` to `Key Takeaways`.
+  Teach cofactors and allostery, then give 25 s at `Feedback Inhibition In A Pathway` (11B73) to
+  point to the first step specific to Q. Reveal E4. E3 feeds both branches. On the isoleucine
+  figure (11B74), give 20 s to point to the allosteric site and explain why activity changes while
+  enzyme amount stays the same. Jump over `Study Route: Enzyme Extensions` to `Key Takeaways`.
   **Stop at `THE END`.**
 - **11:00 | 11C, 45 min | 11C p. 21.** Resume at the 11C title and `One Glucose, Two Branches`.
   Set up the carbon, electron and ATP ledger, check the investment first, then show the payoff
@@ -267,8 +282,10 @@ OpenStax Biology 2e sections and the page lookup.
 
 - **12B, 22 min | 12B p. 22.** Open with `Which Sample Uses More Oxygen Than the Control?` and hold the diagnosis.
   Use `What is the score?` to count carbon, electron carriers and direct ATP/GTP. Redraw 09C's
-  downhill H+ arrow with mitochondrial labels. At `A Proton Leak Separates Electron Flow From ATP`
-  (BPQ, 45/60/30 s), make three predictions and pick X or Y. Reveal the two return routes at
+  downhill H+ arrow with mitochondrial labels. At `Where Do The Electrons Go?` (12B11), give
+  25 s to trace a pair of electrons from each source to Q. Reveal that succinate enters at II
+  and skips pump I. Both routes use III and IV. At `A Proton Leak Separates Electron Flow From ATP`
+  (12B12, BPQ, 45/60/30 s), make three predictions and pick X or Y. Reveal the two return routes at
   `Feedback: The Gradient Couples Both Processes`. X still uses O2 despite weaker gradient and
   low ATP, while Y fits a block. Ask for a heat measurement before discussing brown fat. At
   `What If Oxygen Is Unavailable?`, jump to 12C. Leave `Study Route: From Pyruvate To The Chain`
@@ -276,7 +293,7 @@ OpenStax Biology 2e sections and the page lookup.
 - **12C, 23 min | 12C p. 23.** At `Why Does Bread Dough Rise?`, use the dough and sparkling-water
   cross sections. Give 20-30 seconds to identify which traps gas and rises, then ask whether
   bubbles alone establish alcoholic fermentation and what other product could support it. Dough
-  traps gas while sparkling water releases dissolved CO~2~. Yeast can also release CO~2~ by
+  traps gas while sparkling water releases dissolved CO2. Yeast can also release CO2 by
   respiration, so ethanol supports alcoholic fermentation. Use bread dough and Buchner's evidence
   to set up the carrier question. At `Where Does ATP Come From?`, give 1 min each to write,
   compare/check, and revise.
@@ -290,9 +307,11 @@ OpenStax Biology 2e sections and the page lookup.
 - **9:30 | 13B, 28 min | 13B p. 24.** At `How Does A Leaf Turn Light Into Sugar?`, take 45 s for
   separate predictions for the carbon in sugar, the energy input, and the source of released oxygen.
   Explain carbon from CO2 and contrast a light user with a vent chemoautotroph. Sketch the leaf
-  to chloroplast route and trace thylakoid/stroma and the return carriers. **Keep the oxygen-source
-  prediction unresolved.** Jump over `Leaf And Chloroplast Review After 13D` to `Key Takeaways`, and
-  defer `Why Does Water Appear Twice?` and `Follow All Four Stages` until after the 13D reveal.
+  to chloroplast route. At `Chloroplast`, give 25 s to move the enzyme label out of the lumen and
+  name the boundary it crosses. Reveal that the label crosses the thylakoid membrane into the
+  stroma, then trace the return carriers. **Keep the oxygen-source prediction unresolved.** Jump
+  over `Leaf And Chloroplast Review After 13D` to `Key Takeaways`. Defer `Why Does Water Appear
+  Twice?` and `Follow All Four Stages` until after the 13D reveal.
 - **9:30 continued | 13C, 42 min | 13C p. 25.** At `Which Peaks Line Up?`, have students cite
   a wavelength and the kind of measurement. Distinguish absorption, action and photon energy.
   Use red/green transmission and Engelmann's indirect evidence. Stop on the reddish-yellow leaf
@@ -302,8 +321,10 @@ OpenStax Biology 2e sections and the page lookup.
   prediction still on the board.
 - **11:00 | 13D, 45 min | 13D p. 26.** Resume with `Which Molecule Supplies Released O2?`.
   Give 2 min to mark the competing isotope predictions and 2 min to compare the evidence before
-  `Isotope Evidence: Feedback`. Released O2 follows the water label. Use the antenna comparison
-  and the two photosystems to distinguish transfer of excitation energy from transfer of electrons.
+  `Isotope Evidence: Feedback`. Released O2 follows the water label. On 13D6, trace excitation
+  energy from antenna pigments to P680, then follow one electron to the primary acceptor. On
+  13D8, trace the replacement electrons back to water. Follow the electron route through both
+  photosystems.
   Trace oxygen, ATP and NADPH separately. Use a quick crop-energy estimate to distinguish seasonal
   biomass from photon absorption. Give the amaranth graph 3.5 min. Sketch the filled circles' steep
   rise at low light and gentler rise at high light. Added light gives a smaller boost to net CO2
@@ -327,7 +348,9 @@ OpenStax Biology 2e sections and the page lookup.
   60 s solo, 45 s to compare counts, 30 s to revise. Reveal `Feedback: Five G3P Rebuild Three RuBP`.
   One G3P leaves (3 C), five stay (15 C). If all six leave, ask what the next CO2 can attach to.
   Account separately for 6 ATP and 6 NADPH in reduction and 3 ATP in regeneration. Skip
-  `Study Fixation, Reduction, And Regeneration`.
+  `Study Fixation, Reduction, And Regeneration` live. Offer `Light Reactions Supply The Calvin
+  Cycle` (14D18) as an optional after-class check. Students take 25 s to trace both routes before
+  clicking to confirm that G3P carbon comes from CO2 and released O2 comes from water.
 - **14E, 12 min | 14E p. 30.** Ask what happens when a hot leaf closes its stomata. Use the maize
   and saguaro examples, then stop at `Choose a Strategy for Each Garden Plot` before checking
   `Which Strategy Fits Each Plot?`. Listen for C4 separating steps in space and CAM in time. Ask
@@ -338,8 +361,11 @@ OpenStax Biology 2e sections and the page lookup.
 
 - **9:30 | 15B, 16 min | 15B p. 31.** Start from the yeast mating projection. At `Which Cells Can
   Sense the Factor?` (60 s solo, 45 s compare), ask which cell can receive it and what response
-  would establish reception. Use `Feedback: Reach Is Not Reception`, compare the signal routes,
-  and jump after `Read the Rest of the Route`.
+  would establish reception. Use `Feedback: Reach Is Not Reception`, then compare the signal routes.
+  At `Can the Transmitter Still Bind?` (15B10), give 20 s to point to a receptor pocket and predict
+  whether transmitter already in the gap can bind after release stops. Click for feedback with
+  the synapse still visible. Advance to `Read the Rest of the Route` (15B11) for the relay, then
+  jump past the study figures.
 - **9:30 continued | 15C, 54 min | 15C p. 32.** Keep a membrane sketch with the ligand and what
   crosses it. Compare aldosterone, GPCR, RTK and an ion channel. **Stop on `Predict the Receptor's
   First Move`** (BPQ, 90 s solo, 60 s compare) after students mark their three answers. Keep the
@@ -380,8 +406,10 @@ OpenStax Biology 2e sections and the page lookup.
 
 - **17B, 12 min | 17B p. 37.** Open on `Two Claims About DNA`. At `Test the Claim: More DNA,
   More Genes?` (45 s solo, 60 s compare, 20 s revise), choose two rows and write a claim. Use
-  `Feedback: More DNA, Fewer Genes` to separate base counts from listed genes. Use one lungfish
-  or chromosome-fusion example and the denominator question to distinguish a count from a
+  `Feedback: More DNA, Fewer Genes` to separate base counts from listed genes. At `Human and Mouse
+  Chromosome Sets`, give 25 s to check the museum caption. Reveal that 46 vs. 40 means 15% more
+  chromosomes and that genome size requires total base pairs per set. Use the lungfish before this
+  check or chromosome fusion after it. Use the denominator question to distinguish a count from a
   fraction. Skip `Study References` and ask what shows which molecule carries an inherited trait.
 - **17C, 33 min | 17C p. 38.** Start on `Where Did the Trait Come From?`, then stop at
   `Unexpected Result` before revealing `The Trait Outlasted the Mixture`. At `Which Molecule
@@ -542,12 +570,14 @@ OpenStax Biology 2e sections and the page lookup.
 ### 24 - Thu Apr 22
 
 - **9:30 | 24B, 70 min | 24B p. 56.** Start at `Use Output as Evidence` and check
-  `Feedback: A Corepressor Pattern`. Use trp to predict decreased output when product is abundant,
-  then lac to separate removal of repression from activation. Keep the four-condition prediction
-  before `Regulatory cues across four lac conditions`. Read the plate as a reporter of enzyme
-  activity. At `Return to the Output Pattern`, ask what the readout would tell you and what
-  would still need binding evidence. Skip `Study Reference: The Color Readout`. **Stop at `THE END`**
-  after `Key Takeaways`.
+  `Feedback: A Corepressor Pattern`. At `When Isoleucine Can No Longer Bind` (24B10), give 25 s
+  to point to the usual allosteric site and predict the effect of losing binding. Reveal the loss
+  of the rapid slowdown and distinguish enzyme activity from enzyme amount. Use trp to predict
+  decreased output when product is abundant, then lac to separate removal of repression from
+  activation. Keep the four-condition prediction before `Regulatory cues across four lac conditions`.
+  Read the plate as a reporter of enzyme activity. At `Return to the Output Pattern`, ask what the
+  readout would tell you and what would still need binding evidence. Skip
+  `Study Reference: The Color Readout`. **Stop at `THE END`** after `Key Takeaways`.
 - **11:00 | 24C, 45 min | 24C p. 57.** Resume at the 24C title, then `Same DNA, Different Cells?`
   and `Different Cells, Different RNA`. Briefly read the figures as percentages of RNA in separate
   samples. Give the tomato RNA graph 3.5 min. Compare the left and middle bars in leaves and stem
@@ -565,10 +595,12 @@ OpenStax Biology 2e sections and the page lookup.
 - **25B, 21 min | 25B p. 58.** Reuse the cargo route from 06D and 22B. At `What Changed: Protein
   Amount or Activity?`, give 90 s solo, 90 s to compare and 2 min for feedback. Equal amounts with
   different activity leave several possible changes in protein state. Compare two precursor
-  cleavage examples, then follow one phosphate. Predict the effect of a missing tag before the proteasome
-  frames. Follow the ubiquitin sequence trace toward its gold tail and use the adjacent diagram
-  to discuss linkage. Close at `Can We Tell Why Less Protein Remains?` by asking how to separate production
-  and removal. Jump from `Key Takeaways` to `THE END`.
+  cleavage examples. At `Follow One Phosphate`, give 25 s to trace what happens when the kinase
+  stops and the phosphatase keeps working. Reveal the dephosphorylated protein and free inorganic
+  phosphate. The activity change depends on the target. Predict the effect of a missing tag before
+  the proteasome frames. Follow the ubiquitin sequence trace toward its gold tail and use the
+  adjacent diagram to discuss linkage. Close at `Can We Tell Why Less Protein Remains?` by asking
+  how to separate production and removal. Jump from `Key Takeaways` to `THE END`.
 - **25C, 24 min | 25C p. 59.** At `Read a Cell Lineage Carefully` (90 s solo, 2 min compare, 45 s
   revise), separate ancestry and outcome from the time of commitment. On `Feedback: Lineage Shows
   Ancestry and Outcome`, ask what changing the surroundings of equivalent precursors would test.

@@ -53,6 +53,25 @@
 
 ## [lect06c-cells_2-microscopy.djot](lect06c-cells_2-microscopy.djot)
 
+- **Confocal Microscopy Uses a Pinhole (06C19).** Take 25 seconds to predict how a wider opening
+  affects blur at fixed focus and use points A, B, and C in the specimen schematic to explain
+  the prediction. The click reveals that more light from A and C outside the outlined slice
+  reaches the detector while B still looks sharp. The separate _E. coli_ micrograph illustrates
+  confocal microscopy. The points and prediction belong to the course model.
+  Alton Biggs, Lucy Daniel, and Dinah Zike,
+  *Life's Structure and Function* (Glencoe/McGraw-Hill, 2005), chapter 2, "Cells,"
+  lab "Comparing Light Microscopes," "Conclude and Apply," question 3 (p. 59), asks students
+  to predict image differences between two light microscopes for the same item. The course
+  case changes one setting on a confocal microscope at fixed focus. The local text is
+  `general_biology/Glencoe_Lifes_Structure_and_Function-2005.md`, lines 2631-2633.
+- **Confocal Microscope: One Optical Section at a Time (06C20).** The front-view schematic shows
+  two examples at the same detection opening. The compact spot from B fits through. The broader
+  spot from A or C extends onto the opaque plate, which blocks its outer light while the center
+  passes. The drawing models detection and uses schematic spot sizes.
+- Course diagram revisions, 2026-12-23. `confocal-result-model.drawn.svg` on 06C19 replaces the
+  unlabeled comparison (prior SHA-256 starts `6f4011c6d85d`) with a labeled specimen
+  cross-section for the prediction. `confocal-pinhole.drawn.svg` on 06C20 replaces the
+  ray diagram (prior SHA-256 starts `d9fccda377a4`) with the front view for the explanation.
 - Reading. OpenStax Biology 2e, Clark, Choi, and Douglas (2018), section 4.1, "Studying Cells,"
   for resolving power, electron microscopy, and specimen-preparation limits. Sections 4.2,
   "Prokaryotic Cells," and 4.3, "Eukaryotic Cells," for cell-type and shared-feature context.

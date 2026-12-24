@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="506" viewBox="0 0 1200 506"
+     role="img" aria-labelledby="routes-title routes-description">
+  <title id="routes-title">Carbon and carrier routes in a chloroplast</title>
+  <desc id="routes-description">Light and water reach reactions at the thylakoid membranes, and oxygen leaves. ATP and NADPH move from the stromal side of the membranes to the Calvin cycle. ADP and inorganic phosphate, and NADP+, return. Carbon dioxide enters the cycle in the stroma, and net G3P leaves the cycle.</desc>
+  <!-- Original BIOL 301 course schematic. Chloroplast organization and fluxes are simplified. -->
+  <defs>
+    <linearGradient id="stroma-tint" x2="0%" y2="100%">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E6FFCC" stop-opacity=".67"/>
+    </linearGradient>
+    <linearGradient id="thylakoid-face" x2="0%" y2="100%">
+      <stop stop-color="#BFE3DC"/>
+      <stop offset="1" stop-color="#00775F"/>
+    </linearGradient>
+    <g id="thylakoid-disc" stroke="#004D3E" stroke-width="3">
+      <path d="M-88 0 C-88 -12 88 -12 88 0 V13 C88 35 -88 35 -88 13 Z"
+            fill="url(#thylakoid-face)"/>
+      <ellipse rx="88" ry="16" fill="#BFE3DC"/>
+      <path d="M-65 3 C-45 12 45 12 65 3" fill="none" stroke="#FFFFFF"
+            stroke-width="2" opacity=".7"/>
+    </g>
+    <marker id="light-tip" viewBox="0 0 17 16" refX="17" refY="8" markerWidth="17" markerHeight="16"
+            markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L17 8 L0 16 Z" fill="#935D00"/>
+    </marker>
+    <marker id="water-oxygen-tip" viewBox="0 0 17 16" refX="17" refY="8" markerWidth="17" markerHeight="16"
+            markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L17 8 L0 16 Z" fill="#076DAD"/>
+    </marker>
+    <marker id="atp-tip" viewBox="0 0 17 16" refX="17" refY="8" markerWidth="17" markerHeight="16"
+            markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L17 8 L0 16 Z" fill="#B74300"/>
+    </marker>
+    <marker id="nadph-tip" viewBox="0 0 17 16" refX="17" refY="8" markerWidth="17" markerHeight="16"
+            markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L17 8 L0 16 Z" fill="#A719DB"/>
+    </marker>
+    <marker id="carbon-tip" viewBox="0 0 17 16" refX="17" refY="8" markerWidth="17" markerHeight="16"
+            markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L17 8 L0 16 Z" fill="#3B7600"/>
+    </marker>
+  </defs>
+
+  <g id="chloroplast-envelope">
+    <path d="M118 268 C116 135 307 61 527 55 C815 47 1113 104 1154 237
+             C1200 373 950 479 669 488 C393 498 123 434 118 268 Z"
+          fill="#BFE3DC" stroke="#004D3E" stroke-width="4"/>
+    <path d="M131 268 C129 146 309 73 530 67 C809 60 1103 114 1142 241
+             C1186 365 945 468 668 476 C399 485 136 421 131 268 Z"
+          fill="#FFFFFF" stroke="#00775F" stroke-width="3"/>
+    <path d="M132.5 268 C130.5 147 309 74.5 530 68.5 C809 61.5 1102 115 1140.5 241
+             C1184 364 945 466.5 668 474.5 C399 483.5 137.5 420 132.5 268 Z"
+          fill="url(#stroma-tint)"/>
+  </g>
+
+  <g id="thylakoid-membranes">
+    <g transform="translate(412 214) scale(.75)">
+      <use href="#thylakoid-disc" y="64"/>
+      <use href="#thylakoid-disc" y="43"/>
+      <use href="#thylakoid-disc" y="22"/>
+      <use href="#thylakoid-disc"/>
+    </g>
+    <path d="M357 268 L436 254 C450 253 456 257 469 267
+             C454 273 448 277 428 279 L366 295 Z"
+          fill="url(#thylakoid-face)" stroke="#004D3E" stroke-width="3"/>
+    <g transform="translate(323 233)">
+      <use href="#thylakoid-disc" y="79"/>
+      <use href="#thylakoid-disc" y="59"/>
+      <use href="#thylakoid-disc" y="39"/>
+      <use href="#thylakoid-disc" y="19"/>
+      <use href="#thylakoid-disc"/>
+    </g>
+  </g>
+
+  <g id="calvin-cycle" fill="none" stroke="#3B7600" stroke-width="6" stroke-linecap="round">
+    <path d="M823 265 C828 208 872 170 925 170 C981 170 1022 207 1028 258"
+          marker-end="url(#carbon-tip)"/>
+    <path d="M1029 277 C1027 332 985 371 926 372 C868 372 826 332 823 283"
+          marker-end="url(#carbon-tip)"/>
+  </g>
+
+  <g id="external-flows" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M284 48 L268 90 L303 88 L278 134 L313 131 L308 211"
+          stroke="#FFFFFF" stroke-width="11"/>
+    <path d="M284 48 L268 90 L303 88 L278 134 L313 131 L308 211"
+          stroke="#935D00" stroke-width="6" marker-end="url(#light-tip)"/>
+    <path d="M25 223 C103 223 167 223 234 245 M232 295 C154 302 116 327 25 327"
+          stroke="#FFFFFF" stroke-width="11"/>
+    <path d="M25 223 C103 223 167 223 234 245"
+          stroke="#076DAD" stroke-width="6" marker-end="url(#water-oxygen-tip)"/>
+    <path d="M232 295 C154 302 116 327 25 327"
+          stroke="#076DAD" stroke-width="6" marker-end="url(#water-oxygen-tip)"/>
+    <path d="M1058 64 C1020 95 990 122 959 166"
+          stroke="#FFFFFF" stroke-width="11"/>
+    <path d="M1058 64 C1020 95 990 122 959 166"
+          stroke="#3B7600" stroke-width="6" marker-end="url(#carbon-tip)"/>
+    <path d="M911 377 L868 406"
+          stroke="#3B7600" stroke-width="6" marker-end="url(#carbon-tip)"/>
+  </g>
+
+  <g id="stromal-carrier-exchange" fill="none" stroke-width="6" stroke-linecap="round">
+    <path d="M501 217 H832" stroke="#B74300" marker-end="url(#atp-tip)"/>
+    <path d="M501 271 H810" stroke="#A719DB" marker-end="url(#nadph-tip)"/>
+    <path d="M829 325 H501" stroke="#B74300" marker-end="url(#atp-tip)"/>
+    <path d="M861 360 Q844 379 817 379 H565 C531 379 522 349 493 339 L429 315"
+          stroke="#A719DB" marker-end="url(#nadph-tip)"/>
+  </g>
+
+  <g font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle">
+    <text x="635" y="110" font-size="36" fill="#004D3E">Chloroplast</text>
+    <text x="635" y="151" font-size="32" font-weight="normal" fill="#004D3E">Stroma</text>
+    <text x="372" y="381" font-size="39" fill="#004D3E">Light reactions</text>
+    <text x="372" y="411" font-size="31" font-weight="normal" fill="#004D3E">Thylakoid membrane</text>
+    <text x="928" y="266" font-size="38" fill="#264D00">Calvin</text>
+    <text x="928" y="308" font-size="38" fill="#264D00">cycle</text>
+
+    <text x="287" y="35" font-size="35" fill="#603C00">Light</text>
+    <text x="61" y="201" font-size="39" fill="#043E62">H₂O</text>
+    <text x="61" y="371" font-size="39" fill="#043E62">O₂</text>
+    <text x="1081" y="51" font-size="39" fill="#264D00">CO₂</text>
+    <text x="859" y="438" font-size="35" fill="#264D00">Net G3P</text>
+
+    <text x="643" y="204" font-size="36" fill="#662500">ATP</text>
+    <text x="643" y="258" font-size="36" fill="#460A5C">NADPH</text>
+    <text x="643" y="312" font-size="36" fill="#662500">ADP + Pᵢ</text>
+    <text x="643" y="366" font-size="36" fill="#460A5C">NADP⁺</text>
+  </g>
+</svg>

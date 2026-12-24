@@ -1,1 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1116" height="524" viewBox="42 92 1116 524"><path d="M 70 120 C 230 120 300 170 370 245 C 420 300 430 330 500 330 L 720 330 C 830 330 850 270 940 245 L 1130 220 L 1130 460 L 940 445 C 850 430 820 410 720 410 L 520 410 C 420 410 370 430 300 490 L 70 490 Z" fill="#f3d49b" stroke="#a56d24" stroke-width="7"/><text x="250" y="185" font-family="Arial, sans-serif" font-size="34" font-weight="bold" text-anchor="middle" fill="#172b3a">Axon terminal</text><text x="1000" y="195" font-family="Arial, sans-serif" font-size="34" font-weight="bold" text-anchor="middle" fill="#172b3a">Target cell</text><line x1="100" y1="300" x2="310.0" y2="300.0" stroke="#d8742c" stroke-width="7"/><polygon points="330,300 310.0,288.0 310.0,312.0" fill="#d8742c"/><text x="210" y="275" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#172b3a">Electrical signal</text><circle cx="390" cy="285" r="26" fill="#fff9e8" stroke="#172b3a" stroke-width="3"/><circle cx="390" cy="285" r="8" fill="#d8742c" stroke="#d8742c" stroke-width="1"/><circle cx="450" cy="345" r="26" fill="#fff9e8" stroke="#172b3a" stroke-width="3"/><circle cx="450" cy="345" r="8" fill="#d8742c" stroke="#d8742c" stroke-width="1"/><circle cx="390" cy="390" r="26" fill="#fff9e8" stroke="#172b3a" stroke-width="3"/><circle cx="390" cy="390" r="8" fill="#d8742c" stroke="#d8742c" stroke-width="1"/><circle cx="520" cy="345" r="10" fill="#d8742c" stroke="#d8742c" stroke-width="1"/><circle cx="560" cy="365" r="10" fill="#d8742c" stroke="#d8742c" stroke-width="1"/><circle cx="600" cy="345" r="10" fill="#d8742c" stroke="#d8742c" stroke-width="1"/><circle cx="640" cy="375" r="10" fill="#d8742c" stroke="#d8742c" stroke-width="1"/><circle cx="680" cy="350" r="10" fill="#d8742c" stroke="#d8742c" stroke-width="1"/><rect x="790" y="397" width="24" height="42" rx="8" fill="#7745a5" stroke="#172b3a" stroke-width="2"/><rect x="850" y="397" width="24" height="42" rx="8" fill="#7745a5" stroke="#172b3a" stroke-width="2"/><rect x="910" y="397" width="24" height="42" rx="8" fill="#7745a5" stroke="#172b3a" stroke-width="2"/><text x="480" y="245" font-family="Arial, sans-serif" font-size="27" font-weight="bold" text-anchor="middle" fill="#172b3a">Vesicles</text><text x="600" y="475" font-family="Arial, sans-serif" font-size="29" font-weight="bold" text-anchor="middle" fill="#d8742c">Neurotransmitter</text><text x="850" y="510" font-family="Arial, sans-serif" font-size="29" font-weight="bold" text-anchor="middle" fill="#7745a5">Receptors</text><text x="600" y="585" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#172b3a">Across the synaptic cleft</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="465" viewBox="5 17 1110 465"
+     role="img" aria-labelledby="synaptic-title synaptic-desc">
+  <title id="synaptic-title">Chemical synapse with vesicle release paused</title>
+  <desc id="synaptic-desc">
+    An electrical impulse arrow ends inside the left axon terminal, where vesicles contain
+    transmitter dots. Release has stopped. Matching dots remain free in the extracellular
+    synaptic cleft. Empty receptor pockets face the cleft from the membrane of the separate
+    target cell on the right. Schematic with the cleft widened for readability.
+  </desc>
+  <metadata>Original BIOL 301 course illustration by Neil R. Voss. Revised for BIOL 301.</metadata>
+  <defs>
+    <circle id="synaptic-transmitter-dot" r="8" fill="#FF6E1A" stroke="#662500" stroke-width="2.5"/>
+    <g id="synaptic-filled-vesicle">
+      <circle r="31" fill="#FFF9EF" stroke="#935D00" stroke-width="4"/>
+      <use href="#synaptic-transmitter-dot" x="-11" y="-6"/>
+      <use href="#synaptic-transmitter-dot" x="10" y="-9"/>
+      <use href="#synaptic-transmitter-dot" x="3" y="13"/>
+    </g>
+    <path id="synaptic-empty-receptor"
+          d="M 43,-18 H -9 C -18,-18 -23,-14 -23,-9 H -12
+             C -4,-9 -4,9 -12,9 H -23 C -23,14 -18,18 -9,18 H 43
+             C 53,18 56,11 56,0 C 56,-11 53,-18 43,-18 Z"
+          fill="#D78DF2" stroke="#460A5C" stroke-width="4" stroke-linejoin="round"/>
+  </defs>
+
+  <g id="synaptic-presynaptic-cell">
+    <path id="synaptic-presynaptic-membrane"
+          d="M 20,219 H 157 C 249,219 266,106 360,106 C 429,106 470,137 470,194
+             V 304 C 470,362 430,389 361,389 C 273,389 246,319 157,319 H 20"
+          fill="#FFECCC" stroke="#935D00" stroke-width="6" stroke-linecap="round"/>
+    <path id="synaptic-electrical-impulse"
+          d="M 52,269 H 288 V 257 L 312,273 L 288,289 V 277 H 52 Z" fill="#043E62"/>
+    <g id="synaptic-vesicles">
+      <use href="#synaptic-filled-vesicle" x="366" y="161"/>
+      <use href="#synaptic-filled-vesicle" x="417" y="229"/>
+      <use href="#synaptic-filled-vesicle" x="378" y="329"/>
+    </g>
+  </g>
+
+  <g id="synaptic-postsynaptic-cell">
+    <path id="synaptic-postsynaptic-membrane"
+          d="M 1100,110 C 1012,109 947,92 860,95 C 741,99 658,117 658,166
+             V 353 C 658,405 743,427 839,431 C 936,435 1023,420 1100,419"
+          fill="#CEEBFD" stroke="#076DAD" stroke-width="6" stroke-linecap="round"/>
+    <g id="synaptic-receptors">
+      <use href="#synaptic-empty-receptor" x="658" y="187"/>
+      <use href="#synaptic-empty-receptor" x="658" y="259"/>
+      <use href="#synaptic-empty-receptor" x="658" y="331"/>
+    </g>
+  </g>
+
+  <g id="synaptic-cleft-transmitter">
+    <use href="#synaptic-transmitter-dot" x="551" y="181"/>
+    <use href="#synaptic-transmitter-dot" x="515" y="233"/>
+    <use href="#synaptic-transmitter-dot" x="591" y="224"/>
+    <use href="#synaptic-transmitter-dot" x="550" y="274"/>
+    <use href="#synaptic-transmitter-dot" x="508" y="310"/>
+    <use href="#synaptic-transmitter-dot" x="572" y="328"/>
+  </g>
+
+  <g id="synaptic-label-leaders" fill="none" stroke-width="2.75" stroke-linecap="round">
+    <path d="M 563,66 V 129" stroke="#344651"/>
+    <path d="M 341,411 L 365,361" stroke="#603C00"/>
+    <path d="M 563,411 L 571,342" stroke="#662500"/>
+    <path d="M 723,331 H 768" stroke="#460A5C"/>
+  </g>
+  <g id="synaptic-labels" font-family="Atkinson Hyperlegible Next, Arial, sans-serif"
+     fill="#172B3A" font-size="32" font-weight="700" text-anchor="middle">
+    <text x="254" y="53">Axon terminal</text>
+    <text x="563" y="53">Synaptic cleft</text>
+    <text x="894" y="53">Target cell</text>
+    <text x="173" y="253" font-size="28" fill="#043E62">Electrical impulse</text>
+    <text x="331" y="440">Vesicles</text>
+    <text x="331" y="466" font-size="24" font-weight="400">Release stopped</text>
+    <text x="563" y="440" fill="#662500">Transmitter</text>
+    <text x="563" y="466" font-size="24" font-weight="400" fill="#662500">Already in cleft</text>
+    <text x="781" y="342" fill="#460A5C" text-anchor="start">Receptors</text>
+  </g>
+</svg>

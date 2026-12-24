@@ -154,19 +154,26 @@ OpenStax, _Biology 2e_, Fig. 9.2 ([CC BY-NC-SA 4.0](https://creativecommons.org/
 
 Ask someone to trace one route with a finger and name a cell the signal could reach. On the next slide, point out where the electrical impulse travels and where a neurotransmitter crosses the short gap.
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# Can the Transmitter Still Bind?
 
-![An electrical impulse travels along a neuron, then a neurotransmitter crosses the synapse to a target cell](assets/lect15b-cell_comm_1-intro/refresh/synaptic.drawn.svg)
+@body
+
+![An impulse arrow ends inside the axon terminal. Vesicles have stopped releasing transmitter. Matching transmitter dots remain in the cleft between the two cells. Empty receptor pockets face the cleft from the target cell's membrane.](assets/lect15b-cell_comm_1-intro/refresh/synaptic.drawn.svg)
+
+An impulse normally triggers release. Release has stopped, but matching transmitter remains in the gap and the receptors still work. Take 20 seconds to point to the binding site before you answer.
+
+=> appear
+*Yes.* Transmitter already in the gap can bind a receptor pocket facing the cleft. No new transmitter is released.
 
 @citation
 
 Original BIOL 301 course illustration.
 
-@caption
+@speaker-notes
 
-An electrical impulse triggers neurotransmitter release. The neurotransmitter crosses the synapse to a target cell.
+Ask students to point to a receptor pocket facing the cleft. Give them 20 seconds to commit to an answer. Pause the recording before revealing the answer on this slide.
 
 === layout: one-panel
 
@@ -174,7 +181,7 @@ An electrical impulse triggers neurotransmitter release. The neurotransmitter cr
 
 @body
 
-- At a synapse, an impulse triggers transmitter release across a short gap.
+- At a chemical synapse, an impulse normally triggers release at the axon terminal. The transmitter diffuses across the cleft.
 - A membrane receptor passes the signal inside by changing its own state or the state of an intracellular relay.
 - Some ligands, such as steroid hormones, diffuse into cells to reach an internal receptor.
 
