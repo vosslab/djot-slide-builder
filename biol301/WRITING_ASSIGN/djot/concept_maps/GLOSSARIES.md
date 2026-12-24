@@ -1,11 +1,14 @@
 # Vocabulary for worked concept maps
 
-Each example defines ten terms from its source abstract. Read them alongside the
-[worked maps for W1 and W3](README.md).
+Each example defines ten terms from the assigned course passage. Read them alongside the
+[worked maps for W1 and W3](README.md). The published article links identify the original
+sources; the assigned passages may differ from the published abstracts. The 2017-2 passage
+comes from the article discussion; 2023-2 has an added introductory sentence. The demo passage
+comes from the linked article even though its archive heading differs from the article title.
 
 ## 2010-1 Ang2 inhibition in colon-cancer tumors
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2010.md#abstract) &middot; [CSV](maps/w1_2010_1.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2010.md#abstract) &middot; [CSV](maps/w1_2010_1.csv) &middot; [Hashizume et al. (2010)](https://pubmed.ncbi.nlm.nih.gov/20197469/)
 
 - **Ang2** &mdash; angiopoietin-2, a protein signal expressed in growing blood vessels.
 - **VEGF** &mdash; vascular endothelial growth factor, a signal that drives angiogenesis.
@@ -20,7 +23,7 @@ Each example defines ten terms from its source abstract. Read them alongside the
 
 ## 2011-1 Predicting mRNA translation rates
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2011.md#abstract-1) &middot; [CSV](maps/w1_2011_1.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2011.md#abstract-1) &middot; [CSV](maps/w1_2011_1.csv) &middot; [Huang et al. (2011)](https://pubmed.ncbi.nlm.nih.gov/21253596/)
 
 - **translation rate** &mdash; how quickly a particular message is used to make protein.
 - **degradation rate** &mdash; how quickly a molecule is broken down, which also affects protein concentration.
@@ -35,7 +38,7 @@ Each example defines ten terms from its source abstract. Read them alongside the
 
 ## 2011-2 How kinesin 13 depolymerizes microtubules
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2011.md#abstract-2) &middot; [CSV](maps/w1_2011_2.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2011.md#abstract-2) &middot; [CSV](maps/w1_2011_2.csv) &middot; [Mulder et al. (2009)](https://pubmed.ncbi.nlm.nih.gov/19332892/)
 
 - **class 13 kinesins** &mdash; the kinesin group that recognizes microtubule ends and depolymerizes protofilaments.
 - **adenosine triphosphate hydrolysis** &mdash; the energy-releasing breakdown of ATP that kinesin motors use to do work.
@@ -50,7 +53,7 @@ Each example defines ten terms from its source abstract. Read them alongside the
 
 ## 2012-1 How precursor structure shapes miRNA processing
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2012.md#abstract-1) &middot; [CSV](maps/w1_2012_1.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2012.md#abstract-1) &middot; [CSV](maps/w1_2012_1.csv) &middot; [Starega-Roslan et al. (2011)](https://pubmed.ncbi.nlm.nih.gov/21607569/)
 
 - **miRNA biogenesis** &mdash; the multistep production of mature microRNAs from longer precursor transcripts.
 - **RNA polymerase II** &mdash; the enzyme that transcribes most microRNA genes into primary transcripts.
@@ -65,7 +68,7 @@ Each example defines ten terms from its source abstract. Read them alongside the
 
 ## 2013-1 CRISPR surveillance by Cascade
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2013.md#abstract-1) &middot; [CSV](maps/w1_2013_1.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2013.md#abstract-1) &middot; [CSV](maps/w1_2013_1.csv) &middot; [Wiedenheft et al. (2011)](https://pubmed.ncbi.nlm.nih.gov/21938068/)
 
 - **CRISPR loci** &mdash; Repeated DNA regions that retain a genetic record of prior foreign genetic material.
 - **primary transcript** &mdash; The long RNA copied from CRISPR loci before it is processed into shorter RNAs.
@@ -80,7 +83,7 @@ Each example defines ten terms from its source abstract. Read them alongside the
 
 ## 2013-2 The eukaryotic 60S ribosomal subunit
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2013.md#abstract-2) &middot; [CSV](maps/w1_2013_2.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2013.md#abstract-2) &middot; [CSV](maps/w1_2013_2.csv) &middot; [Klinge et al. (2011)](https://pubmed.ncbi.nlm.nih.gov/22052974/)
 
 - **60S ribosomal subunit** &mdash; The large subunit of a eukaryotic ribosome, where peptide bonds are formed.
 - **nascent polypeptide exit tunnel** &mdash; The channel in the 60S subunit through which a newly made protein chain passes.
@@ -95,7 +98,7 @@ Each example defines ten terms from its source abstract. Read them alongside the
 
 ## 2014-2015-1 Yar1 guides rpS3 during ribosome assembly
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2014_2015.md#abstract-1) &middot; [CSV](maps/w1_2014_2015_1.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2014_2015.md#abstract-1) &middot; [CSV](maps/w1_2014_2015_1.csv) &middot; [Holzer et al. (2013)](https://pubmed.ncbi.nlm.nih.gov/24021814/)
 
 - **assembly factors** &mdash; Molecules that help a ribosome fold correctly and acquire all of its protein components.
 - **molecular chaperone** &mdash; A protein that protects another protein from harmful interactions while guiding it through assembly.
@@ -110,7 +113,7 @@ Each example defines ten terms from its source abstract. Read them alongside the
 
 ## 2014-2015-2 Coiled-coil proteins in insect silk
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2014_2015.md#abstract-2) &middot; [CSV](maps/w1_2014_2015_2.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2014_2015.md#abstract-2) &middot; [CSV](maps/w1_2014_2015_2.csv) &middot; [Sutherland et al. (2014)](https://pubmed.ncbi.nlm.nih.gov/24434611/)
 
 - **coiled-coil proteins** &mdash; Proteins built around coiled-coil regions that provide the basis of these insect silk materials.
 - **convergent evolution** &mdash; Independent evolution of a similar coiled-coil silk solution in separate insect lineages.
@@ -125,7 +128,7 @@ Each example defines ten terms from its source abstract. Read them alongside the
 
 ## 2016-1 Malaria parasite remodeling an infected red blood cell
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2016.md#abstract-1) &middot; [CSV](maps/w1_2016_1.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2016.md#abstract-1) &middot; [CSV](maps/w1_2016_1.csv) &middot; [Sakaguchi et al. (2016)](https://pubmed.ncbi.nlm.nih.gov/26772147/)
 
 - **serial block-face scanning electron microscopy** &mdash; a microscopy method that builds a three-dimensional view from successive sample surfaces.
 - **iRBCs** &mdash; red blood cells infected by P. falciparum.
@@ -140,7 +143,7 @@ Each example defines ten terms from its source abstract. Read them alongside the
 
 ## 2016-2 Conserved ribosomal RNA elements across life
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2016.md#abstract-2) &middot; [CSV](maps/w1_2016_2.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2016.md#abstract-2) &middot; [CSV](maps/w1_2016_2.csv) &middot; [Doris et al. (2015)](https://pubmed.ncbi.nlm.nih.gov/26283689/)
 
 - **ribosomal RNA (rRNA) sequences** &mdash; RNA sequences compared to identify evolutionary patterns.
 - **phylogenetic relationships** &mdash; evolutionary relationships among organisms or groups.
@@ -155,7 +158,7 @@ Each example defines ten terms from its source abstract. Read them alongside the
 
 ## 2017-1 Nuclear genome transfer and inherited mitochondrial disorders
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2017.md#abstract-1) &middot; [CSV](maps/w1_2017_1.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2017.md#abstract-1) &middot; [CSV](maps/w1_2017_1.csv) &middot; [Paull et al. (2013)](https://pubmed.ncbi.nlm.nih.gov/23254936/)
 
 Paull et al., Nature, 2013
 
@@ -172,9 +175,9 @@ Paull et al., Nature, 2013
 
 ## 2017-2 Proposed limits on human lifespan
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2017.md#abstract-2) &middot; [CSV](maps/w1_2017_2.csv)
+[Source passage](../../old/abstracts/W1_ABSTRACTS_2017.md#abstract-2) &middot; [CSV](maps/w1_2017_2.csv) &middot; [Dong et al. (2016)](https://pubmed.ncbi.nlm.nih.gov/27706136/)
 
-Dong, Milholland, and Vijg, Science, 2016
+Dong, Milholland, and Vijg, Nature, 2016
 
 - **purposeful, programmed series of events** &mdash; the rejected proposal that aging evolved as an organized process leading to death.
 - **direct force of natural selection** &mdash; selection acting directly on a trait because it changes reproductive success.
@@ -189,7 +192,7 @@ Dong, Milholland, and Vijg, Science, 2016
 
 ## 2019-1 Diprovocim cancer-immunotherapy study
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2019.md#abstract-1) &middot; [CSV](maps/w1_2019_1.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2019.md#abstract-1) &middot; [CSV](maps/w1_2019_1.csv) &middot; [Wang et al. (2018)](https://pubmed.ncbi.nlm.nih.gov/30150374/)
 
 Wang et al., PNAS, 2018
 
@@ -206,7 +209,7 @@ Wang et al., PNAS, 2018
 
 ## 2019-2 Prenatal Tdap and ASD cohort study
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2019.md#abstract-2) &middot; [CSV](maps/w1_2019_2.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2019.md#abstract-2) &middot; [CSV](maps/w1_2019_2.csv) &middot; [Becerra-Culqui et al. (2018)](https://pubmed.ncbi.nlm.nih.gov/30104424/)
 
 Becerra-Culqui et al., Pediatrics, 2018
 
@@ -223,7 +226,7 @@ Becerra-Culqui et al., Pediatrics, 2018
 
 ## 2020-1 Tomato pan-genome and flavor
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2020.md#abstract-1) &middot; [CSV](maps/w1_2020_1.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2020.md#abstract-1) &middot; [CSV](maps/w1_2020_1.csv) &middot; [Gao et al. (2019)](https://pubmed.ncbi.nlm.nih.gov/31086351/)
 
 Gao et al., Nature Genetics, 2019
 
@@ -240,7 +243,7 @@ Gao et al., Nature Genetics, 2019
 
 ## 2020-2 Inherited pain insensitivity
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2020.md#abstract-2) &middot; [CSV](maps/w1_2020_2.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2020.md#abstract-2) &middot; [CSV](maps/w1_2020_2.csv) &middot; [Habib et al. (2019)](https://pubmed.ncbi.nlm.nih.gov/30929760/)
 
 Habib et al., British Journal of Anaesthesia, 2019
 
@@ -257,9 +260,9 @@ Habib et al., British Journal of Anaesthesia, 2019
 
 ## 2021-1 Broad influenza immune response
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2021.md#abstract-1) &middot; [CSV](maps/w1_2021_1.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2021.md#abstract-1) &middot; [CSV](maps/w1_2021_1.csv) &middot; [Nachbagauer et al. (2020)](https://pubmed.ncbi.nlm.nih.gov/33288923/)
 
-Nachbagauer et al., Nature, 2020
+Nachbagauer et al., Nature Medicine, 2020
 
 - **observer-blind** &mdash; describing a study in which the observer does not know each participant's group.
 - **phase I trial** &mdash; an early study in people that focuses on safety and can measure an initial immune response.
@@ -274,7 +277,7 @@ Nachbagauer et al., Nature, 2020
 
 ## 2021-2 Gene editing and tumor outcomes
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2021.md#abstract-2) &middot; [CSV](maps/w1_2021_2.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2021.md#abstract-2) &middot; [CSV](maps/w1_2021_2.csv) &middot; [Rosenblum et al. (2020)](https://pubmed.ncbi.nlm.nih.gov/33208369/)
 
 Rosenblum et al., Science Advances, 2020
 
@@ -291,7 +294,7 @@ Rosenblum et al., Science Advances, 2020
 
 ## 2022-1 mRNA-based cancer therapeutics
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2022.md#abstract-1) &middot; [CSV](maps/w1_2022_1.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2022.md#abstract-1) &middot; [CSV](maps/w1_2022_1.csv) &middot; [Beck et al. (2021)](https://pubmed.ncbi.nlm.nih.gov/33858437/)
 
 Beck et al., Molecular Cancer, 2021
 
@@ -308,7 +311,7 @@ Beck et al., Molecular Cancer, 2021
 
 ## 2022-2 Cultured bovine muscle tissue
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2022.md#abstract-2) &middot; [CSV](maps/w1_2022_2.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2022.md#abstract-2) &middot; [CSV](maps/w1_2022_2.csv) &middot; [Furuhashi et al. (2021)](https://pubmed.ncbi.nlm.nih.gov/33654079/)
 
 Furuhashi et al., npj Science of Food, 2021
 
@@ -325,7 +328,7 @@ Furuhashi et al., npj Science of Food, 2021
 
 ## 2023-2 Blood markers and clinical Alzheimer's disease risk
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2023.md#abstract-2) &middot; [CSV](maps/w1_2023_2.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2023.md#abstract-2) &middot; [CSV](maps/w1_2023_2.csv) &middot; [Beyer et al. (2022)](https://pubmed.ncbi.nlm.nih.gov/35852967/)
 
 Beyer et al., Alzheimer's & Dementia, 2022
 
@@ -342,7 +345,7 @@ Beyer et al., Alzheimer's & Dementia, 2022
 
 ## 2024-1 mRNA nanoparticles in a peanut-allergy model
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2024.md#abstract-1) &middot; [CSV](maps/w1_2024_1.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2024.md#abstract-1) &middot; [CSV](maps/w1_2024_1.csv) &middot; [Xu et al. (2023)](https://pubmed.ncbi.nlm.nih.gov/36853930/)
 
 Xu et al., ACS Nano, 2023
 
@@ -359,7 +362,7 @@ Xu et al., ACS Nano, 2023
 
 ## 2024-2 Stomach-derived insulin-secreting organoids
 
-[Source abstract](../../old/abstracts/W1_ABSTRACTS_2024.md#abstract-2) &middot; [CSV](maps/w1_2024_2.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACTS_2024.md#abstract-2) &middot; [CSV](maps/w1_2024_2.csv) &middot; [Huang et al. (2023)](https://pubmed.ncbi.nlm.nih.gov/37106062/)
 
 Huang et al., Nature Cell Biology, 2023
 
@@ -376,7 +379,7 @@ Huang et al., Nature Cell Biology, 2023
 
 ## demo LNP-mRNA delivery for inherited retinal disease
 
-[Source abstract](../../old/abstracts/W1_ABSTRACT_DEMO.md#lipid-nanoparticle-delivery-systems-to-enable-mrna-based-therapeutics) &middot; [CSV](maps/w1_demo.csv)
+[Source abstract](../../old/abstracts/W1_ABSTRACT_DEMO.md#lipid-nanoparticle-delivery-systems-to-enable-mrna-based-therapeutics) &middot; [CSV](maps/w1_demo.csv) &middot; [Herrera-Barrera et al. (2023)](https://pubmed.ncbi.nlm.nih.gov/36630502/)
 
 - **lipid nanoparticle** &mdash; a tiny particle made from lipids that can carry molecules such as mRNA.
 - **retinal pigment epithelium** &mdash; a cell layer that supports the light-sensing cells of the retina.

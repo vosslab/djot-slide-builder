@@ -189,7 +189,7 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-*Which Nucleotide Is This?.* Use the figure to identify the nucleotide and write its abbreviation.
+*Which Nucleotide Is This?* Use the figure to identify the nucleotide and write its abbreviation.
 
 @citation
 
@@ -302,15 +302,33 @@ Give 45 seconds to redraw. With template labels unchanged, synthesis arrows stay
 
 @caption
 
-*Check Both Forks at One Origin.* The lower new strand leads at the left fork. The upper new strand leads at the right fork.
+*Check Both Forks.* The lower new strand leads at left and the upper at right. If the DNA ends cannot turn, what happens to the twist ahead of an opening fork?
 
 @citation
 
 Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
 
-=== layout: section
+@speaker-notes
 
-# One Fork, Different Jobs
+Confirm the flipped-fork answer first. For the twist prediction, give students 30 seconds to think and compare. Invite a reason before showing the animation.
+
+=== layout: big-image
+
+@image
+
+![A bracket above the paired DNA spans one turn. It narrows as gold helicase advances and widens as purple topoisomerase relieves the twist.](assets/lect18c-dna_replication/replication-fork.animated.gif)
+
+@caption
+
+*One Fork, Different Jobs.* In motion, a bracket marks one turn. When is it narrowest?
+
+@citation
+
+Voss Lab, Protein Structure Animator ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), GIF conversion. [PDB 4ESV](https://www.rcsb.org/structure/4ESV) and [6RKS](https://www.rcsb.org/structure/6RKS) data, CC0.
+
+@speaker-notes
+
+Compare the narrow bracket at 7.7 seconds with the wider bracket at 10.4 seconds. Extra twist builds ahead of helicase, then topoisomerase relieves it. This model shows one bacterial fork with drawn parental DNA and two proteins from separate structures. The timing, scale, and change in turn spacing are illustrative.
 
 === layout: big-image
 
@@ -320,11 +338,11 @@ Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-*Open the Fork and Protect the Templates.* Helicase opens the fork; topoisomerase, primase, and single-strand binding proteins support copying.
+*Open the Fork and Protect the Templates.* Helicase opens DNA. Extra twist builds ahead. Topoisomerase relieves it. Single-strand binding proteins hold strands apart. Primase makes RNA primers.
 
 @citation
 
-Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
+Original course diagram by Neil Voss. Concept from OpenStax, _Biology 2e_, sections 14.3-14.5.
 
 === layout: big-image
 

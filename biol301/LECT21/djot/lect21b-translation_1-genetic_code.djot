@@ -256,9 +256,19 @@ What does it mean when we say the genetic code is redundant?
 | UUC | Phenylalanine (Phe) |
 | UUA | Leucine (Leu) |
 
-=== layout: subsection
+=== layout: one-panel
 
 # Read the Same Code in Another Organism
+
+@body
+
+A jellyfish gene codes for green fluorescent protein (GFP). Would a fish ribosome read the same codons the same way?
+
+GFP folds into a barrel. Where is the part that glows, inside or outside?
+
+@speaker-notes
+
+Pause for a quick prediction about the shared code and a vote on the site. Check both on the next slide.
 
 === layout: two-panels
 
@@ -266,23 +276,25 @@ What does it mean when we say the genetic code is redundant?
 
 @left
 
-![Whole-protein atom view of green fluorescent protein, showing its outer barrel](assets/lect21b-translation_1-genetic_code/code21-38-gfp.webp)
+![GFP barrel turning; a visual reveal shows its central segment](assets/lect21b-translation_1-genetic_code/1gfl-barrel.animated.gif)
 
 @right
 
-Jellyfish GFP has a barrel-shaped fold. The light-producing group forms inside the barrel.
+A fish can make GFP from a jellyfish gene because organisms share much of the genetic code.
 
-This outside view shows the barrel surface. The chromophore sits mostly out of sight.
+Watch the pink segment as the green barrel turns.
 
-A fish can make a fluorescent protein whose sequence is encoded by a gene from another organism.
+=> appear
+
+The pink segment is inside the barrel.
 
 @citation
 
-BIOL 301 rendering with Goodsell Oxillustrate. [PDB 1GFL](https://www.rcsb.org/structure/1GFL), CC0 1.0 coordinate data; Yang, Moss, and Phillips (1996).
+Voss Lab, Protein Structure Animator ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), GIF conversion. [PDB 1GFL](https://www.rcsb.org/structure/1GFL) data, CC0.
 
 @speaker-notes
 
-Point to the exterior. The orange selection marks Ser65-Tyr66-Gly67 in the precursor sequence, largely buried in this space-filling view. Students are not being asked to see or name those atoms. The example illustrates shared code and protein identity, not the entire specification for expression.
+Compare the predictions from the preceding slide: the pink residues 65-67 are inside the barrel. The first PDF frame shows the opaque exterior; the text reveal gives students the answer. This is the Q80R GFP construct, not a model of light emission or chromophore chemistry. The camera and visibility change while coordinates remain fixed. Shared code helps explain the cross-species example; successful expression also needs other conditions.
 
 === layout: two-panels
 

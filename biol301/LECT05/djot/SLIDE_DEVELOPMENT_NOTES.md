@@ -110,8 +110,9 @@ strand. Dashes indicate two hydrogen bonds for A:T and three for G:C. This is a 
 schematic. Course artwork was created with `illustrations/biol301/antiparallel_duplex.py` in
 the sibling `svg-creative-tools` checkout, using `svg_tools.dna.base_pair_part` and the
 shared palette. The older `base-pairs-attached.drawn.svg` was retired after its geometry put
-the right-hand bases beyond their sugars. `Bases Pair Across The DNA Helix` retains OpenStax's
-helix and visibly distinguishes the sugar-to-base C1' bond from the hydrogen bonds connecting
+the right-hand bases beyond their sugars. `Bases Pair Across The DNA Helix` now uses the 1BNA
+molecular view described below;
+its text retains the distinction between the sugar-to-base C1' bond and hydrogen bonds connecting
 the facing bases. Archived 05C PDF pages 24-28 and OpenStax *Biology 2e* Sections 3.5 and
 14.2 supply structural context.
 
@@ -166,3 +167,32 @@ thymidine, which labels DNA but not RNA. The macromolecule table distinguishes t
 family from polymers and describes glycerol and
 fatty acids as fat components rather than universal lipid monomers. It also qualifies the
 simple-carbohydrate formula and lipid element statements to avoid overgeneralizing.
+
+### 1BNA paired nucleotides on 05C
+
+`Bases Pair Across The DNA Helix` replaces the OpenStax Figure 3.32 inset
+`openstax-3-32.jpg` with the full Voss Lab Protein Structure Animator 1BNA WebP,
+`assets/lect05c-nucleic/1bna-paired-bases.animated.webp` (SHA-256
+`fdc2c73fa03ac94a012b985afda2d68e773d8b008e423b34231f3efd0f66f1ec`). The
+virtual `.animated.gif` reference asks the slide build to convert the sibling WebP; no GIF
+is stored. Credit on the slide identifies the CC BY 4.0 animation, GIF conversion, and CC0
+[PDB 1BNA](https://www.rcsb.org/structure/1BNA) data.
+
+The solo cue asks where the strands meet: complementary bases face each other inside the
+helix. Blue and gold identify the strands; the moving pink band highlights paired nucleotides,
+not physical motion or a reaction. This space-filling model does not label individual bases,
+sugar carbons, or hydrogen bonds; slide text supplies those relationships. Its opening frame
+shows both strands even before the pink band appears, so the PDF still supports the cue.
+
+The full 160-frame, 16 fps, approximately 10-second transparent animation is copied unchanged
+from `protein-structure-animator/output/showcase/1BNA/animation.webp`, not the shortened
+README preview. Its input `output/inputs/1BNA.cif` SHA-256 is
+`76d550f32963de46f4f3c63caacb530f91a24f333fbc4312766d240b14e8cf30`; selected CIF
+SHA-256 is `0d0d63897a9dafcf50f64f714639ab7b3989932f1111addc724fc0cf5ebaf3df`
+(486 atoms). The renderer executable SHA-256 was
+`1ebc120a1fcd80ed35610c06551a857f15498c03a844b3362200bf74a59ec70f`.
+The animator's showcase notes report complementary selections on opposite strands, positive
+occupancy, and omitted waters; coordinates stay fixed. To regenerate from the animator root
+after its documented input download, set `illustrate` to the native renderer executable and run
+`source source_me.sh && python3 builders/build_dna.py --illustrate "$illustrate"`.
+Sampled frames 0, 40, 80, and 120 were inspected; assembled ODP and PDF remain for manager review.

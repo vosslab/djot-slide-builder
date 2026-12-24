@@ -375,16 +375,25 @@ In each link, phosphate connects the 3' oxygen of one sugar to the 5' oxygen of 
 
 @left
 
-![OpenStax diagram of complementary nucleic-acid base pairing](assets/lect05c-nucleic/openstax-3-32.jpg)
+![Molecular view of two DNA strands, blue and gold; a pink highlight moves along paired nucleotides.](assets/lect05c-nucleic/1bna-paired-bases.animated.gif)
 
 @right
 
+- Blue and gold mark the strands. In motion, a pink band follows paired bases.
+- Where do the two strands meet?
+
+=> appear
+
 - On each strand, a base is bonded to carbon 1' of its sugar.
-- Across the two strands, hydrogen bonds join complementary bases on the inside of the helix.
+- Across the strands, hydrogen bonds join complementary bases inside the helix.
 
 @citation
 
-OpenStax, *Biology 2e* (CC BY-NC-SA 4.0). Credit: Jerome Walker/Dennis Myts. Access for free at openstax.org.
+Voss Lab, Protein Structure Animator ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), GIF conversion. [PDB 1BNA](https://www.rcsb.org/structure/1BNA) data, CC0.
+
+@speaker-notes
+
+Pause for students to locate where the strands meet: complementary bases pair inside the helix. Pink highlights successive pairs as a reading aid; the DNA does not move. The first PDF frame has no pink highlight.
 
 === layout: one-panel
 
@@ -431,7 +440,7 @@ Each base pairs with its complement. The strands run in opposite directions, so 
 
 @right
 
-- Follow each arrow from 5' to 3'. The sugars and phosphates (P) form the two backbones.
+- Follow each arrow 5' to 3'. Sugar and phosphate (P) form the backbones.
 - The solid bond from each base leads to carbon 1' of its sugar.
 - A and T pair through two hydrogen bonds. G and C pair through three.
 

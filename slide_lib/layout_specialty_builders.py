@@ -4,6 +4,7 @@ import dataclasses
 
 import slide_lib.layout_size_selection
 import slide_lib.capacity_report
+import slide_lib.citation_layout
 import slide_lib.layout_content
 import slide_lib.layout_measurement
 import slide_lib.layout_model
@@ -111,8 +112,11 @@ def reference_decorations(source: slide_lib.native_model.Slide,
 		session: slide_lib.layout_measurement.MeasurementSession
 		) -> tuple[slide_lib.layout_model.LayoutObject, ...]:
 	"""Mark later-study slides without consuming the standard body allocation."""
+	border_top = 20
+	# Place the bottom stroke in the gap between the reference label and citation.
+	border_bottom = slide_lib.citation_layout.CITATION_RECTANGLE.y - 2 if source.citation else 780
 	border = _decorative_shape("reference-border",
-		slide_lib.layout_primitives.LogicalRectangle(20, 20, 1240, 760),
+		slide_lib.layout_primitives.LogicalRectangle(20, border_top, 1240, border_bottom - border_top),
 		slide_lib.layout_primitives.ShapeKind.RECTANGLE, None,
 		slide_lib.layout_primitives.StyleRole.DECORATION,
 		slide_lib.layout_primitives.LinePattern.SOLID, 2.0, 0, 0, order + 1)

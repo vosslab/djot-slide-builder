@@ -85,6 +85,28 @@ The blood-marker result is a cohort prediction, not evidence of causation. The o
 [W1_ABSTRACTS_2023.md](../old/abstracts/W1_ABSTRACTS_2023.md); the 2024 packet is described in
 [W1_ABSTRACTS_2024.md](../old/abstracts/W1_ABSTRACTS_2024.md).
 
+The active [24 worked maps and their glossary](concept_maps/README.md) include the
+[32-bubble Gao map CSV](concept_maps/maps/w1_2020_1.csv), its
+[ten definitions](concept_maps/GLOSSARIES.md#2020-1-tomato-pan-genome-and-flavor), and the
+[source abstract](../old/abstracts/W1_ABSTRACTS_2020.md#abstract-1). The overview and enlarged
+branch drawings use this map's relationships: the overview preserves the generated map with a
+blue outline added, while the branch is redrawn and enlarged for projection. Their compact on-slide
+credit names the BIOL 301 course map, Concept Map Maker, and Gao et al. (2019). Concept Map Maker's README licenses the
+application source code under MIT and its text and figures under CC BY 4.0; this does not assign
+that license to every newly authored course diagram made from a course CSV. The overview caption
+points to all 32 bubbles and the blue TomLoxC outline before the enlarged branch. To share the worked examples, run
+`source source_me.sh && python3 deck_tools.py concept-maps --format both` from the repository
+root and share the complete `output/concept_maps/` folder;
+open its `index.html` to browse maps, definitions, CSVs, and article links. Supply course passages
+separately; the source README links the local archived passages. Published article wording may
+differ from the course passages. For a live demonstration, open
+[Concept Map Maker](https://vosslab.github.io/concept-map-maker/), choose **Start blank**, and
+import the CSV. Students can instead say or sketch a link; the worked map is not their submission.
+
+The individual response, partner comparison, and recheck adapt the peer-instruction sequence in
+Elizabeth F. Barkley and Claire Howell Major, _Interactive Lecturing: A Handbook for College Faculty_
+(2018), "Asking Students Questions." The transfer to a student's own abstract is a design judgment.
+
 ## Drawings and analysis
 
 The course team authored three original W4 diagrams on 2026-12-23 using

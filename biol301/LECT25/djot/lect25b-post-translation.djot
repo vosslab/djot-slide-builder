@@ -300,25 +300,33 @@ Glycosyltransferases can change the identity of cell-surface carbohydrates on pr
 
 Rendered from RCSB PDB 1ATP coordinate data (CC0 1.0). View reoriented.
 
-=== layout: two-panels
+=== layout: image-comparison
 
 # Ubiquitin Up Close
 
-@left
+@top-left
 
-![Molecular rendering of the 76-amino-acid ubiquitin protein.](assets/lect25b-post-translation/mod25-ubiquitin.webp)
+![Fixed ubiquitin structure with gold C-terminal tail residues 71-76; a teal sequence trace advances toward and retreats from the tail.](assets/lect25b-post-translation/1ubq-tail.animated.gif)
 
-@right
+@top-right
 
 ![In a Lys48 linkage, the C terminus of one ubiquitin is linked through an amide bond to the Lys48 side chain of another ubiquitin.](assets/lect25b-post-translation/mod25-ubiquitin-linkage.drawn.svg)
 
+@bottom-left
+
+Find the gold tail.
+
+@bottom-right
+
+Gly76 links to Lys48 on another ubiquitin.
+
 @citation
 
-RCSB PDB 1UBQ coordinate data (CC0 1.0). View reoriented and recolored. Linkage: original BIOL 301 diagram.
+Voss Lab, Protein Structure Animator ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), GIF conversion. [PDB 1UBQ](https://www.rcsb.org/structure/1UBQ) data, CC0. Linkage: original BIOL 301 diagram.
 
 @speaker-notes
 
-Lys48 is one possible linkage in a ubiquitin chain. Other lysines and the amino terminus can participate in distinct chain types. Yeast and human ubiquitin differ at only three of 76 positions, illustrating conservation.
+Lys48 is one possible linkage in a ubiquitin chain. Other lysines and the amino terminus can participate in distinct chain types. Yeast and human ubiquitin differ at only three of 76 positions, illustrating conservation. The gold tail contains residues 71-76. Follow the moving teal sequence guide toward the tail. The animation is a fixed structure with a moving color guide, not a conjugation event.
 
 === layout: one-panel
 

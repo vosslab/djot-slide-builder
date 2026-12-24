@@ -44,7 +44,15 @@ sequence and its slide numbers. Use the headings in this section to locate curre
   OpenStax credit. Students use the new diagram after 13D to trace electrons independently of
   protons and identify the two routes that build the gradient. Protein sizes and positions are
   schematic. The figure artwork and its final caption were authored for BIOL 301. OpenStax and
-  Campbell supplied the scientific checks. [OpenStax, section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis).
+  *Campbell Biology*, 12th ed., Concept 10.3, supplied the scientific checks.
+  [OpenStax, section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis).
+  The December 23 review checked the normalized, self-contained SVG at 450, 720 and 1200 px
+  on white with `rsvg-convert`. The label repair replaced the ATP text element and its
+  nested subscript with one editable line, `ADP + Pi` followed by the reaction arrow and `ATP`.
+  `Pi` denotes inorganic phosphate. Before-and-after librsvg renders at 816 and 1400 px
+  showed the repaired label legible at both widths. The later numeric XML character
+  references decode byte-for-byte to the repaired SVG with SHA-256
+  `b77ec9341289e32dcd27a996116a2ce03588e745bf728f2e8ae5347736b7b106`.
 - **13C, Which Peaks Line Up?** The three-panel diagram is original editable vector work
   generated for BIOL 301 with Codex. It places the reported 437 and 672 nm chlorophyll
   peaks, 472 nm supplementary peak, and 653 nm shoulder in the pigment panel, plus the
@@ -77,8 +85,8 @@ sequence and its slide numbers. Use the headings in this section to locate curre
   image artwork used in the new paths. The BPQ question credit applies to the exercise text.
 - **13C and 13D, Figure 8.14.** The OpenStax pigment structure/absorption artwork is by Rao,
   Ryan, Tag, Fletcher, and Hawkins, Texas A&M, CC BY-NC-SA 4.0. In 13C it appears on
-  "Which Pigments Absorb Which Wavelengths?" and the two study questions with inset
-  spectra. In 13D it appears on "Pigments Broaden Light Capture" with a separately credited
+  "Which Pigments Absorb Which Wavelengths?" and one study question with the
+  spectrum. In 13D it appears on "Pigments Broaden Light Capture" with a separately credited
   cropped structure detail on "Chlorophyll Structure." Plants in Action supplies values
   for the adjoining course action-spectrum diagrams and receives its own citation.
   [OpenStax, section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis).

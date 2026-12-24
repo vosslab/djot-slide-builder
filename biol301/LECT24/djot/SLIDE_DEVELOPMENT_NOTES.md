@@ -16,7 +16,7 @@ Slide numbers follow current Djot order. Artwork credits identify image sources;
   [CC0 coordinate data](https://www.rcsb.org/pages/usage-policy). The tails, chemical marks
   and packing are schematic. Ac labels appear only after
   acetylation on slides 16-17. The other marks distinguish histone tails from DNA cytosine.
-- **24C external artwork:** Slide 13 uses the same TIFF as 18D slide 18. David S. Goodsell, RCSB PDB, [Nucleosome](https://pdb101.rcsb.org/motm/7), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Current refresh records identify the other placed diagrams as original course artwork; OpenStax is cited for concepts, not as their artist or licensor. No active Pearson figure placement is established by the current Djot map; the older notes about Pearson credits on slides 43-44 and legacy images on slides 50-53 are superseded.
+- **24C external artwork:** Slide 14 uses a nucleosome TIFF. David S. Goodsell, RCSB PDB, [Nucleosome](https://pdb101.rcsb.org/motm/7), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Current refresh records identify the other placed diagrams as original course artwork; OpenStax is cited for concepts, not as their artist or licensor. No active Pearson figure placement is established by the current Djot map; the older notes about Pearson credits on slides 43-44 and legacy images on slides 50-53 are superseded.
 
 
 ## [lect24b-prok_gene_expression.djot](lect24b-prok_gene_expression.djot)

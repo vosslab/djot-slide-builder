@@ -271,7 +271,14 @@ image object extracted without resampling from page 3 of Floc'h, Lacroix, Servan
 Bourgeois and Timmins, "Cell morphology and nucleoid dynamics in dividing *Deinococcus
 radiodurans*," *Nature Communications* 10, 3815 (2019), [Figure 1a and article](https://doi.org/10.1038/s41467-019-11725-5). The paper's open-access statement grants
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and says third-party material has a
-separate credit line; Figure 1 has no such credit. Source: [published PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC6707255/pdf/), page 3; license on final page. The extracted image is a single panel, not the whole figure: numbers printed over the image as separate PDF text objects are omitted. The original asterisks mark paired cells with asynchronous division stages. The 2 µm bar remains intact and is identified in slide text. This fluorescence image shows live cells with Nile Red-stained membranes. It does not show microbes collected at Chernobyl. The retired USU/DOE Commons image remains in the asset folder; its public-domain assertion is unsupported. Detailed review: `_temp/recording/openfix/deinococcus/report.md`.
+separate credit line. The December 23, 2026 review checked the Figure 1 caption on page 3 and the
+license on the final page of the [published PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC6707255/pdf/)
+and confirmed the caption has no separate credit. `pdfimages -f 3 -l 3 -j` extracts the JPEG as
+the first image on that page. The extracted panel omits numbers printed as separate PDF text
+objects. The original asterisks mark paired cells with asynchronous division stages. The 2 µm
+bar remains intact and is identified in slide text. The image shows live cells with Nile
+Red-stained membranes. The NASA image supplies site context. The retired USU/DOE Commons image
+remains in the asset folder with its unsupported public-domain claim documented in the catalog.
 
 ### December 2026 fit repair: 22B
 
@@ -284,7 +291,10 @@ spots, then connects ordered repetition to reinforcement at particular angles. T
 versus cloudy and evaporation comparisons distinguish appearance and concentration from proof
 of lattice formation; the contact row is a one-dimensional schematic. The final lysozyme image
 is the same public-domain-dedicated Del45 image used earlier in the deck. Course diagrams are
-original BIOL 301 artwork; the retired diagrams remain in their asset directory. McPherson and
+original BIOL 301 artwork; the retired diagrams remain in their asset directory. The new
+`xtal22-order-vs-disorder.drawn.svg` repeats the same protein symbol in both arrangements;
+`xtal22-clear-cloudy.drawn.svg` shows separate samples with matching symbols and diffuse particles.
+Both are conceptual, not to scale. McPherson and
 Gavira (2014), [Introduction to protein crystallization](https://journals.iucr.org/f/issues/2014/01/00/en5545/),
 is the existing conceptual source. Actual spot quality depends on crystal order and measurement;
 spots are not direct photographs of atoms, and their intensities alone omit phase information.

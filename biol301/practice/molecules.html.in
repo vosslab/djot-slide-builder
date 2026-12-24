@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<title>Molecules in motion · BIOL 301</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  padding: clamp(20px, 4vw, 40px) 4%;
+  max-width: 1400px;
+  background: #f4f4ed;
+  color: #143646;
+  font: 16px/1.45 system-ui, sans-serif;
+}
+header, nav, .meta, .card-actions, .study-heading, .study-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+header, .meta, .card-actions, .study-heading { justify-content: space-between; }
+header { margin-bottom: 12px; }
+h1, h2 {
+  margin: 4px 0 12px;
+  font: normal clamp(38px, 5vw, 70px)/1.1 Georgia, serif;
+  letter-spacing: -.04em;
+}
+h2 { font-size: 28px; letter-spacing: -.025em; }
+.course, .meta {
+  color: #39645f;
+  font: bold 12px/1.3 system-ui, sans-serif;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.intro { max-width: 72ch; }
+.intro p { margin: 0 0 8px; }
+nav { margin: 24px 0; }
+button, select, a { color: inherit; font: inherit; }
+button, select, .enlarge {
+  border: 1px solid #718c84;
+  border-radius: 30px;
+  padding: 8px 16px;
+  background: transparent;
+  cursor: pointer;
+}
+button[aria-pressed="true"], #motion { background: #133e43; color: white; border-color: #133e43; }
+button:hover, select:hover, .enlarge:hover { border-color: #ad432b; }
+a:hover { color: #ad432b; }
+:focus-visible { outline: 3px solid #ad432b; outline-offset: 3px; }
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 20px;
+}
+article { display: flex; flex-direction: column; background: white; padding: 20px; border-radius: 16px; }
+[hidden] { display: none !important; }
+video { display: block; width: 100%; height: 240px; object-fit: contain; margin: 10px auto 18px; background: white; }
+article p { margin: 0 0 20px; }
+.card-actions { border-top: 1px solid #ddd; padding-top: 14px; margin-top: auto; font-size: 14px; }
+a { text-underline-offset: 3px; }
+.enlarge { padding: 6px 13px; text-decoration: none; }
+.credits { max-width: 95ch; color: #365450; font-size: 14px; }
+footer.credits { margin-top: 25px; }
+dialog {
+  width: min(94%, 800px);
+  max-height: 94dvh;
+  overflow: auto;
+  border: 0;
+  color: inherit;
+  border-radius: 18px;
+  padding: clamp(14px, 3vw, 24px);
+}
+dialog::backdrop { background: #071f2cbb; }
+dialog h2 { margin-bottom: 0; }
+dialog video { height: clamp(160px, 47dvh, 480px); margin-bottom: 10px; }
+.study-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+}
+.study-heading h2 { font-size: clamp(23px, 6.5vw, 28px); }
+.study-actions { margin: 12px 0; }
+.study-actions label { display: inline-flex; gap: 8px; align-items: center; }
+#study-prompt { margin: 0 0 8px; }
+#study-source { font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <small class="course">BIOL 301</small>
+    <h1>Molecules in motion</h1>
+  </div>
+  <button type="button" id="motion">Pause all</button>
+</header>
+<div class="intro">
+  <p>What does a single view hide? Pause the gallery, pick a feature to follow, then play or enlarge a molecule to check your prediction.</p>
+  <p>The atomic coordinates stay fixed. Camera angle, color and transparency guide your eye. Each view has its own scale.</p>
+  <p>For an illustrative process, explore <a href="replication_fork.html">opening a replication fork</a> (Lecture 18C).</p>
+</div>
+<p class="credits">Adapted for BIOL 301 from “Twelve structures in motion” by Voss Lab Protein Structure Animator 26.12, with lecture references and study controls. The original native Goodsell-rendered MP4s and posters are unchanged and are <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Original PDB coordinate records are <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</p>
+<nav aria-label="Filter molecules"></nav>
+<main aria-label="Molecules"></main>
+<noscript><p>Enable JavaScript in your browser to use the gallery controls.</p></noscript>
+<footer class="credits">
+  <p>Keep this page and its media folders together for offline playback.</p>
+</footer>
+<dialog aria-labelledby="study-title">
+  <div class="study-heading">
+    <div>
+      <div class="meta" id="study-lecture"></div>
+      <h2 id="study-title"></h2>
+    </div>
+    <button type="button" id="close" autofocus>Close</button>
+  </div>
+  <video muted loop playsinline controls preload="metadata" disableRemotePlayback></video>
+  <div class="study-actions">
+    <button type="button" id="study-play">Play</button>
+    <button type="button" id="stop">Stop and rewind</button>
+    <label for="speed">Playback speed
+      <select id="speed">
+        <option value="0.5" selected>0.5×</option>
+        <option value="1">1×</option>
+      </select>
+    </label>
+  </div>
+  <p id="study-prompt"></p>
+  <a id="study-source"></a>
+</dialog>
+<script>
+const molecules = [
+  ['2HHB', 'Hemoglobin', 'Assembly', 'Lecture 04E',
+    'Follow two blue alpha chains and two gold beta chains. At which angles can you see the burgundy hemes?'],
+  ['1BKV', 'Collagen-like peptide', 'Assembly', 'Lecture 04E',
+    'This short model has three chains. Trace one through the triple helix. Where do the pink hydroxyprolines cluster?'],
+  ['1TIM', 'Triose phosphate isomerase', 'Assembly', 'Optional study',
+    'As the two identical subunits fade in turn, where can you see parts of one subunit fit into the other?'],
+  ['3PTB', 'Trypsin', 'Binding sites', 'Optional study',
+    'Which angle exposes the most pink benzamidine in the pocket? Can you also spot the gold calcium ion?'],
+  ['1LYZ', 'Lysozyme', 'Binding sites', 'Optional study',
+    'This view shows the unbound enzyme without waters. What shape surrounds pink Glu35 and gold Asp52?'],
+  ['1MBN', 'Myoglobin', 'Binding sites', 'Optional study',
+    'As the protein fades, where is the gold iron atom when you see the burgundy heme face-on?'],
+  ['1BNA', 'B-DNA', 'DNA & RNA', 'Lecture 05C',
+    'The pink band follows base pairs along the blue and gold strands. Where can you see a wider groove between the strands?'],
+  ['1AOI', 'Nucleosome', 'DNA & RNA', 'Lecture 18D',
+    'Follow the orange and gold DNA around the histone core. How many wraps can you distinguish as the disc tips toward an edge-on view?'],
+  ['1EHZ', 'Phenylalanine tRNA', 'DNA & RNA', 'Lecture 21C',
+    'Find the pink anticodon (34–36) and the gold CCA end (74–76). Where are they in the folded yeast tRNA?'],
+  ['1UBQ', 'Ubiquitin', 'Single chains', 'Lecture 25B',
+    'Teal traces the protein sequence. Where does the gold tail (71–76), which ends in Gly76, leave the fold?'],
+  ['1GFL', 'Green fluorescent protein', 'Single chains', 'Lecture 21B',
+    'As the green barrel fades, where are the pink residues 65–67 relative to the barrel?'],
+  ['1CRN', 'Crambin', 'Single chains', 'Optional study',
+    'Each of the three disulfide pairs has its own color. Which two sulfur atoms appear to overlap at some angles?'],
+];
+
+const main = document.querySelector('main');
+const filters = document.querySelector('nav');
+const motion = document.querySelector('#motion');
+const study = document.querySelector('dialog');
+const studyVideo = study.querySelector('video');
+const studyPlay = study.querySelector('#study-play');
+const studySpeed = study.querySelector('#speed');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const cards = new Map();
+let galleryPlaying = !reducedMotion.matches;
+let studying = null;
+
+for (const [id, title, topic, lecture, prompt] of molecules) {
+  const card = document.createElement('article');
+  card.id = id;
+  card.innerHTML = `
+    <div class="meta"><span>${topic} · ${lecture}</span>
+      <a href="https://www.rcsb.org/structure/${id}" aria-label="PDB entry ${id}">${id}</a>
+    </div>
+    <video muted loop playsinline preload="none" aria-label="${title}"
+      poster="${id}/poster.webp" src="${id}/animation.mp4"></video>
+    <h2>${title}</h2>
+    <p>${prompt}</p>
+    <div class="card-actions">
+      <a class="enlarge" href="#${id}" aria-label="Enlarge ${title}">Enlarge</a>
+      <a href="${id}/animation.mp4" download="${id}.mp4"
+        aria-label="Download ${title} MP4">Download MP4</a>
+    </div>`;
+  main.append(card);
+  cards.set(id, { card, title, topic, lecture, prompt, video: card.querySelector('video') });
+}
+
+function updateGallery() {
+  motion.textContent = galleryPlaying ? 'Pause all' : 'Play all';
+  for (const { card, video } of cards.values()) {
+    if (galleryPlaying && !study.open && !card.hidden) {
+      video.play().catch(() => {});
+    } else {
+      video.pause();
+    }
+  }
+}
+
+for (const topic of ['All 12', ...new Set(molecules.map(([, , topic]) => topic))]) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = topic;
+  button.setAttribute('aria-pressed', String(topic === 'All 12'));
+  button.addEventListener('click', () => {
+    for (const filter of filters.children) {
+      filter.setAttribute('aria-pressed', String(filter === button));
+    }
+    for (const model of cards.values()) {
+      model.card.hidden = topic !== 'All 12' && topic !== model.topic;
+    }
+    updateGallery();
+  });
+  filters.append(button);
+}
+
+function followFragment() {
+  const id = location.hash.slice(1).toUpperCase();
+  const model = cards.get(id);
+  if (!model) {
+    if (study.open) study.close();
+    return;
+  }
+  if (studying === id && study.open) return;
+
+  studying = id;
+  study.querySelector('#study-title').textContent = model.title;
+  study.querySelector('#study-lecture').textContent = model.lecture;
+  study.querySelector('#study-prompt').textContent = model.prompt;
+  const source = study.querySelector('#study-source');
+  source.textContent = `PDB entry ${id}`;
+  source.href = model.card.querySelector('.meta a').href;
+
+  studyVideo.pause();
+  studyVideo.setAttribute('aria-label', model.title);
+  studyVideo.poster = model.video.poster;
+  studyVideo.src = model.video.src;
+  studyVideo.currentTime = model.video.currentTime;
+  studySpeed.value = '0.5';
+  studyVideo.defaultPlaybackRate = Number(studySpeed.value);
+  studyVideo.playbackRate = studyVideo.defaultPlaybackRate;
+  if (!study.open) study.showModal();
+  updateGallery();
+}
+
+motion.addEventListener('click', () => {
+  galleryPlaying = !galleryPlaying;
+  updateGallery();
+});
+reducedMotion.addEventListener('change', (event) => {
+  if (event.matches) {
+    galleryPlaying = false;
+    studyVideo.pause();
+    updateGallery();
+  }
+});
+
+study.querySelector('#close').addEventListener('click', () => study.close());
+study.addEventListener('close', () => {
+  studyVideo.pause();
+  if (location.hash.slice(1).toUpperCase() === studying) {
+    const galleryUrl = new URL(location.href);
+    galleryUrl.hash = '';
+    history.replaceState(null, '', galleryUrl);
+  }
+  const model = cards.get(studying);
+  if (model && !model.card.hidden) model.card.querySelector('.enlarge').focus();
+  else filters.querySelector('[aria-pressed="true"]').focus();
+  studying = null;
+  updateGallery();
+});
+
+studyPlay.addEventListener('click', () => {
+  if (studyVideo.paused) studyVideo.play().catch(() => {});
+  else studyVideo.pause();
+});
+for (const event of ['play', 'pause', 'emptied']) {
+  studyVideo.addEventListener(event, () => {
+    studyPlay.textContent = studyVideo.paused ? 'Play' : 'Pause';
+  });
+}
+study.querySelector('#stop').addEventListener('click', () => {
+  studyVideo.pause();
+  studyVideo.currentTime = 0;
+});
+studySpeed.addEventListener('change', () => {
+  studyVideo.playbackRate = Number(studySpeed.value);
+});
+
+window.addEventListener('hashchange', followFragment);
+followFragment();
+updateGallery();
+</script>
+</body>
+</html>

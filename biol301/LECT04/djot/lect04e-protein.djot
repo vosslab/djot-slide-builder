@@ -243,24 +243,33 @@ The left model's coiled ribbons are helices; the middle model's adjacent arrows 
 
 *Hydrophobic core.* Many water-soluble proteins bury nonpolar side chains. Polar or charged groups often face water. Compare the nonpolar tails inside the bilayer in 04D.
 
-=== layout: one-panel
+=== layout: image-comparison
 
 # Quaternary Structure Examples
 
-@body
+@top-left
 
-![Left, four-subunit deoxyhemoglobin. Right, three chains of a short collagen-like peptide wind into a triple helix.](assets/lect04e-protein/quaternary-examples.image.svg)
+![Fixed deoxyhemoglobin structure rotating: alpha chains A and C are blue, beta chains B and D are gold, and hemes are burgundy.](assets/lect04e-protein/2hhb-globins.animated.gif)
 
+@top-right
 
-Hemoglobin has four subunits. A short collagen-like peptide shows how three chains wind together like a rope.
+![Fixed three-chain collagen-like peptide rotating about its long axis; selected hydroxyprolines are highlighted pink during the turn.](assets/lect04e-protein/1bkv-triple-helix.animated.gif)
+
+@bottom-left
+
+*Hemoglobin.* Two blue alpha and two gold beta chains.
+
+@bottom-right
+
+*Collagen-like peptide.* Trace one of three chains.
 
 @citation
 
-BIOL 301 Goodsell Oxillustrate renderings. RCSB PDB data (CC0 1.0), 2HHB (Fermi et al.) and 1BKV (Kramer et al.).
+Voss Lab, Protein Structure Animator ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), GIF conversion. [PDB 2HHB](https://www.rcsb.org/structure/2HHB) and [1BKV](https://www.rcsb.org/structure/1BKV) data, CC0. Independent scales; fixed structures.
 
 @speaker-notes
 
-Course renderings use assembly 1 of [2HHB](https://www.rcsb.org/structure/2HHB), human deoxyhemoglobin, and [1BKV](https://www.rcsb.org/structure/1BKV), a short collagen-like peptide. 2HHB colors each globin chain separately and highlights heme. 1BKV colors the three peptide chains separately. See [Fermi et al. (1984)](https://doi.org/10.1016/0022-2836(84)90472-8), [Kramer et al. (1999)](https://doi.org/10.1038/8259) and [Goodsell et al. (2019)](https://doi.org/10.1016/j.str.2019.08.011).
+These fixed assembly 1 structures show changing viewpoints, not assembly or conformational motion. 2HHB has two blue alpha chains and two gold beta chains; do not count chain colors as chains. Burgundy marks hemes. The short 1BKV collagen-like peptide has three chains; pink marks hydroxyproline during the turn. The views use independent scales. See [Fermi et al. (1984)](https://doi.org/10.1016/0022-2836(84)90472-8), [Kramer et al. (1999)](https://doi.org/10.1038/8259) and [Goodsell et al. (2019)](https://doi.org/10.1016/j.str.2019.08.011).
 
 === layout: one-panel
 

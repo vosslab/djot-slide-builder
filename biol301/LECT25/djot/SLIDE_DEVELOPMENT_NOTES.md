@@ -137,3 +137,22 @@ sequence of individual response, peer discussion, revision, and feedback. Lovett
 secretory route and practice with feedback targeted to the student's claim. Choice of these
 particular cases, timing, and section cuts are design decisions. The lecture models use constructed
 data. The newt organizer example and the embryo photograph use documented source observations.
+
+### Ubiquitin motion adoption (December 23, 2026)
+
+*Ubiquitin Up Close* pairs the unchanged original BIOL 301 linkage drawing with the full
+Voss Lab Protein Structure Animator `1ubq-tail.animated.webp` (CC BY 4.0). The absent
+`.animated.gif` reference requests build-time GIF conversion; PDF uses its opening frame.
+Gold marks residues 71-76. The teal highlight traces residues 1-70 toward and away from the
+tail as a reading guide. Coordinates stay fixed: neither the changing view nor the highlight
+shows conjugation. The drawing connects the C-terminal Gly76 carbonyl to Lys48 of another
+ubiquitin. The deposit has partial occupancies in tail residues 73-76, not shown by sphere size.
+
+PDB 1UBQ input SHA-256 `056f98710cb2b36f633c45e41902a02eb446e82871da21ff2dd44f74a56ca0f6`;
+selected structural input SHA-256 `78beecde41451c8f58b416f8f34a932b52652aaa84e00cd0e13fcbbd71f28751`;
+native goodsell-oxillustrate-rs renderer SHA-256
+`1ebc120a1fcd80ed35610c06551a857f15498c03a844b3362200bf74a59ec70f`.
+From `~/nsh/protein-structure-animator`, run `bash examples/showcase/download_inputs.sh`,
+then `source source_me.sh && python3 builders/build_ubiquitin.py --illustrate "$illustrate"`,
+with `illustrate` set to the renderer executable. The 160-frame, 16-fps view and selection
+verification are described in `examples/showcase/README.md` there.

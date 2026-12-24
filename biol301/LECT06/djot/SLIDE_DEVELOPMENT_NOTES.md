@@ -150,6 +150,9 @@
   cargo task is in the course transfer materials. Barkley and Major (2018), "Asking Students
   Questions" and "Engaging Lecture Tip 11: Bookends, Interleaves, and Overlays," informs the
   activity sequence. The BPQ match index had no close organelle match. None was adapted.
+ - Instructor reference. The [shared organelle presentation](https://docs.google.com/presentation/d/1Gd_--O7rBcgY3yFjZ3OSptuBxLGXzV7AohawvpOpjWs/edit?usp=sharing) is retained for instructor use.
+   Verify current access and permission to redistribute student work before use. Supply the current class presentation separately.
+  have not been verified. Supply the current class presentation separately.
 - Course-created models by source slide: 7 `animal-cell-compartments.drawn.svg`; 9 and 61
   `plant-cell-compartments.drawn.svg`; 13 `crowded-cytosol.drawn.svg`; 16, 19, and 24
   `nucleus-overview.drawn.svg`; 18 `nucleolus-rRNA.drawn.svg`; 21-23 and 26

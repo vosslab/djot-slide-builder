@@ -24,16 +24,56 @@
   processing diagram from former 21B:10 remains in "From Pre-mRNA to the Message" on the study
   route. Its figure visually matches [OpenStax 15.4](https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes)
   and is reused by digest in 20C:17. The credit names the creators, book and license and
-  documents local rasterization and resizing. "The Shared Code Behind GFP" retains the whole-protein
-  course view `code21-38-gfp.webp`, identifies Goodsell Oxillustrate separately from the
-  [1GFL coordinate data](https://www.rcsb.org/structure/1GFL), and openly states that the
-  chromophore is mostly hidden by the barrel. It teaches whole-protein identity and the shared
-  code. It does not ask students to identify the chromophore in this view.
+  documents local rasterization and resizing. "The Shared Code Behind GFP" formerly used the whole-protein course view
+  `code21-38-gfp.webp`; the motion adoption below replaces its placement and retains the still.
 - **21C cloverleaf.** Neil Voss created the original BIOL 301 `tr21-` SVG diagrams, as recorded in `_temp/biol301_refresh/public/full/21C/notes.md`. `tr21-cloverleaf-answer.drawn.svg` is original course artwork. Before the assembled review repair below, it carried an explicit
   CC BY 4.0 notice at both "Check the Two Working Ends" and "One tRNA, Two Ways to Draw
-  It." The separate molecular view was rendered with Goodsell Oxillustrate from
-  CC0 1.0 [PDB 1EHZ](https://www.rcsb.org/structure/1EHZ) data. No additional license is asserted
+  It." The earlier separate molecular view was rendered with Goodsell Oxillustrate from
+  CC0 1.0 [PDB 1EHZ](https://www.rcsb.org/structure/1EHZ) data; its replacement is recorded below. No additional license is asserted
   for the other original course diagrams without asset-specific license notices.
+
+## December 2026 molecular motion adoption
+
+Each replacement occupies the same single image slot as the preceding still, which remains in
+assets. Full transparent WebPs come unchanged from `~/nsh/protein-structure-animator/`:
+Djot references a matching absent `.animated.gif`; the builder converts its WebP sibling to GIF
+for Impress. PDF uses the opening frame. Visible credit names Voss Lab, the CC BY 4.0 animation,
+the GIF conversion, and CC0 PDB data. Both clips have 160 frames at 16 fps (about 10 seconds).
+The animator's showcase record reports decoded media, sampled fresh renders and transparent
+margins; its Impress check concerns MP4, not these GIFs. The assembled slide and its playback
+remain to be checked by the manager.
+
+- **21B, The Shared Code Behind GFP:** `code21-38-gfp.webp` ->
+  `1gfl-barrel.animated.webp`, SHA-256
+  `9bf51c95eb8d3f94eccc3e64a48391da3af6d4dc20e45e8105f309c0f142ca59`.
+  Source `output/showcase/1GFL/animation.webp`; builder `builders/build_gfp.py`.
+  Input `output/inputs/1GFL.cif` SHA-256
+  `5d5a7ce2dd7be9228907902d5cd41ec162c569234bb8bd119eb48874e1dac90b`;
+  selected CIF SHA-256 `f47455e4a4902208713aa3c77b1c69035d9073e45083b59b772047ca9930aea0`.
+  Q80R construct, assembly 1 chain A; residues 231-238 are unobserved. Residues 65-67
+  are pink within gold 57-74. The barrel fades visually to expose the central segment as the
+  camera turns; coordinates are fixed, and neither emission nor chromophore chemistry is modeled.
+  The opaque green opening frame supports the exterior view and the slide text gives the site's
+  interior location. Ask for a prediction before the reveal; the site is inside the barrel.
+- **21C, tRNA Folds Into an L Shape:** `tr21-pdb-free-front.webp` ->
+  `1ehz-two-sites.animated.webp`, SHA-256
+  `625da18c013d88ad00a89fbc7e2bb12a3b745c034511e4c4cb085d019e8a8a2d`.
+  Source `output/showcase/1EHZ/animation.webp`; builder `builders/build_trna.py`.
+  Input `output/inputs/1EHZ.cif` SHA-256
+  `3021dd2b6461f850bb66d6748d3c22a5e1bb6cc891c625c15d793f38215b28ab`;
+  selected CIF SHA-256 `56c1ec8c3fe5083a369d7ab9d41a63131e7f4af5c1c57d18d05eea48cd1be1d6`.
+  Yeast phenylalanine tRNA, assembly 1, retains modified nucleotides; six Mg and three Mn ions
+  and waters are omitted. Pink anticodon 34-36 and gold CCA 74-76 occupy opposite tips of the
+  L. The opening frame shows both sites; camera motion changes the view, not the RNA. The nearby
+  alanine schematic is a different tRNA, so its anticodon sequence is not assigned to 1EHZ.
+
+Animator render records give the same native renderer SHA-256 for both:
+`1ebc120a1fcd80ed35610c06551a857f15498c03a844b3362200bf74a59ec70f`. From that project root,
+after its documented input download and renderer setup, rebuild each with
+`source source_me.sh && python3 builders/build_gfp.py --illustrate "$illustrate"` or
+`source source_me.sh && python3 builders/build_trna.py --illustrate "$illustrate"`. Showcase
+selection and verification details are in its `examples/showcase/README.md`. Visual review here
+compared the original first and midpoint frames; export and application playback are pending.
 
 Historical entries below use source-slide numbering from before the December 2026 redesign.
 
@@ -128,7 +168,14 @@ compared with librsvg; assembled slide exports still require review.
   *The Cell*, 2nd ed., gives both charging coproducts and the cloverleaf convention. [OpenStax
   15.5](https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis),
   [Cooper, Translation of mRNA](https://www.ncbi.nlm.nih.gov/books/NBK9849/)
-- **21C slide 13.** OpenAI Codex revised Neil Voss's original course artwork `tr21-editing-cycle.drawn.svg` to separate the labels, show both transition arrows, and show the released amino acid alongside intact tRNA. The X and tRNA shapes are simplified symbols; the central panel depicts bond hydrolysis at a synthetase editing site rather than a molecular structure. The original course artwork is documented in `_temp/biol301_refresh/public/full/21C/notes.md`.
+- **21C slide 13.** The production notes for the 21C tRNA refresh credit Neil Voss for the
+  original course schematic, then on source slide 24. On December 23, 2026, OpenAI Codex
+  revised `tr21-editing-cycle.drawn.svg` to separate the labels, show the attached bond,
+  and show hydrolysis at the synthetase editing site and the released amino acid alongside
+  intact tRNA. The revised SVG keeps both transitions and the original three stages. The
+  X and tRNA shapes are simplified symbols. The review compared the preceding SVG (SHA-256
+  `2f495dda1c345e1d7ae45342797954b023e219af9de9fdfc05255d63359308cc`) and a 680 px render
+  of the revision with the maintained artwork.
 - **21C slides 17-19.** The wobble introduction gives the orientation cue in native text and
   refers back to the alanine example. The earlier image had displayed the three CGN answers
   before the inosine prompt. The pairing-rule image and the answer image remain on their

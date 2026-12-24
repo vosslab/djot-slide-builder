@@ -158,7 +158,7 @@ gives credit guidance for renders made with PDB data.
   in pink and drawn slightly larger for visibility. Its coordinates were kept. The course
   tightened the three PNG frames and embedded them in one SVG.
   [Marquart et al. (1983), *Acta Crystallographica B* 39, 480-490](https://doi.org/10.1107/S010876818300275X).
-- *Quaternary Structure Examples* uses `quaternary-examples.image.svg`, which embeds two
+- Previously, *Quaternary Structure Examples* used `quaternary-examples.image.svg`, which embeds two
   course Goodsell Oxillustrate WebP renderings of biological assembly 1. The left image,
   `hbcoll_hemoglobin_2hhb.webp`, uses human deoxyhemoglobin from
   [RCSB PDB 2HHB](https://www.rcsb.org/structure/2HHB), deposited by G. Fermi and M. F. Perutz.
@@ -279,3 +279,25 @@ OpenStax Biology 2e section 3.3 supports the orientation and numbering. Compare 
 archived lecture PDF pages 25 and 27 and the frozen/current render in
 `_temp/recording/assembled/0206/`. Original assets remain in place; 09B still uses
 the original bilayer asset. No slide text, sequence, reveal, or timing changed.
+
+### Quaternary motion adoption (December 23, 2026)
+
+*Quaternary Structure Examples* now uses full Voss Lab Protein Structure Animator WebPs
+`2hhb-globins.animated.webp` and `1bkv-triple-helix.animated.webp` (CC BY 4.0),
+referenced as absent `.animated.gif` siblings for build-time GIF conversion. The original combined
+still and component renderings remain in the asset folder. The PDF uses opening frames. Independent
+scales and fixed coordinates mean the turns do not depict assembly, binding, or conformational change.
+2HHB uses blue for alpha A/C and gold for beta B/D, with burgundy hemes; 1BKV's pink marks
+hydroxyprolines partway through the turn. The short peptide models a triple-helix segment.
+
+Source input SHA-256: 2HHB `d41ec279c2fb8e9b53e6ab4c1e6ecca52e20346a3f3808a6d31d9e8307dd3810`;
+1BKV `0f12f11226556c0d298237749d187cbe76ceb30c4536a76ff57a84ce2eb1e053`.
+Native goodsell-oxillustrate-rs renderer SHA-256 for both:
+`1ebc120a1fcd80ed35610c06551a857f15498c03a844b3362200bf74a59ec70f`.
+From `~/nsh/protein-structure-animator`, run `bash examples/showcase/download_inputs.sh`,
+then `source source_me.sh && python3 builders/build_hemoglobin.py --illustrate "$illustrate"`
+and `source source_me.sh && python3 builders/build_collagen.py --illustrate "$illustrate"`
+with `illustrate` set to the native renderer executable. Selections, omitted atoms, limitations,
+and original verification are in `examples/quaternary/README.md` and
+`examples/showcase/README.md` there. The two turns are 150 frames at 10 fps and 300 at 20 fps,
+respectively. Browser comparison played both; simultaneous Impress GIF playback remains to check.

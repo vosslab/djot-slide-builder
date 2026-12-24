@@ -11,7 +11,11 @@ import html
 import os
 import pathlib
 import re
+import string
 import urllib.parse
+
+# PIP3 modules
+import markdown_it
 
 # Local Modules
 import slide_lib.djot_parser
@@ -32,10 +36,15 @@ PLACEHOLDERS = {"", "unknown", "unclear", "unverified", "unconfirmed", "n/a"}
 BOOK_URL = "https://openstax.org/books/biology-2e/pages/1-introduction"
 OPENSTAX_HOSTS = {"openstax.org", "www.openstax.org"}
 REPORT_MARKER = "<!-- djot-slide-builder image credits for {}/{} -->"
-# These two masters share a title-page number and have distinct inventory IDs.
+HTML_MARKER = '<meta name="generator" content="djot-slide-builder image credits">'
+HTML_TEMPLATE = pathlib.Path(__file__).with_suffix(".html.in")
+# Masters whose public IDs differ from the standard lecture or writing number.
 DECK_IDS = {
 	"lect16b-cell_comm_4-response": "16B4",
 	"lect16b-cell_comm_5-cell_death": "16B5",
+	"writing_w00_intro_create_method": "W00-CREATE",
+	"writing_w00_intro_parts_of_a_research_paper": "W00-PAPER",
+	"writing_w01_w03_concept_maps": "W01-W03",
 }
 WRITING_LABELS = {
 	"writing_w00_intro_create_method": "W00 \u2014 CREATE Method",
@@ -397,24 +406,41 @@ def slide_credit(places: list[Placement]) -> str:
 
 
 #============================================
+def course_title(course_name: str) -> str:
+	"""Format the course directory name for display."""
+	match = re.fullmatch(r"([a-z]+)([0-9]+)", course_name)
+	title = f"{match[1].upper()} {match[2]}" if match else course_name.replace("_", " ").title()
+	return title
+
+
+#============================================
+def deck_id(stem: str) -> str:
+	"""Return the canonical lecture or writing ID for a master."""
+	writing = WRITING_STEM.fullmatch(stem)
+	short_id = writing[1] if writing else stem.split("-", 1)[0][4:]
+	canonical_id = DECK_IDS.get(stem, short_id.upper())
+	return canonical_id
+
+
+#============================================
+def writing_label(stem: str) -> str:
+	"""Use the curated writing labels where available."""
+	label = f"Writing {WRITING_LABELS.get(stem, deck_id(stem))}"
+	return label
+
+
+#============================================
 def deck_masthead(course_name: str, stem: str) -> list[str]:
 	"""Identify the master without copying any authored slide content."""
-	match = re.fullmatch(r"([a-z]+)([0-9]+)", course_name)
-	course_title = f"{match[1].upper()} {match[2]}" if match else course_name.replace("_", " ").title()
-	writing = WRITING_STEM.fullmatch(stem)
-	if writing:
-		label = f"Writing {WRITING_LABELS.get(stem, writing[1].upper())}"
-	else:
-		short_id = stem.split("-", 1)[0][4:].upper()
-		label = f"Lecture {DECK_IDS.get(stem, short_id)}"
+	label = writing_label(stem) if WRITING_STEM.fullmatch(stem) else f"Lecture {deck_id(stem)}"
 	lines = [REPORT_MARKER.format(course_name, stem), "",
-		f"# {course_title} Open Lecture Content image credits for {label}",
+		f"# {course_title(course_name)} Open Lecture Content image credits for {label}",
 		"", f"Deck `{stem}`", ""]
 	return lines
 
 
 #============================================
-def markdown(course_name: str, stem: str, reviewed: list[tuple[Placement, Review]]) -> str:
+def markdown_body(reviewed: list[tuple[Placement, Review]]) -> str:
 	"""Render only visible, approved attributions. Keep course evidence in the local index."""
 	groups: dict[str, list[Placement]] = {}
 	credits: dict[str, tuple[Evidence, ...]] = {}
@@ -427,7 +453,7 @@ def markdown(course_name: str, stem: str, reviewed: list[tuple[Placement, Review
 			credits[placement.sha256] = review.credits
 		else:
 			unresolved += 1
-	lines = deck_masthead(course_name, stem)
+	lines = []
 	if unresolved == 1:
 		lines.extend(["One visible image placement requires review.", ""])
 	elif unresolved:
@@ -450,7 +476,62 @@ def markdown(course_name: str, stem: str, reviewed: list[tuple[Placement, Review
 		else:
 			lines.append(f"- {label}. Composite figure.")
 			lines.extend(f"  - {component_credit(row)}" for row in rows)
-	return "\n".join(lines).rstrip() + "\n"
+	body = "\n".join(lines).rstrip() + "\n"
+	return body
+
+
+#============================================
+def read_credit_titles(path: pathlib.Path) -> dict[str, str]:
+	"""Load explicitly reviewed public lecture titles when a course provides them."""
+	if not path.exists():
+		return {}
+	titles = {}
+	with path.open(encoding="utf-8", newline="") as title_file:
+		reader = csv.reader(title_file, delimiter="\t", strict=True)
+		if next(reader, None) != ["stem", "title"]:
+			raise ValueError(f"{path}: expected stem and title fields")
+		for values in reader:
+			if len(values) != 2:
+				raise ValueError(f"{path}:{reader.line_num}: expected two fields")
+			stem, title = values
+			if not ACADEMIC_STEM.fullmatch(stem) or not usable_public_text(title):
+				raise ValueError(f"{path}:{reader.line_num}: expected a lecture stem and public title")
+			if stem in titles:
+				raise ValueError(f"{path}:{reader.line_num}: duplicate lecture stem")
+			titles[stem] = title.strip()
+	return titles
+
+
+#============================================
+def public_html(course: pathlib.Path, deck_bodies: dict[str, str]) -> str:
+	"""Render public deck sections from the same vetted text as the Markdown reports."""
+	titles = read_credit_titles(course / "credit_titles.tsv")
+	renderer = markdown_it.MarkdownIt("commonmark", {"html": False})
+	nav: dict[str, list[str]] = {"Lectures": [], "Writing": []}
+	section_ids = set()
+	sections = []
+	for stem, body in deck_bodies.items():
+		canonical_id = deck_id(stem)
+		section_id = canonical_id.lower()
+		if section_id in section_ids:
+			raise ValueError(f"Duplicate image credit deck ID: {section_id}")
+		section_ids.add(section_id)
+		if WRITING_STEM.fullmatch(stem):
+			group, label = "Writing", writing_label(stem)
+		else:
+			group = "Lectures"
+			label = f"{canonical_id} \u2014 {titles[stem]}" if stem in titles else canonical_id
+		label = html.escape(label)
+		nav[group].append(f'<li><a href="#{section_id}">{label}</a></li>')
+		sections.append(f'<section class="deck" id="{section_id}"><h2>{label}</h2>\n'
+			f'<div class="credits">{renderer.render(body)}</div>\n'
+			'<p class="back"><a href="#contents">Back to contents &uarr;</a></p></section>')
+	contents = "\n".join(f"<h3>{group}</h3>\n<ul>\n" + "\n".join(entries) + "\n</ul>"
+		for group, entries in nav.items() if entries)
+	template = string.Template(HTML_TEMPLATE.read_text(encoding="utf-8"))
+	page = template.substitute(generator=HTML_MARKER, course=html.escape(course_title(course.name)),
+		contents=contents, sections="\n".join(sections))
+	return page
 
 
 #============================================
@@ -497,10 +578,27 @@ def generated_deck_report(path: pathlib.Path, course_name: str) -> bool:
 
 
 #============================================
-def validate_output(root: pathlib.Path, output: pathlib.Path, course_name: str, stems: set[str]) -> None:
-	"""Check report ownership and destination paths before writing any files."""
+def validate_output_directory(root: pathlib.Path, output: pathlib.Path) -> None:
+	"""Reject redirected or non-directory report destinations."""
 	if output.is_symlink() or (output.is_relative_to(root) and output.resolve() != output):
 		raise ValueError(f"Redirected output directory: {output}")
+	if output.exists() and not output.is_dir():
+		raise ValueError(f"Expected an output directory: {output}")
+
+
+#============================================
+def validate_output(root: pathlib.Path, output: pathlib.Path, html_path: pathlib.Path,
+		course_name: str, stems: set[str]) -> None:
+	"""Check report ownership and destination paths before writing any files."""
+	validate_output_directory(root, output)
+	validate_output_directory(root, html_path.parent)
+	if html_path.is_symlink() or (html_path.exists() and (
+			not html_path.is_file() or html_path.stat().st_nlink != 1)):
+		raise ValueError(f"Unsafe HTML credit target: {html_path}")
+	if html_path.exists():
+		with html_path.open(encoding="utf-8", errors="replace") as report:
+			if HTML_MARKER not in report.read(512).splitlines():
+				raise ValueError(f"Refusing to overwrite unrelated HTML credits: {html_path}")
 	for stem in stems:
 		path = output / f"{stem}.md"
 		if path.is_symlink() or (path.exists() and (
@@ -523,21 +621,23 @@ def validate_output(root: pathlib.Path, output: pathlib.Path, course_name: str, 
 
 #============================================
 def generate(root: pathlib.Path, course: pathlib.Path, evidence_path: pathlib.Path,
-		output: pathlib.Path) -> None:
+		output: pathlib.Path, html_path: pathlib.Path) -> None:
 	"""Join the current source placements to evidence before creating any output files."""
 	evidence = read_evidence(evidence_path)
 	reviews = {digest: evidence_review(rows) for digest, rows in evidence.items()}
 	examples = {row.asset for rows in evidence.values() for row in rows}
-	deck_reports: dict[str, str] = {}
+	deck_bodies: dict[str, str] = {}
 	audit = []
 	digests: dict[pathlib.Path, tuple[str, str]] = {}
 	used = set()
 	visible = 0
 	unresolved = 0
 	for path in credit_decks(course):
+		if path.stem in deck_bodies:
+			raise ValueError(f"Duplicate image credit deck stem: {path.stem}")
 		placements = deck_placements(path, digests)
 		reviewed = [(place, placement_review(place, reviews, examples)) for place in placements]
-		deck_reports[path.stem] = markdown(course.name, path.stem, reviewed)
+		deck_bodies[path.stem] = markdown_body(reviewed)
 		audit.extend(audit_placement(place, review) for place, review in reviewed)
 		used.update(place.sha256 for place in placements if place.sha256)
 		visible += sum(place.visible_slide is not None for place in placements)
@@ -546,19 +646,24 @@ def generate(root: pathlib.Path, course: pathlib.Path, evidence_path: pathlib.Pa
 	placement_count = len(audit)
 	stale = stale_evidence(evidence, digests, root, used)
 	output = pathlib.Path(os.path.abspath(output))
-	validate_output(root, output, course.name, set(deck_reports))
+	html_path = pathlib.Path(os.path.abspath(html_path))
+	validate_output(root, output, html_path, course.name, set(deck_bodies))
+	page = public_html(course, deck_bodies)
 	output.mkdir(parents=True, exist_ok=True)
-	for stem, report in deck_reports.items():
+	for stem, body in deck_bodies.items():
+		report = "\n".join([*deck_masthead(course.name, stem), body])
 		(output / f"{stem}.md").write_text(report, encoding="utf-8")
 	with (output / "placement_audit.tsv").open("w", encoding="utf-8", newline="") as audit_file:
 		writer = csv.writer(audit_file, delimiter="\t", lineterminator="\n")
 		writer.writerow(AUDIT_FIELDS)
 		writer.writerows(audit)
 		writer.writerows(stale)
-	print(f"{len(deck_reports)} decks. {placement_count} image placements, "
+	html_path.write_text(page, encoding="utf-8")
+	print(f"{len(deck_bodies)} decks. {placement_count} image placements, "
 		f"{visible} visible.")
 	print(f"{unresolved} visible placements and {len(stale)} evidence examples require review.")
 	print(f"Reports written to {output}")
+	print(f"Public HTML written to {html_path}")
 
 
 #============================================
@@ -571,7 +676,8 @@ def main() -> None:
 		raise ValueError("Select a course directory inside the repository")
 	evidence = args.evidence if args.evidence is not None else course / "artwork_evidence.tsv"
 	output = args.output if args.output is not None else root / "output" / f"{course.name}_credits"
-	generate(root, course, evidence, output)
+	html_directory = output if args.output is not None else output.parent
+	generate(root, course, evidence, output, html_directory / f"{course.name}_image_credits.html")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opening a replication fork · BIOL 301</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  padding: clamp(20px, 4vw, 40px) 4%;
+  max-width: 1000px;
+  container-type: inline-size;
+  background: #f4f4ed;
+  color: #143646;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+a { color: inherit; text-underline-offset: 3px; }
+a:hover { color: #ad432b; }
+:focus-visible { outline: 3px solid #ad432b; outline-offset: 3px; }
+.course { color: #39645f; font-size: 12px; font-weight: bold; letter-spacing: .08em; text-transform: uppercase; }
+h1 { margin: 4px 0 12px; font: normal clamp(38px, 5vw, 60px)/1.1 Georgia, serif; letter-spacing: -.04em; }
+h2 { font: normal 27px/1.2 Georgia, serif; }
+p { max-width: 75ch; }
+video { display: block; width: 100%; height: calc(50cqw + 72px); object-fit: contain; object-position: center top; background: #111; }
+.moments { display: flex; gap: 10px; flex-wrap: wrap; }
+button { border: 1px solid #718c84; border-radius: 30px; padding: 8px 16px; background: white; color: inherit; font: inherit; cursor: pointer; }
+button:hover { border-color: #ad432b; }
+details { margin: 20px 0; }
+summary { cursor: pointer; font-weight: bold; }
+.still-pair { display: grid; gap: 12px; margin-top: 12px; }
+.still-pair figure { min-width: 0; margin: 0; }
+.still-pair figcaption { margin-bottom: 4px; font-weight: bold; }
+/* Keep the illustration and its labels. The explanatory caption starts below row 560. */
+.still { aspect-ratio: 16 / 7; overflow: hidden; background: white; border: 1px solid #cbd8d5; }
+.still img { display: block; width: 100%; height: auto; }
+.credits { color: #365450; font-size: 14px; }
+@media screen and (min-width: 800px) {
+  .still-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@page { size: letter; margin: .5in .6in; }
+@media print {
+  body { max-width: none; padding: 0; container-type: normal; background: white; color: black; font-size: 11pt; line-height: 1.3; }
+  h1 { margin: 4pt 0 8pt; font-size: 25pt; }
+  p { max-width: none; margin: 0 0 8pt; }
+  .screen-only, video, .moments, .feedback, .comparison > summary { display: none; }
+  .comparison { margin: 0; }
+  .comparison::details-content { content-visibility: visible; }
+  .still-pair { gap: 8pt; margin: 0; break-inside: avoid; }
+  .credits { margin-top: 8pt; color: black; font-size: 9pt; }
+}
+</style>
+</head>
+<body>
+<p class="screen-only"><a href="index.html">← Back to Molecules in motion</a></p>
+<small class="course">BIOL 301 · Lecture 18C</small>
+<h1>Opening a replication fork</h1>
+<p>The far end of the DNA is held so it cannot turn. Before looking at the two moments, predict what happens to the spacing of the turns in the paired DNA ahead of the opening fork. Explain your prediction.</p>
+<video controls playsinline preload="metadata" poster="replication_fork/poster.webp" aria-label="Illustration of a bacterial replication fork opening">
+  <source src="replication_fork/animation.mp4" type="video/mp4">
+  Your browser cannot play the video. <a href="replication_fork/animation.mp4">Open the MP4</a>.
+</video>
+<p>Compare the bracket labelled “One turn” at 7.7 and 10.4 seconds. What changed? How does that compare with your prediction?</p>
+<div class="moments">
+  <button type="button" data-time="7.7">Pause at 7.7 seconds</button>
+  <button type="button" data-time="10.4">Pause at 10.4 seconds</button>
+</div>
+<details class="comparison">
+  <summary>Compare stills</summary>
+  <div class="still-pair">
+    <figure>
+      <figcaption>7.7 seconds</figcaption>
+      <div class="still">
+        <img src="replication_fork/frame_154.png" width="1280" height="640" alt="Helicase sits at the fork, and topoisomerase sits on the paired DNA ahead. The one-turn bracket is about two-thirds as wide as in the other still.">
+      </div>
+    </figure>
+    <figure>
+      <figcaption>10.4 seconds</figcaption>
+      <div class="still">
+        <img src="replication_fork/frame_208.png" width="1280" height="640" alt="The one-turn bracket is wider. Helicase remains at the fork, and topoisomerase remains on the paired DNA ahead.">
+      </div>
+    </figure>
+  </div>
+</details>
+<details class="feedback">
+  <summary>Check your thinking</summary>
+  <p>The bracket spans one complete turn of the drawn double helix. At 7.7 seconds, turns ahead of the opening fork are closer together. At 10.4 seconds, the bracket is wider after topoisomerase acts. Helicase separates the two DNA strands at the fork. Topoisomerase acts ahead of the fork to relieve the extra twisting stress that builds when DNA cannot turn freely.</p>
+  <p>The schematic exaggerates the spacing change to show the idea. The bracket does not measure supercoiling or count turns removed. The timing and relative sizes are illustrative, not measurements.</p>
+</details>
+<p class="screen-only"><a href="replication_fork/animation.mp4">Open or download the MP4</a> · Silent, 14 seconds</p>
+<footer class="credits">
+  <p>“Opening a DNA replication fork” by Voss Lab Protein Structure Animator, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The stills share a scale and are cropped to omit the animation’s explanatory captions. The DNA is drawn, and the enzyme views are based on <a href="https://www.rcsb.org/structure/4ESV">PDB 4ESV</a> (DnaB helicase) and <a href="https://www.rcsb.org/structure/6RKS">PDB 6RKS</a> (DNA gyrase binding and cleavage core). The PDB coordinate records are <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. The proteins come from different experiments. Their movement and sizes in this scene are illustrative.</p>
+  <p class="screen-only">Keep this page and the replication_fork folder together for offline playback.</p>
+</footer>
+<script>
+const video = document.querySelector('video');
+for (const button of document.querySelectorAll('[data-time]')) {
+  button.addEventListener('click', () => {
+    video.pause();
+    video.currentTime = Number(button.dataset.time);
+  });
+}
+</script>
+</body>
+</html>

@@ -2,8 +2,63 @@
 
 For replacement decisions, use the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md).
 
-Preview the animated diagrams used in Genetics and Biochemistry. The images are animated WebPs.
+Preview the animated diagrams used in BIOL 301, Genetics and Biochemistry. The images are animated WebPs.
 Open a WebP link in a browser if your Markdown viewer shows a still.
+
+## BIOL 301 molecular views
+
+These seven Protein Structure Animator views use fixed deposited structures. Camera turns and
+color or visibility overlays help students read them. The two 04E views use independent scales.
+See the [teaching guide](../biol301/SPRING_2027_TEACHING_GUIDE.md) for classroom prompts.
+
+| Deck and source | PDB animation | View and teaching cue |
+| --- | --- | --- |
+| [04E](../biol301/LECT04/djot/lect04e-protein.djot) | [2HHB](../biol301/LECT04/djot/assets/lect04e-protein/2hhb-globins.animated.webp), [1BKV](../biol301/LECT04/djot/assets/lect04e-protein/1bkv-triple-helix.animated.webp) | Count the four hemoglobin chains and trace one chain in the short three-chain collagen-like peptide. |
+| [05C](../biol301/LECT05/djot/lect05c-nucleic.djot) | [1BNA](../biol301/LECT05/djot/assets/lect05c-nucleic/1bna-paired-bases.animated.webp) | Find where the two DNA strands meet, then follow the paired-base highlights. |
+| [18D](../biol301/LECT18/djot/lect18d-telomeres_packaging.djot) | [1AOI](../biol301/LECT18/djot/assets/lect18d-telomeres_packaging/1aoi-nucleosome.animated.webp) | Trace DNA around the histone core before the view tips. |
+| [21B](../biol301/LECT21/djot/lect21b-translation_1-genetic_code.djot) | [1GFL](../biol301/LECT21/djot/assets/lect21b-translation_1-genetic_code/1gfl-barrel.animated.webp) | Predict where the highlighted segment lies before the barrel becomes transparent. |
+| [21C](../biol301/LECT21/djot/lect21c-translation_2-trna.djot) | [1EHZ](../biol301/LECT21/djot/assets/lect21c-translation_2-trna/1ehz-two-sites.animated.webp) | Locate the anticodon and CCA end of yeast phenylalanine tRNA. The neighboring example uses alanine tRNA. |
+| [25B](../biol301/LECT25/djot/lect25b-post-translation.djot) | [1UBQ](../biol301/LECT25/djot/assets/lect25b-post-translation/1ubq-tail.animated.webp) | Follow the sequence trace toward the tail, then read the adjacent linkage diagram. |
+
+The [18C replication-fork animation](../biol301/LECT18/djot/assets/lect18c-dna_replication/replication-fork.animated.webp)
+is a separate schematic process illustration. After drawing feedback, students predict the effect
+of constrained DNA twist on slide 20, watch the 14-second loop on slide 21 and compare the one-turn
+bracket at 7.7 and 10.4 seconds, then use slide 22 for feedback. Its DNA is drawn. Separate views
+of DnaB helicase (4ESV) and the DNA gyrase binding and cleavage core (6RKS) appear in the scene.
+See the [18C source deck](../biol301/LECT18/djot/lect18c-dna_replication.djot) and its
+[development notes](../biol301/LECT18/djot/SLIDE_DEVELOPMENT_NOTES.md) for placement and sources.
+
+The legacy [18B B-DNA groove rotation](../biol301/LECT18/djot/assets/lect18b-common_lecture-dna_structure_story/dna18-1bna-atoms.animated.webp)
+is a separate 1BNA view in the [18B source deck](../biol301/LECT18/djot/lect18b-common_lecture-dna_structure_story.djot).
+The [24C nucleosome](../biol301/LECT24/djot/lect24c-euk_gene_expression_1.djot) remains a static
+Goodsell figure.
+
+For an offline classroom view, unzip `output/biol301_molecules.zip` and open
+`biol301_molecules/index.html`. The silent player has controls and 12 fixed-structure clips,
+including the seven views above. The separate process activity is
+`output/biol301_molecules/replication_fork.html`. Use its two pause buttons and feedback,
+or compare stills at 7.7 and 10.4 seconds together. Print that page for an activity sheet.
+The optional two-page student sheet
+`output/biol301_molecules.pdf` covers the six fixed-structure examples. Print in color to preserve
+highlights. The zero-based frame choices are 04E 2HHB 40 and 1BKV 120, 05C 40/120, 18D 0/80,
+21B 0/80, 21C 0/40, and 25B 20/80. Review per-master credits in `output/biol301_credits/` before
+sharing.
+
+To rebuild the player, process activity, and still sheet, install ReportLab and run the
+[make_molecules.py](../biol301/practice/make_molecules.py) recipe. It always builds the still
+sheet and requires original PNG frames for the selected stills, plus `animation.mp4` and
+`poster.webp` for all 12 fixed views. Build the upstream quaternary and showcase outputs first.
+The matching 18C fork animation, poster, and two stills are kept in
+`biol301/practice/replication_fork/`. The newer upstream fork has different timing and labels.
+
+```bash
+source source_me.sh && python3 biol301/practice/make_molecules.py \
+  --animator-output "$HOME/nsh/protein-structure-animator/output" --output-dir output
+```
+
+The builder uses the [molecules.html.in](../biol301/practice/molecules.html.in) and
+[replication_fork.html.in](../biol301/practice/replication_fork.html.in) templates. The generated
+activity is linked from the player.
 
 ## Genetics Lecture 13
 

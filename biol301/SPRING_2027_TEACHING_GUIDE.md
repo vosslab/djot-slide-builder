@@ -18,7 +18,22 @@ short, drop a supporting example and keep the decision and feedback together.
 
 For Spring 2027 W2, I will run the submitted paper through
 [Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). Students can try it too;
-there is no additional submission requirement.
+there is no additional submission requirement. Compare its article type and a section or figure
+clue with the paper; the checker can be wrong. For W1 and W3, use the
+[worked-example index](WRITING_ASSIGN/djot/concept_maps/README.md) to trace an arrow back to
+its abstract and matching definitions. The tomato overview and five-node branch in the W1/W3
+deck make the full map and one readable path available for discussion. Portable handouts are
+listed in `../output/concept_maps/index.html` after rebuilding with
+`./deck_tools.py concept-maps --format both`.
+
+The private calendar links to each paused molecular view beside its deck. For offline use, unzip
+`output/biol301_molecules.zip` and open `biol301_molecules/index.html`. The silent player has
+controls and 12 fixed-structure clips. The optional student sheet `output/biol301_molecules.pdf`
+still shows two frames for each of six structural examples. The separate replication-fork process
+activity is `output/biol301_molecules/replication_fork.html`. Camera turns and color or visibility
+changes show fixed structures; the fork activity shows drawn DNA with separate DnaB and gyrase-core
+views. The [animation gallery](../docs/ANIMATION_GALLERY.md#biol-301-molecular-views) links the
+views and process activity to their sources.
 
 Practice IDs match deck labels. Pages are numbered across all three units in both the student
 set and the key. See [SPRING_2027_READING_MAP.md](practice/SPRING_2027_READING_MAP.md) for assigned
@@ -86,7 +101,9 @@ OpenStax Biology 2e sections and the page lookup.
   At `Which Of These Molecules Are Lipids?` (BPQ), take a quick sample response and go to the A-G
   key. Skip `Lipid Structures for Review`. Carry the effect of shape to protein binding.
 - **11:00 continued | 04E, 25 min | 04E p. 7.** Start with `Same Sequence, Less Binding`; use the
-  peptide-bond frames and three ribbon models. At `Diagnose the Structural Change` (BPQ, 2 min
+  peptide-bond frames and three ribbon models. In the quaternary examples, count the four
+  hemoglobin chains, then trace one of the three collagen-like peptide chains; the views use
+  independent scales. At `Diagnose the Structural Change` (BPQ, 2 min
   solo, 1 min compare), ask which level each observation addresses. Reveal `Feedback: Trace The
   Level And The Consequence`. Follow with the ceviche question about loss of fold and activity
   while the chain remains intact. Skip `Protein Structures for Review`.
@@ -98,7 +115,8 @@ OpenStax Biology 2e sections and the page lookup.
   Clue`, check the four labels, then return to the opening: locate sugar and base on one side,
   glycerol and tails on the other.
   At `Predict A Partner Strand`, give 1 min to write both ends and bases. On `Feedback: Read Both
-  Directions`, check that 5'-ATGC-3' pairs with 3'-TACG-5'. Use one DNA-to-RNA-to-protein map.
+  Directions`, check that 5'-ATGC-3' pairs with 3'-TACG-5'. Ask where the two DNA strands meet
+  before following the pink paired-base highlights. Use one DNA-to-RNA-to-protein map.
 - **05D, 17 min | 05D p. 9.** Hold `Four Evidence Cards, One Claim to Repair` (BPQ, 90 s solo, 2 min
   compare, 30 s revise). On `Feedback: Use the Whole Structure`, check A protein, B carbohydrate,
   C phospholipid and D nucleic acid. If phosphate seems decisive, ask what else appears on C and
@@ -125,7 +143,8 @@ OpenStax Biology 2e sections and the page lookup.
   image. Leave equipment, extra modality images, and the full stack for study. **Stop at `THE END`.**
 - **11:00 | 06D, 45 min | 06D p. 12.** Resume with `A Cell Is a Set of Working Compartments`.
   At `Two Protein Destinations`, give 60 s to trace each cargo, 60 s to compare, then use
-  `Feedback: Follow the Cargo`. Give the organelle task 3 min to prepare and take two reports.
+  `Feedback: Follow the Cargo`. Give the organelle task 3 min to prepare, use `Organelle Presentation: Peer Check`,
+  and take two reports.
   Follow ER and Golgi, then contrast uptake and lysosomal routing with the vacuole. At
   `Predict the Two Endosymbioses`, collect the proposed order before the explanation and diagram.
   Mitochondria have a wider eukaryotic distribution than chloroplasts, supporting the order in
@@ -159,8 +178,8 @@ OpenStax Biology 2e sections and the page lookup.
   separate clues for energy and carbon before classifying. Use one ecological example, one
   nucleoid/plasmid comparison, and `Yogurt Bacterium Source Challenge` (2 min individual, 2 min
   compare, 3 min debrief). On `Worked Source Check: Yogurt`, distinguish a bacterium from a
-  disease or a product claim. Leave extra habitat examples, full tables, and archived links for
-  study. Reuse the wall-versus-membrane distinction in 09.
+  disease or a product claim. Use `Source Check: A Health Claim` to practice association versus
+  causation. Leave extra habitat examples and full tables for study. Reuse the wall-versus-membrane distinction in 09.
 
 ### 09 - Tue Feb 16
 
@@ -337,13 +356,17 @@ OpenStax Biology 2e sections and the page lookup.
   `Predict the New-Strand Directions`** after 2 min solo and 2 min compare/revise.
   Keep the drawing and leave the answer closed.
 - **11:00 | 18C, 21 min.** Resume at `Return: Fix the Growing-End Arrows`. Ask students to mark
-  the growing 3' end before `What If the Fork Moves Left?`. The other strand leads. At `Which
+  the growing 3' end before `What If the Fork Moves Left?`. The other strand leads. Ask what
+  happens to twist ahead of the fork when DNA cannot turn freely. Play the animation and compare
+  the bracket at 7.7 and 10.4 seconds; then use the next slide to explain how topoisomerase
+  relieves the added twist. At `Which
   Fork Job Failed?` (BPQ), keep priming, extending and joining as distinct jobs. Compare a mismatch
   at the growing end, one left inside the copy, and a damaged region. Skip `Study the Fork and Repair`.
 - **11:00 continued | 18D, 24 min | 18D p. 41.** At `What Does Polymerase Need at the End?`, mark
   the gap after the final primer and ask where an extendable 3' end would come from. Show how
   telomerase extends a template and what the FISH image locates. Compare the same DNA before and
-  after packing. Skip `Study the Models and Data`. Keep accessibility for 24C and telomere
+  after packing. Before the nucleosome view tips, ask students to trace DNA around the histone
+  core; the two visible arcs are part of the same double helix. Skip `Study the Models and Data`. Keep accessibility for 24C and telomere
   maintenance for 22E.
 
 ### 19 - Tue Apr 6
@@ -383,10 +406,14 @@ OpenStax Biology 2e sections and the page lookup.
   `Commit: Translate From the Start` (BPQ, 60/60/30 s), mark AUG and stop, then return to the
   unmarked `Standard Genetic Code` for the lookup. `Feedback: Begin at AUG` gives Met-Leu.
   A single wrong residue leaves frame and cargo as separate things to check. Compare insertion
-  and restored frame, then one shared-code example and one organelle exception. Leave the BPQ
+  and restored frame. At Read the Same Code in Another Organism, ask students to predict whether
+  a fish ribosome reads the jellyfish codons the same way and vote on where the glowing GFP segment
+  lies. Show the GFP reveal and compare their predictions: the highlighted residues are inside.
+  Use the GloFish example, then the mitochondrial code exception. Leave the BPQ
   `Try a Different Message` and its answer under `Practice and Review` for study.
 - **21C, 25 min | 21C p. 47.** At `Find the Anticodon and the Attachment Site`, orient both
-  ends before showing charging and editing. Give the full 2 min solo and 2 min compare/revise at
+  ends before showing charging and editing. Locate the anticodon and CCA end on the yeast
+  phenylalanine tRNA view; keep it distinct from the neighboring alanine example. Give the full 2 min solo and 2 min compare/revise at
   `Which Check Failed?` (BPQ). On `Feedback: Two Checks, Two Outcomes`, CUA pairs with GAU,
   but the accepted tRNA carries Phe. If students fix the base pairing, ask them to read the
   cargo row separately. Use `Which Codons Can One tRNA Read?` to check the third codon base, then
@@ -477,7 +504,8 @@ OpenStax Biology 2e sections and the page lookup.
   Amount or Activity?`, give 90 s solo, 90 s to compare and 2 min for feedback. Equal amounts with
   different activity leave several possible changes in protein state. Compare two precursor
   cleavage examples, then follow one phosphate. Predict the effect of a missing tag before the proteasome
-  frames. Close at `Can We Tell Why Less Protein Remains?` by asking how to separate production
+  frames. Follow the ubiquitin sequence trace toward its gold tail and use the adjacent diagram
+  to discuss linkage. Close at `Can We Tell Why Less Protein Remains?` by asking how to separate production
   and removal. Jump from `Key Takeaways` to `THE END`.
 - **25C, 24 min | 25C p. 59.** At `Read a Cell Lineage Carefully` (90 s solo, 2 min compare, 45 s
   revise), separate ancestry and outcome from the time of commitment. On `Feedback: Lineage Shows

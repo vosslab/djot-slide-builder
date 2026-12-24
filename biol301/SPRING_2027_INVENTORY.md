@@ -23,7 +23,7 @@ lists Social Justice Day on Mar 11; its class status is unconfirmed. No cancella
 so Mar 11 teaching remains scheduled. LECT26 has no official final-exam slot yet. Finals week
 begins Tue May 4.
 
-The 63 academic Djot masters contain 2,524 physical slides: 2,502 visible and 22 hidden.
+The 63 academic Djot masters contain 2,517 physical slides: 2,495 visible and 22 hidden.
 The table counts physical slides, including hidden and study slides. The teaching guide identifies
 the live route and sections saved for study; these totals are not a live teaching schedule. The 26
 separate introductory and announcement decks are course logistics, not academic decks. Their
@@ -36,20 +36,41 @@ Campbell-to-OpenStax crosswalk, see the
 
 The goal is one authoritative set of openly usable lecture slides. The current scope is 63
 academic and ten writing masters; 26 introductory and announcement decks are separate logistics.
-The native parser finds 1,322 academic image placements, of which 1,303 are visible, and 30
-writing placements, all visible. Counts describe placements, including repeats, not distinct
-images. Together the 1,352 placements include 1,152 distinct asset digests. The current
-evidence catalog has 1,233 component records, with no missing, unmatched, or stale records in
-the latest reconciliation. These are a source snapshot and can change with edits.
+The ten writing masters contain 320 physical slides, 306 visible. Across the academic and
+writing masters, the native parser finds 1,347 image placements, including 1,328 visible and
+19 hidden. The academic decks account for 1,315 placements (1,296 visible, 19 hidden); the
+writing decks add 32 visible placements. These include repeats and correspond to 1,145 distinct
+asset digests and 1,229 evidence components, including 73 composite digests. The latest reconciliation found no missing, unmatched, stale, or unresolved
+placements. Counts are a source snapshot and can change with edits. The 99-source lint snapshot,
+including the 26 logistics decks, reported 3,331 physical slides and 1,477 image placements.
 
 [artwork_evidence.tsv](artwork_evidence.tsv) is the authoritative artwork evidence catalog.
-The credit workflow produces per-master `../output/biol301_credits/<stem>.md` reports and
-`../output/biol301_credits/placement_audit.tsv` for placement-level review. The optional
+The credit workflow rebuilds the public `output/biol301_image_credits.html` and per-master
+`output/biol301_credits/<stem>.md` reports together. It also writes
+`output/biol301_credits/placement_audit.tsv` for private placement-level review. Incomplete reviews
+are excluded from public credits. Verify the public reports before sharing. See the
+[credit workflow](../docs/USAGE.md#review-open-lecture-content-image-credits).
+The optional
 `../output/biol301_spring_2027_figures.tsv` covers academic decks only and may need regeneration.
 Generated reports are local outputs, not proof that every credit or license is correct. Review
 current evidence, visible credits, license terms, adaptations, and the final rendered decks before
 recording or uploading. There is no blanket license for all figures and no guarantee of upload
 clearance. BPQ question credits do not clear artwork rights.
+
+The [animation gallery](../docs/ANIMATION_GALLERY.md#biol-301-molecular-views) identifies seven
+adopted fixed-structure views across six decks and the separate 18C replication-fork process
+activity. At 11:00 on Apr 1, resume with feedback on the morning drawing prediction. Within the
+existing time, students predict the effect of constrained DNA twist on slide 20, compare the
+7.7- and 10.4-second bracket positions on slide 21, and use slide 22 for feedback. It uses drawn
+DNA and separate structural views of DnaB (4ESV) and gyrase core (6RKS). The earlier 18B view is
+distinct, making nine packaged GIFs across eight source decks. The private calendar links to each
+paused view beside its deck. For an offline copy, unzip `output/biol301_molecules.zip` and open
+`biol301_molecules/index.html`. Its silent player has controls and 12 fixed-structure clips. The
+process activity is `biol301_molecules/replication_fork.html`. It offers two pause buttons,
+feedback, a still comparison, and a printable activity sheet. The optional student sheet
+`output/biol301_molecules.pdf` remains two pages with two frames for each of six fixed-structure
+examples. Deck PDFs show the first frame. Slide GIFs are intended for ODP, with live Impress
+playback untested.
 
 The current 24B operon schematics replace inherited artwork; see the
 [24B development notes](LECT24/djot/SLIDE_DEVELOPMENT_NOTES.md) for authorship and evidence.
@@ -60,6 +81,12 @@ slide numbers and are not a current placement inventory.
 
 The course calendar covers 25 academic dates, numbered 02-26. The separate instructor practice
 set has 63 cases, one per academic master; the linked packets and keys define current wording.
+
+For W1 and W3, the [worked-example index](WRITING_ASSIGN/djot/concept_maps/README.md) links
+24 maps to their abstracts and matching ten-word definitions. The W1/W3 deck pairs a tomato
+study overview with a readable five-node branch. For portable handouts, rebuild with
+`./deck_tools.py concept-maps --format both` and open `../output/concept_maps/index.html`.
+The examples support the current assignment instructions; they do not change them.
 
 ## Unit 1
 
@@ -128,7 +155,7 @@ Use the [student practice pages](practice/UNIT_3_STUDENT.md) in class and retain
 | [Apr 8](LECT20/djot/SLIDE_DEVELOPMENT_NOTES.md) | [20C](LECT20/djot/lect20c-rna_processing.djot) RNA Processing, Part 1 | 15.4 | 33 | 45. Check possible processed mRNAs against exon order (BPQ) |
 | [Apr 13](LECT21/djot/SLIDE_DEVELOPMENT_NOTES.md) | [21B](LECT21/djot/lect21b-translation_1-genetic_code.djot) Translation: Genetic Code | 15.1 | 26 | 46. Translate a reference and a one-base-deletion sequence (BPQ) |
 | [Apr 13](LECT21/djot/SLIDE_DEVELOPMENT_NOTES.md) | [21C](LECT21/djot/lect21c-translation_2-trna.djot) Translation: tRNA | 15.1, 15.5 | 25 | 47. Diagnose a tRNA charging and codon-pairing error (BPQ) |
-| [Apr 15](LECT22/djot/SLIDE_DEVELOPMENT_NOTES.md) | [22B](LECT22/djot/lect22b-translation_3-ribosomes.djot) Translation: Ribosomes | 15.5 | 101 | 48. Trace how a secreted protein enters the ER |
+| [Apr 15](LECT22/djot/SLIDE_DEVELOPMENT_NOTES.md) | [22B](LECT22/djot/lect22b-translation_3-ribosomes.djot) Translation: Ribosomes | 15.5 | 94 | 48. Trace how a secreted protein enters the ER |
 | [Apr 15](LECT22/djot/SLIDE_DEVELOPMENT_NOTES.md) | [22C](LECT22/djot/lect22c-translation_4-stages.djot) Stages of Translation | 15.5 | 71 | 49. Identify a tRNA that meets pairing and amino-acid requirements (BPQ) |
 | [Apr 15](LECT22/djot/SLIDE_DEVELOPMENT_NOTES.md) | [22D](LECT22/djot/lect22d-translation_5-mutations.djot) Mutations, Part 2 | 14.6; 15.1 (see also) | 41 | 50. Classify codon changes by their peptide outcomes |
 | [Apr 15](LECT22/djot/SLIDE_DEVELOPMENT_NOTES.md) | [22E](LECT22/djot/lect22e-cancer_1_defined.djot) Cancer, Part 1: What Is Cancer? | 10.4, 16.7 (context) | 24 | 51. Infer checkpoint response from cell-growth evidence |

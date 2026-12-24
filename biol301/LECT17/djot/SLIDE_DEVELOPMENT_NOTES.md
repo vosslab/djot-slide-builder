@@ -134,9 +134,10 @@ supports the Miescher date and terminology.
   course-redrawn vectors by Codex based on the same section, Figure 14.4. Only the labels precede
   the student prediction. The observation slides retain the DNA/protein locations and display
   the differences as distributions. CC BY-NC-SA 4.0.
-- `t2-phage-cycle.drawn.svg`, *T2 Phage in Context*. Existing course drawing by Codex based on
+- `t2-phage-cycle.drawn.svg`, *T2 Phage in Context* (17C, slide 28). Course drawing by Codex based on
   [OpenStax Biology 2e, 21.2](https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts),
-  Figure 21.10. Its simplified T2 cycle is in the study route, so it does not preempt the tracer
-  prediction. CC BY-NC-SA 4.0.
+  Figure 21.10. The schematic distinguishes attachment from DNA entry, shows new parts inside
+  the cell, and shows assembled phages as the cell opens. This study-route slide follows the
+  tracer prediction. CC BY-NC-SA 4.0.
 - `t2-phage-micrograph-cc.jpg`, *A Virus With Two Candidates*. SnaxMikn, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Enterobacteria_phage_T2_transmission_electron_micrograph.jpg),
   CC BY-SA 4.0. JPEG unchanged; the 100 nm scale bar remains part of the micrograph.

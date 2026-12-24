@@ -21,9 +21,9 @@ These figures illustrate the claims or data named in slide text; they do not rep
 2024 crop infographic or OpenStax artwork. No external image source, creator byline, or license is
 asserted for this original course art except where named below. The original SVGs `crop20c-45.svg`,
 `crop20c-46.svg`, `crop20c-47.svg` through `crop20c-54.svg`, and `crop20c-56.svg` through
-`crop20c-58.svg` were generated for the course with assistance from ChatGPT (OpenAI); the
-contemporaneous production record is `_temp/biol301_refresh/public/full/20Bc/notes.md`. Turkey
-body sizes and the middle year are illustrative, not measurements. Slide 60 reuses the original
+`crop20c-58.svg` were generated for the course with assistance from ChatGPT (OpenAI). See
+[December 23 source corrections](#december-23-source-corrections) for the production record
+and credit review. The turkey body sizes and middle year are illustrative. Slide 60 reuses the original
 course `crop20d-mutant-screen.svg` diagram from slide 66; the course production record is
 `_temp/biol301_refresh/public/full/20Bd/notes.md`.
 
@@ -179,6 +179,16 @@ Slide numbers above refer to the art-integration source order. Find live items b
   structure-data credit also remains. No image bytes or rights classifications changed.
 
 ## December 23 source corrections
+
+The December 23, 2026 production note, "BIOL 301 20B crop replacements: source slides 45-61,"
+describes 16 newly generated vector illustrations for the course and reports that they were
+drawn without tracing legacy art. It identifies ChatGPT (OpenAI) and labels the set CC BY 4.0.
+The note leaves the authority to grant that license and the extent of any protectable human
+contributions unverified. On current source slides 9, 20 and 33, the course credits for
+`crop20c-52.svg`, `crop20c-56.svg` and `crop20c-46.svg` keep the ChatGPT acknowledgment and
+omit the unsupported CC license. The terms reviewed on December 23, 2026 assign any OpenAI
+rights in output to the user between the parties, to the extent permitted by applicable law.
+[OpenAI Terms of Use, Ownership of content](https://openai.com/policies/terms-of-use/#content).
 
 20B previously used an approximate redraw of the VCAA 2019 Biology exam chart; its underlying Science graphic was not independently inspected. That image remains archived. 20C replaces the inaccurate chart with selected estimates reported by Pertea and Salzberg, https://pmc.ncbi.nlm.nih.gov/articles/PMC2898077/; see the correction below for the 1964 calculation.
 

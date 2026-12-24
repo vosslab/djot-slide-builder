@@ -1,43 +1,53 @@
 # BIOL 301 concept map examples
 
 Practice reading concept maps for Writing Assignments 1 and 3 with these worked examples from
-the course archive. In W1, choose one of the supplied abstracts. In W3, use the abstract of
-your approved W2 paper. Follow the current assignment instructions for your own submission.
+the course archive. These historical examples use archived course passages. For your current
+W1 assignment, choose one of the supplied abstracts. In W3, use the abstract of your approved
+W2 paper. Follow the current assignment instructions for your own submission.
+The 2017-2 worked map uses a passage from the article discussion.
 
 ## Try a worked example
 
-1. Open an abstract in the table and download its CSV.
+1. Open a course passage in the table and download its CSV.
 2. Open [Concept Map Maker](https://vosslab.github.io/concept-map-maker/). Choose **Start blank**,
    then **Import triples CSV**.
 3. Find the main concept, pick a branch, and read each arrow aloud as a sentence. Point to the
-   part of the abstract that backs it up.
+   part of the course passage that backs it up.
 4. Use the ten definitions beside each example to review unfamiliar terms.
 
 The course archive also includes the [Spring 2024 W1 guidelines](../../old/abstracts/W1_GUIDELINES_2024.md).
 
 ## Choosing vocabulary
 
-Pick ten technical words, abbreviations, or short phrases from the abstract that another BIOL 301
-student would probably need to look up. Define each in your own words. Use arrows on the map to
-explain how the study's concepts fit together.
+Pick ten technical words, abbreviations, or short phrases from the course passage that another
+BIOL 301 student would probably need to look up. Define each in your own words. Use arrows on the
+map to explain how the study's concepts fit together.
 
 ## Rebuilding the examples
 
-Run `./deck_tools.py concept-maps` from the Djot repository root to regenerate the
-Letter PDFs and depth report. See [docs/USAGE.md](../../../../docs/USAGE.md#rebuild-biol-301-concept-maps).
+From the Djot repository root, run:
+
+```bash
+source source_me.sh && python3 deck_tools.py concept-maps --format both
+```
+
+Open `output/concept_maps/index.html` and share the entire `output/concept_maps/` folder.
+The gallery includes PDF and SVG maps, CSV downloads, and vocabulary for offline use. Give
+students the course passages separately for the reading activity. See
+[docs/USAGE.md](../../../../docs/USAGE.md#rebuild-biol-301-concept-maps) for format options.
 
 For these worked examples, start with one main concept and make every bubble reachable
 by following the arrows. Give each pair of concepts one arrow. If two verbs connect
 the same bubbles, read both sentences and keep the one that explains the finding.
 If they describe different treatments, give each treatment its own branch.
 
-Review three-arrow loops and long chains against the abstract. Keep the sequence when
+Review three-arrow loops and long chains against the course passage. Keep the sequence when
 the order matters. The depth counts help spot a branch that could start closer to the
 main concept. These checks apply to the worked examples.
 
 ## Worked maps
 
-| Year | Selection | Abstract | Bubbles | Concept Map Maker | Vocabulary |
+| Year | Selection | Course passage | Bubbles | Concept Map Maker | Vocabulary |
 | --- | --- | --- | ---: | --- | --- |
 | 2010 | 1 | [Ang2 inhibition in colon-cancer tumors](../../old/abstracts/W1_ABSTRACTS_2010.md#abstract) | 31 | [CSV](maps/w1_2010_1.csv) | [Ten definitions](GLOSSARIES.md#2010-1-ang2-inhibition-in-colon-cancer-tumors) |
 | 2011 | 1 | [Predicting mRNA translation rates](../../old/abstracts/W1_ABSTRACTS_2011.md#abstract-1) | 30 | [CSV](maps/w1_2011_1.csv) | [Ten definitions](GLOSSARIES.md#2011-1-predicting-mrna-translation-rates) |

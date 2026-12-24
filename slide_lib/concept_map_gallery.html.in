@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Worked concept maps | BIOL 301</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #182b27;
+      --muted: #4d615b;
+      --accent: #145d50;
+      --deep: #113e36;
+      --canvas: #f3f5ef;
+      --paper: #fffefa;
+      --line: #d6dfd6;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1rem; }
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font: 1rem/1.55 system-ui, sans-serif;
+    }
+
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible, summary:focus-visible {
+      outline: 3px solid #a76013;
+      outline-offset: 3px;
+    }
+
+    .shell { width: min(100% - 2rem, 76rem); margin: auto; }
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: .5rem;
+      padding: .5rem;
+      background: white;
+      transform: translateY(-200%);
+    }
+
+    .skip:focus { transform: none; }
+    header {
+      padding: 1.9rem 0;
+      background: var(--deep);
+      color: #f8fcf6;
+      border-bottom: .3rem solid #8fb198;
+    }
+
+    h1 {
+      margin: .25rem 0;
+      font: 500 clamp(2.2rem, 5vw, 4rem)/1.08 Georgia, serif;
+      letter-spacing: -.035em;
+    }
+
+    .course {
+      margin: .3rem 0;
+      color: #e2eee5;
+      font-size: .85rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    main { padding: 1.5rem 0 3rem; }
+    h2 {
+      margin: 0 0 .6rem;
+      color: var(--deep);
+      font: 500 clamp(1.6rem, 3vw, 2.3rem)/1.15 Georgia, serif;
+    }
+
+    p { margin: .5rem 0; }
+    nav, .intro, .card {
+      padding: 1rem 1.1rem;
+      border: 1px solid var(--line);
+      border-radius: .55rem;
+      background: var(--paper);
+    }
+
+    nav, .intro { margin-bottom: 1rem; }
+    .intro ol { padding-left: 1.4rem; max-width: 75ch; }
+    .intro li { margin: .4rem 0; }
+    .nav-links, .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .45rem 1.1rem;
+    }
+
+    .nav-links a, .actions a { padding: .2rem 0; }
+    #all-examples { margin: 2rem 0 .8rem; }
+    .examples {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
+      gap: .8rem;
+      align-items: start;
+    }
+
+    .card { min-width: 0; overflow-wrap: anywhere; }
+    .card:target {
+      border-color: var(--accent);
+      box-shadow: inset .25rem 0 var(--accent);
+    }
+
+    .card h3 { margin: .2rem 0; font-size: 1.12rem; line-height: 1.3; }
+    .meta, .article { margin: .1rem 0; color: var(--muted); font-size: .9rem; }
+    .actions { margin: .45rem 0; font-weight: 650; }
+    details { margin-top: .6rem; padding-top: .3rem; border-top: 1px solid var(--line); }
+    summary { padding: .3rem 0; color: var(--accent); cursor: pointer; font-weight: 700; }
+    dl { margin: .5rem 0; }
+    dt { margin-top: .7rem; font-weight: 700; }
+    dd { margin: .1rem 0 0; }
+
+    @media (max-width: 480px) {
+      .shell { width: calc(100% - 1.5rem); }
+      header { padding: 1.4rem 0; }
+      .card { padding: .9rem; }
+      .nav-links, .actions { gap: .3rem .9rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to examples</a>
+  <header>
+    <div class="shell">
+      <p class="course">BIOL 301 &middot; Writing 1 &amp; 3</p>
+      <h1>Worked concept maps</h1>
+    </div>
+  </header>
+  <main id="main" class="shell" tabindex="-1">
+    <section class="intro" aria-labelledby="how">
+      <h2 id="how">Try an example</h2>
+      <ol>
+        <li>Open a map. Pinch to zoom on a phone or use your viewer's zoom controls to read small labels.</li>
+        <li>Find the main concept, pick a branch, and read each arrow as a sentence. Use the passage supplied in class to find evidence for each sentence. The published article's wording may differ.</li>
+        <li>Open the ten definitions to review unfamiliar terms.</li>
+        <li>To edit a copy, download the CSV. In <a href="https://vosslab.github.io/concept-map-maker/">Concept Map Maker</a>, choose <strong>Start blank</strong>, then <strong>Import triples CSV</strong>.</li>
+      </ol>
+      <p>For W1, choose one of the supplied abstracts. For W3, use the abstract of your approved W2 paper. Follow the current assignment instructions for your own work.</p>
+    </section>
+    <nav aria-label="Example navigation">
+      <p><strong>Lecture examples</strong></p>
+      <div class="nav-links">
+        $navigation
+        <a href="#all-examples">All $count examples</a>
+      </div>
+    </nav>
+    <h2 id="all-examples">Examples</h2>
+    <div class="examples">
+      $cards
+    </div>
+  </main>
+</body>
+</html>

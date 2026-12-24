@@ -45,12 +45,15 @@ Subsections appear under the preceding visible section when there is one.
 Run from the Djot repository root with the local Concept Map Maker checkout installed.
 
 ```bash
-./deck_tools.py concept-maps
-./deck_tools.py concept-maps --format both
+source source_me.sh && python3 deck_tools.py concept-maps
+source source_me.sh && python3 deck_tools.py concept-maps --format both
 ```
 
-The worked example index links each CSV to its abstract and ten vocabulary definitions.
-See the [BIOL 301 concept map examples](../biol301/WRITING_ASSIGN/djot/concept_maps/README.md).
+Open `output/concept_maps/index.html` after the build. Share the entire `output/concept_maps/`
+folder so students can open the gallery, zoom in on the maps, download CSVs and read the ten
+definitions for each example offline. Published article links and Concept Map Maker require
+internet access. Use the course passages for the activity. See the
+[BIOL 301 concept map examples](../biol301/WRITING_ASSIGN/djot/concept_maps/README.md).
 
 Djot passes the output path, format and [worked CSV directory](../biol301/WRITING_ASSIGN/djot/concept_maps/maps)
 to Concept Map Maker (CMM). CMM defaults to `~/nsh/TYPESCRIPT/concept-map-maker`. Use
@@ -63,6 +66,10 @@ copies. CMM starts its local preview for the batch and closes it afterward. It c
 the worked examples, chooses the orientation, layout, shape and palette, and verifies
 selectable text in each requested PDF before replacing previous exports. If a check
 fails, fix the named CSV and run the command again.
+
+After CMM succeeds, the command copies the CSVs into `output/concept_maps/maps/` and
+rebuilds the gallery from the [glossary](../biol301/WRITING_ASSIGN/djot/concept_maps/GLOSSARIES.md)
+and the depth report. The gallery links to the formats requested for that build.
 
 The batch checks validate worked examples. Course submission requirements are in the current
 assignment instructions.
@@ -157,16 +164,24 @@ lists of page numbers. See the [pedagogy guide](slide-specs/PEDAGOGY_GUIDE.md#ch
 
 ## Review Open Lecture Content image credits
 
-Generate public per-deck credits and a local placement audit for the BIOL 301 lecture and writing
-masters.
+Generate a standalone public credit page, public per-deck credits and a private placement audit
+for the BIOL 301 lecture and writing masters.
+
+The helper requires `markdown-it-py`. If it is missing, install it with
+`source source_me.sh && python3 -m pip install markdown-it-py`; the rest of the development
+dependencies are not required.
 
 ```bash
 source source_me.sh && python3 devel/figure_credits.py -c biol301
 ```
 
-The command reads `biol301/artwork_evidence.tsv` and writes the deck Markdown files and
-`placement_audit.tsv` under `output/biol301_credits/`. Review evidence in the TSV before using
-the public credits: each row records `sha256`, `asset`, `component`, `origin`, `creator`, `title`,
+The command reads [artwork_evidence.tsv](../biol301/artwork_evidence.tsv) and writes
+`output/biol301_image_credits.html`. It also writes the Markdown files and private
+`placement_audit.tsv` under `output/biol301_credits/`. With `--output DIR`, all reports go into
+`DIR`, including `DIR/biol301_image_credits.html`. Optional approved academic lecture titles come
+from [credit_titles.tsv](../biol301/credit_titles.tsv), with `stem` and `title` columns. Keep
+private speaker and instructor material out of those titles. Review evidence before using the
+public credits. Each evidence row records `sha256`, `asset`, `component`, `origin`, `creator`, `title`,
 `source`, `license`, `changes`, `evidence`, and `action`. Match evidence to the exact asset bytes.
 The current BIOL 301 scope includes 63 academic lecture masters under `biol301/LECT##/djot/`
 and 10 numbered writing masters under `biol301/WRITING_ASSIGN/djot/`. Includes contribute
@@ -181,18 +196,25 @@ book's digital attribution link.
 Follow [classroom image handling](CLASSROOM_SLIDE_FAIR_USE.md) and the active
 [BIOL 301 Open Lecture Content plan](active_plans/workstreams/biol301_open_lecture_content.md).
 
-The generated per-deck `.md` files are the public attribution text. `placement_audit.tsv` is a
-local review file, not a public credit list: its columns are `record`, `deck`, `source_slide`,
+The generated HTML and per-deck `.md` files are public attribution text. `placement_audit.tsv` is a
+private review file with columns `record`, `deck`, `source_slide`,
 `visible_slide`, `hidden`, `image_on_slide`, `source_djot`, `image_line`, `asset`, `sha256`,
 `gif_fallback`, `status`, `reason`, `slot`, and `role`. It includes hidden placements for review;
-the public deck credits omit hidden placements and images whose evidence is unresolved. Audit
+the public credits omit hidden placements and images whose reviews are incomplete. Raw HTML is
+disabled in the public page. Verify the public output before sharing. Audit
 statuses such as `review`, `hold`, and `replace` need curator attention. Evidence rows with no
 current placement or whose bytes changed also appear with `record=evidence` and `status=review`.
 These review rows do not prevent report generation. Use only vetted public attribution fields.
 Keep slide text, source metadata, local paths, and student identifiers in local records. Obtain
 separate permission before publishing student-created work. If a master was renamed or removed,
 move its stale generated `.md` report aside or choose a fresh output directory before regenerating.
-For a disposable review, supply both paths explicitly.
+Move an unsafe or unknown existing HTML file aside or choose an empty destination when that
+unrecognized page already exists; normal rebuilds in the generated credit page's target path do not
+need this step. For a disposable review, supply both paths explicitly.
+
+Run `source source_me.sh && python3 tests/e2e/e2e_figure_credits.py` to check the real CLI's public
+output for hidden placements, unresolved composite parts, and private source, recipe, and review
+details.
 
 ```bash
 source source_me.sh && python3 devel/figure_credits.py -c biol301 \

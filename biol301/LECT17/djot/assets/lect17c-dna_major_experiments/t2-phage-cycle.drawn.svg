@@ -1,38 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1226" height="572" viewBox="17 54 1226 572"><style>text{font-family:Arial,Helvetica,sans-serif;fill:#243244}.small{font-size:23px}.label{font-size:27px;font-weight:700}.outcome{font-size:30px;font-weight:700}.muted{fill:#556476}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1226" height="572" viewBox="17 54 1226 572"><style>text{font-family:Arial,Helvetica,sans-serif;fill:#243244}.number{fill:#fff}.small{font-size:23px}.label{font-size:27px;font-weight:700}.outcome{font-size:30px;font-weight:700}.muted{fill:#556476}</style>
 <rect x="28" y="65" width="264" height="550" rx="28" fill="#f7fafc" stroke="#c8d5df" stroke-width="2"/>
-<circle cx="66" cy="104" r="23" fill="#3878a8"/><text x="66" y="112" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">1</text>
-<text class="label" x="160" y="155" text-anchor="middle">Attach</text>
+<circle cx="66" cy="104" r="23" fill="#3878a8"/><text x="66" y="112" text-anchor="middle" class="number" font-size="22" font-weight="700">1</text>
+<text class="label" x="160" y="155" text-anchor="middle">Attachment</text>
 <rect x="71" y="320" width="178" height="102" rx="46" fill="#e9f2f8" stroke="#3878a8" stroke-width="5"/><path d="M119 367c24-23 38 18 59-4s31 15 53-7" fill="none" stroke="#7e9db3" stroke-width="5" stroke-linecap="round"/>
-<g transform="translate(160 270) scale(0.5)"><path d="M0 -76L45 -50V18L0 45L-45 18V-50Z" fill="#fff" stroke="#e2aa28" stroke-width="8"/><path d="M-20 -28c30-18 28 18 0 14s-22 38 5 23 28 7 4 17" fill="none" stroke="#378363" stroke-width="8" stroke-linecap="round"/><path d="M0 45v58M-13 55v44M13 55v44M0 103l-29 25m29-25l29 25" fill="none" stroke="#526d82" stroke-width="7" stroke-linecap="round"/></g>
-<path d="M160 316v31" stroke="#378363" stroke-width="5"/>
+<g transform="translate(160 256) scale(0.5)"><path d="M0 -76L45 -50V18L0 45L-45 18V-50Z" fill="#fff" stroke="#e2aa28" stroke-width="8"/><path d="M-20 -28c30-18 28 18 0 14s-22 38 5 23 28 7 4 17" fill="none" stroke="#378363" stroke-width="8" stroke-linecap="round"/><path d="M0 45v58M-13 55v44M13 55v44M0 103l-29 25m29-25l29 25" fill="none" stroke="#526d82" stroke-width="7" stroke-linecap="round"/></g>
 <text class="small" x="160" y="524" text-anchor="middle">Phage binds</text>
 <text class="small" x="160" y="555" text-anchor="middle">the bacterium</text>
 <path d="M295 345h42m-12-11l14 11-14 11" fill="none" stroke="#8191a0" stroke-width="4"/>
 <rect x="343" y="65" width="264" height="550" rx="28" fill="#f7fafc" stroke="#c8d5df" stroke-width="2"/>
-<circle cx="381" cy="104" r="23" fill="#3878a8"/><text x="381" y="112" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">2</text>
-<text class="label" x="475" y="155" text-anchor="middle">DNA enters</text>
+<circle cx="381" cy="104" r="23" fill="#3878a8"/><text x="381" y="112" text-anchor="middle" class="number" font-size="22" font-weight="700">2</text>
+<text class="label" x="475" y="155" text-anchor="middle">DNA entry</text>
 <rect x="384" y="303" width="182" height="112" rx="46" fill="#e9f2f8" stroke="#3878a8" stroke-width="5"/><path d="M432 350c24-23 38 18 59-4s31 15 53-7" fill="none" stroke="#7e9db3" stroke-width="5" stroke-linecap="round"/>
-<path d="M475 296v68" stroke="#378363" stroke-width="7"/><path d="M457 354c28-31 40 21 10 13s-24 35 8 22" fill="none" stroke="#378363" stroke-width="6" stroke-linecap="round"/>
-<g transform="translate(475 252) scale(0.34)"><path d="M0 -76L45 -50V18L0 45L-45 18V-50Z" fill="#fff" stroke="#e2aa28" stroke-width="8"/><path d="M-20 -28c30-18 28 18 0 14s-22 38 5 23 28 7 4 17" fill="none" stroke="#378363" stroke-width="8" stroke-linecap="round"/><path d="M0 45v58M-13 55v44M13 55v44M0 103l-29 25m29-25l29 25" fill="none" stroke="#526d82" stroke-width="7" stroke-linecap="round"/></g>
+<path d="M475 269v87c-20-18-31 17-8 11s-24 35 8 22" fill="none" stroke="#378363" stroke-width="6" stroke-linecap="round"/>
+<g transform="translate(475 259.5) scale(0.34)"><path d="M0 -76L45 -50V18L0 45L-45 18V-50Z" fill="#fff" stroke="#e2aa28" stroke-width="8"/><path d="M0 45v58M-13 55v44M13 55v44M0 103l-29 25m29-25l29 25" fill="none" stroke="#526d82" stroke-width="7" stroke-linecap="round"/></g>
 <text class="small" x="475" y="524" text-anchor="middle">Phage DNA enters</text>
 <text class="small" x="475" y="555" text-anchor="middle">the cell</text>
 <path d="M610 345h42m-12-11l14 11-14 11" fill="none" stroke="#8191a0" stroke-width="4"/>
 <rect x="658" y="65" width="264" height="550" rx="28" fill="#f7fafc" stroke="#c8d5df" stroke-width="2"/>
-<circle cx="696" cy="104" r="23" fill="#3878a8"/><text x="696" y="112" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">3</text>
-<text class="label" x="790" y="155" text-anchor="middle">Copy and make</text>
+<circle cx="696" cy="104" r="23" fill="#3878a8"/><text x="696" y="112" text-anchor="middle" class="number" font-size="22" font-weight="700">3</text>
+<text class="label" x="790" y="155" text-anchor="middle">New parts</text>
 <rect x="699" y="303" width="182" height="112" rx="46" fill="#e9f2f8" stroke="#3878a8" stroke-width="5"/><path d="M747 350c24-23 38 18 59-4s31 15 53-7" fill="none" stroke="#7e9db3" stroke-width="5" stroke-linecap="round"/>
 <path d="M738 348c34-34 43 26 12 18s-20 37 14 18m29-36c34-34 43 26 12 18s-20 37 14 18" fill="none" stroke="#378363" stroke-width="5" stroke-linecap="round"/>
-<circle cx="738" cy="277" r="7" fill="#e2aa28"/>
-<circle cx="764" cy="277" r="7" fill="#e2aa28"/>
-<circle cx="816" cy="277" r="7" fill="#e2aa28"/>
+<circle cx="738" cy="325" r="7" fill="#e2aa28"/>
+<circle cx="764" cy="325" r="7" fill="#e2aa28"/>
+<circle cx="816" cy="325" r="7" fill="#e2aa28"/>
 <text class="small" x="790" y="524" text-anchor="middle">DNA and proteins</text>
 <text class="small" x="790" y="555" text-anchor="middle">are made</text>
 <path d="M925 345h42m-12-11l14 11-14 11" fill="none" stroke="#8191a0" stroke-width="4"/>
 <rect x="968" y="65" width="264" height="550" rx="28" fill="#f7fafc" stroke="#c8d5df" stroke-width="2"/>
-<circle cx="1006" cy="104" r="23" fill="#3878a8"/><text x="1006" y="112" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">4</text>
-<text class="label" x="1100" y="155" text-anchor="middle">Assemble and</text>
-<path d="M1025 310a77 50 0 0 1 150 0v90a77 50 0 0 1-150 0v-17m0-48v-25" fill="#fff3e6" stroke="#3878a8" stroke-width="5"/>
+<circle cx="1006" cy="104" r="23" fill="#3878a8"/><text x="1006" y="112" text-anchor="middle" class="number" font-size="22" font-weight="700">4</text>
+<text class="label" x="1100" y="155" text-anchor="middle">Release</text>
+<rect x="1025" y="290" width="150" height="130" rx="48" fill="#fff3e6"/>
+<path d="M1025 335v-4a41 41 0 0 1 41-41h68a41 41 0 0 1 41 41v4M1025 383v-4m0 4a37 37 0 0 0 37 37h76a37 37 0 0 0 37-37v-4" fill="none" stroke="#3878a8" stroke-width="5" stroke-linecap="round"/>
 <path d="M1022 350l-18-13m171 13l18-13" stroke="#bd5d57" stroke-width="5"/>
+<g transform="translate(1100 347) scale(0.21)"><path d="M0 -76L45 -50V18L0 45L-45 18V-50Z" fill="#fff" stroke="#e2aa28" stroke-width="8"/><path d="M-20 -28c30-18 28 18 0 14s-22 38 5 23 28 7 4 17" fill="none" stroke="#378363" stroke-width="8" stroke-linecap="round"/><path d="M0 45v58M-13 55v44M13 55v44M0 103l-29 25m29-25l29 25" fill="none" stroke="#526d82" stroke-width="7" stroke-linecap="round"/></g>
 <g transform="translate(992 300) scale(0.21)"><path d="M0 -76L45 -50V18L0 45L-45 18V-50Z" fill="#fff" stroke="#e2aa28" stroke-width="8"/><path d="M-20 -28c30-18 28 18 0 14s-22 38 5 23 28 7 4 17" fill="none" stroke="#378363" stroke-width="8" stroke-linecap="round"/><path d="M0 45v58M-13 55v44M13 55v44M0 103l-29 25m29-25l29 25" fill="none" stroke="#526d82" stroke-width="7" stroke-linecap="round"/></g>
 <g transform="translate(1208 300) scale(0.21)"><path d="M0 -76L45 -50V18L0 45L-45 18V-50Z" fill="#fff" stroke="#e2aa28" stroke-width="8"/><path d="M-20 -28c30-18 28 18 0 14s-22 38 5 23 28 7 4 17" fill="none" stroke="#378363" stroke-width="8" stroke-linecap="round"/><path d="M0 45v58M-13 55v44M13 55v44M0 103l-29 25m29-25l29 25" fill="none" stroke="#526d82" stroke-width="7" stroke-linecap="round"/></g>
 <g transform="translate(992 410) scale(0.21)"><path d="M0 -76L45 -50V18L0 45L-45 18V-50Z" fill="#fff" stroke="#e2aa28" stroke-width="8"/><path d="M-20 -28c30-18 28 18 0 14s-22 38 5 23 28 7 4 17" fill="none" stroke="#378363" stroke-width="8" stroke-linecap="round"/><path d="M0 45v58M-13 55v44M13 55v44M0 103l-29 25m29-25l29 25" fill="none" stroke="#526d82" stroke-width="7" stroke-linecap="round"/></g>

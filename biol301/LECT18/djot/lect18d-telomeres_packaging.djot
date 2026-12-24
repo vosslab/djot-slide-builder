@@ -101,7 +101,7 @@ Point to the terminal repeat regions and nearby gene. Ask how the repeats buffer
 
 @caption
 
-*Where Are the Telomere Signals?.* Point to where the bright signals cluster on the blue chromosomes. Use the image to describe location.
+*Where Are the Telomere Signals?* Point to where the bright signals cluster on the blue chromosomes. Use the image to describe location.
 
 
 @speaker-notes
@@ -169,18 +169,26 @@ OpenStax, _Biology 2e_, section 14.2.
 
 @left
 
-- [*Chromatin*]{color=red} is a complex of DNA and protein, found in the nucleus of eukaryotic cells
-- [*Histones*]{color=red} are proteins responsible for the first level of DNA packing in chromatin
-- [*Nucleosomes*]{color=red} are formed when DNA winds around histones, organizing chromatin into fibers
-  - Interactions between nucleosomes cause the fiber to coil or fold into a thicker fiber
+- [*Chromatin*]{color=red} is DNA and protein in the eukaryotic nucleus.
+- A [*nucleosome*]{color=red} has one DNA double helix wrapped around eight [*histones*]{color=red}.
+- Nucleosomes help chromatin fold into fibers.
+- About how many turns does DNA make around the histone core?
+
+=> appear
+
+Just under two turns.
 
 @right
 
-![Goodsell's molecular view shows DNA wrapped around the histone octamer in a nucleosome, with flexible histone tails extending outward.](assets/lect18d-telomeres_packaging/chrom18-goodsell-nucleosome.tif)
+![Gold and orange DNA wraps around a multicolored histone core; the view tips to reveal its path.](assets/lect18d-telomeres_packaging/1aoi-nucleosome.animated.gif)
 
 @citation
 
-David S. Goodsell, RCSB PDB, [Nucleosome](https://pdb101.rcsb.org/motm/7), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Voss Lab, Protein Structure Animator ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), GIF conversion. [PDB 1AOI](https://www.rcsb.org/structure/1AOI) data, CC0.
+
+@speaker-notes
+
+Pause for students to trace the gold and orange strands. The two visible arcs belong to the same DNA double helix, which makes about 1.65 turns around the histone core. The camera tips; the structure does not wrap or move.
 
 === layout: one-panel
 

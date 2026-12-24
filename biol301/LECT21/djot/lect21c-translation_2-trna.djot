@@ -109,20 +109,27 @@ Trace from the upper-right 5-prime end around the loops to the upper-left 3-prim
 
 @left
 
-The cloverleaf maps the paired stems and loops.
+This 3D model shows yeast phenylalanine tRNA; the nearby example uses alanine tRNA.
 
-In the 3D fold, the attachment site and the anticodon are at opposite tips of an *L shape*. This example is yeast tRNA for phenylalanine.
+Find the pink anticodon and gold CCA attachment end. Where are they in the L?
+
+The view turns; the RNA stays fixed.
+
+=> appear
+
+They sit at opposite tips.
 
 @right
 
-![Three-dimensional yeast tRNA(Phe), PDB 1EHZ.](assets/lect21c-translation_2-trna/tr21-pdb-free-front.webp)
+![Yeast phenylalanine tRNA turning, with the anticodon pink and CCA end gold](assets/lect21c-translation_2-trna/1ehz-two-sites.animated.gif)
 
 @citation
-BIOL 301 rendering with Goodsell Oxillustrate from [PDB 1EHZ](https://www.rcsb.org/structure/1EHZ) (CC0 1.0 data).
+
+Voss Lab, Protein Structure Animator ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), GIF conversion. [PDB 1EHZ](https://www.rcsb.org/structure/1EHZ) data, CC0.
 
 @speaker-notes
 
-The cloverleaf and the molecular view emphasize different features. This rendering shows the fold of yeast phenylalanine tRNA. The previous and following schematics use the alanine example. The 1EHZ coordinates are from the RCSB Protein Data Bank under the CC0 1.0 Universal Public Domain Dedication. The course rendering uses Goodsell Oxillustrate.
+Have students locate both colors before checking that the anticodon and CCA end lie at opposite tips of the L. The terminal A of CCA is the amino-acid attachment site. This structure is yeast phenylalanine tRNA and retains deposited nucleotide modifications; the surrounding cloverleaf and codon examples use alanine tRNA, so their anticodon sequence should not be assigned to this model. The first frame already shows the two sites. Camera motion changes the view of fixed coordinates, not RNA folding.
 
 === layout: two-panels
 

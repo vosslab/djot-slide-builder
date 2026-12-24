@@ -48,7 +48,9 @@ Both scripts save transparent WebP at quality 95. Use them on instructor-owned a
 Name instructor-owned animated WebP sources with the `.animated.webp` suffix. If Impress needs a
 GIF fallback, reference the matching `.animated.gif` path in Djot and leave that GIF file absent.
 The build finds the sibling animated WebP and encodes a GIF into the ODP. This fallback uses one
-image link. A direct WebP link embeds the WebP. PDF export is static. For PDF conversion, the
+image link. Partial transparency in the GIF fallback is rendered over white; fully transparent
+pixels remain clear, so partially transparent edges can show a white matte on colored slides. A
+direct WebP link embeds the WebP. PDF export is static. For PDF conversion, the
 build stages a copy of the ODP and replaces each animated WebP with its opening frame. The
 authored ODP keeps its animation, and a GIF fallback also appears as a still in PDF. Playback
 support varies by viewer.

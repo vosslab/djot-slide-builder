@@ -22,6 +22,8 @@ def to_gif(content: bytes) -> bytes:
 	"""Encode full frames, keeping timing, looping, and transparent canvas."""
 	frames: list[PIL.Image.Image] = []
 	durations: list[int] = []
+	elapsed_ms = 0
+	gif_elapsed_ms = 0
 	with PIL.Image.open(io.BytesIO(content)) as source:
 		validate(source)
 		loop = source.info["loop"]
@@ -29,14 +31,20 @@ def to_gif(content: bytes) -> bytes:
 		for index in range(source.n_frames):
 			source.seek(index)
 			rgba = source.convert("RGBA")
-			# GIF uses a single transparent palette entry and 10 ms delay units.
+			# Matte partial alpha on white and reserve transparency for the clear canvas.
 			frame = PIL.Image.alpha_composite(white, rgba).convert("RGB").quantize(colors=255)
 			palette = frame.getpalette()
 			frame.putpalette(palette + [0]*(768 - len(palette)))
-			transparent = rgba.getchannel("A").point([255]*128 + [0]*128)
+			transparent = rgba.getchannel("A").point([255] + [0]*255)
 			frame.paste(255, mask=transparent)
 			frames.append(frame)
-			durations.append((source.info["duration"] + 5)//10*10)
+			# Keep each delay positive and within GIF's 16-bit centisecond field.
+			delay_ms = max(10, min(source.info["duration"], 655_350))
+			# Round cumulative time to GIF's 10 ms units to avoid timing drift.
+			elapsed_ms += delay_ms
+			gif_end_ms = (elapsed_ms + 5)//10*10
+			durations.append(gif_end_ms - gif_elapsed_ms)
+			gif_elapsed_ms = gif_end_ms
 	with io.BytesIO() as output:
 		frames[0].save(output, format="GIF", save_all=True, append_images=frames[1:],
 			duration=durations, loop=loop, transparency=255, background=255,

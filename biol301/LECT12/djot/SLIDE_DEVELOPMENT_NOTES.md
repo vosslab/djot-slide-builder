@@ -73,8 +73,8 @@ continues to apply where the figures are used in the new sequence.
 - Figures and decisions - `biol301/old/Current-Unit_2-Spring_2024/lect12b-respiration.pdf`
   was used to check the inherited sequence and historical image positions. The current
   pyruvate-processing and citric-acid-cycle placements are rebuilt with the named `tca_refresh`
-  assets listed below; the archive crops are not the active figures. The cycle refresh evidence
-  and reaction-by-reaction corrections are recorded in `_temp/biol301_refresh/public/full/12Btca/notes.md`.
+  assets listed below. The [active artwork credits](#active-artwork-credits) record the cycle
+  drawings' scientific reference and the fitted cards' current placements.
   The deck retains its source slots, hidden glycolysis activity, prompts, and reveal. OpenStax
   Figure 7.14 remains at source slide 37. The free-energy profile was replaced by
   `assets/lect12b-respiration/drawn/free-energy-staircase.drawn.svg`.
@@ -105,9 +105,12 @@ continues to apply where the figures are used in the new sequence.
 - Current Djot source slides 9-15, 17-22, 24-26, and 28-30 use course diagrams including
   `assets/lect12b-respiration/tca_refresh/pyruvate-oxidation.drawn.svg`,
   `cycle-overview.drawn.svg`, `carbon-fate.drawn.svg`, `step-1.drawn.svg` through
-  `step-6.drawn.svg`, and `step-8.drawn.svg`. `_temp/biol301_refresh/public/full/12Btca/notes.md`
-  maps these current placements and records the new SVGs; the old Pearson crops are not active
-  references. No art source, byline, or license is asserted for these replacement diagrams.
+  `step-6.drawn.svg`, and `step-8.drawn.svg`. The December 23, 2026 cycle refresh composed the
+  diagrams for BIOL 301 from the reaction descriptions in [OpenStax *Biology 2e*, section 7.3](https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle).
+  The reaction cards show before-and-after carbon skeletons as condensed structural formulas.
+  The course drew the artwork independently of the OpenStax figures and the archived Pearson
+  crops. No external artwork byline or license is asserted for the replacement diagrams.
+  See [TCA annotation fit](#tca-annotation-fit-december-23-2026) for the revised step cards.
 - Other current course diagrams appear at source slides 38-39, 43, 47-49, and 52-53; the 11
   glycolysis cards at slides 2-4 use course SMILES and Ferrum-generated coordinates. OpenStax
   section 7.4 is a scientific reference, not an art source. The source slide 49 molecular model
@@ -192,6 +195,9 @@ The `tca_refresh/step-{2,4,5,8}-fit.drawn.svg` assets adapt the corresponding re
 `step-{2,4,5,8}.drawn.svg` course diagrams by splitting each What Changes statement into
 centered lines. Step 2's two condensed structure labels use 20 rather than 22 SVG units to
 fit the card. The teaching statements and structures are unchanged; the diagrams remain
-condensed shorthand. Original authorship and the OpenStax science reference are documented in
-`_temp/biol301_refresh/public/full/12Btca/notes.md`. The replaced and current hashes,
-placement map, and review limits are in `_temp/recording/openfix/12/report.md`.
+condensed shorthand. Steps 2, 4, 5 and 8 occupy 12B source slides 24, 26, 27 and 30,
+respectively. The [artwork catalog](../../artwork_evidence.tsv) records both SVG digests for
+each placement. The December 23 review previewed each revised SVG in librsvg at 900 px and
+confirmed the original 1200 x 650 canvas in the normalization check. The standalone previews
+covered the artwork's labels and bounds. See the [original BIOL 301 authorship and scientific
+source](#active-artwork-credits).

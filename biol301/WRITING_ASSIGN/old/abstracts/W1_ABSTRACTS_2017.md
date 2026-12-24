@@ -36,3 +36,5 @@ these longevity-assurance systems would require interventions beyond improving h
 of which are currently under investigation. Although there is no scientific reason why such
 efforts could not be successful, the possibility is essentially constrained by the myriad of
 genetic variants that collectively determine species-specific lifespan.
+
+Editorial correction (2026): This assigned passage comes from the discussion, not the abstract, of the 2016 Nature article. The archival credit above is retained as printed. See the [PubMed record](https://pubmed.ncbi.nlm.nih.gov/27706136/).

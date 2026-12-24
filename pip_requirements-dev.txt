@@ -12,8 +12,10 @@ rembg[cpu,cli] # Image background removal
 # === LOCAL DEVELOPMENT DEPENDENCIES === [ADD REPOSITORY-SPECIFIC DEPENDENCIES HERE]
 
 # Development dependencies
+markdown-it-py  # Render the public image credits from the vetted Markdown body
 rdkit  # Molecular structure rendering for the LECT05 figure helper
 weasyprint  # Render recovered genetics table assets with the developer helper
 gemmi  # Read ribosome diffraction data for the LECT22 art recipes
 numpy  # Process diffraction maps and coordinates for the LECT22 art recipes
 scipy  # Transform and filter data for the LECT22 art recipes
+reportlab  # Build the BIOL 301 molecular structures study sheet

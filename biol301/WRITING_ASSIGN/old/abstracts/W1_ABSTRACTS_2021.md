@@ -23,6 +23,8 @@ durable and functional immune response targeting the conserved, immunosubdominan
 hemagglutinin. The results suggest that chimeric hemagglutinins have the potential to be developed
 as universal vaccines that protect broadly against influenza viruses.
 
+Editorial correction (2026): This article appeared online in December 2020 in Nature Medicine. The archival citation above is retained as printed. See the [PubMed record](https://pubmed.ncbi.nlm.nih.gov/33288923/).
+
 ## Abstract 2
 
 Rosenblum et al., Science Advances (Nov. 2020), [DOI](https://doi.org/10.1126/sciadv.abc9450)

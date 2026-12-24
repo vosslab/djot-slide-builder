@@ -30,6 +30,9 @@
   review supports combined lactose-to-lactic-acid action by the named species, not that either
   species alone performs the full conversion. Barkley and Major (2018), Chapter 20,
   "Applying Information," informs the use of a new case.
+- Instructor references. Former class presentations, Spring 2024: https://docs.google.com/presentation/d/1a1RFD6tY4AfYLQB2276uzeX2q1pCCDez01_8ntLE6Z8/edit;
+  Spring 2023: https://docs.google.com/presentation/d/1osyP_Up2_pSY0-6zJQFMx2cgqryQ-UtImQY-XbDGxqk/edit?usp=sharing. Access and permission to redistribute student work have not
+  been verified.
 - Source comparison. The archived 2024 PDF and oldview sheets were used to map lecture content and
   legacy figure IDs only. Those identifiers are source references, not current OpenStax figure
   numbers. Current figure placements and citations are listed below.
@@ -95,8 +98,7 @@ The prior local-only restrictions for source slides 12, 16, 17, 28, 39, and 70-7
 
 - Source challenges use the named local passages and review. The [Sfakianakis and Tzia (2014)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5302305/)
   review explicitly supports the paired yogurt-culture claim. Source A (OpenStax 22.5) names yogurt
-  production but not a species or species metabolism. The deck keeps old Google Slides links as
-  archival references. Original question/reveal order, repeated image placements, humor, and
+  production but not a species or species metabolism. The former class-presentation links are retained below as instructor references. Original question/reveal order, repeated image placements, humor, and
   classification activity remain. The 2024 source comparison did not establish animation
   behavior.
 

@@ -1,10 +1,13 @@
-# Temporary-file rescue and cleanup recommendation
+# Temporary-file rescue and cleanup record
 
-Audit date: November 16, 2026. **Rescue complete; original `_temp/` is still intact.**
+Audit date: November 16, 2026. **Historical snapshot:** rescue was complete and the original
+`_temp/` was still intact at that time. This record preserves the November findings and proposal;
+it does not describe the current `_temp/` tree.
 
-Recommendation: retain the small collection below and remove the entire original `_temp/`
-folder. Its approximately 1.2 GB is mostly review renders, repeated working copies, extracted
-images, caches, and test fixtures. You do not need to sort 11,000 loose files manually.
+November 16 recommendation (historical): retain the small collection below and remove the entire
+original `_temp/` folder. Its approximately 1.2 GB was mostly review renders, repeated working
+copies, extracted images, caches, and test fixtures. You do not need to sort 11,000 loose files
+manually.
 
 ## Start here
 
@@ -71,5 +74,20 @@ already elsewhere. [Archive manifest](archive_manifest.csv), [rescue receipt](re
 [deck-input check](dependency_check.json), and [original-image check](embedded_source_check.json)
 provide the detailed evidence. The original paths are historical provenance after cleanup.
 
-Keep these compact artifacts instead of preserving the whole `_temp/` tree. Removing `_temp/`
-would reclaim its approximately 1.2 GB while the retained rescue uses about 33 MB.
+The approximately 1.2 GB removal estimate and approximately 33 MB rescue size above describe the
+November 16 proposal only.
+
+## December 23 cleanup and current tree
+
+The actual December 23 work selectively removed 33,101 files and 1,576 symlinks in the older
+scratch sweep, then 1,618 files and 80 symlinks in the cache cleanup; see the
+scratch cleanup record `_temp/cleanup_dec23/README.md` and cache cleanup and archive checks
+`_temp/cleanup_dec23/secondlook/README.md`. The current
+`_temp/` still contains live checks and tools, including those cleanup records and
+`_temp/recording/refresh_clean/`; the November proposal to remove the entire old tree does not
+describe this current tree. For rare recovery of removed source, use the local, ignored archives
+in `LOCAL_ONLY/`, not public copies: `LOCAL_ONLY/temp_source_history_2026_12_23.zip` has a
+`MANIFEST.csv` with original path, archive member, size, hash, reason, and citing maintained paths;
+`LOCAL_ONLY/biol301_source_history_2026_12_23.zip` has a `MANIFEST.csv` with original path,
+archive member, and hash. The earlier archive, `LOCAL_ONLY/temp_source_history_2026_11_16.zip`,
+remains available too.

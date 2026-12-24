@@ -176,6 +176,53 @@ NonCommercial condition.
   supplied PNG's authorship. The supplied raster remains stored and held until its renderer scene
   or original production evidence confirms authorship and the source coordinates.
 
+### Replication fork motion on 18C
+
+Current slide 21, "One Fork, Different Jobs," uses the Voss Lab Protein Structure Animator
+preview [replication-fork.animated.webp](assets/lect18c-dna_replication/replication-fork.animated.webp).
+This is the byte-for-byte December 23, 2026 copy of the upstream
+`protein-structure-animator/docs/screenshots/replication_fork_demo.webp` (896 × 448, 136 frames,
+14 seconds, 5,819,614 bytes). Its SHA-256 is
+`897f59a1eb1295d8210b987e26da81e24361260eef4ad8d4e060df7ad6615c55`. The virtual
+`.animated.gif` reference embeds a GIF fallback for Impress. The documentation preview fits the
+decoded GIF budget. The full 1280 × 640 WebP samples 280 PNGs, coalesced into 271 encoded frames;
+it exceeds the palette budget. Visible credit identifies Voss Lab, CC BY 4.0, the GIF conversion,
+and both CC0 PDB entries.
+
+Upstream `builders/build_replication_fork.py` combines drawn DNA with enlarged alpha-carbon
+spheres from the Rust `protein_svg` exporter. The December 23, 18:58 renderer executable SHA-256
+for this snapshot is `50020f97c47c14b294ed494f888a45e387c041204682a3b9e311ce87b43e9ae8`.
+The 19:05 rerender changed the renderer fingerprint, but reproduced the full WebP and MP4 byte
+for byte; the 896 × 448 preview hash above remains unchanged.
+`examples/replication_fork/README.md` documents the build and selections. The two fixed
+protein shapes come from separate experiments and organisms. DnaB is from assembly 1 of
+*Geobacillus stearothermophilus* [4ESV](https://www.rcsb.org/structure/4ESV). Gyrase is the
+DNA binding and cleavage core from assembly 1 of *E. coli*
+[6RKS](https://www.rcsb.org/structure/6RKS). Deposited DNA and ligands are omitted. Both drawn
+strands are parental. The bracket exaggerates turn spacing, and timing, scale, and motion are
+illustrative. The animation depicts one fork opening and gyrase relieving twist. The animator's
+separate twelve-structure showcase presents views of fixed structures.
+
+Slide 20 gives the flipped-fork answer before asking students to predict what happens to twist
+ahead if the DNA ends cannot turn. Give 30 seconds to think and compare. On slide 21, students
+compare the narrow bracket at 7.7 seconds with the wider bracket at 10.4 seconds after
+topoisomerase relieves twist. The original Neil Voss course diagram on slide 22 also shows
+single-strand binding proteins and primase. Its caption gives explicit feedback for the static
+PDF. Slide 13 corrects punctuation in the nucleotide identification prompt.
+
+
+The matching December 23 reviewed edition is preserved for student comparison in
+`biol301/practice/replication_fork/`. Its unmodified `animation.mp4` and `poster.webp` come from
+`~/nsh/protein-structure-animator/output/fork_review/before_markup/`; `frame_154.png` and
+`frame_208.png` come from that directory's `frames/` subdirectory. Their respective SHA-256
+hashes are `ff9b918a01ca4412f7863f64e8fb83903759cbd84b7b29ff1721ea860233d3e0`,
+`74251688d0768fc0b9cb3b43ceb14eafffeda8702143dc490c706ceeed08b721`,
+`7cb93bbcce74ab7f470e67106c7281837376110b5f22eb3b4b09ca44c2607431`, and
+`4c41893308942a9e8a4ff687fc4329aff0cfb5f8739dc087fe744544c8434cc3`. The frames correspond
+to the 7.7- and 10.4-second comparison above. Keep these files together: newer animator builds
+use different timing, so their media and timestamps are not interchangeable with this edition.
+Retain the original Voss Lab, CC BY 4.0 and CC0 PDB credits and the illustrative limits above.
+
 ### Meselson-Stahl predictions and feedback
 
 Neil Voss's BIOL 301 course artwork, drawn with Codex assistance on December 23, 2026, is
@@ -247,11 +294,41 @@ Third-party figures in the active deck:
   lymphocyte data panel with its tick values and n=835. The slide supplies the shared axis
   titles and units as editable text. Its cross-sectional age association does not establish a person's age or a
   within-person rate.
-- Slide 18: David S. Goodsell, [PDB-101 Molecule of the Month: Nucleosome](https://pdb101.rcsb.org/motm/7),
-  CC BY 4.0, DOI [10.2210/rcsb_pdb/mom_2000_7](https://doi.org/10.2210/rcsb_pdb/mom_2000_7);
-  the image illustrates PDB 1AOI.
+- `DNA Wraps Around Histones` uses the original animator view of PDB 1AOI documented below.
+  The former Goodsell still remains in the assets and is used in 24C.
 
 Slide 29's original karyotype schematic shows 22 autosome pairs and XY and is not diagnostic
 banding. Slide 28 distinguishes DNA amount doubling in S phase from later chromosome
 condensation. Slides 31-34 support the nucleotide addition question sequence, with questions
 and feedback kept in Djot.
+
+### 1AOI nucleosome on 18D
+
+`DNA Wraps Around Histones` replaces `chrom18-goodsell-nucleosome.tif` with the full
+Voss Lab Protein Structure Animator WebP `assets/lect18d-telomeres_packaging/1aoi-nucleosome.animated.webp`
+(SHA-256 `3021ab02e3474b6049c48527b9d9836bc8502c31931ef562adff36ac3a848982`).
+The virtual `.animated.gif` reference asks the slide build to convert the sibling WebP; no
+GIF is stored. The visible credit identifies the CC BY 4.0 animation, GIF conversion, and
+CC0 [PDB 1AOI](https://www.rcsb.org/structure/1AOI) data.
+
+The solo cue directs attention to gold and orange DNA winding around the multicolored
+histone core. The camera tips the disc to reveal the path; the atoms do not move. The first
+frame already shows DNA around the core, allowing the PDF still to support the cue. This is
+one nucleosome, a simplified first level of chromatin organization, not a fixed ladder of
+higher-order packing. The model does not show a complete chromatin fiber.
+
+The full 160-frame, 16 fps, approximately 10-second transparent animation is copied unchanged
+from `protein-structure-animator/output/showcase/1AOI/animation.webp`, not the shortened
+README preview. Its input `output/inputs/1AOI.cif` SHA-256 is
+`24a18ac6c02cb4ac1bb455b59360b6d514a39dbc1e9f01b4be9a54533d0ea10d`; selected CIF
+SHA-256 is `fcaa2212460937a4efffe192dbeb6549bb10fc13060ae2d9e7805a2f5e508ddb`
+(12,366 atoms). The renderer executable SHA-256 was
+`1ebc120a1fcd80ed35610c06551a857f15498c03a844b3362200bf74a59ec70f`.
+The animator notes identify DNA chains I and J and eight histones; 31 residues across
+A, B, C, and G are absent from the deposit, and waters and six manganese ions are omitted.
+The pinned mmCIF flags an A7P entity mutation and sequence conflicts; this is a deposited
+structure, not a claim of a wild-type sequence.
+To regenerate from the animator root after its documented input download, set `illustrate` to
+the native renderer executable and run
+`source source_me.sh && python3 builders/build_nucleosome.py --illustrate "$illustrate"`.
+Sampled frames 0, 40, 80, and 120 were inspected; assembled ODP and PDF remain for manager review.

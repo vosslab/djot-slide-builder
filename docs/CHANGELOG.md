@@ -2,6 +2,9 @@
 
 ### Additions and New Features
 
+- Integrate a portable concept-map gallery into `concept-maps`, with CSV copies, verified
+  article links, definitions, and clear course and archive text.
+- Move 24 worked BIOL 301 W1 abstract maps and their glossaries into the Djot writing materials. Document Concept Map Maker import and rendering steps, and expand the tomato example's method and finding branches.
 - Separate local production notes from public course credit text.
 - Tighten 20B's matched-year USDA comparison, 20C's historical calculation, and W7's
   concentration reasoning.
@@ -36,6 +39,24 @@
   for a claim and separate the observed pattern from an interpretation about direct binding.
 - Generate per-deck image credits and a local placement audit from reviewed evidence with
   `devel/figure_credits.py`.
+- Generate standalone public HTML credits from the same vetted content as per-deck Markdown; review
+  titles and check privacy across both outputs.
+- Build a standalone local 73-deck BIOL 301 image-credit snapshot at
+  `../output/biol301_image_credits.html`, with durable source notes.
+- Add seven Protein Structure Animator views across BIOL 301 decks 04E, 05C, 18D, 21B, 21C, and 25B.
+- Provide an offline browser viewer for 12 structures, with seeking and half-speed playback.
+- Add a prediction prompt before revealing GFP location; add click feedback to DNA and tRNA, and
+  correct the DNA highlight to a band.
+- Package the rebuildable 12-view classroom player as a tested offline ZIP with attribution.
+  `biol301/practice/make_molecules.py` reproducibly builds the existing two-page study sheet,
+  offline player, and ZIP; the 12 structure clips remain separate from the replication fork.
+- Add a 14-second 18C replication-fork schematic with a prediction, a separate video with
+  comparison moments at 7.7 and 10.4 seconds, and printed feedback.
+- Add printable and paused 18C comparisons using two same-scale views from the reviewed edition, keeping the exercise stable as animator timing changes.
+- Add a two-page student still-frame sheet with six paired observations from the seven adopted
+  molecules, linked alongside the offline player in the instructor calendar.
+- Make observations on the two-page molecule sheet readable in grayscale, with color as a secondary
+  cue.
 - Record BIOL 301's third-course general-biology level, course voice, natural-science emphasis,
   and balance with human-health examples in [human guidance](HUMAN_GUIDANCE.md).
 - Mapped the academic sequence to OpenStax Biology 2e. Added 63 student case prompts with a
@@ -60,6 +81,11 @@
 
 ### Fixes and Maintenance
 
+- Replace 06D and 08B links to historical shared class slides with peer checks, preserving
+  instructor links.
+- Clear obsolete scratch renders, builds, and caches while retaining unique archived sources
+  and provenance.
+- Correct the 13C isotope-evidence comparison and place 22B's ordered protein-packing study in sequence. Improve image placement in 04E, 09B, and 19B.
 - Stop credit refresh when obsolete generated deck reports remain in the destination.
 - Make all 11 molecule drawings visible in 11C matching sets.
   Letter each drawing at projection size across three matching pages, followed by three
@@ -73,6 +99,10 @@
 
 - In BIOL 301, qualify 11B's cat temperature-response curve as an illustration, put bread-dough evidence before the fermentation pathway in 12C, and defer 13B's full oxygen-source pathway diagrams until after 13D's isotope evidence.
 - Give 22B one concise live route, with an image-based ribosome task and an independent reasoning check; keep the optional history and research gallery for later study. Timing remains a planning estimate, not a measured result.
+- In BIOL 301 17C's T2 Phage in Context, complete all captions, use white sequence numbers for stronger contrast, and shorten the surrounding paragraph to make room for the notice.
+- Put citations below the border on shared reference slides; nine BIOL 301 pages passed the pilot.
+- Correct four big-image captions by removing stray periods after question marks.
+- Correct T2 positions within the 17C cell.
 
 - Rebuild BIOL 301 chromatin comparisons from four editable SVGs informed by PDB 1KX5.
   Show acetyl groups only after acetylation. Credit the separate Goodsell nucleosome in 18D
@@ -85,6 +115,10 @@
 - The biochemistry closeout below is a checkpoint. Later cleanup added 12 Servier SVGs and three BPQ gel questions with a separate student handout, repaired title metadata and scientific escapes, and updated the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md). The image catalog now records 2,009 placements across 1,558 unique images. Both current course reviews cover 150 course pairs and 6,351 slides, 4,096 source image references, 271 interaction pages, 274 click steps, and 124 PDFs under 1 MiB: [BIOL 301 review](../biol301/SPRING_2027_BASE_REVIEW.md) and [Biochemistry review](../biochem/SPRING_2027_BASE_REVIEW.md). The full pytest suite passed all 10,250 tests after repairs.
 - Clarify image delivery guidance for Ferrum scratch builds, student-safe and instructor-reveal BPQ gel materials, and animation size. Record two optional 9-second WebP reaction trials with directional lightning cues for net heat release and uptake.
 - Escape scientific symbols in the slide sources so they render correctly.
+- Restore enlarged arrow labels in BIOL 301 W1 and W3.
+- Fix animated WebP-to-GIF timing drift with cumulative frame rounding, keeping the 160-frame loop
+  at 10.0 seconds instead of 9.6 seconds.
+- Preserve the translucent GFP barrel in the GIF with a clear background and bounded frame delays.
 - Preserve hand-cropped 05D figures by directing fresh RDKit output to `--output-dir`.
 
 ### Decisions and Failures
@@ -94,6 +128,7 @@
 
 ### Developer Tests and Notes
 
+- Exercise the real figure-credit CLI and check that public reports omit hidden artwork, unresolved composite parts, and private source, recipe, and review details. Correct the affected artwork recipes and credits.
 - Build and verify all 99 BIOL 301 slide decks.
   At this checkpoint, native lint covered 3,340 ODP slides and 41 hidden slides across 99 decks.
   The 198 ODP/PDF files include 3,299 PDF pages and ten writing decks. Fit advisories across
