@@ -106,7 +106,7 @@ records earlier checks. The fresh review covers the final exports produced by th
   copy identity, centromere placement, and gamete products where applicable. Parallel-plan
   ready: yes. Evidence maps, inversions, and translocation families can be checked independently.
 - **M5.** Begin when the figure workstreams have passed review. Integrate into the canonical
-  entry point, check both reproducible regenerations, and run native lint, tests and exports.
+  entry point, check both reproducible regenerations, and run Djot lint, tests, and exports.
   Exit when all 71 rendered figure pages, the cover and closing page, and native artifact
   structure pass review. Parallel-plan ready: yes. Fresh reviewers can examine different page
   ranges of the same final PDF after the exports are fixed.
@@ -123,7 +123,7 @@ records earlier checks. The fresh review covers the final exports produced by th
 - Run two scratch regenerations through the canonical review generator and compare output
   SHA-256 hashes with one another and the delivered SVGs. Validate SVG IDs, references,
   applicable fonts, and generated inventory hashes. Fix mismatches at the recipe or source.
-- Run pyflakes on changed Python, strict native Djot lint, the focused chromosome tests, and
+- Run pyflakes on changed Python, Djot lint, the focused chromosome tests, and
   `source source_me.sh && python3 -m pytest tests/`. Investigate failures before closeout.
 - Build through the repository script outside the sandbox using `soffice --headless --norestore
   --convert-to`. Compare

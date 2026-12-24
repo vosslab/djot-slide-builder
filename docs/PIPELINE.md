@@ -138,7 +138,7 @@ or invoking LibreOffice, then reports the same source-located capacity diagnosti
 | `slide_lib/djot_parser.py` | Extended-Djot framing, slots, actions, and block assembly | Typed slide model |
 | `slide_lib/djot_sources.py` | Ordered chapter includes, local paths, shared theme, and master discovery | Physical source files with provenance |
 | `slide_lib/djot_grammar.py` | Exact directive and action spellings derived from the layout registry | Shared Djot contract |
-| `slide_lib/djot_lint.py` | Strict-tool invocation and source-only Djot semantics | Source diagnostics |
+| `slide_lib/djot_lint.py` | Source-only validation of Djot slide decks, assets, and links | Source diagnostics |
 | `slide_lib/layout_registry.py` | Names, slots, topology, and LibreOffice classifier policies | `LayoutContract` |
 | `slide_lib/layout_measurement.py` | Font-backed text metrics and wrapping | Resolved text facts |
 | `slide_lib/layout_size_selection.py` | Readable font-size fitting policy | Selected sizes |
@@ -256,7 +256,7 @@ source artwork needs replacement.
 | Fast Python tests | Parser, layout validation, native object construction, and source diagnostics |
 | Native semantic E2E | ODP text, lists, links, component images, template master, counts, and no full-slide image |
 | ODP-derived PDF review | Final-page containment and visual teaching clarity |
-| Optional pinned strict-Djot validator | Raw-Djot syntax before project slide semantics |
+| `deck_tools.py lint SOURCES...` | Presentation Djot syntax, includes, layout rules, image references, and hyperlinks |
 | Importer acceptance | Source conversion, full-corpus build, provenance, and visual comparisons |
 | Native all-format acceptance | Eight sequential editable ODP and LibreOffice-derived PDF exports with matching counts |
 | M5 permanent structural tests | Bounded ODF/SMIL timing structure and parser attachment rules |
@@ -309,13 +309,11 @@ round trip, and ODP-to-PDF conversion.
 It removes artifacts after success and retains diagnostic outputs after failure. Exact rendered-ink
 percentages, source-line inventories, and per-run retained screenshots are not permanent acceptance
 requirements.
-An optional pinned strict-Djot validator is a source-acceptance check, not a replacement for
-permanent offline parser tests. Importer conversion, a full-corpus build, visual comparisons, and native
-all-format output are likewise one-time acceptance evidence. The native gate passed through strict
-lint for 8 decks/336 visible slides/185 image occurrences, `build_slides.sh genetics`, the Djot
-native-layout E2E, and ODP/PDF exports with editable text/direct images and the Lecture 02e native
-table retained. Permanent pytest remains offline, fast, and
-deterministic.
+Importer conversion, full-corpus builds, visual comparisons, and native all-format exports supplied
+one-time acceptance evidence. Native migration checks included strict lint for 8 decks, 336 visible
+slides, and 185 image occurrences, along with `build_slides.sh genetics`, the Djot native-layout E2E,
+and ODP/PDF exports that retained editable text, direct images, and the Lecture 02e native table.
+The permanent pytest suite runs offline and provides fast, deterministic checks.
 M5 permanent tests passed separately from its native ODP/PDF evidence. The headless evidence
 passed; attended Impress playback remains open because macOS permissions blocked slideshow control.
 See [wp_a1_animation_fidelity.md](archive/wp_a1_animation_fidelity.md).

@@ -47,17 +47,18 @@ and regulate gene expression. Receptor location alone does not determine outcome
 20 image-heavy slides were condensed, mixed image/text slots were separated, and all 31 mapped
 repair flags were addressed.
 
-Slides 17 and 19-22 reconnect optional AAS and film examples to hormone-receptor signaling and
-separate receptor binding from measured outcomes. Slide 17 uses the historical U.S. AAS estimate
-from Pope et al. (2014), https://pubmed.ncbi.nlm.nih.gov/24112239/. Slide 19 limits the cattle
-statement to weight gain (FDA) and retains the documented Sochi example and named substances
-(McLaren report, Part II, p. 44). Wilson et al. (2002), https://pubmed.ncbi.nlm.nih.gov/12441365/,
-is the original trenbolone paper; Chegeni et al. (2021), https://pubmed.ncbi.nlm.nih.gov/33745011/,
-is the AAS review cited for aggression evidence. Slide 20 qualifies fast glycolytic fibers and links
-the bodybuilding image to androgen-receptor signaling (OpenStax, *Anatomy and Physiology*, ch. 10).
-Slide 22 defines
-gynecomastia and uses Meat Loaf's film work as historical context only; the Endotext and obituary
-sources are cited on the slide.
+In the optional *Hormone Structures and Context* section, *Trenbolone* separates receptor binding
+from measured animal outcomes. It cites the FDA and the binding paper by Wilson et al. (2002),
+https://pubmed.ncbi.nlm.nih.gov/12441365/. *Fast Twitch Muscle Cells* qualifies fast glycolytic
+fibers and connects them to androgen-receptor signaling (OpenStax, *Anatomy and Physiology*, ch. 10).
+*Gynecomastia* defines the condition and uses Meat Loaf's film work as historical context. The slide
+cites Endotext and obituaries.
+
+Earlier 15C slides 17 and 19-22 covered these examples in a different order. The archived U.S.
+anabolic-steroid use estimate was from Pope et al. (2014), https://pubmed.ncbi.nlm.nih.gov/24112239/.
+The earlier cattle statement specified weight gain (FDA), the Sochi example named substances
+(McLaren report, Part II, p. 44), and the aggression discussion cited the Chegeni et al. (2021)
+review, https://pubmed.ncbi.nlm.nih.gov/33745011/.
 
 ## [lect15d-cell_comm_3-transduction.djot](lect15d-cell_comm_3-transduction.djot)
 
@@ -137,11 +138,11 @@ partner, or check their own written evidence. The question sequence follows Bark
   materials. [3SN6 assembly](https://www.rcsb.org/structure/3SN6),
   [Goodsell Oxillustrate](https://github.com/vosslab/goodsell-oxillustrate-rs),
   [original structure paper](https://doi.org/10.1038/nature10361).
-- **15C, Does the Odorant Alone Trigger a Response? and The Receptor Lets These Cells Respond.**
+- **15C, Does the Receptor Matter? and Cells with 1A1 Respond.**
   The Thursday graph exercise follows the olfactory cascade and precedes *Order These GPCR Steps*.
-  Students trace both lines in the top-middle plot for 90 seconds and write how the responses
-  change. They compare or recheck for 60 seconds and revise. On each slide, one editable transparent
-  outline surrounds the 1A1 label to locate the correct panel. The printed mock label is in the
+  Students trace the 1A1 and mock lines in the top-middle plot and write one clue to the receptor's
+  role in 90 seconds. They compare or recheck for 60 seconds and revise. Both slides outline the
+  1A1 label with an editable shape to locate the correct panel. The printed mock label is in the
   top-left plot. In the top-middle plot, the mock line runs close to the horizontal axis. Feedback
   and transfer take 60 seconds. The reporter's rising light output supports a receptor-dependent
   response in cultured cells. Perceived odor strength and neuronal ion flow would need separate

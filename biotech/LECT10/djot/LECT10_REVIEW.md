@@ -160,8 +160,7 @@ versus oncolytic viruses against primary sources:
 ## Rebuild and review
 
 ```bash
-source source_me.sh && python3 deck_tools.py lint --require-native \
-  --native-executable "$(command -v jotdown)" biotech/LECT10/djot
+source source_me.sh && python3 deck_tools.py lint biotech/LECT10/djot
 ./build_slides.sh biotech/LECT10
 ```
 

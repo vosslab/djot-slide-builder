@@ -8,6 +8,10 @@ provisional exam dates. Finals begin May 4, and the BIOL 301 final date and time
 The Jan 19 orientation and announcement come before Day 02. See
 [SPRING_2027_INVENTORY.md](SPRING_2027_INVENTORY.md) for the full schedule.
 
+Keep the instructor calendar and all 26 lecture A introduction and announcement exports private.
+The exports contain course-only contact links and meeting access. Share only the intended teaching
+material on YouTube.
+
 Follow the named slide headings in order. In a response cue like 45/60/30 s, the times are
 for a first answer, comparison, and revision. Jump over study sections to `Key Takeaways`,
 or close the deck if its study section comes after the takeaways. Use any different stop
@@ -19,9 +23,14 @@ short, drop a supporting example and keep the decision and feedback together.
 On each teaching Thursday, use one graph from a paper that connects to the day's biology. Point
 out the axes and which marks to follow. Give students time to write or sketch what they see, then
 compare with a partner or check solo and revise with the graph in view. Read the pattern by eye.
-Use 3 to 4 min within the listed block. The question-only student PDF follows the Thursday
-sequence. [Thursday figures PDF](../output/pdf/biol301_thursday_figures.pdf) The optional rice
-enzyme exercise includes a key. [practice/READ_A_FIGURE.md](practice/READ_A_FIGURE.md)
+Use 3 to 4 min within the listed block. The local question-only student packet collects 12
+exported question pages in Thursday order. Open `output/pdf/biol301_thursday_figures.pdf` under
+**Printable companions** in the local instructor calendar. Update the packet separately from
+ordinary deck rebuilds. After revising a figure, re-export its question page and use the dated
+entries below to put it in the packet. The tagged packet presents the question, graph description
+including selected readings, then source and license; preserve those descriptions and links from
+the slide alt text and notes when replacing a page. The optional
+[rice enzyme practice](practice/READ_A_FIGURE.md) includes a key.
 
 For Spring 2027 W2, students must run their chosen paper through
 [Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). Have them check its article
@@ -106,8 +115,8 @@ OpenStax Biology 2e sections and the page lookup.
   (amylose and amylopectin), the wall fiber (cellulose), and animal storage (glycogen). Ask which
   bonds run along a chain and which contacts help hold chains together. Give the potato blood
   glucose graph 3.5 min. Compare the gap between the square and triangle at 30 and 90 min. The
-  highly cooked potato gives a larger rise at 30 min. Both averages are near baseline at 90 min. Jump past
-  `Sugar Structures for Review`, show the takeaways, and **stop at `What Lines Up?`**.
+  highly cooked potato gives a larger rise at 30 min. Both averages are near baseline at 90 min.
+  Jump past `Sugar Structures for Review`, show the takeaways, and **stop at `What Lines Up?`**.
 - **11:00 | 04D, 20 min | 04D p. 6.** Resume at `Which Tails Pack Closely?`, with cellulose still
   on the board. At `Find the Tail That Bends` (45/45 s), check which shapes let tails pack closely.
   Keep `Which Is Which?` (butter/margarine BPQ, 30/60 s), one ester-link example, and the bilayer.
@@ -486,8 +495,8 @@ OpenStax Biology 2e sections and the page lookup.
   open. Keep the cancer capabilities list brief. Give the cell growth graph 3 min 25 s. In panel C,
   sketch the control diamonds nearly leveling off from day 10 to day 13 and the active Ras squares
   still rising. The counts show net growth. Ask what would distinguish more divisions from fewer
-  deaths. End with `The Cell Count Went Up. Show Me Why.` and carry the claim to 23B. Leave `Study Pages:
-  From Signals to Capabilities` for later.
+  deaths. End with `The Cell Count Went Up. Show Me Why.` and carry the claim to 23B.
+  Leave `Study Pages: From Signals to Capabilities` for later.
 
 ### 23 - Tue Apr 20
 

@@ -4,18 +4,18 @@
 
 ## [lect08b-chap_27-microbiol.djot](lect08b-chap_27-microbiol.djot)
 
-- Lake Averno graph exercise. “Do Bacteria and Archaea Peak at the Same Depth?” and “Both
-  Groups Peak at the Bottom Sample” follow “Why Is the Water Pink?” in the Environment section.
+- Lake Averno graph exercise. \"Do Bacteria and Archaea Peak at the Same Depth?\" and \"Both
+  Groups Peak at the Bottom Sample\" follow \"Why Is the Water Pink?\" in the Environment section.
   Students use Fig. 4a to trace the longest upper bar (teal, bacteria) and the longest lower bar
   (orange, archaea) to the depth axis. Both are at 34 m, just above the 35 m tick. The 24 m
   archaeal bar is a smaller local high. The comparison covers the sampled depths in one lake on
   one date. An editable arrow on the feedback slide points toward the longest upper bar, and
   the notes direct the instructor to the lower bar in the same pair and include a comparison
   within the 24 m pair during feedback. The 75/75/60-second sequence adapts Barkley and Major
-  (2018), *Interactive Lecturing*, ALT 19, “Think-Pair-Share.”
+  (2018), *Interactive Lecturing*, ALT 19, \"Think-Pair-Share.\"
 - Figure source. Franco Tassi, Stefano Fazi, Simona Rossetti, Paolo Pratesi, Marco Ceccotti,
   Jacopo Cabassi, Francesco Capecchiacci, Stefania Venturi, and Orlando Vaselli (2018),
-  [“The biogeochemical vertical structure renders a meromictic volcanic lake a trap for geogenic CO₂ (Lake Averno, Italy)”](https://doi.org/10.1371/journal.pone.0193914),
+  [\"The biogeochemical vertical structure renders a meromictic volcanic lake a trap for geogenic CO&#8322; (Lake Averno, Italy)\"](https://doi.org/10.1371/journal.pone.0193914),
   *PLOS ONE* 13(3), e0193914, [Fig. 4](https://doi.org/10.1371/journal.pone.0193914.g004).
   The figure and legend document the authors' measurements. The
   [publisher copyright notice](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0193914)
@@ -33,7 +33,7 @@
   sections do not source the lecture's genome-organization coverage. Section 22.5, "Beneficial
   Prokaryotes," supports the general use of bacteria in yogurt production, not a species-level
   metabolism claim.
-- Figure. Replaced the prior slide 8 scale image with the recovered OpenStax Biology 2e Figure 4.6
+- Figure. The logarithmic scale slide uses the recovered OpenStax Biology 2e Figure 4.6
   image from section 4.2. The visible citation identifies OpenStax and CC BY-NC-SA 4.0. The
   figure's printed caption is "Relative sizes on a logarithmic scale." The prompt asks students
   to interpret the two equal intervals from 100 nm to 10 micrometers; speaker notes work through
@@ -68,7 +68,7 @@
   tint to halophile and algal pigments. Corrected the
   inherited cat-scratch association to *Bartonella henselae* using the
   [CDC, "About Cat Scratch Disease"](https://www.cdc.gov/bartonella/about/about-cat-scratch-disease.html).
-  Source-slide-20's radiation example names *Deinococcus radiodurans*, consistent with the
+  "Extremophiles" names *Deinococcus radiodurans* as the radiation example, consistent with the
   [NCBI MeSH entry](https://www.ncbi.nlm.nih.gov/mesh/68034301). The mycoplasma explanation
   reflects its lack of a cell wall, per [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/sites/books/NBK7637/).
 - The inherited genome estimate was corrected to about 4.6 million base pairs for *E. coli*.
@@ -76,47 +76,59 @@
   1-2 um cell length. The current text identifies the example strain as K-12 MG1655. The genome
   catalog tables were replaced with reference examples documented below.
 - The source chart on "Combine Energy, Electron, and Carbon Sources" was replaced by the
-  course-created `teaching-metabolic-source-axes.svg` on source slide 60. The legacy chart is not
+  course-created `teaching-metabolic-source-axes.svg` on "Nutritional Sources." The legacy chart is not
   embedded; its exact source/license remain unverified and no reuse claim is made. Wikipedia's
   "Microbial metabolism" is a terminology reference only. Source figures that cannot be separated
   still retain their printed marks.
 ## Current figure credit map
 
-External figures, grouped by source slide (direct source, license, and changes):
+External figures by slide cue or asset:
 
-- 6: OpenStax, _Microbiology_, Fig. 1.13, [section 1.3](https://openstax.org/books/microbiology/pages/1-3-types-of-microorganisms), CC BY-NC-SA 4.0; NC applies; unchanged.
-- 8: OpenStax, _Biology 2e_, Fig. 4.6, [section 4.2](https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells), CC BY-NC-SA 4.0; NC applies; unchanged.
-- 9: David Gregory and Debbie Marshall, _E. coli_ SEM, [Wellcome Collection](https://wellcomecollection.org/works/mp4spdb8), CC BY 4.0; unchanged, 10 um bar retained.
-- 13: OpenStax, _Microbiology_, Fig. 3.13, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY-NC-SA 4.0; NC applies; unchanged, 0.2 um bar retained.
-- 15: OpenStax, _Microbiology_, Fig. 3.14, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY-NC-SA 4.0; NC applies; unchanged; a diagram, not microscopy evidence.
-- 21-22: NASA ISS040-E-043230 via USGS, [source](https://www.usgs.gov/media/images/great-salt-lake-earths-orbit), public domain; resized and repeated as one habitat example.
-- 23: UN cartography, [map](https://commons.wikimedia.org/wiki/File:JordanRiver_en.svg), public domain; Eric Gaba / NordNordWest, [terrain map](https://commons.wikimedia.org/wiki/File:Dead_Sea_terrain_location_map.jpg), CC BY-SA 3.0; Juandev, [shore photo](https://commons.wikimedia.org/wiki/File:Dead_Sea,_stones_covered_by_salt.JPG), CC BY-SA 3.0; Jan Helebrant, [salt-crystal photo](https://commons.wikimedia.org/wiki/File:2010-06-17_14-44-28_Israel_Dead_Sea_JH_%2852794304148%29.jpg), CC0 1.0. Files are unchanged; the terrain map has no city labels.
-- 24: Supercarwaar, *Grand Prismatic Spring from the boardwalk* (2015),
+- `mic-openstax-bacteria-fig1-13.jpg`: OpenStax, _Microbiology_, Fig. 1.13, [section 1.3](https://openstax.org/books/microbiology/pages/1-3-types-of-microorganisms), CC BY-NC-SA 4.0; NC applies; unchanged.
+- `openstax-4-6.png`: OpenStax, _Biology 2e_, Fig. 4.6, [section 4.2](https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells), CC BY-NC-SA 4.0; NC applies; unchanged.
+- `mic-ecoli-sem.jpg`: David Gregory and Debbie Marshall, _E. coli_ SEM, [Wellcome Collection](https://wellcomecollection.org/works/mp4spdb8), CC BY 4.0; unchanged, 10 um bar retained.
+- `mic-openstax-arrangements-fig3-14.jpg`: OpenStax, _Microbiology_, Fig. 3.14, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY-NC-SA 4.0; NC applies; unchanged; a diagram, not microscopy evidence.
+- "Masters of Adaptation" and "Great Salt Lake Microbes": NASA ISS040-E-043230 via USGS, [source](https://www.usgs.gov/media/images/great-salt-lake-earths-orbit), public domain; resized and repeated as one habitat example.
+- "The Dead Sea": UN cartography, [map](https://commons.wikimedia.org/wiki/File:JordanRiver_en.svg), public domain; Eric Gaba / NordNordWest, [terrain map](https://commons.wikimedia.org/wiki/File:Dead_Sea_terrain_location_map.jpg), CC BY-SA 3.0; Juandev, [shore photo](https://commons.wikimedia.org/wiki/File:Dead_Sea,_stones_covered_by_salt.JPG), CC BY-SA 3.0; Jan Helebrant, [salt-crystal photo](https://commons.wikimedia.org/wiki/File:2010-06-17_14-44-28_Israel_Dead_Sea_JH_%2852794304148%29.jpg), CC0 1.0. Files are unchanged; the terrain map has no city labels.
+- `field-yellowstone-hot-spring.jpg`: Supercarwaar, *Grand Prismatic Spring from the boardwalk* (2015),
   [source](https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring,_Yellowstone_NP.jpg),
   CC BY-SA 4.0. The local file is a 1280 x 851 rendition of the larger source image.
   Further course edits and the exact download route are undocumented.
-- 25: Jim Peaco, National Park Service, *Grand Prismatic Spring aerial view* (July 2001),
+- "Yellowstone Nat. Park": Jim Peaco, National Park Service, *Grand Prismatic Spring aerial view* (July 2001),
   [source](https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg), U.S. public domain.
   Original 1999 x 1277 rendition. No course alteration documented.
-- 26: W. R. Normark and Dudley Foster, USGS, *Black smoker, East Pacific Rise at 21 degrees north*
+- "Underwater Volcanic Vents": W. R. Normark and Dudley Foster, USGS, *Black smoker, East Pacific Rise at 21 degrees north*
   (1981), [source](https://commons.wikimedia.org/wiki/File:BlackSmoker.jpg), U.S. public domain.
   The local file is a 1280 x 854 rendition. The Commons file history records an enhanced
   version, and the exact downloaded version is unconfirmed. Use for habitat context. The
   identification of _Thermus thermophilus_ comes from a Guaymas Basin vent sample reported by
   [Marteinsson et al. (1999)](https://doi.org/10.1007/s007920050123).
-- 28: Jesse Allen / NASA Earth Observatory, [Chernobyl satellite view](https://science.nasa.gov/earth/earth-observatory/chernobyl-ukraine-39679/), public domain; captured April 28, 2009, published August 5, 2009. No course alteration documented. The photo gives site context.
-- 34: Richard Facklam, _Staphylococcus aureus_, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OSC_Microbio_09_05_saureus.jpg), CC BY 4.0; unchanged, source caption says 320x and no scale bar.
-- 37: Dr. W. A. Clark / CDC, _Haemophilus aegyptius_, [CDC PHIL 18441](https://wwwn.cdc.gov/phil/Details.aspx?pid=18441), public domain; unchanged, no scale stated.
-- 42: OpenStax, _Microbiology_, Fig. 3.29, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY-NC-SA 4.0; NC applies; unchanged. Embedded photo credit: ASM MicrobeLibrary.org / Hughes; original 10 um bar retained.
-- 43: Nagano et al. (2017), Fig. 4B, [PLOS ONE figure](https://doi.org/10.1371/journal.pone.0173541.g004), CC BY 4.0; cropped panel, organism label, arrows, and 200 nm bar retained.
-- 45: OpenStax, _Microbiology_, Fig. 3.30, [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells), CC BY-NC-SA 4.0; NC applies; modified from American Society for Microbiology; unchanged, no scale bar.
-- 46: Castelain et al. (2016), Fig. 3A, [PLOS ONE figure](https://doi.org/10.1371/journal.pone.0152053.g003), CC BY 4.0; cropped panel; _Lactococcus lactis_ label and 500 nm bar retained.
-- 52: Fujitani et al. (2015), Fig. 6D, [_Frontiers in Microbiology_ figure](https://doi.org/10.3389/fmicb.2015.01159), CC BY 4.0; cropped panel; _Nitrosomonas mobilis_ and 0.5 um bar retained. Caption says layered cytoplasmic membranes, not respiratory membranes.
-- 53: OpenStax, _Concepts of Biology_, Fig. 5.17, [section 5.3](https://openstax.org/books/concepts-biology/pages/5-3-the-calvin-cycle), CC BY-NC-SA 4.0; NC applies; unchanged, 200 nm bar and labels retained.
+- "Radiation Resistance": Jesse Allen / NASA Earth Observatory, [Chernobyl satellite view](https://science.nasa.gov/earth/earth-observatory/chernobyl-ukraine-39679/), public domain; captured April 28, 2009, published August 5, 2009. No course alteration documented. The photo gives site context.
+- `mic-staphylococcus-gram-positive.jpg`: Richard Facklam, _Staphylococcus aureus_, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OSC_Microbio_09_05_saureus.jpg), CC BY 4.0; unchanged, source caption says 320x and no scale bar.
+- `mic-haemophilus-gram-negative.jpg`: Dr. W. A. Clark / CDC, _Haemophilus aegyptius_, [CDC PHIL 18441](https://wwwn.cdc.gov/phil/Details.aspx?pid=18441), public domain; unchanged, no scale stated.
+- `emcc-porphyromonas-fimbriae-fig4-panel-b-crop.image.svg`: Nagano et al. (2017), Fig. 4B, [PLOS ONE figure](https://doi.org/10.1371/journal.pone.0173541.g004), CC BY 4.0; cropped panel, organism label, arrows, and 200 nm bar retained.
+- `emcc-lactococcus-pilus-fig3-panel-a.png`: Castelain et al. (2016), Fig. 3A, [PLOS ONE figure](https://doi.org/10.1371/journal.pone.0152053.g003), CC BY 4.0; cropped panel; _Lactococcus lactis_ label and 500 nm bar retained.
+- `emcc-nmobilis-fig6-panel-d.png`: Fujitani et al. (2015), Fig. 6D, [_Frontiers in Microbiology_ figure](https://doi.org/10.3389/fmicb.2015.01159), CC BY 4.0; cropped panel; _Nitrosomonas mobilis_ and 0.5 um bar retained. Caption says layered cytoplasmic membranes, not respiratory membranes.
+- `mic-openstax-photosynthetic-membrane-fig5-17.jpg`: OpenStax, _Concepts of Biology_, Fig. 5.17, [section 5.3](https://openstax.org/books/concepts-biology/pages/5-3-the-calvin-cycle), CC BY-NC-SA 4.0; NC applies; unchanged, 200 nm bar and labels retained.
 
-New BIOL 301 course art by source slide: 12 `microform-12-coccus-bacillus-inside-out.drawn.svg`; 14 `teaching-bacterial-shapes-native.svg`; 16 `microform-16-shape-continuum.drawn.svg`; 17 `microform-17-arrangements-examples.drawn.svg`; 28 `microform-28-environmental-stresses.drawn.svg`; 35 `refresh-gram-positive-cross-section.svg`; 36 `refresh-wall-comparison-native.svg`; 37 `teaching-gram-positive-envelope-native.svg`; 38 `teaching-gram-negative-envelope.svg`; 39 `microform-39-paired-forms-examples.drawn.svg`; 44 `teaching-fimbriae-1um.svg`; 48 `teaching-flagellum-motor.svg`; 56 `teaching-carbon-exchange-native.svg`; 60 `teaching-metabolic-source-axes.svg`; 67 `teaching-nucleoid-loops.svg`; 68 `teaching-chromosome-plasmids.svg`; 69 `teaching-genome-length.svg`; 70-74 `diversity08-community.svg`, `diversity08-evidence.svg`, `diversity08-marker.svg`, `diversity08-grouping.svg`, and `diversity08-abundance.svg`; 75 `teaching-discovery.svg`. These are conceptual course models, not OpenStax figures or microscopy evidence; no external image license is claimed. OpenStax sections are text/data sources under CC BY-NC-SA 4.0, credited on the relevant slides.
+New BIOL 301 course art includes `microform-12-coccus-bacillus-inside-out.drawn.svg`,
+`teaching-bacterial-shapes-native.svg`, `microform-16-shape-continuum.drawn.svg`,
+`microform-17-arrangements-examples.drawn.svg`, `microform-28-environmental-stresses.drawn.svg`,
+`refresh-gram-positive-cross-section.svg`, `refresh-wall-comparison-native.svg`,
+`teaching-gram-positive-envelope-native.svg`, `teaching-gram-negative-envelope.svg`,
+`microform-39-paired-forms-examples.drawn.svg`, `teaching-fimbriae-1um.svg`,
+`teaching-flagellum-motor.svg`, `teaching-carbon-exchange-native.svg`,
+`teaching-metabolic-source-axes.svg`, `teaching-nucleoid-loops.svg`,
+`teaching-chromosome-plasmids.svg`, `teaching-genome-length.svg`,
+`diversity08-community.svg`, `diversity08-evidence.svg`, `diversity08-marker.svg`,
+`diversity08-grouping.svg`, `diversity08-abundance.svg`, and `teaching-discovery.svg`.
+These are conceptual course models, not OpenStax figures or microscopy evidence; no external image
+license is claimed. OpenStax sections are text/data sources under CC BY-NC-SA 4.0, credited on the
+relevant slides.
 
-The prior local-only restrictions for source slides 12, 16, 17, 28, 39, and 70-74 are superseded: those legacy images are not linked by the Djot source. The 1 um pilus image was replaced by the slide 46 CC BY 4.0 TEM with its actual 500 nm bar. The 2024 archive is historical source evidence only; current image licenses are stated in the figure map above.
+The prior local-only restrictions for source slides 12, 16, 17, 28, 39, and 70-74 applied to the
+legacy images. The 1 um pilus image was replaced by the Castelain et al. TEM with its actual
+500 nm bar. The 2024 archive remains historical source evidence.
 
 - Source challenges use the named local passages and review. The [Sfakianakis and Tzia (2014)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5302305/)
   review explicitly supports the paired yogurt-culture claim. Source A (OpenStax 22.5) names yogurt
@@ -130,14 +142,19 @@ Recording evidence update (2026-12-23): The [Microbiology preface](https://opens
 The active lecture no longer places `mic-openstax-shapes-fig3-13.jpg`,
 `mic-openstax-capsule-fig3-29.jpg`, or `mic-openstax-pili-fig3-30.jpg`.
 Their embedded image component rights remain unresolved in the integration handoff;
-the local originals remain for evidence. Shape is taught with the existing native
+the local originals remain for evidence. The earlier map recorded these as OpenStax
+*Microbiology* [section 3.3](https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells)
+figures under the edition's CC BY-NC-SA 4.0 terms. Figure 3.13 retains the 0.2 um bar.
+Figure 3.29 credits ASM MicrobeLibrary.org / Hughes and retains the 10 um bar.
+Figure 3.30 reports modification from American Society for Microbiology and has no scale bar.
+Shape is taught with the existing native
 schematics and scale with the existing PLOS fimbriae TEM and 1 µm schematic.
 Capsule remains in editable text; the existing PLOS pilus TEM remains with its credit.
 The flagellum schematic is reused at the new opening; its artwork bytes are unchanged.
 
 ## December 23 post-build repairs
 
-Slide 28 retired `field-deinococcus-radiodurans.jpg` from this deck. Commons credits acquisition
+"Radiation Resistance" retired `field-deinococcus-radiodurans.jpg` from this deck. Commons credits acquisition
 to Michael Daly's lab at Uniformed Services University and cites the DOE as the source. The
 record does not substantiate its claim that the work was created by a DOE employee. The slide
 uses the radiation-resistance example in OpenStax *Biology 2e* §22.1 (CC BY-NC-SA 4.0), and
@@ -146,14 +163,14 @@ supplies the stress-response fact previously missing from the micrograph caption
 [Original TEM record](https://commons.wikimedia.org/wiki/File:Deinococcus_radiodurans.jpg),
 [OpenStax reading](https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity)
 
-Slide 28 now also uses Floc'h et al. (2019), Figure 1a, extracted from the published PDF;
+"Radiation Resistance" now also uses Floc'h et al. (2019), Figure 1a, extracted from the published PDF;
 the same image and complete provenance are documented in the LECT22 development notes under
 "Radiation-tolerance micrograph." The NASA image remains site context and is not the source of
 the cultured cells shown in the micrograph.
 
 ### Peptidoglycan schematic
 
-The BIOL 301 course team drew `peptidoglycan-sugar-and-peptide-links.drawn.svg` for 08B slide 33.
+The BIOL 301 course team drew `peptidoglycan-sugar-and-peptide-links.drawn.svg` for "Peptidoglycan."
 The two strands alternate NAG and NAM, with peptide connections between NAM units on different
 strands. A red marker locates the sugar bond that lysozyme cuts. The diagram simplifies peptide
 composition and cross-link geometry. The previous `refresh-peptidoglycan-lattice.svg` remains
@@ -166,7 +183,7 @@ connections ended at NAG. Scientific references for the course drawing are OpenS
 
 ### Native comparisons
 
-- Slide 62 compares energy and carbon sources in four modes with a larger first column. The
+- "Nutritional Modes" compares energy and carbon sources in four modes with a larger first column. The
   chemical energy entries leave the electron donor and carbon to their own classifications. The
   subsequent case uses cyanobacterial oxygenic photosynthesis and glucose metabolism in *E. coli*.
   Scientific sources are OpenStax [*Biology 2e* §22.3](https://openstax.org/books/biology-2e/pages/22-3-prokaryotic-metabolism),
@@ -175,7 +192,7 @@ connections ended at NAG. Scientific references for the course drawing are OpenS
   (CC BY-NC-SA 4.0). The *E. coli* example is also supported by the glucose case in the
   introduction and §2 of [Carreon-Rodriguez et al. (2023)](https://doi.org/10.3390/microorganisms11061588)
   (CC BY 4.0).
-- Slide 68 compares three rounded genome lengths. Tobacco mosaic virus has one RNA molecule
+- "Genome Sizes: Viruses" compares three rounded genome lengths. Tobacco mosaic virus has one RNA molecule
   (NCBI RefSeq NC_001367.1, about 6,400 nt). The cucumber mosaic virus FNY isolate has three RNA
   segments totaling 8,623 nt (ICTV *Bromoviridae*, Table 2). The reference T4 genome has one
   double-stranded DNA molecule of 168,903 bp (ICTV Ninth Report, *Myoviridae*, T4-like viruses,
@@ -183,7 +200,7 @@ connections ended at NAG. Scientific references for the course drawing are OpenS
   [NCBI RefSeq](https://www.ncbi.nlm.nih.gov/nuccore/NC_001367.1),
   [ICTV *Bromoviridae*](https://ictv.global/report/chapter/bromoviridae/bromoviridae),
   [ICTV T4 genome](https://ictv.global/report_9th/dsDNA/Myoviridae)
-- Slide 69 uses 4.6 million bp and about 4,600 genes for *E. coli* K-12 MG1655, rounded from the
+- "Prokaryote and Organelle Genomes" uses 4.6 million bp and about 4,600 genes for *E. coli* K-12 MG1655, rounded from the
   2022 NCBI workshop's GCF_000005845.2 entry (4,639 genes). The human mitochondrial reference
   NC_012920.1 has 16,569 bp. The 37 genes include 13 protein-coding genes and 24 RNA genes.
   Counts apply to the annotated references. No reference sequence or third-party figure appears
@@ -193,5 +210,5 @@ connections ended at NAG. Scientific references for the course drawing are OpenS
 
 The existing teaching guide still opens on `A Motile Bacterium`, pauses after `Internal
 Organization`, and resumes at `Return to the Carbon Question`. The shorter source comparisons
-fit the same study route, with the optional classification check on slide 64.
+fit the same study route, with the optional check "Where do heterotrophs obtain carbon?"
 

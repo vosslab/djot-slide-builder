@@ -107,7 +107,7 @@ in Lecture 02e. This does not establish attended animation acceptance.
 
 ## Validation boundary
 
-Run the fast local structural check for the whole reorganized corpus with:
+Run the structural check for all Genetics decks from the repository root.
 
 ```bash
 source source_me.sh && python3 deck_tools.py lint genetics
@@ -115,20 +115,10 @@ source source_me.sh && python3 deck_tools.py lint genetics
 
 Use `genetics/LECT04/` instead of `genetics` to lint only Lecture 04.
 
-It validates the full local slide contract and image references without rendering a slide. It is
-source-only: it does not establish native geometry, animation timing, or visual quality. Jotdown
-0.10.0 is the pinned native parser and runs before semantic lint:
-
-```bash
-source source_me.sh && python3 deck_tools.py lint \
-  --require-native --native-executable "$(command -v jotdown)" genetics
-```
-
-Jotdown is the raw-Djot parser-validation lane; it complements rather than replaces a formatter,
-editor rule, or standalone linter. The remaining compatibility-suite lanes still need explicit
-decisions before this corpus can claim to pass every applicable Djot tool. See the
-[language exploration record](../docs/archive/djot_slide_extension_exploration.md)
-for that governing requirement and the upstream Djot and Jotdown sources.
+Lint parses deck masters and their includes, validates slide layouts, and checks image references
+and hyperlinks in the working tree. Review geometry and visual quality in the exports. Check
+animation timing in Impress. Earlier parser checks are documented in the
+[language exploration record](../docs/archive/djot_slide_extension_exploration.md).
 
 Native acceptance is one-time evidence, not a permanent test. The permanent suite remains separately
 offline, fast, and deterministic. M5 structural tests are permanent; its headless LibreOffice

@@ -57,8 +57,8 @@ enters only through the one-time import workflow.
   paragraph, text, and dimension styles without changing object identity.
 - [../slide_lib/djot_grammar.py](../slide_lib/djot_grammar.py) derives directive and action
   spellings from the layout registry. [../slide_lib/djot_lint.py](../slide_lib/djot_lint.py)
-  performs source-only validation, including local Djot links and component assets whether or not
-  those assets are Git-tracked, and can invoke a pinned strict-Djot tool.
+  uses the project parser and layout rules to check deck sources and includes. It also checks
+  image references, hyperlink syntax, and local link targets.
 - [../slide_lib/native_export.py](../slide_lib/native_export.py) discovers decks, drives export,
   and selects output paths. [../slide_lib/terminal_output.py](../slide_lib/terminal_output.py)
   presents build progress and expected failures in the terminal.
@@ -164,11 +164,11 @@ full-slide or composite raster fallbacks.
   editable ODP content after a LibreOffice resave and caption fit in the exported PDF.
   Run it separately from pytest. Failed runs retain diagnostic files in `_temp/` and `output/`.
 - Run the fast suite with `source source_me.sh && python3 -m pytest tests/`.
-- Run source validation through `source source_me.sh && python3 deck_tools.py lint PATH`.
+- Run source validation through `source source_me.sh && python3 deck_tools.py lint SOURCES...`.
 - Inspect fitting concerns through `source source_me.sh && python3 deck_tools.py capacity PATH`.
   This compile-only command writes no ODP or PDF and invokes no LibreOffice process.
-  Strict-Djot validation and real LibreOffice output remain separate acceptance lanes; see
-  [PIPELINE.md](PIPELINE.md) and [E2E_TESTS.md](E2E_TESTS.md).
+- Verify native output with the LibreOffice checks in [PIPELINE.md](PIPELINE.md) and
+  [E2E_TESTS.md](E2E_TESTS.md).
 
 ## Extension points
 

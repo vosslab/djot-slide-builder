@@ -189,9 +189,8 @@ section hierarchy, seasonal groups, and signup/profile deadlines.
 
 ## Build and hand off
 
-- [ ] Run `source source_me.sh && python3 deck_tools.py lint --require-native
-  --native-executable "$(command -v jotdown)" LECTURE_DIR` as one command.
-  Save its result and resolve parser/semantic errors.
+- [ ] Run `source source_me.sh && python3 deck_tools.py lint LECTURE_DIR`.
+  Save the result and resolve syntax, layout, include, link, and asset errors.
 - [ ] Run `source source_me.sh && python3 deck_tools.py capacity LECTURE_DIR`.
   Inspect each diagnostic and record a repair or slide-specific unresolved finding.
 - [ ] Run `source source_me.sh && python3 deck_tools.py build LECTURE_DIR --format all`

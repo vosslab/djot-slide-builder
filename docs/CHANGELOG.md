@@ -7,7 +7,10 @@
   activity in the [slide pedagogy guide](slide-specs/PEDAGOGY_GUIDE.md#read-a-research-graph).
 - Show origin opening and helicase loading in BIOL 301 Lecture 18C. Refresh the later
   fork loop and the one-turn comparison while keeping the practice edition separate.
-
+- Link the tagged 12-page question-only Thursday figure packet, with graph descriptions and selected
+  readings, under **Printable companions** and its individual pages by date in the local instructor
+  calendar. The [BIOL 301 teaching guide](../biol301/SPRING_2027_TEACHING_GUIDE.md) links to the optional
+  [rice enzyme pH practice](../biol301/practice/READ_A_FIGURE.md).
 - Require BIOL 301 students to run their chosen W2 paper through Paper snapshot. The instructor
   checks the submitted paper with the same tool.
 - Review all 99 BIOL 301 Djot masters and revise slide text for shorter sentences and a direct
@@ -91,6 +94,11 @@
 
 ### Fixes and Maintenance
 
+- Correct the 22B Dead Sea slide credits and tighten the radiation micrograph caption. Keep
+  `A-C(=O)-OH` together on one line in 04E's paired peptide-bond comparison tables.
+- Document that the 26 BIOL 301 introduction and announcement exports contain course-only links
+  and meeting access and should stay private.
+- Use a self-contained DNA synthesis deck for the README build and built-in lint examples.
 - Correct the 12B electron-transfer diagrams. Show Complexes I and II feeding coenzyme Q separately,
   with electrons from succinate passing through bound FAD in Complex II.
 - Clarify the 16B autophagy restoration check and the 16C C4 and CAM photosynthesis tradeoffs.
@@ -135,6 +143,13 @@
   at 10.0 seconds instead of 9.6 seconds.
 - Preserve the translucent GFP barrel in the GIF with a clear background and bounded frame delays.
 - Preserve hand-cropped 05D figures by directing fresh RDKit output to `--output-dir`.
+- Synchronized shared style guides, tests, and repository support files from the starter template.
+
+### Removals and Deprecations
+
+- Remove `--require-native`, `--native-executable`, and `--native-argument` from lint and drop the
+  Jotdown dependency. Use `source source_me.sh && python3 deck_tools.py lint SOURCE...` to check
+  deck masters, includes, layouts, image references, and hyperlinks.
 
 ### Decisions and Failures
 

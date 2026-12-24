@@ -66,8 +66,8 @@ Use `source source_me.sh && python3 <script>` for SVG scripts. Keep temporary re
 artifacts in `_temp/`.
 
 The permanent suite establishes fast, deterministic source and native-object behavior. Follow
-[PYTEST_STYLE.md](PYTEST_STYLE.md) to decide whether new coverage belongs there; use the separate
-acceptance lanes for real LibreOffice conversion, strict native Djot validation, and rendered review.
+[PYTEST_STYLE.md](PYTEST_STYLE.md) to decide which checks belong there. Run real LibreOffice
+conversions and review the rendered slides for changes that affect presentation output.
 
 Layout regressions are grouped by responsibility:
 
@@ -100,9 +100,8 @@ lanes](PIPELINE.md#verification-lanes) define the evidence each check establishe
 
 When changing import behavior, begin with a trusted ODP input and review the emitted Djot and local
 assets before treating them as canonical. Save legacy PPTX as ODP in LibreOffice first. ODP imports
-read bounded native ODF facts directly. The supported command shapes and native-lint option are in
-[USAGE.md](USAGE.md); importer ownership and publication constraints are in
-[PIPELINE.md](PIPELINE.md).
+read bounded native ODF facts directly. See [USAGE.md](USAGE.md#convert-an-existing-deck-to-djot)
+for the import command and [PIPELINE.md](PIPELINE.md) for importer ownership and publication constraints.
 
 ## Review rendered teaching pages
 

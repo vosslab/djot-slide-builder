@@ -496,7 +496,7 @@ The supported roles are:
 | `zipfile`, XML readers | Read-only package inventory/extraction of trusted local inputs |
 | `deck_tools.py visibility` | Resolve authored ODP visibility |
 | `deck_tools.py import` | Convert a trusted ODP to Djot/assets/report |
-| `deck_tools.py lint` | Validate extended Djot, includes, links, assets |
+| `deck_tools.py lint` | Check Djot slide syntax, layout rules, includes, links, and assets |
 | `deck_tools.py capacity` | Estimate text/table fitting concerns |
 | `deck_tools.py audit` | Report title wrapping, runts, and URL concerns as JSON |
 | `deck_tools.py image-audit` | Compare matching one-to-one source/conversion image area |
@@ -533,15 +533,14 @@ Preserve useful importer output and original figure assets when assembling the a
 Run source checks before invoking LibreOffice:
 
 ```bash
-source source_me.sh && python3 deck_tools.py lint --require-native \
-  --native-executable "$(command -v jotdown)" biotech/LECT10/djot
+source source_me.sh && python3 deck_tools.py lint biotech/LECT10/djot
 source source_me.sh && python3 deck_tools.py capacity biotech/LECT10/djot
 source source_me.sh && python3 deck_tools.py audit \
   biotech/LECT10/djot/lect10c-set_5_medicinal_biotechnology.djot
 ```
 
-Use the next lecture's paths. Strict lint visits included files too. Resolve parsing, semantic,
-missing-asset, and link errors. Lint success says nothing about an image's scientific identity.
+Use the next lecture's paths. Lint follows includes and reports source errors. Verify each image's
+scientific identity during visual review.
 
 Inspect capacity and typography findings rather than editing prose automatically. Ordinary body
 text above 17 pt is generally acceptable under current instructor guidance; below 17 pt needs

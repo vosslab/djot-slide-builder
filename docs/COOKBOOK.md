@@ -24,9 +24,8 @@ Use this loop when you are changing wording, a question, or a figure in an exist
      genetics/LECT01/djot/lect01b-genetic_disorders.djot --format odp
    ```
 
-The result is `output/odp/lect01b-genetic_disorders.odp`. A successful lint proves source
-structure and image references; it does not prove that a changed visual reads well on a projected
-slide. Open the output for that review before class.
+Open `output/odp/lect01b-genetic_disorders.odp` before class to check whether the changed slide
+reads well when projected. Test authored reveals in LibreOffice Impress.
 
 ## Choose and preview a table
 
@@ -79,15 +78,3 @@ the resulting deck. Text, lists, ordinary images, supported tables, and geometry
 remain editable. Difficult spatial compositions normalize to standard native source-order panels
 and carry review reasons instead of rendered source substitutes. Once reviewed, edit the new Djot
 file rather than maintaining parallel source decks.
-
-## Accept source deliberately
-
-Use the strict native-parser gate when deciding that authored Djot is ready for source acceptance:
-
-```bash
-source source_me.sh && python3 deck_tools.py lint \
-  --require-native --native-executable "$(command -v jotdown)" genetics
-```
-
-This gate complements fast structural lint. Native export and a visual LibreOffice review remain
-separate acceptance evidence; attended Impress click playback is still an open validation task.

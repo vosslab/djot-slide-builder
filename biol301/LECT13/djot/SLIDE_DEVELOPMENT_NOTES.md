@@ -208,14 +208,15 @@ The peak comparison identifies 437 and 672 nm as photosystem II reaction-center 
   while electrons flow from PS II through the cytochrome complex to PS I. The P680 and P700
   labels identify reaction-center chlorophyll pairs and their approximate absorption peaks;
   other pigments in each full light-harvesting complex absorb at different wavelengths. The
-  Chlorophyll slide resumes from the pre-break color observation with an oral retrieval prompt
-  separating energy transfer among pigments from electron transfer at the reaction center.
+  "What reaches the reaction center from antenna pigments?" prompt returns to the pre-break
+  color observation after the isotope reveal. It separates energy transfer among pigments from
+  electron transfer at the reaction center.
 - Teaching rationale - Barkley and Major (2018), *Interactive Lecturing*, Active Learning
   Technique 19, "Think-Pair-Share," and section "Asking Students Questions." Students make a
   claim with evidence, compare, and revise.
 - BPQ decision - the match index reports no close ready-to-use BPQ for the LECT13-14
   photosynthesis pathway. No BPQ question was adapted.
-- Activity - "Where Does The Released Oxygen Come From?" gives 2 minutes for an individual
+- Activity - "Which Molecule Supplies Released O&#x2082;?" gives 2 minutes for an individual
   claim and evidence, then 2 minutes for partner comparison and revision. Adjacent "Isotope
   Evidence: Feedback" explains why labeled water, not labeled carbon dioxide, identifies the
   source of released oxygen. The equation is overall bookkeeping, not a one-step reaction.
@@ -226,11 +227,10 @@ The peak comparison identifies 437 and 672 nm as photosystem II reaction-center 
   photosynthesis to sustainably meet global food and bioenergy demand," *PNAS* 112(28),
   8529-8536, [doi:10.1073/pnas.1424031112](https://doi.org/10.1073/pnas.1424031112).
 - Figures and decisions - The Spring 2024 PDF was checked for historical sequence and positions.
-  Current Djot uses the assets listed in the inventory below; the recovered
-  `photosystem-ii-labeled.svg` is not an active reference. OpenStax Figure 8.16 remains on
-  current source slides 15 and 19 as recorded in the refresh inventory, with its printed source
-  credit and CC BY-NC-SA 4.0 attribution. The archive-PDF figure and crop descriptions are not
-  used to characterize current placements.
+  The earlier refresh notes record OpenStax Figure 8.16 on slides 15 and 19. In the live deck,
+  `openstax-8-2-photosystem-harvesting-light.png` follows the antenna-pigment question and
+  reappears on "P680 And The Primary Acceptor" with the source credit and
+  CC BY-NC-SA 4.0 attribution.
 ### Active artwork credits
 
 - 13B OpenStax images: Figure 8.2 (source slide 4), Figure 4.8b (slide 8), and Figure 8.6 (slides 10 and repeated placements 13 and 22) are credited OpenStax, *Biology 2e*, CC BY-NC-SA 4.0 including NonCommercial. Direct sources: [section 8.1](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis) and [section 4.3](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells). Figure 8.2 retains its source panel credits: Steve Hillebrand/USFWS; "eutrophication&hypoxia"/Flickr; NASA; University of Washington/NOAA; Mark Amend/UAF/NOAA. These extracted images are unchanged. Figure 8.6 was extracted from the local figure source and is unmodified. Other external 13B images used unchanged: Juan Carlos Fonseca Mata, Elodea chloroplast micrograph, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Chloroplasts_-_Microscopic_view_of_Elodea_canadensis.jpg), CC BY-SA 4.0 (slide 7); and3k and caper437, Anemone chloroplast TEM, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Chloroplast_in_leaf_of_Anemone_sp_TEM_30000x.png), CC BY-SA 3.0 (slides 12-13); KarlGaff, Canadian Pond Weed Leaf Tip, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Canadian_Pond_Weed_Leaf_Tip.jpg), CC BY 4.0 (slide 27). The slide 13 composite pairs unchanged source images; the composite layout is course artwork.
@@ -252,19 +252,19 @@ The peak comparison identifies 437 and 672 nm as photosystem II reaction-center 
   10, 13, 17-18, 20-22, 24-26, and 28-30). The inventory's `New drawing` labels are the
   evidence for identifying these as new course diagrams. Their reported values/locations are
   qualitative comparisons, not a newly measured continuous curve.
-- 13D external artwork: the current source inventory includes OpenStax figures in
-  `assets/lect13d-photo3-light_reactions/` and the NASA Arecibo photograph at source slide 26.
+- 13D external artwork: OpenStax figures are in `assets/lect13d-photo3-light_reactions/`.
+  "Bigger is Better" uses the NASA Arecibo photograph `nasa-arecibo-observatory.jpg`.
   OpenStax images retain their printed source credits and CC BY-NC-SA 4.0 attribution; source
   sections are [8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis)
   and [7.4](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation).
   Arecibo source record: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Black_and_White.jpg).
-  Current Djot course diagrams include `fluorescence-energy.drawn.svg`,
+  The earlier refresh inventory lists course diagrams `fluorescence-energy.drawn.svg`,
   `blue-green-fluorescence.drawn.svg`, `excitation-state.drawn.svg`,
   `electron-linear.drawn.svg`, `psii-membrane-cross-section.drawn.svg`,
   `psii-structural-context.drawn.svg`, `antenna-energy-transfer.drawn.svg`,
-  `dish-receiver.drawn.svg`, and `pigment-cluster-capture.drawn.svg` at the mapped source
-  positions. Inventory records labeled `New drawing` support identifying these as new; no
-  personal byline is asserted. The recovered labeled PS II vector is absent from current Djot.
+  `dish-receiver.drawn.svg`, and `pigment-cluster-capture.drawn.svg`. The inventory records
+  credit the drawings to the course. The recovered labeled PS II vector
+  `photosystem-ii-labeled.svg` is absent from current Djot.
 
 - Transfer - "13D - Trace the oxygen isotope" and its worked answer are in
   [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md) and

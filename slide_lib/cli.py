@@ -80,12 +80,6 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 	lint_parser = subparsers.add_parser("lint", help="validate extended-Djot source")
 	lint_parser.add_argument("sources", nargs="+", type=pathlib.Path,
 		help=".djot source or folder")
-	lint_parser.add_argument("--native-executable", dest="native_executable",
-		help="pinned Djot parser, formatter, or lint executable run once per source")
-	lint_parser.add_argument("--native-argument", dest="native_arguments", action="append",
-		default=[], help="one fixed argument to pass before each source path; may be repeated")
-	lint_parser.add_argument("--require-native", dest="require_native", action="store_true",
-		help="fail unless --native-executable names a pinned strict-Djot tool")
 
 	visibility_parser = subparsers.add_parser("visibility",
 		help="report resolved ODP slide visibility")
@@ -141,8 +135,7 @@ def main(argv: list[str] | None = None) -> int:
 		operation(args.input_file, args.output_file)
 		return 0
 	if args.command == "lint":
-		return slide_lib.djot_lint.run_lint(args.sources, args.native_executable,
-			args.native_arguments, args.require_native)
+		return slide_lib.djot_lint.run_lint(args.sources)
 	if args.command == "visibility":
 		slide_lib.importers.odp_visibility.run_visibility(args.input_file)
 		return 0

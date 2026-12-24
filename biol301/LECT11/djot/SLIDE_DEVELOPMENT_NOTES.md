@@ -4,14 +4,14 @@
 
 ## [lect11b-enzymes.djot](lect11b-enzymes.djot)
 
-- Cupincin graph exercise. After the temperature and denaturation setup, “Did They Measure
-  Cupincin's Activity at the Curve's Peak?” and “The 60 °C Dot Is Highest” come immediately
-  before “Effects on Enzymes.” At pH 4, the highest measured activity in Fig. 5B is the dot at
+- Cupincin graph exercise. After the temperature and denaturation setup, \"Did They Measure
+  Cupincin's Activity at the Curve's Peak?\" and \"The 60 °C Dot Is Highest\" come immediately
+  before \"Effects on Enzymes.\" At pH 4, the highest measured activity in Fig. 5B is the dot at
   60 °C. The smooth curve peaks between the 50 and 60 °C dots. One editable arrow on the
   feedback slide points toward the 60 °C dot. The 60/60/60-second sequence adapts Barkley
-  and Major (2018), *Interactive Lecturing*, ALT 19, “Think-Pair-Share.”
+  and Major (2018), *Interactive Lecturing*, ALT 19, \"Think-Pair-Share.\"
 - Figure source. Roopesh Sreedhar and Purnima Kaul Tiku (2016),
-  [“Cupincin: A Unique Protease Purified from Rice (Oryza sativa L.) Bran Is a New Member of the Cupin Superfamily”](https://doi.org/10.1371/journal.pone.0152819),
+  [\"Cupincin: A Unique Protease Purified from Rice (Oryza sativa L.) Bran Is a New Member of the Cupin Superfamily\"](https://doi.org/10.1371/journal.pone.0152819),
   *PLOS ONE* 11(4), e0152819, [Fig. 5](https://doi.org/10.1371/journal.pone.0152819.g005).
   Both panels show the authors' assays, as identified in the legend. The
   [publisher copyright notice](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0152819)
@@ -27,16 +27,17 @@
   local 2026 edition). The section supports activation-energy reduction without changing
   reaction free energy, environmental effects, allostery, feedback, and inhibitor distinctions.
   Section 6.2 supports the distinction between the activation barrier and the net free-energy
-  change: even exergonic reactions need activation energy. Slides 19-24 clarify that enzymes
-  are usually proteins but can be catalytic RNA, distinguish reagents, reactants, products,
-  and the transition state, and define coenzymes as organic cofactors. Slide 22 retains the
-  maltose-to-glucose figure and asks students to track substrate binding, product release,
-  and enzyme reuse; slide 25 gives sucrase hydrolysis of sucrose as another example. Slides
-  28-29 distinguish the slow rate of uncatalyzed glucose oxidation from its negative Delta G.
+  change: even exergonic reactions need activation energy. The definitions explain that
+  enzymes are usually proteins and include catalytic RNA. They distinguish reagents, reactants,
+  products, and the transition state and define coenzymes as organic cofactors. After
+  "Where Does Maltose Bind?", the `maltase-cycle.drawn.svg` slide asks students to track
+  substrate binding, product release, and enzyme reuse. `sucrose-sucrase.drawn.svg` gives
+  hydrolysis of sucrose as another example. The glucose oxidation question and
+  "Activation Barrier vs. Net Free-Energy Change" distinguish slow oxidation from negative Delta G.
 - Glucose oxidation - Cooper, *The Cell*, "Metabolic Energy," gives a standard free-energy
   change of about -686 kcal/mol glucose for complete glucose oxidation
   (https://www.ncbi.nlm.nih.gov/sites/books/NBK9903/). This supports the numerical premise on
-  slide 28.
+  the question about complete glucose oxidation.
 - Teaching rationale - Barkley and Major (2018), *Interactive Lecturing*, section "Asking
   Students Questions." A private first response, peer comparison, and revision motivate the
   1-minute written commitment and 1-minute pair discussion or solo revision.
@@ -52,7 +53,14 @@
   original five goal statements on distinguishing pathway and energy terms, thermodynamics,
   free energy and cellular work, ATP, activation energy, and allostery. Slide 2 has focused
   enzyme objectives.
-- Figure provenance - source PDF pages 29, 31, and 44 support the recovered activation-energy and temperature/pH figures. The four progressive cycle stages on source slides 40-43 are original course drawings retained as separate editable placements; no publisher or license is inferred. Current course-authored SVGs replace earlier legacy raster placements. Source slide 87 retains OpenStax Biology 2e Figure 6.21, "Feedback Inhibition," credited to Rao, Ryan, Tag, Hawkins, and Fletcher, Department of Biology, Texas A&M University, under CC BY-NC-SA 4.0, including NonCommercial. Direct source: [OpenStax Biology 2e, section 6.5](https://openstax.org/books/biology-2e/pages/6-5-enzymes). Legacy source IDs belong to the historical source record, not current live figure credits.
+- Figure provenance - source PDF pages 29, 31, and 44 support the recovered activation-energy and
+  temperature/pH figures. The four progressive `cycle-owned-stage-{1,2,3,4}.drawn.svg` graphics
+  are original course drawings retained as separate editable placements. Current course-authored
+  SVGs replace earlier legacy raster placements. The isoleucine figure immediately after
+  "Feedback Inhibition In A Pathway" is `feedback-inhibition-openstax-6-21.jpg`, OpenStax
+  Biology 2e Figure 6.21, "Feedback Inhibition." Its credit names Rao, Ryan, Tag, Hawkins, and
+  Fletcher, Department of Biology, Texas A&M University, under CC BY-NC-SA 4.0, including
+  NonCommercial. [OpenStax Biology 2e, section 6.5](https://openstax.org/books/biology-2e/pages/6-5-enzymes).
 - Transfer - the 11B case and key are in [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md)
   and [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md).
 

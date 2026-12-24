@@ -64,26 +64,26 @@ section text and source diagrams.
 
 ### Reading the potato glucose curves
 
-Between “Polysaccharide Match: Feedback” and “Chitin Supports Arthropods and Fungi,” students
+Between \"Polysaccharide Match: Feedback\" and \"Chitin Supports Arthropods and Fungi,\" students
 connect the starch in potatoes to blood glucose after eating. They compare the height of the HP
 squares and MP triangles in panel A at 30 and 90 minutes. The 3½-minute private write (45 s),
 partner or solo check, and revision adapt the Think-Pair-Share sequence in Barkley and Major
 (2018), *Interactive Lecturing*, ALT 19.
 
-Wenqi Zhao, Ying Zhou, Yuqing Yuan, Zhihong Fan, Yixue Wu, Anshu Liu, and Xuejiao Lu (2020), “Potato
-Preload Mitigated Postprandial Glycemic Excursion in Healthy Subjects: An Acute Randomized Trial,”
+Wenqi Zhao, Ying Zhou, Yuqing Yuan, Zhihong Fan, Yixue Wu, Anshu Liu, and Xuejiao Lu (2020), \"Potato
+Preload Mitigated Postprandial Glycemic Excursion in Healthy Subjects: An Acute Randomized Trial,\"
 *Nutrients* 12(9), 2759, DOI 10.3390/nu12092759, Figure 2. Both slides use the complete, unchanged
-publisher PNG. The figure reports the authors’ data and has no separate credit or license
-exception in the legend. The paper’s copyright statement and Crossref record specify CC BY 4.0.
+publisher PNG. The figure reports the authors\' data and has no separate credit or license
+exception in the legend. The paper\'s copyright statement and Crossref record specify CC BY 4.0.
 [Article and legend](https://doi.org/10.3390/nu12092759) ·
 [Original PNG](https://mdpi-res.com/nutrients/nutrients-12-02759/article_deploy/html/images/nutrients-12-02759-g002.png) ·
 [Crossref](https://api.crossref.org/works/10.3390/nu12092759) ·
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Panel A shows changes from premeal blood glucose in 17 healthy women aged 20–24. A feedback
+Panel A shows changes from premeal blood glucose in 17 healthy women aged 20-24. A feedback
 arrow cues the gap at 30 minutes, when the HP square is above the MP triangle. At 90 minutes,
 both means are close to zero change. Panel B reports glycemic index. The activity uses the
-figure’s HP and MP labels because Results §3.1 lists microwave durations in an order that
+figure\'s HP and MP labels because Results §3.1 lists microwave durations in an order that
 conflicts with the accompanying cooking descriptions. Measuring starch digestion directly would
 require separate data. The marker shapes carry the comparison.
 

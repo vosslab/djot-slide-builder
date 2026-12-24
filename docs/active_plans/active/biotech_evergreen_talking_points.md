@@ -28,6 +28,6 @@ Use the existing Biotechnology question frame and give each kind of content its 
 |---|---|---|---|
 | 1 | Build the layout | Measure the summary and link regions first, then fit the full question block in the remaining space. | Four separate editable objects for title, summary, questions, and readings. |
 | 2 | Update all seven sets | Reuse relevant existing links and fill gaps. Keep non-Wikipedia resources in speaker notes. Use the Three Ideas checker's `resolve()` function to validate and canonicalize every selected destination. Replace invalid or ambiguous destinations. | Exactly three distinct English Wikipedia articles per topic, with **699 link placements** and a live check report under `_temp/`. |
-| 3 | Verify the masters | Compare every title and question block against the current Djot. Run strict lint and focused layout tests, then build all seven ODP and PDF exports. Check clickable destinations and inspect the densest slides for clipping and overlap. | All 233 slides retain their titles and full questions, and students can read and click the links. |
+| 3 | Verify the masters | Compare every title and question block against the current Djot. Run Djot lint and focused layout tests, then build all seven ODP and PDF exports. Check clickable destinations and inspect the densest slides for clipping and overlap. | All 233 slides retain their titles and full questions, and students can read and click the links. |
 
 *Plan created with `vosslab-skills:modest-plan-drafter`.*

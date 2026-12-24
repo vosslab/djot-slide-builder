@@ -237,12 +237,14 @@ details needed for the question. For a short activity, use a question students c
 inspection. Cite the original panel and check its reuse terms. See
 [IMAGE_REPLACEMENT_CHECKLIST.md](IMAGE_REPLACEMENT_CHECKLIST.md).
 
-In 11B, students use a rice enzyme to explore how temperature affects activity. Show panel B
-and ask, "Which tested temperature gave the highest activity? Point to the dot you used."
-Students write or type a short answer. They compare with a partner or check on their own, then
-revise with the graph still visible. Keep temperature in &deg;C and relative activity in percent
-visible. The highest measured dot is at 60 &deg;C. The smooth curve crests between two tested
-temperatures, 50 and 60 &deg;C. The exact optimum is still uncertain.
+In 11B, students use a rice enzyme graph to explore how temperature affects activity. Show
+panel B and ask, "Did they measure Cupincin's activity at the curve's peak?" Ask students which
+mark supports their answer. Each dot marks a tested temperature. The highest measured activity is at
+60 &deg;C; the smooth curve crests between the 50 and 60 &deg;C dots, where there is no
+measurement. This separates measured values from the smooth curve between them. Students write
+or type a short answer, compare with a partner or check on their own, then revise with the graph
+still visible. Keep temperature in &deg;C and relative activity in percent visible. For optional
+pH practice with panel A, see [READ_A_FIGURE.md](../../biol301/practice/READ_A_FIGURE.md).
 [Sreedhar and Kaul Tiku (2016), Figure 5](https://doi.org/10.1371/journal.pone.0152819.g005)
 [lect11b-enzymes.djot](../../biol301/LECT11/djot/lect11b-enzymes.djot)
 

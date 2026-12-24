@@ -1,8 +1,7 @@
 # Related projects
 
-This guide points visitors to the source language and validation tool used by
-this project, plus a text-authored presentation alternative with a different
-output contract.
+This guide points visitors to Djot, a standalone Djot-to-HTML renderer, and a
+text-authored presentation alternative.
 
 ## Confirmed related projects
 
@@ -10,7 +9,7 @@ output contract.
 
 - Relationship: Upstream source language
 - Link: https://djot.net/
-- Why visitors may care: Djot supplies the strict document-language foundation
+- Why visitors may care: Djot supplies the document-language foundation
   for the concise, hard-wrap-friendly source that this project extends into
   editable lecture slides.
 - Evidence: Djot's official project describes a light markup language and its
@@ -19,13 +18,9 @@ output contract.
 
 ### Jotdown
 
-- Relationship: Companion validation tool
-- Link: https://docs.rs/jotdown/latest/jotdown/
-- Why visitors may care: Jotdown provides the strict-Djot parser-validation
-  step before this project's slide-specific lint and native export, so authors
-  can check the underlying source language independently.
-- Evidence: Jotdown's official crate documentation describes a pull parser for
-  Djot. This repository pins its CLI as the native parser-validation lane.
+Jotdown is a Djot parser with a standalone CLI for rendering Djot to HTML.
+This project's `deck_tools.py lint` checks presentation sources directly.
+[Jotdown documentation](https://docs.rs/jotdown/latest/jotdown/)
 
 ## Possible related projects
 
@@ -42,7 +37,5 @@ output contract.
 
 ## Evidence notes
 
-The confirmed entries are tied directly to this repository's selected Djot
-source contract and pinned strict-parser gate. The possible entry has an
-overlapping authoring workflow, but is not a drop-in replacement for this
-repository's native editable-ODP output contract.
+Djot and Jotdown are related through the source language. Quarto offers a
+similar authoring workflow with its own output formats.

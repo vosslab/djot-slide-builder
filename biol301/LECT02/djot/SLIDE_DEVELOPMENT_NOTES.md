@@ -118,10 +118,10 @@ ratio. Record the prompt and answer on different pages.
 ### Ice, solution, and buffer evidence
 
 - **Thursday lake graph**. Samuel E. Tuttle, Steven R. Roof, Michael J. Retelle, Alan Werner,
-  Grant E. Gunn, and Erin L. Bunting (2022), “Evaluation of Satellite-Derived Estimates of
-  Lake Ice Cover Timing on Linnévatnet, Kapp Linné, Svalbard Using In-Situ Data,”
+  Grant E. Gunn, and Erin L. Bunting (2022), \"Evaluation of Satellite-Derived Estimates of
+  Lake Ice Cover Timing on Linnévatnet, Kapp Linné, Svalbard Using In-Situ Data,\"
   *Remote Sensing* 14(6), 1311, [doi:10.3390/rs14061311](https://doi.org/10.3390/rs14061311).
-  Both slides immediately before “If Pond Ice Sank” use the complete, unchanged
+  Both slides immediately before \"If Pond Ice Sank\" use the complete, unchanged
   [publisher Figure 3 PNG](https://mdpi-res.com/remotesensing/remotesensing-14-01311/article_deploy/html/images/remotesensing-14-01311-g003.png).
   The [publisher rights statement](https://www.mdpi.com/2072-4292/14/6/1311#:~:text=Licensee%20MDPI)
   and [Crossref metadata for the version of record](https://api.crossref.org/works/10.3390/rs14061311)

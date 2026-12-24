@@ -2,9 +2,11 @@
 
 Djot is the one authored source for a lecture. Each source slide compiles to one editable native
 ODP slide. Hidden source pages remain native hidden ODP pages. Convert legacy ODP and PPTX slides
-to Djot before including them in a build. Use `deck_tools.py lint --require-native --native-executable <tool> <source>`
-for the separate strict-native-Djot validation lane; compilation then applies the repository's
-presentation parser and reports source-located errors for constructs without a native destination.
+to Djot before including them in a build.
+
+Run `source source_me.sh && python3 deck_tools.py lint SOURCE` with one or more deck files or
+directories. Lint uses the repository's presentation parser and checks layout rules, includes,
+links, and assets. Use `capacity` for fit diagnostics and `build` to compile and export the slides.
 
 The catalog uses the twelve built-in Impress layouts, with author-facing names where that makes a
 teaching choice clearer, plus explicit project layouts. LibreOffice documents the built-ins in
@@ -143,8 +145,8 @@ include: set4_summary.djot
 Each chapter contains complete slides with the ordinary `=== layout:` and `@slot` syntax.
 Build, lint, and inspect capacity using the master filename. Its filename also names the combined
 ODP/PDF. Folder commands select the master once and omit its included files as separate decks.
-Strict native lint visits the master and every included file. Diagnostics retain chapter filenames
-and physical line numbers.
+Lint follows includes from the master. Diagnostics retain chapter filenames and physical line
+numbers.
 
 The include contract is deliberately small:
 

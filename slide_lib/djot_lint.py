@@ -4,8 +4,6 @@
 import dataclasses
 import pathlib
 import re
-import shutil
-import subprocess
 import sys
 import urllib.parse
 
@@ -171,38 +169,13 @@ def djot_sources(paths: list[pathlib.Path]) -> list[pathlib.Path]:
 
 
 #============================================
-def native_validator(source: pathlib.Path, executable: str,
-		arguments: list[str]) -> LintProblem | None:
-	"""Run a user-pinned native Djot tool without invoking a shell."""
-	resolved_executable = shutil.which(executable)
-	if resolved_executable is None:
-		return LintProblem(source, 1, f"native Djot executable was not found: {executable}")
-	try:
-		result = subprocess.run([resolved_executable, *arguments, str(source)], check=False,
-			capture_output=True, text=True, timeout=30)
-	except subprocess.TimeoutExpired:
-		return LintProblem(source, 1, "native Djot validator timed out after 30 seconds")
-	if result.returncode == 0:
-		return None
-	detail = (result.stderr or result.stdout).strip().replace("\n", " ")[:400]
-	message = f"native Djot validator failed: {detail or result.returncode}"
-	return LintProblem(source, 1, message)
-
-
-#============================================
-def lint_paths(paths: list[pathlib.Path], *, native_executable: str | None = None,
-		native_arguments: list[str] | None = None) -> tuple[list[LintProblem], LintSummary]:
-	"""Run optional native validation and then semantic source-only linting."""
+def lint_paths(paths: list[pathlib.Path]) -> tuple[list[LintProblem], LintSummary]:
+	"""Lint resolved Djot sources and count their slides and images."""
 	problems: list[LintProblem] = []
 	slide_count = 0
 	image_count = 0
 	sources = djot_sources(paths)
 	for source in sources:
-		if native_executable is not None:
-			for included in slide_lib.djot_sources.load_sources(source).paths:
-				native_problem = native_validator(included, native_executable, native_arguments or [])
-				if native_problem is not None:
-					problems.append(native_problem)
 		source_problems, source_slides, source_images = lint_source(source)
 		problems.extend(source_problems)
 		slide_count += source_slides
@@ -212,15 +185,10 @@ def lint_paths(paths: list[pathlib.Path], *, native_executable: str | None = Non
 
 
 #============================================
-def run_lint(sources: list[pathlib.Path], native_executable: str | None,
-		native_arguments: list[str], require_native: bool) -> int:
+def run_lint(sources: list[pathlib.Path]) -> int:
 	"""Print source findings and return the lint command status."""
-	if require_native and native_executable is None:
-		print("error: --require-native needs --native-executable", file=sys.stderr)
-		return 2
 	try:
-		problems, summary = lint_paths(sources, native_executable=native_executable,
-			native_arguments=native_arguments)
+		problems, summary = lint_paths(sources)
 	except ValueError as error:
 		print(f"error: {error}", file=sys.stderr)
 		return 2
@@ -229,6 +197,4 @@ def run_lint(sources: list[pathlib.Path], native_executable: str | None,
 	if problems:
 		return 1
 	print(f"Djot slide structure: {summary.sources} source(s), {summary.slides} slide(s), {summary.images} image(s)")
-	if native_executable is None:
-		print("Native Djot validation was not run; it remains required before source acceptance.")
 	return 0

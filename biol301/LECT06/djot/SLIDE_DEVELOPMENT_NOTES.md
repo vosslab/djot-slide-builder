@@ -56,8 +56,7 @@
 - Reading. OpenStax Biology 2e, Clark, Choi, and Douglas (2018), section 4.1, "Studying Cells,"
   for resolving power, electron microscopy, and specimen-preparation limits. Sections 4.2,
   "Prokaryotic Cells," and 4.3, "Eukaryotic Cells," for cell-type and shared-feature context.
-  OpenStax Figure 4.2's printed source credit was checked in the local full-book PDF. Its art was
-  not added to this deck.
+  OpenStax Figure 4.2's printed source credit was checked in the local full-book PDF.
 - Activity. "A Bigger Image Is Not More Detail," 45 seconds individual response and 60 seconds
   partner comparison, then revision. Students distinguish the 100 nm separation of two features
   on a 300 nm particle from the approximately 200 nm light-microscope resolution limit. The
@@ -65,46 +64,57 @@
   eukaryotic cells. Barkley and Major (2018),
   "Asking Students Questions" and Chapter 5, "Bookends, Interleaves, and Overlays," inform this
   prompt and the retrieval bookends. No close BPQ match was found in the match index.
-- Active OpenStax figure uses: Figure 4.6 on slides 5, 6, 7, 9, and 10 is unchanged and carries
-  CC BY-NC-SA 4.0, including NC. Figure 4.2(a) on slide 12 uses the unchanged microscope image;
-  its microscope photograph is credited to GcG and public domain. The Section 4.1 and Figure 4.2
+- "What Can We See Without a Microscope?" uses unchanged OpenStax Figure 4.6 under
+  CC BY-NC-SA 4.0, including NC. "Light Microscopy" uses the unchanged Figure 4.2(a)
+  microscope photograph, credited to GcG and public domain. The Section 4.1 and Figure 4.2
   source is [OpenStax](https://openstax.org/books/biology-2e/pages/4-1-studying-cells); individual
   photo record: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Optical_microscope_nikon_alphaphot.jpg).
-  Slide 32 uses OpenStax Figures 4.10 and 4.3(b), CC BY-NC-SA 4.0 including NC; Louisa Howard and
-  Katherine Connolly are credited for the TEM photo and NIAID/NIH for the SEM photo. Source:
+  "Which Image Is SEM?" uses OpenStax Figures 4.10 and 4.3(b), CC BY-NC-SA 4.0 including NC.
+  Louisa Howard and Katherine Connolly are credited for the TEM photo and NIAID/NIH for the SEM
+  photo. The figures come from
   [section 4.1](https://openstax.org/books/biology-2e/pages/4-1-studying-cells) and
   [section 4.3](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells). Original 100 nm
   and 1 um bars remain in those textbook panels.
 - New external microscopy figures include: slide 14, Jaramillo and Punyasena et al. (2025), fig. 1,
   [paper](https://doi.org/10.1002/ppp3.70073), CC BY 4.0, matched BF/DIC/confocal rows and 10 um
   bars retained; slide 15, Richard Facklam via OpenStax Microbiology, [source](https://commons.wikimedia.org/wiki/File:OSC_Microbio_09_05_saureus.jpg),
-  CC BY 4.0, and CDC / W. A. Clark, [source](https://commons.wikimedia.org/wiki/File:18441_lores.jpg),
-  CC0 1.0; slide 16, G Lens Microscopist (Lara Rudman), [source](https://commons.wikimedia.org/wiki/File:SF9_Cells_phase_contrast_Lara_Rudman.jpg),
+  CC BY 4.0, and CDC / Dr. W. A. Clark, public domain per
+  [CDC PHIL 18441](https://wwwn.cdc.gov/phil/Details.aspx?pid=18441). The
+  [Wikimedia Commons copy](https://commons.wikimedia.org/wiki/File:18441_lores.jpg) carries a
+  CC0 1.0 label. Slide 16, G Lens Microscopist (Lara Rudman), [source](https://commons.wikimedia.org/wiki/File:SF9_Cells_phase_contrast_Lara_Rudman.jpg),
   CC BY 4.0, paired with DIC rows from Jaramillo et al.; slide 17, Paul Appleton / University of
   Dundee, [Wellcome source](https://wellcomecollection.org/works/adgqaeve), CC BY 4.0; slide 19,
   Fernan Federici and Jim Haseloff, [Wellcome source](https://wellcomecollection.org/works/vw2vgdnp),
   CC BY 4.0; slide 20, Mark's Zeiss LSM 5 PASCAL photo,
   [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Confocal_Microscope.jpg), CC BY-SA 2.0;
-  slide 21, Alison Dun / ESRIC STED image, [Wellcome source](https://wellcomecollection.org/works/m6u3z66x),
+  "Super-Resolution: Which View Shows More Detail?", Alison Dun / ESRIC STED image,
+  [Wellcome source](https://wellcomecollection.org/works/m6u3z66x),
   CC BY 4.0, source width 33 um and no scale bar. Each slide credit includes the source and license;
   NonCommercial applies to any CC BY-NC item listed elsewhere in this note.
-- Further external evidence figures: slide 31, CNX/OpenStax Microbiology cilia SEM,
+- "Cilia: A Surface View" uses the CNX/OpenStax Microbiology cilia SEM,
   [source](https://commons.wikimedia.org/wiki/File:OSC_Microbio_17_02_Cilia.jpg), CC BY 4.0, with
-  the 5 um bar; and Haycraft et al. (2005), _PLoS Genetics_, [article](https://doi.org/10.1371/journal.pgen.0010053),
-  Creative Commons Public Domain declaration (publisher, checked 2026-12-23), cropped [Figure 1A-C](https://doi.org/10.1371/journal.pgen.0010053.g001), TEM panels with no visible scale bar. Slide 33, Darren J. Obbard,
+  the 5 um bar. "Cilia: A Section View" uses Haycraft et al. (2005), _PLoS Genetics_,
+  [article](https://doi.org/10.1371/journal.pgen.0010053), Creative Commons Public Domain
+  declaration (publisher, checked 2026-12-23), cropped
+  [Figure 1A-C](https://doi.org/10.1371/journal.pgen.0010053.g001), TEM panels with no visible scale bar.
+  "A Fruit Fly's Nervous System" uses Darren J. Obbard's
   _Drosophila melanogaster_, [source](https://obbard.bio.ed.ac.uk/photo_gallery/Drosophila_melanogaster.html),
-  CC BY-NC 4.0; NC applies, and this rendition has no calibrated scale. Slides 35-36, Cardona et al.
+  CC BY-NC 4.0. NC applies, and this rendition has no calibrated scale.
+  "Following Tissue Structure" and "Incredible detail" use Cardona et al.
   (2010), fig. 2A/B, [figure](https://doi.org/10.1371/journal.pbio.1000502.g002), CC BY 4.0; panels
   were cropped and keep 4 um and 0.5 um bars. Current [Crossref metadata](https://api.crossref.org/works/10.1371/journal.pbio.1000502)
   and [Europe PMC JATS](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2950124/fullTextXML)
   link CC BY 4.0; the [publisher's attribution](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000502)
   states CC BY without a version. These current records do not establish the original 2010 license
-  version. Slide 37, Z. Zheng et al. (2018), Janelia,
-  [source](https://www.janelia.org/node/49327), CC BY-NC 4.0; NC applies. Slide 46, David Gregory
+  version. "Stack the Images to Create a 3D Volume" uses Z. Zheng et al. (2018), Janelia,
+  [source](https://www.janelia.org/node/49327), CC BY-NC 4.0. NC applies.
+  "Prokaryotic Cell: Diagram and SEM" uses David Gregory
   and Debbie Marshall, _E. coli_ SEM, [Wellcome source](https://wellcomecollection.org/works/mp4spdb8),
-  CC BY 4.0, 10 um bar retained. Slide 52 uses Kevin Mackenzie's yeast plasma-membrane TEM,
+  CC BY 4.0, 10 um bar retained. "Membrane Surface and Section" uses Kevin Mackenzie's
+  yeast plasma-membrane TEM,
   [Wellcome source](https://wellcomecollection.org/works/rz9fhb2m), CC BY 4.0; composed with a
-  1 um bar calculated from the catalogued 14 um image width. Slide 53 combines Bob Blaylock,
+  1 um bar calculated from the catalogued 14 um image width. The yeast measurement prompt
+  uses `emlab-eukaryotic-comparison.image.svg`, which combines Bob Blaylock,
   _Saccharomyces cerevisiae_, [Wikimedia source](https://commons.wikimedia.org/wiki/File:20100911_232323_Yeast_Live.jpg),
   CC BY-SA 3.0; Anne Weston, rat neurons, [Wellcome source](https://wellcomecollection.org/works/d7xdqtxv),
   CC BY-NC 4.0; Fernan Federici, _Arabidopsis_, [Wellcome source](https://wellcomecollection.org/works/gwmfux6b),
@@ -122,34 +132,34 @@
 - The 06D endosymbiosis prediction now precedes the explanation and diagram. Students use the
   broader occurrence of mitochondria and the narrower occurrence of chloroplasts to propose an
   order; the explanation and diagram provide feedback. Update the guide's route accordingly.
-- Course-created schematics by source slide: 19 `confocal-result-model.drawn.svg`; 20
-  `confocal-pinhole.drawn.svg`; 21 `superresolution-model.drawn.svg` and
-  `superresolution-system.drawn.svg`; 22 `toy-microscope.drawn.svg`; 25
-  `tem-instrument.drawn.svg`; 26 `tem-labeling-prompt.drawn.svg`; 27 `tem-facility.drawn.svg`;
-  28-29 `cryo-enclosure.drawn.svg` and `cryo-service-bay.drawn.svg`; 30 `em-paths.drawn.svg`;
-  34 `serial-section-stack-concept.png`; 44 `bacterial-anatomy.drawn.svg`; 45
-  `bacterial-envelope-focus.drawn.svg`; 46 `bacterial-cross-section.drawn.svg`; 49
-  `eukaryotic-cell-model.drawn.svg`; and 51-52 `membrane-bilayer.drawn.svg`. These are teaching
-  models, not OpenStax art. Slides 44-45, 49, and 51 have no external image source.
-- Source slide 34 presents published larval abdominal nerve-cord data: 77,000 image tiles, 462
+- Course-created teaching schematics include `confocal-result-model.drawn.svg`,
+  `confocal-pinhole.drawn.svg`, `superresolution-model.drawn.svg`,
+  `superresolution-system.drawn.svg`, `toy-microscope.drawn.svg`,
+  `tem-instrument.drawn.svg`, `tem-labeling-prompt.drawn.svg`, `tem-facility.drawn.svg`,
+  `cryo-enclosure.drawn.svg`, `cryo-service-bay.drawn.svg`, `em-paths.drawn.svg`,
+  `serial-section-stack-concept.png`, `bacterial-anatomy.drawn.svg`,
+  `bacterial-envelope-focus.drawn.svg`, `bacterial-cross-section.drawn.svg`,
+  `eukaryotic-cell-model.drawn.svg`, and `membrane-bilayer.drawn.svg`. The bilayer appears
+  by itself on "The Cell Membrane" and beside the credited TEM on "Membrane Surface and Section."
+- "A Larval Nerve Cord in Serial Sections" presents published data: 77,000 image tiles, 462
   sections, and 91 x 73 x 21 um. The slide cites Schneider-Mizell et al. (2016), _eLife_
   5:e12059, CC BY 4.0, https://doi.org/10.7554/eLife.12059. Its stack image is a conceptual
   schematic with exaggerated spacing, not the exact dataset shape or section spacing. These data
-  are distinct from the adult-brain volume on slide 37.
+  are distinct from the adult-brain volume on "Stack the Images to Create a 3D Volume."
 
 ### Reading nuclear volumes from confocal stacks
 
-Between “Confocal Microscope: One Optical Section at a Time” and “Super-Resolution: Which View
-Shows More Detail?”, students match the two outer M6 circles in B to the upper-left and
+Between \"Confocal Microscope: One Optical Section at a Time\" and \"Super-Resolution: Which View
+Shows More Detail?\", students match the two outer M6 circles in B to the upper-left and
 lower-right slices in A by pressure. The 3½-minute private write (45 s), partner or solo check,
 and revision adapt the Think-Pair-Share sequence in Barkley and Major (2018), *Interactive
 Lecturing*, ALT 19.
 
-Adele Khavari and Allen Joseph Ehrlicher (2019), “Nuclei deformation reveals pressure
-distributions in 3D cell clusters,” *PLOS ONE* 14(9), e0221753, DOI 10.1371/journal.pone.0221753,
+Adele Khavari and Allen Joseph Ehrlicher (2019), \"Nuclei deformation reveals pressure
+distributions in 3D cell clusters,\" *PLOS ONE* 14(9), e0221753, DOI 10.1371/journal.pone.0221753,
 Figure 1. Both slides use the complete, unchanged publisher PNG. The article copyright links
 CC BY 4.0, and Crossref records the same license. The figure legend contains no separate credit
-or exclusion, and the Methods describe the authors’ images and measurements.
+or exclusion, and the Methods describe the authors\' images and measurements.
 [Article](https://doi.org/10.1371/journal.pone.0221753) ·
 [Figure and legend](https://doi.org/10.1371/journal.pone.0221753.g001) ·
 [Original PNG](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0221753.g001&size=large) ·
@@ -161,7 +171,7 @@ outer M6 circles in B, which show a lower mean nuclear volume at the higher pres
 matches are by pressure. Each point summarizes a group of cells, and the stacks sample nuclei
 across multiple depths to estimate volume. One small section may pass near the edge of a large
 nucleus. The legend and Methods describe different fluorescence labels for the calibration, so
-the slides say “fluorescent.” Panel A and its legend also disagree by 0.003 MPa on the middle
+the slides say \"fluorescent.\" Panel A and its legend also disagree by 0.003 MPa on the middle
 pressure in the bottom row. The endpoint labels agree.
 
 ## [lect06d-cells_3-organelles.djot](lect06d-cells_3-organelles.djot)

@@ -344,10 +344,10 @@ animation tree and state renders do not establish actual slideshow click playbac
 
 ## Supported boundaries
 
-Use the strict native lint command in [DJOT_SLIDE_SYNTAX.md](DJOT_SLIDE_SYNTAX.md) when strict
-Djot compatibility matters. The presentation parser then gives native destinations to headings
-at their layout-defined levels, paragraphs, nested lists, component images, links, inline
-verbatim, and rectangular pipe tables without alignment metadata.
+Use the lint command in [DJOT_SLIDE_SYNTAX.md](DJOT_SLIDE_SYNTAX.md) to check slide source.
+The presentation parser gives native destinations to headings at their layout-defined levels,
+paragraphs, nested lists, component images, links, inline verbatim, and rectangular pipe tables
+without alignment metadata.
 
 Raw HTML and XML tokens remain literal editable text under the current subset parser. Generic divs,
 footnotes, raw blocks, definition lists, thematic breaks, Djot symbols, paired tilde or caret inline

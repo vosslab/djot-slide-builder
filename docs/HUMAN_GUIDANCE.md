@@ -8,6 +8,8 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 [PROPAGATED HEADER - ENTRIES BELOW ARE YOURS]
 <!-- VENDORED HEADER: END -->
 
+- Use the configured system Python through `source source_me.sh && python3`.
+  I do not allow virtual environments in this repository (December 23, 2026).
 - For W2, students must run their chosen paper through my research-paper analyzer,
   [Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). I'll run it too
   (December 23, 2026).

@@ -14,40 +14,24 @@ Run Python commands from the repository root through the required environment se
 source source_me.sh && python3 deck_tools.py --help
 ```
 
-The setup places the repository on `PYTHONPATH` and makes a Cargo-installed Jotdown available when
-`$HOME/.cargo/bin` exists. Use Python 3.12 and install the declared packages as described in
-[INSTALL.md](INSTALL.md).
-
-### Strict Djot validation cannot start
-
-The strict gate requires both flags and a discoverable Jotdown executable:
-
-```bash
-source source_me.sh && jotdown --version
-source source_me.sh && python3 deck_tools.py lint --require-native \
-  --native-executable "$(command -v jotdown)" genetics/LECT04/
-```
-
-The required version is Jotdown 0.10.0. If the version command does not report it, resolve the
-local Jotdown installation before treating a deck as source-accepted. The ordinary `lint` command
-continues to provide the repository's fast semantic check, but it does not run native validation.
+The setup places the repository on `PYTHONPATH`. Use Python 3.12 and install the declared packages
+as described in [INSTALL.md](INSTALL.md).
 
 ## Repair source failures
 
 ### Lint names a source line
 
-Run fast lint against the individual deck first:
+Run lint against the individual deck first:
 
 ```bash
 source source_me.sh && python3 deck_tools.py lint path/to/deck.djot
 ```
 
-Fix the directive, slot, block, inline syntax, or local image path named in the diagnostic. Every
-deck begins with an exact `=== layout: <name>` directive, and `@<slot>` names only slots declared
-by that layout. Component images resolve relative to the master deck, or use `repo:` for explicit
-repository assets. They must exist locally and remain inside the allowed source tree.
-The authoring contract and full commands are in
-[USAGE.md](USAGE.md).
+Fix the layout, slot, syntax, image reference, or hyperlink named in the diagnostic. For included
+content, edit the file named in the message and rerun lint on the master. Component images resolve
+relative to the master deck, or use `repo:` for explicit repository assets. They must exist locally
+and remain inside the allowed source tree.
+See [slide-specs/DJOT_SLIDE_SYNTAX.md](slide-specs/DJOT_SLIDE_SYNTAX.md) for the authoring rules.
 
 ### Build rejects an input path
 

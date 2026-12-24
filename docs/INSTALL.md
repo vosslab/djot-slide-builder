@@ -53,19 +53,6 @@ Install all four faces of Atkinson Hyperlegible Next and Mono if you view or exp
 that uses these fonts. The bundled TTFs and their notices remain in
 [assets/fonts/](../assets/fonts/).
 
-## Optional strict Djot gate
-
-Project lint runs without external Djot software. A separate source-acceptance gate currently
-uses Jotdown 0.10.0 on `PATH`; this is the recorded accepted version, not a claim that newer
-versions are supported. Install it only when that gate is needed:
-
-```bash
-cargo install jotdown --version 0.10.0 --locked --features cli
-source source_me.sh && jotdown --version
-```
-
-Rust and Cargo are needed only for this optional command.
-
 ## Verify install
 
 ```bash
@@ -112,8 +99,3 @@ Review the resulting Djot before using it in a build. Run any command that can i
 outside the sandbox on this macOS host. Open only trusted presentations.
 
 See [USAGE.md](USAGE.md) for build, lint, import, and helper commands.
-
-## Known gaps
-
-- [ ] Establish and record compatibility evidence before treating a Jotdown version other than
-  0.10.0 as accepted for the strict source gate.

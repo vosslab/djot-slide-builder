@@ -26,8 +26,9 @@ the final practice versions, define current scope and task wording.
   remains unresolved below. Proofreading stays visible in the terminal-mismatch diagram.
 - **18D.** "Where Are the Telomere Signals?" shows the unaltered `chrom18-telomere-fish.jpg`.
   The exact file SHA-256 is
-  `ba56d5099fb146beaeccb7559470190a0fb4d9c14822cde12972a1bf97953ec3`. The 18D, 22E:46, and
-  23B:26 copies match the NIGMS downloadable JPEG byte for byte. Hesed Padilla-Nash and Thomas
+  `ba56d5099fb146beaeccb7559470190a0fb4d9c14822cde12972a1bf97953ec3`. The 18D file,
+  `c22e-telomere-fish.jpg`, and `rv23-telomere-fish.jpg` match the NIGMS downloadable JPEG
+  byte for byte. Hesed Padilla-Nash and Thomas
   Ried (NCI) are credited on [NIGMS Image Gallery entry 2626](https://www.nigms.nih.gov/image-gallery/2626).
   The [gallery](https://www.nigms.nih.gov/image-gallery) states CC BY-NC-SA 3.0. The image shows
   where signals cluster on already copied human metaphase chromosomes. It has no scale bar or
@@ -243,14 +244,13 @@ telomere replication. OpenStax is CC BY-NC-SA 4.0, and the NonCommercial conditi
 that source. The claim that a chromosome contains no more DNA at the later observation depends
 on the prompt's timing and no-synthesis condition.
 
-Slides 6-7 ask students to inspect the full-screen chromosome-end diagram before the explanation:
-slide 6 asks where the gap remains, and slide 7 reuses the figure for the gap interpretation
-and feedback. The telomere sequence presents repeat DNA as a buffer against gene loss, then
+*What Does Polymerase Need at the End?* asks where the gap remains. *Feedback: Why the Last
+Gap Remains* shows a second diagram with the terminal primer removed. The telomere sequence
+presents repeat DNA as a buffer against gene loss, then
 explains that unmaintained shortening can eventually expose chromosome ends to damage,
 instability, or cell-cycle arrest. Germline, early-development, cancer, and aging claims are
-qualified rather than presented as universal outcomes or a simple aging clock. Slide 11
-presents a cross-sectional lymphocyte telomere-length trend and prompts discussion of the
-population pattern and individual variation.
+qualified. *Lymphocyte Telomere Length Across Ages* presents the cross-sectional human trend
+and individual variation in the study section.
 
 The "Same DNA, Tighter Packaging?" prompt gives 90 seconds for an individual claim and reason,
 then 90 seconds to compare and revise before feedback. Standalone practice asks for a corrected
@@ -261,16 +261,16 @@ then 90 seconds to compare and revise before feedback. Standalone practice asks 
 
 "Does an Older Parrot Always Have Shorter Telomeres?" and "An Older Bird Can Have Longer
 Telomeres" follow "Telomeres and Cancer," before "Packaging of DNA" on the live April 1 route.
-Students sketch two filled dots where the older bird's dot sits higher. Give 1 minute for the
-sketch or a written description, 1 minute to compare or recheck solo, and 1 minute to check the
-feedback and revise. Two slide-authored red outlines on the feedback slide frame about 0.5 RTL at
+Students sketch or describe two filled dots where the older bird's dot sits higher. Give 1 minute
+to respond, 1 minute to compare or recheck solo, and 1 minute to check the feedback and revise.
+Two slide-authored red outlines on the feedback slide frame about 0.5 RTL at
 age 10 and 1.0 RTL near age 17. The pair illustrates individual variation within the downward
 group trends. Within-bird change requires measurements over time. Housing history was observed,
 so the separation between the fitted curves supports an association within the sample.
 
 Denise Aydinonat, Dustin J. Penn, Steve Smith, Yoshan Moodley, Franz Hoelzl, Felix Knauer, and
-Franz Schwarzenberger (2014), “Social Isolation Shortens Telomeres in African Grey Parrots
-(*Psittacus erithacus erithacus*),” *PLOS ONE* 9(4), e93839.
+Franz Schwarzenberger (2014), \"Social Isolation Shortens Telomeres in African Grey Parrots
+(*Psittacus erithacus erithacus*),\" *PLOS ONE* 9(4), e93839.
 [Article DOI 10.1371/journal.pone.0093839](https://doi.org/10.1371/journal.pone.0093839).
 [Figure 1 and legend](https://doi.org/10.1371/journal.pone.0093839.g001).
 The [article copyright notice](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0093839#abstract0)
@@ -278,32 +278,32 @@ links [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figure 1 plots 
 study data and carries no separate credit or exception. The local
 `assets/lect18d-telomeres_packaging/aydinonat-2014-parrot-telomeres-fig1.png` is the complete,
 byte-identical [publisher PNG](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0093839.g001&size=large).
-Both slides use the full figure at its original proportions. The caption identifies the dot
-symbols. The speaker notes give the curve key because the dashed curve is faint.
+Both slides use the full figure at its original proportions. The prompt identifies the filled
+dots. The speaker notes give the full dot and curve key because the dashed curve is faint.
 
 ### Course-authored DNA-end and packaging diagrams by recipe
 
 `dna_ends.py` in `~/nsh/svg-creative-tools/illustrations/biol301/` is the reusable source recipe
 for DNA-end diagrams. Original drawings by Neil Voss show strand polarity and terminal
-structures; schematic lengths and spacing are not quantitative. In the active Djot, slides 6-9
-and 13 address the terminal primer, end gap, later replication rounds, telomere buffer, and
-telomerase extension. Slides 31-34 use the separate `nucleotide_questions.py` recipe for the
-strand-direction and nucleotide question/reveal sequence. Figure titles, prompts, and captions
-remain native Djot.
+structures with schematic lengths and spacing. The active figures show the terminal primer
+(`telomere18-06-primer.svg`), end gap (`telomere18-07-gap.svg`), telomere buffer
+(`telomere18-09-gene-buffer.svg`), and telomerase extension (`telomere18-13-telomerase.svg`).
+The earlier later-rounds diagram and the strand-direction and nucleotide question/reveal
+sequence (former slides 31-34, from `nucleotide_questions.py`) belong to the earlier source.
 
-Original course diagrams elsewhere in 18D include topology (slide 4), critical shortening
-(slide 12), cell-lineage trajectories (slide 14), cancer (slide 15), territory/loop organization
-(slide 19), classic packaging and scaffold models (slides 20-22, 26-28), and a schematic
-karyotype (slide 29). Their scientific concepts are checked against the cited OpenStax sections;
-that source's NonCommercial term does not apply to original figures. Slides 20-22 identify the
-classic textbook packaging sequence as a model. The qualification uses OpenStax section 14.2
-and ChromEMT: Ou et al., "ChromEMT: Visualizing 3D chromatin structure and compaction in
+Other current course diagrams illustrate topology, telomeres in cancer, S phase and
+condensation, and the classic packaging model. Earlier separate figures covered critical
+shortening, cell-lineage trajectories, territory/loop organization, and a schematic 22-autosome-pair
+and XY karyotype without diagnostic banding. OpenStax sections support the concepts. The
+NonCommercial term applies to that source. *DNA Packing in the Classic Model* and *Compare the
+Scales in the Classic Model* present the textbook sequence as a model. The qualification uses
+OpenStax section 14.2 and ChromEMT: Ou et al., "ChromEMT: Visualizing 3D chromatin structure and compaction in
 interphase and mitotic cells," *Science* (2017), [PMID 28751582](https://pubmed.ncbi.nlm.nih.gov/28751582/).
 
-Third-party figures in the active deck:
+The other active third-party figures are:
 
-- Slide 10: telomere FISH image by Hesed Padilla-Nash and Thomas Ried, NCI, [NIGMS Image Gallery](https://www.nigms.nih.gov/image-gallery/2626), under the gallery-wide [CC BY-NC-SA 3.0 terms](https://creativecommons.org/licenses/by-nc-sa/3.0/). Used unaltered for noncommercial teaching. The image shows bright signals at chromosome ends and has no scale bar.
-- Slide 11: Aubert et al. (2012), Figure 2A,
+- *Where Are the Telomere Signals?* uses the telomere FISH image by Hesed Padilla-Nash and Thomas Ried, NCI, [NIGMS Image Gallery](https://www.nigms.nih.gov/image-gallery/2626), under the gallery-wide [CC BY-NC-SA 3.0 terms](https://creativecommons.org/licenses/by-nc-sa/3.0/). Used unaltered for noncommercial teaching. The image shows bright signals at chromosome ends and has no scale bar.
+- *Lymphocyte Telomere Length Across Ages* uses Aubert et al. (2012), Figure 2A,
   [doi:10.1371/journal.pgen.1002696.g002](https://doi.org/10.1371/journal.pgen.1002696.g002),
   CC BY 4.0. The SVG embeds the publisher's unmodified Figure 2 raster and crops to the full
   lymphocyte data panel with its tick values and n=835. The slide supplies the shared axis
@@ -312,10 +312,8 @@ Third-party figures in the active deck:
 - `DNA Wraps Around Histones` uses the original animator view of PDB 1AOI documented below.
   The former Goodsell still remains in the assets and is used in 24C.
 
-Slide 29's original karyotype schematic shows 22 autosome pairs and XY and is not diagnostic
-banding. Slide 28 distinguishes DNA amount doubling in S phase from later chromosome
-condensation. Slides 31-34 support the nucleotide addition question sequence, with questions
-and feedback kept in Djot.
+*S Phase and Condensation Are Separate* distinguishes DNA amount doubling in S phase from
+later chromosome condensation.
 
 ### 1AOI nucleosome on 18D
 

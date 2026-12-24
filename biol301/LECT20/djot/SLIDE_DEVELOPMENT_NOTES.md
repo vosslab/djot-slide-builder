@@ -4,9 +4,22 @@
 
 ## [lect20b-gmo.djot](lect20b-gmo.djot)
 
-Slide 46, "Selective Breeding in Poultry," pairs the original course turkey illustration with an editable comparison of 56-day mixed-sex mean body masses: 905, 1,808, and 4,202 g for the 1957, 1978, and 2005 lines, respectively. The numbers are reported by Zuidhof et al., "Growth, efficiency, and yield of commercial broilers from 1957, 1978, and 2005," *Poultry Science* 93 (2014), 2970-2982, https://doi.org/10.3382/ps.2014-04291 and independently by the [University of Alberta](https://www.ualberta.ca/en/agriculture-life-environment-sciences/news/ales-news-stories-archive/2015/january/geneticselectionkeytoremarkablegrowthofchickens.html). The two historical control lines and commercial 2005 line were raised on a current nutritional program. The earlier cropped photograph was removed: the publisher's header points to CC BY-NC-ND 4.0 while its footer refers to CC BY-NC 3.0. The table presents reported facts, not an adaptation of the image. USDA APHIS, *Poultry Industry Manual*, chapter 2, notes that natural mating remains possible though less efficient: https://www.aphis.usda.gov/animal_health/emergency_management/s/documents_manuals/poultry_ind_manual.pdf#page=62.
+"Selective Breeding in Poultry" uses an editable comparison of 56-day mixed-sex mean body masses: 905, 1,808, and 4,202 g for the 1957, 1978, and 2005 lines, respectively. The original course turkey illustration (`crop20c-46.svg`) is now in Study Reference. The numbers are reported by Zuidhof et al., "Growth, efficiency, and yield of commercial broilers from 1957, 1978, and 2005," *Poultry Science* 93 (2014), 2970-2982, https://doi.org/10.3382/ps.2014-04291 and independently by the [University of Alberta](https://www.ualberta.ca/en/agriculture-life-environment-sciences/news/ales-news-stories-archive/2015/january/geneticselectionkeytoremarkablegrowthofchickens.html). The two historical control lines and commercial 2005 line were raised on a current nutritional program. The earlier cropped photograph was removed: the publisher's header points to CC BY-NC-ND 4.0 while its footer refers to CC BY-NC 3.0. The table presents reported facts, not an adaptation of the image. USDA APHIS, *Poultry Industry Manual*, chapter 2, notes that natural mating remains possible though less efficient: https://www.aphis.usda.gov/animal_health/emergency_management/s/documents_manuals/poultry_ind_manual.pdf#page=62.
 
 OpenStax *Biology 2e* sections 17.1, "Biotechnology," and 17.4, "Applying Genomics," provide biotechnology and genomics context. Section 17.4 motivates questions about evidence scope and stakeholders; it is not evidence for the deck's claims about crop safety, pesticide outcomes, or regulation. The lecture's current evidence claims cite their named sources on-slide.
+
+"Commit to a Conclusion" combines the two fictional studies in one editable table before the
+feedback. "Bt Cotton in India: Who Benefits?" compares the grower panel with longer regional
+and national trends. "A Trait and an Outcome: Golden Rice" uses the IRRI photo (`edu20-07-golden-rice.webp`).
+"What Does Fruit Color Tell Us?", "Blood Oranges", and "What Does a Field Photo Establish?" use
+the grapefruit, blood-orange, and Pennsylvania photos credited in the register below. "Food
+Labelling" uses the 2015 survey. The current USDA insecticide plot is documented in the
+[source corrections](#december-23-source-corrections).
+
+### Earlier art-integration sequence and credits
+
+The numbered placements and activity sequence below describe the earlier art-integration deck.
+The source register preserves credits for the images used in that version.
 
 Slides 18 and 20, and 22-27, frame crop benefits as potential and dependent on crop, trait, pest or disease pressure, management, and setting. Golden Rice is biofortified with beta-carotene, a precursor the body can convert to vitamin A; this is a nutritional goal, not evidence here that the crop has already benefited millions. See [IRRI's compositional analysis](https://news.irri.org/2019/09/compositional-analysis-shows-beta.html?m=1) and the [National Academies report](https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report). Rainbow Papaya development involved the University of Hawaii, Cornell, and USDA; the slide says free seeds were distributed beginning in 1998 and describes an industry response to ringspot virus, without claiming that the crop alone saved the industry. See [Gonsalves et al., Cornell repository](https://ecommons.cornell.edu/bitstream/handle/1813/50017/nabc15_20_Gonsalves.pdf?sequence=1#page=4). The historical Bt graph uses different axes and scales and does not establish causation from the inverse trends. Slide 27 distinguishes a crop's engineered glyphosate tolerance from herbicide resistance that can evolve in weed populations. Slide 42 reports EFSA's 2023 assessment and preserves the distinction between a hazard classification and risk at a particular exposure; see [EFSA's glyphosate assessment](https://www.efsa.europa.eu/en/news/glyphosate-no-critical-areas-concern-data-gaps-identified).
 
@@ -14,7 +27,7 @@ Slides 6-7 present possible goals and examples, not guaranteed outcomes: Golden 
 
 "What Does This Evidence Support?" uses explicitly fictional study data, identified as fictional before the slide 96 table. Slide 97 repeats the essential evidence in two bullets because slide 96's table is not visible there: Study A covers six farms in one region and one season, with five reporting fewer pest-damaged leaves than the year before; Study B covers 24 farms in three regions over two seasons, with variable results and no consistent difference. The 2-minute individual conclusion and limitation response precedes a 2-minute pair comparison and revision; slide 98 feedback states the evidence scope and notes that Study B does not name its comparator, limiting interpretation. There is no close BPQ match for LECT20B in the spring match map, and no BPQ content is claimed for this activity. The matching transfer and answer guidance are [20B - A seed proposal under review](../../practice/UNIT_3_STUDENT.md#20b---a-seed-proposal-under-review) and [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md#20b---a-seed-proposal-under-review).
 
-Current 20B figure mapping: original course schematic artwork occupies slides 4-6, 8-9, 14-15,
+Original course schematic artwork occupied slides 4-6, 8-9, 14-15,
 18, 20-22, 25, 27-28, 31-32, 37, 39-43, 45-46, 47-58, 63-64, 66, 70-73, 78, 86, and 90. Slides
 26, 89, 101, and 105 are data-chart drawings, documented with their data sources below.
 These figures illustrate the claims or data named in slide text; they do not reproduce the Spring
@@ -27,7 +40,7 @@ and credit review. The turkey body sizes and middle year are illustrative. Slide
 course `crop20d-mutant-screen.svg` diagram from slide 66; the course production record is
 `_temp/biol301_refresh/public/full/20Bd/notes.md`.
 
-External 20B figures remain separately credited: slides 7, 13, 16, 23-24, 30, and 46 use the
+External 20B figures were separately credited: slides 7, 13, 16, 23-24, 30, and 46 use the
 photographs and licenses documented above, except the removed slide 46 photograph; slides 15 and 33 use PDB coordinate renders; slide 26
 is an approximate redraw of the 2019 VCAA exam chart, which cites Science 341 (2013), p. 731. Slide 62 is a public-domain whole/split grapefruit photo
 by Evan Amos ([Commons file](https://commons.wikimedia.org/wiki/File:Grapefruit-Whole-%26-Split.jpg));
@@ -35,7 +48,7 @@ it was resized by Wikimedia's thumbnail service. The mutational-breeding photo e
 65, 67-68, 74-75, 77, and 79 are individually credited in their slide captions with direct Commons
 file links and license; the listed images are resized. Slides 80, 82-85, 87-88, 91, 93-95, 102-104,
 107-108, and 110 likewise retain their named creator, direct source page, license, and resize
-change in the active Djot credit or in the detailed source record summarized below. The figures in these groups are CC BY, CC BY-SA,
+change in the original Djot credit or the detailed source record summarized below. The figures in these groups are CC BY, CC BY-SA,
 CC0, or U.S. government public-domain work as named per placement. These licenses are figure
 specific; no blanket license is implied.
 
@@ -90,18 +103,18 @@ about grapefruit varieties.
 
 ### Thursday graph activity
 
-"Did the Gap in Earworm Damage Grow or Shrink?" and "The Damage Gap Narrowed" follow
+"Did the Damage Gap Shrink?" and "The Damage Gap Narrowed" follow
 "Two Lines, One Association" on the live April 8 route, before "GMOs and Pesticide Use."
 The preceding USDA graph compares insecticide use. The new activity compares earworm damage
 across 50 Maryland sweet corn plantings with paired Bt and matched non-Bt plots and no insecticide.
-In panel A, students trace the black lines and compare how far apart they are at the two ends.
-Give 90 seconds to write which line accounts for the change, 60 seconds to compare or recheck
-solo, and 60 seconds for feedback and revision. The rising Bt line closes some of the gap with
-the nearly flat non-Bt line. Bt ears still show a lower share of earworm damage on the 2016 fit.
+In panel A, students trace the two fitted lines and decide which trend changed more. Give 90
+seconds to write, 60 seconds to compare or recheck solo, and 60 seconds for feedback and revision.
+Circles and squares mark individual planting observations. The rising Bt line closes some of the
+gap with the nearly flat non-Bt line. Bt ears still show a lower share of earworm damage on the 2016 fit.
 Harvest weight and the cause of the narrowing require other evidence.
 
-Galen P. Dively, P. Dilip Venugopal, and Chad Finkenbinder (2016), “Field-Evolved
-Resistance in Corn Earworm to Cry Proteins Expressed by Transgenic Sweet Corn,” *PLOS ONE*
+Galen P. Dively, P. Dilip Venugopal, and Chad Finkenbinder (2016), \"Field-Evolved
+Resistance in Corn Earworm to Cry Proteins Expressed by Transgenic Sweet Corn,\" *PLOS ONE*
 11(12), e0169115. [Article DOI 10.1371/journal.pone.0169115](https://doi.org/10.1371/journal.pone.0169115).
 [Figure 2 and legend](https://doi.org/10.1371/journal.pone.0169115.g002).
 The [article copyright notice](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0169115#abstract0)
@@ -180,7 +193,7 @@ The historical human gene-count slide uses a native table of selected estimates 
 
 ## April 8 course-design pass
 
-Slide numbers above refer to the art-integration source order. Find live items by heading.
+The 20B entry describes the course-design pass before the December 23 plot replacement.
 
 - **20B, Commit to a Conclusion** brings the previous two fictional studies together in a native
   comparator table. The historical VCAA-derived plot follows, retaining both scales, date scope,
@@ -210,9 +223,9 @@ The December 23, 2026 production note, "BIOL 301 20B crop replacements: source s
 describes 16 newly generated vector illustrations for the course and reports that they were
 drawn without tracing legacy art. It identifies ChatGPT (OpenAI) and labels the set CC BY 4.0.
 The note leaves the authority to grant that license and the extent of any protectable human
-contributions unverified. On current source slides 9, 20 and 33, the course credits for
-`crop20c-52.svg`, `crop20c-56.svg` and `crop20c-46.svg` keep the ChatGPT acknowledgment and
-omit the unsupported CC license. The terms reviewed on December 23, 2026 assign any OpenAI
+contributions unverified. The active credits for `crop20c-52.svg`, `crop20c-56.svg` and
+`crop20c-46.svg` keep the ChatGPT acknowledgment and omit the unsupported CC license. The terms
+reviewed on December 23, 2026 assign any OpenAI
 rights in output to the user between the parties, to the extent permitted by applicable law.
 [OpenAI Terms of Use, Ownership of content](https://openai.com/policies/terms-of-use/#content).
 

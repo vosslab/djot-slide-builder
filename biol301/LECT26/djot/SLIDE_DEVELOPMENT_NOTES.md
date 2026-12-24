@@ -140,19 +140,18 @@ The stated OpenStax context is Sections 21.1-21.3: viral evolution, morphology a
 virus infections and hosts; and prevention and treatment. Section 21.1 is named again on the
 historical case slide. These sections provide biology background; they do not verify the deck's
 2020 reports, estimates, headlines, fictional scenes, or historical treatment claims. The deck
-labels these as historical examples, not current medical information. Its film critique asks what
-a fictional scene asserts and what evidence could test that claim. MEV-1 values are fictional, and
-two anonymized archived student perspectives are opinions; neither is scientific evidence or a
-record of current COVID-19 conditions.
+labels these as historical examples. Its film critique asks what a fictional scene asserts and
+what evidence could test that claim. Earlier versions included fictional MEV-1 values and two
+anonymized student opinions.
 
 The opening definitions follow the CDC distinction: an epidemic exceeds expected levels for a
 population, place, and time; an outbreak is a similar event, often in a smaller area; a pandemic
 spreads across countries or continents and usually affects many people. The class prompt asks what
 baseline or context is missing from a headline reporting 40 cases; speaker notes give the expected
-comparison. The naming slide dates both announcements to February 11, 2020, but keeps the
-organizations distinct: WHO announced the disease name COVID-19, while the Coronavirus Study Group
-named the virus SARS-CoV-2. The slide retains the group's DOI. The March 11, 2020 pandemic
-statement links to the WHO Director-General briefing itself.
+comparison. *Contagion (2011) Compared With COVID-19* distinguishes the virus SARS-CoV-2 from
+the disease COVID-19. The earlier naming slide dated both announcements to February 11, 2020 and
+credited WHO for COVID-19 and the Coronavirus Study Group for SARS-CoV-2. The current comparison
+cites WHO's March 11, 2020 pandemic statement.
 
 The slide separates the fictional MEV-1 origin story from the question of SARS-CoV-2's origin. Its
 origin statement cites the WHO SAGO assessment published in 2025; keep the claim tied to that dated
@@ -168,18 +167,18 @@ cannot establish.
 
 ### COVID-19 age-group graph activity
 
-Slides 11–12, `Did Every Age Group Look the Same?` and `The Bars Rise Most at Older Ages`,
+Slides 11-12, `Did Every Age Group Look the Same?` and `The Largest Jump`,
 follow `From Evidence To Interpretation` and precede `The Course In One Question`. The
 3.5-minute activity returns to the 2.3% overall figure among the 44,672 confirmed cases in
 mainland China through February 11, 2020. Students follow China's first bar in each age group
 from left to right and compare heights. Each bar uses confirmed cases in its own group. China's
-first bars rise most between ages 70–79 and 80+, from about 8% to 15%. Figure 2 starts at age 20.
+first bars rise most between ages 70-79 and 80+, from about 8% to 15%. Figure 2 starts at age 20.
 The source omits the two youngest groups because few deaths were reported. Country reporting
 cutoffs vary. The task stays with the early China report.
 [China CDC Weekly, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC8392929/#Table1).
 
 Manfred S. Green, Victoria Peer, Naama Schwartz, and Dorit Nitzan (2020), _The confounded crude
-case-fatality rates (CFR) for COVID-19 hide more than they reveal—a comparison of age-specific and
+case-fatality rates (CFR) for COVID-19 hide more than they reveal&mdash;a comparison of age-specific and
 age-adjusted CFRs between seven countries_, PLOS ONE 15(10), e0241031.
 [Article DOI](https://doi.org/10.1371/journal.pone.0241031).
 [Figure 2 DOI](https://doi.org/10.1371/journal.pone.0241031.g002).
@@ -187,28 +186,27 @@ age-adjusted CFRs between seven countries_, PLOS ONE 15(10), e0241031.
 Both slides use the full publisher PNG, with its axes and table intact. The authors' graph
 summarizes published case and death counts. The XML caption and figure record carry no
 third-party credit or separate rights terms. The article copyright notice applies CC BY 4.0.
-Two editable arrows on the feedback slide point to China's 70–79 and 80+ bars. They are separate
-slide objects.
-[Local PNG](assets/lect26e-cotagion-edit/green-2020-covid-age-case-fatality-fig2.png)
+One editable red outline on the feedback slide frames the 70-79 and 80+ labels below the plot.
+Students use those labels to find China's first bar in each cluster. The bars and table values stay
+clear.
+`assets/lect26e-cotagion-edit/green-2020-covid-age-case-fatality-fig2.png`
 · [Publisher PNG](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0241031.g002&size=large)
 · [Article XML](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7577450/fullTextXML)
 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 The caption identifies the age groups and the quantity encoded by bar heights, following Mimi
-Zeiger's _Essentials of Writing Biomedical Research Papers_ (2000), chapter 8, “Bar Graphs” and
-“Experimental Details.” The feedback puts the comparison alongside the same chart, following Edward
-Tufte's _Beautiful Evidence_ (2006), chapter 5, “Comparisons” and “Integration of Evidence.”
+Zeiger's _Essentials of Writing Biomedical Research Papers_ (2000), chapter 8, \"Bar Graphs\" and
+\"Experimental Details.\" The feedback puts the comparison alongside the same chart, following Edward
+Tufte's _Beautiful Evidence_ (2006), chapter 5, \"Comparisons\" and \"Integration of Evidence.\"
 
 No close BPQ match was found or adapted for this film/media-literacy topic. No Biology Problems
 source from `~/nsh/PROBLEMS/biology-problems/` was used and no BPQ credit applies.
 
-The active 26E source replaces the legacy film, fomite, curve, table, and media images with
-original course drawings, diagrams, and an editable table. Slides 20-21 retain their credited
-Coronaviridae Study Group figures under CC BY 4.0. Slides 50-51 now use original geometric
-projection diagrams built from the stated five-day generation model; they are not the historical
-infographic artwork. Historical values and assumptions remain attributed to the Global News
-report and Signer/Warshaw in the active image-credit map, with the model-output and arithmetic
-caveats preserved.
+The current discussion uses an editable source comparison table. The earlier film, fomite, curve,
+table, and media images were previously replaced with course artwork and editable text. The
+credit record below identifies the earlier Coronaviridae Study Group figures and the historical
+projection sources. Earlier slides 50-51 used original geometric projections built from a five-day
+generation model, with model-output and arithmetic caveats.
 
 ## Active image credits
 
@@ -255,10 +253,14 @@ The historical Geisel booklet is a bibliography/discussion reference, not an ima
 
 ### Lecture 26E
 
-- **Slides 11–12** - Green et al. (2020), PLOS ONE Figure 2, CC BY 4.0. Full, unchanged PNG with separate editable arrows on slide 12. See [figure source and placements](#covid-19-age-group-graph-activity).
-- **Slides 20-21** - figures from the Coronaviridae Study Group (2020), [article](https://doi.org/10.1038/s41564-020-0695-z), CC BY 4.0, [terms](https://creativecommons.org/licenses/by/4.0/); both are retained unchanged.
+- **Slides 11-12** - Green et al. (2020), PLOS ONE Figure 2, CC BY 4.0. Full publisher PNG with a separate editable red outline around the 70-79 and 80+ age labels on slide 12. See [figure source and placements](#covid-19-age-group-graph-activity).
+#### Earlier 26E image credits
+
+The placements below refer to the earlier deck.
+
+- **Slides 20-21** - figures from the Coronaviridae Study Group (2020), [article](https://doi.org/10.1038/s41564-020-0695-z), CC BY 4.0, [terms](https://creativecommons.org/licenses/by/4.0/); both were used unchanged.
 - **Slides 7, 11-14, 25-26, 33-62, and 63-92** - original vector course art, credited in the source notes to ChatGPT/OpenAI. These figures contain no third-party artwork and have no third-party license or NonCommercial restriction. They replace film, poster, product, and unverified inherited figures. Scenario charts are explicitly schematic where labeled; they are not observations, forecasts, or fitted data.
-- **Slide 35 and slides 36, 49-51** - the comparison is now editable text/table or newly drawn diagrams. R0 values and Signer-Warshaw scenario values are retained as historical data/model outputs, but the earlier external source images are not reproduced. Signer and art director Gary Warshaw are named as creators of the historical infographic in the source record; the Global News article does not state a reuse license for that graphic. This credit identifies data provenance, not permission to reuse the art.
+- **Slide 35 and slides 36, 49-51** - editable text/table and original diagrams recorded the comparison. The R0 and Signer-Warshaw scenario values were historical data and model outputs. Signer and art director Gary Warshaw are named as creators of the historical infographic in the source record. The Global News article does not state a reuse license for that graphic.
 
 The historical projection values are attributed to the named reporting/source record in the lecture; that identifies data provenance, not permission to reuse the source graphic.
 

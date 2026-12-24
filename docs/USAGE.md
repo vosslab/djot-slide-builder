@@ -104,12 +104,8 @@ when deciding whether existing artwork needs replacement.
 ## Core commands
 
 ```bash
-# Validate extended-Djot structure, links, and local assets without building.
+# Check Djot source without building.
 source source_me.sh && python3 deck_tools.py lint genetics/LECT04
-
-# Require the recorded strict Jotdown source gate as well.
-source source_me.sh && python3 deck_tools.py lint --require-native \
-  --native-executable "$(command -v jotdown)" genetics/LECT04
 
 # Inspect fitting concerns without writing ODP or PDF artifacts.
 source source_me.sh && python3 deck_tools.py capacity genetics/LECT04
@@ -118,9 +114,10 @@ source source_me.sh && python3 deck_tools.py capacity genetics/LECT04
 source source_me.sh && python3 deck_tools.py audit genetics/LECT04
 ```
 
-`lint` is the project-specific Djot checker: it validates Djot assets and hyperlinks from the
-working tree, including untracked local images. The repository Markdown checker separately scans
-only `.md` documentation links; it does not interpret Djot source.
+Pass one or more `.djot` files or folders to `lint`. It parses deck masters and their includes,
+validates slide layouts, and checks image references and hyperlinks in the working tree.
+Image checks include untracked local files. `capacity` checks how content fits,
+and `build` produces the ODP or PDF for visual review.
 
 Use `build --format all`, `build --format odp`, or `build --format pdf`; `all` is the default.
 Folder selection is recursive and includes `.djot` source only. In a copied checkout without Git

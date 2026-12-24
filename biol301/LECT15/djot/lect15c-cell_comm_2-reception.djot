@@ -328,13 +328,13 @@ Trace the signal from the odorant and its receptor to the G protein, adenylyl cy
 
 @image
 
-![Six plots of odorant concentration versus reporter light. The top-middle l-carvone plot uses 1A1 for cells with OR1A1. Mock is the group without that receptor. Its line is gray, as labeled in the top-left plot.](assets/lect15c-cell_comm_2-reception/saito-2018-odor-receptor-response-fig3.png)
+![The top-middle l-carvone plot shows normalized reporter signal relative to unstimulated cells. At 3 and 30 micromolar, the signal for cells with OR1A1 (1A1) is about 65 and 160 times baseline, respectively. Mock cells lack OR1A1 and stay near 1 at both doses.](assets/lect15c-cell_comm_2-reception/saito-2018-odor-receptor-response-fig3.png)
 
 outline: 46.5 15.7 5.8 4.4
 
 @caption
 
-*Does the Odorant Alone Trigger a Response?* Trace both lines in the top-middle plot for _l_-carvone, a spearmint odorant. 1A1 cells have the receptor. Mock cells lack it. *Write how their reporter light changes* (90 s). Compare with a partner or recheck, then revise.
+*Does the Receptor Matter?* Trace both mint odorant lines (top middle) for cells with 1A1 and without it (mock). *Write one clue* (90 s).
 
 @citation
 
@@ -342,7 +342,7 @@ Saito et al. (2018), [PLOS ONE, Fig. 3](https://doi.org/10.1371/journal.pone.019
 
 @speaker-notes
 
-The previous slide showed cAMP relaying the odor signal inside a neuron. In this experiment a cAMP-responsive reporter gives off light in cultured cells. Say that _l_-carvone starts with a lowercase L. Point to the outlined 1A1 label in the top-middle plot and to the printed mock label in the plot at its left. In the top-middle plot, mock is the line close to the horizontal axis. Both groups receive the same doses along that axis. Give 90 seconds for a solo written or typed comparison. Allow 60 seconds to compare or recheck solo and revise. Ask students to point to the part of each line that supports their answer.
+The previous slide showed cAMP relaying the odor signal inside a neuron. In this experiment a cAMP-responsive reporter gives off light in cultured cells. Say that _l_-carvone starts with a lowercase L. Point to the outlined 1A1 label in the top-middle plot and to the printed mock label in the plot at its left. Both groups receive the same doses along the horizontal axis. A value of 1 means the same normalized signal as in unstimulated cells. If needed, read the approximate values aloud. At 3 and 30 micromolar, the 1A1 signal is about 65 and 160 times baseline, respectively. Mock stays near 1 at both doses. Give 90 seconds for a solo written or typed comparison. Allow 60 seconds to compare or recheck solo and revise. Ask students to point to the part of each line that supports their answer.
 
 === layout: big-image
 
@@ -354,7 +354,7 @@ outline: 46.5 15.7 5.8 4.4
 
 @caption
 
-*The Receptor Lets These Cells Respond.* As the odorant dose rises, the 1A1 line climbs. The mock line stays near its no-odor level. The glow tracks a signal in cells. A smell test would tell us how strong people find the odor.
+*Cells with 1A1 Respond.* Their reporter gives off more light as the odorant dose rises. The mock line stays near its no-odor level.
 
 @citation
 

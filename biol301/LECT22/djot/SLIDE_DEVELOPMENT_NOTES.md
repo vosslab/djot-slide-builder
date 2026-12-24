@@ -21,7 +21,10 @@ OpenStax readings are from *Biology 2e* by Mary Ann Clark, Jung Choi, and Matthe
 
 ## Active artwork credits by source slide
 
-Slide numbers follow the current Djot files. Entries group artwork that shares one source. Original course diagrams are credited as course artwork; a named creator is given only where the source record names one. OpenStax readings are conceptual support unless a figure is explicitly identified below. OpenStax CC BY-NC-SA 4.0 includes the NonCommercial term.
+Numbered entries follow the source order described in the 22B-D integration notes. The 22E entries
+use headings and filenames from the current Djot. Original course diagrams are credited as course
+artwork, with named creators where documented. OpenStax readings supply concepts unless a figure is
+identified below. OpenStax CC BY-NC-SA 4.0 includes the NonCommercial term.
 
 | Deck / source slide | Active artwork, source, and license | Changes and shared use |
 | --- | --- | --- |
@@ -48,12 +51,11 @@ Slide numbers follow the current Djot files. Entries group artwork that shares o
 | 22D 7, 9, 15-17, 22-29, 34-36 | Original BIOL 301 sequence, cell, chair-analogy, and gene-expression diagrams. | Course-authored artwork; no third-party image license applies. The observed sequences do not measure protein function. |
 | 22D 8 | Rao, Tag, Ryan, and Fletcher, Texas A&M University, [OpenStax Biology 2e, Fig. 3.26](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0. | Left matches the local section 3.4 DOCX exactly. Right is a course render from [PDB 2HHB](https://www.rcsb.org/structure/2HHB) (CC0 coordinates) using Goodsell Oxillustrate. The adjacent `mut22-hemoglobin-2hhb.scene.json` records the view. |
 | 22D 10 | Ed Uthman blood-smear photograph, original Flickr [record](https://www.flickr.com/photos/78147607@N00/5610746554), CC BY 2.0; reused inside OpenStax Biology 2e Fig. 3.27, [protein chapter](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0 (NC applies); scale-bar data Matt Russell. Book contact index confirms Fig. 3.27 is in `3-4-proteins.docx` and records the Ed Uthman and scale-bar credits. | Reused OpenStax composite unchanged from its local source copy; actual blood-smear photo is evidence, not a schematic. |
-| 22E 8, 11 | Slide 8 chart: Neil Voss. Slide 11 chart: original course illustration, artist not recorded. Values from CDC NCHS NVSR 72(13), Table B, [source](https://www.cdc.gov/nchs/data/nvsr/nvsr72/nvsr72-13.pdf); rates from CDC NCHS Data Brief 427, Fig. 4, [source](https://www.cdc.gov/nchs/data/databriefs/db427-tables.pdf#page=4). Data are public domain. | Original charts keep counts separate from age-adjusted rates; exact values, units, and years are retained. |
-| 22E 12 | Original BIOL 301 course diagram summarizing the six hallmarks described by Hanahan and Weinberg (2000), [article](https://pubmed.ncbi.nlm.nih.gov/10647931/). The article is the framework source, not the artwork. | Plain-language capability cards; original course artwork, not a reused figure. |
-| 22E 16 | Douglas Hanahan, Cell (2026), Fig. 1, [article](https://doi.org/10.1016/j.cell.2025.12.049), CC BY 4.0. | Source figure and labels retained unchanged. This license has no NC term. |
-| 22E 18 | Mikael Haggstrom, [histology image record](https://commons.wikimedia.org/wiki/File:Histopathology_of_invasive_squamous_cell_carcinoma.jpg), CC0 1.0. | Original 737 x 565 image used unchanged; creator and license are visible on slide. |
-| 22E 19, 21-22, 25-26, 33, 35, 39-40, 45 | Original BIOL 301 course diagrams. Source concepts are checked against OpenStax Biology 2e sections 10.4, 14.5, and 16.7 (CC BY-NC-SA 4.0, NC applies to source text) and Hanahan (2026) where noted; these are not copied figures. | Course artwork is original; OpenStax and Hanahan are concept sources, not image creators. Slides 39-40 and 45 are separate active figures, not Pearson art. |
-| 22E 46 | Telomere FISH photo by Hesed Padilla-Nash and Thomas Ried, NCI, [NIGMS Image Gallery](https://www.nigms.nih.gov/image-gallery/2626), under the gallery-wide [CC BY-NC-SA 3.0 terms](https://creativecommons.org/licenses/by-nc-sa/3.0/). | Photo used unaltered for noncommercial teaching. Adjacent telomerase mechanism is original course art by Neil Voss, concept checked against OpenStax section 14.5 (CC BY-NC-SA 4.0, NC applies to source text). |
+| 22E, *Feedback: Count Up, Rate Down* | Original course chart `c22e-rate-vs-count.drawn.svg`, artist unrecorded. Rates from CDC NCHS Data Brief 427, Fig. 4, [source](https://www.cdc.gov/nchs/data/databriefs/db427-tables.pdf#page=4). Data are public domain. | Chart separates counts from age-adjusted rates. |
+| 22E, *Six Capabilities in the 2000 Model* | Original BIOL 301 course diagram summarizing the six hallmarks described by Hanahan and Weinberg (2000), [article](https://pubmed.ncbi.nlm.nih.gov/10647931/). | Plain-language capability cards in `c22e-original-six.drawn.svg`. |
+| 22E, *The Nine Capabilities* | Douglas Hanahan, Cell (2026), Fig. 1, [article](https://doi.org/10.1016/j.cell.2025.12.049), CC BY 4.0. | Source figure and labels retained unchanged. |
+| 22E, epithelium, Ras, p53, and oncogene activation | Original BIOL 301 course diagrams `c22e-tissue-order-and-growth.drawn.svg`, `c22e-ras-signaling.drawn.svg`, `c22e-p53-checkpoint.drawn.svg`, and `c22e-oncogene-activation.drawn.svg`. | OpenStax Biology 2e sections 10.4 and 16.7 support the concepts. |
+| 22E, *Telomeres* | Telomere FISH photo by Hesed Padilla-Nash and Thomas Ried, NCI, [NIGMS Image Gallery](https://www.nigms.nih.gov/image-gallery/2626), under the gallery-wide [CC BY-NC-SA 3.0 terms](https://creativecommons.org/licenses/by-nc-sa/3.0/). | Photo used unaltered for noncommercial teaching. Adjacent telomerase mechanism is original course art by Neil Voss, concept checked against OpenStax section 14.5 (CC BY-NC-SA 4.0, NC applies to source text). |
 
 Current source-slide gaps: slide 34 has no named artist; slides 12-13 and 19 lack documented photo edit history; and slides 4 and 9 lack a full render/edit history. Replacements on 22B slides 6-8 and 11-18 now distinguish historical evidence, PDB coordinates, and course schematics. No retained Pearson attribution is supported by the current source record.
 
@@ -170,67 +172,73 @@ or to any other source material.
 ## [lect22e-cancer_1_defined.djot](lect22e-cancer_1_defined.djot)
 
 OpenStax sections 10.4, "Cancer and the Cell Cycle," and 16.7, "Cancer and Gene Regulation," give
-cell-cycle and gene-regulation context. They do not establish that one mutation, pathway, or
-fixed mutation count defines every cancer. Slides 8-10 compare leading causes of death across
-2019-2021; slides 12-15 group the six classical hallmarks in pairs, and slides 16-17 introduce
-the broader nine-capability framework. Slides 43-44 return to evidence: cell B keeps dividing
+cell-cycle and gene-regulation context. *Cell-Division Control: Read the Evidence* and *Feedback:
+Follow the Lost Signal* return to evidence: group B keeps dividing
 after a stop signal, and later cells retain damage. Students identify the failed response and
 cite both observations; the example names no mutation or individual outcome. The standalone transfer is
 22E, "Track a checkpoint response," in the linked practice. No BPQ material was used.
 
-The opening cancer slide distinguishes SEER's 39.2% lifetime diagnosis estimate (2021-2023) from
+In the study section, *Six Capabilities in the 2000 Model* precedes *The Nine Capabilities* and
+*How New Capabilities Arise*. *How an Oncogene Can Arise* and *Telomeres* connect the framework to
+course mechanisms. *Historical Transfer: Death Counts and Rates* and *Feedback: Count Up, Rate
+Down* compare CDC figures from Data Brief 427, Figure 4. U.S. cancer deaths rose from 599,601
+in 2019 to 602,350 in 2020. The age-adjusted rate fell from 146.2 to 144.1 deaths per 100,000
+standard population. Age adjustment applies a common age distribution, while the total count
+can rise as a population grows or ages.
+
+### Earlier 22E sequence and figure records
+
+The numbers in this subsection describe the earlier cancer deck. Slides 8-10 compared leading
+causes of death across 2019-2021. Neil Voss drew the slide 8 chart using public-domain values from
+CDC NCHS NVSR 72(13), Table B, [source](https://www.cdc.gov/nchs/data/nvsr/nvsr72/nvsr72-13.pdf).
+Slide 18 used Mikael Haggstrom's original 737 x 565 [histology image](https://commons.wikimedia.org/wiki/File:Histopathology_of_invasive_squamous_cell_carcinoma.jpg), unchanged, under CC0 1.0.
+Slides 19, 21-22, 25-26, 33, 35, 39-40, and 45 used original course diagrams. OpenStax sections
+10.4, 14.5, and 16.7 and Hanahan (2026) supplied concepts. Former slide 11 placed the historical
+age-adjusted rate figure with a count-versus-rate challenge.
+
+The earlier opening cancer slide distinguished SEER's 39.2% lifetime diagnosis estimate (2021-2023) from
 annual mortality rank: cancer ranked second in 2024, with 619,876 deaths versus 683,491 from heart
 disease. Sources: CDC NCHS FastStats, "Leading Causes of Death"; NCI SEER, "Cancer of Any Site."
 
-Slides 12-15 retain the six concepts from the historical 2000 framework, then give their current
+Slides 12-15 retained the six concepts from the historical 2000 framework, then gave their
 2026 terms: sustaining proliferative signaling, evading growth suppressors, resisting cell death,
 enabling replicative immortality, inducing or accessing vasculature, and activating invasion and
-metastasis. Both Hanahan and Weinberg (2000) and Hanahan (2026) are cited on the three concept
-slides. Slide 12 replaces the old JPEG with `c22e-original-six.drawn.svg`. The course refresh
+metastasis. The three concept slides cited Hanahan and Weinberg (2000) and Hanahan (2026).
+Slide 12 replaced the old JPEG with `c22e-original-six.drawn.svg`. The course refresh
 recipe draws six labeled cards from primitives. Hanahan and Weinberg supply the framework.
 
-Slides 16-17 bridge the original six to Hanahan's 2026 nine-capability framework. Slide 16
-reproduces Hanahan, *Cell* (2026), Figure 1, under CC BY 4.0; accessible alt text names all nine
-capabilities, and speaker notes point out metabolism, immune evasion, and phenotypic plasticity.
-Slide 17 covers those three additions, distinguishes capabilities from enabling characteristics,
-and gives the history: metabolism and immune evasion were added in 2011, phenotypic plasticity
-was proposed in 2022, and the 2026 framework consolidates nine. Speaker notes retain the five
+Slides 16-17 bridged the original six to Hanahan's 2026 nine-capability framework. Slide 16
+reproduced Hanahan, *Cell* (2026), Figure 1, under CC BY 4.0. Alt text named all nine
+capabilities, and speaker notes pointed out metabolism, immune evasion, and phenotypic plasticity.
+Slide 17 distinguished those three additions from enabling characteristics and described their
+history. Metabolism and immune evasion were added in 2011, phenotypic plasticity
+was proposed in 2022, and the 2026 framework consolidates nine. Speaker notes retained the five
 enabling-characteristic names and both contexts (the tumor environment and systemic
 interactions). Capabilities describe functions, not a universal diagnostic checklist or sequence.
 
-Later slides connect the framework to course biology. Slide 18 distinguishes less differentiated
-appearance from evidence of an actual cell-state switch. The apoptosis discussion qualifies
-replicative immortality rather than claiming every cancer cell divides forever. Slides 43-44 ask
+Later slides connected the framework to course biology. Slide 18 distinguished less differentiated
+appearance from evidence of an actual cell-state switch. The apoptosis discussion qualified
+replicative immortality. Slides 43-44 asked
 students to identify evading growth suppressors from functional evidence of continued division
 after a stop signal and persistent damage, without guessing a mutation. The cancer-gene effects
-and telomere material on slides 45-46 connect to one or more capabilities. The slide 49 takeaway
-directs students to infer a capability from functional evidence about cell behavior, not from one
-mutation. Hanahan (2026) supports these updated framework connections; this source is not
-attributed to OpenStax.
+and telomere material on slides 45-46 connected to one or more capabilities. The slide 49 takeaway
+directed students to infer a capability from functional evidence about cell behavior.
+Hanahan (2026) supports these framework connections.
 
-Slides 29, 31-32, and 45 separate cancer-contributing gene classes from a complete cause, distinguish
-protein amount from per-molecule activity, and preserve the different outcomes of relocation,
-amplification, and control-region versus coding-region mutations. Slide 45 asks how telomere
-maintenance can support replicative immortality; speaker notes answer without implying telomerase
-alone causes cancer. The active diagrams are original course art. Legacy Pearson figures from the
-Spring 2024 source are not placed in the current 22E map. OpenStax licenses source text, not these
-original diagrams.
-
-The 2019-2020 leading-cause chart on slide 11 is an age-adjusted rate figure from CDC NCHS Data
-Brief 427, Figure 4. The caption pairs it with the U.S. cancer death counts (599,601 in 2019 and
-602,350 in 2020) as a count-versus-rate challenge. The counts rose while the age-adjusted rate
-fell from 146.2 to 144.1 deaths per 100,000 standard population. The speaker notes explain that
-age adjustment applies a common age distribution, while the total count can rise as a population
-grows or ages; these measures have different denominators.
+Slides 29, 31-32, and 45 separated cancer-contributing gene classes from a complete cause,
+distinguished protein amount from per-molecule activity, and preserved the different outcomes of
+relocation, amplification, and control-region versus coding-region mutations. Slide 45 asked how
+telomere maintenance can support replicative immortality. The diagrams were original course art.
+Pearson figures belong to the Spring 2024 source. The OpenStax license applies to its source text.
 
 ### Cell growth graph exercise
 
-"When Do the Counts Pull Apart?" and its feedback follow "What Can Cancer Cells Do?" and
-precede "The Cell Count Went Up. Show Me Why." Students sketch two lines in panel C after
-day 3. The open diamonds mark the control. The filled squares mark one group with the added
-active H-Ras variant. Both groups come from Barrett's esophageal lining cells with reduced p53.
-The lines are clearly separated by day 6. The control count changes little from day 10 to day
-13 while the filled squares keep rising. The x-axis places observation days at equal distances
+"Which Cell Count Levels Off?" and its feedback follow "What Can Cancer Cells Do?" and
+precede "The Cell Count Went Up. Show Me Why." Students sketch or describe two lines in panel C
+after day 3 and focus on days 10 to 13. The open diamonds mark the control. The filled squares
+mark one group with the added active H-Ras variant. Both groups come from Barrett's esophageal
+lining cells with reduced p53. The control count changes little from day 10 to day 13 while the
+filled squares keep rising. The x-axis places observation days at equal distances
 despite unequal intervals, so the task uses direction and named days. A changing count shows
 net growth. Independent observations of division and death would distinguish their effects.
 

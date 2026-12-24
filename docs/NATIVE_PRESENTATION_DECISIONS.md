@@ -72,33 +72,16 @@ is accepted for deterministic editable decks.
 
 **Owner.** `slide_lib/presentation_theme.py`, `slide_lib/odp_export.py`, and `slide_lib/odp_text.py`.
 
-### Strict Djot compatibility governs the successor language
+### Earlier Djot compatibility gate
 
-**Decision.** The successor language is an extended Djot language. It inherits every construct
-supported by the pinned Djot syntax revision. Every source it accepts must be valid strict Djot and
-pass every applicable Djot parser, formatter, editor rule, and linter in the project's pinned
-compatibility suite before the repository's extension linter evaluates its slide semantics.
+**Status.** Superseded on 2026-12-23 by the project-only lint decision below.
 
-**Why.** Djot's linear, local, hard-wrap-friendly grammar is the selected authoring foundation. A
-compatibility gate prevents convenience slide syntax from silently turning the language into a Djot
-fork with an incompatible parser.
+**Decision.** The original plan required a pinned compatibility suite to keep the slide grammar
+close to Djot's hard-wrap-friendly syntax. Jotdown 0.10.0 served as the first check and accepted
+every imported genetics source. It also rendered `=== layout: no-such-layout` as paragraph text.
+The project parser rejected that declaration because it names an unknown slide layout.
 
-**Consequence.** Pin the exact Djot syntax revision and all compatibility tools before
-implementation. The extension linter adds source-located layout, slot, and animation diagnostics;
-it never excuses a Djot failure. Djot has no advertised official standalone linter, so a concrete
-parser/formatter/editor-rule/linter inventory is required before any claim that source "passes all
-Djot linters." Extended-Djot presentation source uses the upstream `.djot` suffix, so standard
-Djot tooling continues to recognize it. This decision adds no language-accepting parser or renderer:
-the experimental source-only linter cannot accept a source until its pinned native Djot gate passes.
-
-**Initial suite member.** Jotdown 0.10.0, installed with its CLI, is the pinned native parser. It
-runs before the source-only extension linter and accepts every imported genetics source. It is the
-suite's native parser-validation lane; a clean parse is a meaningful raw-Djot lint result. It does
-not provide formatting, editor-rule, or slide-semantic diagnostics, so those remaining suite lanes
-still need explicit selection.
-
-**Owner.** [djot_slide_extension_exploration.md](archive/djot_slide_extension_exploration.md)
-and a future approved language guide.
+**Owner.** [djot_slide_extension_exploration.md](archive/djot_slide_extension_exploration.md).
 
 ### Djot is the sole authored deck source
 
@@ -184,19 +167,18 @@ bounded layout.
 **Owner.** [djot_slide_extension_exploration.md](archive/djot_slide_extension_exploration.md)
 and a future approved language guide.
 
-### Static linter enforces the implemented source contract
+### Static lint checks presentation sources
 
-**Decision.** Provide a fast, source-only linter with pyflakes-level enforcement for the implemented
-Djot language.
+**Decision.** Use `deck_tools.py lint SOURCES...` to check the implemented presentation Djot
+contract with the same parser and layout rules used for builds.
 
 **Why.** The author needs immediate, source-located feedback for structural mistakes without a
 browser, LibreOffice, or a rendered deck.
 
-**Consequence.** It runs after the required strict-Djot compatibility suite, then validates slide
-declarations, selected layouts, permitted titles and subtitles, slot contracts, animation attachment,
-and special-layout rules. It does not establish geometry, overflow, native animation export, or
-visual quality; those remain renderer and acceptance checks. Permanent parser and linter tests keep
-short inputs inline, as required by the pytest policy.
+**Consequence.** Lint validates deck structure and includes, layout and slot rules, animation
+attachment, image references, and hyperlinks. Build and output checks cover geometry, overflow,
+native animation export, and visual quality. Permanent parser and linter tests keep short inputs
+inline, as required by the pytest policy.
 
 **Owner.** `slide_lib/djot_lint.py`, `slide_lib/djot_parser.py`, and their deterministic tests.
 
@@ -221,18 +203,14 @@ ambiguous drawings, fenced code, and mathematics receive source-located review.
 ### ASCII character references project Unicode
 
 **Decision.** Permit the documented ASCII token `&prime;` in ordinary Djot text and map it to the
-Unicode code point U+2032 PRIME only in the native-output pipeline after strict Djot validation.
+Unicode code point U+2032 PRIME when the project parser builds native text runs.
 
-**Why.** The author can keep source ASCII-only where typing literal Unicode is inconvenient without
-abandoning Djot compatibility or accepting inaccurate curly quotes for biological prime labels.
+**Why.** Authors can type biological prime labels accurately while keeping the source ASCII-only.
 
-**Consequence.** The literal ASCII token remains valid Djot source until the project projection maps
-it. This is a small project-owned vocabulary, not an HTML-entity parser; add each mapping explicitly.
-Never transform raw or verbatim content, whose literal spelling is part of its meaning. The strict
-Djot gate and extension linter test the ASCII source separately from native-output projection.
+**Consequence.** The parser decodes complete character references in ordinary text. Raw and verbatim
+content retain their literal spelling.
 
-**Owner.** [djot_slide_extension_exploration.md](archive/djot_slide_extension_exploration.md)
-and a future approved language guide.
+**Owner.** `slide_lib/djot_grammar.py` and `slide_lib/djot_inline.py`.
 
 ### Historical (2026-09-08): native layout registry owned 18 layouts
 

@@ -1,7 +1,7 @@
 # djot-slides
 
-A Python toolchain for biology instructors and other educators who need editable, lecture-ready
-slides from concise Djot source, with native editable ODP and PDF output.
+Biology instructors and other educators can write lecture slides in Djot. This Python tool builds
+editable LibreOffice presentations and exports PDFs for students from the same source.
 
 ## One source, editable classroom decks
 
@@ -32,15 +32,13 @@ SVG files to the asset directory of the deck that uses them.
 [Genetics illustrations](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/genetics/README.md) and
 [Biotechnology illustrations](https://github.com/vosslab/svg-creative-tools/blob/main/illustrations/biotech/README.md)
 
-Browse [exemplars/README.md](exemplars/README.md) for seven short teaching-purpose
-decks drawn from instructor coursework. The visual index connects each example to its source,
-explains when to reuse the pattern, and includes local artwork credits and build instructions. The
-maintained table-styles deck is the companion full demo; `./build_slides.sh exemplars` builds all
-eight decks.
+Browse [exemplars/README.md](exemplars/README.md) for short teaching examples drawn from instructor
+coursework. The visual index connects each example to its source and includes pattern notes, artwork
+credits, and build instructions. Use `./build_slides.sh exemplars` to build the collection.
 
 The command-line tools let an instructor:
 
-- build one Djot deck or a lecture tree as editable ODP, PDF, or both;
+- build one Djot deck or a lecture tree as editable ODP presentations, PDFs for sharing, or both;
 - lint source and referenced assets before a build;
 - inspect capacity, title wrapping, runts, and imported-image coverage without rewriting source;
 - import a trusted ODP once, then maintain its Djot source; and
@@ -76,28 +74,28 @@ Impress.
 
 ## Quick start
 
-This macOS-focused workflow builds one existing lecture deck as an editable ODP. It needs Python
-3.12, the packages in `pip_requirements.txt`, and LibreOffice Impress. `brew bundle` installs the
-normal Homebrew build and verification tools; the pinned Jotdown validator is a separate dependency
-for strict-Djot acceptance. Complete details are in
-[docs/INSTALL.md](docs/INSTALL.md).
+Build a short deck on in vitro DNA synthesis and PCR with the included files. Run these commands
+in Bash from the repository root on macOS. For Python 3.12 setup, see
+[docs/INSTALL.md](docs/INSTALL.md#install-tools).
 
 ```bash
 brew bundle
 source source_me.sh && python3 -m pip install -r pip_requirements.txt
 npm ci
 source source_me.sh && python3 deck_tools.py build \
-  genetics/LECT01/djot/lect01b-genetic_disorders.djot --format odp
+  exemplars/exemplar_02_text_explanations.djot --format odp
 ```
 
-The command writes `output/odp/lect01b-genetic_disorders.odp`, which you can open and edit in
-LibreOffice Impress. Use `--format pdf` or `--format all` when a PDF is needed.
+Open `output/odp/exemplar_02_text_explanations.odp` in LibreOffice Impress. Look for **In Vitro DNA
+Synthesis** on the first slide and check that you can select and edit the body text. Use
+`--format all` to also create `output/pdf/exemplar_02_text_explanations.pdf` for viewing.
 
 ## What Djot source looks like
 
-Layouts and slots make a slide's teaching structure visible in source. This small excerpt creates a
-titled panel with three flat definition bullets; the full 23-slide deck is
+Layouts and slots make a slide's teaching structure visible in source. This excerpt creates a
+titled panel with three definition bullets. See the full source at
 [genetics/LECT01/djot/lect01b-genetic_disorders.djot](genetics/LECT01/djot/lect01b-genetic_disorders.djot).
+Building that lecture requires local PNG assets.
 See [docs/slide-specs/DJOT_SLIDE_SYNTAX.md](docs/slide-specs/DJOT_SLIDE_SYNTAX.md) for the complete authoring reference.
 
 ```djot
@@ -112,18 +110,16 @@ See [docs/slide-specs/DJOT_SLIDE_SYNTAX.md](docs/slide-specs/DJOT_SLIDE_SYNTAX.m
 - Diseases may cause disorders, and disorders can lead to diseases.
 ```
 
-Run a fast structural check while authoring:
+Use lint to check slide structure and referenced assets before building.
 
 ```bash
-source source_me.sh && python3 deck_tools.py lint genetics/LECT04/
+source source_me.sh && python3 deck_tools.py lint exemplars/exemplar_02_text_explanations.djot
 ```
 
-Build the complete Genetics corpus with `./build_slides.sh genetics`, or only Lecture 04 with
-`./build_slides.sh genetics/LECT04/`.
-
-For the pinned native-Djot acceptance lane, run Jotdown before the same semantic lint as described
-in [docs/USAGE.md](docs/USAGE.md). Fast lint checks source and referenced assets; it does not prove
-visual layout, editable Office output, or attended animation playback.
+Open the exported deck to check layout and editability. With local course assets in place, build
+all Genetics lectures with `./build_slides.sh genetics` or Lecture 04 with
+`./build_slides.sh genetics/LECT04/`. Decks that use private course URLs also need a local
+configuration file. See [docs/INSTALL.md](docs/INSTALL.md#local-course-links).
 
 ## Bring forward trusted decks
 
@@ -161,6 +157,8 @@ Start here:
 - [docs/slide-specs/VOICE_GUIDE.md](docs/slide-specs/VOICE_GUIDE.md) - authoritative wording and voice preservation.
 - [docs/slide-specs/PEDAGOGY_GUIDE.md](docs/slide-specs/PEDAGOGY_GUIDE.md) - authoritative teaching and study patterns.
 - [genetics/README.md](genetics/README.md) - lecture-organized deck inventory and corpus evidence.
+- [biol301/LECT04/djot/lect04b-polymers.djot](biol301/LECT04/djot/lect04b-polymers.djot) - BIOL 301
+  lecture on biological macromolecules.
 - [docs/ROADMAP.md](docs/ROADMAP.md) - current milestones and open acceptance gates.
 - [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) - common local setup and conversion failures.
 

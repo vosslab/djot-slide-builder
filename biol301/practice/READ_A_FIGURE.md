@@ -9,7 +9,9 @@ measured its activity at different pH values using denatured hemoglobin at 60 &d
 x-axis shows pH, and the y-axis shows relative activity (%). Each dot is the mean of three
 measurements. The bars show standard deviations.
 
-![Cupincin activity versus pH in panel A and versus temperature in panel B. A text version of panel A follows.](../LECT11/djot/assets/lect11b-enzymes/sreedhar-2016-cupincin-activity-fig5.png)
+![Cupincin activity versus pH in panel A and versus temperature in panel B. A text version of panel A follows.](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0152819.g005&size=large)
+
+For offline use, see the same figure on page 5 of the Thursday figures student packet.
 
 Figure &copy; 2016 Roopesh Sreedhar and Purnima Kaul Tiku.
 [PLOS ONE, Fig. 5](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0152819#pone-0152819-g005).
