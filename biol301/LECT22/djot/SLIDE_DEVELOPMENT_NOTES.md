@@ -9,10 +9,11 @@ Djot decks.
 
 - **22B:55.1.** `rna-density-cutoffs.drawn.svg` shows equal-scale sections through stacked
   adenines A766 and A767 of 23S rRNA (chain 0 in the _Haloarcula marismortui_ 50S subunit).
-  Ban et al. (2000) supplied the CC0 coordinates and model-weighted 2Fo-Fc validation
-  coefficients. The coordinates orient one section. Reflections finer than 5.0 or 2.5 Å are
-  excluded before Fourier transformation, and both sections contour at 1.5 times their own
-  full-cell RMS variation. Each view covers 10 × 8 Å with a 2 Å scale bar.
+  The CC0 coordinates deposited by Ban et al. (2000) for PDB 1FFK orient the shared section.
+  The maps use model-weighted 2Fo–Fc coefficients from the wwPDB validation archive for 1FFK.
+  Reflections finer than 5.0 or 2.5 Å are excluded before Fourier transformation, and both
+  sections contour at 1.5 times their own full-cell RMS variation. Each view covers 10 × 8 Å
+  with a 2 Å scale bar.
   [PDB 1FFK](https://www.rcsb.org/structure/1FFK),
   [coordinate file](https://files.rcsb.org/download/1FFK.cif.gz),
   [validation coefficients](https://files.rcsb.org/pub/pdb/validation_reports/ff/1ffk/1ffk_validation_2fo-fc_map_coef.cif.gz).

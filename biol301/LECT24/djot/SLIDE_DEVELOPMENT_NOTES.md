@@ -58,16 +58,21 @@ blocks within the displayed region.
 
 ## Active artwork credit inventory
 
-The 24B entries use source slide numbers. The 24C entries use headings and filenames. Artwork
+The 24B entries use current Djot slide numbers. The 24C entries use headings and filenames. Artwork
 credits identify image sources; concept readings, activity data, and factual references remain
 separate. Course diagrams without documented individual creator or license are credited as course
 artwork only.
 
-- **24B course diagrams:** Slides 10, 20, 22-25, 32, 35, 38-39, 43-45, 47-48, 51, and 56-63 use course artwork. The ten active 2026 trp/lac schematics were newly authored by OpenAI Codex for BIOL 301 with `svg-creative-tools/illustrations/biol301/operons.py` and `svg_tools/operons.py`; the legacy artwork remains in the asset folder. Their concepts follow [OpenStax section 16.2](https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation) and [Brown](https://www.ncbi.nlm.nih.gov/sites/books/NBK21115/?report=classic), which are concept sources, not figure licenses. The reproducibility and comparison records are in `_temp/recording/operons/report.md`; no personal license grant is asserted. The diagrams use schematic geometry, a single operator, and relative RNA counts; the lac-on state leaves CAP and glucose unspecified. The prediction graphics leave answers unassigned; the lactose-cleavage and X-Gal reaction drawings were authored for the course refresh, with no personal byline or license grant asserted.
-- **24B external artwork:** Slide 15 uses OpenStax Figure 16.4. Slide 33 uses Figure 16.6. Both are from OpenStax, *Biology 2e*, [book page](https://openstax.org/details/books/biology-2e), CC BY-NC-SA 4.0 (NonCommercial; ShareAlike applies to adaptations). The slide credits identify this license. Slide 36 uses Rich0's "Lac repressor protein bound to DNA," [direct Commons source](https://commons.wikimedia.org/wiki/File:Lac_repressor_protein_bound_to_DNA.png), CC BY-SA 3.0, unchanged. Slide 50 uses NEUROtiker's "X-Gal.svg," [direct Commons source](https://commons.wikimedia.org/wiki/File:X-Gal.svg), public domain as a formula ineligible for copyright, unchanged. Slide 52 uses Stefan Walkowski (Navaho), "Blue-white test," [direct Commons source](https://commons.wikimedia.org/wiki/File:Blue-white_test.jpg), CC BY-SA 4.0, unchanged.
+- **24B course diagrams:** Slides 10, 12, 19, 21–23, 30, 33, 36–37, 41–43, 45–46, 53–55, 57–60, and 66 use course artwork. The ten active 2026 trp/lac schematics were newly authored by OpenAI Codex for BIOL 301 with `svg-creative-tools/illustrations/biol301/operons.py` and `svg_tools/operons.py`; the legacy artwork remains in the asset folder. Their concepts follow [OpenStax section 16.2](https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation) and [Brown](https://www.ncbi.nlm.nih.gov/sites/books/NBK21115/?report=classic), which are concept sources, not figure licenses. The reproducibility and comparison records are in `_temp/recording/operons/report.md`; no personal license grant is asserted. The diagrams use schematic geometry, a single operator, and relative RNA counts; the lac-on state leaves CAP and glucose unspecified. The prediction graphics leave answers unassigned; the lactose-cleavage and X-Gal reaction drawings were authored for the course refresh, with no personal byline or license grant asserted.
+- **24B external artwork.** 24B:16.1 uses OpenStax Figure 16.4. 24B:31.1 uses Figure 16.6. Both are from OpenStax, *Biology 2e*, CC BY-NC-SA 4.0 (NonCommercial, with ShareAlike applying to adaptations). The slide credits identify this license. [OpenStax book page](https://openstax.org/details/books/biology-2e).
+  - **24B:34.1** uses Rich0's unchanged "Lac repressor protein bound to DNA," CC BY-SA 3.0. [Commons source](https://commons.wikimedia.org/wiki/File:Lac_repressor_protein_bound_to_DNA.png).
+  - **24B:48.1** uses Stefan Walkowski's (Navaho) unchanged "Blue-white test," CC BY-SA 4.0. [Commons source](https://commons.wikimedia.org/wiki/File:Blue-white_test.jpg).
+  - **24B:65.1** uses NEUROtiker's unchanged "X-Gal.svg," public domain as a formula ineligible for copyright. [Commons source](https://commons.wikimedia.org/wiki/File:X-Gal.svg).
 - **24C course diagrams:** The active `splice24-*` drawings credit Neil R. Voss, CC BY 4.0.
+  The original credit is recorded in `_temp/biol301_refresh/public/full/24Csplice/notes.md`.
   The `enhance24-matching-genes.svg` geometry and labels were authored by OpenAI Codex for
   BIOL 301. Its exercise data credit Neil R. Voss, Biology Problems, CC BY 4.0.
+  The original artwork and exercise-data credits are recorded in `_temp/biol301_refresh/public/full/24Cenhancer/notes.md`.
   [Biology Problems exercise source](https://biologyproblems.org/),
   [license](https://biologyproblems.org/license/).
 - **24C chromatin diagrams:** *Euchromatin and Heterochromatin*, *Histone Acetylation*,
@@ -118,17 +123,17 @@ Figure 6.21, credited to A. Rao, K. Ryan, A. Tag, J. Hawkins, and S. Fletcher of
 OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). The superseded `feedback-inhibition-openstax-6-21.jpg`
 and the earlier `feedback-inhibition.svg` remain in the 24B assets.
 
-The two compact comparisons on slides 15 and 33 use exact extractions from
+The two compact comparisons at 24B:16.1 and 24B:31.1 use exact extractions from
 `biol301/old/OpenStax/biology-2e/16-2-prokaryotic-gene-regulation.docx`, section 16.2 of OpenStax
-_Biology 2e_. Slide 15 uses source Figure 16.4, extracted from `word/media/rId28.so`
-(`a64c984eece547f6695c83d7e8ce6c4e0a16fba47d8d854db350094398d1a093`); slide 33 uses source Figure
+_Biology 2e_. Slide 16 uses source Figure 16.4, extracted from `word/media/rId28.so`
+(`a64c984eece547f6695c83d7e8ce6c4e0a16fba47d8d854db350094398d1a093`). Slide 31 uses source Figure
 16.6, extracted from `word/media/rId51.so`
 (`3d88f9902c6caa14bad246009f34f879d7dd569c31f1061f24cf9df4f0e041d8`). Both SHA-256 digests match
 `_temp/biol301_refresh/book-contact/figure_index.tsv`. The local OpenStax 2026 PDF identifies the
-textbook content as CC BY-NC-SA 4.0; both slides retain a visible OpenStax attribution, license, and
-free-access credit, plus an unchanged-extraction notice. The captions carry no separate third-party figure credit. The slide 15 guide
+textbook content as CC BY-NC-SA 4.0. Both slides retain a visible OpenStax attribution, license, and
+free-access credit, plus an unchanged-extraction notice. The captions carry no separate third-party figure credit. The slide 16 guide
 follows the source image's top-to-bottom order: tryptophan activates the repressor as a corepressor,
-then its absence leaves the repressor inactive and transcription unblocked. The slide 33 guide
+then its absence leaves the repressor inactive and transcription unblocked. The slide 31 guide
 separates allolactose relief of repression from CAP-cAMP support for transcription, and notes that
 CAP-cAMP does not remove the repressor block in the fourth panel.
 
@@ -188,7 +193,7 @@ Students Questions." Read the slides for their stated scope: the enhancer puzzle
 prediction exercise, and the OpenStax readings do not document every legacy mechanism or
 illustration.
 
-The blue-white plate on 24B slide 52 uses the unchanged 800 x 800 direct Commons original, SHA-256 `bd744b4926647392277eecdb6691f9d95ccae97a99f304eca0bab25b1cb65327`, by Stefan Walkowski (Navaho), CC BY-SA 4.0. The former 1280-pixel local derivative is retained but is no longer placed because its transformation was not established. See `_temp/recording/2425/report.md`.
+The blue-white plate at 24B:48.1 uses the unchanged 800 x 800 direct Commons original, SHA-256 `bd744b4926647392277eecdb6691f9d95ccae97a99f304eca0bab25b1cb65327`, by Stefan Walkowski (Navaho), CC BY-SA 4.0. The former 1280-pixel local derivative is retained but is no longer placed because its transformation was not established. See `_temp/recording/2425/report.md`.
 
 ## Day 24 course-pass placement and credits
 

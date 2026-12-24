@@ -12,7 +12,7 @@ For figure replacement and source matching, see
 | Need | Tool | Best output |
 | --- | --- | --- |
 | Molecules, reactions, Fischer/Haworth projections | Ferrum Chemical Forge | CDML plus finished SVG |
-| Protein from PDB/mmCIF coordinates | goodsell-oxillustrate-rs | WebP with scene JSON |
+| Protein from PDB/mmCIF coordinates | goodsell-oxillustrate-rs | Editable SVG or WebP with scene JSON |
 | A protein motion aid | protein-structure-animator | Animated WebP plus inputs and command |
 | Enzymes, cells, membranes, and teaching schematics | svg-creative-tools | SVG recipe plus `.drawn.svg` |
 | A fixed BPQ item with its prompt, data, choices, figure, and key | `~/nsh/PROBLEMS/biology-problems/problems/biochemistry-problems/electrophoresis/` | One preserved question variant, such as LECT04C |
@@ -135,6 +135,41 @@ The lecture scene colors alpha and beta chains separately and highlights hemes. 
 [LECT03 development notes](../../biochem/LECT03/djot/SLIDE_DEVELOPMENT_NOTES.md) for the local
 mmCIF alternative and canvas handling. Keep the coordinate source (or its PDB ID and URL),
 assembly, scene JSON, and command as provenance.
+
+### BIOL 301 sodium–potassium pump
+
+Use the [8D3W scene](../../biol301/LECT09/djot/assets/lect09c-membranes_2/pump-8d3w.json)
+to reproduce the cytoplasm-open pump projection. Save [8D3W.cif](https://files.rcsb.org/download/8D3W.cif)
+as `_temp/8D3W.cif` before running this offline example. The scene selects assembly 1, model 1.
+
+```bash
+test -s _temp/8D3W.cif || { printf 'Place 8D3W.cif in _temp/ first.\n' >&2; exit 1; }
+out="$(mktemp -d "$PWD/_temp/8d3w.XXXXXX")"
+scene=biol301/LECT09/djot/assets/lect09c-membranes_2/pump-8d3w.json
+illustrate="$HOME/nsh/RUST/goodsell-oxillustrate-rs/target/release/illustrate"
+"$illustrate" _temp/8D3W.cif --style vector --lighting flat --outlines depth \
+  --keep-hidden --scene "$scene" --metadata "$out/8D3W.json" --output "$out/8D3W.svg"
+printf '%s  %s\n' \
+  abd3698341ca73e4de6cf37908f21dbc24a64ebfe8d82c6313ff2ae5e995f042 "$out/8D3W.svg" \
+  | shasum -a 256 -c -
+```
+
+The hash is for `illustrate 26.12.0`. The vector style retains the editable disks, including
+covered disks with `--keep-hidden`. The `goodsell` style produces raster output. The scene
+registers the membrane helices to 8D3U so the states share a view and scale. Combine colored
+disks by subunit and α3 lobe, close small gaps, and smooth the edges into editable curves.
+Draw the access route, ions, and ATP chemistry as separate schematic layers. Compare with the
+[finished Step 1](../../biol301/LECT09/djot/assets/lect09c-membranes_2/sodium-potassium-cutaway-01.drawn.svg)
+and the [structure paper](https://doi.org/10.1038/s41467-022-32990-x).
+`output/biol301_artwork/pump-sources.zip` includes `simplify.py` and the raw files to regenerate
+the five bases offline with OpenCV and NumPy and tune the smoothing parameters.
+
+The six human Goodsell-derived drawings keep the membrane in the same place as the pump changes
+shape. Sites I and II bind Na+ in one shape and K+ in another. Site III binds only Na+ in this
+cycle. Ions are not explicit in these five human structures. The
+09C:18 `pump-binding-sites.drawn.svg` compares modeled ion centers from 3WGU (pig) and 2ZXE
+(shark). Use the paired view to ask students to infer the one net positive charge moved out per ATP
+and connect the cycle to the electrochemical gradient. The cutaways, ions, and arrows are schematic.
 
 ## Protein motion aids
 

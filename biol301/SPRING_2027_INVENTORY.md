@@ -47,32 +47,52 @@ under **Printable companions** in the local instructor calendar. The optional
 ## Open Lecture Content
 
 One authoritative set of Open Lecture Content spans 63 academic and ten writing masters. The 73
-masters contain 1,386 image placements, including 1,367 visible and 19 hidden. The academic decks
-account for 1,354 placements, including 1,335 visible and 19 hidden. The writing decks add 32
-visible placements. The placements include repeats and use 1,169 distinct asset hashes. The catalog
-has 1,268 evidence components and 83 hashes with multiple components. The 99-source snapshot,
-including the 26 logistics decks, has 3,356 physical slides and 1,516 image placements. The
+masters contain 1,387 image placements, including 1,368 visible and 19 hidden. The academic decks
+account for 1,355 placements, including 1,336 visible and 19 hidden. The writing decks add 32
+visible placements. The placements include repeats and use 1,171 distinct asset hashes. The catalog
+has 1,288 evidence components and 97 hashes with multiple components. The 99-source snapshot,
+including the 26 logistics decks, has 3,356 physical slides and 1,517 image placements. The
 placement reconciliation found no missing, unmatched, stale, or unresolved records.
 
-The December 24 collection contains 139 figure files at 160 placements in 39 academic decks,
-including one hidden repeat. It includes 135 drawn SVGs, three SVGs with embedded images, and one
-retained transmission electron micrograph as a JPEG. Open `output/biol301_artwork/index.html`
+The December 24 collection contains 147 figure files in 170 placements, including one hidden
+placement, across 164 distinct slides in 39 academic decks and 22 lecture days. It includes 143
+drawn SVGs, three SVGs with embedded images, and one retained transmission electron micrograph as
+a JPEG. Open `output/biol301_artwork/index.html`
 to see the figures, credits, and slide locations. Download the files from
 `output/biol301_artwork/editable-figures.zip`. The
 [workstream plan](../docs/active_plans/workstreams/biol301_open_lecture_content.md#course-artwork)
 describes the review and teaching purpose. Keep suitable noncommercial (NC) figures. The current
 placement audit includes 118 visible and four hidden NC uses across 101 distinct hashes. The
-earlier audit counted 141 visible uses.
+earlier audit counted 141 visible uses. On 09C:11, students compare K+ movement through the
+channel and pump under the same gradient at 0 mV and identify which arrow needs ATP. Slides
+09C:12-17 show six pump steps based on five conformations, with pauses before Steps 3 and 5.
+The six human Goodsell-derived drawings keep the membrane in the same place as the pump changes
+shape. Sites I and II bind Na+ in one shape and K+ in another. Site III binds only Na+ in this
+cycle. The new
+09C:18 `pump-binding-sites.drawn.svg` compares modeled ion centers from 3WGU (pig) and 2ZXE
+(shark), so students can infer one net positive charge out per ATP and connect the cycle to the
+electrochemical gradient. The three-page handout puts the binding comparison before the cycle and
+method. The source ZIP now includes the binding-site data. The course team used
+`goodsell-oxillustrate-rs` in vector mode to project the PDB structures. These five human
+models contain no modeled Na+ or K+. The six cutaways use schematic ion symbols. See
+`output/biol301_artwork/protein-schematics.pdf`, `output/biol301_artwork/pump-sources.zip`, and
+the worked 8D3W recipe in [BIOCHEMISTRY_IMAGE_TOOLS.md](../docs/slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md).
 
-The three units have 17 illustrated checks in 17 lecture decks. Eight adapt BPQ
-questions and nine are original BIOL 301 cases inspired by textbook learning targets. Sixteen
-fit within live teaching blocks. The 14D18 check is optional after class. Sixteen use click
-feedback, including 15B10 and 14D18. The tRNA check advances from 22C26 through 22C27 to feedback
-on 22C28. The 14D18 model traces carbon from CO2 to net G3P and oxygen from water to released O2.
-It also shows the carrier exchange between the light reactions and the Calvin cycle. The offline
-self-check, figure guide, and figure ZIP use the same new model in `output/biol301_knowledge_checks/`.
-The 14C3/4 proton drawing challenge is a separate warm-up. For timing and sources, use the
-development notes linked by date below and the [teaching guide](SPRING_2027_TEACHING_GUIDE.md).
+The three units have 18 illustrated checks in 18 lecture decks. Eight adapt BPQ
+questions and nine are original BIOL 301 cases inspired by textbook learning targets. The
+coordinate-based 09C18 self-check asks students which pump sites are shared and how site III
+changes the charge tally, then reveals feedback. It appears in the offline
+`output/biol301_knowledge_checks/index.html#pump-sites` after 07D and before 11B. Seventeen checks
+fit within live teaching blocks. The 14D18 check is optional after class. Seventeen answers use
+click feedback, with the 22C27 tRNA divider before feedback on 22C28. The 09C18 prompt gives
+students 15 seconds to write and 15 seconds to compare before feedback. The 14D18 model traces
+carbon from CO2 to net G3P and oxygen from water to released O2. It also shows the carrier exchange
+between the light reactions and the Calvin cycle. The offline self-check, six-page figure guide,
+and ZIP of 18 SVG figures, including two sealed views and the paired close-up from 09C:13, 16,
+and 18, are in
+`output/biol301_knowledge_checks/`. The 14C3/4 proton drawing challenge is a separate warm-up.
+For timing and sources, use the development notes linked by date below and the
+[teaching guide](SPRING_2027_TEACHING_GUIDE.md).
 
 [artwork_evidence.tsv](artwork_evidence.tsv) is the authoritative artwork evidence catalog.
 The credit workflow rebuilds the public `output/biol301_image_credits.html` and per-master

@@ -19,13 +19,14 @@ The editorial pass spans 63 academic and ten writing masters. The academic decks
 physical slides, including 2,520 visible and 22 hidden. The writing decks contain 320 physical
 slides, including 306 visible and 14 hidden. The 26 introductory and announcement decks contain
 494 slides for course logistics. Some announcements still have placeholders. The latest 99-source
-snapshot has 3,356 physical slides and 1,516 image placements. The 26 logistics decks account for
+snapshot has 3,356 physical slides and 1,517 image placements. The 26 logistics decks account for
 130 of those placements, with four shared course illustrations and one class QR per deck.
 
-The 73 academic and writing masters contain 1,386 image placements, including 1,367 visible and
-19 hidden. Academic masters have 1,354 placements and writing masters have 32. Counts include
-repeated uses. The [artwork evidence catalog](../../../biol301/artwork_evidence.tsv) records
-1,169 distinct asset hashes and 1,268 evidence components. Of those hashes, 83 have
+The 73 academic and writing masters contain 1,387 image placements, including 1,368 visible and
+19 hidden. Academic masters have 1,355 placements, including 1,336 visible and 19 hidden, and
+writing masters have 32 visible placements. Counts include repeated uses. The
+[artwork evidence catalog](../../../biol301/artwork_evidence.tsv) records 1,171 distinct asset
+hashes and 1,288 evidence components. Of those hashes, 97 have
 multiple components. The credit reconciliation found no missing, unmatched, stale, or unresolved
 records. The workflow generates `output/biol301_image_credits.html` and per-master Markdown
 reports in `output/biol301_credits/`. Use `output/biol301_credits/placement_audit.tsv` for private
@@ -83,9 +84,10 @@ evidence and adapted components to their sources. Check readability in a placeme
 using labels and shapes as well as color. The
 [image replacement checklist](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) covers this review.
 
-The collection spans 139 figure files at 160 placements in 39 academic decks, including one
-hidden repeat. It contains 135 drawn SVGs, three SVGs with embedded images, and one retained TEM
-image as a JPEG. The sarcomere model shows how overlap changes while filament lengths stay fixed.
+The collection spans 147 figure files in 170 placements, including one hidden placement, across
+164 distinct slides in 39 academic decks and 22 lecture days. It contains 143 drawn SVGs, three
+SVGs with embedded images, and one retained TEM image as a JPEG. The sarcomere model shows how
+overlap changes while filament lengths stay fixed.
 A pair of tracheal cilia micrographs lets students distinguish surface from section evidence.
 A matched pair of ribosome density views asks where two stacked bases can be distinguished.
 Browse `output/biol301_artwork/index.html` and download
@@ -93,14 +95,32 @@ Browse `output/biol301_artwork/index.html` and download
 The review covers source placements and standalone figures, with targeted provenance comparisons.
 Review timing, readability, and interaction in assembled decks before release.
 
+In 09C:11, compare K+ movement through the channel and pump under the same gradient at 0 mV, and
+ask which arrow needs ATP. Slides 09C:12-17 present six pump steps based on five conformations,
+with pauses before Steps 3 and 5. The six human Goodsell-derived drawings keep the membrane in
+the same place as the pump changes shape. Sites I and II bind Na+ in one shape and K+ in another.
+Site III binds only Na+ in this cycle. The new
+`pump-binding-sites.drawn.svg` placement on 09C:18 compares modeled ion centers from 3WGU (pig)
+and 2ZXE (shark). Have students infer that each ATP moves one net positive charge out and connect
+the cycle to the electrochemical gradient. The three-page handout presents the binding
+comparison, then the cycle, then the method. The course team used `goodsell-oxillustrate-rs` in
+vector mode to project the PDB structures. The source ZIP now includes the binding-site data. The
+five human models contain no modeled Na+ or K+. The six cutaways use schematic ion symbols. See
+`output/biol301_artwork/protein-schematics.pdf`, `output/biol301_artwork/pump-sources.zip`, and
+the worked 8D3W recipe in
+[BIOCHEMISTRY_IMAGE_TOOLS.md](../../slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md).
+
 ## Illustrated knowledge checks
 
-Seventeen illustrated checks span 17 lecture decks across all three units. Teach 16 within the
+Eighteen illustrated checks span 18 lecture decks across all three units. Teach 17 within the
 timed blocks and offer 14D18 as an optional after-class self-check. Give students time to commit
-and point to evidence. Sixteen answers appear on a click, including the synapse answer on 15B10
-and the optional 14D18 answer. For tRNA, advance from 22C26 through the divider on 22C27 to the
-feedback on 22C28. The offline checks, figure archive, guide, and proton-flow handouts are in
-`output/biol301_knowledge_checks/`.
+and point to evidence. Seventeen answers appear on a click, including the synapse answer on 15B10
+and the optional 14D18 answer. The 09C18 coordinate-based offline self-check asks which pump sites
+are shared and how site III changes the charge tally, then reveals feedback. It appears after 07D
+and before 11B at `output/biol301_knowledge_checks/index.html#pump-sites`. Give students 15 seconds
+to write and 15 seconds to compare before feedback. For tRNA, advance from 22C26 through the
+divider on 22C27 to the feedback on 22C28. The offline checks, figure archive, guide, and
+proton-flow handouts are in `output/biol301_knowledge_checks/`.
 
 - Eight BPQ adaptations cover sweat evaporation (02C9), cell junctions (07D10), branch-specific
   enzyme inhibition (11B73), glycolysis intermediates (11C24), fermentation evidence (12C4), the
@@ -111,6 +131,9 @@ feedback on 22C28. The offline checks, figure archive, guide, and proton-flow ha
   and the source of O2 (14D18), predict binding after transmitter release stops (15B10),
   distinguish chromosome count from genome size (17B11), predict the loss of allosteric
   inhibition (24B10), and trace phosphate after a kinase stops (25B9).
+
+The six-page `figure-guide.pdf` and 18-SVG `course-figures.zip` include two sealed pump views and
+the paired close-up from 09C:13, 09C:16, and 09C:18.
 
 On the separate 14C3/4 warm-up, have students correct the arrows before connecting downhill H+
 flow to ATP synthesis.

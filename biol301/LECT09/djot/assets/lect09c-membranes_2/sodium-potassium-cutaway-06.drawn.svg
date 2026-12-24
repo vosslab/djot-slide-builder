@@ -1,107 +1,155 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="55 2 978 551" role="img" aria-labelledby="figure-title figure-desc" font-family="Atkinson Hyperlegible Next" width="978" height="551">
-  <title id="figure-title">The pump releases potassium into the cytoplasm</title>
-  <desc id="figure-desc">The pocket opens only to the cytoplasm and releases two potassium ions there. The three sodium ions stay outside on the right. The illustration is a schematic cutaway.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="75 2 821 460" role="img" aria-labelledby="pump-title pump-description" width="821" height="460">
+  <title id="pump-title">6. Potassium is released into the cytoplasm</title>
+  <desc id="pump-description">The cutaway reopens to the cytoplasm at left. Shared recesses I and II are empty after both potassium ions are released into the cytoplasm. All three sodium ions remain outside. Protein projected from PDB 8D3V. The cutaway, enlarged binding sites, particles, bilayer, and reaction symbols are schematic.</desc>
+  <metadata>Coordinate data: https://www.rcsb.org/structure/8D3V, Nguyen et al. (2022),
+  CC0 1.0. Course illustration: BIOL 301 course team.
+  Binding-site identity from sodium-bound homolog https://www.rcsb.org/structure/3WGU and potassium-bound homolog https://www.rcsb.org/structure/2ZXE (CC0 1.0). The enlarged positions show schematic site occupancy.</metadata>
   <defs>
-    <linearGradient id="membrane-core">
-      <stop offset="0" stop-color="#CEEBFD"/>
-      <stop offset=".5" stop-color="#EEEEEE"/>
-      <stop offset="1" stop-color="#CEEBFD"/>
-    </linearGradient>
-    <linearGradient id="pump-section" x1=".24" y1="0" x2=".70" y2="1">
-      <stop offset="0" stop-color="#FFDFCC"/>
-      <stop offset=".57" stop-color="#FFAE80"/>
-      <stop offset="1" stop-color="#E3CCBF"/>
-    </linearGradient>
-    <linearGradient id="domain-light" x1=".20" y1="0" x2=".8" y2="1">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#B74300" stop-opacity=".12"/>
-    </linearGradient>
     <g id="lipid">
-      <path d="M7 -3 C20 -8 30 -4 39 -5 S53 -12 64 -9                M7 4 C19 7 29 6 38 10 S52 9 60 5" fill="none" stroke="#076DAD" stroke-opacity=".64" stroke-width="2.5" stroke-linecap="round"/>
-      <circle r="10" fill="#84CDFA" stroke="#043E62" stroke-width="1.6"/>
-      <path d="M-5 -3 Q-4 -6 .4 -6" fill="none" stroke="#FFFFFF" stroke-opacity=".82" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M7-2Q19-7 29-4T47-3 M7 3Q17 7 29 5T44 6" fill="none" stroke="#076DAD" stroke-opacity=".50" stroke-width="1.7" stroke-linecap="round" />
+      <circle r="7.4" fill="#CEEBFD" stroke="#076DAD" stroke-width="1.55" />
+      <path d="M-3 0Q-3.7-3.5 0-3.6" fill="none" stroke="#FFFFFF" stroke-width="1.25" stroke-linecap="round" />
     </g>
-    <path id="pump-outline" d="M453 177 C491 153 523 168 550 164 C580 153 609 168 621 187 C652 190 683 208 691 231 C710 255 701 277 698 298 C704 327 703 349 684 363 C662 390 636 399 607 393 C586 411 561 417 534 406 C508 418 491 410 472 400 C452 399 436 420 427 443 C418 469 392 491 363 482 C335 477 316 452 322 428 C322 399 357 390 356 368 C356 358 361 353 371 349 C403 338 419 348 448 355 C479 364 519 362 539 345 C564 332 578 309 575 286 C572 261 552 248 532 253 C509 252 515 226 486 225 C458 220 453 244 435 243 C416 242 398 235 375 231 C381 199 409 184 428 186 C437 183 442 179 453 177 Z" fill-rule="evenodd" clip-rule="evenodd"/>
-    <clipPath id="pump-clip"><use href="#pump-outline"/></clipPath>
     <g id="sodium">
-      <circle r="23" fill="#CEEBFD" stroke="#043E62" stroke-width="2.8"/>
-      <path d="M-13 -11 Q-8 -17 0 -17" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linecap="round"/>
-      <text y="7.5" text-anchor="middle" font-size="23" font-weight="700" fill="#043E62">Na⁺</text>
+      <circle r="19.5" fill="#CEEBFD" stroke="#043E62" stroke-width="2.4" />
+      <path d="M-11-10Q-9-14-4-15" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" />
+      <text y="6.7" text-anchor="middle" fill="#043E62" font-size="20">Na⁺</text>
     </g>
     <g id="potassium">
-      <path d="M-16 -22 H16 L22 -16 V16 L16 22 H-16 L-22 16 V-16 Z" fill="#CCFFF5" stroke="#004D3E" stroke-width="2.8"/>
-      <path d="M-16 -12 L-11 -17 H2" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linecap="round"/>
-      <text y="7.5" text-anchor="middle" font-size="25" font-weight="700" fill="#004D3E">K⁺</text>
+      <rect x="-17" y="-17" width="34" height="34" rx="4.2" fill="#FFFFFF" stroke="#004D3E" stroke-width="2.65" />
+      <rect x="-13.5" y="-13.5" width="27" height="27" rx="2" fill="#CCFFF5" />
+      <text y="6.7" text-anchor="middle" fill="#004D3E" font-size="20">K⁺</text>
     </g>
-    <path id="phosphate" d="M0 -17 L14.7 -8.5 V8.5 L0 17 L-14.7 8.5 V-8.5 Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.4"/>
-    <marker id="sodium-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10">
-      <path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#043E62"/>
+    <path id="phosphate-form" d="M-15.5-8.5 0-17.7 15.5-8.5V8.5L0 17.7-15.5 8.5Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.15" />
+    <g id="phosphate">
+      <use href="#phosphate-form" />
+      <text y="6.7" text-anchor="middle" fill="#460A5C" font-size="20">P</text>
+    </g>
+    <g id="inorganic-phosphate">
+      <use href="#phosphate-form" />
+      <text y="5.7" text-anchor="middle" fill="#460A5C" font-size="19">P<tspan baseline-shift="sub" font-size="13">i</tspan>
+      </text>
+    </g>
+    <g id="atp">
+      <rect x="-29" y="-15" width="58" height="30" rx="15" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.1" />
+      <text y="6.6" text-anchor="middle" fill="#460A5C" font-size="20">ATP</text>
+    </g>
+    <g id="adp">
+      <rect x="-29" y="-15" width="58" height="30" rx="15" fill="#FFFFFF" stroke="#460A5C" stroke-width="2.1" />
+      <text y="6.6" text-anchor="middle" fill="#460A5C" font-size="20">ADP</text>
+    </g>
+    <marker id="sodium-head" markerWidth="15" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 15 14">
+      <path d="M1 1 14 7 1 13 4 7Z" fill="#043E62" />
     </marker>
-    <marker id="potassium-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10">
-      <path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#004D3E"/>
+    <marker id="potassium-head" markerWidth="15" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 15 14">
+      <path d="M1 1 14 7 1 13 4 7Z" fill="#004D3E" />
     </marker>
-    <marker id="phosphate-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10">
-      <path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#460A5C"/>
+    <marker id="phosphate-head" markerWidth="15" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 15 14">
+      <path d="M1 1 14 7 1 13 4 7Z" fill="#460A5C" />
     </marker>
   </defs>
-  <g id="bilayer">
-    <path d="M438 15 H598 V212 H438 Z M438 368 H598 V539 H438 Z" fill="url(#membrane-core)"/>
-    <use href="#lipid" x="438" y="24"/>
-    <use href="#lipid" transform="translate(598 24) scale(-1 1)"/>
-    <use href="#lipid" x="438" y="48"/>
-    <use href="#lipid" transform="translate(598 48) scale(-1 1)"/>
-    <use href="#lipid" x="438" y="72"/>
-    <use href="#lipid" transform="translate(598 72) scale(-1 1)"/>
-    <use href="#lipid" x="438" y="96"/>
-    <use href="#lipid" transform="translate(598 96) scale(-1 1)"/>
-    <use href="#lipid" x="438" y="120"/>
-    <use href="#lipid" transform="translate(598 120) scale(-1 1)"/>
-    <use href="#lipid" x="438" y="144"/>
-    <use href="#lipid" transform="translate(598 144) scale(-1 1)"/>
-    <use href="#lipid" x="438" y="168"/>
-    <use href="#lipid" transform="translate(598 168) scale(-1 1)"/>
-    <use href="#lipid" x="438" y="192"/>
-    <use href="#lipid" transform="translate(598 192) scale(-1 1)"/>
-    <use href="#lipid" x="438" y="386"/>
-    <use href="#lipid" transform="translate(598 386) scale(-1 1)"/>
-    <use href="#lipid" x="438" y="410"/>
-    <use href="#lipid" transform="translate(598 410) scale(-1 1)"/>
-    <use href="#lipid" x="438" y="434"/>
-    <use href="#lipid" transform="translate(598 434) scale(-1 1)"/>
-    <use href="#lipid" x="438" y="458"/>
-    <use href="#lipid" transform="translate(598 458) scale(-1 1)"/>
-    <use href="#lipid" x="438" y="482"/>
-    <use href="#lipid" transform="translate(598 482) scale(-1 1)"/>
-    <use href="#lipid" x="438" y="506"/>
-    <use href="#lipid" transform="translate(598 506) scale(-1 1)"/>
-    <use href="#lipid" x="438" y="530"/>
-    <use href="#lipid" transform="translate(598 530) scale(-1 1)"/>
-  </g>
-  <g id="pump">
-    <use href="#pump-outline" fill="url(#pump-section)"/>
-    <g clip-path="url(#pump-clip)" fill="url(#domain-light)" stroke="#935D00" stroke-opacity=".32" stroke-width="2">
-      <path d="M372 234 C412 192 452 190 490 184 C515 179 523 188 547 181                C576 172 593 181 621 202 C600 207 581 206 560 203                C506 214 447 189 413 238 C393 252 382 259 372 234 Z"/>
-      <path d="M618 194 C663 198 696 226 690 258 C685 278 680 286 680 309                C682 323 681 337 665 350 C637 370 621 375 608 393                C627 362 661 339 657 307 C654 273 679 257 667 233                C654 208 639 210 618 194 Z"/>
-      <path d="M349 410 C365 399 381 401 392 390 C403 378 420 373 443 379                C469 389 479 380 495 371 C515 362 536 361 548 371                C516 378 508 403 481 399 C450 392 426 413 420 438                C409 467 375 482 352 465 C328 451 330 425 349 410 Z"/>
-      <path d="M567 392 C581 385 588 369 605 357 C619 345 628 343 638 341                C633 365 607 386 587 397 C575 404 564 405 552 405 Z"/>
-      <path d="M368 435 C380 421 403 418 412 407                M474 187 C490 187 502 183 517 184                M627 376 C644 365 654 358 662 346" fill="none" stroke="#FFFFFF" stroke-opacity=".58" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" font-weight="700">
+    <g id="bilayer">
+      <path d="M432 13H556V452H432Z" fill="#CEEBFD" fill-opacity=".32" />
+      <use href="#lipid" transform="translate(432 21) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 41) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 61) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 81) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 101) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 121) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 141) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 161) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 181) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 201) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 221) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 241) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 261) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 281) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 301) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 321) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 341) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 361) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 381) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 401) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 421) scale(1 1)" />
+      <use href="#lipid" transform="translate(432 441) scale(1 1)" />
+      <use href="#lipid" transform="translate(556 21) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 41) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 61) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 81) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 101) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 121) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 141) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 161) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 181) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 201) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 221) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 241) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 261) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 281) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 301) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 321) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 341) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 361) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 381) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 401) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 421) scale(-1 1)" />
+      <use href="#lipid" transform="translate(556 441) scale(-1 1)" />
     </g>
-    <use href="#pump-outline" fill="none" stroke="#662500" stroke-width="4" stroke-linejoin="round"/>
-  </g>
-  <g id="tracked-ions">
-    <path d="M429 302 C373 297 314 300 257 312" fill="none" stroke="#004D3E" stroke-width="3.9" stroke-linecap="round" marker-end="url(#potassium-arrow)"/>
-    <use id="sodium-1" href="#sodium" x="804" y="186"/>
-    <use id="sodium-2" href="#sodium" x="902" y="229"/>
-    <use id="sodium-3" href="#sodium" x="822" y="272"/>
-    <use id="potassium-1" href="#potassium" x="226" y="272"/>
-    <use id="potassium-2" href="#potassium" x="158" y="337"/>
-  </g>
-  <g id="cytoplasmic-chemistry">
-    <use href="#phosphate" x="217" y="449"/>
-    <text x="217" y="455" fill="#460A5C" font-size="19" font-weight="700" text-anchor="middle">P<tspan font-size="13" dy="4">i</tspan></text>
-  </g>
-  <g id="compartments" fill="#333333" font-size="33" font-weight="700">
-    <text x="64" y="100">Cytoplasm</text>
-    <text x="748" y="100">Extracellular fluid</text>
+    <defs>
+      <clipPath id="projected-alpha">
+        <path d="M578.0 139.0 C577.2 136.9 560.0 117.1 556.0 115.0 C552.0 112.9 546.2 114.7 542.0 113.0 C537.8 111.3 526.2 99.8 522.0 99.0 C517.8 98.2 513.3 102.3 509.0 102.0 C504.7 101.7 487.4 91.2 482.0 91.0 C476.6 90.8 470.8 95.6 466.0 96.0 C461.2 96.4 455.7 92.8 451.0 94.0 C446.3 95.2 442.4 103.0 437.0 104.0 C431.6 105.0 424.6 96.8 419.0 99.0 C413.4 101.2 411.3 114.9 407.0 118.0 C402.7 121.1 396.3 122.0 391.0 122.0 C385.7 122.0 376.3 120.5 371.0 117.0 C365.7 113.5 363.4 104.1 359.0 101.0 C354.6 97.9 348.2 94.9 343.0 96.0 C337.8 97.1 333.0 106.7 327.0 110.0 C321.0 113.3 289.3 119.5 284.0 123.0 C278.7 126.5 277.2 136.5 271.0 138.0 C264.8 139.5 247.8 129.5 244.0 127.0 C240.2 124.5 238.3 118.3 234.0 117.0 C229.7 115.7 223.0 121.4 218.0 120.0 C213.0 118.6 210.8 111.1 206.0 109.0 C201.2 106.9 181.6 104.6 176.0 106.0 C170.4 107.4 166.6 114.7 161.0 116.0 C155.4 117.3 134.2 107.2 127.0 111.0 C119.8 114.8 118.2 126.2 116.0 134.0 C113.8 141.8 109.2 156.0 113.0 162.0 C116.8 168.0 129.8 166.4 134.0 169.0 C138.2 171.6 143.6 177.1 145.0 180.0 C146.4 182.9 147.3 187.1 146.0 190.0 C144.7 192.9 141.0 194.9 138.0 196.0 C135.0 197.1 116.2 199.0 106.0 198.0 C95.8 197.0 66.6 185.6 62.0 186.0 C57.4 186.4 50.9 187.8 49.0 192.0 C47.1 196.2 53.8 203.3 54.0 209.0 C54.2 214.7 52.0 222.6 50.0 227.0 C48.0 231.4 42.1 234.3 41.0 239.0 C39.9 243.7 47.6 267.9 47.0 274.0 C46.4 280.1 39.4 285.9 40.0 292.0 C40.6 298.1 49.6 302.7 51.0 309.0 C52.4 315.3 45.5 323.1 48.0 329.0 C50.5 334.9 69.8 347.0 75.0 348.0 C80.2 349.0 85.7 344.1 91.0 344.0 C96.3 343.9 106.8 345.4 113.0 349.0 C119.2 352.6 125.0 370.2 134.0 372.0 C143.0 373.8 150.8 359.7 160.0 360.0 C169.2 360.3 195.3 382.5 201.0 382.0 C206.7 381.5 209.4 372.1 215.0 371.0 C220.6 369.9 255.2 383.6 260.0 384.0 C264.8 384.4 270.8 384.4 275.0 382.0 C279.2 379.6 285.6 366.1 290.0 362.0 C294.4 357.9 302.9 357.2 306.0 352.0 C309.1 346.8 304.1 316.2 309.0 306.0 C313.9 295.8 327.6 283.8 335.0 282.0 C342.4 280.2 350.4 287.5 358.0 288.0 C365.6 288.5 390.1 288.5 401.0 283.0 C411.9 277.5 422.2 258.4 427.0 255.0 C431.8 251.6 438.1 247.8 444.0 248.0 C449.9 248.2 458.3 257.3 466.0 259.0 C473.7 260.7 496.4 262.6 502.0 258.0 C507.6 253.4 502.5 241.2 507.0 236.0 C511.5 230.8 522.8 231.2 527.0 228.0 C531.2 224.8 535.4 220.0 537.0 215.0 C538.6 210.0 531.8 198.0 536.0 192.0 C540.2 186.0 552.9 190.4 558.0 185.0 C563.1 179.6 562.1 162.9 565.0 158.0 C567.9 153.1 577.1 148.1 578.0 146.0 C578.9 143.9 578.8 141.1 578.0 139.0 Z" transform="translate(64 20)" />
+      </clipPath>
+      <mask id="open-alpha-outline" x="0" y="0" width="750" height="480" maskUnits="userSpaceOnUse">
+        <rect width="750" height="480" fill="#FFFFFF" />
+        <path d="M352 106C373 123 405 136 430 149Q451 136 474 142 C491 144 509 158 515 174C539 182 550 209 537 230 C523 251 495 257 473 242Q462 231 449 222C429 213 430 192 415 178 C394 158 371 143 345 130L335 122 340 100Z" transform="translate(-64 -20)" fill="#000000" />
+      </mask>
+    </defs>
+    <g id="structure-projection" transform="translate(64 20)">
+      <g id="pump-structure" stroke-linejoin="round">
+        <path id="8d3v-fxyd6" fill="#CCCCCC" stroke="#666666" stroke-width="2" d="M569.0 184.0 C566.9 181.4 562.3 180.6 559.0 181.0 C555.7 181.4 545.7 188.4 544.0 190.0 C542.3 191.6 540.6 193.8 540.0 196.0 C539.4 198.2 541.9 203.4 541.0 206.0 C540.1 208.6 537.6 211.3 535.0 212.0 C532.4 212.7 519.6 203.7 512.0 205.0 C504.4 206.3 492.9 217.6 489.0 222.0 C485.1 226.4 483.7 235.3 480.0 238.0 C476.3 240.7 470.5 241.9 466.0 241.0 C461.5 240.1 454.9 229.4 448.0 229.0 C441.1 228.6 428.5 237.2 426.0 240.0 C423.5 242.8 423.7 248.8 422.0 251.0 C420.3 253.2 417.7 255.4 415.0 256.0 C412.3 256.6 396.9 248.0 389.0 251.0 C381.1 254.0 365.0 281.6 364.0 284.0 C363.0 286.4 361.8 289.7 363.0 292.0 C364.2 294.3 370.1 297.0 374.0 298.0 C377.9 299.0 406.5 300.0 412.0 298.0 C417.5 296.0 420.6 288.4 426.0 286.0 C431.4 283.6 446.7 284.6 451.0 283.0 C455.3 281.4 458.6 276.4 463.0 275.0 C467.4 273.6 498.5 278.3 508.0 274.0 C517.5 269.7 528.3 253.8 530.0 250.0 C531.7 246.2 529.9 239.7 531.0 237.0 C532.1 234.3 534.4 231.3 537.0 230.0 C539.6 228.7 557.8 230.3 562.0 228.0 C566.2 225.7 569.6 220.6 571.0 216.0 C572.4 211.4 571.1 186.6 569.0 184.0 Z" opacity=".49" />
+        <path id="8d3v-beta1" fill="#BFD1E3" stroke="#666666" stroke-width="2.4" d="M293.0 55.0 C292.2 56.8 292.1 59.3 293.0 61.0 C293.9 62.7 305.0 67.3 309.0 72.0 C313.0 76.7 313.2 90.5 320.0 95.0 C326.8 99.5 339.9 92.1 348.0 96.0 C356.1 99.9 369.9 123.6 375.0 128.0 C380.1 132.4 388.1 137.5 393.0 139.0 C397.9 140.5 404.0 138.9 409.0 140.0 C414.0 141.1 496.9 174.1 499.0 176.0 C501.1 177.9 502.8 181.1 503.0 184.0 C503.2 186.9 497.6 196.3 498.0 199.0 C498.4 201.7 500.7 204.6 503.0 206.0 C505.3 207.4 534.8 208.7 541.0 212.0 C547.2 215.3 549.3 226.1 556.0 228.0 C562.7 229.9 575.4 219.2 582.0 221.0 C588.6 222.8 591.3 232.3 597.0 236.0 C602.7 239.7 635.6 253.7 643.0 253.0 C650.4 252.3 658.6 247.1 663.0 241.0 C667.4 234.9 665.7 216.9 670.0 209.0 C674.3 201.1 688.3 197.9 690.0 189.0 C691.7 180.1 678.8 171.4 678.0 162.0 C677.2 152.6 691.5 129.2 690.0 116.0 C688.5 102.8 679.1 86.7 671.0 79.0 C662.9 71.3 649.8 67.8 639.0 65.0 C628.2 62.2 589.9 56.9 583.0 60.0 C576.1 63.1 570.8 73.5 569.0 79.0 C567.2 84.5 570.9 92.4 569.0 97.0 C567.1 101.6 562.2 105.3 558.0 108.0 C553.8 110.7 533.3 114.0 528.0 119.0 C522.7 124.0 521.5 137.4 519.0 140.0 C516.5 142.6 512.5 145.6 509.0 145.0 C505.5 144.4 490.3 120.5 479.0 115.0 C467.7 109.5 449.3 112.9 440.0 110.0 C430.7 107.1 416.5 99.6 413.0 96.0 C409.5 92.4 409.7 85.4 406.0 82.0 C402.3 78.6 394.5 79.1 390.0 76.0 C385.5 72.9 373.5 53.0 368.0 51.0 C362.5 49.0 355.6 55.7 350.0 54.0 C344.4 52.3 340.7 41.2 334.0 39.0 C327.3 36.8 312.6 39.5 307.0 42.0 C301.4 44.5 293.8 53.2 293.0 55.0 Z" opacity=".49" />
+        <path id="8d3v-alpha-fill" fill="#FFDFCC" d="M578.0 139.0 C577.2 136.9 560.0 117.1 556.0 115.0 C552.0 112.9 546.2 114.7 542.0 113.0 C537.8 111.3 526.2 99.8 522.0 99.0 C517.8 98.2 513.3 102.3 509.0 102.0 C504.7 101.7 487.4 91.2 482.0 91.0 C476.6 90.8 470.8 95.6 466.0 96.0 C461.2 96.4 455.7 92.8 451.0 94.0 C446.3 95.2 442.4 103.0 437.0 104.0 C431.6 105.0 424.6 96.8 419.0 99.0 C413.4 101.2 411.3 114.9 407.0 118.0 C402.7 121.1 396.3 122.0 391.0 122.0 C385.7 122.0 376.3 120.5 371.0 117.0 C365.7 113.5 363.4 104.1 359.0 101.0 C354.6 97.9 348.2 94.9 343.0 96.0 C337.8 97.1 333.0 106.7 327.0 110.0 C321.0 113.3 289.3 119.5 284.0 123.0 C278.7 126.5 277.2 136.5 271.0 138.0 C264.8 139.5 247.8 129.5 244.0 127.0 C240.2 124.5 238.3 118.3 234.0 117.0 C229.7 115.7 223.0 121.4 218.0 120.0 C213.0 118.6 210.8 111.1 206.0 109.0 C201.2 106.9 181.6 104.6 176.0 106.0 C170.4 107.4 166.6 114.7 161.0 116.0 C155.4 117.3 134.2 107.2 127.0 111.0 C119.8 114.8 118.2 126.2 116.0 134.0 C113.8 141.8 109.2 156.0 113.0 162.0 C116.8 168.0 129.8 166.4 134.0 169.0 C138.2 171.6 143.6 177.1 145.0 180.0 C146.4 182.9 147.3 187.1 146.0 190.0 C144.7 192.9 141.0 194.9 138.0 196.0 C135.0 197.1 116.2 199.0 106.0 198.0 C95.8 197.0 66.6 185.6 62.0 186.0 C57.4 186.4 50.9 187.8 49.0 192.0 C47.1 196.2 53.8 203.3 54.0 209.0 C54.2 214.7 52.0 222.6 50.0 227.0 C48.0 231.4 42.1 234.3 41.0 239.0 C39.9 243.7 47.6 267.9 47.0 274.0 C46.4 280.1 39.4 285.9 40.0 292.0 C40.6 298.1 49.6 302.7 51.0 309.0 C52.4 315.3 45.5 323.1 48.0 329.0 C50.5 334.9 69.8 347.0 75.0 348.0 C80.2 349.0 85.7 344.1 91.0 344.0 C96.3 343.9 106.8 345.4 113.0 349.0 C119.2 352.6 125.0 370.2 134.0 372.0 C143.0 373.8 150.8 359.7 160.0 360.0 C169.2 360.3 195.3 382.5 201.0 382.0 C206.7 381.5 209.4 372.1 215.0 371.0 C220.6 369.9 255.2 383.6 260.0 384.0 C264.8 384.4 270.8 384.4 275.0 382.0 C279.2 379.6 285.6 366.1 290.0 362.0 C294.4 357.9 302.9 357.2 306.0 352.0 C309.1 346.8 304.1 316.2 309.0 306.0 C313.9 295.8 327.6 283.8 335.0 282.0 C342.4 280.2 350.4 287.5 358.0 288.0 C365.6 288.5 390.1 288.5 401.0 283.0 C411.9 277.5 422.2 258.4 427.0 255.0 C431.8 251.6 438.1 247.8 444.0 248.0 C449.9 248.2 458.3 257.3 466.0 259.0 C473.7 260.7 496.4 262.6 502.0 258.0 C507.6 253.4 502.5 241.2 507.0 236.0 C511.5 230.8 522.8 231.2 527.0 228.0 C531.2 224.8 535.4 220.0 537.0 215.0 C538.6 210.0 531.8 198.0 536.0 192.0 C540.2 186.0 552.9 190.4 558.0 185.0 C563.1 179.6 562.1 162.9 565.0 158.0 C567.9 153.1 577.1 148.1 578.0 146.0 C578.9 143.9 578.8 141.1 578.0 139.0 Z" />
+        <clipPath id="8d3v-alpha-clip">
+          <path d="M578.0 139.0 C577.2 136.9 560.0 117.1 556.0 115.0 C552.0 112.9 546.2 114.7 542.0 113.0 C537.8 111.3 526.2 99.8 522.0 99.0 C517.8 98.2 513.3 102.3 509.0 102.0 C504.7 101.7 487.4 91.2 482.0 91.0 C476.6 90.8 470.8 95.6 466.0 96.0 C461.2 96.4 455.7 92.8 451.0 94.0 C446.3 95.2 442.4 103.0 437.0 104.0 C431.6 105.0 424.6 96.8 419.0 99.0 C413.4 101.2 411.3 114.9 407.0 118.0 C402.7 121.1 396.3 122.0 391.0 122.0 C385.7 122.0 376.3 120.5 371.0 117.0 C365.7 113.5 363.4 104.1 359.0 101.0 C354.6 97.9 348.2 94.9 343.0 96.0 C337.8 97.1 333.0 106.7 327.0 110.0 C321.0 113.3 289.3 119.5 284.0 123.0 C278.7 126.5 277.2 136.5 271.0 138.0 C264.8 139.5 247.8 129.5 244.0 127.0 C240.2 124.5 238.3 118.3 234.0 117.0 C229.7 115.7 223.0 121.4 218.0 120.0 C213.0 118.6 210.8 111.1 206.0 109.0 C201.2 106.9 181.6 104.6 176.0 106.0 C170.4 107.4 166.6 114.7 161.0 116.0 C155.4 117.3 134.2 107.2 127.0 111.0 C119.8 114.8 118.2 126.2 116.0 134.0 C113.8 141.8 109.2 156.0 113.0 162.0 C116.8 168.0 129.8 166.4 134.0 169.0 C138.2 171.6 143.6 177.1 145.0 180.0 C146.4 182.9 147.3 187.1 146.0 190.0 C144.7 192.9 141.0 194.9 138.0 196.0 C135.0 197.1 116.2 199.0 106.0 198.0 C95.8 197.0 66.6 185.6 62.0 186.0 C57.4 186.4 50.9 187.8 49.0 192.0 C47.1 196.2 53.8 203.3 54.0 209.0 C54.2 214.7 52.0 222.6 50.0 227.0 C48.0 231.4 42.1 234.3 41.0 239.0 C39.9 243.7 47.6 267.9 47.0 274.0 C46.4 280.1 39.4 285.9 40.0 292.0 C40.6 298.1 49.6 302.7 51.0 309.0 C52.4 315.3 45.5 323.1 48.0 329.0 C50.5 334.9 69.8 347.0 75.0 348.0 C80.2 349.0 85.7 344.1 91.0 344.0 C96.3 343.9 106.8 345.4 113.0 349.0 C119.2 352.6 125.0 370.2 134.0 372.0 C143.0 373.8 150.8 359.7 160.0 360.0 C169.2 360.3 195.3 382.5 201.0 382.0 C206.7 381.5 209.4 372.1 215.0 371.0 C220.6 369.9 255.2 383.6 260.0 384.0 C264.8 384.4 270.8 384.4 275.0 382.0 C279.2 379.6 285.6 366.1 290.0 362.0 C294.4 357.9 302.9 357.2 306.0 352.0 C309.1 346.8 304.1 316.2 309.0 306.0 C313.9 295.8 327.6 283.8 335.0 282.0 C342.4 280.2 350.4 287.5 358.0 288.0 C365.6 288.5 390.1 288.5 401.0 283.0 C411.9 277.5 422.2 258.4 427.0 255.0 C431.8 251.6 438.1 247.8 444.0 248.0 C449.9 248.2 458.3 257.3 466.0 259.0 C473.7 260.7 496.4 262.6 502.0 258.0 C507.6 253.4 502.5 241.2 507.0 236.0 C511.5 230.8 522.8 231.2 527.0 228.0 C531.2 224.8 535.4 220.0 537.0 215.0 C538.6 210.0 531.8 198.0 536.0 192.0 C540.2 186.0 552.9 190.4 558.0 185.0 C563.1 179.6 562.1 162.9 565.0 158.0 C567.9 153.1 577.1 148.1 578.0 146.0 C578.9 143.9 578.8 141.1 578.0 139.0 Z" />
+        </clipPath>
+        <g clip-path="url(#8d3v-alpha-clip)">
+          <path id="8d3v-alpha-phosphorylation" fill="#FFECCC" d="M234.0 117.0 C228.7 115.7 221.5 120.5 217.0 119.0 C212.5 117.5 210.3 111.0 206.0 109.0 C201.7 107.0 187.1 104.9 181.0 106.0 C174.9 107.1 170.1 114.0 164.0 115.0 C157.9 116.0 132.8 109.2 130.0 110.0 C127.2 110.8 124.5 113.4 123.0 116.0 C121.5 118.6 110.4 158.4 114.0 164.0 C117.6 169.6 129.7 166.5 134.0 169.0 C138.3 171.5 143.5 175.3 145.0 180.0 C146.5 184.7 137.6 201.0 140.0 209.0 C142.4 217.0 151.5 223.8 158.0 228.0 C164.5 232.2 178.7 233.9 181.0 236.0 C183.3 238.1 185.8 242.0 185.0 245.0 C184.2 248.0 172.6 257.3 165.0 259.0 C157.4 260.7 145.5 257.2 137.0 254.0 C128.5 250.8 109.0 234.4 102.0 233.0 C95.0 231.6 84.8 230.8 80.0 236.0 C75.2 241.2 76.5 271.4 78.0 275.0 C79.5 278.6 83.6 281.2 87.0 283.0 C90.4 284.8 125.7 288.9 130.0 293.0 C134.3 297.1 135.1 305.0 135.0 311.0 C134.9 317.0 127.7 323.8 129.0 330.0 C130.3 336.2 137.4 344.0 144.0 347.0 C150.6 350.0 172.6 353.0 177.0 347.0 C181.4 341.0 171.1 332.3 170.0 325.0 C168.9 317.7 169.1 301.4 170.0 299.0 C170.9 296.6 172.9 294.4 175.0 293.0 C177.1 291.6 188.3 287.0 195.0 287.0 C201.7 287.0 208.4 293.8 215.0 293.0 C221.6 292.2 229.1 283.5 234.0 282.0 C238.9 280.5 245.6 283.7 250.0 281.0 C254.4 278.3 263.1 251.0 271.0 245.0 C278.9 239.0 291.8 240.8 301.0 237.0 C310.2 233.2 333.9 224.4 335.0 217.0 C336.1 209.6 322.1 206.8 319.0 200.0 C315.9 193.2 321.5 179.8 316.0 173.0 C310.5 166.2 286.4 166.1 280.0 161.0 C273.6 155.9 272.6 144.9 267.0 139.0 C261.4 133.1 239.3 118.3 234.0 117.0 Z" />
+          <path id="8d3v-alpha-actuator" fill="#E3CCBF" d="M222.0 191.0 C210.3 194.6 205.8 219.3 201.0 223.0 C196.2 226.7 186.8 224.2 183.0 229.0 C179.2 233.8 183.3 244.3 181.0 251.0 C178.7 257.7 158.1 275.7 160.0 283.0 C161.9 290.3 175.6 288.7 181.0 294.0 C186.4 299.3 200.0 325.2 201.0 331.0 C202.0 336.8 197.4 346.3 198.0 349.0 C198.6 351.7 200.9 354.2 203.0 356.0 C205.1 357.8 231.5 373.7 234.0 373.0 C236.5 372.3 238.0 368.6 238.0 366.0 C238.0 363.4 229.4 357.5 231.0 353.0 C232.6 348.5 278.7 335.9 288.0 329.0 C297.3 322.1 308.5 306.0 311.0 301.0 C313.5 296.0 312.2 288.8 315.0 284.0 C317.8 279.2 338.0 273.0 338.0 263.0 C338.0 253.0 320.1 241.2 314.0 241.0 C307.9 240.8 303.8 251.3 299.0 253.0 C294.2 254.7 287.2 254.7 283.0 253.0 C278.8 251.3 274.7 247.2 273.0 243.0 C271.3 238.8 274.5 231.9 273.0 227.0 C271.5 222.1 265.9 211.9 260.0 207.0 C254.1 202.1 233.7 187.4 222.0 191.0 Z" />
+          <path id="8d3v-alpha-nucleotide" fill="#FFAE80" d="M53.0 188.0 C43.0 195.5 51.7 222.2 50.0 227.0 C48.3 231.8 42.1 235.1 41.0 240.0 C39.9 244.9 47.5 267.2 47.0 274.0 C46.5 280.8 39.1 288.1 40.0 294.0 C40.9 299.9 49.4 303.3 51.0 309.0 C52.6 314.7 46.2 323.9 49.0 330.0 C51.8 336.1 65.4 344.9 75.0 348.0 C84.6 351.1 104.8 345.0 113.0 349.0 C121.2 353.0 122.3 368.4 131.0 371.0 C139.7 373.6 153.0 360.2 164.0 361.0 C175.0 361.8 193.1 387.2 207.0 381.0 C220.9 374.8 221.5 339.5 222.0 332.0 C222.5 324.5 221.5 315.1 218.0 309.0 C214.5 302.9 204.1 300.0 201.0 295.0 C197.9 290.0 195.3 282.6 197.0 277.0 C198.7 271.4 206.7 262.7 214.0 261.0 C221.3 259.3 231.7 271.5 240.0 269.0 C248.3 266.5 256.0 253.3 257.0 248.0 C258.0 242.7 255.2 236.3 252.0 232.0 C248.8 227.7 241.6 220.5 235.0 220.0 C228.4 219.5 217.6 235.6 208.0 234.0 C198.4 232.4 191.9 210.9 183.0 208.0 C174.1 205.1 163.1 215.3 154.0 213.0 C144.9 210.7 139.0 196.5 130.0 194.0 C121.0 191.5 110.4 198.3 101.0 198.0 C91.6 197.7 63.0 180.5 53.0 188.0 Z" />
+        </g>
+        <path id="8d3v-alpha-outline" fill="none" stroke="#662500" stroke-width="3.5" d="M578.0 139.0 C577.2 136.9 560.0 117.1 556.0 115.0 C552.0 112.9 546.2 114.7 542.0 113.0 C537.8 111.3 526.2 99.8 522.0 99.0 C517.8 98.2 513.3 102.3 509.0 102.0 C504.7 101.7 487.4 91.2 482.0 91.0 C476.6 90.8 470.8 95.6 466.0 96.0 C461.2 96.4 455.7 92.8 451.0 94.0 C446.3 95.2 442.4 103.0 437.0 104.0 C431.6 105.0 424.6 96.8 419.0 99.0 C413.4 101.2 411.3 114.9 407.0 118.0 C402.7 121.1 396.3 122.0 391.0 122.0 C385.7 122.0 376.3 120.5 371.0 117.0 C365.7 113.5 363.4 104.1 359.0 101.0 C354.6 97.9 348.2 94.9 343.0 96.0 C337.8 97.1 333.0 106.7 327.0 110.0 C321.0 113.3 289.3 119.5 284.0 123.0 C278.7 126.5 277.2 136.5 271.0 138.0 C264.8 139.5 247.8 129.5 244.0 127.0 C240.2 124.5 238.3 118.3 234.0 117.0 C229.7 115.7 223.0 121.4 218.0 120.0 C213.0 118.6 210.8 111.1 206.0 109.0 C201.2 106.9 181.6 104.6 176.0 106.0 C170.4 107.4 166.6 114.7 161.0 116.0 C155.4 117.3 134.2 107.2 127.0 111.0 C119.8 114.8 118.2 126.2 116.0 134.0 C113.8 141.8 109.2 156.0 113.0 162.0 C116.8 168.0 129.8 166.4 134.0 169.0 C138.2 171.6 143.6 177.1 145.0 180.0 C146.4 182.9 147.3 187.1 146.0 190.0 C144.7 192.9 141.0 194.9 138.0 196.0 C135.0 197.1 116.2 199.0 106.0 198.0 C95.8 197.0 66.6 185.6 62.0 186.0 C57.4 186.4 50.9 187.8 49.0 192.0 C47.1 196.2 53.8 203.3 54.0 209.0 C54.2 214.7 52.0 222.6 50.0 227.0 C48.0 231.4 42.1 234.3 41.0 239.0 C39.9 243.7 47.6 267.9 47.0 274.0 C46.4 280.1 39.4 285.9 40.0 292.0 C40.6 298.1 49.6 302.7 51.0 309.0 C52.4 315.3 45.5 323.1 48.0 329.0 C50.5 334.9 69.8 347.0 75.0 348.0 C80.2 349.0 85.7 344.1 91.0 344.0 C96.3 343.9 106.8 345.4 113.0 349.0 C119.2 352.6 125.0 370.2 134.0 372.0 C143.0 373.8 150.8 359.7 160.0 360.0 C169.2 360.3 195.3 382.5 201.0 382.0 C206.7 381.5 209.4 372.1 215.0 371.0 C220.6 369.9 255.2 383.6 260.0 384.0 C264.8 384.4 270.8 384.4 275.0 382.0 C279.2 379.6 285.6 366.1 290.0 362.0 C294.4 357.9 302.9 357.2 306.0 352.0 C309.1 346.8 304.1 316.2 309.0 306.0 C313.9 295.8 327.6 283.8 335.0 282.0 C342.4 280.2 350.4 287.5 358.0 288.0 C365.6 288.5 390.1 288.5 401.0 283.0 C411.9 277.5 422.2 258.4 427.0 255.0 C431.8 251.6 438.1 247.8 444.0 248.0 C449.9 248.2 458.3 257.3 466.0 259.0 C473.7 260.7 496.4 262.6 502.0 258.0 C507.6 253.4 502.5 241.2 507.0 236.0 C511.5 230.8 522.8 231.2 527.0 228.0 C531.2 224.8 535.4 220.0 537.0 215.0 C538.6 210.0 531.8 198.0 536.0 192.0 C540.2 186.0 552.9 190.4 558.0 185.0 C563.1 179.6 562.1 162.9 565.0 158.0 C567.9 153.1 577.1 148.1 578.0 146.0 C578.9 143.9 578.8 141.1 578.0 139.0 Z" mask="url(#open-alpha-outline)" />
+      </g>
+    </g>
+    <g id="cutaway" clip-path="url(#projected-alpha)">
+      <path id="cutaway-floor" d="M352 106C373 123 405 136 430 149Q451 136 474 142 C491 144 509 158 515 174C539 182 550 209 537 230 C523 251 495 257 473 242Q462 231 449 222C429 213 430 192 415 178 C394 158 371 143 345 130L335 122 340 100Z" fill="#FFF9EF" />
+      <path id="cutaway-rim" d="M352 106C373 123 405 136 430 149Q451 136 474 142 C491 144 509 158 515 174C539 182 550 209 537 230 C523 251 495 257 473 242Q462 231 449 222C429 213 430 192 415 178 C394 158 371 143 345 130" fill="none" stroke="#935D00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="binding-sites" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <g id="binding-site-i" transform="translate(467 173)">
+          <path id="recess-i" d="M-24 9C-30-13-16-26 0-26C14-26 24-20 26-8" stroke="#A76C34" stroke-width="5" />
+          <text x="48" y="-20" text-anchor="middle" fill="#662500" stroke="#FFEFDE" stroke-width="2.5" paint-order="stroke" font-size="24">I</text>
+        </g>
+        <g id="binding-site-ii" transform="translate(506 214)">
+          <path id="recess-ii" d="M6-25C23-24 28-14 28-2C29 16 15 26 0 26L-12 22" stroke="#A76C34" stroke-width="5" />
+          <text x="49" y="30" text-anchor="middle" fill="#662500" stroke="#FFEFDE" stroke-width="2.5" paint-order="stroke" font-size="24">II</text>
+        </g>
+      </g>
+    </g>
+    <g id="modeled-movement" fill="none" stroke-linecap="round">
+      <path d="M429 179C399 152 356 123 328 111" stroke="#FFFFFF" stroke-width="6.0" />
+      <path d="M429 179C399 152 356 123 328 111" stroke="#004D3E" stroke-width="3.6" marker-end="url(#potassium-head)" />
+    </g>
+    <g id="tracked-ions">
+      <use id="sodium-1" href="#sodium" x="783" y="198" />
+      <use id="sodium-2" href="#sodium" x="828" y="181" />
+      <use id="sodium-3" href="#sodium" x="827" y="233" />
+      <use id="potassium-1" href="#potassium" x="298" y="105" />
+      <use id="potassium-2" href="#potassium" x="255" y="76" />
+    </g>
+    <g id="atp-chemistry" />
+    <g id="compartments" fill="#333333" font-size="32" text-anchor="middle">
+      <text x="164" y="45">Cytoplasm</text>
+      <text x="753" y="45">Extracellular fluid</text>
+    </g>
   </g>
 </svg>

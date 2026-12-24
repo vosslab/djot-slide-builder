@@ -53,11 +53,14 @@ changes show fixed structures; the fork activity shows drawn DNA with separate D
 views. The [animation gallery](../docs/ANIMATION_GALLERY.md#biol-301-molecular-views) links the
 views and process activity to their sources.
 
-For offline review of the 17 illustrated knowledge checks, open the locally generated
-`output/biol301_knowledge_checks/index.html`. The same folder has the printable `proton-flow.pdf`,
-the instructor's `proton-flow-key.pdf`, and the editable drawings in `course-figures.zip`.
-The five-page `figure-guide.pdf` flags two student proposals for correction. At 13B13, students
-move the carbon-fixing enzyme label to the stroma. At 14C3, they reverse both proton arrows and
+For offline review of the 18 illustrated knowledge checks, open the locally generated
+`output/biol301_knowledge_checks/index.html`. Seventeen checks fit the timed blocks and 14D18 is
+optional after class. Seventeen answers appear on a click, with the 22C27 tRNA divider before
+feedback on 22C28. The same folder has the printable `proton-flow.pdf`,
+the instructor's `proton-flow-key.pdf`, and 18 editable SVG drawings in `course-figures.zip`.
+The six-page `figure-guide.pdf` flags two student proposals for correction and includes the pump
+binding-site comparison. At 13B13, students move the carbon-fixing enzyme label to the stroma. At
+14C3, they reverse both proton arrows and
 move the ATP labels.
 
 Practice IDs match deck labels. Pages are numbered across all three units in both the student
@@ -233,8 +236,16 @@ OpenStax Biology 2e sections and the page lookup.
   cite what it meets in the middle. At `Feedback: The Bilayer's Hydrophobic Interior`, check the
   charge argument if students chose sodium for its size. Use one packing and one topology example.
 - **09C, 30 min | 09C p. 18.** Start with `Do Molecules Stop at Equilibrium?`. Check continuing
-  crossings, then predict the water arrow for a pond cell. Run the sodium-potassium pump with
-  fixed sides (3 Na+ out, 2 K+ in, 1 ATP). At `Track The Cotransport Gradients` (BPQ, 45/60/15 s),
+  crossings, then predict the water arrow for a pond cell. On 09C:11, first compare K+ movement
+  through the channel and pump under the same gradient at 0 mV without giving the answer. Then
+  advance through the six-step pump sequence based on five conformations, pausing before Steps 3
+  and 5. On 09C:18, have students compare occupied binding sites in pig and shark pumps, write
+  for 15 seconds, compare for 15 seconds, then click for feedback. Have them infer that site III
+  gives one extra net positive charge out per ATP and link that movement to the electrochemical
+  gradient. The same question in the offline packet is independent repeat practice at
+  `output/biol301_knowledge_checks/index.html#pump-sites`. Confirm that the pump moves 3 Na+ out and 2 K+ in per 1 ATP,
+  with typical animal cells having higher [K+] inside and [Na+] outside. At
+  `Track The Cotransport Gradients` (BPQ, 45/60/15 s),
   draw H+ downhill and sucrose uphill before the reveal. Use one bulk-transport comparison. End
   on `Follow the H+ Return Path`, and save the two sides and return arrow for 12B and 14C.
   Skip `Study Reference` in both decks. Use the separate nitrate practice after class.

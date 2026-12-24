@@ -864,7 +864,7 @@ No image on this section divider.
 
 @image
 
-![Same-scale electron-density sections through 23S rRNA. At 5.0 angstroms the center shows one continuous region. At 2.5 angstroms it shows two bands with a gap between them. Both views use the same contour level.](assets/lect22b-diff22/rna-density-cutoffs.drawn.svg)
+![Same-scale electron-density sections through 23S rRNA. At 5.0 angstroms the center shows one continuous region. At 2.5 angstroms it shows two bands with a gap between them. Each contour is set at 1.5 times the RMS variation of its map.](assets/lect22b-diff22/rna-density-cutoffs.drawn.svg)
 
 @caption
 
@@ -872,7 +872,7 @@ Look at the center of each map. Which cutoff lets you distinguish the two stacke
 
 @citation
 
-BIOL 301 sections through the filtered [1FFK](https://www.rcsb.org/structure/1FFK) model-weighted validation map. PDB data CC0, Ban et al. (2000).
+BIOL 301 sections from the wwPDB [1FFK model-weighted validation coefficients](https://files.rcsb.org/pub/pdb/validation_reports/ff/1ffk/1ffk_validation_2fo-fc_map_coef.cif.gz); coordinates by Ban et al. (2000). Data CC0 1.0.
 
 @speaker-notes
 

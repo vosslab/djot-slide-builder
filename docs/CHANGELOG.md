@@ -2,13 +2,28 @@
 
 ### Additions and New Features
 
-- Refresh BIOL 301 artwork with 139 figure files at 160 placements in 39 academic decks.
+- Add the 09C:18 pump binding-site comparison from 3WGU and 2ZXE, and clarify schematic ion
+  occupancy across the six Goodsell-derived pump steps. Add site data to the source ZIP and update
+  the student handout to compare binding before the cycle and method.
+- Add the coordinate-based 09C18 offline self-check to the packet. In class, allow 15 seconds
+  to write and 15 to compare before revealing feedback on slide 09C:18. The offline check is
+  self-paced, with learner-controlled feedback. The packet has 18 checks, a six-page figure
+  guide, and 18 SVGs in its figure ZIP.
+- Refresh BIOL 301 artwork with 147 figure files in 170 placements across 164 distinct slides in
+  39 academic decks and 22 lecture days. The files include 143 drawn SVGs, three SVGs with embedded
+  images, and one retained JPEG.
   Use matched sarcomere views to compare overlap, paired tracheal cilia micrographs to distinguish
   surfaces from sections, and ribosome density views to compare resolution. Add the offline gallery
   `output/biol301_artwork/index.html` and `output/biol301_artwork/editable-figures.zip`.
+- Illustrate six sodium-potassium pump steps in 09C:12-17 from five PDB-based conformations,
+  with pauses before Steps 3 and 5. On 09C:11, compare K+ movement through the channel and pump
+  under the same gradient at 0 mV and identify which arrow needs ATP. Add
+  `output/biol301_artwork/protein-schematics.pdf` and
+  `output/biol301_artwork/pump-sources.zip`. See the worked 8D3W recipe in
+  [BIOCHEMISTRY_IMAGE_TOOLS.md](slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md).
 - Record the BIOL 301 independent design and evidence review. Retain suitable noncommercial figures
-  and reconcile 1,386 placements in the 73-deck academic and writing review with the updated
-  artwork catalog and credit reports. See the
+  and reconcile 1,387 placements across the 73 academic and writing masters with 1,171 distinct
+  asset hashes and 1,288 evidence components. See the
   [workstream plan](active_plans/workstreams/biol301_open_lecture_content.md#course-artwork).
 
 ### Fixes and Maintenance

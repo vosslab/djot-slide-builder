@@ -106,21 +106,33 @@ Ask students to draw the entry and exit arrows separately. Hold temperature and 
 
 OpenStax, _Biology 2e_, sections 5.2-5.4.
 
-=== layout: two-panels
+=== layout: image-comparison
 
 # *Aquaporins*
 
-@left
+@top-left
 
-![Water molecules pass through an aquaporin pore from one side of the membrane to the other.](assets/lect09c-membranes_2/refreshed/aquaporin-channel.drawn.svg)
+![Viewed from outside the cell, four packed bovine AQP1 subunits each have one water pore marked by a blue ring. The upper-right subunit is orange and tagged A.](assets/lect09c-membranes_2/aquaporin-tetramer.drawn.svg)
 
-@right
+@top-right
 
-![Close-up of water molecules in single file within a narrow aquaporin pore.](assets/lect09c-membranes_2/refreshed/aquaporin-surface.drawn.svg)
+![Side cutaway model of the same orange subunit A across a lipid bilayer, with the outside of the cell above and the cytosol below. Blue water symbols line up through the narrow middle of the pore.](assets/lect09c-membranes_2/aquaporin-single-pore.drawn.svg)
+
+@bottom-left
+
+If only the pore in subunit A is blocked, how many water paths remain?
+
+@bottom-right
+
+Water can pass either way, moving single file through the narrow part of each pore.
+
+@citation
+
+BIOL 301 illustration based on bovine AQP1, Sui et al. (2001), [PDB 1J4N](https://www.rcsb.org/structure/1J4N), [CC0 coordinate data](https://www.wwpdb.org/about/usage-policies).
 
 @speaker-notes
 
-Water molecules pass through the narrow, selective aquaporin channel.
+Ask students to count the pore markers before tracing subunit A into the cutaway. Three paths remain if only its pore is blocked. Aquaporins speed passive water movement. Individual water molecules cross in both directions. The osmotic gradient drives the net movement. The crystal structure is bovine AQP1. The bilayer, cutaway pore and water symbols are simplified teaching geometry.
 
 
 === layout: one-panel
@@ -160,19 +172,23 @@ Reveal after students commit to a prediction. Each solution is labeled relative 
 
 @left
 
-![Solute passes through a channel's open pore in the membrane.](assets/lect09c-membranes_2/refreshed/channel-transport.drawn.svg)
+![Cutaway of an open MthK potassium channel. An arrow follows the same pore from the cytoplasm to the extracellular fluid.](assets/lect09c-membranes_2/open-mthk-pore.drawn.svg)
 
-*Channel.* A solute passes through a pore.
+*Channel.* An open pore connects both sides.
 
 @right
 
-![A carrier binds solute on one side, changes shape, and releases it on the other side.](assets/lect09c-membranes_2/refreshed/carrier-transport.drawn.svg)
+![Cutaways of the same SemiSWEET carrier in two shapes. In the first, only the outside can reach the empty binding pocket. In the second, only the cytoplasm can reach it.](assets/lect09c-membranes_2/semisweet-alternating-access.drawn.svg)
 
-*Carrier.* The protein binds the solute and changes shape.
+*Carrier.* The same protein changes shape to open its binding pocket to the other side.
+
+@citation
+
+Drawn from PDB [3LDC](https://www.rcsb.org/structure/3LDC) (Ye) and [4X5N](https://www.rcsb.org/structure/4X5N) (Lee et al.), CC0 data.
 
 @speaker-notes
 
-A solute can move downhill through either protein without an energy input from the cell. That's facilitated diffusion. A carrier can also use another energy source to move a solute uphill. Which picture shows a pore all the way across?
+Ask which picture shows a pore all the way across. The arrow shows one possible trip through the open MthK channel from the archaeon _Methanothermobacter thermautotrophicus_. The potassium electrochemical gradient sets the net direction. The two SemiSWEET snapshots show the same binding pocket open to different sides and contain no sugar. In facilitated diffusion, solutes move downhill without energy input from the cell. Other carriers can use an energy source to move solutes uphill.
 
 === layout: one-panel
 
@@ -180,8 +196,17 @@ A solute can move downhill through either protein without an energy input from t
 
 @body
 
-![Passive transport moves substances down gradients; active transport uses energy to move substances against gradients.](assets/lect09c-membranes_2/refreshed/active-transport.drawn.svg)
+![Both models have a higher potassium concentration in the cytoplasm on the left than outside on the right. In both, membrane voltage is held at 0 mV. The open archaeal channel has a pore and its net potassium arrow points out. The human sodium-potassium pump has a broad cytoplasmic head and its net potassium arrow points in. Only potassium is shown.](assets/lect09c-membranes_2/potassium-channel-and-pump.drawn.svg)
 
+Point to the arrow that requires ATP. How can you tell?
+
+@citation
+
+Models from PDB [3LDC](https://www.rcsb.org/structure/3LDC) (S. Ye) and [8D3Y](https://www.rcsb.org/structure/8D3Y) (P. T. Nguyen and X. Bai), [CC0 1.0 data](https://www.wwpdb.org/about/usage-policies).
+
+@speaker-notes
+
+Give students 15 seconds to choose an arrow and name the side with higher K^+^ concentration. Call on a student to explain their choice using both clues. At 0 mV the two sides have the same electrical potential. With more K^+^ inside, more ions cross out through the open channel than cross in. That's net passive movement down the electrochemical gradient. The pump uses ATP to move K^+^ uphill into the cytoplasm. The pump arrow summarizes net K^+^ movement over complete cycles. The two models compare an archaeal channel and a human pump under the same imposed conditions. The numbers of K^+^ symbols illustrate relative concentration. Follow both ions and ATP on the next six slides.
 
 === layout: one-panel
 
@@ -189,12 +214,17 @@ A solute can move downhill through either protein without an energy input from t
 
 @body
 
-![The pocket opens toward the cytoplasm. Two sodium ions are bound and a third enters. ATP docks on the cytoplasmic side.](assets/lect09c-membranes_2/sodium-potassium-cutaway-01.drawn.svg)
+![An opening from the cytoplasm at left leads to three sodium circles in sites I, II and III within the membrane. ATP is docked in the cytoplasmic headpiece. Two potassium squares are outside.](assets/lect09c-membranes_2/sodium-potassium-cutaway-01.drawn.svg)
 
+Trace the route to sites I, II and III. Where does ATP dock?
+
+@citation
+
+Pump shape from [PDB 8D3W](https://www.rcsb.org/structure/8D3W) (P. T. Nguyen and X. Bai, CC0). Cutaway, binding sites and particles are schematic.
 
 @speaker-notes
 
-Advance the six steps by hand. Ask which ions will leave the pump on each side. Have students trace the opening back to a labeled compartment before they answer. The five symbols track the ions in one pump cycle.
+Advance the steps by hand. Have students trace from the cytoplasm to the three Na^+^ sites in the membrane-spanning part of the pump, then point to ATP at the cytoplasmic head. The labels identify positions in the protein. This view shows the pump after all three Na^+^ ions have bound. Ask students to keep track of which sites hold Na^+^ and which hold K^+^ as the pump changes shape.
 
 === layout: one-panel
 
@@ -202,12 +232,17 @@ Advance the six steps by hand. Ask which ions will leave the pump on each side. 
 
 @body
 
-![The pump closes around three sodium ions. A phosphate from ATP attaches to the pump and ADP leaves into the cytoplasm.](assets/lect09c-membranes_2/sodium-potassium-cutaway-02.drawn.svg)
+![Both gates are closed around three sodium circles in sites I, II and III. A phosphate from ATP stays attached at the cytoplasmic headpiece, and ADP moves into the cytoplasm.](assets/lect09c-membranes_2/sodium-potassium-cutaway-02.drawn.svg)
+
+Predict which side opens next. Where will all three Na^+^ ions go?
+
+@citation
+
+Pump shape from [PDB 8D3U](https://www.rcsb.org/structure/8D3U) (P. T. Nguyen and X. Bai, CC0). Cutaway, binding sites and particles are schematic.
 
 @speaker-notes
 
-Ask which protein uses ATP. Pause before revealing Step 3. Have students predict which side will open and where the three sodium ions will go.
-
+Point to the phosphate attached at the cytoplasmic head and the departing ADP. The two closed gates seal in all three Na^+^ ions. Give students 10 seconds to choose a side and point or write before showing Step 3.
 
 === layout: one-panel
 
@@ -215,8 +250,17 @@ Ask which protein uses ATP. Pause before revealing Step 3. Have students predict
 
 @body
 
-![The phosphorylated pump opens to the extracellular fluid and releases all three sodium ions there.](assets/lect09c-membranes_2/sodium-potassium-cutaway-03.drawn.svg)
+![An opening from extracellular fluid at right leads to empty sites I and II. An arrow points right toward three released sodium circles. Phosphate stays attached at the cytoplasmic headpiece.](assets/lect09c-membranes_2/sodium-potassium-cutaway-03.drawn.svg)
 
+Trace Na^+^ out. Which empty sites can K^+^ reach from outside?
+
+@citation
+
+Pump shape from [PDB 8D3Y](https://www.rcsb.org/structure/8D3Y) (P. T. Nguyen and X. Bai, CC0). Cutaway, binding sites and particles are schematic.
+
+@speaker-notes
+
+Check the prediction by tracing all three Na^+^ ions to the extracellular fluid. The cytoplasmic gate is closed, and the pump still carries phosphate. Have students name sites I and II, which the outside opening now exposes to K^+^.
 
 === layout: one-panel
 
@@ -224,12 +268,17 @@ Ask which protein uses ATP. Pause before revealing Step 3. Have students predict
 
 @body
 
-![Two extracellular potassium ions bind in the outward-facing pocket. The phosphate is still attached to the pump.](assets/lect09c-membranes_2/sodium-potassium-cutaway-04.drawn.svg)
+![An arrow leads from extracellular fluid into the outward-open pocket, where potassium squares occupy sites I and II. Phosphate stays attached and the three sodium circles remain outside.](assets/lect09c-membranes_2/sodium-potassium-cutaway-04.drawn.svg)
+
+Which sites hold ions in both Steps 1 and 4? Which gate closes next?
+
+@citation
+
+Pump shape from [PDB 8D3Y](https://www.rcsb.org/structure/8D3Y) (P. T. Nguyen and X. Bai, CC0). Cutaway, binding sites and particles are schematic.
 
 @speaker-notes
 
-Ask which opening has to close before the potassium ions can be released inside. Have students point to that opening. Advance one step to show the sealed pocket.
-
+Give students 15 seconds to name the two shared sites and predict which gate must close before K^+^ can leave inside. Confirm that sites I and II hold Na^+^ in Step 1 and K^+^ in Step 4. The binding pockets reshape during the cycle. Advance to check the gate prediction.
 
 === layout: one-panel
 
@@ -237,8 +286,17 @@ Ask which opening has to close before the potassium ions can be released inside.
 
 @body
 
-![The pump seals the two potassium ions in its pocket and releases inorganic phosphate into the cytoplasm.](assets/lect09c-membranes_2/sodium-potassium-cutaway-05.drawn.svg)
+![Both gates are closed around two potassium squares in sites I and II. An arrow shows inorganic phosphate leaving the cytoplasmic headpiece toward the left.](assets/lect09c-membranes_2/sodium-potassium-cutaway-05.drawn.svg)
 
+Check the gate prediction. What leaves the cytoplasmic head as K^+^ is sealed in?
+
+@citation
+
+Pump shape from [PDB 8D3X](https://www.rcsb.org/structure/8D3X) (P. T. Nguyen and X. Bai, CC0). Cutaway, binding sites and particles are schematic.
+
+@speaker-notes
+
+Confirm that the outside gate closed. Both access routes are now shut and K^+^ remains in sites I and II. Point out free inorganic phosphate, P~i~, leaving the cytoplasmic head. The structural model captures the potassium-occluded conformation with a trapped phosphate analog. The arrow shows phosphate release in the cycle.
 
 === layout: one-panel
 
@@ -246,25 +304,40 @@ Ask which opening has to close before the potassium ions can be released inside.
 
 @body
 
-![The pump reopens to the cytoplasm and releases both potassium ions. The three sodium ions remain outside.](assets/lect09c-membranes_2/sodium-potassium-cutaway-06.drawn.svg)
+![The pocket reopens to the cytoplasm and exposes empty sites I and II. An arrow points left toward two released potassium squares. Three sodium circles remain outside at right.](assets/lect09c-membranes_2/sodium-potassium-cutaway-06.drawn.svg)
 
+Tally Na^+^ out and K^+^ in. How much net charge moves per ATP, and which way?
+
+@citation
+
+Pump shape from [PDB 8D3V](https://www.rcsb.org/structure/8D3V) (P. T. Nguyen and X. Bai, CC0). Cutaway, binding sites and particles are schematic.
 
 @speaker-notes
 
-Check three Na^+^ out, two K^+^ in and one ATP per cycle. Point out that the pump maintains differences in ion concentration. Through an open channel, ions instead flow down their electrochemical gradient.
+Have students subtract the two entering positive charges from the three leaving. Check three Na^+^ out, two K^+^ in and one ATP per cycle. One net positive charge moves out and contributes to membrane voltage. Ask students to carry that tally into the comparison of the two bound states.
 
 === layout: one-panel
 
-# What Drives an Ion Across?
+# Which Sites Do Both Ions Use?
 
 @body
 
-An ion responds to two differences across a membrane.
+![Matched views of the membrane-spanning region. The sodium-bound pig pump at left has circles at sites I, II and III. The potassium-bound shark pump at right has squares at sites I and II. Over a cycle, the pump carries sodium out and potassium in.](assets/lect09c-membranes_2/pump-binding-sites.drawn.svg)
 
-- Its concentration difference
-- The voltage difference across the membrane
+Compare the occupied sites. Which are shared? Use site III to explain the net charge per ATP.
 
-The two combine to make its *electrochemical gradient*.
+=> appear
+Sites I and II bind Na^+^ in one state and K^+^ in another. III binds only Na^+^, so one net positive charge moves out per ATP.
+
+An ion's concentration difference and the membrane voltage together determine its *electrochemical gradient*.
+
+@citation
+
+Pig [PDB 3WGU](https://www.rcsb.org/structure/3WGU) (Kanai et al.) and shark [PDB 2ZXE](https://www.rcsb.org/structure/2ZXE) (Shinoda et al.), [CC0 coordinates](https://www.wwpdb.org/about/usage-policies).
+
+@speaker-notes
+
+Give students 15 seconds to write the shared site labels and a charge tally. Give them 15 seconds to compare with a partner or check both panels on their own. Click to reveal, then have students revise their answers. Match I to I and II to II across the two structures. Site III carries an extra Na^+^ out and has no K^+^ counterpart in the cycle. Two K^+^ enter for three Na^+^ that leave. The pump maintains higher Na^+^ outside and higher K^+^ inside a typical animal cell and contributes to membrane voltage. For ions in an open channel, concentration and voltage together determine which way is downhill. On the next slide, ask which way is downhill for H^+^ in the plant cell.
 
 === layout: two-panels
 
@@ -292,12 +365,15 @@ Give 45 seconds before discussion, 60 to compare, and 15 to revise or defend. Pa
 
 @body
 
-![A proton pump uses ATP to move H+ across a membrane; a cotransporter uses the resulting gradient.](assets/lect09c-membranes_2/refreshed/proton-sucrose-cotransport.drawn.svg)
+![AHA2 uses ATP to pump H+ from the plant cytoplasm on the right to the outside on the left. H+ is more abundant outside and sucrose is more abundant inside. Separate arrows show H+ and sucrose moving inward together through SUC1.](assets/lect09c-membranes_2/refreshed/plant-cotransport-feedback.drawn.svg)
 
+@citation
+
+Structures from [PDB 5KSD](https://www.rcsb.org/structure/5KSD) (Focht et al.) and [8BB6](https://www.rcsb.org/structure/8BB6) (Bavnhøj et al.). Coordinates [CC0 1.0](https://www.wwpdb.org/about/usage-policies).
 
 @speaker-notes
 
-Outside is on the left. The plant cell is on the right. Point to the proton pump first. H^+^ concentration is higher outside, where the pH is lower. The voltage also favors H^+^ moving in. Wait until students draw their arrows to point out the separate cotransporter.
+Point to ATP use at the pump's cytoplasmic head, then trace the H^+^ export arrow. Ask students to find both inward arrows they drew and explain which solute moves uphill. Higher H^+^ concentration outside and the voltage favor re-entry. The arrows summarize net movement over transport cycles.
 
 === layout: one-panel
 
@@ -353,11 +429,15 @@ The pump uses ATP directly to move H^+^ out (primary active transport). H^+^ flo
 
 @left
 
-![Outside and inside of the plant cell, with ATP-powered proton export and a proton return through a sucrose cotransporter](assets/lect09c-membranes_2/refreshed/proton-sucrose-cotransport.drawn.svg)
+![Outside is on the left and plant cytoplasm is on the right. There are six H+ symbols and one sucrose symbol outside, and two H+ symbols and four sucrose symbols inside. AHA2 uses ATP to pump H+ out. SUC1 is shown below AHA2.](assets/lect09c-membranes_2/refreshed/plant-cotransport-prediction.drawn.svg)
 
 @right
 
-Mark the high-H^+^ side and the H^+^ return path. If the driving gradient disappears, what happens to uphill sucrose entry through this cotransporter?
+Use the particles to mark the high-H^+^ side and predict the H^+^ return path. If the driving gradient disappears, what happens to uphill sucrose entry?
+
+@citation
+
+Structures from [PDB 5KSD](https://www.rcsb.org/structure/5KSD) (Focht et al.) and [8BB6](https://www.rcsb.org/structure/8BB6) (Bavnhøj et al.). Coordinates [CC0 1.0](https://www.wwpdb.org/about/usage-policies).
 
 @speaker-notes
 
@@ -666,7 +746,17 @@ Beaker adapted from [Servier Medical Art](https://bioicons.com/icons/cc-by-3.0/C
 
 @body
 
-![A carrier binds solute, changes shape, and releases it across the membrane.](assets/lect09c-membranes_2/refreshed/carrier-transport.drawn.svg)
+![Cutaways of the same SemiSWEET carrier in two shapes. In the first, only the outside can reach the empty binding pocket. In the second, only the cytoplasm can reach it.](assets/lect09c-membranes_2/semisweet-alternating-access.drawn.svg)
+
+The same carrier opens its binding pocket to one side at a time.
+
+@citation
+
+Drawn from PDB [4X5N](https://www.rcsb.org/structure/4X5N) (Lee et al.), CC0 data.
+
+@speaker-notes
+
+Ask which side can reach the binding pocket in each view. As the carrier changes shape, a sugar can bind on one side and leave on the other.
 
 
 === layout: one-panel
@@ -676,7 +766,7 @@ Beaker adapted from [Servier Medical Art](https://bioicons.com/icons/cc-by-3.0/C
 @body
 
 - A. Carriers use facilitated diffusion; channels use active transport.
-- B. Carriers bind solutes; channels provide a pore.
+- B. Carriers alternate access to a binding pocket. Open channels provide a pore.
 - C. Carriers move solutes one way; channels move them both ways.
 - D. Carriers are more selective than channels.
 - E. Carriers are larger than channels.
@@ -722,8 +812,11 @@ Rao, Ryan, Tag, and Fletcher; [OpenStax](https://openstax.org/books/biology-2e/p
 
 @body
 
-![A proton pump moves H+ from the cytoplasm to the extracellular fluid.](assets/lect09c-membranes_2/refreshed/proton-sucrose-cotransport.drawn.svg)
+![Outside is on the left and plant cytoplasm is on the right. AHA2 uses ATP to pump H+ out. Six H+ symbols appear outside and two appear inside.](assets/lect09c-membranes_2/refreshed/plant-cotransport-prediction.drawn.svg)
 
+@citation
+
+Structures from [PDB 5KSD](https://www.rcsb.org/structure/5KSD) (Focht et al.) and [8BB6](https://www.rcsb.org/structure/8BB6) (Bavnhøj et al.). Coordinates [CC0 1.0](https://www.wwpdb.org/about/usage-policies).
 
 @speaker-notes
 
