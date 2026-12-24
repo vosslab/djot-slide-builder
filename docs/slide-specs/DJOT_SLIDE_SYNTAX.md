@@ -187,11 +187,12 @@ from PDF when hidden. Include blocks contain only the path and optional visibili
   `include: <relative.djot>` lines. Put opening and closing slides in their own files; do not mix
   layout directives with include lines in a manifest.
 - Ordinary include paths are relative to the containing file and stay inside the master directory.
-  A `repo:` prefix resolves from the containing Git checkout root, enabling course-wide evergreen
+  A `repo:` prefix resolves from the project root, enabling course-wide evergreen
   sources. Only UTF-8 `.djot` files are accepted. Absolute paths, `..`, backslashes, missing files,
   and symlinks escaping the allowed tree are rejected. Includes use no network lookup, glob
-  expansion, or executable source code. Root discovery uses `git rev-parse` when available,
-  falling back to the current working directory when Git is missing or fails.
+  expansion, or executable source code. Root discovery searches upward from the source's containing
+  directory for a `deck_tools.py` file and `slide_lib` directory, then falls back to the current
+  working directory.
 - Nested manifests are supported up to 32 levels. Circular includes fail at the offending
   directive. Repeating a chapter deliberately repeats its slides in the combined deck.
 - The master controls the course theme. Chapters inherit it when omitted; an explicitly different

@@ -12,9 +12,8 @@ import slide_lib.odf_package
 def test_svg_export_keeps_text_and_repairs_only_ltr_figures(tmp_path: pathlib.Path,
 		monkeypatch: pytest.MonkeyPatch, label: str, direction: str) -> None:
 	"""Exporter RTL flags must not shift Latin alleles or corrupt genuine RTL text."""
-	def convert(input_path: pathlib.Path, output_dir: pathlib.Path,
-			output_format: str) -> pathlib.Path:
-		assert output_format == "svg"
+	def convert(_input_path: pathlib.Path, output_dir: pathlib.Path,
+			_output_format: str) -> pathlib.Path:
 		output = output_dir / "figure.svg"
 		output.write_text('<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" '
 			'"http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">'

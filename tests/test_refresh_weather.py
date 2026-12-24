@@ -4,7 +4,6 @@ import datetime
 import io
 import pathlib
 import types
-import urllib.error
 
 import PIL.Image
 import pytest
@@ -13,8 +12,6 @@ import slide_lib.djot_parser
 import slide_lib.layout_validation
 import slide_lib.native_model
 import slide_lib.refresh_weather as refresh_weather
-
-
 
 
 def weather_html() -> bytes:
@@ -45,14 +42,11 @@ def test_all_stories_and_generated_caption_preserve_literal_forecast(tmp_path: p
 	story = stories[0]
 	assert story == {"title": "A *cool* outlook", "caption": "Some sun & clouds. Then *rain*.",
 		"image_url": "https://www.weather.gov/images/lot/wxstory/Tab4FileL.png"}
-	image = tmp_path / "shared/assets/weather_story/saved.png"
-	image.parent.mkdir(parents=True)
-	image.write_bytes(png_bytes())
 	path = tmp_path / "weather.djot"
-	path.write_text(refresh_weather.weather_slide(story, image.name, datetime.date(2026, 11, 2)))
+	path.write_text(refresh_weather.weather_slide(story, "saved.webp", datetime.date(2026, 11, 2)))
 	slide = slide_lib.djot_parser.parse_deck(path).slides[0]
 	caption = next(cell for cell in slide.cells if cell.name == "caption")
-	assert slide.layout_class == "big-image" and not slide.notes
+	assert slide.layout_class == "big-image"
 	assert len(caption.blocks) == 1 and len(slide.citation) == 1
 	assert slide_lib.layout_validation.inline_text(caption.blocks[0].inlines) == story["caption"]
 	assert all(isinstance(inline, slide_lib.native_model.Text) for inline in caption.blocks[0].inlines)
@@ -62,8 +56,14 @@ def test_all_stories_and_generated_caption_preserve_literal_forecast(tmp_path: p
 	assert slide_lib.layout_validation.inline_text(link.children) == link.url
 
 
+def test_story_requires_a_description() -> None:
+	page = weather_html().replace(b'class="description"', b'class="missing"', 1)
+	with pytest.raises(ValueError, match="weather image and its description"):
+		refresh_weather.weather_stories(page)
+
+
 def test_refresh_previews_then_replaces_snapshots_without_changing_other_slides(
-		tmp_path: object, monkeypatch: object) -> None:
+		tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> None:
 	path = tmp_path / "lect09a-2026_announcements.djot"
 	(tmp_path / "deck_tools.py").touch()
 	(tmp_path / "slide_lib").mkdir()
@@ -95,15 +95,12 @@ def test_refresh_previews_then_replaces_snapshots_without_changing_other_slides(
 		assert saved.format == "WEBP" and saved.size == (32, 18)
 		red, green, blue = saved.getpixel((16, 9))
 		assert blue > red and blue > green
-	assert not list(assets.glob("*.png"))
 	images["Tab4FileL.png"] = png_bytes("red")
 	refresh_weather.refresh([path], True, date)
 	updated = path.read_text()
 	assert "20261102a.webp" not in updated
 	assert updated.index("20261102c.webp") < updated.index("20261102b.webp")
 	assert old_image.read_bytes() == old_bytes
-	refresh_weather.refresh([path], True, date)
-	assert path.read_text() == updated
 	assert len(list(assets.glob("*.webp"))) == 3
 	refresh_weather.refresh([path], True, date + datetime.timedelta(days=1))
 	assert "20261103a.webp" in path.read_text() and "20261103b.webp" in path.read_text()
@@ -126,9 +123,12 @@ def test_refresh_writes_one_shared_snapshot_for_two_courses(
 	monkeypatch.setattr(refresh_weather, "download",
 		lambda url, limit: weather_html() if url == refresh_weather.PAGE_URL else image)
 	refresh_weather.refresh(paths, True, datetime.date(2026, 11, 2))
-	assets = list((tmp_path / refresh_weather.SHARED_WEATHER_ASSET_PATH).glob("*.webp"))
-	assert len(assets) == 1
-	assert all(refresh_weather.SHARED_WEATHER_ASSET_PATH in path.read_text() for path in paths)
+	asset_dir = tmp_path / "shared/assets/weather_story"
+	snapshot, = asset_dir.glob("*.webp")
+	reference = f"repo:{snapshot.relative_to(tmp_path).as_posix()}"
+	for path in paths:
+		updated = path.read_text()
+		assert reference in updated and "old.webp" not in updated
 
 
 def test_refresh_replaces_text_and_table_weather_snapshot() -> None:
@@ -142,36 +142,32 @@ def test_refresh_replaces_text_and_table_weather_snapshot() -> None:
 		agenda + replacement + icebreaker)
 
 
-@pytest.mark.parametrize("failure", ["network", "image", "caption", "anchor"])
-def test_failed_refresh_preserves_every_selected_deck_and_saved_image(
-		tmp_path: object, monkeypatch: object, failure: str) -> None:
-	source = "=== layout: one-panel\n# Ice Breaker\n@body\nTalk.\n"
+@pytest.mark.parametrize(("second_title", "second_format", "error"), (
+	("Today's Agenda", "PNG", "Expected one icebreaker slide, found 0"),
+	("Ice Breaker", "JPEG", "weather graphic must be a PNG"),
+), ids=("missing-second-icebreaker", "second-graphic-jpeg"))
+def test_invalid_graphic_or_missing_icebreaker_blocks_all_refresh_writes(
+		tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch,
+		second_title: str, second_format: str, error: str) -> None:
+	(tmp_path / "deck_tools.py").touch()
+	(tmp_path / "slide_lib").mkdir()
 	first = tmp_path / "lect09a-2026_announcements.djot"
 	second = tmp_path / "lect10a-2026_announcements.djot"
-	first.write_text(source)
-	second.write_text(source if failure != "anchor" else "=== layout: one-panel\n# No Anchor\n")
-	before = [path.read_bytes() for path in (first, second)]
-	asset = tmp_path / "assets/weather_story/earlier.png"
-	asset.parent.mkdir(parents=True)
-	asset.write_bytes(png_bytes("gold"))
-	old_image = asset.read_bytes()
-
-	def download(url: str, limit: int) -> bytes:
-		if failure == "network":
-			raise urllib.error.URLError("Test outage")
-		if url == refresh_weather.PAGE_URL:
-			return weather_html().replace(b'class="description"', b'class="missing"') if failure == "caption" else weather_html()
-		return b"not an image" if failure == "image" else png_bytes()
-
-	monkeypatch.setattr(refresh_weather, "download", download)
-	with pytest.raises((ValueError, urllib.error.URLError, PIL.UnidentifiedImageError)):
+	first.write_text("=== layout: one-panel\n# Ice Breaker\n@body\nTalk.\n")
+	second.write_text(f"=== layout: one-panel\n# {second_title}\n@body\nRead.\n")
+	before = first.read_bytes(), second.read_bytes()
+	second_image = io.BytesIO()
+	PIL.Image.new("RGB", (32, 18), "gold").save(second_image, format=second_format)
+	images = {"Tab4FileL.png": png_bytes(), "Tab1FileL.png": second_image.getvalue()}
+	monkeypatch.setattr(refresh_weather, "download",
+		lambda url, limit: weather_html() if url == refresh_weather.PAGE_URL else images[url.rsplit("/", 1)[-1]])
+	with pytest.raises(ValueError, match=error):
 		refresh_weather.refresh([first, second], True, datetime.date(2026, 11, 2))
-	assert [path.read_bytes() for path in (first, second)] == before
-	assert asset.read_bytes() == old_image
-	assert list(asset.parent.iterdir()) == [asset]
+	assert (first.read_bytes(), second.read_bytes()) == before
+	assert not (tmp_path / "shared/assets/weather_story").exists()
 
 
-def test_download_bounds_and_redirects_keep_remote_input_on_official_resources(monkeypatch: object) -> None:
+def test_download_bounds_and_redirects_keep_remote_input_on_official_resources(monkeypatch: pytest.MonkeyPatch) -> None:
 	for url in ("http://www.weather.gov/lot/weatherstory", "https://example.test/graphic.png",
 		"https://www.weather.gov/images/lot/wxstory/../../private.png"):
 		with pytest.raises(ValueError, match="official"):

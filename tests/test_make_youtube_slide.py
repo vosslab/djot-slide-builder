@@ -2,7 +2,6 @@
 
 import pathlib
 
-import PIL.Image
 import pytest
 
 import slide_lib.djot_parser
@@ -30,15 +29,11 @@ def test_generated_slide_preserves_literal_title_and_full_link(tmp_path: pathlib
 	"""Fetched titles cannot introduce markup; captions retain an editable exact URL."""
 	identifier = "Mfk_L4Nx2ZI"
 	title = "Zero *factorial* _test_ [link] & \u03b1"
-	image = tmp_path / "assets" / "youtube" / f"{identifier}.png"
-	image.parent.mkdir(parents=True)
-	PIL.Image.new("RGB", (32, 18)).save(image)
 	path = tmp_path / "video.djot"
 	path.write_text(make_youtube_slide.slide_source(identifier, title), encoding="utf-8")
 	deck = slide_lib.djot_parser.parse_deck(path)
 	slide = deck.slides[0]
 	caption = next(cell for cell in slide.cells if cell.name == "caption")
-	assert not slide.notes
 	assert slide.layout_class == "big-image"
 	assert slide_lib.layout_validation.inline_text(caption.blocks[0].inlines) == title
 	link = caption.blocks[1].inlines[0]

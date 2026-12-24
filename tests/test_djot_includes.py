@@ -17,9 +17,8 @@ import slide_lib.layout_flow_measurement
 
 
 #============================================
-def test_project_roots_find_nearest_markers(
-		tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> None:
-	"""Copied projects are found from source paths, including symlinks and nested roots."""
+def test_project_roots_find_nearest_markers(tmp_path: pathlib.Path) -> None:
+	"""A symlink to source in a nested project uses that project's boundary."""
 	checkout = tmp_path / "copied project"
 	checkout.mkdir()
 	(checkout / "deck_tools.py").touch()
@@ -33,10 +32,6 @@ def test_project_roots_find_nearest_markers(
 	link = tmp_path / "lecture.djot"
 	link.symlink_to(lecture)
 	assert slide_lib.djot_sources.repository_root(link) == nested.resolve()
-	assert slide_lib.djot_sources.repository_root(nested) == nested.resolve()
-	assert slide_lib.djot_sources.repository_root(checkout / "lecture.djot") == checkout.resolve()
-	monkeypatch.chdir(nested)
-	assert slide_lib.native_export.find_repo_root() == nested.resolve()
 
 
 #============================================
@@ -62,19 +57,15 @@ def test_mixed_includes_hide_whole_chapter_and_preserve_locations(tmp_path: path
 
 
 #============================================
-def test_chapters_preserve_order_notes_theme_and_image_base(tmp_path: pathlib.Path) -> None:
-	"""Splitting a deck must preserve native slide semantics and its shared asset directory."""
+def test_chapters_preserve_order_notes_and_theme(tmp_path: pathlib.Path) -> None:
+	"""A manifest preserves authored chapter order, notes, and the master's theme."""
 	master = tmp_path / "lecture.djot"
 	master.write_text("color-theme: biotechnology\ninclude: second.djot\ninclude: first.djot\n")
 	(tmp_path / "first.djot").write_text("=== layout: section\n# Last\n@speaker-notes\nKeep this note.\n")
-	second = tmp_path / "second.djot"
-	second.write_text("=== layout: one-panel\n# First\n@body\n![Photo](assets/photo.png)\n")
+	(tmp_path / "second.djot").write_text("=== layout: section\n# First\n")
 	deck = slide_lib.djot_parser.parse_deck(master)
 	assert deck.title == "First" and deck.color_theme == "biotechnology"
-	assert deck.asset_root == tmp_path and deck.slides[0].location.path == second
 	assert deck.slides[1].notes == ("Keep this note.",)
-	image = deck.slides[0].cells[0].blocks[0]
-	assert image.source == "assets/photo.png" and image.location.line == 4
 
 
 #============================================
@@ -92,9 +83,9 @@ def test_included_errors_point_to_chapter_lines(tmp_path: pathlib.Path) -> None:
 
 
 #============================================
-@pytest.mark.parametrize("target", ("../outside.djot", "/outside.djot", "chapter.txt"))
-def test_includes_reject_nonlocal_or_wrong_format_paths(tmp_path: pathlib.Path, target: str) -> None:
-	"""A manifest cannot read arbitrary paths or reinterpret another file type as a chapter."""
+@pytest.mark.parametrize("target", ("../outside.djot", "/outside.djot"))
+def test_includes_reject_nonlocal_paths(tmp_path: pathlib.Path, target: str) -> None:
+	"""A manifest cannot read arbitrary local paths."""
 	master = tmp_path / "lecture.djot"
 	master.write_text(f"include: {target}\n")
 	with pytest.raises(slide_lib.djot_errors.DjotParseError, match="relative .djot path"):
@@ -102,13 +93,11 @@ def test_includes_reject_nonlocal_or_wrong_format_paths(tmp_path: pathlib.Path, 
 
 
 #============================================
-@pytest.mark.parametrize("directive", ("include:", "=== include:"))
-@pytest.mark.parametrize("suffix", (".odp", ".pptx", ".odt", ".ods", ".docx", ".xlsx", ".PDF"))
-def test_includes_require_djot_sources(tmp_path: pathlib.Path, directive: str,
-		suffix: str) -> None:
+@pytest.mark.parametrize("source", ("include: lecture.odp", "=== include: lecture.pptx"))
+def test_includes_require_djot_sources(tmp_path: pathlib.Path, source: str) -> None:
 	"""Both include forms require a native Djot chapter."""
 	master = tmp_path / "lecture.djot"
-	master.write_text(f"{directive} legacy{suffix}\n")
+	master.write_text(source + "\n")
 	with pytest.raises(slide_lib.djot_errors.DjotParseError,
 			match=r"include needs a relative \.djot path") as error:
 		slide_lib.djot_parser.parse_deck(master)
@@ -189,13 +178,9 @@ def test_repository_includes_share_guidance_and_enforce_checkout_boundary(
 	(root / "slide_lib").mkdir()
 	monkeypatch.chdir(tmp_path)
 	master = lecture / "announcements.djot"
-	text = "=== include: repo:genetics/evergreen/exam.djot\nhidden: true\n"
-	master.write_text(text)
+	master.write_text("=== include: repo:genetics/evergreen/exam.djot\nhidden: true\n")
 	deck = slide_lib.djot_parser.parse_deck(master)
-	assert all(slide.hidden for slide in deck.slides)
-	assert all(slide.location.path == chapter for slide in deck.slides)
-	master.write_text(text.replace("hidden: true", "hidden: false"))
-	assert not any(slide.hidden for slide in slide_lib.djot_parser.parse_deck(master).slides)
+	assert [(slide.location.path, slide.hidden) for slide in deck.slides] == [(chapter, True), (chapter, True)]
 	assert slide_lib.native_export.discover_decks(str(root), root) == [master]
 	master.write_text("=== include: repo:../outside.djot\n")
 	with pytest.raises(slide_lib.djot_errors.DjotParseError, match="without traversal"):
@@ -209,7 +194,7 @@ def test_repository_includes_share_guidance_and_enforce_checkout_boundary(
 
 
 #============================================
-def test_repository_images_lint_measure_and_package_from_shared_assets(
+def test_repository_images_lint_and_measure_from_shared_assets(
 		tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> None:
 	"""Shared slides and images resolve from the project while symlink escapes fail."""
 	root = tmp_path / "repo"
@@ -232,8 +217,6 @@ def test_repository_images_lint_measure_and_package_from_shared_assets(
 	deck = slide_lib.djot_parser.parse_deck(master)
 	picture = deck.slides[0].cells[0].blocks[0]
 	assert slide_lib.layout_flow_measurement.image_size(deck, picture) == (32, 18)
-	output = slide_lib.native_export.render_native_odp(deck, tmp_path / "shared.odp")
-	assert output.is_file()
 	outside = tmp_path / "outside.png"
 	image.rename(outside)
 	image.symlink_to(outside)

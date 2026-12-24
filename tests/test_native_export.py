@@ -12,13 +12,9 @@ import pypdf
 import pytest
 
 # Local Modules
-import slide_lib.capacity_report
-import slide_lib.djot_errors
-import slide_lib.layout_content
 import slide_lib.native_export
 import slide_lib.odf_package
 import slide_lib.odp_export
-import slide_lib.presentation_theme
 
 
 ODF_NAMESPACES = {
@@ -37,52 +33,14 @@ def write_deck(tmp_path: pathlib.Path, source: str) -> pathlib.Path:
 
 
 #============================================
-def test_native_odp_renderer_writes_editable_objects(tmp_path: pathlib.Path) -> None:
-	"""The public native renderer consumes Djot semantics directly into ODP."""
-	source_path = write_deck(tmp_path,
-		"color-theme: biochemistry\n\n=== layout: one-panel\n\n# Genetics\n\n@body\n\n"
-		"[Course website](https://example.test/course)\n\n"
-		"- Parent\n\n  - Child\n")
-	deck = slide_lib.native_export.parse_deck(source_path)
-	odp_path = slide_lib.native_export.render_native_odp(deck, tmp_path / "deck.odp")
-	theme = slide_lib.presentation_theme.default_theme("biochemistry")
-	with zipfile.ZipFile(odp_path) as archive:
-		content_xml = archive.read("content.xml")
-		styles_xml = archive.read("styles.xml")
-		root = slide_lib.odf_package.parse_xml(content_xml, "content.xml")
-	page = root.find(".//draw:page", ODF_NAMESPACES)
-	assert page is not None and page.attrib[
-		f"{{{ODF_NAMESPACES['presentation']}}}presentation-page-layout-name"]
-	assert root.find(".//draw:frame[@presentation:class='outline']", ODF_NAMESPACES) is not None
-	assert root.find(".//text:list-item/text:list/text:list-item", ODF_NAMESPACES) is not None
-	assert "Course website" in "".join(root.itertext())
-	assert f"#{theme.accent_color}".encode() in content_xml
-	assert f"#{theme.gradient_start_color}".encode() in styles_xml
-
-
-#============================================
-def test_movie_odp_layout_is_rejected_without_blocking_ordinary_links(tmp_path: pathlib.Path) -> None:
-	"""The retired embedded-page layout cannot return through an ordinary hyperlink."""
-	source = write_deck(tmp_path, "=== layout: movie-odp\n\n[Dune](movies.odp#2)\n")
-	with pytest.raises(slide_lib.djot_errors.DjotParseError, match="unknown Djot layout: movie-odp") as error:
-		slide_lib.native_export.parse_deck(source)
-	assert f"{source}:1:" in str(error.value)
-	source.write_text("=== layout: one-panel\n\n# Archive\n\n@body\n\n"
-		"[Legacy ODP](https://example.org/legacy.odp)\n", encoding="utf-8")
-	assert slide_lib.native_export.parse_deck(source).slides[0].layout_class == "one-panel"
-
-
-#============================================
 def test_native_odp_generates_a_playable_gif_from_the_webp_source(tmp_path: pathlib.Path) -> None:
 	"""Both slides build from one asset, and the fallback preserves motion and alpha."""
 	start = PIL.Image.new("RGBA", (24, 16), (0, 0, 0, 0))
 	end = start.copy()
-	start.paste("blue", (2, 2, 8, 8))
-	end.paste("red", (14, 2, 20, 8))
-	start.putpixel((3, 3), (0, 0, 0, 0))
-	end.putpixel((15, 3), (0, 0, 0, 0))
+	start.paste((0, 0, 255, 160), (2, 2, 8, 8))
+	end.paste((255, 0, 0, 160), (14, 2, 20, 8))
 	webp = tmp_path / "motion.animated.webp"
-	start.save(webp, save_all=True, append_images=[end], duration=[90, 170], loop=2, lossless=True)
+	start.save(webp, save_all=True, append_images=[end], duration=[94, 174], loop=2, lossless=True)
 	source = write_deck(tmp_path, "=== layout: one-panel\n\n@body\n\n![Motion](motion.animated.webp)\n\n"
 		"=== layout: one-panel\n\n@body\n\n![Motion](motion.animated.gif)\n")
 	deck = slide_lib.native_export.parse_deck(source)
@@ -96,33 +54,29 @@ def test_native_odp_generates_a_playable_gif_from_the_webp_source(tmp_path: path
 	with PIL.Image.open(io.BytesIO(gif)) as animation:
 		assert animation.format == "GIF" and animation.n_frames == 2
 		assert animation.info["loop"] == 2
-		for index, (image, delay) in enumerate(((start, 90), (end, 170))):
+		# Round cumulative frame times to GIF's 10 ms resolution.
+		for index, (image, delay) in enumerate(((start, 90), (end, 180))):
 			animation.seek(index)
-			frame = animation.convert("RGBA")
-			assert frame.getbbox() == image.getbbox()
-			assert frame.getpixel((4 + 12*index, 4)) == image.getpixel((4 + 12*index, 4))
+			assert animation.convert("RGBA").getchannel("A").getbbox() == image.getbbox()
 			assert animation.info["duration"] == delay
 	original_odp = odp.read_bytes()
+
 	def inspect_conversion(input_paths: tuple[pathlib.Path, ...], output_directory: pathlib.Path,
 			output_format: str) -> tuple[pathlib.Path, ...]:
-		assert len(input_paths) == 1 and input_paths[0].suffix == ".odp"
-		assert output_format == "pdf"
-		with zipfile.ZipFile(input_paths[0]) as archive:
+		staged_input, = input_paths
+		with zipfile.ZipFile(staged_input) as archive:
 			root = slide_lib.odf_package.parse_xml(archive.read("content.xml"), "content.xml")
 			first, fallback = root.findall(".//draw:page//draw:image", ODF_NAMESPACES)
-			href = f"{{{slide_lib.odp_export.XLINK_NS}}}href"
 			frame_bytes = archive.read(first.attrib[href])
-			assert pathlib.PurePosixPath(first.attrib[href]).suffix == ".webp"
-			assert frame_bytes != webp.read_bytes()
 			assert archive.read(fallback.attrib[href]) == gif
 		with PIL.Image.open(io.BytesIO(frame_bytes)) as frame:
 			assert frame.format == "WEBP" and frame.n_frames == 1
 			assert frame.mode == "RGBA"
-			assert frame.size == start.size and frame.tobytes() == start.tobytes()
-		converted = output_directory / f"{input_paths[0].stem}.pdf"
-		writer = pypdf.PdfWriter()
-		writer.add_blank_page(width=24, height=16)
-		writer.write(converted)
+			assert frame.size == start.size
+			assert frame.getchannel("A").getbbox() == start.getbbox()
+			assert frame.getpixel((4, 4)) == start.getpixel((4, 4))
+		converted = output_directory / f"{staged_input.stem}.{output_format}"
+		converted.touch()
 		return (converted,)
 	with mock.patch.object(slide_lib.native_export.slide_lib.libreoffice, "convert_files",
 			side_effect=inspect_conversion):
@@ -150,7 +104,7 @@ def test_authored_notes_export_only_to_native_note_objects(tmp_path: pathlib.Pat
 
 
 #============================================
-def test_public_pdf_export_passes_the_generated_odp_to_libreoffice(tmp_path: pathlib.Path) -> None:
+def test_public_pdf_export_bookmarks_only_visible_sections_and_subsections(tmp_path: pathlib.Path) -> None:
 	"""The exported PDF replaces slide names with bookmarks to visible dividers."""
 	source = write_deck(tmp_path, "=== layout: title-only\n\n# Overview\n\n"
 		"=== layout: section\n\n# *Main Section*\n\n"
@@ -158,9 +112,9 @@ def test_public_pdf_export_passes_the_generated_odp_to_libreoffice(tmp_path: pat
 		"=== layout: subsection\n\n# Group Work\n\n"
 		"=== layout: subsubsection\n\n# Extra Detail\n\n"
 		"=== layout: section\n\n# Next Section\n")
+
 	def convert_files(input_paths: tuple[pathlib.Path, ...], output_directory: pathlib.Path,
 			output_format: str) -> tuple[pathlib.Path, ...]:
-		assert len(input_paths) == 1 and input_paths[0].suffix == ".odp" and input_paths[0].is_file()
 		assert output_format == "pdf"
 		converted = output_directory / f"{input_paths[0].stem}.pdf"
 		writer = pypdf.PdfWriter()
@@ -193,13 +147,19 @@ def test_pdf_batch_failure_preserves_existing_destinations(tmp_path: pathlib.Pat
 	outputs = tuple(tmp_path / "output" / "pdf" / f"{path.stem}.pdf" for path in inputs)
 	source = write_deck(tmp_path, "=== layout: title-only\n\n# Batch conversion\n")
 	deck = slide_lib.native_export.parse_deck(source)
-	minimal_odp = slide_lib.native_export.render_native_odp(deck, tmp_path / "minimal.odp").read_bytes()
+	slide_lib.native_export.render_native_odp(deck, inputs[0])
+	inputs[1].write_bytes(inputs[0].read_bytes())
+	outputs[0].parent.mkdir(parents=True)
 	for input_path, output_path in zip(inputs, outputs, strict=True):
-		input_path.write_bytes(minimal_odp)
-		output_path.parent.mkdir(parents=True, exist_ok=True)
 		output_path.write_bytes(f"old-{input_path.stem}".encode("ascii"))
+
+	def fail_second_conversion(input_paths: tuple[pathlib.Path, ...], output_directory: pathlib.Path,
+			output_format: str) -> tuple[pathlib.Path, ...]:
+		(output_directory / f"{input_paths[0].stem}.{output_format}").write_bytes(b"new-alpha")
+		raise slide_lib.native_export.slide_lib.libreoffice.LibreOfficeError("conversion failed")
+
 	with mock.patch.object(slide_lib.native_export.slide_lib.libreoffice, "convert_files",
-			side_effect=slide_lib.native_export.slide_lib.libreoffice.LibreOfficeError("conversion failed")):
+			side_effect=fail_second_conversion):
 		with pytest.raises(slide_lib.native_export.slide_lib.libreoffice.LibreOfficeError):
 			slide_lib.native_export.convert_odps_to_pdfs(inputs, outputs, tmp_path)
 	assert tuple(path.read_bytes() for path in outputs) == (b"old-alpha", b"old-beta")

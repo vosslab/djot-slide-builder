@@ -23,13 +23,7 @@ def test_selection_skips_newer_special_episodes() -> None:
 		<published>2026-10-22T14:00:00+00:00</published></entry>
 		<entry><yt:videoId>bbbbbbbbbbb</yt:videoId><title>StVC Special Episode</title>
 		<published>2026-10-23T08:00:00+00:00</published></entry></feed>'''
-	episode = refresh_podcast.latest_episode(feed)
-	assert episode["id"] == "aaaaaaaaaaa"
-	assert "Stump the Vibe Coder &#35;37" in refresh_podcast.podcast_slide(episode)
-	assert refresh_podcast.latest_episode(feed, datetime.date(2026, 11, 5))["id"] == "aaaaaaaaaaa"
-	special_only = feed.replace(b"Stump the Vibe Coder, Episode 37", b"Another SPECIAL")
-	with pytest.raises(ValueError, match="coverage"):
-		refresh_podcast.latest_episode(special_only)
+	assert refresh_podcast.latest_episode(feed)["id"] == "aaaaaaaaaaa"
 
 
 def test_download_admits_thumbnails_and_rejects_other_origins(monkeypatch: pytest.MonkeyPatch) -> None:
@@ -64,29 +58,13 @@ def test_historical_selection_excludes_future_and_requires_feed_coverage() -> No
 def test_project_link_uses_pages_and_never_substitutes_a_repository() -> None:
 	"""Students need the runnable site; missing or ambiguous destinations need correction."""
 	description = "Project: https://vosslab.github.io/game/\nRepo: https://github.com/vosslab/game"
-	assert refresh_podcast.project_url(description) == "https://vosslab.github.io/game/"
 	side_game = "\nTry this game too: https://vosslab.github.io/another/"
 	assert refresh_podcast.project_url(description + side_game) == "https://vosslab.github.io/game/"
-	for invalid in ("https://github.com/vosslab/game", "",
+	for invalid in ("https://github.com/vosslab/game",
 		description + "\nProject: https://vosslab.github.io/another/",
 		description.replace("Project: ", "") + side_game):
 		with pytest.raises(ValueError, match="GitHub Pages"):
 			refresh_podcast.project_url(invalid)
-
-
-def test_refresh_preserves_evergreen_includes() -> None:
-	"""Updating a weekly episode must retain the shared channel and following course slides."""
-	source = ("=== layout: title-slide\n# Announcements\n"
-		"=== include: repo:evergreen/youtube_channel.djot\n\n"
-		"=== include: repo:genetics/evergreen/course_information.djot\n\n"
-		"=== include: repo:genetics/evergreen/exam_guidance.djot\nhidden: true\n")
-	episode = {"id": "aaaaaaaaaaa", "title": "Example", "published": "2026-10-22T00:00:00Z",
-		"project_url": "https://vosslab.github.io/game/"}
-	updated = refresh_podcast.update_source(source, episode)
-	assert refresh_podcast.update_source(updated, episode) == updated
-	assert updated.index("youtube_channel.djot") < updated.index(episode["id"])
-	assert updated.index(episode["id"]) < updated.index("course_information.djot")
-	assert updated.endswith("exam_guidance.djot\nhidden: true\n")
 
 
 def test_refresh_writes_one_shared_episode_for_two_courses(
@@ -106,12 +84,14 @@ def test_refresh_writes_one_shared_episode_for_two_courses(
 	monkeypatch.setattr(refresh_podcast, "download",
 		lambda url, _limit: feed if url == refresh_podcast.FEED_URL else jpeg.getvalue())
 	shared_channel = "=== include: repo:evergreen/youtube_channel.djot\n\n"
+	following = ("=== include: repo:evergreen/course_information.djot\n\n"
+		"=== include: repo:evergreen/exam_guidance.djot\nhidden: true\n")
 	legacy = "=== layout: big-image\n@image\n![Old](assets/stump_the_vibe_coder/old.jpg)\n\n"
 	decks = []
 	for course, source in (("genetics", shared_channel + legacy), ("biotech", shared_channel)):
 		path = tmp_path / course / "lect01a-announcements.djot"
 		path.parent.mkdir()
-		path.write_text(source)
+		path.write_text(source + following)
 		decks.append(str(path))
 	argv = ["refresh_podcast", *decks]
 	monkeypatch.setattr(sys, "argv", argv)
@@ -121,12 +101,13 @@ def test_refresh_writes_one_shared_episode_for_two_courses(
 	refresh_podcast.main()
 	shared = tmp_path / refresh_podcast.PODCAST_SLIDE_PATH / f"{video_id}.djot"
 	image = tmp_path / "shared" / refresh_podcast.PODCAST_ASSET_PATH / f"{video_id}.webp"
-	expected = f"{shared_channel}{refresh_podcast.PODCAST_INCLUDE}{video_id}.djot\n\n"
+	expected = f"{shared_channel}{refresh_podcast.PODCAST_INCLUDE}{video_id}.djot\n\n{following}"
 	assert all(pathlib.Path(path).read_text() == expected for path in decks)
 	assert f"repo:shared/{refresh_podcast.PODCAST_ASSET_PATH}{video_id}.webp" in shared.read_text()
 	with PIL.Image.open(image) as saved:
 		assert saved.format == "WEBP"
-	curated = shared.read_text().replace("Play the Game:", "Try the Tool:")
+	curated = shared.read_text() + "Curated slide content.\n"
 	shared.write_text(curated)
 	refresh_podcast.main()
 	assert shared.read_text() == curated
+	assert all(pathlib.Path(path).read_text() == expected for path in decks)

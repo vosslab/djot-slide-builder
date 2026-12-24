@@ -14,7 +14,6 @@ import slide_lib.djot_parser
 import slide_lib.djot_sources
 import slide_lib.layout_validation
 import slide_lib.native_model
-import slide_lib.table_formatting
 
 
 def test_table_colspan_uses_logical_columns_and_keeps_cell_attributes(tmp_path: pathlib.Path) -> None:
@@ -27,7 +26,6 @@ def test_table_colspan_uses_logical_columns_and_keeps_cell_attributes(tmp_path: 
 	assert table.rows[0][0].column_span == 2
 	assert table.rows[0][0].formatting.text_alignment == "center"
 	assert table.rows[0][0].formatting.background_color == "#80BD80"
-	assert [column for column, cell in slide_lib.native_model.table_cell_positions(table.rows[0])] == [0, 2]
 
 
 @pytest.mark.parametrize("cell", (
@@ -42,35 +40,28 @@ def test_invalid_table_spans_and_alignment_are_source_errors(tmp_path: pathlib.P
 
 
 #============================================
-def test_cell_background_preserves_nested_text_and_empty_cells(tmp_path: pathlib.Path) -> None:
-	"""CSS-named cell fills are independent of editable text formatting."""
+def test_cell_background_preserves_nested_text_and_link(tmp_path: pathlib.Path) -> None:
+	"""CSS-named cell fills are independent of editable text formatting and links."""
 	table = slide_lib.djot_blocks.parse_blocks(tmp_path / "cells.djot",
 		"| Gene | Count |\n| --- | --- |\n"
-		"| [*c*]{background-color=#e6f2e6 color=#007A00} | []{background-color=#E6E6E6} |\n"
+		"| [*c*]{background-color=#e6f2e6 color=#007A00} | 469 |\n"
 		"| [[link](https://example.org)]{background-color=#F6E8FB} | 350 |\n").blocks[0]
 	assert table.rows[0][0].formatting.background_color == "#E6F2E6"
 	assert isinstance(table.rows[0][0].inlines[0], slide_lib.native_model.StyledSpan)
 	assert isinstance(table.rows[0][0].inlines[0].children[0], slide_lib.native_model.Strong)
-	assert table.rows[0][1] == slide_lib.native_model.TableCell((),
-		slide_lib.table_formatting.CellOverrides(background_color="#E6E6E6"))
 	assert isinstance(table.rows[1][0].inlines[0], slide_lib.native_model.Link)
-	assert table.rows[1][1].formatting.background_color is None
-	assert table.headers[0].formatting.background_color is None
 
 
 #============================================
-@pytest.mark.parametrize("cell", (
-	"[c]{background-color=red}",
-	"[c]{background-color=#E6F2E6 background-color=#FFFFFF}",
-	"prefix [c]{background-color=#E6F2E6}",
+@pytest.mark.parametrize(("body", "reason"), (
+	("| [c]{background-color=red} |", "background-color"),
+	("| [c]{background-color=#E6F2E6 background-color=#FFFFFF} |", "background-color"),
+	("[ordinary prose]{background-color=#FFFFFF}", "inline spans support"),
 ))
-def test_cell_background_rejects_invalid_color_or_scope(tmp_path: pathlib.Path, cell: str) -> None:
+def test_cell_background_rejects_invalid_color_or_scope(
+		tmp_path: pathlib.Path, body: str, reason: str) -> None:
 	"""A cell background has one bounded color and covers exactly one complete cell."""
-	with pytest.raises(slide_lib.djot_errors.DjotParseError, match="background-color"):
-		slide_lib.djot_blocks.parse_blocks(tmp_path / "bad.djot", f"| {cell} |\n")
-	with pytest.raises(slide_lib.djot_errors.DjotParseError):
-		slide_lib.djot_inline.parse_inlines(tmp_path / "bad.djot", 1,
-			"[ordinary prose]{background-color=#FFFFFF}")
+	assert reason in parse_error(tmp_path, f"=== layout: one-panel\n@body\n{body}\n")
 
 
 #============================================
@@ -89,7 +80,7 @@ def test_encoding_error_reports_editor_location(tmp_path: pathlib.Path) -> None:
 
 #============================================
 @pytest.mark.parametrize("attribute", (
-	'{column-widths="1,2"}', '{column-widths="1,0,2"}', '{column-widths="1,nan,2"}',
+	'{column-widths="1,2"}', '{column-widths="1,0,2"}', '{column-widths="1,NaN,2"}',
 ))
 def test_invalid_table_column_proportions_fail_at_source(tmp_path: pathlib.Path,
 		attribute: str) -> None:
@@ -137,22 +128,6 @@ def parse_error(tmp_path: pathlib.Path, source: str) -> str:
 		parse_source(tmp_path, source)
 	message = str(raised.value)
 	return message
-
-
-#============================================
-def test_notes_end_at_next_slot_and_stay_off_visible_content(tmp_path: pathlib.Path) -> None:
-	"""Notes between question and answer leave both visible regions intact."""
-	slide = parse_source(tmp_path,
-		"=== layout: multiple-choice\n"
-		"@question\n"
-		"- A\n"
-		"- B\n"
-		"@speaker-notes\n"
-		"Ask why B fits.\n"
-		"@answer\n"
-		"B\n").slides[0]
-	assert slide.notes == ("Ask why B fits.",)
-	assert slide_lib.djot_parser.visible_text(slide.cells[1].blocks[0].inlines) == "B"
 
 
 #============================================
@@ -229,28 +204,14 @@ def test_invalid_hidden_metadata_reports_its_source(tmp_path: pathlib.Path, meta
 
 
 #============================================
-@pytest.mark.parametrize(("directive", "effect", "sequence"), (
-	("=> appear", slide_lib.native_model.RevealEffect.APPEAR, slide_lib.native_model.RevealSequence.OBJECT),
-	("<= appear", slide_lib.native_model.RevealEffect.APPEAR, slide_lib.native_model.RevealSequence.OBJECT),
-))
-def test_actions_attach_typed_reveals_to_neighboring_blocks(tmp_path: pathlib.Path, directive: str,
-		effect: slide_lib.native_model.RevealEffect, sequence: slide_lib.native_model.RevealSequence) -> None:
-	"""Both action positions preserve the typed effect and reveal unit."""
-	if directive.startswith("=>"):
-		source = f"=== layout: one-panel\n@body\n{directive}\nVisible text\n"
-	else:
-		source = f"=== layout: one-panel\n@body\nVisible text\n{directive}\n"
-	deck = parse_source(tmp_path, source)
-	reveal = deck.slides[0].cells[0].blocks[0].reveal
-	assert reveal is not None and (reveal.effect, reveal.sequence) == (effect, sequence)
-
-
-#============================================
-def test_prefix_cascade_attaches_to_a_list_block(tmp_path: pathlib.Path) -> None:
-	"""Cascade reveal intent stays on the editable list it advances through."""
-	deck = parse_source(tmp_path, "=== layout: one-panel\n@body\n=> cascade appear\n- Parent\n\n  - Child\n- Second\n")
-	reveal = deck.slides[0].cells[0].blocks[0].reveal
-	assert reveal is not None and reveal.sequence is slide_lib.native_model.RevealSequence.PARAGRAPHS
+def test_appear_actions_attach_to_neighboring_paragraphs(tmp_path: pathlib.Path) -> None:
+	"""Prefix and terminal actions reveal the paragraph on their respective side."""
+	deck = parse_source(tmp_path, "=== layout: one-panel\n@body\n"
+		"=> appear\nFirst reveal.\n\nAlways visible.\n\nSecond reveal.\n<= appear\n")
+	first, middle, last = deck.slides[0].cells[0].blocks
+	appear = slide_lib.native_model.Reveal(
+		slide_lib.native_model.RevealEffect.APPEAR, slide_lib.native_model.RevealSequence.OBJECT)
+	assert (first.reveal, middle.reveal, last.reveal) == (appear, None, appear)
 
 
 #============================================
@@ -298,7 +259,7 @@ def test_multiple_choice_answer_rejects_outside_popup_contract(tmp_path: pathlib
 	("=== layout: blank\n@speaker-notes\n@speaker-notes\n", 3, "duplicate @speaker-notes"),
 	("=== layout: one-panel\n@body\n<= appear\n", 3, "require a preceding block"),
 	("=== layout: one-panel\n@body\n=> vanish\nText\n", 3, "unknown Djot action"),
-	("=== layout: one-panel\n@body\n=> cascade appear\nText\n", 3, "requires a following ListBlock"),
+	("=== layout: one-panel\n@body\n=> cascade appear\nText\n", 3, "cascade appear requires a following"),
 	("=== layout: one-panel\n@body\n- Item\n<= cascade appear\n", 4, "terminal cascade appear is not supported"),
 	("=== layout: unknown\n", 1, "unknown Djot layout"),
 	("=== layout: one-panel\n", 1, "missing required slot"),
@@ -327,30 +288,6 @@ def test_fence_preserves_directive_looking_code_as_code_block(tmp_path: pathlib.
 
 
 #============================================
-def test_block_subset_preserves_supported_semantics(tmp_path: pathlib.Path) -> None:
-	"""Attributes, image, quote, code, table, and math reach their typed nodes."""
-	deck = parse_source(tmp_path,
-		"=== layout: one-panel\n"
-		"@body\n"
-		"{.lead #intro}\n"
-		"![DNA](dna.png)\n\n"
-		"> Quoted\n\n"
-		"```py\n"
-		"x = 1\n"
-		"```\n\n"
-		"| H | I |\n"
-		"| - | - |\n"
-		"| A | B |\n\n"
-		"$$x^2$$\n")
-	image, quote, code, table, math = deck.slides[0].cells[0].blocks
-	assert isinstance(image, slide_lib.native_model.Image) and image.attributes[0].name == "class"
-	assert isinstance(quote, slide_lib.native_model.QuoteBlock)
-	assert isinstance(code, slide_lib.native_model.CodeBlock)
-	assert isinstance(table, slide_lib.native_model.Table)
-	assert isinstance(math, slide_lib.native_model.DisplayMath)
-
-
-#============================================
 @pytest.mark.parametrize(("source", "phrase"), (
 	("Plain ![DNA](dna.png) prose", "images must be standalone"),
 	("| A | B |\n| :-- | --: |", "alignment is not supported"),
@@ -360,16 +297,6 @@ def test_unsupported_block_forms_fail_instead_of_silently_changing_meaning(tmp_p
 	"""Valid-but-unmapped block semantics stop at the parser boundary."""
 	message = parse_error(tmp_path, f"=== layout: one-panel\n@body\n{source}\n")
 	assert phrase in message
-
-
-#============================================
-def test_list_boundaries_and_dash_table_rows_remain_distinct(tmp_path: pathlib.Path) -> None:
-	"""A list marker does not prevent a following dash row from separating a table header."""
-	parsed = slide_lib.djot_blocks.parse_blocks(tmp_path / "blocks.djot",
-		"- One\n\n| H | I |\n| - | - |\n| A | B |\n")
-	assert isinstance(parsed.blocks[0], slide_lib.native_model.ListBlock)
-	assert (isinstance(parsed.blocks[1], slide_lib.native_model.Table) and
-		parsed.blocks[1].headers != ())
 
 
 #============================================

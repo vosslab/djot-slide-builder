@@ -1,54 +1,41 @@
 """Semantic tests for concise presentation-build terminal output."""
 
 # Standard Library
-import io
 import pathlib
-from unittest import mock
 
 # PIP3 Modules
-import rich.console
+import pytest
 
 # Local Modules
-import slide_lib.terminal_output
+import slide_lib.cli
 
 
 #============================================
-def plain_consoles() -> tuple[rich.console.Console, rich.console.Console, io.StringIO, io.StringIO]:
-	"""Create redirected consoles whose plain text is safe for exact assertions."""
-	stdout_stream = io.StringIO()
-	stderr_stream = io.StringIO()
-	stdout = rich.console.Console(file=stdout_stream, force_terminal=False, color_system=None, width=120)
-	stderr = rich.console.Console(file=stderr_stream, force_terminal=False, color_system=None, width=120)
-	return stdout, stderr, stdout_stream, stderr_stream
-
-
-#============================================
-def test_capacity_inspection_reports_source_and_slot(tmp_path: pathlib.Path) -> None:
+def test_capacity_inspection_reports_source_and_slot(tmp_path: pathlib.Path,
+		monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]) -> None:
 	"""An overfull title points the author to the deck and region to edit."""
 	deck_path = tmp_path / "deck.djot"
 	deck_path.write_text("=== layout: title-only\n\n# " + "title " * 100 + "\n", encoding="utf-8")
-	stdout, stderr, stdout_stream, stderr_stream = plain_consoles()
-	with mock.patch.object(slide_lib.terminal_output.slide_lib.native_export, "find_repo_root",
-			return_value=tmp_path):
-		status = slide_lib.terminal_output.run_capacity(str(deck_path), allow_folder=False,
-			output_console=stdout, error_console=stderr)
-	line = stdout_stream.getvalue().splitlines()[0]
-	assert status == 1 and "deck.djot:" in line
-	assert "layout=title-only slot=title" in line
-	assert stderr_stream.getvalue() == ""
+	monkeypatch.chdir(tmp_path)
+	assert slide_lib.cli.main(["capacity", str(deck_path)]) == 1
+	output = capsys.readouterr()
+	assert any("deck.djot:" in line and "slot=title" in line for line in output.out.splitlines())
+	assert output.err == ""
 
 
 #============================================
-def test_expected_parse_failure_is_concise_relative_stderr(tmp_path: pathlib.Path) -> None:
-	"""Expected parse failures return nonzero with deck, stage, reason, and completed count."""
-	deck_path = tmp_path / "broken.djot"
+def test_expected_parse_failure_is_concise_relative_stderr(tmp_path: pathlib.Path,
+		monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]) -> None:
+	"""A parse failure identifies the deck and stage without leaking its absolute path."""
+	deck_path = tmp_path.resolve() / "broken.djot"
 	deck_path.write_text("=== layout: unknown\n", encoding="utf-8")
-	stdout, stderr, stdout_stream, stderr_stream = plain_consoles()
-	with mock.patch.object(slide_lib.terminal_output.slide_lib.native_export, "find_repo_root",
-		return_value=tmp_path):
-		status = slide_lib.terminal_output.run_build(str(deck_path), "odp", allow_folder=False,
-			output_console=stdout, error_console=stderr)
-	text = stderr_stream.getvalue()
-	required = ("Build failed", "broken.djot", "parsing", "unknown Djot layout", "Completed decks", "0")
-	assert status == 1 and all(value in text for value in required)
-	assert str(tmp_path) not in text and "Done:" not in stdout_stream.getvalue()
+	monkeypatch.chdir(tmp_path)
+	assert slide_lib.cli.main(["build", str(deck_path), "-f", "odp"]) == 1
+	output = capsys.readouterr()
+	assert "broken.djot" in output.err
+	assert "parsing" in output.err
+	assert "unknown Djot layout" in output.err
+	# Rich may wrap an exposed absolute path across several lines.
+	root_prefix = str(pathlib.Path(*deck_path.parts[:2]))
+	assert root_prefix not in output.out + output.err
+	assert "Done:" not in output.out

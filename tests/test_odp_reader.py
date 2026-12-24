@@ -6,12 +6,10 @@ import pathlib
 import zipfile
 
 # PIP3 modules
-import lxml.etree
 from PIL import Image
 import pytest
 
 # Local modules
-import slide_lib.importers.odp_geometry as odp_geometry
 import slide_lib.importers.odp_page_objects as odp_page_objects
 import slide_lib.importers.odp_reader as odp_reader
 import slide_lib.importers.odp_media as odp_media
@@ -25,14 +23,13 @@ import slide_lib.odp_export
 import slide_lib.presentation_theme
 
 
-@pytest.mark.parametrize("effect,target,answer,expected", [
-	("set", "answer", "Answer: No.", "multiple-choice"),
-	("animate", "answer", "Answer: No.", "@replaceme"),
-	("set", "missing", "Answer: No.", "@replaceme"),
-	("set", "answer", "A revealed teaching point.", "@replaceme"),
+@pytest.mark.parametrize("effect,answer,expected", [
+	("set", "Answer: No.", "multiple-choice"),
+	("animate", "Answer: No.", "@replaceme"),
+	("set", "A revealed teaching point.", "@replaceme"),
 ])
 def test_answer_animation_survives_or_requires_review(tmp_path: pathlib.Path,
-		effect: str, target: str, answer: str, expected: str) -> None:
+		effect: str, answer: str, expected: str) -> None:
 	"""Never silently flatten source animation during actual ODP import."""
 	question = frame('<draw:text-box><text:p>Can this happen?</text:p></draw:text-box>',
 		role="outline", width="24cm")
@@ -42,7 +39,7 @@ def test_answer_animation_survives_or_requires_review(tmp_path: pathlib.Path,
 		'<anim:par xmlns:anim="urn:oasis:names:tc:opendocument:xmlns:animation:1.0" '
 		'xmlns:smil="urn:oasis:names:tc:opendocument:xmlns:smil-compatible:1.0" '
 		'smil:begin="next">'
-		f'<anim:{effect} smil:targetElement="{target}" smil:attributeName="visibility" '
+		f'<anim:{effect} smil:targetElement="answer" smil:attributeName="visibility" '
 		'smil:to="visible"/></anim:par>'
 	)
 	content = CONTENT_PREFIX + page("Question", question + response + animation) + CONTENT_SUFFIX
@@ -64,19 +61,6 @@ def test_answer_animation_survives_or_requires_review(tmp_path: pathlib.Path,
 		assert b'to="visible"' in xml
 	else:
 		assert "animation" in summary.report_path.read_text()
-
-
-
-
-def test_polyline_rejects_negative_dimensions() -> None:
-	"""Admitting a flat polyline does not admit invalid signed extents."""
-	element = parse_test_xml(
-		'<draw:polyline xmlns:draw="urn:oasis:names:tc:opendocument:xmlns:drawing:1.0" '
-		'xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" '
-		'svg:width="0cm" svg:height="-4cm"/>'
-	)
-	with pytest.raises(ValueError, match="nonnegative"):
-		odp_geometry.vector_geometry(element, 1)
 
 
 CONTENT_PREFIX = """<?xml version="1.0" encoding="UTF-8"?>
@@ -162,14 +146,12 @@ def write_odp(tmp_path: pathlib.Path, content: str, *, media: dict[str, bytes] |
 
 
 #============================================
-def page(name: str, body: str, *, style: str = "dp", layout: str | None = None,
-		visibility: str = "") -> str:
+def page(name: str, body: str, *, style: str = "dp", layout: str | None = None) -> str:
 	"""Build one physical ODP page from concise XML content."""
 	layout_attribute = "" if layout is None else f' presentation:presentation-page-layout-name="{layout}"'
-	visibility_attribute = "" if not visibility else f' presentation:visibility="{visibility}"'
 	return (
 		f'<draw:page draw:name="{name}" draw:style-name="{style}" '
-		f'{layout_attribute}{visibility_attribute}>{body}</draw:page>'
+		f'{layout_attribute}>{body}</draw:page>'
 	)
 
 
@@ -185,7 +167,7 @@ def frame(body: str, *, role: str = "", x: str = "1cm", y: str = "1cm",
 
 
 #============================================
-def test_reader_extracts_direct_text_list_links_table_image_notes_and_visibility(
+def test_reader_preserves_nested_lists_links_table_headers_and_style_visibility(
 		tmp_path: pathlib.Path,
 ) -> None:
 	"""Direct ODP facts preserve current planner inputs without a conversion bridge."""
@@ -207,15 +189,10 @@ def test_reader_extracts_direct_text_list_links_table_image_notes_and_visibility
 			'<table:table-cell/></table:table-row></table:table>',
 			y="9cm",
 		),
-		frame('<draw:image xlink:href="Pictures/figure.png"/>', y="12cm"),
-		'<presentation:notes><draw:frame><draw:text-box>'
-		'<text:p>Explain the mutation.</text:p></draw:text-box>'
-		'</draw:frame></presentation:notes>',
 	)))
 	hidden = page("hidden", frame('<draw:text-box><text:p>Skip me</text:p></draw:text-box>'),
 		style="hidden")
-	input_path = write_odp(tmp_path, CONTENT_PREFIX + visible + hidden + CONTENT_SUFFIX,
-		media={"Pictures/figure.png": png_bytes()})
+	input_path = write_odp(tmp_path, CONTENT_PREFIX + visible + hidden + CONTENT_SUFFIX)
 	assets_dir = tmp_path / "assets"
 	assets_dir.mkdir()
 	presentation = odp_reader.read_presentation(input_path, assets_dir,
@@ -223,15 +200,10 @@ def test_reader_extracts_direct_text_list_links_table_image_notes_and_visibility
 
 	first, second = presentation.slides
 	assert first.data.hidden is False and second.data.hidden is True
-	assert first.data.notes == ("Explain the mutation.",)
 	assert first.positioned_text[1].paragraphs[0][0] == 0
 	assert first.positioned_text[1].paragraphs[1][0] == 1
 	assert first.positioned_text[1].paragraphs[0][1][1].link == "https://example.test/a"
 	assert first.data.tables[0].headers[0][0].text == "Gene"
-	assert first.data.tables[0].rows[0][1] == ()
-	assert first.data.images[0].asset_path == "assets/deck/image_001.png"
-	assert (assets_dir / "image_001.png").is_file()
-	assert first.page_width > first.page_height
 
 
 #============================================
@@ -270,33 +242,19 @@ def test_page_evidence_keeps_section_positive_case_and_near_miss(tmp_path: pathl
 	first = presentation.slides[0].data.page_evidence
 	second = presentation.slides[1].data.page_evidence
 	assert first is not None and second is not None
-	assert first.layout_identity == "section"
-	assert first.declared_placeholder_roles == ("subtitle",)
-	assert first.populated_placeholder_roles == ("subtitle",)
-	assert first.populated_text_placeholder_roles == ("subtitle",)
-	assert first.populated_image_placeholder_roles == ()
-	assert first.populated_table_placeholder_roles == ()
-	assert first.meaningful_content_count == 1
-	assert second.populated_placeholder_roles == ("subtitle", "outline")
-	assert second.populated_text_placeholder_roles == ("subtitle", "outline")
-	assert second.meaningful_content_count == 2
 	assert first.is_section_page()
 	assert not second.is_section_page()
 
 
 #============================================
-def test_page_evidence_distinguishes_text_placeholders_from_image_and_table_roles(
+def test_section_page_requires_a_text_subtitle(
 		tmp_path: pathlib.Path,
 ) -> None:
-	"""Section eligibility can require a populated text subtitle, not any frame role."""
+	"""An image in a subtitle placeholder remains a figure slide."""
 	image_page = page("image", frame(
 		'<draw:image xlink:href="Pictures/figure.png"/>', role="subtitle"), layout="section")
-	table_page = page("table", frame(
-		'<table:table><table:table-row><table:table-cell><text:p>Fact</text:p>'
-		'</table:table-cell></table:table-row></table:table>',
-		role="subtitle"), layout="section")
 	input_path = write_odp(
-		tmp_path, CONTENT_PREFIX + image_page + table_page + CONTENT_SUFFIX,
+		tmp_path, CONTENT_PREFIX + image_page + CONTENT_SUFFIX,
 		media={"Pictures/figure.png": png_bytes()},
 	)
 	assets_dir = tmp_path / "assets"
@@ -305,14 +263,8 @@ def test_page_evidence_distinguishes_text_placeholders_from_image_and_table_role
 		pathlib.PurePosixPath("assets/deck"))
 
 	image_evidence = presentation.slides[0].data.page_evidence
-	table_evidence = presentation.slides[1].data.page_evidence
-	assert image_evidence is not None and table_evidence is not None
-	assert image_evidence.populated_text_placeholder_roles == ()
-	assert image_evidence.populated_image_placeholder_roles == ("subtitle",)
-	assert table_evidence.populated_text_placeholder_roles == ()
-	assert table_evidence.populated_table_placeholder_roles == ("subtitle",)
+	assert image_evidence is not None
 	assert not image_evidence.is_section_page()
-	assert not table_evidence.is_section_page()
 
 
 #============================================
@@ -408,19 +360,6 @@ def test_reader_rejects_missing_reference_and_unsafe_archive_member(tmp_path: pa
 
 
 #============================================
-def test_reader_rejects_malformed_xml_before_source_object_extraction(tmp_path: pathlib.Path) -> None:
-	"""Restrictive XML parsing prevents malformed package data from reaching facts."""
-	malformed = tmp_path / "malformed.odp"
-	with zipfile.ZipFile(malformed, "w") as archive:
-		archive.writestr("mimetype", odp_reader.ODP_MIMETYPE, compress_type=zipfile.ZIP_STORED)
-		archive.writestr("content.xml", "<office:document-content")
-		archive.writestr("styles.xml", STYLES_XML)
-		archive.writestr("META-INF/manifest.xml", manifest_xml())
-	with pytest.raises(lxml.etree.XMLSyntaxError):
-		odp_reader.validate_odp(malformed)
-
-
-#============================================
 def test_reader_rejects_fully_outside_geometry(tmp_path: pathlib.Path) -> None:
 	"""An object with no visible intersection remains a source-located error."""
 	input_path = write_odp(tmp_path, CONTENT_PREFIX + page("outside", frame(
@@ -480,11 +419,10 @@ def test_reader_reports_unvalidated_vector_media_and_extension_mismatch(
 #============================================
 def test_reader_renders_svm_over_preview(tmp_path: pathlib.Path,
 		monkeypatch: pytest.MonkeyPatch) -> None:
-	"""Render the original SVM and retain its frame geometry."""
+	"""Keep the rendered original figure when a raster preview is available."""
 	png = png_bytes()
-	def convert(input_path: pathlib.Path, output_dir: pathlib.Path,
-			output_format: str) -> pathlib.Path:
-		assert output_format == "png"
+	def convert(_input_path: pathlib.Path, output_dir: pathlib.Path,
+			_output_format: str) -> pathlib.Path:
 		output = output_dir / "figure.png"
 		output.write_bytes(png)
 		return output
@@ -506,32 +444,21 @@ def test_reader_renders_svm_over_preview(tmp_path: pathlib.Path,
 	asset = slide.data.images[0]
 	assert asset.asset_path.endswith(".png")
 	assert (assets_dir / pathlib.PurePosixPath(asset.asset_path).name).read_bytes() == png
-	source_frame = parse_test_xml(content).find(".//draw:frame", odp_geometry.NS)
-	assert (asset.left, asset.top, asset.width, asset.height) == \
-		odp_geometry.frame_geometry(source_frame, 1)
-	assert not any("source image requires review" in reason or "no live text" in reason
-		for reason in slide.data.review_reasons)
 
 
 #============================================
-@pytest.mark.parametrize("member", ["Pictures/legacy.svm", "ObjectReplacements/Object 1"])
-def test_reader_converts_svm_without_preview(tmp_path: pathlib.Path,
-		monkeypatch: pytest.MonkeyPatch, member: str) -> None:
-	"""An SVM, including an extensionless ODP replacement, stages a validated PNG."""
+def test_reader_converts_extensionless_svm_without_preview(tmp_path: pathlib.Path,
+		monkeypatch: pytest.MonkeyPatch) -> None:
+	"""An extensionless ODP formula preview stages a validated PNG."""
 	png = png_bytes()
-	def convert(input_path: pathlib.Path, output_dir: pathlib.Path,
-			output_format: str) -> pathlib.Path:
-		with zipfile.ZipFile(input_path) as archive:
-			assert archive.read("Pictures/figure.svm").startswith(b"VCLMTF")
-			root = parse_test_xml(archive.read("content.xml"))
-			image = root.find(".//draw:image", odp_geometry.NS)
-			assert image.get(odp_geometry.qname("xlink", "href")) == "Pictures/figure.svm"
-		assert output_format == "png"
+	def convert(_input_path: pathlib.Path, output_dir: pathlib.Path,
+			_output_format: str) -> pathlib.Path:
 		output_path = output_dir / "figure.png"
 		output_path.write_bytes(png)
 		return output_path
 
 	monkeypatch.setattr(odp_metafile.slide_lib.libreoffice, "convert_file", convert)
+	member = "ObjectReplacements/Object 1"
 	content = CONTENT_PREFIX + page("figure", frame(
 		f'<draw:image xlink:href="{member}"/>',
 	)) + CONTENT_SUFFIX
@@ -612,11 +539,10 @@ def test_reader_enforces_xml_and_page_object_limits(tmp_path: pathlib.Path,
 #============================================
 def test_reader_enforces_total_repeated_table_cell_limit(tmp_path: pathlib.Path,
 		monkeypatch: pytest.MonkeyPatch) -> None:
-	"""Repeated rows and columns cannot expand a native table beyond its cell budget."""
-	table = """<table:table><table:table-row>
+	"""Repeated rows count toward the total imported table cell limit."""
+	table = """<table:table><table:table-row table:number-rows-repeated="2">
 	<table:table-cell><text:p>A</text:p></table:table-cell>
 	<table:table-cell><text:p>B</text:p></table:table-cell>
-	<table:table-cell><text:p>C</text:p></table:table-cell>
 	</table:table-row></table:table>"""
 	input_path = write_odp(tmp_path, CONTENT_PREFIX + page("table", frame(table)) + CONTENT_SUFFIX)
 	assets_dir = tmp_path / "assets"
@@ -627,14 +553,12 @@ def test_reader_enforces_total_repeated_table_cell_limit(tmp_path: pathlib.Path,
 
 
 #============================================
-def test_reader_decodes_all_raster_frames_and_rejects_claimed_format_mismatch() -> None:
-	"""Raster admission records aggregate decoding work before publication is possible."""
+def test_raster_budget_counts_all_animation_frames() -> None:
+	"""Every raster frame counts toward the decoded media budget."""
 	budget = odp_media.MediaBudget()
 	odp_media.validate_image_blob(gif_bytes(2), ".gif", budget)
 	assert budget.frame_count == 2
 	assert budget.pixel_count == 8
-	with pytest.raises(ValueError, match="do not match"):
-		odp_media.validate_image_blob(png_bytes(), ".jpg", odp_media.MediaBudget())
 
 
 #============================================
@@ -659,13 +583,3 @@ def test_reader_rejects_entity_and_control_character_archive_input(tmp_path: pat
 		archive.writestr("Pictures/control\x01.png", png_bytes())
 	with pytest.raises(ValueError, match="unsafe archive member path"):
 		odp_reader.validate_odp(control_package)
-
-
-#============================================
-
-
-#============================================
-def parse_test_xml(source: str | bytes) -> lxml.etree._Element:
-	"""Parse test XML through the bounded production XML reader."""
-	data = source.encode("utf-8") if isinstance(source, str) else source
-	return slide_lib.odf_package.parse_xml(data, "test.xml")

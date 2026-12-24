@@ -34,6 +34,3 @@ def test_font_validation_rejects_missing_or_unreadable_assets(tmp_path: pathlib.
 	asset_path.write_bytes(b"not a font")
 	with pytest.raises(slide_lib.presentation_theme.ThemeError, match="unreadable"):
 		slide_lib.presentation_theme.validate_font_face(profile, tmp_path)
-
-
-#============================================

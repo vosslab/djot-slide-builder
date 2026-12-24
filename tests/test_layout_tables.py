@@ -1,19 +1,11 @@
-"""Native table layout contracts for sizing, grouped reveals, spans, and formatting."""
+"""Table layout contracts for authored proportions and grouped table behavior."""
 
 import pathlib
 
 import pytest
 
-import slide_lib.layout_table_measurement
-import slide_lib.djot_audit
 import slide_lib.layout_content
-import slide_lib.layout_measurement
-import slide_lib.layout_primitives
-import slide_lib.presentation_theme
 import layout_test_helpers
-
-
-#============================================
 
 
 #============================================
@@ -62,21 +54,3 @@ def test_table_group_rejects_incompatible_column_counts(tmp_path: pathlib.Path) 
 	source = '=== layout: one-panel\n\n@body\n\n{table-group="cross"}\n'
 	with pytest.raises(ValueError, match="table-group 'cross' requires 2 columns, found 3"):
 		layout_test_helpers.compile_source(tmp_path, source + "| A | B |\n\n" + source + "| A | B | C |\n")
-
-
-#============================================
-
-
-#============================================
-
-
-#============================================
-
-
-#============================================
-
-
-#============================================
-
-
-#============================================

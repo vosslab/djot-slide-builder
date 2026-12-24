@@ -17,9 +17,6 @@ import slide_lib.importers.odp_reader as odp_reader
 import slide_lib.importers.odp_to_djot as odp_to_djot
 import slide_lib.importers.slide_plan as slide_plan
 import slide_lib.importers.source_model as source_model
-import slide_lib.layout_engine
-import slide_lib.odp_export
-import slide_lib.presentation_theme
 
 
 STYLES_XML = """<office:document-styles
@@ -107,8 +104,7 @@ def test_direct_conversion_publishes_valid_djot_reachable_media_and_source_evide
 	parsed = slide_lib.djot_parser.parse_deck(output_path)
 
 	assert tuple(slide.hidden for slide in parsed.slides) == (False, False, True)
-	assert (tmp_path / "assets" / "lecture" / "image_001.png").is_file()
-	assert (tmp_path / "assets" / "lecture" / "image_002.png").is_file()
+	assert sum(path.is_file() for path in summary.report_path.parent.glob("*.png")) == 2
 	assert report["slides"][0]["presenter_notes"] == ["Start with the central question."]
 	assert report["slides"][0]["source_page_evidence"]["layout_identity"] == "section"
 	assert report["slides"][2]["hidden"] and report["slides"][2]["visible_page"] is None

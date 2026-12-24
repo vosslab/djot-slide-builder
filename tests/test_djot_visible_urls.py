@@ -96,29 +96,28 @@ def test_announcement_links_display_web_addresses() -> None:
 def test_hidden_web_links_follow_visible_slide_content(tmp_path: pathlib.Path) -> None:
 	master = tmp_path / "lecture.djot"
 	fragment = tmp_path / "fragment.djot"
-	master.write_text("=== include: fragment.djot\n=== include: fragment.djot\n")
-	fragment.write_text(
+	master.write_text("=== include: fragment.djot\n=== include: fragment.djot\n", encoding="utf-8")
+	source = (
 		"=== layout: one-panel\n# Links\n@body\n"
-		"- Read online: https://example.org/read\n"
 		"- [https://example.org/short](https://example.net/long)\n"
 		"- [example.org/read](https://example.org/read)\n"
 		"- [Local handout](handout.pdf)\n"
-		"- [{{course_url:zoom_alias}}]({{course_url:zoom}})\n"
-		"  - [*Join online*]({{course_url:zoom}})\n"
-		"- [https://example.org/...](https://example.org/full-address)\n"
-		"- [https://example.org/\u2026](https://example.org/full-address)\n"
-		"- [https://](https://example.org/full-address)\n\n"
-		"`[Example](https://example.org/code)`\n\n"
+		"- [{{course_url:test_join}}]({{course_url:test_join}})\n"
+		"  - [*Join online*]({{course_url:test_join}})\n"
+		"- [https://example.org/...](https://example.org/full-address)\n\n"
 		"@citation\n[Source](https://example.org/citation)\n\n"
 		"@speaker-notes\n[Notes](https://example.org/notes)\n\n"
 		"=== layout: one-panel\nhidden: true\n# Hidden\n@body\n"
-		"[Archived](https://example.org/archive)\n",
-		encoding="utf-8",
+		"[Archived](https://example.org/archive)\n"
 	)
-	assert list(hidden_web_links([master])) == [
-		(model.SourceLocation(fragment, 9), "Join online", "https://example.invalid/course"),
-		(model.SourceLocation(fragment, 10), "https://example.org/...", "https://example.org/full-address"),
-		(model.SourceLocation(fragment, 11), "https://example.org/\u2026", "https://example.org/full-address"),
-		(model.SourceLocation(fragment, 12), "https://", "https://example.org/full-address"),
-		(model.SourceLocation(fragment, 17), "Source", "https://example.org/citation"),
+	fragment.write_text(source, encoding="utf-8")
+	findings = list(hidden_web_links([master]))
+	assert sorted((label, target) for _, label, target in findings) == [
+		("Join online", "https://example.invalid/course"),
+		("Source", "https://example.org/citation"),
+		("https://example.org/...", "https://example.org/full-address"),
 	]
+	lines = source.splitlines()
+	for location, label, _ in findings:
+		assert location.path == fragment
+		assert label in lines[location.line - 1]

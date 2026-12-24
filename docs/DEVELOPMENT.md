@@ -69,14 +69,18 @@ The permanent suite establishes fast, deterministic source and native-object beh
 [PYTEST_STYLE.md](PYTEST_STYLE.md) to decide which checks belong there. Run real LibreOffice
 conversions and review the rendered slides for changes that affect presentation output.
 
-Layout regressions are grouped by responsibility:
+The layout and export tests cover these contracts.
 
-- [../tests/test_layout_engine.py](../tests/test_layout_engine.py): source preservation, capacity
-  diagnostics, and teaching-layout semantics.
-- [../tests/test_layout_tables.py](../tests/test_layout_tables.py): table sizing, grouped reveals,
-  spans, and native cell formatting.
-- [../tests/test_layout_text.py](../tests/test_layout_text.py): links, citations, and text wrapping.
-- [../tests/test_odp_export.py](../tests/test_odp_export.py): editable image, text, and answer objects.
+- Source visibility, capacity diagnostics, and definition layouts in
+  [`test_layout_engine.py`](../tests/test_layout_engine.py).
+- Authored table proportions, grouped table content, and shape mismatches in
+  [`test_layout_tables.py`](../tests/test_layout_tables.py).
+- Citations, talking-point layouts, and reading links in
+  [`test_layout_text.py`](../tests/test_layout_text.py).
+- Editable text, answer reveals, cell fills, and merges in
+  [`test_odp_export.py`](../tests/test_odp_export.py).
+- Picture placement and artwork in
+  [`test_svg_and_definition_contracts.py`](../tests/test_svg_and_definition_contracts.py).
 
 Use `tests/_temp/` for temporary pytest checks, then promote or delete them before handoff.
 Lecture-specific counts, rebuild comparisons, and rendered acceptance checks stay task evidence;

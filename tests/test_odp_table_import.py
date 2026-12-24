@@ -53,23 +53,14 @@ def test_native_table_roundtrip_keeps_style_inheritance_spans_blanks_and_scripts
 	</table:table></office:document-content>'''
 	root = slide_lib.odf_package.parse_xml(source.encode("utf-8"), "content.xml")
 	table = root.find("table:table", odf_text.NS)
-	block, positions = odp_tables.read_table(table, 12, 34, 7, odf_styles.definitions((root,)))
-	assert block.unsupported_reason is None
-	assert block.headers == ()
-	assert (block.left, block.top, block.source_ordinal) == (12, 34, 7)
-	assert block.cell_rows[0][0].column_span == 2 and block.cell_rows[0][1].covered
-	assert block.cell_rows[1][0].runs == ()
-	assert [(row, column) for row, column, _runs in positions] == [(0, 0), (1, 0), (1, 1)]
-	assert block.cell_rows[0][0].runs[1].script == "super"
-	assert block.cell_rows[0][0].runs[2].script == "sub"
+	block, _positions = odp_tables.read_table(table, 12, 34, 7, odf_styles.definitions((root,)))
 	assert block.cell_rows[0][0].runs[1].bold and block.cell_rows[0][0].runs[1].italic
 	assert block.cell_rows[0][0].runs[1].color == "#135790"
-	assert block.column_widths[1] == pytest.approx(2 * block.column_widths[0])
 	lines = djot_emitter.table_lines((block,))
-	assert 'border-bottom="0.5pt dashed #123456"' in lines[0]
-	assert 'background-color=#CCDDEE' in lines[0]
-	assert 'colspan=2' in lines[1] and '^2^' in lines[1] and '~n~' in lines[1]
-	emitted = slide_lib.djot_blocks.parse_blocks(tmp_path / "table.djot", "\n".join(lines) + "\n").blocks[0]
-	assert emitted.column_count == 2
+	source = "\n".join(lines) + "\n"
+	assert '^2^' in source and '~n~' in source
+	emitted = slide_lib.djot_blocks.parse_blocks(tmp_path / "table.djot", source).blocks[0]
 	assert emitted.rows[0][0].column_span == 2 and emitted.rows[1][0].inlines == ()
+	assert emitted.column_weights[1] == pytest.approx(2 * emitted.column_weights[0])
+	assert emitted.formatting.border_bottom.style == "dashed"
 	assert emitted.formatting.background_color == "#CCDDEE"

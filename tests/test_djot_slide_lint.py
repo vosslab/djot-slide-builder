@@ -17,11 +17,10 @@ import slide_lib.presentation_theme
 
 #============================================
 def write_source(tmp_path: pathlib.Path, content: str) -> pathlib.Path:
-	"""Write one small source deck with its referenced local component image."""
+	"""Write one small source deck with a directory for local assets."""
 	deck = tmp_path / "deck"
 	assets = deck / "assets"
 	assets.mkdir(parents=True)
-	(assets / "gene.png").write_bytes(b"source asset")
 	path = deck / "lecture.djot"
 	path.write_text(content, encoding="utf-8")
 	return path
@@ -39,14 +38,7 @@ def test_hidden_slide_still_checks_its_assets(tmp_path: pathlib.Path) -> None:
 #============================================
 @pytest.mark.parametrize("suffix,message", (
 	(".odp", "component images require a raster image or SVG"),
-	(".pptx", "component images require a raster image or SVG"),
-	(".odt", "component images require a raster image or SVG"),
-	(".ods", "component images require a raster image or SVG"),
-	(".docx", "component images require a raster image or SVG"),
 	(".PDF", "component images require a raster image or SVG"),
-	(".doc", "component images require a raster image or SVG"),
-	(".xlsx", "component images require a raster image or SVG"),
-	(".odg", "component images require a raster image or SVG"),
 	(".SVM", "convert the StarView Metafile (.svm) to PNG before using it in Djot"),
 ))
 def test_linter_rejects_unsupported_image_files_but_allows_links(
@@ -141,7 +133,7 @@ def test_hyperlink_lint_accepts_ignored_local_asset_and_course_token(tmp_path: p
 	path = write_source(tmp_path,
 		"=== layout: one-panel\n@body\n[Figure](assets/gene.png)\n"
 		"[Course]({{course_url:homepage}})\n")
-	assert slide_lib.djot_lint.hyperlink_problems(path) == []
+	(path.parent / "assets" / "gene.png").write_bytes(b"source asset")
 	problems, _slides, _images = slide_lib.djot_lint.lint_source(path)
 	assert problems == []
 

@@ -94,6 +94,8 @@
 
 ### Fixes and Maintenance
 
+- Check that a missing icebreaker in the second deck leaves both decks unchanged and saves no
+  shared weather image.
 - Correct the 22B Dead Sea slide credits and tighten the radiation micrograph caption. Keep
   `A-C(=O)-OH` together on one line in 04E's paired peptide-bond comparison tables.
 - Document that the 26 BIOL 301 introduction and announcement exports contain course-only links
@@ -147,6 +149,8 @@
 
 ### Removals and Deprecations
 
+- Prune duplicate parser and export cases, repetitive file-format combinations, and tests tied to
+  generated filenames or terminal styling.
 - Remove `--require-native`, `--native-executable`, and `--native-argument` from lint and drop the
   Jotdown dependency. Use `source source_me.sh && python3 deck_tools.py lint SOURCE...` to check
   deck masters, includes, layouts, image references, and hyperlinks.

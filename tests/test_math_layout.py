@@ -8,8 +8,6 @@ import pytest
 
 import slide_lib.djot_parser
 import slide_lib.layout_engine
-import slide_lib.layout_content
-import slide_lib.layout_table_measurement
 import slide_lib.math_render
 import slide_lib.native_model
 import slide_lib.odp_export
@@ -57,18 +55,12 @@ def test_equation_bullets_keep_native_prose_and_reveals(
 
 
 #============================================
-@pytest.mark.parametrize("body", [
-	"Before $x$ after.", "- Before $x$",
-])
 def test_mixed_math_reports_source_location(
-		tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch, body: str) -> None:
+		tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> None:
 	"""Reject unsupported authoring with a useful location, rather than fragile output."""
 	monkeypatch.setattr(slide_lib.math_render, "render_equations", measured_equations)
 	path = tmp_path / "mixed.djot"
-	path.write_text("=== layout: one-panel\n# Example\n@body\n" + body + "\n")
+	path.write_text("=== layout: one-panel\n# Example\n@body\n- Before $x$\n")
 	with pytest.raises(ValueError, match=r"mixed.djot:\d+: mixed text and math"):
 		slide_lib.layout_engine.compile_layout_deck(slide_lib.djot_parser.parse_deck(path),
 			slide_lib.presentation_theme.default_theme())
-
-
-#============================================
