@@ -157,6 +157,34 @@ then its absence leaves the repressor inactive and transcription unblocked. The 
 separates allolactose relief of repression from CAP-cAMP support for transcription, and notes that
 CAP-cAMP does not remove the repressor block in the fourth panel.
 
+## Objective check 24B
+
+**Slide 12, One Promoter, Three Genes.** Students spend 15 seconds sketching new RNA and
+marking functional protein products, 10 seconds comparing or rechecking what the shared
+promoter controls, and 5 seconds revising after one click. If initiation fails at the common
+promoter, no new operon RNA is made. If the coding change affects only the middle protein's
+activity, RNA still spans all three genes. Ribosomes translate the three coding regions
+separately, and products 1 and 3 remain functional.
+
+Benjamin Lewin, *Genes IX* (2008), §12.3, "Structural Gene Clusters Are Coordinately Controlled,"
+and Fig. 12.4 show coordinated initiation of one transcript and separate products for the
+three *lac* structural genes. The two predictions use the original BIOL 301
+`regul24-operon-overview-2026.drawn.svg` as the baseline. Students next trace the RNA span on
+the active *trp* map and later distinguish reporter activity from transcription.
+
+On slides 44-46, students choose the strongest _lac_ condition and predict all four outputs
+before the cue comparison and one-click key. They use CAP and repressor binding in the
+existing original BIOL 301 `regul24-lac-cues-2026.drawn.svg`, then revise one prediction
+or reason. A and D are off because the repressor blocks transcription. B is basal because
+the operator is clear and CAP is unbound. C is strongest because the operator is clear
+and CAP helps recruit RNA polymerase. The following plate example shifts the measured
+outcome to enzyme activity.
+
+Concept source for slides 44-46: Jeremy W. Dale and Simon F. Park, _Molecular Genetics of
+Bacteria_, 4th ed. (2004), chapter 3, section 3.2.3, "Induction and Repression: Regulatory
+Proteins," including "The lac operon" and "Catabolite repression." The key uses the
+off/basal/strong conventions in the deck's simplified model.
+
 ## [lect24c-euk_gene_expression_1.djot](lect24c-euk_gene_expression_1.djot)
 
 OpenStax, *Biology 2e*, sections 16.1 and 16.3-16.5 supports differential expression, chromatin
@@ -214,6 +242,29 @@ prediction exercise, and the OpenStax readings do not document every legacy mech
 illustration.
 
 The blue-white plate at 24B:48.1 uses the unchanged 800 x 800 direct Commons original, SHA-256 `bd744b4926647392277eecdb6691f9d95ccae97a99f304eca0bab25b1cb65327`, by Stefan Walkowski (Navaho), CC BY-SA 4.0. The former 1280-pixel local derivative is retained but is no longer placed because its transformation was not established. See `_temp/recording/2425/report.md`.
+
+## Objective check 24C
+
+Physical slide 41 follows the two BPQ rounds on slides 39-40 and the initiation mechanism on
+slides 28-29 and 31. Give 20 seconds for a written prediction, 20 seconds to compare reasons or
+recheck, and 10 seconds after feedback to revise. Students compare two accessible copies of the
+same locus. The activator binds the enhancer in both. With the activator-Mediator contact lost,
+the model predicts less Pol II recruitment and less new RNA. Ask which step they could identify
+from RNA alone, then connect the alternative explanation of DNA access to slide 42 and the
+inaccessible-enhancer case in [Unit 3 practice](../../practice/UNIT_3_STUDENT.md#24c---same-genes-different-activators).
+
+Harvey Lodish et al., *Molecular Cell Biology*, 7th ed. (2013), section 7.5, "Molecular Mechanisms
+of Transcription Repression and Activation," pp. 320-321, explains how activator contact with
+Mediator can support preinitiation complex assembly. Figures 7-38 and 7-39 show Mediator with Pol II
+and the model of DNA-bound activators interacting with Mediator. The activity assumes that this
+contact drives activation at the illustrated gene. Basal transcription may persist. Slide 41's
+speaker notes also explain that repressors can reduce expression and that regulators can affect
+chromatin. The solo response and comparison follow Barkley and Major, *Interactive Lecturing*
+(2018), "Think-Pair-Share."
+
+OpenAI Codex drew [the original matched DNA loops](assets/lect24c-euk_gene_expression_1/bound-activator-contact.drawn.svg)
+for BIOL 301. A shared drawing keeps the DNA geometry and activator binding identical in both
+cases. Only case A has the line showing contact with Mediator.
 
 ## Day 24 course-pass placement and credits
 

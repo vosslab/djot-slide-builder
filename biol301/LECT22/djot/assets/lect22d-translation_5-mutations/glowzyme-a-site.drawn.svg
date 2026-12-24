@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="293" viewBox="0 0 920 293" role="img" aria-labelledby="title description">
+  <title id="title">Glowzyme reference and variant C at the A site</title>
+  <desc id="description">Side-by-side ribosomes on 5-prime to 3-prime mRNA fragments. GGU is at E and UCU at P in both panels. A P-site tRNA is attached to the growing chain through Ser, after Met and Gly. The A site is empty over UGG in the reference and UAG in variant C, with the middle base highlighted in both. UAA is downstream outside either ribosome.</desc>
+  <metadata>Original BIOL 301 course artwork using the Lecture 22C translation stages palette and orientation.</metadata>
+  <g id="reference" font-family="Atkinson Hyperlegible Next" font-weight="700">
+    <text x="218" y="32" text-anchor="middle" font-size="30" fill="#333333">Reference</text>
+    <g id="reference-subunits" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M88 135 C78 117 91 101 109 96 C125 92 129 77 151 68 C166 61 184 63 197 68 C220 77 225 63 246 67 C265 69 273 80 291 83 C315 87 332 95 340 112 C351 135 340 150 321 153 C302 156 300 175 281 173 C256 170 254 153 237 149 C221 145 214 158 198 157 C174 157 169 148 154 151 C138 155 133 175 114 175 C96 175 80 156 88 135 Z" fill="#FFECCC" stroke="#333333" stroke-width="2.6"/>
+      <path d="M101 128 C101 117 111 116 126 109 C139 103 139 92 151 85 M252 80 C270 83 278 94 294 97 C312 101 322 109 327 118" fill="none" stroke="#FFFFFF" stroke-width="5" opacity=".72"/>
+      <path d="M158 66 C167 63 174 63 182 65 C183 82 188 95 196 106 C202 115 201 121 206 127 C214 137 223 142 220 151 C218 157 209 159 203 154 C190 146 186 139 182 127 C178 114 179 108 169 96 C162 87 159 77 158 66 Z" fill="#E3CCBF" stroke="#603C00" stroke-width="1.9"/>
+      <path d="M78 226 C71 216 77 205 89 203 C109 199 118 190 135 193 C149 197 158 208 175 205 C190 203 198 196 215 198 C231 200 241 208 256 205 C269 202 272 191 289 189 C305 187 315 197 326 201 C343 207 353 220 344 234 C337 245 324 245 316 255 C305 274 286 284 268 282 C246 281 232 275 214 278 C197 281 179 285 161 282 C143 279 132 275 114 274 C95 273 83 253 86 245 C88 235 79 234 78 226 Z" fill="#CEEBFD" stroke="#333333" stroke-width="2.6"/>
+      <path d="M94 213 C111 210 120 202 134 205 C143 207 150 213 161 214 M272 203 C281 195 293 196 303 202" fill="none" stroke="#FFFFFF" stroke-width="4.2" opacity=".78"/>
+    </g>
+    <g id="reference-peptidyl-trna" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M207 208 C205 195 192 189 181 177 C170 166 171 153 181 150 C190 148 199 156 209 152" fill="none" stroke="#460A5C" stroke-width="14"/>
+      <path d="M207 208 C205 195 192 189 181 177 C170 166 171 153 181 150 C190 148 199 156 209 152" fill="none" stroke="#D8C3E0" stroke-width="10"/>
+      <path d="M187 210 Q188 203 193 203 H221 Q226 203 227 210 Q226 215 220 215 H194 Q188 215 187 210 Z" fill="#D8C3E0" stroke="#460A5C" stroke-width="2"/>
+      <path d="M193 216 L191 221 M207 216 V221 M221 216 L223 221" fill="none" stroke="#460A5C" stroke-width="2"/>
+      <circle cx="209" cy="152" r="4.5" fill="#D8C3E0" stroke="#460A5C" stroke-width="2"/>
+      <path d="M165 73 L173 86 L187 109 L205 133 L209 152" fill="none" stroke="#B74300" stroke-width="3.7"/>
+      <circle cx="173" cy="86" r="7" fill="#FFD080" stroke="#B74300" stroke-width="2"/>
+      <circle cx="187" cy="109" r="7" fill="#FFAE80" stroke="#B74300" stroke-width="2"/>
+      <circle cx="205" cy="133" r="7" fill="#FFD080" stroke="#B74300" stroke-width="2"/>
+      <g fill="#662500" font-size="20">
+        <text x="144" y="64">&#8230;</text>
+        <text x="186" y="91">Met</text>
+        <text x="200" y="114">Gly</text>
+        <text x="218" y="138">Ser</text>
+      </g>
+    </g>
+    <g id="reference-mrna">
+      <path d="M57 234 H408" stroke="#C80085" stroke-width="4.2" stroke-linecap="round"/>
+      <path d="M29 234 H57 M408 234 H420" stroke="#C80085" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round"/>
+      <path d="M419 230 L425 234 L419 238" fill="none" stroke="#C80085" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#FFCCEE" stroke="#660044" stroke-width="2">
+        <rect x="98" y="221" width="60" height="27" rx="6"/>
+        <rect x="177" y="221" width="60" height="27" rx="6"/>
+        <rect x="256" y="221" width="60" height="27" rx="6"/>
+        <rect x="353" y="221" width="54" height="27" rx="6"/>
+      </g>
+      <rect x="277.5" y="218" width="17" height="33" rx="3" fill="#460A5C"/>
+      <g font-size="22" fill="#660044" text-anchor="middle">
+        <text x="112" y="242">G</text><text x="128" y="242">G</text><text x="144" y="242">U</text>
+        <text x="191" y="242">U</text><text x="207" y="242">C</text><text x="223" y="242">U</text>
+        <text x="268" y="242">U</text><text x="286" y="242" fill="#FFFFFF">G</text><text x="304" y="242">G</text>
+        <text x="365" y="242">U</text><text x="380" y="242">A</text><text x="395" y="242">A</text>
+        <text x="16" y="241">5&#8242;</text>
+        <text x="441" y="241">3&#8242;</text>
+      </g>
+      <text x="34" y="217" font-size="18" text-anchor="middle" fill="#660044">mRNA</text>
+    </g>
+    <g id="reference-sites" text-anchor="middle" font-size="24" fill="#333333">
+      <text x="128" y="272">E</text>
+      <text x="207" y="272">P</text>
+      <text x="286" y="272">A</text>
+    </g>
+  </g>
+  <g id="variant-c" transform="translate(464 0)" font-family="Atkinson Hyperlegible Next" font-weight="700">
+    <text x="218" y="32" text-anchor="middle" font-size="30" fill="#333333">Variant C</text>
+    <g id="variant-c-subunits" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M88 135 C78 117 91 101 109 96 C125 92 129 77 151 68 C166 61 184 63 197 68 C220 77 225 63 246 67 C265 69 273 80 291 83 C315 87 332 95 340 112 C351 135 340 150 321 153 C302 156 300 175 281 173 C256 170 254 153 237 149 C221 145 214 158 198 157 C174 157 169 148 154 151 C138 155 133 175 114 175 C96 175 80 156 88 135 Z" fill="#FFECCC" stroke="#333333" stroke-width="2.6"/>
+      <path d="M101 128 C101 117 111 116 126 109 C139 103 139 92 151 85 M252 80 C270 83 278 94 294 97 C312 101 322 109 327 118" fill="none" stroke="#FFFFFF" stroke-width="5" opacity=".72"/>
+      <path d="M158 66 C167 63 174 63 182 65 C183 82 188 95 196 106 C202 115 201 121 206 127 C214 137 223 142 220 151 C218 157 209 159 203 154 C190 146 186 139 182 127 C178 114 179 108 169 96 C162 87 159 77 158 66 Z" fill="#E3CCBF" stroke="#603C00" stroke-width="1.9"/>
+      <path d="M78 226 C71 216 77 205 89 203 C109 199 118 190 135 193 C149 197 158 208 175 205 C190 203 198 196 215 198 C231 200 241 208 256 205 C269 202 272 191 289 189 C305 187 315 197 326 201 C343 207 353 220 344 234 C337 245 324 245 316 255 C305 274 286 284 268 282 C246 281 232 275 214 278 C197 281 179 285 161 282 C143 279 132 275 114 274 C95 273 83 253 86 245 C88 235 79 234 78 226 Z" fill="#CEEBFD" stroke="#333333" stroke-width="2.6"/>
+      <path d="M94 213 C111 210 120 202 134 205 C143 207 150 213 161 214 M272 203 C281 195 293 196 303 202" fill="none" stroke="#FFFFFF" stroke-width="4.2" opacity=".78"/>
+    </g>
+    <g id="variant-c-peptidyl-trna" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M207 208 C205 195 192 189 181 177 C170 166 171 153 181 150 C190 148 199 156 209 152" fill="none" stroke="#460A5C" stroke-width="14"/>
+      <path d="M207 208 C205 195 192 189 181 177 C170 166 171 153 181 150 C190 148 199 156 209 152" fill="none" stroke="#D8C3E0" stroke-width="10"/>
+      <path d="M187 210 Q188 203 193 203 H221 Q226 203 227 210 Q226 215 220 215 H194 Q188 215 187 210 Z" fill="#D8C3E0" stroke="#460A5C" stroke-width="2"/>
+      <path d="M193 216 L191 221 M207 216 V221 M221 216 L223 221" fill="none" stroke="#460A5C" stroke-width="2"/>
+      <circle cx="209" cy="152" r="4.5" fill="#D8C3E0" stroke="#460A5C" stroke-width="2"/>
+      <path d="M165 73 L173 86 L187 109 L205 133 L209 152" fill="none" stroke="#B74300" stroke-width="3.7"/>
+      <circle cx="173" cy="86" r="7" fill="#FFD080" stroke="#B74300" stroke-width="2"/>
+      <circle cx="187" cy="109" r="7" fill="#FFAE80" stroke="#B74300" stroke-width="2"/>
+      <circle cx="205" cy="133" r="7" fill="#FFD080" stroke="#B74300" stroke-width="2"/>
+      <g fill="#662500" font-size="20">
+        <text x="144" y="64">&#8230;</text>
+        <text x="186" y="91">Met</text>
+        <text x="200" y="114">Gly</text>
+        <text x="218" y="138">Ser</text>
+      </g>
+    </g>
+    <g id="variant-c-mrna">
+      <path d="M57 234 H408" stroke="#C80085" stroke-width="4.2" stroke-linecap="round"/>
+      <path d="M29 234 H57 M408 234 H420" stroke="#C80085" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round"/>
+      <path d="M419 230 L425 234 L419 238" fill="none" stroke="#C80085" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#FFCCEE" stroke="#660044" stroke-width="2">
+        <rect x="98" y="221" width="60" height="27" rx="6"/>
+        <rect x="177" y="221" width="60" height="27" rx="6"/>
+        <rect x="256" y="221" width="60" height="27" rx="6"/>
+        <rect x="353" y="221" width="54" height="27" rx="6"/>
+      </g>
+      <rect x="277.5" y="218" width="17" height="33" rx="3" fill="#460A5C"/>
+      <g font-size="22" fill="#660044" text-anchor="middle">
+        <text x="112" y="242">G</text><text x="128" y="242">G</text><text x="144" y="242">U</text>
+        <text x="191" y="242">U</text><text x="207" y="242">C</text><text x="223" y="242">U</text>
+        <text x="268" y="242">U</text><text x="286" y="242" fill="#FFFFFF">A</text><text x="304" y="242">G</text>
+        <text x="365" y="242">U</text><text x="380" y="242">A</text><text x="395" y="242">A</text>
+        <text x="16" y="241">5&#8242;</text>
+        <text x="441" y="241">3&#8242;</text>
+      </g>
+      <text x="34" y="217" font-size="18" text-anchor="middle" fill="#660044">mRNA</text>
+    </g>
+    <g id="variant-c-sites" text-anchor="middle" font-size="24" fill="#333333">
+      <text x="128" y="272">E</text>
+      <text x="207" y="272">P</text>
+      <text x="286" y="272">A</text>
+    </g>
+  </g>
+</svg>

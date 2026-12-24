@@ -201,7 +201,7 @@ The tracer is [18F]FDG, a glucose analogue. A PET system detects paired photons 
 
 === layout: two-panels
 
-# Which Electrons Make The Bonds?
+# Predict The Number Of Bonds
 
 @left
 
@@ -209,13 +209,17 @@ The tracer is [18F]FDG, a glucose analogue. A PET system detects paired photons 
 
 @right
 
-- *Valence electrons* occupy the outer shell. They help determine how an atom bonds.
-- Common numbers of covalent bonds in biological molecules: H 1, O 2, N 3, C 4.
-- One line in a structural formula represents one shared electron pair.
+*Valence electrons* occupy the outer shell. H has 1, O has 6, N has 5, and C has 4.
+
+In this model, each shared pair lets an atom count one extra electron. Use full shells of 2 for H and 8 for O, N, and C. Predict each neutral atom's usual bond count. Explain one.
+
+=> appear
+
+*H 1, O 2, N 3, C 4.* Each bond line is one shared pair. O counts its six valence electrons plus one from each H in water.
 
 @speaker-notes
 
-Point to the first and second shells in carbon. These models simplify where electrons can be found. The bond counts are common for neutral atoms. Charged groups and other bonding arrangements can have different counts.
+Point to the first and second shells in carbon. Give students 20 seconds to write or type four counts and a reason for one. Give them 15 seconds to compare reasons or check one count on their own. Click to reveal the answer. Take 5 seconds to revise one count or reason. Each O-H pair contains one electron from O and one from H. Count the shared pair for both atoms. The next four slides show each neutral atom's starting shell. This model gives common counts for neutral atoms. Charged groups can have different counts.
 
 === layout: two-panels
 
@@ -448,17 +452,21 @@ Write or type the four labels before discussion. If working solo, test each answ
 
 @left
 
-![Water and methane in space-filling, ball-and-stick, and electron-pair models. The H-O-H angle is bent.](assets/lect02b-ch02-elements/water-methane-models.drawn.svg)
+![Water and methane in three models. In water the two O-H bonds meet at a 104.5-degree angle. Oxygen has two lone pairs.](assets/lect02b-ch02-elements/water-methane-models.drawn.svg)
 
 @right
 
-- Water has two O-H bonds and two lone pairs on oxygen.
-- The bent shape keeps the two O-H bond dipoles from canceling.
-- Compare with a straight molecule such as O=C=O, whose bond dipoles cancel.
+Sketch bent H~2~O and an imagined straight H-O-H. Draw each bond dipole arrow toward O.
+
+Which sketch has a net dipole? Explain using the arrows.
+
+=> appear
+
+Equal, opposite arrows cancel in the straight model, as in CO~2~. In bent H~2~O, both arrows point partly toward the oxygen side. Those components add, so water is *polar*.
 
 @speaker-notes
 
-The model compares different representations of the same structures. Let a student point to the angle in the water model and trace both bonds toward O. At general-biology level, keep the focus on unequal electron sharing plus molecular shape.
+Point to the angle in the water model. Keep the O-H bond dipoles the same in both sketches. Straight H-O-H is a thought experiment. Give students 20 seconds to sketch or describe the two sets of arrows and predict which has a net dipole. Give them 15 seconds to compare reasons or explain each sketch on their own. Click to reveal the answer and give 5 seconds to revise. In the bent model, the components perpendicular to the angle bisector cancel. The components along it add toward the oxygen side. Use the result in 02C to orient water around ions.
 
 === layout: two-panels
 

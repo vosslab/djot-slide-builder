@@ -451,7 +451,7 @@ Bacterial 30S (left). Archaeal 50S (right). No common scale.
 
 Fix the claim using earlier roles. What can shape tell you?
 
-Write and justify (2 min). Compare or self-check (2 min). Revise (1 min).
+Write and justify (2 min). Compare or self-check (2 min).
 
 @citation
 
@@ -459,7 +459,7 @@ Course renders: [1FJG](https://www.rcsb.org/structure/1FJG) and [1FFK](https://w
 
 @speaker-notes
 
-Leave this slide up for all five minutes. The images use different scales and show subunits from different organisms. For a solo check, have students look back at the earlier labels and roles. Wait for the reasoning check to show the correction.
+Give students two minutes to write, then two minutes to compare with a partner or check on their own. For a solo check, have students look back at the earlier labels and roles. Advance to the reasoning check for the final minute so students can revise with the key in view.
 
 === layout: one-panel
 
@@ -473,13 +473,15 @@ Leave this slide up for all five minutes. The images use different scales and sh
 - S values describe sedimentation. A bacterial ribosome with 30S and 50S subunits is 70S.
 - OpenStax Biology 2e section 15.5 describes these roles and examples.
 
+Revise one part of your answer (1 min).
+
 @citation
 
 OpenStax Biology 2e, section 15.5 (CC BY-NC-SA 4.0).
 
 @speaker-notes
 
-Have students compare the feedback with their first answers. Match each subunit to its role. Save initiation, elongation, and termination for 22C.
+Use the final minute of the snapshot to revise with the key. Have students correct a role or tighten their claim about what the images show. Small-subunit mRNA binding and large-subunit peptide bond formation carry into the translation stages in 22C.
 
 === layout: two-panels
 
@@ -505,17 +507,31 @@ Protein counts vary by organism. S values are sedimentation coefficients. These 
 
 OpenStax Biology 2e §15.5; PMC11163846; PMC3585428 (CC BY-NC-SA 4.0).
 
-=== layout: one-panel
+=== layout: two-panels
 
-# Transcription and Translation Can Be Coupled
+# Which Cell Can Translate an Unfinished Transcript?
 
-@body
+@left
 
-![Original schematic: bacterial transcription produces an mRNA that ribosomes translate before transcription ends](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/subunit22-coupled-expression-labeled.drawn.svg)
+*A.* Translation starts during transcription. *B.* mRNA exits a nucleus before translation. Match each to bacteria or eukaryotes and 70S or 80S. Explain the timing.
+
+=> appear
+
+*A.* Bacteria, 70S. Both steps share the cytoplasm. *B.* Eukaryotes, cytosolic 80S. The nuclear envelope separates the steps.
+
+@right
+
+=> appear
+
+![Bacterial example. A ribosome translates an emerging mRNA that is still attached to RNA polymerase on the DNA.](repo:biol301/LECT22/djot/assets/lect22b-translation_3-ribosomes/subunit22-coupled-expression-labeled.drawn.svg)
 
 @citation
 
 OpenStax Biology 2e §15.5 (CC BY-NC-SA 4.0).
+
+@speaker-notes
+
+Use about 45 seconds within the final two minutes. Write both matches and a reason (20 s). Compare with a partner or trace each RNA's location on your own (15 s). Reveal the key and diagram, then revise one match or reason (10 s). Point to the bacterial ribosome already on the nascent RNA. For the eukaryotic case, follow a nuclear transcript to the cytosol after export. The nuclear envelope separates the two processes. Ribosome type is a separate feature. This comparison concerns nuclear genes in eukaryotes.
 
 === layout: bookend
 

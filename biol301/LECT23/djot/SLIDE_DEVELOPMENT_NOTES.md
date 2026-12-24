@@ -43,12 +43,15 @@ separately. Teach through Key Takeaways. The same decks then provide the named S
 
 - **23B, 9 minutes.** Two-Minute Definition Check and its feedback distinguish increased net
   growth from a finding of malignant invasion. One Lineage, Three New Clues retains the short
-  45/45/30-second interpretation cycle for metabolism, immune evasion, and plasticity. Growth
-  Control study pages show Ras signaling, the damage response, and telomere maintenance.
-- **23C, 12 minutes.** Read the Route preserves C -> A -> B, with 60 seconds to order and justify
-  and 60 seconds to compare or revise individually. Angiogenesis and clonal variation remain
-  distinct from successful establishment of distant growth. Read the scale question before
-  advancing to the feedback. The final live visual separates immune recognition and inhibition.
+  45/45/30-second cycle. Students match metabolism, immune evasion, and plasticity, then predict
+  one finding that would support altered expression in the same cells. Growth Control study
+  pages show Ras signaling, the damage response, and telomere maintenance.
+- **23C, 12 minutes.** Use about one minute to trace the new branch and predict its share at
+  One Lineage, Different Descendants. Read the Route preserves C -> A -> B, with 60 seconds to
+  order and justify and 60 seconds to compare or revise individually. Angiogenesis and clonal
+  variation remain distinct from successful establishment of distant growth. Read the scale
+  question before advancing to the feedback. The final live visual separates immune recognition
+  and inhibition.
 - **23D, 9 minutes.** Preserve the seven classification clues and the 2/2/1-minute exercise.
   The 2021 historical incidence table is the separate rate/count transfer. Its denominator,
   populations, and time windows remain visible. The study pages retain the corresponding
@@ -56,8 +59,9 @@ separately. Teach through Key Takeaways. The same decks then provide the named S
   observation, breast histology, HPV, HeLa, and the Henrietta Lacks discussion.
 - **23E, 15 minutes.** The new matched-count example shows 70 and 20 fewer cells, with no
   observed change in matched untreated groups. Those totals cannot distinguish lower division
-  from greater loss. Distinguish local from systemic reach and recognition from immune
-  inhibition. Preserve the 30/30/30-second recognition exercise and the full five-minute
+  from greater loss. Use one minute of that feedback stop to retrieve growth signaling and the
+  DNA-damage checkpoint. Distinguish local from systemic reach and recognition from immune
+  inhibition. Keep the 30/30/30-second recognition exercise optional. Keep the full five-minute
   dividing/non-dividing transfer using the original 8/10 vs 1/10 infected and 6/10 vs 0/10 lysed.
   The independent pages summarize treatment mechanisms, earlier detection, and reproducibility.
 
@@ -110,23 +114,19 @@ Slide numbers below follow the earlier Djot slide order. Concept and data source
 
 Sections 10.4, "Cancer and the Cell Cycle," and 16.7, "Cancer and Gene Regulation," support
 cell-cycle and altered gene-regulation context. They do not make the six hallmarks a required
-checklist or imply every cancer follows every illustrated route. The definition check takes 2
-minutes: 60 seconds to commit a written correction, 30 seconds to compare with a partner or
-check solo, and 30 seconds to revise. The speaker note adds a one-minute instructor explanation
-before the separate feedback reveal. Feedback checks for both group-level and uncontrolled
-growth criteria. No BPQ material was used. The standalone transfer is 23B, "Apply a group-level
+checklist or imply every cancer follows every illustrated route. The definition check gives
+60 seconds to write and 60 seconds to compare with a partner or check solo, followed by feedback
+and a quick revision. No BPQ material was used. The standalone transfer is 23B, "Apply a group-level
 definition," in the linked Unit 3 practice. That practice uses fictional cell-count evidence for
 the definition, then asks whether a single image of two shapes establishes phenotypic plasticity.
 The opening slide keeps 2019-2021 mortality evidence and adds 2024 final CDC data beside SEER's
 39.2% lifetime diagnosis estimate, then asks students which statistic measures deaths.
 
-Slides 8-11 present the six hallmarks as the historical 2000 model, not a checklist for every
-cancer. Slides 14-15 add a fictional clue-matching case for immune evasion, metabolic rewiring,
-and phenotypic plasticity, then connect those clues to Hanahan's 2026 nine-hallmark framework.
-The lecture credits Hanahan (2026) directly. Slide 8 uses an original BIOL 301 diagram of the
-six hallmarks described by Hanahan and Weinberg (2000); that article is the framework source, not
-the artwork source. The case tests interpretation of supplied clues, not diagnosis or a required
-sequence of cancer traits.
+In the earlier deck, slides 8-11 presented the six hallmarks as the historical 2000 model.
+An original BIOL 301 diagram on former slide 8 illustrated the framework of Hanahan and Weinberg
+(2000). The current fictional case on slides 5-6 connects metabolic rewiring, immune evasion,
+and plasticity to the same tracked lineage. Slide 6 credits the historical framework and
+Hanahan (2026). The capabilities describe possible behaviors across cancers.
 
 The active course diagrams on slides 12, 18, 20, 23, and 25 are original course artwork; slides 18, 20, and 23 reuse course diagrams, and slide 25 uses the refreshed gene-effects diagram. Their visible credit and license status are recorded in the active-artwork inventory below. The old Pearson figures described in earlier archival notes are not active placements for these slides.
 
@@ -160,21 +160,62 @@ license grant is documented. The angiogenesis example links vessel growth to tum
 The [December 24 artwork record](#december-24-2026-course-artwork) credits the current colon
 sections.
 
+## Objective check 23C
+
+Physical slide 4 gives students 25 seconds to locate mutation 2 and predict the share of cells
+with both changes. They take 15 seconds to compare reasons or revise solo before the click
+reveal. The dashed arrow follows one descendant as it acquires mutation 2. Its daughters
+inherit both mutations. If both branches divide at the same rate and the survival advantage
+continues, the branch with both changes makes up a larger share. The intact boundary connects
+to the separate invasion evidence on slides 5-6. Slide 12 summarizes inheritance and survival.
+The study model on slide 14 lets students locate the branch with both changes in a tissue view.
+
+Concept source is Fred Bunz, *Principles of Cancer Genetics* (Springer, 2008), chapter 1,
+"The Genetic Basis of Cancer," especially "Darwinian Selection and the Clonal Evolution of
+Cancers" and Fig. 1.14. The section explains the inheritance of a new mutation and how
+differences in cell birth and death can affect expansion. The local text is
+`biol301/old/molecular_genetics/Principles_of_Cancer_Genetics_Bunz-2008.md`.
+
+[`branch-within-tumor.drawn.svg`](assets/lect23c-cancer_2_spread/branch-within-tumor.drawn.svg)
+is an original BIOL 301 vector diagram. Color and two distinct marks identify the mutations.
+The arrows give a fictional cell history within one continuous boundary. Inferring ancestry
+from tissue samples would require separate evidence.
+
 ## [lect23d-cancer_3_types.djot](lect23d-cancer_3_types.djot)
 
 Sections 10.4 and 16.7 support cancer cell-cycle and gene-regulation context, not organ-to-tissue
-classification. The five-minute "Classify By Tissue Of Origin" uses supplied origin clues for
-six examples: 2 minutes alone, 2 minutes comparing with a partner, and 1 minute revising one
+classification. The five-minute "Classify by Tissue of Origin" uses supplied origin clues for
+seven examples: 2 minutes alone, 2 minutes comparing with a partner, and 1 minute revising one
 answer with a clue. Feedback treats carcinoma, sarcoma, lymphoma, and leukemia as broad classes
 based on tissue or cell of origin; an organ name does not classify every tumor there. The linked
 practice 23D key leaves melanoma underdetermined from the supplied clues. No BPQ material was
 added.
 
-Slides 10-12, 13-21, 25, and 38 use original course charts based on cited source values; the source publications are data sources, not figure-art credits. Slide 26 uses an original evidence-check diagram. The charts state their source, units, population, and period where supported; data sources and limits are linked from each slide.
+### Objective check 23D
 
-Slide 10 replaces two miniature plots with an editable table based on the American Cancer Society estimates: female breast, female group, 126.0 age-adjusted incidence events per 100,000 (2013-2017) and 281,550 projected invasive cases in 2021; lung and bronchus, both sexes, 58.4 and 235,760; prostate, male group, 104.6 and 248,530. The rates are U.S. historical, age-adjusted rates; the case counts are projections rounded to the nearest 10. A rate alone cannot yield a count without the relevant population size and age distribution. The sex groups differ across sites, and the rate and count periods are not the same.
+On physical slide 7, **Incidence: Rate and Estimated Case Count**, use the table comparison
+time to ask why the breast cancer rate cannot give the projected 2021 total. Students mark
+the population, periods, and rate unit, write a reason, and compare or check before slide 8.
+The rate refers to U.S. females in 2013-2017 and uses a standard age mix. Estimating the
+projected 2021 total from rates would require the 2021 rate and population size for each
+age group of U.S. females. Ask students to revise for all three ideas. Study slide 12 carries
+the mortality comparison.
 
-Slide 11 replaces two miniature plots with an editable table from the same source: female breast, female group, 20.1 age-adjusted deaths per 100,000 (2014-2018) and 43,600 projected deaths in 2021; lung and bronchus, both sexes, 38.5 and 131,880; prostate, male group, 19.0 and 34,130. Counts are projections rounded to the nearest 10. These population measures describe patterns in their stated groups and periods; they do not determine an individual's prognosis. Source citation: Siegel RL, et al. Cancer Statistics, 2021. _CA Cancer J Clin._ 2021 Jan;71(1):7-33. January 2021 print issue. doi:10.3322/caac.21654.
+Fred Bunz, *Principles of Cancer Genetics* (2008), chapter 6, table 6.1, distinguishes
+projected diagnoses from incidence per 100,000. Raymond W. Ruddon, *Cancer Biology*, 4th ed.
+(2007), "Trends in Cancer Incidence and Mortality," Figure 3-2, gives an age-adjustment example.
+The editable tables use U.S. historical rates and projections rounded to the nearest 10.
+The rate and count on slide 7 are 126.0 per 100,000 and 281,550 projected cases for female
+breast cancer, 58.4 and 235,760 for lung and bronchus (both sexes), and 104.6 and 248,530
+for prostate (male). Study slide 12 pairs 2014-2018 annual age-adjusted mortality with
+2021 projected deaths: 20.1 and 43,600, 38.5 and 131,880, and 19.0 and 34,130, respectively.
+Use these figures for population comparisons. [Siegel et al., "Cancer Statistics, 2021"](https://doi.org/10.3322/caac.21654).
+
+### Earlier population evidence notes
+
+In the earlier deck, slides 10-12, 13-21, 25, and 38 used original course charts based on cited
+data. Slide 26 used an original evidence-check diagram. The charts identified the source,
+units, population, and period where supported.
 
 Slides 41-43 cover inherited susceptibility. Slide 41 gives the NCI estimate that about 5-10% of cancers may be caused by inherited harmful genetic changes and uses an anonymized pedigree course drawing. Slide 42 shows the percentage of sampled cases carrying rare germline truncation variants among 114 cancer-susceptibility genes in 12 TCGA groups: ovarian 19%, stomach 11%, breast 9%, prostate 8%, lung squamous cell carcinoma 8%, low-grade glioma 8%, head and neck 8%, uterine corpus endometrial carcinoma 7%, lung adenocarcinoma 7%, kidney clear cell carcinoma 5%, glioblastoma 4%, and acute myeloid leukemia 4%. These are not individual risks, population incidence, or proof of causation. Sources: Lu et al., *Nature Communications* 6, 10086 (2015), Fig. 1c ([article](https://doi.org/10.1038/ncomms10086)); [MDedge report of the study](https://www.mdedge.com/hematologytimes/article/187385/leukemia-myelodysplasia-transplantation/study-reveals-germline); and [MedlinePlus Genetics, APC](https://medlineplus.gov/genetics/gene/apc/). Slide 43 uses a course schematic to show that inherited susceptibility is not certainty. The NCI estimate and TCGA percentages answer different questions.
 
@@ -231,6 +272,57 @@ remains in slide 54 speaker notes as an approximate constraint, not a universal 
 summarize the comparison between the classical six and newer capabilities, and the recognition
 versus inhibition distinction. The instructor guide is
 `output/pdf/BIOL301_Spring_2027_Cancer_Guide.pdf`.
+
+## Objective check 23B
+
+Slides 5-6 use the same fictional lineage. Students match the three clues, suggest how altered
+expression could account for the state change, and predict one finding in the cells they tracked.
+Use 45 seconds to write and 45 seconds to compare or check solo. Show the feedback, then give 30
+seconds to revise. Losing and regaining a feature could follow a fall and rise in a protein that
+helps maintain it. A dip and recovery in its mRNA in the same cells would support altered
+expression. Whether the expression change caused the switch remains open.
+
+Concept source: Bruce Alberts et al., *Molecular Biology of the Cell*, 5th ed. (2008), chapter 7,
+"An Overview of Gene Control," Figures 7-1 to 7-3. Cells with the same genome can express different
+RNAs and proteins. The case and the proposed measurement use native slide text.
+
+On slides 3-4, students retrieve findings from two time-separated records before making one
+claim about growth control. B ended at 106 because it lost fewer cells. Each dish added eight
+cells by division. In the later test, B kept dividing when A paused after damage. At equal
+losses during A's pause, continued division would give B a higher net change. To establish
+invasion, students look for cells from a solid growth crossing into nearby tissue.
+Keep 1 minute to write and 1 minute to compare before the key, and fold revision into the
+existing feedback. Slide 23C follows the boundary-crossing question. The records are original
+fictional teaching data.
+
+Concept sources for slides 3-4: Stephen R. Bolsover et al., _Cell Biology: A Short Course_,
+2nd ed. (2004), chapter 19, "Cell Cycle and Control of Cell Number," and Fred Bunz,
+_Principles of Cancer Genetics_ (2008), chapter 1, "Cancers are Invasive Tumors."
+
+## Objective check 23E
+
+Slide 4 gives the matched count feedback first. In one minute at the same stop, students use
+35 seconds to write two short predictions, 10 to compare or check solo, 10 for the key, and 5
+to revise. They predict a result for each of two comparisons. An overactive relay can stay
+active after cue removal. Cells with a failed DNA-damage checkpoint can keep cycling after
+damage that makes comparison cells pause.
+The molecular mechanism and Treatment X's target remain open. The counts still call for separate
+measurements of division and loss. The feedback uses native slide text.
+
+Slide 8 uses 30 seconds of the existing explanation. Give 15 seconds to predict the response,
+5 to point to the change in the diagram, and 10 to check and revise. The T cell still recognizes
+the same target. The dashed line shows weaker inhibition after antibody binding. T-cell activity
+may increase. The diagram is the existing BIOL 301 `immun23-checkpoint.drawn.svg`. The optional
+exercise on slides 9-10 applies the same distinction to a new receptor. The five-minute
+selectivity comparison on slide 12 uses its existing timing.
+
+Concept source: Fred Bunz, *Principles of Cancer Genetics* (2008), chapter 5, Figure 5.14 and
+"Many Cancer Cells are Cell Cycle Checkpoint-Deficient." Review the Ras relay and damage stop
+from 22E. For slide 8, see Fred Bunz, *Principles of Cancer Genetics* (2022), chapter 7,
+"Immune Checkpoints Restrain T-Cell Function" and "Cancer Cells Activate Immune Checkpoints by
+Upregulating PD-L1." The brief write, compare, and revise sequence follows Elizabeth F. Barkley and Claire
+Howell Major, *Interactive Lecturing: A Handbook for College Faculty* (2018), "Asking Students
+Questions."
 
 ## Practice and source notes
 

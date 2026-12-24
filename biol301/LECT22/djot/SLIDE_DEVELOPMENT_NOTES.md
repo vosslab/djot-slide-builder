@@ -81,33 +81,32 @@ Retired course placements are `tr22-polysome-schematic.svg`, `tr22-stop-codon-ar
 
 ### Mutation outcomes and the Glowzyme assay
 
-The short mRNA examples use the standard genetic code. Glowzyme, its sequence excerpts and
-assay results are fictional. The assay uses equal molar quantities, a no-enzyme blank and a
-reference. At one minute, the blank and reference give 0 and 8 nmol of dye. Case A and the
-missense case B both give 8 nmol, early-stop case C gives 0, and frameshift case D gives 4.
-The prediction pages show control readings before the variant results. Use the comparison to
-limit the activity claim to the assay conditions and ask what evidence a cellular phenotype
-would require.
-[OpenStax _Biology 2e_, section 14.6](https://openstax.org/books/biology-2e/pages/14-6-dna-repair),
-[section 15.1](https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code).
+Glowzyme, its mRNA excerpts, and its assay results are fictional. The matched ribosome view
+isolates the change from UGG to UAG in A. The assay uses equal molar quantities, a no-enzyme
+blank, and a reference. At one minute, the blank and reference give 0 and 8 nmol of dye.
+Case A and the missense case B both give 8 nmol, early-stop case C gives 0, and frameshift
+case D gives 4. The prediction pages show the controls before the variant results. Connect
+C's blank-level result to its early stop and limit the activity claim to the assay conditions.
+The final cell-count prompt asks students to identify two cellular observations they could measure.
 
 | Placement | Course artwork and teaching use |
 | --- | --- |
-| 22D:17.1 | `mut22-codon-choices.drawn.svg` asks students to predict three independent one-base changes to CGA. |
-| 22D:18.1 | `mut22-codon-outcomes.drawn.svg` checks CGG (silent), CAA (missense), and UGA (nonsense). Slide text connects UGA to coding DNA, and speaker notes check the template. |
-| 22D:19.1 | `mut22-peptide-runs.drawn.svg` follows the affected codon into each peptide and locates the first stop. |
-| 22D:22.1 | `mut22-glowzyme-setup.drawn.svg` sets up the assay and its controls with the reference tail from the classification task on 7-8. |
-| 22D:23.1, 24.1 | `mut22-glowzyme-ab-predict.drawn.svg` and `mut22-glowzyme-ab-results.drawn.svg` compare A and B with the reference. |
-| 22D:25.1, 26.1 | `mut22-glowzyme-cd-predict.drawn.svg` and `mut22-glowzyme-cd-results.drawn.svg` compare C and D with the blank. |
-| 22D:27.1 | `mut22-triplet-insert.drawn.svg` traces surviving bases across the insertion and reads the new triplets. |
-| 22D:28.1 | `mut22-triplet-delete-predict.drawn.svg` leaves the two edited strings ungrouped for students to mark. |
-| 22D:29.1 | `mut22-triplet-delete-compare.drawn.svg` checks the first stop and shows that deleting the whole ACC triplet preserves the downstream grouping. |
+| 22D:3.1 | `glowzyme-a-site.drawn.svg` pairs the reference UGG with variant C's UAG at A. The shared P-site chain ends in Ser. Students predict the next occupant of A and the fate of the chain before the key on 4. |
+| 22D:14.1 | `mut22-glowzyme-setup.drawn.svg` introduces the assay and its controls with the reference tail from 7-8. |
+| 22D:15.1, 16.1 | `mut22-glowzyme-ab-predict.drawn.svg` and `mut22-glowzyme-ab-results.drawn.svg` compare A and B with the reference. |
+| 22D:17.1, 18.1 | `mut22-glowzyme-cd-predict.drawn.svg` and `mut22-glowzyme-cd-results.drawn.svg` compare C and D with the reference and blank. |
+| 22D:23.1 | `mut22-codon-choices.drawn.svg` asks students to predict three independent one-base changes to CGA. |
+| 22D:24.1 | `mut22-codon-outcomes.drawn.svg` checks CGG (silent), CAA (missense), and UGA (nonsense). Slide text connects UGA to coding DNA, and speaker notes check the template. |
+| 22D:25.1 | `mut22-peptide-runs.drawn.svg` follows the affected codon into each peptide and locates the first stop. |
+| 22D:28.1 | `mut22-triplet-insert.drawn.svg` traces surviving bases across the insertion and reads the new triplets. |
+| 22D:29.1 | `mut22-triplet-delete-predict.drawn.svg` leaves the two edited strings ungrouped for students to mark. |
+| 22D:30.1 | `mut22-triplet-delete-compare.drawn.svg` checks the first stop and shows that deleting the whole ACC triplet preserves the downstream grouping. |
 
 ## December 2026 teaching redesign: 22B-D
 
 22B returns to 06D secretory cargo. Walter and Blobel (1981), [Translocation of proteins across the endoplasmic reticulum II](https://pmc.ncbi.nlm.nih.gov/articles/PMC2111991/), reports selective membrane binding of nascent prolactin versus globin and SRP dependence in a cell-free comparison. This observation does not track the history of an individual ribosome; the signal-targeting model provides the route. The early Haga micrograph, Lake model, and neutron-distance evidence now follow the crystallographic model-building example, preceding the later ribosome history. Their credits and assets are unchanged; the slide numbers below identify the integration snapshot, not the reordered deck.
 
-1FFK and other local Oxillustrate products are course renderings; deposited coordinates are separately CC0. Ban et al. and wwPDB are credited for 1FFK data, and the software license does not transfer to the output. The full render/edit history remains incomplete. 22C uses the translation-stage sequence and release and energy models. 22D opens with sequence classification, then examines the sickle example and later revisits the four sequence patterns in the fictional Glowzyme activity assay.
+1FFK and other local Oxillustrate products are course renderings; deposited coordinates are separately CC0. Ban et al. and wwPDB are credited for 1FFK data, and the software license does not transfer to the output. The full render/edit history remains incomplete. 22C uses the translation-stage sequence and release and energy models. 22D opens with the A-site choice between elongation and release. Students then classify DNA and peptide changes, see how the HbS substitution affects tetramer contacts, and use Glowzyme assay results to check activity. They carry separate division and death counts into the independent 22E cell case.
 
 ## December 2026 ribosome artwork integration
 
@@ -154,7 +153,7 @@ a figure is identified below. OpenStax CC BY-NC-SA 4.0 includes the NonCommercia
 | 22C image placements 5, 7.1, 8-9, 11, 14, 17-22, 24, 26, 28, 30, 32, 34-35, 37, 39, 43, 45-46, 49-53, 55, 59-60 | Original BIOL 301 course diagrams, with editable titles, labels, and captions in Djot. OpenStax section 15.5 is the concept source. | Course authorship. Repeated source art remains grouped by placement in the Djot map. |
 | 22C:7.2 | Original BIOL 301 drawing after [PDB 6QNR](https://www.rcsb.org/structure/6QNR) coordinates, CC0 1.0. | The left exit-tunnel schematic and the right coordinate drawing support different parts of the chain-transfer comparison. |
 | 22C 38; shared with 20C 9 | Xu Yi, Eric J. Vajaria, Yong Chen, Daniel J. Dickinson, and David W. Taylor (2019), Fig. 3A, [article](https://doi.org/10.1074/jbc.RA118.006686), CC BY 4.0. | Cropped panel A from the published composite to remove panel B and its plot; yellow cluster circles and 200 nm bar retained. Both course placements share the same crop. It is a micrograph; individual mRNA strands are not resolved. |
-| 22D 9, 11, 17-19, 22-29, 34-36 (current) | Original BIOL 301 sequence, cell, Glowzyme assay, and gene-expression diagrams. | Course-authored artwork. The observed sequences alone leave protein function open. |
+| 22D 3, 9, 11, 14-18, 23-25, 28-30, 34-36 | Original BIOL 301 ribosome, sequence, cell, Glowzyme assay, and gene-expression diagrams. | Course-authored artwork. The A-site drawing uses the 22C palette and orientation. The fictional assay measures activity under the stated conditions. |
 | 22D 10 (current) | Left panel by Rao, Tag, Ryan, and Fletcher, Texas A&M University, [OpenStax Biology 2e, Fig. 3.26](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0. Right panel is original BIOL 301 artwork from [PDB 2HBS](https://www.rcsb.org/structure/2HBS) coordinates, CC0 1.0. | Left matches the local section 3.4 DOCX exactly. Right shows a contact between two HbS tetramers, using the shared 04E asset. The retired [PDB 2HHB](https://www.rcsb.org/structure/2HHB) Goodsell Oxillustrate render and `mut22-hemoglobin-2hhb.scene.json` remain in the deck asset directory. |
 | 22D 12 (current) | Ed Uthman blood-smear photograph, original Flickr [record](https://www.flickr.com/photos/78147607@N00/5610746554), CC BY 2.0; reused inside OpenStax Biology 2e Fig. 3.27, [protein chapter](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0 (NC applies); scale-bar data Matt Russell. Book contact index confirms Fig. 3.27 is in `3-4-proteins.docx` and records the Ed Uthman and scale-bar credits. | Reused OpenStax composite unchanged from its local source copy; actual blood-smear photo is evidence, not a schematic. |
 | 22E, *Feedback: Count Up, Rate Down* | Original course chart `c22e-rate-vs-count.drawn.svg`, artist unrecorded. Rates from CDC NCHS Data Brief 427, Fig. 4, [source](https://www.cdc.gov/nchs/data/databriefs/db427-tables.pdf#page=4). Data are public domain. | Chart separates counts from age-adjusted rates. |
@@ -192,9 +191,10 @@ details recorded in the artwork table; verify authorship and figure terms separa
 Section 15.5, "Ribosomes and Protein Synthesis," supports the small subunit's mRNA-binding role,
 the large subunit's peptide-bond role, and the cited 30S/50S and 40S/60S examples. It supports
 these structure-function claims, not every ribosome count or organism-specific detail in the
-deck. The five-minute "Ribosome Snapshot" asks students to match labeled small and large
-subunits to their roles: 2 minutes individual evidence, 2 minutes partner comparison or solo
-checking, and 1 minute revision. The former `subunit22-landmarks.drawn.svg` placement is retired:
+deck. On slide 28, the "Ribosome Snapshot" asks students to match labeled small and large
+subunits to their roles. Give 2 minutes to write and 2 minutes to compare or check solo, then
+advance to slide 29 for 1 minute of revision with the reasoning key in view. The former
+`subunit22-landmarks.drawn.svg` placement is retired:
 its fine labels were unreadable on the PDF. The replacement reuses course 1FJG and 1FFK molecular
 views, with editable labels and concise functional clues, from a bacterium and an archaeon;
 they are not a matched-scale pair. The clues summarize established functions, not observations
@@ -222,6 +222,25 @@ of 1542 nucleotides and 21 proteins, credited on slides 78 and 82 to
 The adjacent archival comparison table lists 22 small-subunit proteins; its basis is unresolved
 here and it is not the count used by this 21-protein core model. Section 15.5 supports the
 small subunit's mRNA-binding role.
+
+## Objective check 22B
+
+On slide 31, students match two cell descriptions to bacteria or eukaryotes and to 70S or
+80S, then explain the difference in timing. Take 20 seconds to write, 15 to compare or trace
+the RNA route independently, and 10 to check the reveals and revise. A bacterial 70S
+ribosome can read the emerging transcript in the same compartment. A nuclear transcript in
+a eukaryote must reach cytosolic 80S ribosomes after export. Slide 31 reuses the original
+BIOL 301 bacterial coupling drawing as delayed feedback. The check uses 45 seconds of the
+existing final two minutes. Protect the five-minute snapshot across slides 28-29 and the exam and quiz
+exclusion on 23. Carry the eukaryotic mRNA route to the initiation model in 22C and to the
+secreted-protein problem on Unit 3 practice p. 48.
+
+Concept check: T. A. Brown, _Genomes_, 2nd ed. (2002), sections 10.1.1 (bacterial coupling),
+10.5 (nuclear export), and 11.2.1 (70S and 80S). The same book's section 11.2.2, "Initiation of
+translation," and chapter 11 heading "Peptidyl transferase is a ribozyme" support the snapshot's
+mRNA-binding and peptide-bond assignments. The short response and immediate key follow
+the guidance for practice and feedback in Marsha C. Lovett et al., _How Learning Works:
+Eight Research-Based Principles for Smart Teaching_, 2nd ed. (2023), chapter 6.
 
 ## [lect22c-translation_4-stages.djot](lect22c-translation_4-stages.djot)
 
@@ -253,6 +272,31 @@ The question adapts
 `PROBLEMS/biology-problems/problems/molecular_biology-problems/translate_genetic_code.py`.
 The BPQ question-text license is CC BY 4.0, separate from the original BIOL 301 diagrams.
 
+### Objective check 22C
+
+Use physical slide 30's existing elongation walkthrough. Have students sketch or write where
+both tRNAs move after translocation by one codon and identify which carries Met-Phe. Ask them
+to trace each tRNA before advancing through the step divider on slide 31. On slide 32 the
+empty tRNA paired with AUG is at E, the Met-Phe tRNA paired with UUC is at P, and the next
+codon is at A. Students compare with the frame and revise. On slide 34 the empty tRNA has
+left, and site A is ready to bind the next tRNA if it exposes a sense codon.
+
+The frames use the original BIOL 301 drawings `tr22_peptide_bond.drawn.svg` and
+`tr22_translocation.drawn.svg`. Weaver, *Molecular Biology*, 5th ed. (2012), section 18.3,
+Figure 18.10, follows A-to-P and P-to-E motion after peptide-bond formation.
+
+Physical slide 46 uses the original BIOL 301 drawing `tr22-stop-in-a.drawn.svg` for two linked
+tasks. Students predict what stays attached if cleavage fails and explain how normal release
+works. Give 1 minute solo and 1 minute to compare or recheck, then show slide 47 for the final
+minute of revision. The factor recognizes UAA at A. Without cleavage, Met-Phe remains linked to
+the P-site tRNA. In normal release, hydrolysis breaks that link and frees intact Met-Phe. Slide 49
+then locates the hydrolyzed bond in the original course drawing `tr22-hydrolysis-at-p.drawn.svg`.
+James D. Watson, Tania A. Baker, Stephen P. Bell, Alexander Gann, Michael Levine, and Richard
+Losick, *Molecular Biology of the Gene*, 7th ed. (2013), chapter 15, "Termination of Translation,"
+pp. 544-545, distinguishes A-site recognition from hydrolysis of the link to the P-site tRNA.
+
+### Earlier artwork and accounting
+
 The old Spring 2024 PDF pages 4-6, 18, 23, 25, 27, 29, 34, 36, 42-43, 45, 53, and 54 are
 source context; the current 22C map uses original course diagrams. The failed-release prompt is
 sequenced from the stop-state on page 42, followed by release/hydrolysis on page 43 and later
@@ -263,33 +307,63 @@ universal cost for every organism.
 
 ## [lect22d-translation_5-mutations.djot](lect22d-translation_5-mutations.djot)
 
-OpenStax section 14.6, "DNA Repair," and section 15.1, "The Genetic Code," support mutation and
-sequence-effect context. They do not let the sequence-only examples establish protein function.
-The six-minute "Interpret the Observed Protein Sequences" asks students to classify four
-observed sequence outcomes and mark a limit on functional claims: 2 minutes alone, 3 minutes
-comparing evidence with a partner or solo, and 1 minute revising. Feedback distinguishes
-unchanged sequence, amino-acid replacement, early stop, and downstream frameshift from unmeasured
-function. The in-deck retrieval question adapts the translation-accuracy BPQ at
-`PROBLEMS/biology-problems/problems/multiple_choice_statements/molecular_biology/translation_accuracy.yml`;
-its visible credit is "Adapted from Neil R. Voss, Biology Problems (CC BY 4.0)." The standalone
-22D coding-sequence task is in the linked practice.
+The title and objectives take 30 seconds. Give the matched A-site prompt and key on 3-4
+90 seconds. Use 1 minute for the DNA edit check and peptide terminology on 5-6. On 7-8,
+budget 2 minutes to translate, classify, and propose an assay comparison, 3 minutes to
+compare with a partner or check independently, and 1 minute to revise with the key in view.
+The matched comparison uses equal molar amounts of reference and B under the same conditions.
+Page 50 uses the same reference and A-C sequences and the reference-versus-B activity test.
+[Unit 3 student practice](../../practice/UNIT_3_STUDENT.md#22d---translate-a-toy-coding-sequence),
+[Unit 3 key](../../practice/UNIT_3_KEY.md#22d---translate-a-toy-coding-sequence).
+
+Allow 3 minutes for the HbS sequence, structure, and cell evidence on 9-13 and 4 minutes for
+the Glowzyme assay on 14-18. Slide 19 gives students 30 seconds to name division and death
+as separate counts over the same interval. Jump to 40 for a 30-second recap before opening
+the independent 22E case. The live route skips 20-39. Slide 26 retains the translation-accuracy
+BPQ and its visible credit, "Adapted from Neil R. Voss, Biology Problems (CC BY 4.0)." The source
+question is `PROBLEMS/biology-problems/problems/multiple_choice_statements/molecular_biology/translation_accuracy.yml`.
 
 Legacy sequence examples were checked against Spring 2024 PDF pages 5, 12-14, and 21-23.
-Current 22D sequence and mutation diagrams are original course art. No legacy Pearson figure is
-placed in the current 22D map; current external figures and licenses are listed in the active
-artwork table above.
+The current sequence and mutation diagrams are original course art. See the artwork credits
+above for the external HbS figures.
 
 ### Earlier codon and chair examples
 
 Spring 2024 pages 12-14 and 21-23 used the example from Pearson Fig. 17-23. Later course redraws
 retained its `AUG AAG UUU GGC UAA` sample and edit sites. Those redraws formerly occupied
-17-19 and 27-29. The current codon and triplet examples are recorded above. The native summary
-table on 13 credits the standard genetic code.
+17-19 and 27-29. The current codon and triplet examples are on 23-25 and 28-30. The native
+summary table on 22 credits the standard genetic code.
 
 Five earlier course drawings formerly occupied 22-26 and used the chair, damaged chair, stool,
 and rubber duck analogy from Spring 2024 pp. 16-20. The provenance of the archived toy images
 (`image_010` through `image_014`) remains unknown. Both generations of analogy figures are now
-historical sources. The Glowzyme activity comparison occupies those five slides.
+historical sources. The current Glowzyme activity comparison occupies 14-18.
+
+## Objective check 22D
+
+On 3, the original BIOL 301 [Glowzyme A-site figure](assets/lect22d-translation_5-mutations/glowzyme-a-site.drawn.svg)
+uses the 22C ribosome palette and orientation. The shared register puts GGU in E, UCU in P, and
+UGG or UAG in A. The P-site tRNA carries a chain ending in Ser. Give 25 seconds to write
+what enters A and what happens to the chain, then 15 seconds to compare or check solo. Show
+slide 4 before revision. OpenStax sections 15.1 and 15.5 and Lodish et al., _Molecular Cell
+Biology_, 7th ed. (2013), chapter 4, support the standard codon meanings and the mechanisms
+of chain extension, release, and premature termination.
+[OpenStax section 15.1](https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code),
+[section 15.5](https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis).
+
+On 5, align each sample to the Glowzyme coding DNA reference. Sample 1 loses C in TCT,
+sample 2 replaces the middle G of TGG with A, and sample 3 gains A after GGT. Sample 2
+accounts for variant C's UAG. Sample 3 accounts for D's shift after Gly on 7-8. Allow 15
+seconds to classify, 10 to compare or align independently, and 5 to revise after the reveal.
+Use 30 seconds for sequence-effect terminology on 6.
+Study slides 29-30 extend the alignment to one-base and three-base deletions and check codon
+grouping. The editable DNA examples use mutation terminology from T. A. Brown, _Genomes_,
+2nd ed. (2002), chapter 14, and OpenStax section 14.6.
+[OpenStax section 14.6](https://openstax.org/books/biology-2e/pages/14-6-dna-repair).
+
+The response, comparison, and revision sequence adapts Barkley and Major, _Interactive
+Lecturing_ (2018), "Asking Students Questions." The immediate key lets students revise
+within the activity, following Lovett et al., _How Learning Works_, 2nd ed. (2023), chapter 6.
 
 ## [lect22e-cancer_1_defined.djot](lect22e-cancer_1_defined.djot)
 
@@ -390,6 +464,32 @@ adapt Barkley and Major, *Interactive Lecturing* (2018), "Asking Students Questi
 Marker shapes and a named panel keep attention on the relevant comparison within the full
 figure, following Zeiger, *Essentials of Writing Biomedical Research Papers* (2000),
 chapter 8, and Alley, *The Craft of Scientific Presentations* (2003), chapter 4.
+
+## Objective check 22E
+
+On slide 5, students write one definition that covers leukemia and a malignant solid tumor.
+Give 20 seconds to write, 10 to compare or test the wording against both examples, and 5
+to revise after feedback. Listen for a group of diseases and abnormal cell growth outside
+normal controls. This takes the place of the oral definition and leads into the normal
+growth controls on slide 6. The definition returns in the 23B opening case, where students
+distinguish net growth from stronger evidence of malignancy.
+
+Concept check: Raymond W. Ruddon, _Cancer Biology_, 4th ed. (2007), chapter 1, "What Is Cancer?"
+The retained National Cancer Institute citation on the slide provides the leukemia and solid
+tumor context.
+
+On slide 3, use the fictional Glowzyme assay as a handoff. Dye output measured enzyme activity.
+The separate colon-lining case measures additions by division and losses by apoptosis.
+On slides 10-11, students name the capability and predict B's net cell change relative to A
+at equal losses during A's pause. Keep 2 minutes to write and 2 to compare before showing
+slide 11. Give the final minute to check the two observations and revise the prediction.
+B continues dividing and its descendants retain damage, which supports evasion of growth
+suppression. With equal losses, B's continued division yields a higher net change during the
+pause. These two records return in 23B. The cases and data are original teaching examples.
+
+Concept source for slides 3 and 10-11: Stephen R. Bolsover et al., _Cell Biology: A Short
+Course_, 2nd ed. (2004), chapter 19, "Cell Cycle and Control of Cell Number," including
+the discussion of the G1/S control point and the "Apoptosis" heading.
 
 ## Practice and source notes
 

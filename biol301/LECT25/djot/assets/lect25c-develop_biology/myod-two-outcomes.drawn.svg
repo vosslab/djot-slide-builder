@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="515" height="358" viewBox="1 7 515 358" role="img" aria-labelledby="title desc">
+  <title id="title">Two outcomes of the MyoD program</title>
+  <desc id="desc">Inside a myoblast nucleus, MyoD and its partners sit at DNA. A dashed branch with a question mark leads to myosin in a thick filament. A separate solid branch leads to cell-cycle exit.</desc>
+  <defs>
+    <path id="myosin-head" d="M0 0 C2 -7 8 -9 10 -16 C10 -21 15 -25 20 -24 C26 -23 27 -18 23 -14 C20 -11 15 -12 12 -9 L5 0 Z" fill="#FFD080" stroke="#935D00" stroke-width="2.3"/>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+    <g id="myoblast">
+      <path d="M22 314 C49 281 30 243 39 201 C49 153 93 133 144 119 C183 108 214 75 230 63 C218 92 211 120 215 153 C222 200 205 237 161 255 C112 276 57 280 22 314 Z" fill="#CEEBFD" stroke="#043E62" stroke-width="4"/>
+      <path d="M47 278 C54 249 43 214 62 186 C82 155 131 147 158 136 C182 127 201 112 211 99 C201 128 209 151 207 168 C203 198 189 220 166 235 C128 260 91 258 47 278 Z" fill="#FFFFFF" opacity="0.45"/>
+      <path d="M55 245 C52 228 56 211 63 200 M162 131 C180 123 194 115 208 101 M75 267 C87 262 102 260 113 258 M193 202 C187 215 177 223 166 230" fill="none" stroke="#076DAD" stroke-width="2.4" opacity="0.56"/>
+      <ellipse cx="123" cy="194" rx="75" ry="55" transform="rotate(-19 123 194)" fill="#FFFFFF" stroke="#043E62" stroke-width="3.3"/>
+      <g id="dna" fill="none" stroke="#043E62">
+        <path d="M70 185 H175 M70 198 H175" stroke-width="3.6"/>
+        <path d="M77 185 V198 M90 185 V198 M103 185 V198 M116 185 V198 M129 185 V198 M142 185 V198 M155 185 V198 M168 185 V198" stroke-width="2.2"/>
+        <path d="M103 185 H142 M103 198 H142" stroke="#460A5C" stroke-width="4"/>
+      </g>
+      <path d="M101 183 C95 180 93 173 97 167 C100 158 110 154 118 159 C127 164 127 175 122 183 L118 187 L111 183 Z" fill="#D78DF2" stroke="#460A5C" stroke-width="3"/>
+      <path d="M121 180 C116 174 124 170 123 162 C122 155 125 151 132 150 C140 148 145 154 145 160 C145 166 151 170 150 176 C148 184 143 188 137 182 L131 186 Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="3"/>
+      <path d="M109 48 V118 L113 153" fill="none" stroke="#666666" stroke-width="2.4"/>
+      <circle cx="113" cy="153" r="3.2" fill="#666666"/>
+      <text x="111" y="35" text-anchor="middle" fill="#460A5C" font-size="26" font-weight="700">MyoD + partners</text>
+      <text x="122" y="225" text-anchor="middle" fill="#043E62" font-size="24" font-weight="700">DNA</text>
+      <text x="127" y="335" text-anchor="middle" fill="#043E62" font-size="26" font-weight="700">Myoblast</text>
+    </g>
+    <g id="program-branches" fill="none" stroke-width="4.5">
+      <path d="M228 190 H252" stroke="#043E62"/>
+      <path d="M252 190 C277 190 270 91 300 91 H336" stroke="#935D00" stroke-dasharray="7 8"/>
+      <path d="M252 190 C277 190 270 276 300 276 H344" stroke="#00775F"/>
+      <circle cx="252" cy="190" r="5.5" fill="#043E62"/>
+      <path d="M335 84 L345 91 L335 98 Z" fill="#935D00" stroke="none"/>
+      <path d="M343 269 L354 276 L343 283 Z" fill="#00775F" stroke="none"/>
+      <text x="313" y="74" text-anchor="middle" fill="#603C00" font-size="31" font-weight="700">?</text>
+    </g>
+    <g id="thick-filament" transform="translate(-21 0)">
+      <path d="M375 91 C394 80 427 83 442 84 C458 83 488 80 506 91 C488 103 458 100 442 99 C425 100 393 103 375 91 Z" fill="#FFD080" stroke="#935D00" stroke-width="3.4"/>
+      <path d="M383 90 C406 85 426 89 442 90 C465 91 479 94 497 92 M385 94 C404 97 427 93 442 92 C462 90 477 87 495 90" fill="none" stroke="#935D00" stroke-width="1.8"/>
+      <use href="#myosin-head" transform="translate(397 87) scale(-0.84 0.84)"/>
+      <use href="#myosin-head" transform="translate(419 86) scale(-1 1)"/>
+      <use href="#myosin-head" transform="translate(465 86)"/>
+      <use href="#myosin-head" transform="translate(487 87) scale(0.84)"/>
+      <use href="#myosin-head" transform="translate(400 96) scale(-0.84 -0.84)"/>
+      <use href="#myosin-head" transform="translate(422 97) scale(-1 -1)"/>
+      <use href="#myosin-head" transform="translate(462 97) scale(1 -1)"/>
+      <use href="#myosin-head" transform="translate(484 96) scale(0.84 -0.84)"/>
+      <text x="441" y="155" text-anchor="middle" fill="#603C00" font-size="27" font-weight="700">Myosin</text>
+      <text x="441" y="182" text-anchor="middle" fill="#603C00" font-size="23">Thick filament</text>
+    </g>
+    <g id="cycle-exit" transform="translate(-21 0)">
+      <circle cx="440" cy="271" r="47" fill="#CCFFF5"/>
+      <path d="M461 302 C441 321 404 308 402 276 C399 251 417 233 439 233 C454 233 467 242 474 253" fill="none" stroke="#00775F" stroke-width="6.3"/>
+      <path d="M477 261 L464 254 L476 246 Z" fill="#00775F"/>
+      <path d="M465 273 H488" fill="none" stroke="#004D3E" stroke-width="6.5"/>
+      <text x="440" y="351" text-anchor="middle" fill="#004D3E" font-size="26" font-weight="700">Cell-cycle exit</text>
+    </g>
+  </g>
+</svg>

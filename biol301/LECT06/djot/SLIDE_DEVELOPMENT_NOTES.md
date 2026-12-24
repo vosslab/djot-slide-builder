@@ -11,11 +11,10 @@
   from length: sperm head width is 3.5 um and whole-sperm length is 55 um, following ICRP
   Publication 89, paragraph 358. These measurements are examples, not a ranking of human-cell
   sizes.
-- Activity. "Cell Size and Waste Removal," 60 seconds to choose and calculate, followed by pair
-  comparison in speaker notes and adjacent worked feedback. The task uses the surface-area and
-  volume values in the original course handout and the assigned BPQ source
-  `problems/cell_biology-problems/cell_surf-to-vol_ratio.py`. The row duplicated as Cell 2 in the
-  old PDF is identified as Cell 3 by the 2027 source choices. The answer reveal remains editable.
+- Activity. "Cell Size and Waste Removal" uses the surface-area and volume values in the original
+  course handout and the assigned BPQ source `problems/cell_biology-problems/cell_surf-to-vol_ratio.py`.
+  The row duplicated as Cell 2 in the old PDF is identified as Cell 3 by the 2027 source choices.
+  See Objective check 06B21 for delivery and feedback.
 - Also retained the modeling-clay question and reveal, with 30 seconds individual commitment and
   45 seconds for partner explanation. Barkley and Major (2018), Chapter 2, "The Interactive
   Lecturing Model," "Asking Students Questions," informs the commit, compare, revise sequence.
@@ -50,6 +49,38 @@
   mass. The cited figure artwork is not embedded and no reuse license is claimed.
   OpenStax text citations retain the book credit and access phrase. The legacy Fig. 6-8 ID is a
   source reference, not an OpenStax figure number.
+
+### Objective check 06B
+
+On physical slide 14, **Rebuild the Five Claims of Cell Theory**, give 30 seconds to write one
+claim per example from memory, 15 seconds to compare or check one uncertain claim, and 10 seconds
+to revise after the numbered key. Use the 55 seconds for the recap in the 18-minute block. For
+item 4, ask for a shared ingredient. For item 5, ask where the reaction occurs. Frame DNA
+inheritance in terms of cell lineages, which include specialized descendants such as mature
+mammalian red blood cells. In 06C, ask which shared features are visible in a microscope image.
+
+George Johnson, *The Living World*, 3rd ed. (2002), section 4.1, supports cellular composition,
+descent from existing cells, and cellular life processes. Bruce Alberts et al., *Molecular
+Biology of the Cell*, 5th ed. (2008), chapter 1, supports DNA inheritance and shared building
+blocks. BIOL 301 groups the claims into five. James M. Lang, *Small Teaching*, 2nd ed. (2021),
+chapter 2, informs the recall before feedback.
+
+### Objective check 06B21
+
+On physical slide 21, give 60 seconds to divide each surface area by its volume, record the units,
+and choose the largest ratio. Give 60 seconds to compare or self-check the calculations and the
+explanation of exchange. Reveal B and ask students to revise one line. Cell 2 has 3.04 inverse
+micrometers, compared with 2.85 for Cell 1 and 2.31 for Cell 3. A larger ratio provides more
+membrane area for exchange per unit volume. Predicting a waste-removal rate requires additional
+evidence about the gradient and how the waste crosses the membrane. Slide 22 works through the
+three ratios. Students use the same area-and-volume reasoning on the cube comparison at slides
+23–24.
+
+George Johnson, *The Living World*, 3rd ed. (2002), ch. 4, sec. 4.1, "Why Aren't Cells Larger?",
+relates surface area per unit volume to the needs of the cell interior. Section 4.2, "The Plasma
+Membrane," describes the membrane as the surface that regulates exchange. The table and answer
+remain editable and the slide retains Neil R. Voss's *Biology Problems* credit (CC BY 4.0).
+[Local textbook copy](../../old/general_biology/Johnson_The_Living_World-2002.md).
 
 ## [lect06c-cells_2-microscopy.djot](lect06c-cells_2-microscopy.djot)
 
@@ -100,7 +131,7 @@
   Fernan Federici and Jim Haseloff, [Wellcome source](https://wellcomecollection.org/works/vw2vgdnp),
   CC BY 4.0; slide 20, Mark's Zeiss LSM 5 PASCAL photo,
   [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Confocal_Microscope.jpg), CC BY-SA 2.0;
-  "Super-Resolution: Which View Shows More Detail?", Alison Dun / ESRIC STED image,
+  "A Pinhole and Two Labels," Alison Dun / ESRIC STED image,
   [Wellcome source](https://wellcomecollection.org/works/m6u3z66x),
   CC BY 4.0, source width 33 um and no scale bar. Each slide credit includes the source and license;
   NonCommercial applies to any CC BY-NC item listed elsewhere in this note.
@@ -162,8 +193,8 @@
 
 ### Reading nuclear volumes from confocal stacks
 
-Between \"Confocal Microscope: One Optical Section at a Time\" and \"Super-Resolution: Which View
-Shows More Detail?\", students match the two outer M6 circles in B to the upper-left and
+Between "Confocal Microscope: One Optical Section at a Time" and "A Pinhole and Two Labels,"
+students match the two outer M6 circles in B to the upper-left and
 lower-right slices in A by pressure. The 3½-minute private write (45 s), partner or solo check,
 and revision adapt the Think-Pair-Share sequence in Barkley and Major (2018), *Interactive
 Lecturing*, ALT 19.
@@ -187,6 +218,27 @@ nucleus. The legend and Methods describe different fluorescence labels for the c
 the slides say \"fluorescent.\" Panel A and its legend also disagree by 0.003 MPa on the middle
 pressure in the bottom row. The endpoint labels agree.
 
+### Objective check 06C
+
+On physical slide 23, **A Pinhole and Two Labels**, give students 20 seconds to explain what
+the confocal pinhole does and choose a setup to resolve the fluorophores. Take 15 seconds to
+compare or explain both answers alone. Reveal the answer, then the profile diagram. Give 10
+seconds to revise one explanation using the 100 nm separation. The pinhole suppresses light
+from other depths. The confocal setup gives one peak because 100 nm falls below its 180 nm
+in-plane limit. The super-resolution setup gives two peaks because 100 nm exceeds its 50 nm
+limit. Both limits are model assumptions. One instrument can provide both capabilities.
+
+The [original course diagram](assets/lect06c-cells_2-microscopy/two-emitter-resolution.drawn.svg)
+locates the labels in depth and independently normalizes the two summed intensity profiles
+on the same lateral scale. The Alison Dun STED image is a separate example with its own credit.
+Bruce Alberts et al., *Molecular Biology of the Cell*, 5th ed. (2008), chapter 9, Figures 9-5
+and 9-20 to 9-21, supports point-source blur and optical sectioning. Barkley and Major (2018),
+"Asking Students Questions," informs the response sequence.
+
+Use this check in the existing super-resolution time within the 52-minute block. Keep the
+3.5-minute Thursday graph activity on slides 21-22. Unit 1 practice revisits the comparison
+with a 150 nm separation and a 200 nm resolving limit.
+
 ## [lect06d-cells_3-organelles.djot](lect06d-cells_3-organelles.djot)
 
 - Reading. OpenStax Biology 2e, Clark, Choi, and Douglas (2018), sections 4.2, "Prokaryotic
@@ -195,8 +247,8 @@ pressure in the bottom row. The endpoint labels agree.
   section 7.4, "Oxidative Phosphorylation," and the linked NCBI Bookshelf account. The estimate is
   about 30 ATP per glucose and depends on shuttle and transport costs.
 - Activity. "Organelle Activity," 3 minutes to prepare and share a structure, membrane, and
-  function explanation. "Where Does a Secreted Protein Go?" uses 60 seconds individual commitment,
-  60 seconds paired comparison, then revision with adjacent feedback. The standalone lysosomal
+  function explanation. "Two Protein Destinations" uses 60 seconds for an individual trace,
+  60 seconds for comparison, then revision with adjacent feedback. The standalone lysosomal
   cargo task is in the course transfer materials. Barkley and Major (2018), "Asking Students
   Questions" and "Engaging Lecture Tip 11: Bookends, Interleaves, and Overlays," informs the
   activity sequence. The BPQ match index had no close organelle match. None was adapted.
@@ -267,6 +319,30 @@ is course artwork. The contemporaneous production record is
 Preserve the distinction in both decks. The local El Fatimy polysome crop remains soft; its
 50 nm bar and original image are retained, and a higher-resolution or clearer evidence image
 requires separate verification before substitution.
+
+## Objective check 06D
+
+Physical slide 4 keeps the two-cargo trace. Slide 5 shows the shared lumen route from the rough ER
+through the Golgi and the split at its trans face. The branch to the lysosome passes through an
+endosome. On the secretion branch, vesicle fusion opens the lumen to the cell exterior.
+
+Students check their sketches, then predict where the route changes for a lysosomal enzyme with
+normal ER entry and a missing Golgi sorting tag. Give 15 seconds to write and 15 to compare or
+explain privately. Reveal the change at the trans Golgi, with more secretion and less delivery
+to the lysosome in this model. Give 10 seconds to revise. Reuse ER entry in 22B and cargo sorting
+in 25B.
+
+Concept source. Bruce Alberts, Alexander Johnson, Julian Lewis, Martin Raff, Keith Roberts, and
+Peter Walter, *Molecular Biology of the Cell*, 4th ed. (2002), ch. 13, "Intracellular Vesicular
+Traffic." See "A Mannose 6-Phosphate Receptor Recognizes Lysosomal Proteins in the Trans Golgi
+Network" and "Defects in the GlcNAc Phosphotransferase Cause a Lysosomal Storage Disease in Humans."
+The soluble enzyme model uses normal ER entry and a missing lysosomal sorting tag. The nearby
+section "Transport from the Trans Golgi Network to the Cell Exterior: Exocytosis" describes
+release of soluble cargo when the vesicle fuses with the plasma membrane.
+
+Artwork. [golgi-cargo-routes.drawn.svg](assets/lect06d-cells_3-organelles/golgi-cargo-routes.drawn.svg)
+is an original BIOL 301 course schematic. Circles and diamonds repeat inside membrane profiles.
+A small square identifies the tagged cargo from sorting at the Golgi exit through delivery.
 
 ## December 24, 2026 course artwork
 

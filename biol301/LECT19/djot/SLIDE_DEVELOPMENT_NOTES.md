@@ -42,7 +42,7 @@ the start and direction. The promoter stays upstream of +1, and the lower DNA st
 the growing 3&prime; RNA end. The released RNA aligns with the transcribed region, beneath the
 re-paired DNA and detached polymerase. [OpenStax *Biology 2e*, section 15.2](https://openstax.org/books/biology-2e/pages/15-2-prokaryotic-transcription).
 
-At **19C:15.1, Terminator Sequence**, `tx19-intrinsic-release.drawn.svg` models a bacterial
+At **19C:15.1, A Bacterial Intrinsic Terminator**, `tx19-intrinsic-release.drawn.svg` models a bacterial
 intrinsic terminator in three states. A short illustrative U-rich RNA tract pairs with template
 DNA while an upstream hairpin forms. Students follow the same hairpin and tail into the free RNA
 below the re-paired DNA. [You et al., *Nature* (2023)](https://doi.org/10.1038/s41586-022-05604-1).
@@ -158,3 +158,37 @@ The deck-by-deck notes use the earlier art-integration source order. Find those 
   view. The 6CA0, 7MKO, 5FLM, 1K83, 1I6V and compound images retain separate course and source-data
   credits in Study Reference. Compact clickable credits preserve attribution, authorship,
   accessions, and coordinate status. No art bytes or rights classifications changed.
+
+## Objective check 19B
+
+On physical slide 11, **How the Model Changed**, students use two examples to explain why
+the unit changed from enzyme to polypeptide. The oxygen carrier extends the model to proteins
+with other jobs. Two separately encoded chains make one working enzyme, so each gene maps to a
+chain in that example. The reveal also names functional RNA as a product. Slides 12 and 13 ask
+students to recognize the additional limit that one gene can specify more than one polypeptide.
+Use 25 seconds to write, 5 to compare or recheck, and 5 to revise after the reveal. This fits
+in the existing live slot in the 25-minute route.
+
+Robert F. Weaver, _Molecular Biology_, 5th ed. (2012), section 1.2, "The Relationship Between
+Genes and Proteins," pp. 6-7, explains the revision using separately encoded subunits, proteins
+with jobs other than catalysis, and RNA products. The BIOL 301 course team's original
+[genes-to-chains schematic](assets/lect19b-genes/gene19-genes-to-chains.drawn.svg) represents two
+conceptual examples. The shapes show how many chains each product contains.
+
+## Objective check 19C
+
+On physical slide 15, **A Bacterial Intrinsic Terminator**, teach the promoter helpers and
+trace the hairpin and U-rich tail into the released RNA. On slide 16, **Compare the Start,
+Extension, and End**, students compare both cases before the reveal. Sigma helps bacterial
+polymerase start, and general transcription factors help animal Pol II. Both extend the RNA at
+its 3-prime end. The intrinsic example releases the RNA as transcription stops. The animal
+example shows Pol II still on DNA beyond the cut that separates the pre-mRNA. Its later
+departure is termination. Use 25 seconds to write, 5 to compare or recheck, and 5 to revise
+after the reveal within the existing 20-minute route. In 20C, students return to the cut and
+the new 3-prime end when they sketch the processed message.
+
+Robert F. Weaver, _Molecular Biology_, 5th ed. (2012), sections 6.1 ("Sigma as a Specificity
+Factor"), 6.5 ("Rho-Independent Termination"), 11.1 ("The Class II Preinitiation Complex"),
+and 15.3 ("Coupling Transcription Termination with mRNA 3'-End Processing") support the
+comparison. The two slides use the existing BIOL 301 course diagrams. The intrinsic example
+is one bacterial route. The comparison holds the shared direction of RNA synthesis constant.

@@ -32,9 +32,9 @@ OpenStax, _Biology 2e_, section 8.3 for context.
 
 @left
 
-Two leaves receive the same bright light. One closes its stomata to save water.
+Two hot C3 leaves get the same bright light. One closes its stomata to save water, and CO~2~ fixation continues. Assume O~2~ stays steady.
 
-Which leaf will have less CO~2~ near Rubisco if carbon fixation continues? Write your prediction and one reason (30 seconds).
+How does its CO~2~:O~2~ ratio near Rubisco change? Which reaction takes a larger share, adding CO~2~ or O~2~ to RuBP? Write one reason (30 seconds).
 
 @right
 
@@ -42,7 +42,7 @@ Which leaf will have less CO~2~ near Rubisco if carbon fixation continues? Write
 
 @speaker-notes
 
-Listen for two different gases. Closing the pores slows water vapor leaving and CO2 entering. If Rubisco keeps fixing carbon, CO2 inside the leaf can fall relative to O2. Ask how the leaf might go longer before reopening its stomata.
+Have students write first, then compare reasons or check their own ratio. Use the next two slides to check and revise. Closing the pores slows CO2 entry while fixation still uses CO2. With O2 steady, the ratio falls. Adding O2 makes up a larger share of Rubisco reactions. Ask how the leaf might go longer before reopening its stomata.
 
 === layout: two-panels
 
@@ -52,7 +52,7 @@ Listen for two different gases. Closing the pores slows water vapor leaving and 
 
 - Open stomata admit CO~2~. Water vapor also escapes.
 - Closed stomata slow water loss and limit CO~2~ entry.
-- When CO~2~ falls relative to O~2~, Rubisco is more likely to add O~2~ to RuBP.
+- Continued fixation lowers CO~2~. If O~2~ holds steady, the CO~2~:O~2~ ratio falls.
 
 How could a leaf keep CO~2~ available to Rubisco?
 
@@ -76,7 +76,7 @@ In C3 plants, Rubisco fixes CO2 directly in mesophyll chloroplasts. CO2 can drop
 | CO~2~ | 2 3-PGA | Carbon enters the Calvin cycle. |
 | O~2~ | 1 3-PGA + 1 two-carbon compound | Photorespiration uses energy and releases CO~2~. |
 
-Low CO~2~ relative to O~2~ favors the second reaction. Photorespiration recovers some carbon and uses energy.
+When CO~2~:O~2~ falls, adding O~2~ accounts for a larger share of Rubisco reactions. Photorespiration recovers some carbon and uses energy.
 
 === layout: two-panels
 
@@ -145,16 +145,29 @@ Find the saguaro's photosynthetic stem in the photo. When does it exchange gas? 
 - *CAM* plants capture CO~2~ at night. They release it near Rubisco by day.
 - C4 spends extra energy. CAM storage and night uptake limit carbon gain.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Choose a Strategy for Each Garden Plot
 
-@left
+@body
 
 - *Plot A* has hot, bright afternoons and irrigation. Aim for steady daytime carbon gain.
 - *Plot B* has very little water. Slower growth is acceptable.
 - For each plot, write C4 or CAM, a mechanism, and a trade-off (60 s, solo).
-- Compare with a partner or check the diagram (45 s). Revise or defend one choice.
+- Compare with a partner or check your reasoning on your own (45 s). Revise or defend one choice.
+
+@speaker-notes
+
+Have students commit before they talk. Ask them to link each strategy to a feature of its plot. Reveal the feedback after comparison. Ask students to revise or defend one choice using both a mechanism and a trade-off.
+
+=== layout: two-panels
+
+# Which Strategy Fits Each Plot?
+
+@left
+
+- *Plot A: C4.* Mesophyll cells capture CO~2~. Bundle-sheath cells release it near Rubisco, reducing photorespiration at an extra ATP cost.
+- *Plot B: CAM.* The plant captures CO~2~ at night and releases it near Rubisco by day. Closing stomata by day saves water. Limited overnight storage can restrict carbon gain.
 
 @right
 
@@ -166,17 +179,7 @@ Matthew T Rader, [MatthewTRader.com](https://matthewtrader.com/), License [CC BY
 
 @speaker-notes
 
-Have students commit before they talk. Did the evidence change their prediction? Ask partners to name a mechanism and trade-off. Since the case gives no yield data, accept a prediction tied to the conditions.
-
-=== layout: one-panel
-
-# Which Strategy Fits Each Plot?
-
-@body
-
-- *Plot A: C4 is a reasonable prediction.* In hot, bright conditions, concentrating CO~2~ near Rubisco can reduce photorespiration.
-- *Plot B: CAM is a reasonable prediction.* CAM plants take up CO~2~ at night. Closing their stomata by day can save water.
-- The case gives no yield measurements. A cool, moist plot may have little photorespiration. There, a C3 plant can avoid the cost of concentrating CO~2~.
+These are predictions based on the plot conditions. Ask how concentrating CO~2~ near Rubisco changes its competition with O~2~ in Plot A. Use the saguaro as an example of CAM and ask why closing stomata during the day saves water. Ask when C3 might fit. In a cool, moist plot, photorespiration may be low enough that a plant benefits from avoiding the ATP cost of concentrating CO~2~.
 
 === layout: section
 
@@ -208,9 +211,7 @@ Photorespiration costs carbon and energy. Under some stresses, it can protect so
 
 ![Marked oxygen atoms in two water molecules lead through the light reactions at the thylakoid membrane to the two marked atoms in O₂. Light enters from above. A separate row traces three marked carbons from three CO₂ through the Calvin cycle in the stroma to the carbon skeleton of one net G3P. ATP and NADPH arrows point down to the Calvin cycle. ADP plus inorganic phosphate and NADP+ arrows point up to the light reactions.](repo:biol301/LECT14/djot/assets/lect14d-photo6-dark_reactions/photosynthesis-atom-routes.drawn.svg)
 
-Stomata admit CO~2~. Roots supply water to the leaf.
-
-The plant uses the carbon in G3P to make sucrose for transport and starch for storage.
+Stomata admit CO~2~. Roots supply water to the leaf. The plant uses carbon in G3P to make sucrose for transport and starch for storage.
 
 @citation
 

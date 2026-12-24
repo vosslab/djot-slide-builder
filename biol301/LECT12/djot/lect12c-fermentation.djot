@@ -49,9 +49,7 @@ Trapped gas expands the dough. Sparkling water releases dissolved CO~2~. Yeast c
 
 @citation
 
-Original BIOL 301 illustration.
-
-Question adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) (CC BY 4.0).
+Original BIOL 301 illustration. Question adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) (CC BY 4.0).
 
 @speaker-notes
 
@@ -167,22 +165,35 @@ Connect the lactate pathway to intense muscle work. Lactate production alone tel
 
 # Other Electron Destinations
 
-=== layout: one-panel
+=== layout: two-panels
 
-# *Can A Chain Run Without Oxygen?*
+# *Follow The Electrons From NADH*
 
-@body
+@left
 
-{table-style=standard}
-| Route | Electron destination | ATP source |
-| --- | --- | --- |
-| Aerobic respiration | O~2~ at the chain | Glycolysis and other direct steps, plus gradient-driven ATP |
-| Anaerobic respiration | Another acceptor at the chain, e.g. nitrate | The chain can support gradient-driven ATP |
-| Lactate or alcohol fermentation | Pyruvate or acetaldehyde accepts electrons from NADH | Glycolysis gives 2 net ATP per glucose |
+![In A, NADH sends electrons directly to acetaldehyde, which becomes ethanol. NAD+ returns to glycolysis. In B, electrons pass from NADH through a membrane chain to nitrate. H+ moves out across the membrane at the chain and returns through ATP synthase.](assets/lect12c-fermentation/two-electron-routes.drawn.svg)
+
+@right
+
+Neither uses O~2~. Which is fermentation? Which is anaerobic respiration? Cite an arrow and locate ATP production for each.
+
+=> appear
+
+- *A. Fermentation.* NADH reduces acetaldehyde. Glycolysis makes 2 net ATP per glucose.
+- *B. Anaerobic respiration.* The chain ends at nitrate. H^+^ return drives ATP synthase.
+- *Aerobic respiration* uses O~2~ as the chain's final acceptor.
+
+@citation
+
+Original BIOL 301 illustration. Johnson, _The Living World_, 3rd ed., sections 5.11, 5.12, and 5.14.
 
 @speaker-notes
 
-Ask which route still uses a gradient. The nitrate route has an electron transport chain with nitrate as its terminal acceptor. The fermentation reactions shown add no ATP. That yield is for these examples. Reoxidizing NADH keeps glycolysis running. For comparison, an animal cell can make roughly 30 ATP per glucose by aerobic respiration. The estimate depends on conditions and how we count.
+Give students 20 seconds to write their choices. Take another 20 seconds to compare reasons with a partner or trace the arrows alone. Ask one student where the electrons end and another where the protons return. Click, then give students a moment to revise one reason.
+
+In A, reducing acetaldehyde to ethanol restores NAD^+^ so glycolysis can continue. The reduction adds no ATP. Lactate fermentation uses pyruvate as the acceptor instead. Both examples get 2 net ATP per glucose from glycolysis. In B, nitrate is the terminal acceptor. The chain builds a proton gradient across the cell membrane and proton return powers ATP synthase. The drawing groups the carriers and represents the gradient qualitatively. Respiratory metabolism can also make ATP by direct phosphate transfer, including in glycolysis. In aerobic respiration, the chain ends at O~2~. An animal cell can make roughly 30 ATP per glucose by aerobic respiration. The estimate depends on conditions and how we count.
+
+On the next slide, have students apply the same ATP reasoning to a switch from lactate to alcohol fermentation. Practice page 23 asks what changes when the ethanol-forming reaction stops.
 
 === layout: one-panel
 

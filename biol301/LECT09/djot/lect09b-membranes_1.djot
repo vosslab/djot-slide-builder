@@ -148,17 +148,27 @@ At the same temperature, kinked tails pack less tightly. Lipid composition affec
 
 ![Cholesterol sits among phospholipid tails. Its effect on membrane fluidity depends on temperature.](assets/lect09b-membranes_1/cholesterol-fluidity.drawn.svg)
 
-=== layout: two-panels
+=== layout: stacked-panels
 
 # Membrane Proteins At The Cell Surface
 
-@left
+@top
 
-![Carbohydrates face out. Membrane proteins attach to fibers outside and to the cytoskeleton inside.](assets/lect09b-membranes_1/surface-connections.drawn.svg)
+A touches only lipid heads. B reaches tails in one leaflet. Classify each as peripheral or integral. Give a depth clue.
 
-@right
+=> appear
+*A* is peripheral at the surface. *B* is integral in one leaflet. Carbohydrates face out. Matrix fibers are outside. Cytoskeletal filaments attach inside.
 
-Peripheral proteins bind to the membrane surface. Integral proteins enter the lipid core. Carbohydrates on glycolipids and glycoproteins face outward. Cytoskeletal filaments attach on the cytoplasmic side. Extracellular matrix fibers lie outside the cell.
+@bottom
+
+=> appear
+![A protein at left rests against the heads on the cytoplasmic side. The middle protein reaches the tails in one leaflet. Both the middle and right proteins are integral. Only the right protein spans the bilayer.](assets/lect09b-membranes_1/membrane-protein-contact-depth.drawn.svg)
+
+@speaker-notes
+
+Give 15 seconds to classify A and B and name the clue. Give 10 seconds to compare with a partner or self-check. Reveal the key and then the three examples. A is the left protein, peripheral because it binds at the surface. B is the middle protein, integral because it enters the tail region. Point to the example at right. It spans the bilayer, but B shows that entering one leaflet is enough. Ask students to revise any answer that required crossing.
+
+Point to the outside face. Carbohydrates on glycolipids and glycoproteins face outward. Extracellular matrix fibers lie outside. Cytoskeletal filaments attach inside, as in the integrin model from 07C. Next, ask whether a receptor's binding partner crosses the bilayer.
 
 === layout: one-panel
 
@@ -166,21 +176,21 @@ Peripheral proteins bind to the membrane surface. Integral proteins enter the li
 
 @body
 
-Both events start with a molecule outside a cell.
+Choose the main event in each report: transport, signaling, or cell-cell recognition. What crosses or binds?
 
-| Report | Where the molecule ends up | Other observation |
+{table-style=standard column-widths="1,3,6"}
+| Case | Final location | Observation |
 | --- | --- | --- |
 | A | Inside the cell | It passed through a membrane protein. |
 | B | Still outside the cell | It binds a receptor. The cell responds inside. |
-
-Match A and B to transport or signaling. Give the clue you used.
+| C | On a neighbor | The cells bind only with this carbohydrate. |
 
 => appear
-*A: transport.* The molecule crosses. *B: signaling.* The receptor passes along information.
+*A: Transport.* The molecule crosses. *B: Signaling.* Binding outside triggers a response inside. *C: Cell-cell recognition.* A surface sugar identifies the neighbor. Recognition can also trigger signaling.
 
 @speaker-notes
 
-Give 30 seconds. Ask where the molecule ends up and what the protein did. Show the next figure or go to the carbohydrate example. Other cells can recognize a label on the outer surface without anything crossing the membrane.
+Give 30 seconds to classify all three reports and mark which molecule crosses. Ask students to compare one clue with a partner or self-check before revealing the key. Have them revise any label or clue. The extracellular molecule stays outside in B and C. B reports a response inside the cell. C shows binding specific to a neighbor's surface label. Recognition can also trigger a response. Go to the carbohydrate example and ask which face of the membrane displays the label.
 
 === layout: one-panel
 

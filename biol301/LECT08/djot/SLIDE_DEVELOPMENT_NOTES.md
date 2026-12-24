@@ -80,6 +80,38 @@
   embedded; its exact source/license remain unverified and no reuse claim is made. Wikipedia's
   "Microbial metabolism" is a terminology reference only. Source figures that cannot be separated
   still retain their printed marks.
+
+## Objective check 08B
+
+- **41. Envelope clue.** Use the existing feedback pause for 10 seconds of prediction, 5 to
+  compare or explain the clue alone, and 5 to revise after the reveal. Thin peptidoglycan
+  between two membranes supports a Gram-negative classification and a pink or red result.
+  The Unit 1 practice asks students to classify two cell envelopes from layer and stain evidence.
+  Mary Ann Clark, Jung Choi, and Matthew Douglas, *OpenStax Biology 2e* (2018), section 22.2,
+  "Structure of Prokaryotes: Bacteria and Archaea," supports the envelope and color comparison.
+- **58-59. Nutrition check.** Return to the motile bacterium and its two new clues. On 59, give
+  1 minute to use the definitions to write the combined class and explain both parts. Give
+  1 minute to compare or reconsider. Reveal *photoheterotroph* and have students revise. If they
+  write *photoautotroph*, keep *photo-* for light and use *heterotroph* for organic carbon.
+  Lisa A. Urry et al., *Campbell Biology*, 12th ed., chapter 27, Table 27.1, "Major Nutritional
+  Modes," supplies the energy and carbon categories.
+- **69. Bacterial genome.** Use the existing nucleoid/plasmid comparison for 20 seconds to write
+  and point, 15 to explain or compare, and 10 to revise. The separate ring is a plasmid and is
+  missing from B. The large folded circle remains in the nucleoid in both cells. This region has
+  no surrounding membrane. The genome size examples moved to speaker notes. The original BIOL
+  301 drawing `compare-bacterial-dna.drawn.svg` holds the two cell outlines and chromosome paths
+  fixed. A diffuse tint marks the region occupied by the chromosome. George Johnson, *The Living
+  World*, 3rd ed. (2002), chapter 13, sections 13.1 and 13.2, describes a separate circular
+  plasmid and the common circular chromosome (Table 13.1). OpenStax 22.2 locates the chromosome
+  in the nucleoid. 18D later compares bacterial compaction with packing around histones.
+- **Independent sketch.** One model bacterium has a 4.6 million bp circular chromosome and
+  two much smaller DNA rings. A second has only the same chromosome. In one minute, sketch
+  both cells. Label the nucleoid and plasmids, then use 30 seconds to check and revise. The
+  large loop is packed in an open cytoplasmic region in both sketches. The first cell has two
+  separate small rings. If a circle encloses the nucleoid, replace that circle with a label or
+  shading. Solo choice, comparison, and revision adapt Barkley and Major (2018), *Interactive
+  Lecturing*, ALT 19, "Think-Pair-Share."
+
 ## Current figure credit map
 
 External figures by slide cue or asset:

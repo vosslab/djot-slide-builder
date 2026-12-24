@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="895" height="235" viewBox="15 2 895 235" role="img" aria-labelledby="title description">
+  <title id="title">Two DNA packing models</title>
+  <desc id="description">A circular bacterial DNA double helix is drawn as one line that
+    intertwines with itself. Gaps at crossings mark the portions passing underneath.
+    Small shapes mark DNA-binding proteins. In a eukaryotic nuclear chromosome segment,
+    the same line style follows DNA wound around two histone cores with linker DNA
+    between them. Both panels are simplified and are not to scale.</desc>
+  <metadata>Original BIOL 301 vector illustration. Concept references: Brown, Genomes,
+    2nd ed., section 2.3.1 (2002), and Alberts et al., Molecular Biology of the Cell,
+    4th ed., chapter 4 (2002).</metadata>
+  <style>
+    text { font-family: "Atkinson Hyperlegible Next", Arial, sans-serif; fill: #333333 }
+    .heading { font-size: 25px; font-weight: 700 }
+    .label { font-size: 20px; font-weight: 600 }
+    .dna { fill: none; stroke: #003366; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round }
+    .leader { fill: none; stroke: #666666; stroke-width: 1.5; stroke-linecap: round }
+  </style>
+
+  <g id="panel-a">
+    <text class="heading" x="25" y="31">A</text>
+    <text class="heading" x="58" y="31">Circular bacterial chromosome</text>
+    <path d="M 25 45 H 429" stroke="#CCCCCC" stroke-width="1.5"/>
+    <g id="bacterial-dna-binding-proteins" fill="#EFD1FA" stroke="#460A5C" stroke-width="2">
+      <path d="M 135 102 C 131 94 139 86 148 89 C 156 83 168 88 166 97         C 166 104 154 110 146 108 C 140 112 135 108 135 102 Z"/>
+      <path d="M 282 102 C 278 94 287 85 295 89 C 306 84 315 89 313 99         C 310 106 300 110 294 108 C 288 112 282 109 282 102 Z"/>
+      <path d="M 209 170 C 205 163 212 156 221 158 C 231 153 240 158 238 167         C 238 176 227 181 221 177 C 215 181 209 177 209 170 Z"/>
+    </g>
+    <!-- The returns connect the two rails into one closed DNA path. -->
+    <g id="closed-bacterial-double-helix" class="dna">
+      <path d="M 76 103 C 26 103 26 167 76 167"/>
+      <path d="M 76.0 103.0 C 104.0 103.0 122.0 167.0 150.0 167.0"/>
+      <path d="M 150.0 167.0 C 160.8 167.0 170.1 157.5 179.0 145.8"/>
+      <path d="M 195.0 124.2 C 203.9 112.5 213.2 103.0 224.0 103.0"/>
+      <path d="M 224.0 103.0 C 252.0 103.0 270.0 167.0 298.0 167.0"/>
+      <path d="M 298.0 167.0 C 308.8 167.0 318.1 157.5 327.0 145.8"/>
+      <path d="M 343.0 124.2 C 351.9 112.5 361.2 103.0 372.0 103.0"/>
+      <path d="M 76.0 167.0 C 86.8 167.0 96.1 157.5 105.0 145.8"/>
+      <path d="M 121.0 124.2 C 129.9 112.5 139.2 103.0 150.0 103.0"/>
+      <path d="M 150.0 103.0 C 178.0 103.0 196.0 167.0 224.0 167.0"/>
+      <path d="M 224.0 167.0 C 234.8 167.0 244.1 157.5 253.0 145.8"/>
+      <path d="M 269.0 124.2 C 277.9 112.5 287.2 103.0 298.0 103.0"/>
+      <path d="M 298.0 103.0 C 326.0 103.0 344.0 167.0 372.0 167.0"/>
+      <path d="M 372 103 C 422 103 422 167 372 167"/>
+    </g>
+    <path class="leader" d="M 224 183 V 202"/>
+    <text class="label" x="224" y="223" text-anchor="middle">DNA-binding proteins</text>
+  </g>
+
+  <g id="panel-b">
+    <text class="heading" x="478" y="31">B</text>
+    <text class="heading" x="511" y="31">Eukaryotic nuclear DNA</text>
+    <path d="M 478 45 H 897" stroke="#CCCCCC" stroke-width="1.5"/>
+    <!-- Mirroring the projection gives the wraps their left-handed winding. -->
+    <g transform="translate(1380 0) scale(-1 1)">
+      <g id="nuclear-double-helix" class="dna">
+        <path d="M 483 124 C 502 125 528 132 528 109"/>
+      <path d="M 528.0 109.0 C 528.0 104.6 532.6 100.1 540.6 97.1 C 548.6 94.1 559.9 92.5 571.7 93.0 C 583.5 93.5 595.7 96.1 605.1 100.3 C 614.5 104.6 621.1 110.5 623.2 116.9 C 625.3 123.2 622.9 129.9 616.6 135.4 C 610.3 141.0 600.2 145.5 588.8 147.9 C 577.3 150.3 564.8 150.7 554.2 149.2 C 543.7 147.7 535.2 144.4 531.1 140.3 C 526.9 136.2 527.0 131.4 531.5 127.3 C 535.9 123.3 544.5 120.0 555.2 118.6 C 565.8 117.3 578.5 117.8 589.8 120.3 C 601.2 122.9 611.1 127.4 617.2 133.1 C 623.3 138.7 625.4 145.4 623.0 151.7 C 620.6 158.0 613.8 163.9 604.2 168.0"/>
+      <path d="M 701.0 109.0 C 701.0 104.6 705.6 100.1 713.6 97.1 C 721.6 94.1 732.9 92.5 744.7 93.0 C 756.5 93.5 768.7 96.1 778.1 100.3 C 787.5 104.6 794.1 110.5 796.2 116.9 C 798.3 123.2 795.9 129.9 789.6 135.4 C 783.3 141.0 773.2 145.5 761.8 147.9 C 750.3 150.3 737.8 150.7 727.2 149.2 C 716.7 147.7 708.2 144.4 704.1 140.3 C 699.9 136.2 700.0 131.4 704.5 127.3 C 708.9 123.3 717.5 120.0 728.2 118.6 C 738.8 117.3 751.5 117.8 762.8 120.3 C 774.2 122.9 784.1 127.4 790.2 133.1 C 796.3 138.7 798.4 145.4 796.0 151.7 C 793.6 158.0 786.8 163.9 777.2 168.0"/>
+        <path d="M 604.2 168.0 C 589 174.6 601 188 638 183           C 672 178 701 139 701 109"/>
+        <path d="M 777.2 168.0 C 762 174.6 777 191 812 185           C 841 180 869 159 897 161"/>
+      </g>
+      <g id="histone-cores">
+      <g transform="translate(576 0)">
+        <path fill="#D8C3E0" stroke="#460A5C" stroke-width="2" d="M -43 115 A 43 17 0 0 1 43 115 V 144              A 43 17 0 0 1 -43 144 Z"/>
+        <ellipse cy="115" rx="43" ry="17" fill="#EFD1FA" stroke="#460A5C" stroke-width="2"/>
+      </g>
+      <g transform="translate(749 0)">
+        <path fill="#D8C3E0" stroke="#460A5C" stroke-width="2" d="M -43 115 A 43 17 0 0 1 43 115 V 144              A 43 17 0 0 1 -43 144 Z"/>
+        <ellipse cy="115" rx="43" ry="17" fill="#EFD1FA" stroke="#460A5C" stroke-width="2"/>
+      </g>
+      </g>
+      <g id="front-faces-of-dna-wraps" class="dna">
+      <path d="M 624.0 121.5 C 624.0 128.3 618.8 135.1 609.9 140.2 C 601.1 145.3 588.6 148.7 576.0 149.8 C 563.4 150.8 550.9 149.5 542.1 146.4 C 533.2 143.4 528.0 138.7 528.0 134.0"/>
+      <path d="M 624.0 146.5 C 624.0 150.6 622.2 154.7 618.8 158.4 C 615.3 162.1 610.3 165.4 604.2 168.0"/>
+      <path d="M 797.0 121.5 C 797.0 128.3 791.8 135.1 782.9 140.2 C 774.1 145.3 761.6 148.7 749.0 149.8 C 736.4 150.8 723.9 149.5 715.1 146.4 C 706.2 143.4 701.0 138.7 701.0 134.0"/>
+      <path d="M 797.0 146.5 C 797.0 150.6 795.2 154.7 791.8 158.4 C 788.3 162.1 783.3 165.4 777.2 168.0"/>
+      </g>
+    </g>
+    <path class="leader" d="M 602 203 L 623 154"/>
+    <text class="label" x="602" y="223" text-anchor="middle">Histone cores</text>
+    <path class="leader" d="M 754 203 L 745 188"/>
+    <text class="label" x="754" y="223" text-anchor="middle">Linker DNA</text>
+  </g>
+</svg>

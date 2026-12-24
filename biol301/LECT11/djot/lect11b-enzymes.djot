@@ -83,16 +83,16 @@ Part 2: Enzymes
 
 @right
 
-Model assay. Same enzyme, pH, and temperature. X at one concentration. Rates in µmol product/min.
+Model assay (µmol product/min). Same enzyme, pH, and temperature. One dose of X.
 
 {table-style=standard}
 | Substrate concentration | No X | With X |
 | --- | --- | --- |
 | 1 mM | 60 | 30 |
-| 10 mM | 90 | 90 |
+| 10 mM | 90 | 78 |
 
 - Write a claim (1 min). Compare or revise solo (1 min).
-- Explain the high-substrate result.
+- Compare X's effect at 1 and 10 mM.
 
 @citation
 
@@ -100,7 +100,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Take a written claim before discussion. Ask what the rates show. What other evidence could locate the binding site?
+Take a written claim before discussion. Ask students to compare the decrease relative to the no-X rate in each row.
 
 === layout: big-image
 
@@ -110,11 +110,11 @@ Take a written claim before discussion. Ask what the rates show. What other evid
 
 @caption
 
-*Feedback:* X halves the low-substrate rate (60 to 30). The high-substrate rate stays at 90. This pattern is consistent with competitive inhibition.
+*Feedback:* X lowers the rate by half at 1 mM and about 13% at 10 mM. Weaker inhibition at higher substrate fits competition. Locating X requires binding evidence.
 
 @speaker-notes
 
-Ask students to revise their claim. What do the rates show? What evidence would locate X?
+Ask students to revise their claim. At 10 mM, compare the 12-unit drop with the no-X rate of 90. The drawing shows one binding model. The rates alone cannot locate X.
 
 === layout: one-panel
 
@@ -122,7 +122,7 @@ Ask students to revise their claim. What do the rates show? What evidence would 
 
 @body
 
-- The rates fit a competitive pattern. Where does X bind?
+- Can these rates tell you where X binds?
 - Name a separate binding experiment that could test the active-site model.
 
 @speaker-notes

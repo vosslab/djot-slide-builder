@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1 0 641 270" role="img" aria-labelledby="figure-title figure-description" width="641" height="270">
+  <title id="figure-title">Optical sectioning and in-plane resolution</title>
+  <desc id="figure-description">A side view marks two emitters at one depth and other emitters above and below. Across the two emitters in the focal plane, a confocal model gives one blended fluorescence peak and a super-resolution model gives two peaks. The profiles use the same position scale.</desc>
+  <g font-family="Atkinson Hyperlegible Next" font-size="24" fill="#333333">
+    <g id="depth">
+      <text x="11" y="30" font-weight="bold">Side View</text>
+      <path d="M21 90v109m-6-8 6 8 6-8" fill="none" stroke="#666666" stroke-width="2"/>
+      <text x="13" y="230">Depth</text>
+      <path d="M45 62h205m-205 126h205" fill="none" stroke="#666666" stroke-width="2" stroke-dasharray="5 6"/>
+      <rect x="45" y="121" width="205" height="31" rx="5" fill="#CCE6FF" stroke="#0067CC" stroke-width="2"/>
+      <circle cx="75" cy="62" r="7" fill="none" stroke="#666666" stroke-width="2"/>
+      <circle cx="202" cy="188" r="7" fill="none" stroke="#666666" stroke-width="2"/>
+      <circle cx="108" cy="136.5" r="7" fill="#003366"/>
+      <circle cx="184" cy="136.5" r="7" fill="#003366"/>
+      <path d="M108 115v-7h76v7" fill="none" stroke="#003366" stroke-width="2"/>
+      <text x="146" y="99" text-anchor="middle">100 nm</text>
+      <text x="63" y="176">Focal plane</text>
+    </g>
+    <path d="M270 10v240" fill="none" stroke="#CCCCCC" stroke-width="2"/>
+    <g id="profiles">
+      <text x="300" y="30" font-weight="bold">In-Plane Fluorescence</text>
+      <path d="M426 72v50m76-50v50m-76 52v53m76-53v53" fill="none" stroke="#999999" stroke-width="2" stroke-dasharray="5 6"/>
+      <path d="M300 122h330m-330 105h330" fill="none" stroke="#666666" stroke-width="2"/>
+      <path d="M300 116.3 L306 115.3 L312 114.1 L318 112.8 L324 111.4 L330 109.9 L336 108.2 L342 106.4 L348 104.5 L354 102.4 L360 100.3 L366 98.1 L372 95.8 L378 93.6 L384 91.3 L390 89.0 L396 86.7 L402 84.6 L408 82.5 L414 80.5 L420 78.7 L426 77.1 L432 75.7 L438 74.4 L444 73.5 L450 72.7 L456 72.2 L462 72.0 L468 72.1 L474 72.4 L480 72.9 L486 73.8 L492 74.8 L498 76.1 L504 77.6 L510 79.3 L516 81.2 L522 83.2 L528 85.3 L534 87.5 L540 89.7 L546 92.0 L552 94.3 L558 96.6 L564 98.8 L570 101.0 L576 103.1 L582 105.1 L588 107.0 L594 108.8 L600 110.4 L606 111.9 L612 113.3 L618 114.5 L624 115.6 L630 116.6" fill="none" stroke="#003366" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M300 227.0 L306 227.0 L312 227.0 L318 227.0 L324 227.0 L330 227.0 L336 227.0 L342 227.0 L348 227.0 L354 227.0 L360 226.9 L366 226.7 L372 226.1 L378 224.9 L384 222.7 L390 218.7 L396 212.6 L402 204.5 L408 195.1 L414 186.1 L420 179.4 L426 177.0 L432 179.4 L438 185.9 L444 194.6 L450 203.3 L456 210.0 L462 213.2 L468 212.6 L474 208.1 L480 200.6 L486 191.6 L492 183.4 L498 178.1 L504 177.3 L510 181.3 L516 188.9 L522 198.3 L528 207.4 L534 214.9 L540 220.2 L546 223.6 L552 225.4 L558 226.4 L564 226.8 L570 226.9 L576 227.0 L582 227.0 L588 227.0 L594 227.0 L600 227.0 L606 227.0 L612 227.0 L618 227.0 L624 227.0 L630 227.0" fill="none" stroke="#00775F" stroke-width="4" stroke-linejoin="round"/>
+      <text x="300" y="63">A. Confocal</text>
+      <text x="300" y="166">B. Super-resolution</text>
+      <path d="M300 252h109m110 0h111m-8-6 8 6-8 6" fill="none" stroke="#666666" stroke-width="2"/>
+      <text x="464" y="259" text-anchor="middle">Position</text>
+    </g>
+  </g>
+</svg>

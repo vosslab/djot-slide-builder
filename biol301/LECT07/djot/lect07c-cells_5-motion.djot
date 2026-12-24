@@ -109,15 +109,27 @@ Cross-links and the anchor at the base limit the sliding driven by dynein. That 
 
 ATP powers dynein as it acts between outer doublets. The axoneme has nine outer doublets and two central microtubules. The diagram shows just two neighboring outer doublets.
 
-=== layout: one-panel
+=== layout: stacked-panels
 
 # *Flagella vs. Cilia*
 
-@body
+@top
 
-Bacterial flagella rotate, whereas eukaryotic flagella bend and cilia beat in coordinated strokes.
+![Curved arrows circle a bacterial filament. At right, one long wavy flagellum sits above a row of short cilia at different angles.](assets/lect07c-cells_5-motion/motion-compare.drawn.svg)
 
-![Course schematic contrasts rotation of a bacterial flagellum with bending of eukaryotic flagella and cilia](assets/lect07c-cells_5-motion/motion-compare.drawn.svg)
+=> disappear
+cover: 0 77.6 100 22.4
+
+@bottom
+
+How does each appendage move? Point to a clue in the drawing.
+
+=> appear
+The round arrows show rotation. The long wave shows flagellar bending. The row of cilia beats in coordinated strokes.
+
+@speaker-notes
+
+Give students 10 seconds to trace each motion in the air or sketch it. Take 10 seconds to compare with a partner or self-check. Uncover the artwork labels and show the feedback. Ask students to correct one motion as needed. The bacterial filament turns as a unit. A bend travels along the eukaryotic flagellum, and neighboring cilia beat with a slight delay.
 
 === layout: two-panels
 
@@ -127,22 +139,23 @@ Bacterial flagella rotate, whereas eukaryotic flagella bend and cilia beat in co
 
 ![Plant wall cutaway shows cellulose microfibrils running through the primary wall](assets/lect07c-cells_5-motion/wall-cross-section.drawn.svg)
 
-*Plant cell.* Cellulose fibers reinforce the wall outside the plasma membrane.
+*Plant cell.* Water enters the cell. Point to the structure that limits expansion.
+
+=> appear
+The cellulose-reinforced wall resists expansion.
 
 @right
 
 ![Outside the animal cell, collagen binds fibronectin, which binds integrin. Two integrin subunits span the plasma membrane. Inside the cell, an adaptor connects integrin to an actin filament.](assets/lect07c-cells_5-motion/ecm-linkage.drawn.svg)
 
-*Animal cell.* Use the intact linkage as a reference.
-
-In another case, a tug on collagen moves integrin but actin stays still. Which side of the membrane is the break on?
+*Animal cell.* Trace the intact link. One link breaks. A tug on collagen moves integrin but actin stays still. Where is the break?
 
 => appear
-*Inside the cell,* between integrin and actin.
+Collagen &#8594; fibronectin &#8594; integrin &#8594; adaptor &#8594; actin. The break is *inside*, between integrin and actin.
 
 @speaker-notes
 
-Trace both paths from outside to inside. Identify wall cellulose and the pectin-rich middle lamella. The wall supports plant cells and limits expansion. In animals, the matrix transmits force to integrin. Use the intact drawing for comparison and give students 20 seconds to name the side before the reveal. Accept either adaptor contact aloud because the tug locates the break only to the segment between integrin and actin. In 07D, ask what happens when links between cells fail.
+Before clicking, ask how the two outside structures support their cells. Give students 10 seconds to point to the plant support. Then give them 20 seconds to trace the intact animal path, mark the side of the break, and say how each outside structure supports its cell. Have them compare with a neighbor or check both diagrams on their own. Then reveal the keys. The cellulose-reinforced wall limits expansion as water enters. The matrix anchors the animal cell through a connection to actin. Briefly point out the pectin-rich middle lamella between the plant cells. Accept either adaptor contact because the tug locates only the segment between integrin and actin. Ask students to revise one link or support claim if needed. In 07D, use the same reasoning when links between cells fail.
 
 === layout: reference
 

@@ -26,6 +26,9 @@ OpenAI Codex drew the following illustrative models for BIOL 301.
   The unequal partition supports the modeled expression difference.
 - **25C:10.1**, `induction-neighbor-signal.drawn.svg`, compares two receivers with the same
   receptor and gene. Only the exposed receiver has the relay and the new RNA trace.
+- **25C:11.1**, `myod-two-outcomes.drawn.svg`, shows two branches of the MyoD program. Students
+  complete the dashed path to myosin. The solid path leads to cell-cycle exit. See
+  [Objective check 25C](#objective-check-25c) for sources and the answer.
 - **25C:20.1**, `one-cell-local-translation.drawn.svg`, locates mRNA, ribosomes and their
   protein products within one region of one cell. This example and the two preceding models
   draw on Spring 2024 pp. 9, 11 and 13 and *Campbell Biology*, 12th ed., Concept 18.4.
@@ -151,8 +154,8 @@ Concept 18.4, "Cytoplasmic Determinants and Inductive Signals" and "Sequential R
 Expression During Cellular Differentiation," supports distinctions among determinants, induction,
 commitment, and specialization. The OpenStax sections support selected topics, including early
 division, transcriptional control and pattern formation. Lewin's *Genes IX* (2008), §25.15, "Helix-
-Loop-Helix Proteins Interact by Combinatorial Association," supports the optional MyoD partner
-question. MyoD is one of several regulators, and the model simplifies the muscle program.
+Loop-Helix Proteins Interact by Combinatorial Association," supports the MyoD partner
+question.
 
 The two earlier MyoD states, localized mRNA, and a human embryo photograph are available under
 `Study Reference: Developmental Evidence`. Compare Lecture 16B Part 5's mouse foot histology and
@@ -183,9 +186,9 @@ Establishing pluripotency would require evidence of what one cell can produce. N
   references are [Gastrulation, NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK554394/),
   [OpenStax, *Anatomy and Physiology*, §4.1](https://openstax.org/books/anatomy-and-physiology/pages/4-1-types-of-tissues),
   and [OpenStax, *Biology 2e*, §43.7](https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation).
-- `develop25-myod-off.svg`, `develop25-myod-commitment.svg`, `develop25-myod-program.svg`,
-  and `develop25-neural-pattern.svg` are course drawings authored in the earlier refresh with
-  Codex. The 2024 Pearson-credited models informed the teaching concepts. The neural pattern
+- `develop25-myod-off.svg`, `develop25-myod-commitment.svg`, and `develop25-neural-pattern.svg`
+  are course drawings authored in the earlier refresh with Codex. The 2024 Pearson-credited
+  models informed the teaching concepts. The neural pattern
   shows a schematic cue, separate from the adult fish axis illustration and the reported
   newt experiment. See the [December 24 artwork record](#december-24-2026-course-artwork)
   for the current determinant, induction and local translation drawings.
@@ -196,9 +199,46 @@ Establishing pluripotency would require evidence of what one cell can produce. N
   [OpenStax §43.7](https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation)
   is under CC BY-NC-SA 4.0. Both credits and the change notice appear on the study slide.
 
-The former OpenStax editions of the NIH/NCBI germ-layer figure and NOAA fish figure are unplaced.
-Their exact original source works and separate licenses were unresolved. The original files remain
-with the lecture for source history.
+The original BIOL 301 `develop25-myod-program.svg` is retained as an earlier version of the
+slide 11 artwork. The former OpenStax editions of the NIH/NCBI germ-layer figure and NOAA fish
+figure are unplaced. Their exact original source works and separate licenses were unresolved.
+The original files remain with the lecture for source history.
+
+## Objective check 25C
+
+**Slides 4-5, commitment.** On slide 4, give students 90 seconds solo and 2 minutes to compare
+or recheck. Students explain what the lineage record can establish and propose a comparison and
+a result that would support earlier commitment. Show the key on slide 5 and give students 45
+seconds to revise beside their first answer. Ask them to check the starting cell and the result
+they chose. Follow equivalent marked precursors of the same stage and kind in their original
+setting and one that normally produces another tissue. Muscle in both settings supports
+commitment under the tested conditions.
+A different fate among surviving descendants shows flexibility. The conceptual comparison follows
+Bruce Alberts et al., *Molecular Biology of the Cell*, 4th ed. (2002), chapter 21, "A Cell Makes
+Developmental Decisions Long Before It Shows a Visible Change," Fig. 21-7. The hypothetical
+lineage table is original BIOL 301 course material. The fish signal task on slide 14 and
+Unit 3 p. 59 ask students to design another comparison.
+
+**Slide 11, From MyoD to Muscle Proteins.** Use 20 seconds to sketch, 5 seconds to compare or
+recheck, and 5 seconds to revise after one click. Students trace the dashed branch from MyoD
+and its partners to myosin and name the muscle function. MyoD and partner regulators help
+activate transcription of muscle genes. Ribosomes translate the mRNA to make myosin, which helps
+skeletal-muscle fibers contract. Ask students who jumped from gene to protein to add mRNA and
+label both steps. The lineage record supplies the observed downstream muscle proteins.
+
+OpenAI Codex drew `myod-two-outcomes.drawn.svg` as an original BIOL 301 diagram for this check.
+The rounded nucleus shows a regulator pair on DNA. The filament has outward-facing myosin heads
+and a central bare zone. A separate solid branch points to cell-cycle exit and stands for
+regulation involving factors such as p21. The objects differ in scale. This replaces the earlier
+linear diagram on slide 11.
+
+Bruce Alberts et al., *Molecular Biology of the Cell*, 4th ed. (2002), chapter 7,
+"Expression of a Critical Gene Regulatory Protein Can Trigger Expression of a Whole Battery of
+Downstream Genes," Fig. 7-72, supports the regulatory roles and contractile-protein example.
+Thomas D. Pollard, William C. Earnshaw, and Jennifer Lippincott-Schwartz, *Cell Biology*, 2nd ed.
+(2007), chapter 39, "Thick Filaments," Fig. 39-6, supports the filament anatomy. Chapter 41,
+"G1 Phase and Regulation of Cell Proliferation," Fig. 41-3 and its accompanying text, support
+p21-mediated cell-cycle exit during muscle differentiation.
 
 ## Teaching-design references
 

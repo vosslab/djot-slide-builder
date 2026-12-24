@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="640" height="530" viewBox="0 0 640 530" role="img" aria-labelledby="title description">
+  <title id="title">Two electron routes from NADH without oxygen</title>
+  <desc id="description">In A, NADH donates electrons directly to acetaldehyde, forming ethanol and returning NAD+ to glycolysis. In B, NADH donates electrons to a membrane chain that passes them to nitrate and moves protons out. Protons return through ATP synthase.</desc>
+  <metadata>Original BIOL 301 course schematic. The chain and proton gradient are qualitative. Solid blue arrows show electrons and dashed teal arrows show proton movement.</metadata>
+  <defs>
+    <marker id="electron-head" markerWidth="13" markerHeight="12" refX="12" refY="6"
+            markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L13 6 L0 12 Z" fill="#003366"/>
+    </marker>
+    <marker id="reaction-head" markerWidth="10" markerHeight="9" refX="9" refY="4.5"
+            markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 4.5 L0 9 Z" fill="#666666"/>
+    </marker>
+    <marker id="proton-head" markerWidth="13" markerHeight="12" refX="11" refY="6"
+            markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M1 1 L11 6 L1 11" fill="none" stroke="#00775F" stroke-width="2.8"
+            stroke-linejoin="round"/>
+    </marker>
+    <g id="proton" fill="#CCFFF5" stroke="#00775F" stroke-width="2">
+      <circle r="13"/>
+      <path d="M-5 0 H5 M0 -5 V5" fill="none" stroke-linecap="round"/>
+    </g>
+    <pattern id="lipids" x="0" y="351" width="18" height="54" patternUnits="userSpaceOnUse">
+      <path d="M7 9 L6 21 M11 9 L13 21 M7 45 L6 33 M11 45 L13 33"
+            fill="none" stroke="#999999" stroke-width="1.7" stroke-linecap="round"/>
+      <circle cx="9" cy="6" r="4" fill="#EEEEEE" stroke="#666666" stroke-width="1.5"/>
+      <circle cx="9" cy="48" r="4" fill="#EEEEEE" stroke="#666666" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#333333">
+    <g id="route-a">
+      <rect x="11" y="9" width="618" height="192" rx="20" fill="#FFFFFF"
+            fill-opacity=".62" stroke="#999999" stroke-width="2"/>
+      <circle cx="43" cy="41" r="19" fill="#333333"/>
+      <text x="43" y="50" fill="#FFFFFF" text-anchor="middle" font-size="25" font-weight="bold">A</text>
+
+      <g fill="none" stroke="#666666" stroke-width="2.7" marker-end="url(#reaction-head)">
+        <path d="M111 116 V135"/>
+        <path d="M433 116 V135"/>
+      </g>
+      <g stroke-width="2">
+        <rect x="52" y="69" width="118" height="43" rx="21.5" fill="#CCE6FF" stroke="#003366"/>
+        <rect x="52" y="139" width="118" height="43" rx="21.5" fill="#FFFFFF" stroke="#666666"/>
+        <rect x="334" y="69" width="198" height="43" rx="9" fill="#FFDFCC" stroke="#B74300"/>
+        <rect x="361" y="139" width="144" height="43" rx="9" fill="#FFFFFF" stroke="#B74300"/>
+      </g>
+      <g font-size="25" font-weight="bold" text-anchor="middle">
+        <text x="111" y="99" fill="#003366">NADH</text>
+        <text x="111" y="169">NAD<tspan dy="-8" font-size="19">+</tspan></text>
+        <text x="433" y="99" fill="#662500">Acetaldehyde</text>
+        <text x="433" y="169" fill="#662500">Ethanol</text>
+      </g>
+      <text x="182" y="168" font-size="22">to glycolysis</text>
+      <path d="M179 100 H323" fill="none" stroke="#003366" stroke-width="4"
+            marker-end="url(#electron-head)"/>
+      <text x="247" y="88" fill="#003366" font-size="22" font-weight="bold"
+            text-anchor="middle">Electrons</text>
+    </g>
+
+    <g id="route-b">
+      <rect x="11" y="221" width="618" height="300" rx="20" fill="#FFFFFF"
+            fill-opacity=".62" stroke="#999999" stroke-width="2"/>
+      <circle cx="43" cy="253" r="19" fill="#333333"/>
+      <text x="43" y="262" fill="#FFFFFF" text-anchor="middle" font-size="25" font-weight="bold">B</text>
+
+      <g id="membrane">
+        <rect x="34" y="351" width="572" height="54" rx="9" fill="#EEEEEE"/>
+        <rect x="34" y="351" width="572" height="54" rx="9" fill="url(#lipids)"/>
+        <text x="45" y="335" font-size="21" font-weight="bold">Membrane</text>
+        <text x="247" y="497" font-size="20" text-anchor="middle">Cytoplasm</text>
+      </g>
+
+      <g id="chain" stroke="#076DAD" stroke-width="2.5">
+        <path d="M171 392 L178 353 Q180 344 190 344 H226 Q237 344 238 357 L234 396
+                 Q232 412 218 414 H189 Q169 412 171 392Z" fill="#84CDFA"/>
+        <path d="M283 368 L302 356 Q306 354 310 356 L329 368 V386 L310 398
+                 Q306 400 302 398 L283 386Z" fill="#CEEBFD"/>
+        <path d="M365 357 Q365 347 376 347 H408 Q419 348 419 358 L423 394
+                 Q425 408 411 413 H379 Q364 413 363 400Z" fill="#84CDFA"/>
+        <text x="277" y="338" font-size="22" font-weight="bold" fill="#003366"
+              stroke="none">Electron transport chain</text>
+      </g>
+
+      <g id="synthase" stroke="#004D3E" stroke-width="2.5">
+        <path d="M503 353 Q517 343 530 351 Q544 343 556 353 V398
+                 Q544 409 530 402 Q517 409 503 398Z" fill="#80FFE5"/>
+        <path d="M519 404 V427 H532 V403" fill="#BFE3DC"/>
+        <path d="M501 430 Q522 417 543 430 Q557 441 543 453 Q523 467 502 454
+                 Q487 444 501 430Z" fill="#CCFFF5"/>
+        <path d="M523 425 Q508 444 523 460" fill="none" stroke="#00775F"/>
+        <text x="531" y="488" font-size="22" text-anchor="middle" font-weight="bold"
+              fill="#004D3E" stroke="none">ATP synthase</text>
+      </g>
+
+      <g id="proton-gradient">
+        <text x="337" y="275" fill="#004D3E" font-size="22" text-anchor="middle"
+              font-weight="bold">More H<tspan dy="-7" font-size="16">+</tspan></text>
+        <use xlink:href="#proton" x="215" y="302"/>
+        <use xlink:href="#proton" x="277" y="302"/>
+        <use xlink:href="#proton" x="338" y="302"/>
+        <use xlink:href="#proton" x="399" y="302"/>
+        <use xlink:href="#proton" x="460" y="302"/>
+        <use xlink:href="#proton" x="546" y="302"/>
+        <use xlink:href="#proton" x="215" y="452"/>
+        <g fill="none" stroke="#00775F" stroke-width="3.8" stroke-dasharray="6 4"
+           marker-end="url(#proton-head)">
+          <path d="M215 433 V320"/>
+          <path d="M546 320 V398 Q546 416 562 416 H568 Q577 416 577 434"/>
+        </g>
+      </g>
+
+      <g id="electron-route-b">
+        <g fill="none" stroke="#003366" stroke-width="4" marker-end="url(#electron-head)">
+          <path d="M164 472 C183 469 190 445 190 417"/>
+          <path d="M238 377 H280"/>
+          <path d="M331 377 H361"/>
+          <path d="M392 418 V445"/>
+        </g>
+        <rect x="44" y="452" width="118" height="43" rx="21.5" fill="#CCE6FF" stroke="#003366"
+              stroke-width="2"/>
+        <rect x="335" y="449" width="114" height="43" rx="9" fill="#FFDFCC" stroke="#B74300"
+              stroke-width="2"/>
+        <text x="103" y="482" font-size="25" font-weight="bold" text-anchor="middle"
+              fill="#003366">NADH</text>
+        <text x="392" y="479" font-size="25" font-weight="bold" text-anchor="middle"
+              fill="#662500">Nitrate</text>
+      </g>
+    </g>
+  </g>
+</svg>

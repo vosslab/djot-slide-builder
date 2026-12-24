@@ -106,6 +106,28 @@ course sources with no current Djot placements.
 The study route retains the original historical iron distractors alongside the correct
 classification of [spinach as a nonheme-iron source][iron].
 
+## Objective check 02B
+
+- On physical slide 14, students use the 2/8 shell model and the four supplied valence counts
+  to predict the common neutral covalent bond counts. The reveal confirms H 1, O 2, N 3, and
+  C 4 and counts the shared electrons on O in water. Slides 15-18 revisit the atom models.
+  In 03C, students count shared pairs in carbon skeletons, including double bonds.
+- On physical slide 29, students draw the O-H bond dipoles in bent water and in an imagined
+  straight H-O-H model. Slide 22's linear carbon dioxide is the worked example. The reveal
+  shows that the equal arrows cancel in the straight model. In bent water, the components
+  toward the oxygen side add. In 02C, students use water's poles to predict its orientation
+  around ions.
+- Both checks use 20 seconds solo, 15 seconds to compare or check a reason, and 5 seconds to
+  revise after feedback within the existing 50-minute block.
+- Colleen Belk and Virginia Borden, *Biology: Science for Life* (2003), Appendix B,
+  "Basic Chemistry for the Biology Student," pp. 430-434, covers the shell model, shared
+  pairs, and water's bond polarity. The straight H-O-H sketch applies the vector comparison
+  from slide 22 to an imagined geometry.
+- Both checks reuse original BIOL 301 drawings. Slide 14 uses
+  `refresh-valence-shell.drawn.svg`, produced by the course refresh's 02A artwork job.
+  Slide 29 uses `water-methane-models.drawn.svg`, the existing course comparison of
+  space-filling, ball-and-stick, and hybrid-orbital models.
+
 ## [02C Water](lect02c-ch03-water.djot)
 
 02C uses water's bent shape and charge distribution to connect each observation to its
@@ -200,6 +222,28 @@ built around NASA-reported crater size, field width, dates, and the qualitative 
 in exposed ice. [Mars PIA12217][mars] documents the crater and [NASA Webb][webb] documents
 atmospheric water vapor on WASP-96 b. The observation evidence supports water in distinct
 forms in those two settings.
+
+## Objective check 02C
+
+On physical slide 4, use the existing 15-second bond check to explain the dashed connection
+from the signs on its atoms. Students compare or check their signs before the reveal and can
+correct one afterward. A partially positive H is attracted to a partially negative O on a
+neighboring molecule. The water snapshot is an original BIOL 301 drawing. Slide 9 reuses the
+intermolecular distinction in evaporation, and slide 17 applies the partial charges to ion
+hydration.
+
+On physical slide 31, use the existing buffer graph debrief to have students sketch proton
+transfer for acid and base added to separate samples. Reveal both directions after students
+compare or check them. Added acid gives H+ to the conjugate base. Added base takes H+ from the
+weak acid. Ask students to correct one arrow. Use the adjacent original BIOL 301 calculated
+plot on slide 30 to connect declining conjugate-base reserve to the steepening pH drop during
+acid addition.
+
+George Johnson, *The Living World*, 3rd ed. (2002), section 3.5, "Hydrogen Bonds Give Water
+Unique Properties," explains unequal electron sharing and the attraction between H and O on
+different molecules. Section 3.6, "Water Ionizes," under "Buffers," gives the acid and base
+directions for the carbonic acid and bicarbonate pair. Figure 3.15 illustrates a limited
+buffering range.
 
 ## December 24, 2026 course artwork
 

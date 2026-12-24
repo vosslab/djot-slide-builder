@@ -380,7 +380,7 @@ A base and sugar make a nucleoside. As the chain grows, the 5' phosphate of the 
 
 ![Two RNA sugars with bases attached at 1′. Both lower right carbons, labeled 2′, have a branch ending in OH. The lower left carbon of the first sugar has a branch through O, P, and O to the CH₂ outside the second ring. A terminal phosphate marks the left 5′ end, and an OH marks the right 3′ end.](assets/lect05c-nucleic/rna-phosphodiester-trace.drawn.svg)
 
-Trace the two downward branches from 2′ and 3′ on the first sugar. Which one reaches the second sugar? Write the atoms in order, starting and ending with the numbered carbons.
+Which branch on the first sugar, 2′ or 3′, reaches the next sugar? Write the atoms from carbon to carbon.
 
 => appear
 
@@ -488,11 +488,11 @@ Each base pairs with its complement. The strands run in opposite directions, so 
 
 ![The DNA rails have opposite directions. The tRNA trace starts at 5-prime, runs around the left, lower, and right arms in order, then ends at a 3-prime CCA tail. Dotted lines indicate base pairs. A highlighted rung joins A and U near the top.](assets/lect05c-nucleic/dna-duplex-and-trna-backbone.drawn.svg)
 
-Trace the tRNA from 5′ to 3′. Do you reach both ends of the highlighted A–U pair along the same backbone?
+Trace tRNA from 5′ to 3′. Does this backbone reach both ends of the highlighted A–U pair?
 
 => appear
 
-In this DNA duplex, bases pair across two antiparallel strands. In this tRNA, bases pair within one strand.
+DNA bases pair across antiparallel strands. tRNA bases pair within one strand.
 
 @citation
 
@@ -515,15 +515,29 @@ Give students 20 seconds to trace. Ask them to point to or describe the route be
 - DNA provides a template for making messenger RNA (mRNA). The mRNA then guides protein synthesis.
 - This is *gene expression* for a protein-coding gene.
 
-=== layout: one-panel
+=== layout: stacked-panels
 
-# Central Dogma
+# Trace the Message from DNA
 
-@body
+@top
 
-![Central dogma diagram showing DNA replication, transcription, and translation](assets/lect05c-nucleic/central-dogma.drawn.svg)
+Name the process, template, and product at 1 and 3. What crosses at 2?
 
-DNA can be copied. Cells also use its information to make RNA and, for protein-coding genes, protein.
+*1. Gene in nucleus &rarr; 2. Nuclear envelope &rarr; 3. Ribosome in cytoplasm*
+
+=> appear
+
+*Transcription* uses DNA to make RNA. Processed mRNA crosses the envelope. In *translation*, a ribosome reads mRNA and links amino acids into a polypeptide.
+
+@bottom
+
+=> appear
+
+![Information flows from DNA to RNA to protein. A separate loop shows DNA replication making a DNA copy.](assets/lect05c-nucleic/central-dogma.drawn.svg)
+
+@speaker-notes
+
+Use this as the live gene-expression map. Give 25 seconds to trace the route on paper or in text, then 10 seconds to explain one step to a partner or add the reason independently. Reveal the key and the course map. Take 15 seconds to point from the DNA template to the RNA transcript and from the mRNA to the product at the ribosome. The DNA stays in the nucleus. The mRNA is processed before export. The separate loop shows replication making a DNA copy. Give 10 seconds to revise a product or its location.
 
 === layout: two-panels
 

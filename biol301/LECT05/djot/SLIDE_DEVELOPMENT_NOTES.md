@@ -193,6 +193,51 @@ family from polymers and describes glycerol and
 fatty acids as fat components rather than universal lipid monomers. It also qualifies the
 simple-carbohydrate formula and lipid element statements to avoid overgeneralizing.
 
+## Objective check 05C
+
+Physical slide 33 is the live route. Students name the process, template, and product of each
+synthesis step and identify what crosses the nuclear envelope. Give 25 seconds to write, 10 to
+explain or compare, 15 to reveal and trace the route, and 10 to revise. Use those 60 seconds for
+the existing one-map segment. Reveal the original course `central-dogma.drawn.svg` after the written route and
+feedback. The art provenance remains the archived 05C course PDF, pp. 4-6. Slides 34-37 provide
+support for study. The 19C polymerase check revisits which step makes the transcript. The 20C
+mRNA processing and 21B translation checks follow that transcript through its next steps.
+
+Bruce Alberts, Alexander Johnson, Julian Lewis, Martin Raff, Keith Roberts, and Peter Walter,
+*Molecular Biology of the Cell*, 4th ed. (2002), chapter 6, "How Cells Read the Genome: From DNA
+to Protein," Fig. 6-2 and "From DNA to RNA," explains transcription, nuclear RNA processing,
+and translation. The local copy is in the `biol301/old/cell_biology/` textbook collection.
+
+## Objective check 05D
+
+- Physical slide 14 uses `trace-ester-oxygen.drawn.svg`, an original BIOL 301 drawing made for
+  this exercise. The archived 05D course PDF p. 11 and Bolsover et al. below supply concept
+  context. The two glycerol backbones share an orientation. A star follows one glycerol O to
+  the ester linkage. Students use the changed bonds to identify the fatty acid OH and the
+  glycerol H that supply water, then count three ester links and three water molecules for
+  complete esterification. Give 20 seconds to mark, 10 to explain or compare, 15 to reveal and
+  trace, and 5 to revise inside the tracer and bond segment. The notes assume no atom exchange
+  with the surroundings and distinguish this net condensation model from cellular acyl transfer.
+  In the later lipid cards, students look for three attachments to glycerol to identify E.
+- Physical slide 15 keeps the starch and cellulose choices with the C key. Students use the
+  opposite orientations at C1 to recall and explain the chain shapes, fiber formation, and
+  amylase specificity. Use 30 seconds to sketch, 15 to explain or compare, 20 to reveal and trace,
+  and 10 to revise inside the starch and closure segment. Reuse the original 04C course Ferrum
+  drawing, `glucose-anomers-repaired.drawn.svg`, through a `repo:` reference. Its production and
+  repair details are in the [LECT04 development notes](../../LECT04/djot/SLIDE_DEVELOPMENT_NOTES.md).
+  The Unit 1 question "Choose a biopolymer for the job" applies the same reasoning to four chains.
+
+Stephen R. Bolsover, Jeremy S. Hyams, Elizabeth A. Shephard, Hugh A. White, and Claudia G.
+Wiedemann, *Cell Biology: A Short Course*, 2nd ed. (2004), chapter 2, "Lipids" and Fig. 2.19,
+supports ester atom accounting. Chapter 2, "Out of the Sweet Comes Forth Strength" and Fig. 2.10,
+contrasts the geometry of alpha(1-4) bonds in glycogen with beta(1-4) bonds in cellulose. The same
+alpha(1-4) comparison applies to amylose. George Johnson, *The Living World*, 3rd ed. (2002),
+section 24.5, verifies the role of salivary amylase. A. D. Smith et al., eds., *Oxford Dictionary
+of Biochemistry and Molecular Biology*, revised ed. (2000), "diacylglycerol O-acyltransferase,"
+describes acyl-CoA as a donor in the final ester-forming step. The local copies are in the
+`biol301/old/cell_biology/`, `biol301/old/general_biology/`, and `biol301/old/molecular_biology/`
+textbook collections.
+
 ### 1BNA paired nucleotides on 05C
 
 `Bases Pair Across The DNA Helix` replaces the OpenStax Figure 3.32 inset

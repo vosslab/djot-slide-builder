@@ -4,7 +4,7 @@ color-theme: genetics
 
 # Lecture 22D
 
-## Mutations, Part 2
+## Mutations and Protein Function
 
 ## Chapters 14 and 15
 
@@ -18,77 +18,156 @@ color-theme: genetics
 
 @body
 
-- Classify DNA changes as substitutions, insertions, or deletions.
-- Compare codons and amino acid sequences to identify silent, missense, nonsense, and frameshift outcomes.
-- Choose a test to find out whether a sequence change affects protein function.
+- Classify a DNA change as a substitution, insertion, or deletion.
+- Predict what enters the A site and what happens to the growing chain.
+- Use sequences to identify silent, missense, nonsense, and frameshift outcomes.
+- Use assay data to assess protein activity. Choose a measurement for a change in cells.
 
 @citation
 
-OpenStax, _Biology 2e_, section 14.6. See also 15.1.
+OpenStax, _Biology 2e_, sections 14.6, 15.1, and 15.5.
 
-=== layout: section
+@speaker-notes
 
-# From DNA Change to Protein Outcome
+Use 30 seconds for the title and objectives. Start with what a change does at the ribosome. Then follow its effects through a protein assay and into cells.
 
-## How can we test whether a sequence change affects protein function?
+=== layout: big-image
 
-=== layout: section
+@image
 
-# OpenStax 14.6 DNA Repair: Mutation Effects
+![Both ribosomes hold a P-site tRNA with a chain ending in Met-Gly-Ser. GGU is at E and UCU at P. The empty A site is over UGG in the reference and UAG in variant C. The changed middle base is highlighted. UAA lies downstream.](assets/lect22d-translation_5-mutations/glowzyme-a-site.drawn.svg)
 
-=== layout: section
+@caption
 
-# How do you define mutation? What is a mutation?
+UGG specifies Trp. UAG signals stop. For each codon, what enters the A site next? What happens to the chain?
 
-=== layout: one-panel
+@citation
 
-# *Mutations Can Affect Protein Function*
+Original BIOL 301 course artwork.
 
-@body
+@speaker-notes
 
-- A *mutation* changes genetic material in a cell or virus.
-- A *point mutation* changes a single base pair in DNA.
-- A nucleotide change can alter the protein sequence.
-- A missense change replaces an amino acid. A nonsense change creates a stop codon.
-- A frameshift changes downstream codon grouping.
+Recall the ribosome from 22C. Here both ribosomes hold the same chain at P. The upstream part of the fictional enzyme is outside the diagram. Only the codon in A differs. Give students 25 seconds to write what enters A and what happens to the chain in both cases. Give 15 seconds to compare or point to the lookups and check both cases alone. Advance before they revise.
 
 === layout: one-panel
 
-# Interpret the Observed Protein Sequences
+# Add Trp or Release the Chain?
 
 @body
 
-{table-style=comparison column-widths="2,3"}
-| Case | Product sequence |
+- *UGG in A.* A tRNA carrying Trp pairs with UGG. The chain transfers from the P-site tRNA to the Trp on the A-site tRNA.
+- *UAG in A.* A release factor binds. Water breaks the bond linking the chain to the P-site tRNA. The chain ends at Ser.
+- A stop codon signals release. It adds zero amino acids.
+
+@citation
+
+OpenStax, _Biology 2e_, sections 15.1 and 15.5.
+
+@speaker-notes
+
+Use the rest of the 90-second opening check to name the two occupants and point to the bond broken by hydrolysis. The peptide bonds stay intact. Ask students to revise one item in their prediction. We can tell that the variant is missing Trp from the sequence. We'll need a measurement to find out how active it is.
+
+=== layout: two-panels
+
+# Classify Each DNA Change
+
+@left
+
+| Sample | Coding DNA, 5' to 3' |
+|---|---|
+| Reference | `GGTTCTTGG` |
+| 1 | `GGTTTTGG` |
+| 2 | `GGTTCTTAG` |
+| 3 | `GGTATCTTGG` |
+
+@right
+
+Compare each sample with the reference. Mark the changed site and write substitution, insertion, or deletion.
+
+=> appear
+
+- 1 deletes the C in TCT.
+- 2 substitutes A for G in TGG. This is Glowzyme C.
+- 3 inserts A after GGT.
+
+@speaker-notes
+
+These are coding-DNA excerpts from the Glowzyme example. Sample 2 gives the UGG-to-UAG change. Samples 1 and 3 show two independent edits to the same reference. Give 15 seconds to classify, 10 seconds to compare with a partner or align the bases on your own, and 5 seconds to revise after the reveal. Each example changes a single base pair. We use point mutation here for that scale of change.
+
+=== layout: one-panel
+
+# From DNA Change to Peptide Outcome
+
+@body
+
+- A *mutation* is a change in genetic material.
+- A *silent* substitution preserves the amino acid.
+- A *missense* substitution changes the amino acid.
+- A *nonsense* substitution creates an early stop.
+- A *frameshift* changes how the ribosome groups downstream bases into codons.
+
+@speaker-notes
+
+Take 30 seconds to connect the names to what the ribosome reads. The first three outcomes here start with base substitutions. In coding DNA, adding or removing a number of bases that is not divisible by three shifts the downstream frame.
+
+=== layout: two-panels
+
+# Predict the Glowzyme Peptides
+
+@left
+
+{table-style=comparison column-widths="1,4"}
+| ID | mRNA, 5' to 3' |
 | --- | --- |
-| Reference | Met-Gly-Ser-Trp-Stop |
-| A: substitution | Met-Gly-Ser-Trp-Stop |
-| B: substitution | Met-Gly-Thr-Trp-Stop |
-| C: substitution | Met-Gly-Ser-Stop |
-| D: 1-base insertion after codon 2 | First 2 match; downstream differs |
+| Ref. | `AUG GGU UCU UGG UAA` |
+| A | `AUG GGU UCC UGG UAA` |
+| B | `AUG GGU ACU UGG UAA` |
+| C | `AUG GGU UCU UAG UAA` |
+| D | +A after GGU |
 
-Classify A-D. How could you test B's function? Write (2 min), compare with a partner or check alone (3 min), then revise (1 min).
+@right
 
-@speaker-notes
+Code key: AUG = Met, GGU = Gly, UCU or UCC = Ser, ACU = Thr, UGG = Trp, UAA or UAG = stop.
 
-Have students use the sequences to classify each case. A is unchanged. B replaces one residue. C ends early. In D, one base was inserted and the sequence changed downstream. Ask students how they would test B's activity against the reference protein. Hold feedback until they revise.
+Translate the reference and A-C. Classify A-D. Mark where D's frame shifts.
 
-=== layout: one-panel
+Which pair would you test for the effect of the amino-acid substitution?
 
-# Feedback: Sequence Effect and Function Are Different Claims
-
-@body
-
-- A: Same sequence (silent). Expression or function may still differ.
-- B: Thr replaces Ser (missense).
-- C: Translation ends early (nonsense).
-- D: The insertion shifts the downstream frame.
-
-Sequence alone does not measure function. Test B and the reference under the same conditions. Compare their activity.
+Write (2 min). Compare or check alone (3 min). Revise with the key (1 min).
 
 @speaker-notes
 
-Ask what the table shows. Could B still function? Could A change gene expression or protein abundance even with the same sequence? Have students name evidence they would need.
+The displayed codons give the short practice sequence. In the larger Glowzyme model, they represent a translated tail after earlier residues. Read from the first displayed codon in each row. Give 2 minutes to write or type and 3 minutes to compare or check the edits alone. Have students point to one changed codon or mark where D starts regrouping. Advance to the key before the final minute.
+
+=== layout: two-panels
+
+# Check the Peptides and Plan a Test
+
+@left
+
+{table-style=comparison column-widths="1,2"}
+| Sample | Peptide segment |
+| --- | --- |
+| Ref. | Met-Gly-Ser-Trp |
+| A | Met-Gly-Ser-Trp |
+| B | Met-Gly-Thr-Trp |
+| C | Met-Gly-Ser |
+| D | Met-Gly, new frame |
+
+@right
+
+- A is silent. UCC still gives Ser.
+- B is missense. ACU gives Thr.
+- C is nonsense. UAG signals early release.
+- D is a frameshift after Gly.
+
+Compare the activity of equal molar amounts of B and the reference under the same conditions.
+
+Revise or defend one answer.
+
+@speaker-notes
+
+Give students the final minute here. Have them revise or defend one label with a codon or the insertion site. The first stop signals release without adding a residue. In D, start with AUG GGU AUC UUG GUA. The final A begins an incomplete codon in this excerpt. To test B, compare the activity of equal molar amounts of B and the reference under the same conditions. Sequence tells us what to test. The assay measures what the protein does.
 
 === layout: two-panels
 
@@ -110,7 +189,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0); original sequence diagram.
 
 @speaker-notes
 
-Read the template DNA from 3' to 5'. Read the coding DNA and mRNA from 5' to 3'. The template triplet changes from CTC to CAC. The mRNA codon changes from GAG to GUG. The new codon specifies valine in place of glutamic acid.
+B replaces one residue. HbS gives us a missense example where we can see a change in how proteins interact. Read the template DNA from 3' to 5'. Read the coding DNA and mRNA from 5' to 3'. The template triplet changes from CTC to CAC. The mRNA codon changes from GAG to GUG. The new codon specifies valine in place of glutamic acid.
 
 === layout: image-comparison
 
@@ -146,7 +225,7 @@ OpenStax Biology 2e, Figure 3.26, Rao, Tag, Ryan, and Fletcher, Texas A&M Univer
 
 === layout: two-panels
 
-# *Every Letter Is Important*
+# When Do Red Blood Cells Sickle?
 
 @left
 
@@ -154,12 +233,12 @@ OpenStax Biology 2e, Figure 3.26, Rao, Tag, Ryan, and Fletcher, Texas A&M Univer
 
 @right
 
-- A single amino-acid change in beta-globin causes sickle cell anemia.
-- The altered hemoglobin can form fibers that distort red blood cells.
+- At low oxygen, HbS can form fibers.
+- In sickle cell disease, these fibers can distort red blood cells.
 
 @speaker-notes
 
-The cell shapes are schematic. The blood-smear micrograph on the next slide is separate evidence.
+The cell shapes are schematic. Compare them with the blood-smear micrograph on the next slide. HbS with the usual HbA form is called sickle cell trait and usually causes no symptoms.
 
 === layout: one-panel
 
@@ -171,8 +250,137 @@ The cell shapes are schematic. The blood-smear micrograph on the next slide is s
 
 Ed Uthman, CC BY 2.0; OpenStax Biology 2e, CC BY-NC-SA 4.0; scale-bar data Matt Russell. Access for free at openstax.org.
 
+=== layout: multiple-choice
+
+@question
+
+True or False? A mutation always causes a mutant phenotype.
+
+- A)	true
+- B)	false
+- C)	cannot be determined
+
+@answer
+
+[Answer\: B. A DNA change can leave phenotype unchanged.]{color=red}
+
+@speaker-notes
+
+Ask students to choose before revealing the answer. Ask for one example of a phenotype they could observe or measure. The blood smear shows cell shape. Now use dye output to test the effect of B's Ser-to-Thr substitution in Glowzyme.
+
+=== layout: big-image
+
+@image
+
+![Fictional Glowzyme assay. After one minute the blank with no enzyme gives 0 nmol of dye and the reference gives 8 nmol. The reference enzyme tail is Met-Gly-Ser-Trp.](assets/lect22d-translation_5-mutations/mut22-glowzyme-setup.drawn.svg)
+
+@caption
+
+These are the same Glowzyme variants we translated. Use equal molar amounts of each version in the same conditions. Measure the dye after 1 min.
+
+@speaker-notes
+
+Use 40 seconds to set up the comparison. The dots before Met stand for the earlier part of a larger enzyme. Glowzyme and the readings are invented for class. The no-enzyme blank checks background dye production. The reference establishes activity under the assay conditions. Explain what one nmol measures here: amount of product. Ask what each control lets us compare.
+
+=== layout: big-image
+
+@image
+
+![Fictional Glowzyme assay, with only control data shown. A keeps the reference tail Met-Gly-Ser-Trp. B replaces Ser with Thr. Blank is 0 nmol and reference is 8 nmol at one minute.](assets/lect22d-translation_5-mutations/mut22-glowzyme-ab-predict.drawn.svg)
+
+@caption
+
+Predict the dye output for A and B. For each, write lower, same, or higher than the reference. Which part of your answer is a guess?
+
+@speaker-notes
+
+Use 45 seconds here. Give students 15 seconds to commit and 10 seconds to compare with a neighbor or check alone. Ask for the evidence behind one prediction. They can read the peptide change. Hold the dye results for the next slide.
+
+=== layout: big-image
+
+@image
+
+![Fictional Glowzyme results at one minute. A, B, and the reference each give 8 nmol of dye. The no-enzyme blank gives 0 nmol.](assets/lect22d-translation_5-mutations/mut22-glowzyme-ab-results.drawn.svg)
+
+@caption
+
+A and B each made 8 nmol, matching the reference. B has a different amino acid. Which claim about B comes from the dye measurements?
+
+@speaker-notes
+
+Use 45 seconds to compare the measured dye outputs. Ask students to revise their predictions. B retained activity in this assay despite the substitution. A has the same peptide sequence, but a silent change could still alter how much protein a cell makes. Equal molar amounts in this comparison give no information about protein abundance in cells.
+
+=== layout: big-image
+
+@image
+
+![Fictional Glowzyme assay, with only control data shown. C stops after Ser. D keeps Met-Gly in the displayed tail and changes downstream. Blank is 0 nmol and reference is 8 nmol at one minute.](assets/lect22d-translation_5-mutations/mut22-glowzyme-cd-predict.drawn.svg)
+
+@caption
+
+C releases the chain at UAG. D has a new reading frame after Gly. Predict which sample, if either, will make more dye than the blank. Record your prediction.
+
+@speaker-notes
+
+Use 45 seconds here. Give students 15 seconds to predict and 10 seconds to compare or self-check. Could a change near the end leave enough of the enzyme working? Ask students to distinguish the sequence observations from what they are predicting about function. D's first changed codon is AUC. The rest of its tail extends beyond our mRNA excerpt. Hold the dye results until students commit.
+
+=== layout: big-image
+
+@image
+
+![Fictional Glowzyme results at one minute. The blank and C give 0 nmol dye, D gives 4 nmol, and the reference gives 8 nmol.](assets/lect22d-translation_5-mutations/mut22-glowzyme-cd-results.drawn.svg)
+
+@caption
+
+C matched the blank. D still made dye. Which evidence tells us where C stops? Which evidence tells us how much dye C made?
+
+@speaker-notes
+
+Use 65 seconds to interpret the two samples and revise predictions using the controls. The mRNA and A-site model explain why C stops after Ser. The assay shows that C matched the blank under these conditions. D retains some activity in this assay with equal enzyme amounts. Ask whether C might behave differently under other conditions. For function in a cell, students could compare product output, protein abundance, or a downstream cellular trait with an appropriate reference. A sequence change or an assay result alone gives limited information about cellular phenotype.
+
 === layout: one-panel
 
+# What Would You Count in Cells?
+
+@body
+
+We measured enzyme activity with dye. Suppose you want to test whether a change affects growth in a dish of cells.
+
+Which two events would you count over the same interval?
+
+=> appear
+
+- Count cells added by division and cells lost through death.
+- The final cell count reports the net result of both.
+
+@speaker-notes
+
+Take 30 seconds. Give students 10 seconds to write two things to count and 10 seconds to compare or check their reasoning. Reveal the two counts and give them 10 seconds to revise. Jump to Key Takeaways on slide 40. In 22E, test the count idea with a separate case using cells from the colon lining.
+
+=== layout: section
+
+# Study Reference: Stop Live Here
+
+## Practice codon changes, reading frames, and gene expression.
+
+=== layout: one-panel
+
+# *Base-Pair Substitutions*
+
+@body
+
+- A *base-pair substitution* replaces one base pair with another. It can:
+- [*Silent*]{color=green}: leave the codon's amino acid unchanged
+- [*Missense*]{color=purple}: change the amino acid
+- [*Nonsense*]{color=red}: create a stop codon and end translation early
+
+@speaker-notes
+
+These labels describe sequence changes. They do not, by themselves, measure protein function.
+
+=== layout: one-panel
+
+# Compare Substitution Outcomes
 
 @body
 
@@ -190,50 +398,6 @@ Original BIOL 301 summary using the standard genetic code.
 @speaker-notes
 
 Use the rows to distinguish the codon change from the translation result. These examples do not report a protein-function measurement.
-
-=== layout: one-panel
-
-# *Types of Point Mutations*
-
-@body
-
-- A point mutation changes one base pair. It can take either of these forms.
-  - 1. Base-pair substitutions
-  - 2. Base-pair insertions or deletions
-- [What evidence would help predict an indel's effect?]{color=red}
-
-@speaker-notes
-
-Count how many bases the mutation adds or removes. If the number isn't divisible by three, the reading frame shifts. A multiple of three changes the length and preserves the downstream frame. Use a separate test to find out whether protein function changes.
-
-=== layout: multiple-choice
-
-@question
-
-True or False? A mutation always causes a mutant phenotype.
-
-- A)	true
-- B)	false
-- C)	cannot be determined
-
-@answer
-
-[Answer\: B. A DNA change can leave phenotype unchanged.]{color=red}
-
-=== layout: one-panel
-
-# *Base-Pair Substitutions*
-
-@body
-
-- A *base-pair substitution* replaces one base pair with another. It can:
-- [*Silent*]{color=green}: leave the codon's amino acid unchanged
-- [*Missense*]{color=purple}: change the amino acid
-- [*Nonsense*]{color=red}: create a stop codon and end translation early
-
-@speaker-notes
-
-These labels describe sequence changes. They do not, by themselves, measure protein function.
 
 === layout: big-image
 
@@ -311,76 +475,6 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @image
 
-![Fictional Glowzyme assay. After one minute the blank with no enzyme gives 0 nmol of dye and the reference gives 8 nmol. The reference enzyme tail is Met-Gly-Ser-Trp.](assets/lect22d-translation_5-mutations/mut22-glowzyme-setup.drawn.svg)
-
-@caption
-
-Imagine our four sequence patterns as the tails of a fictional enzyme. Use equal molar amounts of each version in the same conditions. Measure the dye after 1 min.
-
-@speaker-notes
-
-The dots before Met stand for the earlier part of a larger enzyme. Glowzyme and the readings are invented for class. The no-enzyme blank checks background dye production. The reference establishes activity under the assay conditions. Explain what one nmol measures here: amount of product. Ask what each control lets us compare.
-
-=== layout: big-image
-
-@image
-
-![Fictional Glowzyme assay, with only control data shown. A keeps the reference tail Met-Gly-Ser-Trp. B replaces Ser with Thr. Blank is 0 nmol and reference is 8 nmol at one minute.](assets/lect22d-translation_5-mutations/mut22-glowzyme-ab-predict.drawn.svg)
-
-@caption
-
-Predict the dye output for A and B. For each, write lower, same, or higher than the reference. Which part of your answer is a guess?
-
-@speaker-notes
-
-Give students 15 seconds to commit and a few seconds to compare with a neighbor or check alone. Ask for the evidence behind one prediction. They can read the peptide change. Hold the dye results for the next slide.
-
-=== layout: big-image
-
-@image
-
-![Fictional Glowzyme results at one minute. A, B, and the reference each give 8 nmol of dye. The no-enzyme blank gives 0 nmol.](assets/lect22d-translation_5-mutations/mut22-glowzyme-ab-results.drawn.svg)
-
-@caption
-
-A and B each made 8 nmol, matching the reference. B has a different amino acid. Which claim about B comes from the dye measurements?
-
-@speaker-notes
-
-Ask students to revise their predictions. B retained activity in this assay despite the substitution. A has the same peptide sequence, but a silent change could still alter how much protein a cell makes. Equal molar amounts in this comparison give no information about protein abundance in cells.
-
-=== layout: big-image
-
-@image
-
-![Fictional Glowzyme assay, with only control data shown. C stops after Ser. D keeps Met-Gly in the displayed tail and changes downstream. Blank is 0 nmol and reference is 8 nmol at one minute.](assets/lect22d-translation_5-mutations/mut22-glowzyme-cd-predict.drawn.svg)
-
-@caption
-
-C stops early. D has a new reading frame after Gly. Predict which sample, if either, will make more dye than the blank. Record your prediction.
-
-@speaker-notes
-
-Give students 15 seconds. Could a change near the end leave enough of the enzyme working? Ask students to distinguish the sequence observations from what they are predicting about function. The altered residues in D are unspecified in this case. Hold the dye results until students commit.
-
-=== layout: big-image
-
-@image
-
-![Fictional Glowzyme results at one minute. The blank and C give 0 nmol dye, D gives 4 nmol, and the reference gives 8 nmol.](assets/lect22d-translation_5-mutations/mut22-glowzyme-cd-results.drawn.svg)
-
-@caption
-
-C matched the blank. D still made dye. What would you measure in cells to find out whether either mutation changes a phenotype?
-
-@speaker-notes
-
-Ask students to revise their predictions using the blank and reference. D retains some activity in this assay with equal enzyme amounts. Ask whether C might behave differently under other conditions. For function in a cell, students could compare product output, protein abundance, or a downstream cellular trait with an appropriate reference. A sequence change or an assay result alone gives limited information about cellular phenotype.
-
-=== layout: big-image
-
-@image
-
 ![Both mRNA strips read 5' to 3'. The reference AUGGUGACCGAGUAGCUAAGUAA translates Met-Val-Thr-Glu and stops at UAG. Inserting U after base 7 gives AUGGUGAUCCGAGUAGCUAAGUAA, which translates Met-Val-Ile-Arg-Val-Ala-Lys and stops at UAA. Pale connectors link matching bases.](assets/lect22d-translation_5-mutations/mut22-triplet-insert.drawn.svg)
 
 @caption
@@ -418,10 +512,6 @@ Removing the whole ACC window drops Thr and keeps GAG together. Removing one bas
 @speaker-notes
 
 The original A in ACC is base 7. After removing it, the two remaining C bases group into CCG. The next codons are AGU and AGC, then UAA. Removing the full ACC eliminates bases 7-9. GAG and the first stop UAG now sit one triplet earlier and preserve their grouping. Because this three-base edit removes an entire codon, it removes one amino acid from this peptide. An in-frame deletion across a codon boundary can also change a residue at the junction.
-
-=== layout: section
-
-# Summary
 
 === layout: one-panel
 
@@ -566,9 +656,13 @@ A point mutation that changes a codon specifying an amino acid into a stop codon
 
 @body
 
-- A base substitution can yield a codon for the same amino acid, a different amino acid, or an early stop.
-- In coding DNA, a one-base insertion or deletion shifts the reading frame. A three-base change in length preserves the downstream frame.
-- Test equal molar amounts of the variant and reference proteins under identical conditions. Compare their activity.
+- The ribosome adds the amino acid carried by the tRNA at A. At a stop, a release factor promotes hydrolysis. Water frees the chain from the P-site tRNA.
+- Compare sequences to find the effect on the peptide. A one-base insertion or deletion in coding DNA shifts the downstream frame.
+- Use controlled assays to measure activity. Measure cell behavior to test for a change in phenotype.
+
+@speaker-notes
+
+Return here after slide 19. Take 30 seconds to connect each takeaway to an example. UGG or UAG changed the fate of the chain. The Glowzyme controls showed which proteins made dye. Carry the separate division and death counts into the new case in 22E.
 
 === layout: theend
 

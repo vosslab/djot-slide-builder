@@ -112,6 +112,21 @@ broader reference matching) using the [NHGRI genomic variation fact sheet](https
 The approximately 1.5% coding-sequence scale is a fraction of bases, not of genes or function.
 Older category lists and gene/protein estimates without traceable definitions have been retired.
 
+## Objective check 17B
+
+Physical slide 9 asks students for two reasons before the reveal. Slide 8's lungfish provides
+the repeat-rich DNA example. Muscle and nerve cells illustrate how the same gene set yields
+different expressed products. The feedback asks for a defined trait and a direct measure to
+justify a comparison of complexity. Use 20 seconds to write, 10 to compare or check alone,
+and 10 to revise within the existing explanation. The calculation on slide 11 immediately
+reuses the distinction between what was counted and what a claim requires. Unit 3 p. 37 applies
+the distinction to a different set of genome reports.
+
+T. A. Brown, *Genomes*, 2nd ed. (2002), section 2.1.1, "Genomes of eukaryotes," Figure 2.2,
+compares equal-length segments with different gene densities, introns, and repeats. Section
+3.1, "Genome Expression in Outline," links the subset of genes a cell uses to its protein
+repertoire. Slide 9 is native text. The prior lungfish visual is the credited photograph above.
+
 ## [17C History of DNA](lect17c-dna_major_experiments.djot)
 
 OpenStax *Biology 2e* 14.1 and Campbell *Biology* 12e, Concept 16.1, provide general-biology

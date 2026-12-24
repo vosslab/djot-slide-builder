@@ -343,11 +343,15 @@ Original BIOL 301 course artwork.
 
 @caption
 
-Peptide-bond formation transfers the growing chain from the P-site tRNA to the A-site tRNA.
+Peptide-bond formation moves the chain from P to A. Sketch both tRNAs after one codon of movement. Label the sites and show the attached chain.
 
 @citation
 
 Original BIOL 301 course artwork.
+
+@speaker-notes
+
+Have students sketch or write the two sites and chain location during the frame walkthrough. Before advancing, ask them to trace each tRNA from its current site. Pause through the step divider. On the next image, have them compare with the two tRNAs and revise.
 
 === layout: section
 
@@ -361,7 +365,7 @@ Original BIOL 301 course artwork.
 
 @caption
 
-During translocation, the ribosome advances by one codon. The tRNAs shift from A to P and from P to E.
+The ribosome advances one codon. The empty tRNA shifts from P to E. The tRNA carrying Met-Phe shifts from A to P.
 
 @citation
 
@@ -534,7 +538,9 @@ Original BIOL 301 course artwork.
 
 A release factor binds, but cleavage fails. What stays attached, and to what?
 
-Write first to test your model (1 min). Compare or check solo (1 min). Revise (1 min).
+In normal release, what does the factor recognize, and how does it free the chain?
+
+Write (1 min). Compare or check solo (1 min). Check the next slide and revise (1 min).
 
 @citation
 
@@ -542,9 +548,7 @@ Original BIOL 301 course artwork.
 
 @speaker-notes
 
-Show the stop-codon figure after explaining how water releases the polypeptide. Ask what stays attached if the release factor binds and cleavage fails.
-
-Give students 1 minute to write or type a prediction on their own. Give 1 minute to compare with a partner or check alone. Then give 1 minute to revise. Hold the feedback until they have committed to an answer. Have them check their prediction against the mechanism in the original BIOL 301 diagram.
+Give students 1 minute to write or type their prediction and explain normal release. Have them point to the codon and the bond in the figure. Give 1 minute to compare with a partner or check alone. Advance to the feedback slide before starting the 1-minute revision.
 
 Background source: OpenStax, Biology 2e, section 15.5 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
@@ -555,8 +559,8 @@ Background source: OpenStax, Biology 2e, section 15.5 (CC BY-NC-SA 4.0). Access 
 @body
 
 - If cleavage fails, the polypeptide stays attached to the P-site tRNA.
-- A release factor occupies the A site because a stop codon has no matching tRNA.
-- Normally, release-factor-triggered hydrolysis frees the polypeptide from the P-site tRNA.
+- The release factor recognizes UAA at the A site. No ordinary tRNA matches the stop codon.
+- The factor promotes hydrolysis. Water breaks the bond to the P-site tRNA and releases intact Met-Phe.
 - The translation components then dissociate.
 
 @citation
@@ -565,7 +569,7 @@ OpenStax, Biology 2e, section 15.5 (CC BY-NC-SA 4.0). Access for free at opensta
 
 @speaker-notes
 
-Point out the stop codon in A. Then show hydrolysis and release, followed by disassembly. Ask students to revise their first sentence before moving on.
+Start the final minute here. Ask students to check whether they named UAA in A and the bond between Met-Phe and the tRNA in P. Have them revise one part of their explanation. Then show the hydrolysis image and point to the intact peptide bond between Met and Phe. Save the disassembly images for study.
 
 === layout: section
 
@@ -705,7 +709,7 @@ Simplified accounting. [Energy equivalents](https://pmc.ncbi.nlm.nih.gov/article
 
 @speaker-notes
 
-After the Thursday break, return to the calculation prompt. Give students five minutes before showing the answer.
+After the Thursday break, return to the calculation prompt. Give students 2 minutes to write and 2 minutes to compare or check alone. Show this slide for the final minute and ask them to revise one line of their calculation.
 
 In this model, charging a tRNA converts ATP to AMP. We count that as 2 ATP equivalents per activation. The 100 activations include charging the initiator tRNA.
 
@@ -714,6 +718,8 @@ Initiation costs 1 GTP. The 99 later deliveries cost 99 GTP, and the 99 transloc
 Water breaks the bond between the polypeptide and the tRNA. The final GTP charge in our model is for one bacterial RF3 cycle to recycle a release factor.
 
 The total is 400 ATP equivalents, or 4 per residue. This example leaves out other costs, which can vary across organisms. [An example of bacterial translation cost accounting](https://pmc.ncbi.nlm.nih.gov/articles/PMC12890906/).
+
+Hand off to 22D with a question. What happens to the chain if a mutation creates a stop codon before the usual one?
 
 === layout: section
 
@@ -927,6 +933,10 @@ GTP powers tRNA delivery and translocation. Peptide bond formation uses energy s
 - The chain moves from the P-site tRNA to the A-site tRNA. The ribosome advances one codon.
 - At a stop codon, a release factor triggers hydrolysis to free the chain from the P-site tRNA.
 - In our simplified bacterial model, 100 residues cost 400 ATP equivalents. Charging costs 2 per amino acid (200 total). Initiation, 99 deliveries, 99 translocations, and one release-factor recycling cycle cost 200 GTP altogether.
+
+@speaker-notes
+
+Carry the A site into 22D. What enters there if a mutation changes an amino-acid codon to a stop codon? What happens to the growing chain?
 
 === layout: theend
 

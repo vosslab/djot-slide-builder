@@ -19,6 +19,44 @@ The local 2024 PDF and old views support the sequence and historical source-slid
 
 - Import repair. The phospholipid diagram's head/tail relationship is editable text. "Scamblase" is corrected to "Scramblase" and "more fluid that" to "more fluid than." The earlier import limited universal wording to packed red-cell ABO antigens and restored plasma-antibody compatibility to the explanation. Current 09B:42 compares red-cell antigens and plasma antibodies. Earlier source slide 43 qualified the CCR5 claim so receptor absence was not presented as a universal guarantee of HIV resistance. Current 09B:43 opens the review questions.
 
+## Objective check 09B
+
+- Physical slide 10, "Membrane Proteins At The Cell Surface." Students classify two contacts
+  from a description, with 15 seconds solo and 10 seconds to compare or self-check. A stays
+  at the cytoplasmic surface and is peripheral. B reaches the tails in one leaflet and is
+  integral even though both ends face the same side. The revealed diagram shows the contrast
+  and adds a spanning example. Use this as the teaching guide's topology example within
+  the 15-minute deck. Slides 28–29 give students a chance to sketch and read the contacts
+  independently.
+- Reuses the original BIOL 301 course team's `membrane-protein-contact-depth.drawn.svg`
+  from slide 29. The opening description supplies evidence without the drawing's category
+  labels. The earlier `surface-connections.drawn.svg` placed its peripheral label beneath
+  the spanning protein. The slide and speaker notes retain the orientation of carbohydrate
+  groups, extracellular matrix fibers, and cytoskeletal attachments.
+- Bruce Alberts, Alexander Johnson, Julian Lewis, Martin Raff, Keith Roberts, and Peter
+  Walter, *Molecular Biology of the Cell*, 4th ed. (2002), ch. 10, "Membrane Proteins Can Be
+  Associated with the Lipid Bilayer in Various Ways," fig. 10-17, compares surface association,
+  insertion in one leaflet, and spanning. The prompt compares direct protein contacts in this
+  model. The chapter also discusses lipid anchors and extraction behavior. [Local textbook
+  copy](../../old/cell_biology/Molecular_Biology_of_the_Cell-Alberts-2002.md).
+
+## Objective check 09B11
+
+On physical slide 11, "Does the Molecule Cross?", give students 30 seconds to label each main
+event and track the molecule. Have them compare one clue or self-check, then revise after the
+reveal. A is transport through a membrane protein. B is signaling, with binding outside and a
+response inside. In C, the carbohydrate stays on a neighbor's surface and mediates selective
+binding. The main event is recognition. Recognition can also trigger signaling. Ask which face
+displays the carbohydrate on slide 12 and use the ABO example on slide 13 to apply the same
+reasoning to a specific surface marker. The report table is editable course text.
+
+George Johnson, *The Living World*, 3rd ed. (2002), sec. 4.2, "The Plasma Membrane," distinguishes
+channels, receptors, and carbohydrate tags. Bruce Alberts et al., *Molecular Biology of the Cell*,
+4th ed. (2002), ch. 10, "The Cell Surface Is Coated with Sugar Residues," describes selective
+binding to surface carbohydrates. Chapter 15, "General Principles of Cell Communication,"
+describes responses to signaling molecules that can remain on a cell surface. [Johnson text](../../old/general_biology/Johnson_The_Living_World-2002.md)
+[Alberts text](../../old/cell_biology/Molecular_Biology_of_the_Cell-Alberts-2002.md).
+
 ## [lect09c-membranes_2.djot](lect09c-membranes_2.djot)
 
 Import record: `assets/lect09c-membranes_2/import_report.json`.

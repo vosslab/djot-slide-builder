@@ -29,6 +29,51 @@ The slide also cites the broader giant-virus size context.
 The 2024 lecture p. 20 used named particle silhouettes and a bacterium to compare absolute size.
 The current chart compares normalized spans of genome length and particle diameter.
 
+## Objective check 26B
+
+Physical slide 7 puts the rounded endpoints in editable text first. Students calculate both fold
+spans and repair a caption that mistakes their eightfold ratio for a comparison of physical widths.
+After 35 seconds to answer and 15 seconds to compare reasons or check units, click once to show
+the chart. Give 20 seconds to name the labeled ticks bracketing each bar's right end and identify
+the factor between adjacent ticks. Take 10 seconds to hear a response and confirm both brackets
+(genome 100x to 1,000x, diameter 10x to 100x) and the factor of 10. Click again to show the caption
+key and give 10 seconds to revise. The 40 seconds of graph reading, feedback, and revision use
+time from the chart walkthrough within the existing 35-minute lecture.
+Divide 1,200,000 positions by 3,000 positions for a 400-fold span and 1,000 nm by 20 nm for a
+50-fold span.
+Each row has its own 1x baseline. A base pair contributes one position in a double-stranded genome.
+Slide 17 returns to the two quantities and their separate spans.
+
+David Clark, _Molecular Biology: Understanding the Genetic Revolution_ (2005), chapter 17,
+"The Great Diversity of Viruses," pp. 462-463, confirms that genome composition and particle
+structure describe different properties. The size examples use the sources in the chart record above.
+
+## Objective check 26C
+
+Physical slide 19 asks students to draw and label two copying arrows and identify which form is
+the template for new viral RNA. Give 25 seconds to draw or type, 15 seconds to compare reasons or
+check both templates, then 20 seconds to revise with the revealed answer. Reverse transcriptase
+copies particle RNA into DNA. Host transcription uses that DNA to make new viral RNA. Connect
+both steps to the production stage on slide 15. Slide 20 retrieves the first arrow in the closing
+bookend. The stage labels and feedback are editable slide text.
+
+David Clark, _Molecular Biology: Understanding the Genetic Revolution_ (2005), chapter 17,
+"Retroviruses Use both RNA and DNA," Figure 17.26, supports the role of viral DNA as the template
+for later transcription by host enzymes.
+
+## Objective check 26D
+
+Physical slide 9 keeps the pun and original BIOL 301 paired illustration
+`class26-paris-tapeworm.svg` (2026). Have students use nutrient transfer to explain both the
+tapeworm's gain and the host's loss, then name evidence for a structural classification. Give 20
+seconds to write and 10 seconds to compare or check the two reasons, then reveal the key and
+give 15 seconds to revise. The tapeworm gains nutrients and the host loses those nutrients.
+Membranes, cytoplasm, and ribosomes are the structural evidence. Slide 12 revisits this distinction
+and Unit 3 p. 62 asks for a classification from structural records.
+
+Enger and Ross, _Concepts in Biology_, 10th ed. (2002), Section 15.2, "Parasitism," Figure 15.4,
+supports the nutrient transfer in the tapeworm example and the paired parasite benefit and host cost.
+
 ## [lect26a-2027_biol301_announcements.djot](lect26a-2027_biol301_announcements.djot)
 
 This is an announcements shell, not a content lecture. Agenda, observance, weather, icebreaker,
@@ -179,10 +224,8 @@ The slide separates the fictional MEV-1 origin story from the question of SARS-C
 origin statement cites the WHO SAGO assessment published in 2025; keep the claim tied to that dated
 source and do not present the assessment as establishing a direct bat-to-human route.
 
-"What Does Each Source Let Us Say?" takes 3 minutes individually, 2 minutes in pairs (or a written
-alternative when working alone), and 2 minutes to revise. The adjacent feedback distinguishes
-fiction, historical report, scientific estimate, and opinion, and limits the 2020 case-fatality
-figures by date, population, and case definition. The standalone 26E activity in
+The in-class source comparison is documented under [Objective check 26E](#objective-check-26e).
+The standalone 26E activity in
 [UNIT_3_STUDENT.md](../../practice/UNIT_3_STUDENT.md) uses the same 3+2+2 minute sequence;
 [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md) identifies each card's supported claim and what it
 cannot establish.
@@ -229,6 +272,29 @@ table, and media images were previously replaced with course artwork and editabl
 credit record below identifies the earlier Coronaviridae Study Group figures and the historical
 projection sources. Earlier slides 50-51 used original geometric projections built from a five-day
 generation model, with model-output and arithmetic caveats.
+
+## Objective check 26E
+
+Physical slide 6 gives four records for students to classify from their identifying
+details. Write a type, a claim and a limit for each. Mark deaths as the outcome for
+both sets of counts. The denominators are more than 28,600 reported Ebola cases and
+44,672 confirmed COVID-19 cases. Use 3 minutes for solo work and 2 minutes to compare
+or explain a reason independently. Reveal the table on slide 7, then give students 2
+minutes to revise one claim. The types are fictional scene, dated report, scientific
+publication and opinion. Both slides use native text, and the source links remain on
+slide 6.
+
+The comparison revisits WHO's March 11, 2020 pandemic statement and its 2025 SAGO
+origins assessment on slide 5. Spread across borders is the documented parallel.
+MEV-1's bat-to-pig-to-person route is a plot event. The 2025 assessment leaves the
+exact SARS-CoV-2 origin pathway unresolved. Slides 8-9 transfer the denominator check
+to a claim about all infections. The age-group chart on slides 11-12 gives another
+opportunity to check which cases a percentage represents.
+
+Colleen Belk and Virginia Borden, *Biology: Science for Life*, first edition (2003),
+section 1.2, "Evaluating Scientific Information," figure 1.11, traces scientific
+claims to their research publications. The exercise applies that source check to
+four kinds of evidence within the 25-minute 26E block.
 
 ## Active image credits
 

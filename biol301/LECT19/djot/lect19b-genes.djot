@@ -156,20 +156,27 @@ Have viewers pause. Ask students to circle the first molecule that rescues growt
 
 Give each example one sentence. In alkaptonuria, the breakdown of homogentisic acid is impaired. That lets it build up. Connect the historical experiments. Remind students that each arrow may cover more than one enzyme step.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # How the Model Changed
 
-@body
+@left
 
-{table-style=standard}
-| Model | What changed |
-| --- | --- |
-| One gene&#8211;one enzyme | Linked genes to steps in metabolism. |
-| One gene&#8211;one protein | Included proteins that are not enzymes. |
-| One gene&#8211;one polypeptide | Recognized that a protein can contain polypeptides encoded by different genes. |
+![Gene A specifies chain A and gene B specifies chain B. The two chains join to form one enzyme. Gene C specifies the single chain of an oxygen carrier.](assets/lect19b-genes/gene19-genes-to-chains.drawn.svg)
 
-Some genes encode functional RNAs.
+@right
+
+Why did *one gene&#8211;one enzyme* change to *one gene&#8211;one polypeptide*? Use both examples.
+
+=> appear
+
+- The oxygen carrier is a protein with a job other than catalysis.
+- Two genes specify two chains of one enzyme. Each gene specifies a polypeptide.
+- Some genes make functional RNA as their product.
+
+@speaker-notes
+
+Give 25 seconds to write what each example changes. Give 5 seconds to compare with a partner or trace the arrows again on your own. Click for the key. Give 5 seconds to revise. The bread mold model linked genes to enzyme steps. The carrier extends it to proteins with other jobs. The enzyme shows why the unit is an individual chain. The next question tests another limit of the revised model.
 
 === layout: one-panel
 

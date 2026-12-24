@@ -606,12 +606,31 @@ Genes top-to-bottom: 1 orange, blue, green, black; 2 black, blue, green; 3 red, 
 
 === layout: one-panel
 
+# When the Activator Cannot Make Contact
 
 @body
 
-- That is not all...
-- Some transcription factors function as [*repressors*]{underline=true}, inhibiting expression of a particular gene
-- Some activators and repressors act indirectly by influencing chromatin structure to promote or silence transcription
+![Both DNA loops bring an accessible enhancer near an accessible promoter. The same activator sits on both enhancers. In A a short line joins it to Mediator. In B a gap separates the proteins.](assets/lect24c-euk_gene_expression_1/bound-activator-contact.drawn.svg)
+
+The enhancer and promoter are accessible in both cases. For this gene, Mediator is the only bridge from the activator to the promoter machinery.
+
+Compare B with A. Predict more, less, or the same for activator binding, Pol II recruitment, and new RNA.
+
+=> appear
+
+Binding stays the same. The gap breaks the link to the promoter machinery, so less Pol II is recruited and less RNA is made.
+
+@citation
+
+Original BIOL 301 model by OpenAI Codex. See Lodish et al., _Molecular Cell Biology_, 7th ed. (2013), section 7.5.
+
+@speaker-notes
+
+After the second matching round, ask whether an activator that lands on its site can always help start transcription. Give 20 seconds to write all three predictions and name the feature that supports them. Give 20 seconds to compare reasons or recheck alone. Reveal, then give 10 seconds to revise one prediction or its reason.
+
+Trace each loop from the enhancer to the promoter. Both enhancers carry the same bound activator. In B the gap marks the missing contact, so the activator loses its route through Mediator to help assemble the initiation complex. Expect less newly made RNA in this model. Some basal transcription may still occur.
+
+Ask what students could conclude if they observed only a decrease in new RNA. It would show lower transcription here. To identify the affected step, they would need evidence about which proteins bind and whether the DNA is accessible. Some transcription factors are repressors that reduce expression. Both activators and repressors can also change transcription indirectly by altering chromatin structure. Carry that access idea into the next nuclear-stages figure.
 
 === layout: big-image
 
@@ -642,7 +661,7 @@ Compare which exons meet immediately after exon 1.
 
 @citation
 
-Original BIOL 301 model by OpenAI Codex. Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 model by OpenAI Codex. Concept from OpenStax _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 === layout: section
 
@@ -932,7 +951,7 @@ Trace the exon junctions and the new 3&prime; end in the mature mRNA.
 
 @citation
 
-Original BIOL 301 model by OpenAI Codex. Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 model by OpenAI Codex. Concept from OpenStax _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
@@ -1082,7 +1101,7 @@ Both mRNAs retain exons 1–3. Cutting the pre-mRNA at A leaves less of exon 3.
 
 @citation
 
-Original BIOL 301 model by OpenAI Codex. Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 model by OpenAI Codex. Concept from OpenStax _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
@@ -1100,7 +1119,7 @@ Two transcription start sites produce different 5&prime; ends and the same downs
 
 @citation
 
-Original BIOL 301 model by OpenAI Codex. Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 model by OpenAI Codex. Concept from OpenStax _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 

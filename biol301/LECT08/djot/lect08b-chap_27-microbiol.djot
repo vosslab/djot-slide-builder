@@ -649,11 +649,15 @@ Cross-sections of the cell envelopes. The layers are not to scale.
 
 @body
 
-The bacterium in the clue is *Gram-negative*: thin peptidoglycan lies between two membranes.
+Thin peptidoglycan lies between two membranes. Predict the Gram class and the final stain color.
+
+=> appear
+
+*Gram-negative, pink or red.* The thin wall and outer membrane fit a Gram-negative envelope.
 
 @speaker-notes
 
-Ask students to check their choice against the layers and revise. In the Gram-positive model, thick peptidoglycan lies outside a single membrane. Real envelopes vary more than these diagrams show.
+Use the feedback pause for a 10-second prediction. Give students 5 seconds to compare or explain the envelope clue to themselves. Click and give them 5 seconds to revise. In the Gram-positive model, thick peptidoglycan lies outside a single membrane and the cells appear purple. Real envelopes vary more than these diagrams show.
 
 
 
@@ -915,13 +919,11 @@ OpenStax, _Concepts of Biology_, Fig. 5.17 (CC BY-NC-SA 4.0; NonCommercial).
 
 The motile bacterium uses light for energy and organic compounds as its carbon source.
 
-Does it get energy from light or chemicals? Does it get carbon from CO~2~ or organic compounds?
-
-Write or type both choices (1 min). Compare or reconsider (1 min), then revise.
+Use both clues to classify it on the next slide.
 
 @speaker-notes
 
-The evidence card tells us where the cell gets its energy and carbon. The flagellum tells us neither. Let students choose from the evidence before naming the nutritional modes. Does using light for energy tell us the cell uses CO~2~ for carbon? No.
+Recall the flagellum from the morning. It helped explain how the bacterium moves. The energy and carbon sources are given separately in this case. Advance to the definitions before starting the timer.
 
 
 
@@ -931,13 +933,20 @@ The evidence card tells us where the cell gets its energy and carbon. The flagel
 
 @body
 
-- We can classify prokaryotes by two separate sources: energy and carbon.
-  - [*Phototrophs*]{color=red} get energy from light.
-  - [*Chemotrophs*]{color=red} get energy from chemicals.
-  - [*Autotrophs*]{color=red} use CO~2~ as their carbon source.
-  - [*Heterotrophs*]{color=red} use organic compounds as their carbon source.
+- *Energy source.* [*Phototrophs*]{color=red} use light. [*Chemotrophs*]{color=red} use chemical compounds.
+- *Carbon source.* [*Autotrophs*]{color=red} use CO~2~. [*Heterotrophs*]{color=red} use organic compounds.
 
-The motile bacterium is a *photoheterotroph*: light supplies energy, organic compounds supply carbon.
+Our bacterium uses light for energy and organic compounds for carbon.
+
+Join the prefix for energy to the term for carbon. Write or type the combined class and explain both parts (1 min). Compare with a partner or reconsider on your own (1 min).
+
+=> appear
+
+*Photoheterotroph*. Light supplies energy (*photo-*). Organic compounds supply carbon (*heterotroph*). Check both parts and revise.
+
+@speaker-notes
+
+Give 1 min to write and 1 min to compare or reconsider. Click to reveal, then have students revise. If a student writes photoautotroph, ask them to check the carbon clue separately. Keep the light-based prefix and change the carbon term.
 
 === layout: one-panel
 
@@ -1069,20 +1078,28 @@ Where do heterotrophs obtain carbon?
 
 
 
-=== layout: one-panel
+=== layout: two-panels
 
 # *Bacterial Genome*
 
-@body
+@left
 
-- Most prokaryotes have less DNA than eukaryotes.
-  - _E. coli_ K-12 MG1655: about 4.6 million base pairs
-  - S. cerevisiae (yeast)\: 12 million bp
-  - C. elegans (tiny worm)\: 100 million bp
-  - Human\: 3 billion bp
-- In many bacteria, one [circular chromosome]{underline=true} contains most of the DNA.
-  - The chromosome is packed into the [nucleoid region]{underline=true}, which has no surrounding membrane.
-- Some bacteria also have smaller rings of DNA called [plasmids]{underline=true}.
+![Two matched rod-shaped cells, A and B, contain the same large folded loop. Only A has a separate small DNA ring.](assets/lect08b-chap_27-microbiol/compare-bacterial-dna.drawn.svg)
+
+@right
+
+Cell B shows the model after one DNA molecule was lost. Name what was lost. Where is the chromosome packed in both views?
+
+=> appear
+
+- The missing small ring is a *plasmid*.
+- The large circular chromosome stays packed in the *nucleoid*. No membrane surrounds this region.
+
+@speaker-notes
+
+Use the comparison already in the live route. Give 20 seconds to name the missing molecule and point to the packed DNA. Give 15 seconds to compare or explain how the loops differ. Click and give students 10 seconds to revise. The large loop represents one chromosome, as in many bacteria. The small ring is separate DNA. The cells are schematic and the rings are not drawn to scale.
+
+Most prokaryotes have less DNA than eukaryotes. For scale, _E. coli_ K-12 MG1655 has about 4.6 million bp, _S. cerevisiae_ (yeast) 12 million bp, _C. elegans_ (tiny worm) 100 million bp, and humans 3 billion bp.
 
 
 

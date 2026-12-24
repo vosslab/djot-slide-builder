@@ -40,29 +40,23 @@ OpenStax, _Biology 2e_, section 8.2.
 
 The Calvin cycle needs 9 ATP and 6 NADPH per net G3P. In this example, linear flow leaves an ATP shortfall. Recall the two light inputs from 13D. Ask how a second route might change what the chloroplast makes.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Where Does The Electron Go?
 
-@left
+@body
 
-*Linear* &#8594; From water to NADP^+^
+Trace one electron from water to NADP^+^. Write each stop in order. Mark both points where light raises the electron's energy.
 
-![Linear electron flow from water to NADPH through PS II and PS I](assets/lect14b-photo4-electron_flow/electron-linear.drawn.svg)
-
-@right
-
-*Cyclic* &#8594; Back to PS I
-
-![Cyclic flow from PS I through carriers and back to PS I](assets/lect14b-photo4-electron_flow/electron-cyclic.drawn.svg)
+![The electron arrows run from water to P680 in PS II, its primary acceptor, plastoquinone, the cytochrome complex, plastocyanin, P700 in PS I, its primary acceptor, ferredoxin, and NADP+ reductase, which passes electrons to NADP+. Light arrows enter both photosystems. A separate proton arrow crosses the membrane.](assets/lect14b-photo4-electron_flow/electron-linear.drawn.svg)
 
 @citation
 
-Original BIOL 301 course diagrams.
+Original BIOL 301 course diagram.
 
 @speaker-notes
 
-Start at water and trace electrons from PS II through the carriers to PS I. From there, follow ferredoxin to NADP+ reductase. Both routes send electrons through the cytochrome complex and help build the proton gradient. Point to the cyclic return path. Let students decide which outputs each route can sustain.
+Give students 25 seconds to write the sequence using the figure's abbreviations and 10 seconds to compare or check their own arrows. Trace the key aloud and give 5 seconds to revise. Start at water and follow P680 in PS II, the PS II primary acceptor, plastoquinone (Pq), the cytochrome complex, plastocyanin (Pc), P700 in PS I, the PS I primary acceptor, ferredoxin (Fd), and NADP+ reductase to NADP+. Mark the light inputs at P680 and P700. The proton arrow at the cytochrome complex traces a different particle. Show the BPQ on the next slide before displaying the cyclic diagram.
 
 === layout: one-panel
 
@@ -83,18 +77,33 @@ Record a choice and reason for 45 seconds. Commit first. Compare with a partner 
 
 Have students record a choice and one reason individually for 45 seconds, then commit before discussing. Allow 60 seconds for pairs to compare reasoning and 30 seconds to revise or defend a choice. Keep the answer hidden until the feedback slide.
 
-=== layout: one-panel
+=== layout: two-over-one-panels
 
 # *Feedback: B) ATP only*
 
-@body
+@top-left
 
-- Electron transfer through the cytochrome complex builds a proton gradient. ATP synthase uses that gradient to make ATP.
-- The loop helps make extra ATP. O~2~ requires water oxidation at PS II. NADPH requires electrons to go to NADP^+^.
+![Cyclic electron flow from PS I through its primary acceptor, ferredoxin, plastoquinone, the cytochrome complex, and plastocyanin back to PS I. A separate proton arrow crosses into the lumen.](assets/lect14b-photo4-electron_flow/electron-cyclic.drawn.svg)
+
+@top-right
+
+Electron flow through the cytochrome complex builds the proton gradient for ATP synthase. O~2~ requires water oxidation at PS II. NADPH requires electrons to reach NADP^+^.
+
+@bottom
+
+=> appear
+PS II is absent. PS I still receives light and its cyclic carriers work. Which path survives? Predict whether the thylakoid can still make ATP, NADPH, or O~2~.
+
+=> appear
+The PS I loop still builds the gradient for ATP. Without PS II, water oxidation stops releasing O~2~ and supplying electrons for NADPH.
+
+@citation
+
+Original BIOL 301 course diagram.
 
 @speaker-notes
 
-Reveal B after students commit and discuss. Ask how electron transfer through the cytochrome complex helps make ATP. Listen for the proton gradient. This route skips water splitting at PS II, so it releases no O~2~. The electrons return to PS I, so the route makes no NADPH. In 14C, trace how ATP synthase uses the gradient.
+Discuss B before revealing the PS II prediction. Ask how electron transfer through the cytochrome complex helps make ATP. Listen for the proton gradient. Then give 20 seconds to mark the surviving route and predict ATP, NADPH, and O2. Give 10 seconds to compare or explain the prediction. Reveal the key and give 10 seconds to revise. With no PS II, water no longer supplies electrons or releases O2. With no net electron supply to NADP+, the thylakoid cannot sustain NADPH production in this model. The return from Fd through Pq, the cytochrome complex, and Pc to PS I still builds the gradient. In 14C, trace how ATP synthase uses the gradient.
 
 === layout: big-image
 

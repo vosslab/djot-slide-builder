@@ -428,24 +428,30 @@ On paper, name the group in salmon, then the group in yellow. Take 20 seconds be
 
 === layout: two-panels
 
-# ATP Hydrolysis
+# ATP Hydrolysis and Phosphate Transfer
 
 @left
 
-![ATP reacts with water to form ADP and inorganic phosphate. ATP has three phosphate groups and ADP has two.](assets/lect03c-ch04-carbon/atp-hydrolysis.drawn.svg)
-
-ATP + H~2~O &#8594; ADP + P~i~
+![A, ATP plus water gives ADP and a separate hexagon marking the terminal phosphate. B, ATP plus glucose gives ADP and a blank product. A hexagon marks the terminal phosphate in both ATP models.](assets/lect03c-ch04-carbon/two-phosphate-destinations.drawn.svg)
 
 @right
 
-Follow the terminal phosphate.
+Trace the marked phosphate in both rows. Predict B's missing product.
 
-- In hydrolysis, the terminal phosphate leaves as inorganic phosphate (P~i~).
-- In a phosphate transfer, a target molecule receives the phosphate. Coupling can drive cellular work.
+Adding free phosphate to glucose raises free energy. ATP hydrolysis lowers it by more. Why does ATP help?
+
+Write or type (30 s). Compare or check solo (30 s).
+
+=> appear
+*A.* Inorganic phosphate (P~i~). *B.* ATP transfers phosphate directly to glucose, making glucose 6-phosphate. Free energy drops overall.
 
 @speaker-notes
 
-The diagram shows ATP reacting with water. On the board, draw a separate path for phosphate transfer. ATP plus the target gives ADP plus the phosphorylated target. Distinguish where the phosphate goes from the net release of free energy. Breaking an individual bond costs energy. Review how atom counts, connections, geometry, and functional groups describe molecules.
+Point to the hexagon marking ATP's terminal phosphate. Read the two rows aloud. Ask students to commit to a product and a reason before comparing. Show A and B together after the comparison. Ask students to revise one detail or explain why their first answer still fits.
+
+Point to the free phosphate in A and the blank next to ADP in B. On the board, draw glucose with the phosphate attached through the oxygen at carbon 6. Hexokinase transfers it directly from ATP in the same reaction that forms ADP. Under standard biochemical conditions, adding free phosphate to glucose would raise free energy by 3.3 kcal/mol. ATP hydrolysis lowers it by 7.3 kcal/mol, so the net change for direct transfer is a drop of 4.0 kcal/mol. Breaking a bond costs energy. Compare the reactants and products of the whole reaction.
+
+In 04B, track what water contributes when a polymer splits. Ask students to follow H and OH to the new ends.
 
 === layout: section
 

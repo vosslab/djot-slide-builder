@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="536" height="308" viewBox="0 7 536 308" role="img" aria-labelledby="title desc">
+  <title id="title">Compare DNA in two bacterial cells</title>
+  <desc id="desc">Two matched rod-shaped cells labeled A and B contain the same long, folded, closed DNA loop. Only cell A contains a separate small DNA ring.</desc>
+  <defs>
+    <linearGradient id="cytoplasm" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#CCFFF5"/>
+    </linearGradient>
+    <radialGradient id="dna-region">
+      <stop offset="0" stop-color="#84CDFA" stop-opacity="0.48"/>
+      <stop offset="1" stop-color="#84CDFA" stop-opacity="0"/>
+    </radialGradient>
+    <path id="folded-loop" d="M147 101       C110 104 102 79 126 66 C147 54 174 67 180 92       C187 116 208 129 231 115 C252 102 237 67 259 53       C281 39 310 52 312 72 C316 93 283 96 283 115       C283 134 310 135 329 119 C346 105 331 91 350 78       C369 65 393 77 386 96 C379 116 353 118 337 101       C317 79 287 76 265 97 C247 115 206 100 206 76       C206 53 191 47 176 56 C158 67 173 99 147 101 Z"/>
+    <g id="cell">
+      <rect x="52" y="19" width="472" height="129" rx="64.5" fill="url(#cytoplasm)" stroke="#004D3E" stroke-width="3.5"/>
+      <path d="M87 46 Q105 34 130 34 H396 M478 41 Q489 45 495 52" fill="none" stroke="#80FFE5" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="251" cy="87" rx="174" ry="61" fill="url(#dna-region)"/>
+      <path d="M87 72 l5 -3 m2 37 l5 3 m20 11 l5 -1 m20 -73 l6 -3 m45 83 l4 4                m149 -79 l4 -4 m23 87 l6 -4 m21 -89 l7 1 m1 66 l5 3 m4 -49 l4 -3                m19 67 l6 -3 m22 -52 l4 4 m10 18 l4 4 m-23 34 l5 -1" fill="none" stroke="#00775F" stroke-width="2" stroke-linecap="round" opacity="0.48"/>
+      <use href="#folded-loop" fill="none" stroke="#043E62" stroke-width="6.4"/>
+      <use href="#folded-loop" fill="none" stroke="#076DAD" stroke-width="3.6"/>
+      <path d="M163 67 C172 74 176 82 180 92 M253 60 Q256 55 259 53" fill="none" stroke="#84CDFA" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" font-size="28" font-weight="700" fill="#333333">
+    <text x="9" y="94">A</text>
+    <text x="9" y="249">B</text>
+  </g>
+  <use href="#cell"/>
+  <use href="#cell" y="155"/>
+  <path id="small-circle" d="M429 96 C421 86 428 72 443 70 C457 68 466 81 461 93           C457 105 438 107 429 96 Z" fill="none" stroke="#935D00" stroke-width="5.3"/>
+  <path d="M432 89 C431 82 437 76 445 76" fill="none" stroke="#FFD080" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

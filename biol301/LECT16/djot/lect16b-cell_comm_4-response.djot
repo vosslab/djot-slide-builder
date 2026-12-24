@@ -44,9 +44,14 @@ These data are made up for class. Define baseline as the level before the pulse.
 
 @right
 
-- Both active receptors return to baseline at 10 sec. Cell B keeps cAMP elevated for longer.
-- cAMP is the first readout in the pathway with different return times. We would test cAMP production and breakdown to learn why.
-- Phosphodiesterases break down cAMP. Phosphatases remove phosphate from targets.
+Both receptors reset at 10 sec. cAMP is the first readout with different return times.
+
+Match starting cAMP, then stop production in both cells. Which supports slower removal in B? A slower drop in B or matching drops?
+
+=> appear
+
+- A slower drop in B. Matching drops leave longer production possible.
+- Phosphodiesterases break down cAMP. Phosphatases remove target phosphates.
 
 @citation
 
@@ -54,7 +59,7 @@ These data are made up for class. Define baseline as the level before the pulse.
 
 @speaker-notes
 
-Ask what we'd see if Cell B's receptor stayed active longer. It would take longer to return to baseline. The two receptors reach baseline at the same time, so the table gives no evidence that B's receptor stays active longer. Their activity could still differ earlier. Cell B could break down cAMP more slowly or keep making it for longer. Later changes in enzyme activity can require removing phosphates.
+Read the dot plot from the top row to the bottom in pathway order. Cell B keeps cAMP elevated longer. The receptor activities could still differ earlier even though both return to baseline at 10 sec. Use the second test in place of the oral receptor prediction. Remind students that adenylyl cyclase makes cAMP. Give them 10 seconds to pick a pattern and 5 seconds to compare a reason or check it solo. Click for feedback, then ask them to revise one phrase. Matching cAMP at the start and stopping its production lets us compare net loss. A slower drop leaves the cause of slower removal open. Point out that cAMP breakdown and target dephosphorylation reset different steps.
 
 === layout: bookend
 

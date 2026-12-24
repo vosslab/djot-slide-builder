@@ -129,16 +129,26 @@ Give students 25 seconds to point and predict before you click. In Chapter 6, is
 
 # Operons
 
-=== layout: one-panel
+=== layout: stacked-panels
 
+# One Promoter, Three Genes
 
-@body
+@top
 
 ![RNA polymerase contacts a promoter upstream of an operator and three genes. One mRNA spans the three genes.](assets/lect24b-prok_gene_expression/regul24-operon-overview-2026.drawn.svg)
 
+@bottom
 
-One promoter initiates transcription of three genes into a single mRNA.
+Why one RNA for all three genes? Sketch each case's new RNA and mark the working proteins it can supply.
 
+*A.* Transcription fails to start.  *B.* A coding change only disables protein 2.
+
+=> appear
+Polymerase starts at one promoter and copies all three genes. *A.* No new RNA. *B.* One RNA, three separately translated proteins. Only proteins 1 and 3 work.
+
+@speaker-notes
+
+Give students 15 seconds to sketch both RNAs and mark the functional protein products. Give 10 seconds to compare or recheck why the usual RNA spans all three genes. Point to the shared promoter and trace the adjoining genes. One initiation decision coordinates RNA production for all three related proteins. Click for feedback and give 5 seconds to revise. Case A leaves open what happens to preexisting RNA and proteins. Case B leaves transcription and the other two products intact. Revisit the RNA span on the active _trp_ map, then use the _lac_ reporter to distinguish transcription and protein activity.
 
 === layout: one-panel
 
@@ -485,25 +495,35 @@ Allolactose frees the operator so transcription can proceed.
 
 === layout: one-panel
 
-# *Four situations to consider*
+# Predict _lac_ Transcription
 
 @body
 
-- High glucose, low lactose
-- High glucose, high lactose
-- Low glucose, low lactose
-- Low glucose, high lactose
+- A) Glucose high, lactose low
+- B) Glucose high, lactose high
+- C) Glucose low, lactose high
+- D) Glucose low, lactose low
+
+Choose the strongest condition. Then predict each output: off (repressed), basal (low), or strong. In this model, treat low lactose as absent.
+
+@speaker-notes
+
+Have students write their strongest choice and all four outputs before showing the binding diagram.
 
 === layout: one-panel
 
-# Regulatory cues across four lac conditions
+# Regulatory Cues Across Four _lac_ Conditions
 
 @body
 
 ![Columns show low and high lactose. Rows show high and low glucose. The repressor touches the operator only in the low-lactose column. CAP touches its site with cAMP only in the low-glucose row.](assets/lect24b-prok_gene_expression/regul24-lac-cues-2026.drawn.svg)
 
 
-Compare CAP and repressor binding across the four conditions. Predict the transcription level.
+Use both binding sites to explain each prediction.
+
+@speaker-notes
+
+Have students compare with a partner or check their own four predictions against the diagram. Ask them to explain what the repressor and CAP each do before advancing.
 
 === layout: two-panels
 
@@ -512,19 +532,26 @@ Compare CAP and repressor binding across the four conditions. Predict the transc
 ![Columns show low and high lactose. Rows show high and low glucose. The repressor touches the operator only in the low-lactose column. CAP touches its site with cAMP only in the low-glucose row.](assets/lect24b-prok_gene_expression/regul24-lac-cues-2026.drawn.svg)
 
 
-Compare CAP and repressor binding across the four conditions. Predict the transcription level.
+Which is strongest? Check all four outputs.
 
 @right
 
-- When is lac transcription strongest?
-  - A) Glucose high; lactose low
-  - B) Glucose high; lactose high
-  - C) Glucose low; lactose high
-  - D) Glucose low; lactose low
+- A) Glucose high, lactose low
+- B) Glucose high, lactose high
+- C) Glucose low, lactose high
+- D) Glucose low, lactose low
 
 => appear
 
-[Answer\: C]{color=red}
+- *A. Off.* Repressor blocks transcription.
+- *B. Basal.* Operator clear, CAP unbound.
+- *C. Strongest.* Operator clear, CAP helps recruit RNA polymerase.
+- *D. Off.* Repressor blocks despite bound CAP.
+
+@speaker-notes
+
+Reveal after the strongest choice and all four predictions. Have students revise one prediction or reason. Allolactose frees the operator in B and C. CAP-cAMP helps recruit RNA polymerase in C. In D, CAP-cAMP cannot overcome a bound repressor. Off is the repressed state in this model.
+
 === layout: section
 
 # Importance of _lac_&#160;operon in molecular biology

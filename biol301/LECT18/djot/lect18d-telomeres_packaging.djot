@@ -114,17 +114,26 @@ Image: Hesed Padilla-Nash and Thomas Ried, NCI. [NIGMS Image Gallery](https://ww
 
 === layout: two-panels
 
-# Telomerase Extends the 3&prime; End
+# How Does Telomerase Help?
 
 @left
 
-- Telomerase carries an RNA template and adds repeats to the chromosome's 3&prime; end.
-- The extended strand supplies a template for more DNA on the opposite strand.
-- Telomerase is often active in germ cells and embryos.
+Draw DNA growth arrows in B and C. Mark where the primer pairs and which end grows.
+
+Telomerase is often active in germ cells and embryos.
+
+=> appear
+
+- *B.* Telomerase uses its RNA to extend the G-rich 3&prime; end rightward.
+- *C.* The primer pairs with added repeats. DNA polymerase extends its 3&prime; end leftward. A 3&prime; overhang remains.
 
 @right
 
-![Telomerase uses its internal RNA template to add DNA repeats at the chromosome's 3-prime end.](assets/lect18d-telomeres_packaging/telomere18-13-telomerase.svg)
+![A shows a gap beyond the lower strand's right-hand 5-prime end. In B the upper G-rich strand reaches farther right, paired with RNA inside telomerase. C shows a new RNA primer paired to the extended upper strand, with fill-in DNA joined to its left and an overhang at the upper right.](assets/lect18d-telomeres_packaging/telomere-end-extension.drawn.svg)
+
+@speaker-notes
+
+Give students 20 seconds to sketch two arrows or describe them in words. Ask them to point to the primer in C and explain to themselves where DNA polymerase can start. Click for feedback and give 10 seconds to revise. In A the lower 5' tip cannot be extended. In B the old upper 3' end accepts repeats from telomerase. In C the primer pairs with new repeats and supplies the 3' OH for DNA synthesis back toward the chromosome interior. The figure catches fill-in in progress, with the primer still attached. The mature end still has a G-rich 3' overhang after primer processing.
 
 === layout: subsection
 
@@ -190,20 +199,30 @@ Use the final minute to compare the boxed dots and have students revise. The dot
 
 # Packaging of DNA
 
-=== layout: one-panel
+=== layout: stacked-panels
 
 # Both Kinds of Chromosomes Need Packing
 
-@body
+@top
 
-| Chromosome | Packaging in This Example |
-| --- | --- |
-| Typical Circular Bacterial Chromosome | DNA supercoils. DNA-binding proteins organize it in the nucleoid. |
-| Typical Linear Eukaryotic Nuclear Chromosome | DNA wraps around histones to form nucleosomes. Chromatin folds beyond that first level. |
+![A shows a circular bacterial double helix crossing over and under itself, with small DNA-binding proteins. B shows a double helix winding around two histone cores, with linker DNA between them. Each dark line traces the whole double helix.](assets/lect18d-telomeres_packaging/two-dna-packing-models.drawn.svg)
+
+@bottom
+
+Trace each double helix. What does it coil around? Label A and B with _supercoiling_ and _nucleosomes_.
+
+=> appear
+
+*A.* DNA coils around itself (supercoiling).\
+*B.* DNA wraps around histone cores to form nucleosomes.
 
 @citation
 
 OpenStax, _Biology 2e_, section 14.2.
+
+@speaker-notes
+
+Recall the circular and linear chromosome drawing on slide 4. Each dark line here traces a double helix. Give 15 seconds to point to a feature and write each match. Give 10 seconds to compare with a partner or explain the evidence for both matches on your own. Reveal and give 5 seconds to revise. Trace one over-under crossing in A and one wrap around a core in B. DNA-binding proteins help organize A in the nucleoid. A represents a typical circular bacterial chromosome. Some bacterial chromosomes are linear, and circular chromosomes also occur in eukaryotic organelles. B shows a segment of a linear nuclear chromosome. Chromatin can fold further. On the next slide, trace the DNA around a histone core as the view tips.
 
 === layout: two-panels
 
@@ -232,15 +251,27 @@ Voss Lab, Protein Structure Animator ([CC BY 4.0](https://creativecommons.org/li
 
 Pause for students to trace the gold and orange strands. Both arcs belong to the same DNA double helix. It makes about 1.65 turns around the histone core. The camera tips around the fixed structure.
 
-=== layout: one-panel
+=== layout: stacked-panels
 
 # S Phase and Condensation Are Separate
 
-@body
+@top
 
-![G1 has one extended chromosome path. After S phase, two extended G2 sister paths share matching locus markers and are held together. The same two sisters are condensed at metaphase.](assets/lect18d-telomeres_packaging/chromosome-copy-and-condensation.drawn.svg)
+![G1 shows one extended chromosome with one DNA double helix. After S phase, each sister has one copy. The same two sisters stay paired with matching locus markers as they condense at metaphase.](assets/lect18d-telomeres_packaging/chromosome-copy-and-condensation.drawn.svg)
 
-This chromosome has one DNA double helix in G1, and two identical DNA double helices in G2 and at metaphase.
+@bottom
+
+=> appear
+
+![Four magnifications trace DNA from one sister chromatid in a metaphase pair down to looped chromatin, a chain of nucleosomes, and the double helix.](assets/lect18d-telomeres_packaging/chromatin-nested-views.drawn.svg)
+
+@citation
+
+Lower diagram: historical packing model. ChromEMT showed irregular packing. Ou et al., *Science* (2017).
+
+@speaker-notes
+
+Point from G1 to G2. The single DNA double helix is copied in S phase. Each sister has one copy. From G2 to metaphase, the same two sisters condense. Click to zoom in on one sister. Start at the double helix on the right and follow it back toward the paired chromosome. As on the previous slide, DNA wraps around a histone core to form a nucleosome. Linker DNA connects nucleosomes in a chain. In the classic model, the chain folds into a proposed regular fiber. Loops of the fiber pack within each chromatid. ChromEMT found irregular packing in the cells studied.
 
 === layout: one-panel
 
@@ -248,14 +279,20 @@ This chromosome has one DNA double helix in G1, and two identical DNA double hel
 
 @body
 
-A eukaryotic cell has copied a chromosome. The chromosome condenses before mitosis. No DNA synthesis occurs between these observations.
+*Order these by scale in the classic model.* Start with the smallest.
 
-- Write yes or no: did DNA amount increase during condensation? Give one reason. Keep your first answer. (90 seconds)
-- Compare or check the timing on your own. Revise if needed. (90 seconds)
+Nucleosome, condensed chromatid, double helix, looped domain, chromatin fiber, metaphase sister pair.
+
+*Predict what changes after S phase.* The same two sister chromatids condense. Does the DNA amount change? How easily can a protein reach the marked site if it packs more tightly? Explain both predictions.
+
+=> appear
+
+- Double helix &#8594; nucleosome &#8594; fiber &#8594; looped domain &#8594; chromatid &#8594; sister pair. The classic model proposes a regular fiber. Real chromatin can pack in other ways.
+- DNA amount stays the same. The site may be harder to reach if nearby DNA or proteins block it.
 
 @speaker-notes
 
-Have each student write a yes/no answer and a reason before discussion. Wait to confirm the answer. Ask pairs to distinguish a change in shape from a change in DNA amount.
+Point to the same locus in G2 and at metaphase on the previous drawing. Give 90 seconds to order the terms and write both predictions with reasons. In the next 90 seconds, take 60 to compare or check your reasoning alone, then reveal. Use 30 seconds to check the answer and revise. Ask students who swap the fiber and loops what the loops are made of in this model. Have students who infer more DNA count the chromatids in the two views. The locus mark tracks the same site. It does not show whether a protein can reach it.
 
 === layout: one-panel
 

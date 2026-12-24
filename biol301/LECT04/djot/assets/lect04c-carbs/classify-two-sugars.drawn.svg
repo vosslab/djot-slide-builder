@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="644" height="294" viewBox="0 21 644 294" role="img" aria-labelledby="title description">
+  <title id="title">Two open-chain sugars</title>
+  <desc id="description">A: H-C(=O)-CH(OH)-CH(OH)-CH(OH)-CH2OH. B: HOCH2-C(=O)-CH(OH)-CH(OH)-CH(OH)-CH2OH.</desc>
+  <metadata>Original BIOL 301 course artwork. Condensed bond diagrams show atom connectivity with stereochemistry unspecified.</metadata>
+  <g font-family="Atkinson Hyperlegible Next" font-size="29" text-anchor="middle">
+    <g id="sugar-a">
+      <circle cx="27" cy="115" r="22" fill="#CCE6FF"/>
+      <text x="27" y="125" fill="#003366" font-weight="700">A</text>
+      <path d="M89 115H110 M139 115H189 M239 115H288 M338 115H387 M437 115H479                M214 60V95 M313 60V95 M412 60V95 M511 60V95" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round"/>
+      <path d="M122 60V95 M129 60V95" fill="none" stroke="#003366" stroke-width="3" stroke-linecap="round"/>
+      <g fill="#333333">
+        <text x="76" y="125">H</text>
+        <text x="214" y="125">CH</text>
+        <text x="313" y="125">CH</text>
+        <text x="412" y="125">CH</text>
+        <text x="511" y="125">CH&#8322;</text>
+        <text x="214" y="51">OH</text>
+        <text x="313" y="51">OH</text>
+        <text x="412" y="51">OH</text>
+        <text x="511" y="51">OH</text>
+      </g>
+      <g fill="#003366">
+        <text x="125.5" y="125">C</text>
+        <text x="125.5" y="51">O</text>
+      </g>
+    </g>
+    <g id="sugar-b">
+      <circle cx="27" cy="283" r="22" fill="#CCE6FF"/>
+      <text x="27" y="293" fill="#003366" font-weight="700">B</text>
+      <path d="M157 283H200 M228 283H288 M338 283H387 M437 283H486 M536 283H578                M125.5 228V263 M313 228V263 M412 228V263 M511 228V263 M610 228V263" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round"/>
+      <path d="M210.5 228V263 M217.5 228V263" fill="none" stroke="#003366" stroke-width="3" stroke-linecap="round"/>
+      <g fill="#333333">
+        <text x="125.5" y="293">CH&#8322;</text>
+        <text x="313" y="293">CH</text>
+        <text x="412" y="293">CH</text>
+        <text x="511" y="293">CH</text>
+        <text x="610" y="293">CH&#8322;</text>
+        <text x="125.5" y="219">OH</text>
+        <text x="313" y="219">OH</text>
+        <text x="412" y="219">OH</text>
+        <text x="511" y="219">OH</text>
+        <text x="610" y="219">OH</text>
+      </g>
+      <g fill="#003366">
+        <text x="214" y="293">C</text>
+        <text x="214" y="219">O</text>
+      </g>
+    </g>
+  </g>
+</svg>

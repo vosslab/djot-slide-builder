@@ -262,7 +262,7 @@ Different labels let you tell selected structures apart in the same cell. The co
   - Confocal and deconvolution microscopy reduce out-of-focus blur in three-dimensional samples.
   - New labeling methods make selected components easier to distinguish from their surroundings.
 
-=== layout: two-panels
+=== layout: one-plus-two-panels
 # Confocal Microscopy Uses a Pinhole
 
 @left
@@ -275,17 +275,17 @@ Keep the focus fixed and widen the pinhole. Would you see more or less blur? Tak
 
 *More blur.* A wider opening lets more light from A and C outside the outlined slice reach the detector. B still looks sharp.
 
-@right
+@top-right
 
 ![Schematic cross-section of a thick specimen with three fluorescent points. A is above the outlined slice, B is in the selected focal plane, and C is below the slice.](assets/lect06c-cells_2-microscopy/confocal-result-model.drawn.svg)
 
-![Confocal fluorescent-protein micrograph of E. coli; no scale bar is supplied](assets/lect06c-cells_2-microscopy/method-confocal-ecoli.jpg)
+@bottom-right
 
-Separate confocal micrograph of _E. coli_.
+![Confocal fluorescent-protein micrograph of E. coli; no scale bar is supplied](assets/lect06c-cells_2-microscopy/method-confocal-ecoli.jpg)
 
 @citation
 
-Confocal: Federici and Haseloff, CC BY 4.0; model: BIOL 301.
+Separate _E. coli_ micrograph: [Federici and Haseloff](https://wellcomecollection.org/works/vw2vgdnp), CC BY 4.0. Model: BIOL 301.
 
 @speaker-notes
 
@@ -355,26 +355,42 @@ Khavari and Ehrlicher (2019), [PLOS ONE, Fig. 1](https://doi.org/10.1371/journal
 
 Take 45 seconds to point from the upper-left slice to the leftmost M6 circle, then from the lower-right slice to the rightmost M6 circle. Each match uses a shared pressure. The circles summarize groups of cells at those pressures. A single slice near the edge of a large nucleus can look small. A stack samples each nucleus at multiple depths for a volume estimate. Give students 20 seconds to revise their matches or add what a stack measures. Take 20 seconds for transfer. Ask students to trace the NIH3T3 diamonds and describe how average nuclear volume changes with pressure in that cell line.
 
-=== layout: two-panels
-# Super-Resolution: Which View Shows More Detail?
+=== layout: one-plus-two-panels
+
+# A Pinhole and Two Labels
 
 @left
 
-![Conceptual pair of overlapping blurred signals and separated fluorescent points; the model has no scale](assets/lect06c-cells_2-microscopy/superresolution-model.drawn.svg)
+Two labels fluoresce *100 nm apart* in one focal plane.
 
-@right
+*Modeled in-plane limits*
 
-![Schematic of patterned light illuminating a fluorescent sample and a detector collecting the signal.](assets/lect06c-cells_2-microscopy/superresolution-system.drawn.svg)
+- *A.* Confocal with a pinhole (180 nm)
+- *B.* Super-resolution (50 nm)
 
-![Gated-STED fluorescence image of a human kidney cell; the source reports an image width of 33 micrometers but no scale bar](assets/lect06c-cells_2-microscopy/method-sted-kidney-cell.jpg)
+What does A's pinhole do? Which resolves the pair? Use the limits.
+
+=> appear
+*A's pinhole* reduces off-plane light. A gives one peak (100 nm &lt; 180 nm). *B* gives two peaks (100 nm &gt; 50 nm).
+
+@top-right
+
+![Gated-STED fluorescence image of a human kidney cell. The source reports an image width of 33 micrometers.](assets/lect06c-cells_2-microscopy/method-sted-kidney-cell.jpg)
+
+@bottom-right
+
+=> appear
+![At left, two labels lie side by side in the focal plane, with other labels at different depths. At right, a confocal intensity profile has one blended peak while the super-resolution profile has two distinct peaks at the label positions.](assets/lect06c-cells_2-microscopy/two-emitter-resolution.drawn.svg)
 
 @speaker-notes
 
-The first image is a conceptual model; the STED photo is a separate experimental example. The model has no scale. The STED source reports image width 33 &micro;m, not a scale bar.
+Give 20 seconds to explain what the pinhole does and which setup resolves the pair. Take 15 seconds to compare with a partner or explain both answers alone. Click for the answer and again for the diagram. Trace the single peak in A and the two peaks in B. Give students 10 seconds to revise one explanation using the 100 nm separation.
+
+These limits apply to the two example setups. Confocal sectioning suppresses light from other depths. Setup A cannot resolve this pair under the stated conditions. The sketch shows in-plane profiles on the same position scale. Actual resolving power depends on instrument settings, the sample, and signal quality. An instrument can offer optical sectioning and improved in-plane resolution together. The kidney cell photo is a separate experiment and supplies none of the numbers for the model.
 
 @citation
 
-STED: Alison Dun, ESRIC, CC BY 4.0. Source image width 33 &micro;m; no scale bar. https://wellcomecollection.org/works/m6u3z66x
+Separate STED example, 33 &micro;m image width. [Alison Dun, ESRIC, CC BY 4.0](https://wellcomecollection.org/works/m6u3z66x).
 
 === layout: two-panels
 

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="564" height="315" viewBox="0 0 564 315" role="img" aria-labelledby="title desc">
+  <title id="title">Two genes specify the two chains of one enzyme</title>
+  <desc id="desc">One arrow leads from gene A to chain A, and another from gene B to chain B. The two chain shapes interlock to make one enzyme. Below them, gene C specifies a single-chain oxygen carrier.</desc>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#333333">
+    <g id="enzyme-example">
+      <text x="443" y="27" text-anchor="middle" font-size="27" font-weight="700">One enzyme</text>
+      <path d="M12 47 H126 L145 64 L126 81 H12 Z" fill="#CEEBFD" stroke="#076DAD" stroke-width="3"/>
+      <rect x="12" y="115" width="133" height="34" rx="17" fill="#FFECCC" stroke="#935D00" stroke-width="3"/>
+      <g fill="none" stroke="#333333" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M160 64 H296 M284 57 L296 64 L284 71"/>
+        <path d="M160 132 H296 M284 125 L296 132 L284 139"/>
+      </g>
+      <path d="M338 51 Q363 34 409 40 L485 40 Q533 40 545 73 L551 93 H460 L438 111 L419 93 H320 Q312 69 338 51 Z" fill="#CEEBFD" stroke="#076DAD" stroke-width="3"/>
+      <path d="M320 93 H419 L438 111 L460 93 H551 Q555 127 528 145 Q512 156 465 156 H374 Q325 156 319 130 Q316 115 320 93 Z" fill="#FFECCC" stroke="#935D00" stroke-width="3"/>
+      <g font-size="24">
+        <text x="32" y="72">Gene A</text>
+        <text x="32" y="140">Gene B</text>
+        <text x="400" y="75">Chain A</text>
+        <text x="400" y="138">Chain B</text>
+      </g>
+    </g>
+    <path d="M12 183 H551" stroke="#CCCCCC" stroke-width="2"/>
+    <g id="carrier-example">
+      <text x="443" y="220" text-anchor="middle" font-size="27" font-weight="700">Oxygen carrier</text>
+      <path d="M24 252 H134 L145 269 L134 286 H24 L12 269 Z" fill="#CCFFF5" stroke="#00775F" stroke-width="3"/>
+      <path d="M160 269 H296 M284 262 L296 269 L284 276" fill="none" stroke="#333333" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M320 279 Q315 251 346 243 Q358 239 400 239 H479 Q507 240 514 256 Q504 262 504 269 Q504 276 514 282 Q500 302 476 303 H366 Q327 303 320 279 Z" fill="#CCFFF5" stroke="#00775F" stroke-width="3"/>
+      <ellipse cx="529" cy="269" rx="22" ry="16" fill="#FFFFFF" stroke="#333333" stroke-width="2"/>
+      <g font-size="24">
+        <text x="32" y="277">Gene C</text>
+        <text x="374" y="279">Chain C</text>
+      </g>
+      <text x="529" y="275" text-anchor="middle" font-size="18">O<tspan baseline-shift="sub" font-size="12">2</tspan></text>
+    </g>
+  </g>
+</svg>

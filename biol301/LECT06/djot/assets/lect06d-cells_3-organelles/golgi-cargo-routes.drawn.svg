@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1219 354" width="1219" height="354" role="img">
+  <title>Two enzyme routes through a cell</title>
+  <desc>A circle and diamond mark two soluble enzymes inside the rough ER, an ER transport vesicle, and the Golgi from its cis to trans side. At the trans Golgi the enzymes enter separate vesicles. The circle reaches a vesicle that opens at the plasma membrane and releases it outside the cell. The tagged diamond passes through an endosome and reaches a lysosome.</desc>
+  <defs>
+    <marker id="direction" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto">
+      <path d="M0 0 L5 2.5 L0 5 Z" fill="#666666"/>
+    </marker>
+    <g id="secreted-enzyme">
+      <circle r="9" fill="#0067CC" stroke="#003366" stroke-width="2"/>
+    </g>
+    <g id="lysosomal-enzyme">
+      <path d="M0 -11 L10 0 L0 11 L-10 0 Z" fill="#FFAB1A" stroke="#603C00" stroke-width="2"/>
+    </g>
+    <g id="tagged-enzyme">
+      <use href="#lysosomal-enzyme"/>
+      <path d="M6 5 L12 10" fill="none" stroke="#603C00" stroke-width="3"/>
+      <rect x="9" y="9" width="8" height="8" rx="1" fill="#603C00"/>
+    </g>
+  </defs>
+  <g id="membrane-compartments" stroke-width="3.5" stroke-linejoin="round">
+    <g id="rough-er" fill="#CCFFF5" stroke="#00775F">
+      <path d="M14 118 C54 135 94 129 124 123 C147 119 155 132 151 143 C145 156 122 158 102 160 C64 165 42 160 17 153 C1 148 0 113 14 118 Z"/>
+      <path d="M13 178 C41 189 81 182 116 175 C156 167 183 172 183 190 C183 206 151 213 110 219 C72 226 31 224 13 211 C1 203 0 173 13 178 Z"/>
+      <path d="M15 237 C44 251 74 245 115 239 C143 235 153 239 155 249 C158 265 127 272 90 274 C59 277 37 277 17 266 C4 259 3 232 15 237 Z"/>
+      <g id="bound-ribosomes" fill="#004D3E" stroke="none">
+        <circle cx="30" cy="122" r="4.8"/>
+        <circle cx="53" cy="128" r="4.8"/>
+        <circle cx="76" cy="129" r="4.8"/>
+        <circle cx="104" cy="127" r="4.8"/>
+        <circle cx="33" cy="184" r="4.8"/>
+        <circle cx="56" cy="184" r="4.8"/>
+        <circle cx="110" cy="176" r="4.8"/>
+        <circle cx="137" cy="172" r="4.8"/>
+        <circle cx="34" cy="244" r="4.8"/>
+        <circle cx="59" cy="246" r="4.8"/>
+        <circle cx="88" cy="243" r="4.8"/>
+        <circle cx="113" cy="239" r="4.8"/>
+      </g>
+    </g>
+    <circle id="er-transport-vesicle" cx="272" cy="190" r="34" fill="#CCFFF5" stroke="#00775F"/>
+    <g id="golgi" fill="#EFD1FA" stroke="#460A5C">
+      <path d="M381 105 C409 77 418 86 405 113 C370 167 372 215 407 266 C422 292 408 300 383 270 C336 218 335 154 381 105 Z"/>
+      <path d="M431 101 C455 76 469 84 455 111 C421 162 423 219 457 267 C472 293 456 298 432 269 C385 218 385 151 431 101 Z"/>
+      <path d="M480 100 C507 76 520 88 504 113 C472 161 474 217 507 268 C520 294 506 297 482 271 C435 219 433 151 480 100 Z"/>
+      <path d="M531 105 C557 82 572 94 555 118 C525 162 528 223 557 264 C575 290 560 300 533 275 C489 223 485 154 531 105 Z"/>
+    </g>
+    <circle id="secretory-vesicle" cx="698" cy="108" r="33" fill="#CCE6FF" stroke="#003366"/>
+    <circle id="lysosome-bound-vesicle" cx="660" cy="258" r="30" fill="#FFECCC" stroke="#603C00"/>
+    <path id="endosome" d="M765 224 C785 210 801 222 812 222 C833 222 847 215 861 232 C881 258 857 290 830 293 C803 297 779 285 765 271 C753 258 753 236 765 224 Z" fill="#FFECCC" stroke="#603C00"/>
+    <path id="lysosome" d="M952 250 C966 218 1008 221 1025 247 C1039 270 1028 299 1003 308 C979 316 953 305 947 282 C944 271 946 259 952 250 Z" fill="#FFD080" stroke="#603C00"/>
+    <path id="fused-vesicle-lumen" d="M1092 81 C1083 88 1072 76 1057 76 C1039 75 1024 89 1023 107 C1022 127 1039 140 1056 138 C1071 137 1081 125 1090 133 Z" fill="#CCE6FF" stroke="none"/>
+    <path id="plasma-membrane" d="M1100 9 C1097 35 1095 62 1092 81 C1083 88 1072 76 1057 76 C1039 75 1024 89 1023 107 C1022 127 1039 140 1056 138 C1071 137 1081 125 1090 133 C1088 202 1090 267 1102 342" fill="none" stroke="#003366" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g id="vesicle-traffic" fill="none" stroke="#666666" stroke-width="3.5" marker-end="url(#direction)">
+    <path d="M193 190 H227"/>
+    <path d="M314 190 H341"/>
+    <path d="M544 170 C598 157 598 108 653 108"/>
+    <path d="M545 210 C575 220 584 249 619 255"/>
+    <path d="M744 108 H1007"/>
+    <path d="M702 258 H745"/>
+    <path d="M881 260 H932"/>
+  </g>
+  <g id="cargo">
+    <use href="#secreted-enzyme" x="95" y="198"/>
+    <use href="#lysosomal-enzyme" x="132" y="193"/>
+    <use href="#secreted-enzyme" x="259" y="184"/>
+    <use href="#lysosomal-enzyme" x="283" y="200"/>
+    <use href="#secreted-enzyme" x="363" y="175"/>
+    <use href="#lysosomal-enzyme" x="362" y="206"/>
+    <use href="#secreted-enzyme" x="512" y="178"/>
+    <use href="#tagged-enzyme" x="512" y="208"/>
+    <use href="#secreted-enzyme" x="698" y="108"/>
+    <use href="#secreted-enzyme" x="1055" y="107"/>
+    <path d="M1073 107 H1127" fill="none" stroke="#0067CC" stroke-width="3.5" marker-end="url(#direction)"/>
+    <use href="#secreted-enzyme" x="1150" y="107"/>
+    <use href="#tagged-enzyme" x="660" y="255"/>
+    <use href="#tagged-enzyme" x="814" y="257"/>
+    <use href="#tagged-enzyme" x="989" y="269"/>
+  </g>
+  <g id="labels" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="25" fill="#333333">
+    <g id="enzyme-key" font-size="23">
+      <use href="#secreted-enzyme" x="20" y="26"/>
+      <text x="38" y="33" fill="#003366">Secreted enzyme</text>
+      <use href="#lysosomal-enzyme" x="241" y="26"/>
+      <text x="259" y="33" fill="#603C00">Lysosomal enzyme</text>
+      <use href="#tagged-enzyme" x="479" y="23"/>
+      <text x="506" y="33" fill="#603C00">Sorting tag attached</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="94" y="313" font-weight="700">Rough ER</text>
+      <text x="272" y="249">Transport</text>
+      <text x="272" y="275">vesicle</text>
+      <text x="454" y="67" font-weight="700">Golgi</text>
+      <text x="375" y="320" font-style="italic">cis</text>
+      <text x="526" y="320" font-style="italic">trans</text>
+      <text x="863" y="92" fill="#003366" font-weight="700">Default secretion</text>
+      <text x="955" y="171" fill="#003366">Fusion at the</text>
+      <text x="955" y="197" fill="#003366">plasma membrane</text>
+      <text x="673" y="207" fill="#603C00" font-weight="700">Tagged cargo</text>
+      <text x="814" y="329">Endosome</text>
+      <text x="988" y="345">Lysosome</text>
+      <text x="1167" y="151" fill="#003366">Outside</text>
+      <text x="1167" y="177" fill="#003366">the cell</text>
+    </g>
+    <path d="M408 312 H477" fill="none" stroke="#666666" stroke-width="3" marker-end="url(#direction)"/>
+    <path d="M1015 154 L1037 138" fill="none" stroke="#003366" stroke-width="2"/>
+  </g>
+</svg>

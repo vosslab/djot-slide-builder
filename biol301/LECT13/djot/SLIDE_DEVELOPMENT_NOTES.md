@@ -2,6 +2,33 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## Objective check 13B
+
+Slide 15 uses the original BIOL 301 `carbon-fixation-label.drawn.svg` cutaway from slide 13
+as a reference for a student sketch. Students place the light reactions at the thylakoid
+membrane and the Calvin cycle in the stroma, then add separate carbon, ATP, and NADPH
+arrows. Take 25 seconds for the sketch, 10 for comparison or self-explanation, and 10 to
+revise after the reveal. Carbon enters the Calvin cycle as CO2 and contributes to G3P.
+ATP delivers energy through phosphate transfer and NADPH provides electrons for reduction.
+The return arrow identifies ADP, inorganic phosphate, and NADP+ as reusable. Keep the
+full process models for after the 13D isotope reveal. The model follows George Johnson,
+*The Living World*, 3rd ed. (2002), chapter 5, section 5.6, "An Overview of Photosynthesis,"
+and section 5.8, "Organizing Pigments into Photosystems," for the distinct carrier roles.
+The stage-specific budget at 14D:8 uses the same carbon and carrier distinction.
+
+## Objective check 13D
+
+After students answer the antenna question at slide 5, give them 20 seconds to draw one
+labeled arrow from the antenna to P680 and another from P680 to the primary acceptor.
+Allow 10 seconds to compare or explain the arrows and 10 seconds to revise against the
+original BIOL 301 `psii-structural-context.drawn.svg` on slide 6. The dashed path transfers
+excitation among pigments to P680. The solid path transfers an electron from excited P680
+to the primary acceptor. This replaces the slide 6 walkthrough and leads into the slide 8
+water-oxidation stall prediction using the separate replacement-electron path. George Johnson,
+*The Living World*, 3rd ed. (2002), chapter 5, section 5.8, "Organizing Pigments into
+Photosystems," and Figure 5.16 support the two-arrow distinction. Harvey Lodish et al.,
+*Molecular Cell Biology*, 9th ed. (2021), section 12.9, stage 1, supports the PS II mechanism.
+
 ## Protein structure studies
 
 - **13D:8.1, Photosystem II.** The original [BIOL 301 structural cutaway](assets/lect13d-photo3-light_reactions/photosystem-ii.drawn.svg)

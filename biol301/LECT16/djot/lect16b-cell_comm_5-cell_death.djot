@@ -24,7 +24,7 @@ Mouse embryo foot micrograph (500 &micro;m scale bar) beside an original BIOL 30
 
 @citation
 
-OpenStax _Biology 2e_, Fig. 9.15, adapted from Michal Ma&ntilde;as. Resized with a separate landmark marker ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Access for free at openstax.org.
+OpenStax _Biology 2e_, Fig. 9.15 (from Michal Ma&ntilde;as). Resized with marker. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 === layout: big-image
 
@@ -38,7 +38,7 @@ OpenStax _Biology 2e_, Fig. 9.15, adapted from Michal Ma&ntilde;as. Resized with
 
 @citation
 
-OpenStax _Biology 2e_, Fig. 9.15, adapted from Michal Ma&ntilde;as. Resized with a separate landmark marker ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Access for free at openstax.org.
+OpenStax _Biology 2e_, Fig. 9.15 (from Michal Ma&ntilde;as). Resized with marker. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 @speaker-notes
 
@@ -89,13 +89,20 @@ Ask how students could tell whether the cells died or moved away. Look for chang
 
 === layout: one-panel
 
-# *Apoptotic Pathways and their Signals*
+# *Trace the Signal to the Fragments*
 
 @body
 
-- *Extrinsic:* a ligand outside binds a death receptor.
-- *Intrinsic:* stress inside, such as severe DNA damage, can start a death pathway.
-- Both routes can activate *caspases*, enzymes that cut target proteins.
+Severe DNA damage starts apoptosis in this cell. Trace what happens next. Use *caspases* (enzymes that cut proteins) and *membrane-bound fragments*. Mark the step that limits leakage.
+
+=> appear
+
+- The intrinsic pathway activates caspases. They cut target proteins and help dismantle the cell. Membranes enclose the fragments and limit leakage.
+- An outside ligand can bind a death receptor and start the extrinsic pathway. This route can also activate caspases.
+
+@speaker-notes
+
+Refer back to the stages on the previous slide. Use the trigger explanation time for the trace. Give students 15 seconds to write a short arrow trace on their own, then 5 seconds to compare or check the marked step. Reveal the answer and ask students to add a missing step. Severe DNA damage can signal through mitochondria to activate caspases. The caspases cut target proteins, which helps dismantle the cell. Membrane packaging contains much of the cell's material until neighboring cells or phagocytes clear it. Contrast the two starting cues during the feedback.
 
 === layout: one-panel
 
@@ -113,20 +120,25 @@ Ask how students could tell whether the cells died or moved away. Look for chang
 
 === layout: one-panel
 
-# *Cell-Death Terms*
+# *Recycling, Leakage, or Fragments?*
 
 @body
 
-{table-style=comparison}
-| Term | What it describes |
-| --- | --- |
-| [Apoptosis]{color=purple} | Regulated cell death with characteristic changes. Signals start the organized dismantling of the cell. |
-| [Autophagy]{color=red} | Recycling of cytoplasmic contents that can support survival. Autophagy alone does not show that a cell has died. |
-| [Necrosis]{color=green} | A pattern of cell death that can follow accidental injury or regulated death. |
+Match each observation to apoptosis, autophagy, or necrosis. Which cell is most likely to leak right away? Name the clue.
+
+- A. Vesicles deliver cell material to lysosomes.
+- B. The cell swells and its membrane ruptures.
+- C. The cell shrinks and forms membrane-bound fragments.
+
+=> appear
+
+- A. *Autophagy.* The cell recycles cargo and may survive.
+- B. *Necrosis.* Rupture releases cell contents.
+- C. *Apoptosis.* Fragment membranes contain cell material for clearance.
 
 @speaker-notes
 
-In the historical type I/type II scheme, apoptosis was type I and autophagy-associated cell death was type II. The label does not mean that autophagy itself is cell death.
+Give students 10 seconds to match the three cases and underline the leakage clue. Give them 5 seconds to compare or check solo. Reveal the key and ask them to revise one match or add the clue. The three descriptions support an interpretation. To identify a mechanism in a real sample, follow cells over time and check pathway evidence. Necrotic morphology can follow accidental injury or regulated death. Prompt clearance helps keep apoptotic contents contained. In the historical type I/type II scheme, apoptosis was type I and autophagy-associated cell death was type II. Carry the lysosome case into the next slide and ask what evidence would show that death depends on autophagy.
 
 @citation
 

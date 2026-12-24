@@ -102,9 +102,8 @@ new release-block case to test access to the target receptors.
 
 Slide 9 replaces a tiny panel of three stacked legacy diagrams with one unchanged OpenStax
 *Biology 2e* section 9.1, Figure 9.2 image in a two-panel overview. The visual shows autocrine,
-gap-junction, paracrine, and endocrine signaling; concise text groups the first three as local
-routes and endocrine signaling as long-distance. This restores the four forms while preserving
-the prior local-versus-global distinction. The visible credit follows the OpenStax license
+gap-junction, paracrine, and endocrine signaling. The matching activity uses this figure to
+compare routes in four new cases. The visible credit follows the OpenStax license
 directions on PDF page 4; the source figure and section wording were checked on page 258. The
 asset is `assets/lect15b-cell_comm_1-intro/openstax-9-1-forms-of-signaling.jpg`, copied from
 `biol301/old/OpenStax/biology-2e/9-1-signaling-molecules-and-cellular-receptors.docx`,
@@ -141,6 +140,19 @@ anabolic-steroid use estimate was from Pope et al. (2014), https://pubmed.ncbi.n
 The earlier cattle statement specified weight gain (FDA), the Sochi example named substances
 (McLaren report, Part II, p. 44), and the aggression discussion cited the Chegeni et al. (2021)
 review, https://pubmed.ncbi.nlm.nih.gov/33745011/.
+
+## Objective check 15C
+
+Before showing the diagrams on physical slides 4 and 5, give students 20 seconds on slide 3 to
+sketch a surface receptor and an intracellular receptor. Use 10 seconds to compare or check the
+solid ligand arrows and dashed signal arrows. Trace the existing original BIOL 301 diagrams on
+slides 4 and 5 and have students revise both routes. At the surface receptor, the ligand stops at
+the outer face while the receptor relays information inside. In the second sketch, the steroid
+itself diffuses across to bind the intracellular receptor. Students then apply the same spatial
+reasoning to aldosterone on slide 6 and to the cytosolic relay on slide 9. The model follows Bruce
+Alberts, Alexander Johnson, Julian Lewis, Martin Raff, Keith Roberts, and Peter Walter,
+*Molecular Biology of the Cell*, 4th ed. (2002), chapter 15, Figure 15-3, and
+[OpenStax *Biology 2e*, section 9.1](https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors).
 
 ## [lect15d-cell_comm_3-transduction.djot](lect15d-cell_comm_3-transduction.djot)
 
@@ -243,4 +255,33 @@ partner, or check their own written evidence. The question sequence follows Bark
   ShareAlike terms. The course drawings retain course credits. The build owner should inspect
   the chemistry figures, the thin junction and annotations in the normalized steroid pathway,
   the yeast labels and notes, and the revised question and answer placements in ODP and PDF.
+
+## Objective check 15B
+
+On physical slide 9, students classify four unfamiliar paths and mark a clue in each. Give
+30 seconds alone, 10 to compare or recheck A and B, and 10 to reveal the key and revise. Use the
+existing route comparison time. A crosses a channel between two cells (direct). B diffuses locally
+through tissue fluid (paracrine). C travels through blood to distant cells (endocrine). D loops
+back to the sender (autocrine). The path supplies the classification. Receptor matching determines
+which exposed cells can receive a signal. Slide 10 offers immediate transfer to a chemical synapse.
+
+Harvey Lodish et al., *Molecular Cell Biology*, 9th ed. (2021), section 15.1, "Signaling Molecules
+Can Act Locally or at a Distance," Figure 15-2, supports distinguishing routes by path and
+destination. The gap-junction case follows the unchanged credited OpenStax *Biology 2e* Figure 9.2
+already on this slide. The four cases are new course prompts.
+
+## Objective check 15D
+
+On physical slide 7, students sketch the complete route introduced on slides 5 and 6. Give 35
+seconds alone, 15 to compare or recheck an arrow, and 10 to reveal the key and revise. Use the
+existing kinase relay sketch time. The bound receptor activates the relay, which activates
+kinase 1. Kinase 1 phosphorylates kinase 2, kinase 2 phosphorylates kinase 3, and kinase 3
+phosphorylates the target that drives the response. If a phosphatase keeps the final target
+dephosphorylated, its activity falls and the response weakens. Revisit slide 3 to contrast the
+removal of an inhibitory phosphate. Students trace another relay on slides 9 and 10 and locate a
+blocked step on slides 17 and 18.
+
+Bruce Alberts et al., *Molecular Biology of the Cell*, 5th ed. (2008), chapter 3, Figure 3-64,
+explains phosphate transfer and removal and shows that the effect on activity depends on the
+protein and modified site. Slide 7 reuses the original BIOL 301 `kinase-response.drawn.svg`.
 

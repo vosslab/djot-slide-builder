@@ -119,19 +119,30 @@ Diagram: Neil R. Voss, CC BY 4.0.
 
 The cell adds the poly(A) tail after cleavage. The tail's adenines aren't copied from the gene. Recall the three separate events from 19C. The RNA is cut, the tail is added, and the polymerase is released. Processing factors and the RNA-protein complexes they help form prepare the message for export and use.
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# Build the Mature Message
 
-![The pre-mRNA shows a 5' cap, UTRs, exons, introns, and a poly-A tail. Splicing removes the introns and joins the exons. The mature mRNA keeps the cap, UTRs, and tail.](assets/lect20c-rna_processing/openstax-15-11.png)
+@body
 
-@caption
+![Capped pre-mRNA from 5&prime; to 3&prime;. Exon 1 contains the 5&prime; UTR and a coding segment. An intron connects exon 1 to exon 2. Exon 2 contains a coding segment and the 3&prime; UTR. The cut site follows the 3&prime; UTR, with more RNA beyond it. A blank line runs from 5&prime; to 3&prime; for your sketch.](assets/lect20c-rna_processing/precursor-to-message.drawn.svg)
 
-Introns are removed, and retained exons are joined in order. Mature mRNA keeps the 5' cap, both UTRs, and the 3' poly-A tail.
+The pre-mRNA already has its cap. UTR means untranslated region.
+
+Draw or type the mature RNA (30 sec). Show 5&prime; to 3&prime; and the exon join. Label what stays and what comes off. Mark the early and post-cleavage end changes.
+
+=> appear
+- Keep the early 5&prime; cap and join exons 1 and 2, including both UTRs.
+- Splicing removes the intron. Cleavage separates the downstream RNA.
+- The cell adds a poly(A) tail at the cut without copying DNA.
 
 @citation
 
-Rao, Ryan, Fletcher, and Tag (Texas A&M). [OpenStax, Biology 2e](https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes), CC BY-NC-SA 4.0. Access for free at openstax.org.
+Original diagram by OpenAI Codex. Weaver, _Molecular Biology_, 5th ed., chapters 14-15.
+
+@speaker-notes
+
+Give slides 6 and 7 one brief pass on the two ends to make room for this prediction. In this snapshot the intron is still present, and transcription has gone past the cut site. Pause for the sketch. Give students 15 seconds to compare with a partner or check their own reason for one boundary or end label. Reveal the key. Use 15 seconds to trace the joined exons, point to where the tail starts, and have students revise one feature. The 5&prime; cap was added early and stays. The 3&prime; tail is added after cleavage. Splicing and 3&prime; end processing can overlap. Advance to the mature mRNA regions for the 30-second UTR check.
 
 === layout: one-panel
 
@@ -143,6 +154,7 @@ Rao, Ryan, Fletcher, and Tag (Texas A&M). [OpenStax, Biology 2e](https://opensta
 ![Mature mRNA regions from the 5&prime; cap and UTR through the coding sequence and 3&prime; UTR to the poly(A) tail.](assets/lect20c-rna_processing/proc20-19-mrna-regions.svg)
 
 - A UTR is an untranslated region retained in the message.
+- UTRs can affect mRNA stability and translation.
 - A start codon marks where translation begins. A stop codon marks its end.
 - Mark one untranslated region that was already part of the pre-mRNA (30 sec).
 

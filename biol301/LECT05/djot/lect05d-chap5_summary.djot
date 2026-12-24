@@ -235,31 +235,46 @@ Point to the phosphodiester bond in the sugar-phosphate backbone. When a nucleot
 
 @top
 
-- Three ester bonds join three fatty acids to glycerol. This makes a triacylglycerol, or triglyceride.
-- Each linkage forms by a dehydration reaction. Three H~2~O molecules are released in total.
+Follow the starred O in this net condensation model. Which reactant gives OH to water? Which gives the other H? Count the ester bonds and waters if all three glycerol OH groups react.
+
+=> appear
+
+The starred O stays in the ester. Water gets OH from the fatty acid and H from glycerol. Three ester bonds give a triacylglycerol and three H~2~O.
 
 @bottom
 
-![One fatty acid joins glycerol to form a monoacylglycerol ester and water. The two reacting hydroxyl groups are highlighted.](assets/lect05d-chap5_summary/fat-esterification.drawn.svg)
+![Glycerol with a star on the oxygen of one of its three OH groups plus a fatty acid with one carboxyl OH. The products are monoacylglycerol, with the star on the oxygen between glycerol and the fatty acid carbonyl, and unmarked water.](assets/lect05d-chap5_summary/trace-ester-oxygen.drawn.svg)
 
 @speaker-notes
 
-Count three hydroxyl groups on glycerol. In the figure, one reacts with palmitic acid and releases water. Attach one fatty acid at each of the three sites to make a triacylglycerol.
+Assume no atom exchange with the surroundings. Give 20 seconds to mark or write who supplies OH and the other H, and count the ester bonds and waters. Take 10 seconds to compare or write the reason alone. Reveal the answer. Take 15 seconds to trace the starred O into the C(=O)-O linkage. The H bonded to it and the fatty acid's OH account for H~2~O. Repeat at the other two glycerol OH groups. Give 5 seconds to revise. This is a net condensation model for atom accounting. Cells transfer activated fatty acyl groups to the glycerol backbone.
 
-=== layout: multiple-choice
+=== layout: two-panels
 
-@question
+# Starch and Cellulose
+
+@left
+
+![Two forms of D-glucose with the rings in the same orientation. The C1 hydroxyl points down on the alpha form and up on the beta form.](repo:biol301/LECT04/djot/assets/lect04c-carbs/glucose-anomers-repaired.drawn.svg)
 
 Why can't human enzymes that digest starch also digest cellulose?
 
-- A) Cellulose is made of amino-containing sugars that cannot be metabolized.
-- B) Cellulose contains L-glucose instead of D-glucose; starch-digesting enzymes are specific for polymers of D-glucose.
-- C) Cellulose has &#946;-glycosidic linkages; starch-digesting enzymes cleave only &#945;-glycosidic linkages.
-- D) Cellulose fibers are covalently cross-linked; starch-digesting enzymes cannot cleave these cross-links.
+Find C1 in each model. Sketch both chain shapes. Explain which C1&ndash;O&ndash;C4 linkage lets chains align into fibers. Then pick an answer.
 
-@answer
+@right
 
-[Answer\: C]{color=red}
+- A) Cellulose contains amino sugars.
+- B) Cellulose contains L-glucose.
+- C) Cellulose has &beta; linkages. These enzymes cut &alpha; linkages.
+- D) Cellulose chains are covalently cross-linked.
+
+=> appear
+
+*C.* Amylase cuts &alpha;(1&ndash;4) bonds in coiled amylose. The &beta;(1&ndash;4) bonds in cellulose give extended chains that align into fibers.
+
+@speaker-notes
+
+Give 30 seconds to recall the 04C chain models and sketch or describe both shapes, then 15 seconds to compare or write a reason on your own. Reveal C. Take 20 seconds to point to the opposite orientations at C1. In cellulose, alternate glucose residues turn half a turn along the chain. Extended chains can align and hydrogen-bond into strong fibers. In amylose the repeated alpha links favor a coil. Amylase recognizes the alpha linkage. Give 10 seconds to revise the link from bond to shape or function.
 
 === layout: multiple-choice
 

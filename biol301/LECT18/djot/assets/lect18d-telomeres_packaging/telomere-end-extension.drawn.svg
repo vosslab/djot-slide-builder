@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="669" height="540" viewBox="6 2 669 540" role="img" aria-labelledby="title desc">
+  <title id="title">How telomerase makes room for fill-in</title>
+  <desc id="desc">Three aligned views of one chromosome end. A: the upper G-rich DNA strand ends at right in a 3-prime overhang beyond the daughter strand's 5-prime tip. B: the RNA template inside telomerase pairs with the end of the upper strand, which now carries additional repeats to the right. C: a new RNA primer pairs with the extended upper strand. New complementary DNA is attached on the primer's left, at its former 3-prime end. A short part of the upper strand still overhangs at right.</desc>
+  <g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#333333">
+    <g id="terminal-gap">
+      <rect x="16" y="12" width="36" height="36" rx="8" fill="#333333"/>
+      <text x="34" y="39" font-size="25" font-weight="700" text-anchor="middle" fill="#FFFFFF">A</text>
+      <text x="66" y="39" font-size="30" font-weight="700">Terminal gap</text>
+
+      <path d="M90 87v46 M129 87v46 M168 87v46 M207 87v46 M246 87v46 M285 87v46" fill="none" stroke="#999999" stroke-width="3"/>
+      <path d="M66 87H414" fill="none" stroke="#076DAD" stroke-width="11" stroke-linecap="round"/>
+      <path d="M66 133H296" fill="none" stroke="#935D00" stroke-width="11" stroke-linecap="round"/>
+      <text x="30" y="96" font-size="26">5&#8242;</text>
+      <text x="30" y="142" font-size="26">3&#8242;</text>
+      <text x="431" y="96" font-size="26">3&#8242;</text>
+      <text x="308" y="142" font-size="26">5&#8242;</text>
+      <text x="228" y="69" font-size="23" text-anchor="middle" fill="#043E62">G-rich DNA</text>
+      <text x="172" y="164" font-size="23" text-anchor="middle" fill="#603C00">Daughter DNA</text>
+      <path d="M317 108v7h96v-7" fill="none" stroke="#666666" stroke-width="2"/>
+      <text x="365" y="139" font-size="23" text-anchor="middle">Gap</text>
+    </g>
+
+    <path d="M16 181H664 M16 363H664" fill="none" stroke="#CCCCCC" stroke-width="2"/>
+
+    <g id="telomerase">
+      <rect x="16" y="193" width="36" height="36" rx="8" fill="#333333"/>
+      <text x="34" y="220" font-size="25" font-weight="700" text-anchor="middle" fill="#FFFFFF">B</text>
+      <text x="66" y="220" font-size="30" font-weight="700">Telomerase</text>
+      <rect x="464" y="235" width="200" height="115" rx="24" fill="#EFD1FA" stroke="#460A5C" stroke-width="2"/>
+      <text x="522" y="222" font-size="24" text-anchor="middle" fill="#043E62">New repeats</text>
+
+      <path d="M90 265v46 M129 265v46 M168 265v46 M207 265v46 M246 265v46 M285 265v46" fill="none" stroke="#999999" stroke-width="3"/>
+      <path d="M523 265v36 M551 265v36 M575 265v36 M603 265v36" fill="none" stroke="#460A5C" stroke-width="2.5" stroke-dasharray="4 4"/>
+      <path d="M66 265H622" fill="none" stroke="#076DAD" stroke-width="11" stroke-linecap="round"/>
+      <path d="M66 311H296" fill="none" stroke="#935D00" stroke-width="11" stroke-linecap="round"/>
+      <g id="new-repeats-b" fill="#84CDFA" stroke="#043E62" stroke-width="2.5">
+        <rect x="418" y="257" width="62" height="16" rx="4"/>
+        <rect x="488" y="257" width="62" height="16" rx="4"/>
+        <rect x="558" y="257" width="64" height="16" rx="4"/>
+      </g>
+      <path d="M514 301H625" fill="none" stroke="#660044" stroke-width="8" stroke-dasharray="12 5"/>
+      <text x="30" y="274" font-size="26">5&#8242;</text>
+      <text x="30" y="320" font-size="26">3&#8242;</text>
+      <text x="631" y="274" font-size="26">3&#8242;</text>
+      <text x="308" y="320" font-size="26">5&#8242;</text>
+      <text x="487" y="309" font-size="23" fill="#660044">3&#8242;</text>
+      <text x="631" y="309" font-size="23" fill="#660044">5&#8242;</text>
+      <text x="565" y="334" font-size="24" text-anchor="middle" fill="#660044">RNA template</text>
+    </g>
+
+    <g id="complementary-fill-in">
+      <rect x="16" y="375" width="36" height="36" rx="8" fill="#333333"/>
+      <text x="34" y="402" font-size="25" font-weight="700" text-anchor="middle" fill="#FFFFFF">C</text>
+      <text x="66" y="402" font-size="30" font-weight="700">Fill-in</text>
+      <text x="585" y="408" font-size="23" text-anchor="middle" fill="#043E62">3&#8242; overhang</text>
+      <path d="M551 431v-9h71v9" fill="none" stroke="#043E62" stroke-width="2"/>
+
+      <path d="M90 449v46 M129 449v46 M168 449v46 M207 449v46 M246 449v46 M285 449v46 M351 449v46 M390 449v46 M429 449v46 M468 449v46 M511 449v46 M546 449v46" fill="none" stroke="#999999" stroke-width="3"/>
+      <path d="M66 449H622" fill="none" stroke="#076DAD" stroke-width="11" stroke-linecap="round"/>
+      <path d="M66 495H296" fill="none" stroke="#935D00" stroke-width="11" stroke-linecap="round"/>
+      <g id="new-repeats-c" fill="#84CDFA" stroke="#043E62" stroke-width="2.5">
+        <rect x="418" y="441" width="62" height="16" rx="4"/>
+        <rect x="488" y="441" width="62" height="16" rx="4"/>
+        <rect x="558" y="441" width="64" height="16" rx="4"/>
+      </g>
+      <path d="M341 495H492" fill="none" stroke="#935D00" stroke-width="11"/>
+      <path d="M492 495H551" fill="none" stroke="#660044" stroke-width="11" stroke-dasharray="12 5"/>
+      <text x="30" y="458" font-size="26">5&#8242;</text>
+      <text x="30" y="504" font-size="26">3&#8242;</text>
+      <text x="635" y="458" font-size="26">3&#8242;</text>
+      <text x="296" y="528" font-size="26" text-anchor="middle">5&#8242;</text>
+      <text x="341" y="528" font-size="26" text-anchor="middle">3&#8242;</text>
+      <text x="563" y="504" font-size="26" fill="#660044">5&#8242;</text>
+      <text x="416" y="528" font-size="23" text-anchor="middle" fill="#603C00">New DNA</text>
+      <text x="552" y="528" font-size="23" text-anchor="middle" fill="#660044">RNA primer</text>
+    </g>
+  </g>
+</svg>

@@ -2,6 +2,34 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## Objective check 21B
+
+On physical slides 11-12, students group and translate two unsegmented model mRNA strips.
+Slide 11 gives both sequences and a short code key for an individual prediction. Students
+compare their triplet boundaries with a partner or on their own. On slide 12 they revise
+from the grouped feedback. The reference gives `AUG | GAA | CCU | UGG | UAA`
+(Met-Glu-Pro-Trp, then stop). With a C inserted after AUG, the strip gives
+`AUG | CGA | ACC | UUG | GUA` (Met-Arg-Thr-Leu-Val) plus one trailing A. The original stop
+spans a triplet boundary in the new frame. No in-frame stop is visible in the altered strip.
+
+The sequences use the existing BIOL 301 classroom example. The insertion artwork on slide 12
+is original BIOL 301 artwork under CC BY-SA 4.0. Its four codons per strip match the prompt,
+and editable text completes the feedback. Slide 13 continues the same example with a later
+deletion. Robert F. Weaver, *Molecular Biology*, 5th ed. (2012), section 18.2, "The Triplet
+Code" and Figure 18.3, supports the frame shift and restoration. The prediction and comparison
+follow Barkley and Major, *Interactive Lecturing* (2018), "Asking Students Questions."
+Students apply the reasoning to a deletion in [Unit 3, page 46](../../practice/UNIT_3_STUDENT.md#21b---follow-the-reading-frame).
+
+## Practice pointer 21C
+
+Physical slide 23 describes [Unit 3, page 47](../../practice/UNIT_3_STUDENT.md#21c---diagnose-a-translation-error)
+as a comparison of two tRNAs with the same anticodon. Only the reference tRNA carries
+glutamine. The [key](../../practice/UNIT_3_KEY.md#21c---diagnose-a-translation-error) places the
+observed difference at charging. The table leaves open whether the altered tRNA failed to bind
+the synthetase or failed to retain glutamine. Weaver, *Molecular Biology*, 5th ed. (2012),
+section 19.2, "Recognition of tRNAs by Aminoacyl-tRNA Synthetase: The Second Genetic Code,"
+distinguishes codon recognition from amino acid attachment.
+
 ## Protein structure studies
 
 **21C:21.1 (Study the Adaptor).** The BIOL 301 drawing

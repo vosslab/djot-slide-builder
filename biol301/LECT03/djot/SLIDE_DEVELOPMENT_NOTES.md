@@ -81,10 +81,8 @@ OpenStax 2.3 is the assigned section. Campbell Biology, 12th ed., Concepts 4.2 a
 as a coverage benchmark. The redesign moves the organic chemistry jokes and examples to the
 review block, removes one repeat of the urea drawing, and keeps its other placement.
 
-The ATP pair reuses the original diagrams. Hydrolysis gives ADP and inorganic phosphate.
-A native speaking cue distinguishes that outcome from transfer to a target molecule and
-from the net free-energy change of the reaction. Class time and the Practice 3 cue appear
-in the Day 03 handoff.
+Slide 29 uses the original ATP structure diagram. Slide 30 compares hydrolysis with transfer
+to glucose. Class time and the Practice 3 cue appear in the Day 03 handoff.
 
 ### Original functional-group reference drawings
 
@@ -120,3 +118,24 @@ The original course pie charts `organic-chemistry-pie.drawn.svg` and
 `reaction-magic-pie.drawn.svg` formerly occupied 03C:38.1 and 03C:39.1. Pages 9-10 of
 the archived 2024 carbon lecture supplied the hexagon and reaction jokes. The new sketches
 carry those jokes into the line-angle exercise with independently drawn artwork.
+
+## Objective check 03C
+
+Physical slides 29-30 locate and trace ATP's terminal phosphate. On slide 30,
+students trace the marked phosphate in hydrolysis, predict the product of transfer
+to glucose, and explain the net free-energy drop. They commit individually for
+30 seconds, compare or check solo for 30 seconds, then revise after the reveal.
+In 04B, students use the same tracing strategy to follow H and OH from water to
+the new ends of a cut polymer.
+
+Geoffrey M. Cooper and Robert E. Hausman, *The Cell: A Molecular Approach*, 4th ed.
+(2007), Chapter 3, "Free Energy and ATP" and "The Generation of ATP from Glucose,"
+pp. 83-85, verified in `biol301/old/cell_biology/The_Cell_A_Molecular_Approach-2007.md`.
+The free-energy comparison and reaction products follow those sections. Hexokinase
+transfers ATP's terminal phosphate directly to glucose in the reaction that forms
+ADP and glucose 6-phosphate.
+
+`assets/lect03c-ch04-carbon/two-phosphate-destinations.drawn.svg` is original BIOL
+301 course artwork. The two independent reaction rows use the same hexagonal
+mark on ATP's terminal phosphate and the free phosphate in the hydrolysis row.
+The glucose reaction leaves a blank for the student response.

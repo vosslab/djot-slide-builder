@@ -55,20 +55,34 @@ Original course diagrams.
 
 Give students 30 seconds to spot one difference. The starch forms a compact granule. The cellulose strands line up. How can a plant make both from glucose? Give students time to find the difference at carbon 1. Come back to the granule and the strands in the potato problem and just before the break.
 
-=== layout: one-panel
+=== layout: two-panels
 
-# Count the Sugar Units
+# Count Sugar Units, Then Count Carbons
 
-@body
+@left
 
-- A *monosaccharide* is one sugar unit. Glucose is one example.
-- A *disaccharide* has two sugar units joined by a *glycosidic linkage*.
-- A *polysaccharide* is a chain of many sugar units. Starch and cellulose both use glucose.
-- Count the sugar units to tell which class you have. Follow the linkages to explain the shape.
+![Open-chain sugars. A: H-C(=O)-CH(OH)-CH(OH)-CH(OH)-CH2OH. B: HOCH2-C(=O)-CH(OH)-CH(OH)-CH(OH)-CH2OH.](assets/lect04c-carbs/classify-two-sugars.drawn.svg)
+
+@right
+
+One unit = *monosaccharide*, two = *disaccharide*, many = *polysaccharide*. Sort glucose, maltose, and starch.
+
+Find the carbonyl (C=O). End = *aldose*, internal = *ketose*. Count carbons. 5 = *pentose*, 6 = *hexose*. Combine both terms for each sugar.
+
+=> appear
+Glucose (1 unit), maltose (2), starch (many). A is an *aldopentose* (5 C, end C=O). B is a *ketohexose* (6 C, internal C=O).
 
 @speaker-notes
 
-Where did H and OH go in 04B? A glycosidic linkage is the covalent bond between two sugars. If both chains use glucose, what else could give them different shapes?
+Recall the two glucose units that joined to make maltose in 04B. The covalent bond
+between sugar units is a glycosidic linkage. Where did H and OH go when it formed?
+They left as water. Starch and cellulose both use glucose.
+
+Give students 15 seconds to sort by sugar units, then 25 seconds to classify A and B.
+Count every C, including the carbonyl carbon and each C in a CH2 group.
+Give students 10 seconds to compare or explain both clues, then reveal and give them
+10 seconds to revise. Point to the two carbon neighbors of the carbonyl carbon in B.
+Return to the glucose rings at the maltose setup and ask how linkages can change a chain's shape.
 
 === layout: one-panel
 

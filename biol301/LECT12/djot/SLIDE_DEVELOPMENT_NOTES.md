@@ -281,3 +281,26 @@ each placement. The December 23 review previewed each revised SVG in librsvg at 
 confirmed the original 1200 x 650 canvas in the normalization check. The standalone previews
 covered the artwork's labels and bounds. See the [original BIOL 301 authorship and scientific
 source](#active-artwork-credits).
+
+## Objective check 12C
+
+- Physical slide 13 asks students to classify two oxygen-free electron routes, cite an arrow in
+  each, and locate ATP production. They write individually for 20 seconds, compare reasons with a
+  partner or trace the routes alone for 20 seconds, and revise after the click reveal. The reveal
+  names direct transfer from NADH to acetaldehyde in A and chain-to-nitrate transfer in B. It
+  distinguishes glycolytic ATP in A from ATP synthase in B and names oxygen as the terminal
+  acceptor in aerobic respiration. Physical slide 14 applies ATP accounting to a switch from
+  lactate to ethanol. The page 23 practice asks students to predict the effect of blocked NAD+
+  recycling.
+- Concept sources verified in George Johnson, *The Living World*, 3rd ed. (2002), sections 5.11,
+  "An Overview of Cellular Respiration" (nitrate as a terminal acceptor), 5.12, "Using Coupled
+  Reactions to Make ATP" ("Fermentation" and Figure 5.28), and 5.14, "Using Electrons to Make
+  ATP" (chemiosmosis). The local text is
+  `biol301/old/general_biology/Johnson_The_Living_World-2002.md`. The comparison and revision draw
+  on Barkley and Major, *Interactive Lecturing* (2018), Active Learning Technique 19,
+  "Think-Pair-Share," specifically "Description and Purpose" and "Procedures."
+- [two-electron-routes.drawn.svg](assets/lect12c-fermentation/two-electron-routes.drawn.svg) is an
+  original BIOL 301 vector schematic with independently drawn routes, carrier forms, and membrane
+  geometry. Solid blue arrows trace electrons. Dashed teal arrows trace protons. The chain groups
+  carriers and illustrates a qualitative gradient. The figure uses editable vector shapes and
+  text and contains no imported artwork.

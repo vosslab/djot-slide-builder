@@ -41,11 +41,11 @@ Fictional teaching case, observation 4. All four groups started at 100. Final co
 | From the tracked tumor lineage | 100 | 30 |
 | Healthy colon lining | 100 | 80 |
 
-Write the change in each treated group (30 s). Compare or reread the controls (30 s). Is the effect selective?
+Write each treated group's change and what it shows about selectivity. Add measurements that could distinguish slower division from more deaths (30 s). Compare or check your answers against the controls (30 s).
 
 @speaker-notes
 
-Recall that the colon lineage is now growing in the liver. Treatment X is a placeholder. Compare how the two cell groups responded in this model. What else would we need to explain how it worked? Give students time to write their first claim.
+Recall that the colon lineage is now growing in the liver. Treatment X is a placeholder. Give students 30 seconds to write the two changes, their selectivity claim, and the additional measurements they would make. Give 30 seconds to compare or check solo. Give the oral measurement key on the next slide.
 
 === layout: one-panel
 
@@ -59,9 +59,16 @@ Recall that the colon lineage is now growing in the liver. Treatment X is a plac
 
 Keep one line in your case notes: *4. The counts show a difference in selectivity.* What would distinguish slower division from increased death?
 
+Write one result that would support each model. *Overactive growth relay:* Measure relay activity after cue removal. *Failed DNA-damage checkpoint:* Check whether cells pause after comparable damage.
+
+=> appear
+*Growth relay:* Signal stays on after cue removal. *Checkpoint:* Cells keep cycling despite comparable DNA damage.
+
 @speaker-notes
 
-Have students revise 'only tumor cells were affected'. We can say there were 70 or 20 fewer cells. To tell whether cells divided less or more cells died, we'd need to measure those processes separately.
+Have students revise 'only tumor cells were affected'. Give the oral key for the measurement question. Track cell divisions and cell deaths separately over the same interval in the treated and untreated groups for each cell type. Have students add any missing measurement to their answer. Use one minute of this feedback stop to retrieve the two growth-control models from 22E. Give 35 seconds to write two short predictions. Give 10 seconds to compare or check on your own, 10 seconds to show and discuss the key, and 5 seconds to correct a line.
+
+Compare with cells whose growth relay turns off when the cue is removed and cells that pause at the checkpoint with comparable damage. For example, hyperactive Ras can sustain the signal, and a failed p53 response can let cells cycle before repair. Either or both may occur. The final counts leave the lineage's molecular changes and Treatment X's target open.
 
 === layout: two-panels
 
@@ -117,7 +124,9 @@ Give students 45 seconds. Have them point to nearby healthy cells inside the rad
 
 @body
 
-![In both panels, the T cell recognizes the same target on the tumor cell. First, PD-1 on the T cell binds PD-L1 on the tumor cell and sends a signal that restrains the T cell. Then an antibody binds PD-1 and reduces that signal. T-cell activity may recover.](assets/lect23e-cancer_4_treatment/immun23-checkpoint.drawn.svg)
+![In both panels, the T cell recognizes the same tumor target. A separate line shows the signal from PD-L1 binding PD-1. In the second panel, an antibody binds PD-1 and the signal line is dashed to indicate weaker inhibition.](assets/lect23e-cancer_4_treatment/immun23-checkpoint.drawn.svg)
+
+The T cell still recognizes the same target. Predict how it may respond when the restraining signal weakens. Point to the clue.
 
 @citation
 
@@ -125,7 +134,7 @@ Give students 45 seconds. Have them point to nearby healthy cells inside the rad
 
 @speaker-notes
 
-Recall the weak response from observation 1. Ask students to point to the target the T cell recognizes in both panels. Which second contact changed? An antibody is a protein that binds a particular target. Here the antibody binds the receptor that sends the restraining signal. The signal weakens. The T cell still recognizes the same target. T-cell activity may recover. Removing a normal restraint can also inflame healthy tissue.
+Recall the weak response from observation 1. Use 30 seconds within this explanation. Give 15 seconds to write a short prediction, 5 to locate the changed signal, and 10 to check and revise. The solid recognition contact stays the same. The dashed line marks the weaker restraining signal. T-cell activity may increase because the antibody reduces that restraint. Removing a normal restraint can also inflame healthy tissue.
 
 Optional reference. PD-1 is a receptor on the T cell. PD-L1 is its binding partner here on the tumor cell. Their interaction can send an inhibitory signal. This checkpoint normally limits immune activity and helps limit harm to healthy tissues.
 

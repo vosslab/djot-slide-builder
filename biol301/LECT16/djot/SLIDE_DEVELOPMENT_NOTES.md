@@ -50,6 +50,22 @@ appears on *Termination Requires Reversal or Removal*. It plots the six fictiona
 preceding *Which Cell Responds Longer?* table, using one linear axis that starts when the pulse
 ends. The marks show when each readout returns to baseline.
 
+### Objective check 16B4
+
+On physical slide 3, both receptor readouts return at 10 seconds. The first difference is
+cytosolic cAMP at 20 versus 90 seconds, followed by glycogen breakdown at 30 versus 100 seconds.
+Use the spoken prediction time in the 12-minute segment. After matching starting cAMP levels
+and stopping production, give 10 seconds to choose a decay pattern and 5 seconds to compare or
+check a reason. Reveal the key and ask students to revise one phrase. A slower drop in B
+supports slower net removal and leaves its mechanism open. Matching drops leave longer
+production possible in the original pulse.
+
+Lodish et al., *Molecular Cell Biology*, 9th ed. (2021), section 15.4 and Figure 15-18,
+distinguish adenylyl cyclase production from phosphodiesterase hydrolysis of cAMP. Section
+15.1 explains how protein phosphatases remove target phosphates. The slide uses the dot plot
+and text choices. [READ_SIGNAL_DECAY.md](../../practice/READ_SIGNAL_DECAY.md) extends the check
+with original hypothetical decay curves, an equivalent text description, and a target
+dephosphorylation case. Unit 2 practice p. 34 applies related reasoning to a pathway.
 
 ## [lect16b-cell_comm_5-cell_death.djot](lect16b-cell_comm_5-cell_death.djot)
 
@@ -70,6 +86,27 @@ about the initiating signal. Adjacent feedback gives the bounded inference. The 
 transfer task tests whether perturbation and restoration data support autophagy-dependent death.
 
 Autophagy is recycling that often supports survival. Vacuole counts alone do not establish flux or causation. Necrosis is morphology that can follow accidental damage or regulated signaling.
+
+### Objective check 16B5
+
+- **Slide 7, Trace the Signal to the Fragments.** In the existing trigger explanation, give
+  15 seconds to trace severe DNA damage through caspases to membrane-bound fragments and mark
+  what limits leakage. Allow 5 seconds to compare or check, then show the key and ask for a
+  missing step. Caspases cut target proteins. Fragment membranes contain cell contents before
+  clearance. An outside ligand binding a death receptor is the extrinsic starting cue.
+  Refer to the original course stage diagram on slide 6.
+- **Slide 9, Recycling, Leakage, or Fragments?** In place of the terminology-table reading,
+  give 10 seconds to match three fictional observations and underline the leakage clue, then
+  5 seconds to compare or check. Reveal the matches and ask for one revision. Lysosomal delivery
+  indicates autophagy, swelling and rupture indicate necrotic morphology with leakage, and
+  shrinking and membrane-bound fragments point to apoptosis with containment. In a real sample,
+  follow the cells over time and check pathway evidence. Slide 10 and Unit 2 practice p. 35
+  ask what perturbation and restoration would show about autophagy's role. Slide 21 retrieves
+  the containment step.
+
+The original text checks fit in the 13-minute segment. Lodish et al., *Molecular Cell Biology*,
+9th ed. (2021), section 22.4 and Figure 22-34, support the apoptosis trace. Section 14.6
+supports lysosomal recycling. Slide 9 retains the Galluzzi et al. terminology citation.
 
 ## [lect16c-chapter_8-11-review.djot](lect16c-chapter_8-11-review.djot)
 
@@ -94,7 +131,7 @@ partner reasoning, and 2 minutes for revision. It samples energy, respiration, p
 and signaling. Item D asks students to identify and justify first and second messengers. The
 adapted BPQ item comes from
 `problems/multiple_choice_statements/cell_biology/secondary_messenger.yml`, is visibly credited,
-and tests only the messenger distinction. Adjacent feedback explains the answer and gives a
+and asks which response requires active PKA. Adjacent feedback explains the answer and gives a
 study move for each missed item. The individual response, peer explanation, and revision follow
 the question sequence described by Barkley and Major (2018), *Interactive Lecturing: A Handbook
 for College Faculty*, "Asking Students Questions."
@@ -115,6 +152,39 @@ with voltage-driven mitochondrial uptake and links the 2021
 [Physiological Reviews calcium homeostasis article](https://journals.physiology.org/doi/10.1152/physrev.00041.2020).
 Slide 125's title now describes its divergence, convergence, and crosstalk panels, with a speaker
 note cue to identify them.
+
+## Objective check 16C
+
+Physical slide 3 asks students to use the case clues in A, B and D in their original
+4-minute solo and 3-minute comparison or evidence check. In A, a hypothetical reaction reaches
+the same equilibrium sooner with an enzyme. The two parts of that observation support different
+judgments. Slide 4 ties the shorter time to a lower activation barrier and the unchanged
+equilibrium to unchanged reaction free energy at a given composition. Students can revise their
+explanation and draw both values on an energy profile using the existing study move on slide 5.
+Bruce Alberts, Alexander Johnson, Julian Lewis, Martin Raff, Keith Roberts, and Peter Walter,
+*Molecular Biology of the Cell*, 4th ed. (2002), chapter 2, "Catalysis and the Use of Energy by
+Cells," Figure 2-53, compares the catalyzed and uncatalyzed rates and equilibrium compositions.
+
+Physical slide 4, *Repair the Causal Links*, keeps the four claim repairs and adds a brief pump
+check within the existing debrief. Students write the signed sum, predict the favored direction,
+and trace the shared step. They compare or check their reasoning, consider a separate ATPase,
+then revise after a click reveals the result. The model from 10B slides 18-19 uses one ATP per
+cycle. Under the same conditions, adding -7.3 and +5.0 gives -2.3 kcal/mol of cycles.
+ATP transfers phosphate to the pump, whose shape change moves ions uphill. For transport
+without that coupling, the change is still +5.0 kcal/mol of cycles. The Unit 2 practice task
+[*Is ATP coupling enough?*](../../practice/UNIT_2_STUDENT.md#10b---is-atp-coupling-enough)
+uses the same reasoning for glutamine synthesis.
+
+The BIOL 301 course drawing
+[`pump-coupling-work.drawn.svg`](assets/lect16c-chapter_8-11-review/pump-coupling-work.drawn.svg)
+is an original vector schematic by Codex. A diamond marks ATP's terminal phosphate in the two
+membrane cross-sections. A single marked ion represents the transport work, and later reset
+steps are described in the speaker notes. The model values come from 10B. The mechanism was
+checked against *Molecular Biology of the Cell*, 4th ed. (Bruce Alberts, Alexander Johnson, Julian
+Lewis, Martin Raff, Keith Roberts, and Peter Walter, 2002), chapter 11, "The Plasma Membrane
+Na+-K+ Pump Is an ATPase," and *Biology 2e* (Mary Ann Clark, Jung Choi, and Matthew Douglas,
+2018), sections [5.3, "Active Transport"](https://openstax.org/books/biology-2e/pages/5-3-active-transport)
+and [6.4, "ATP: Adenosine Triphosphate"](https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate).
 
 ## Figure provenance before the course pass
 

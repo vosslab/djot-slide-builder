@@ -42,26 +42,32 @@ Look at the tissue model. Where would its descendants be if the growth stayed co
 
 @speaker-notes
 
-Have students point to or name the deeper tissue. The epithelium is the cell layer lining the colon. Use the drawing to find the boundary. We'll look for evidence of movement on the next activity slide.
+Have students point to or name the deeper tissue. The epithelium is the cell layer lining the colon. Use the drawing to find the boundary. We'll return to the boundary after tracing how the cells are related.
 
 === layout: two-panels
 
 # One Lineage, Different Descendants
 
-
 @left
 
-- Changes in DNA and gene expression can build up over several steps. Descendants can differ from one another.
-- Cells that divide more or survive longer can leave a larger share of the descendants.
-- What happened to the proportions of the two cell groups?
+Trace the lineage in this model. Where does mutation 2 first appear? Which cells inherit both mutations?
+
+Both branches divide equally often. If cells with both mutations die less often, what happens to their share of the tumor? Why?
+
+=> appear
+One cell along the dashed arrow gains mutation 2. Its daughters inherit both. Their share rises because they survive at a higher rate.
 
 @right
 
-![Two groups of tumor cells change in proportion as the tumor grows.](assets/lect23c-cancer_2_spread/spread23-tumor-subpopulations.svg)
+![In this tumor model, a dot marks mutation 1 and a diamond marks mutation 2. Solid arrows connect parent cells and daughters. The starting cell and both daughters have a dot. A dashed arrow follows the lower daughter over time to the same cell with a dot and a diamond. Its two daughters have both marks. The upper branch keeps the dot alone. All cells stay above the tissue boundary.](assets/lect23c-cancer_2_spread/branch-within-tumor.drawn.svg)
 
 @citation
 
-[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
+[NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer). Fred Bunz, _Principles of Cancer Genetics_ (2008), ch. 1.
+
+@speaker-notes
+
+Introduce the solid arrows as links from parents to daughters. Give students 25 seconds to mark or name the first cell with both symbols and write their prediction. Take 15 seconds to compare with a partner or explain and revise solo. Reveal and trace the dashed arrow and the next two solid arrows. More of the cells with both mutations survive, so they become a larger share as the survival difference continues. Point to the intact boundary. The arrows supply the cell history in this model. To establish ancestry from tissue samples, we'd need additional evidence. Use about one minute here.
 
 === layout: one-panel
 
@@ -198,7 +204,7 @@ A T cell can recognize a target and still receive a signal that restrains it. PD
 
 @body
 
-- Cells in a growing tumor can behave differently. Cells that divide more or survive longer can leave more descendants.
+- A new mutation can arise in one cell and pass to its descendants. A branch that divides more often or survives better can make up more of the tumor.
 - Crossing into nearby tissue shows invasion. A blood sample can show that tumor cells reached circulation. Growth of the same lineage at a distant site shows metastasis.
 - A T cell can recognize a target and still receive a signal that weakens its response.
 
@@ -233,7 +239,7 @@ In class, close on Key Takeaways. These next pages are for independent reading a
 
 @speaker-notes
 
-The sketch shows a general rise in cancer incidence with age. It uses no numeric data. In the tissue model, descendants expand within the epithelial boundary and a subset acquires another change. Changes can accumulate in different orders in different cancers.
+The sketch shows a general rise in cancer incidence with age. It uses no numeric data. Apply the lineage model from slide 4 to the rightmost tissue sketch. Which cells represent the branch that carries both changes? Trace the intact boundary under them. The sections depict one possible history. Changes can accumulate in different orders in different cancers.
 
 === layout: one-panel
 

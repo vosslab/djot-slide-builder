@@ -68,13 +68,23 @@ concepts 10.3-10.5, and Alberts et al., *Molecular Biology of the Cell*, chapter
 level and scientific checks. The entries under "Earlier Refresh Record" describe the earlier
 sequence and slide numbers. Use the headings here to locate the current placements.
 
-- **14B, Where Does The Electron Go?** The original BIOL 301 vectors
-  `electron-linear.drawn.svg` and `electron-cyclic.drawn.svg` now also appear together.
-  The figure paths trace electrons to NADPH or back to PS I in the same orientation. The
-  neighboring timed prompt asks why cycling can build the gradient without net NADPH or
-  O&#x2082; from that route. The original individual, comparison, and revision times remain 45,
-  60, and 30 seconds. The complete drawings remain singly in the study section. The
-  linear-flow artwork also remains in 14D's study section.
+- **14B, Where Does The Electron Go? (slide 4).** Use the original course vector
+  `electron-linear.drawn.svg` for a water-to-NADP+ trace. Give 25 seconds to write,
+  10 to compare or check, then 5 to revise after the oral key. Follow water to PS II, its
+  primary acceptor, plastoquinone, the cytochrome complex, plastocyanin, PS I, its primary
+  acceptor, ferredoxin, and NADP+ reductase to NADP+. Mark the light inputs that excite
+  reaction-center electrons at PS II and PS I. This replaces the narrated trace.
+- **14B, Feedback: B) ATP only (slide 6).** Keep slide 5's 45/60/30-second BPQ and show
+  the original course `electron-cyclic.drawn.svg` with slide 6's feedback. Reveal
+  the PS II-absent case. Give 20 seconds to mark the surviving path and predict the
+  products, 10 to compare or explain, and 10 to revise after the key. Light still drives
+  PS I, and electrons return from ferredoxin through plastoquinone, the cytochrome complex,
+  and plastocyanin. The gradient supports ATP synthesis. Water oxidation and O2 output
+  cease, and the model has no net electron supply for sustained NADPH production.
+  Use the previous route-comparison time. 14C follows the gradient through ATP synthase.
+  Both drawings remain in 14B's study section, and 14D retains the linear drawing.
+  Lodish et al., *Molecular Cell Biology*, 9th ed. (2021), section 12.9, Figures 12-34 and
+  12-39, supports both routes.
 - **14C, Proton Gradients Drive ATP Synthesis In Both Organelles.**
   `assets/lect14c-photo5-chemiosmosis/refresh/chemiosmosis-organelles.drawn.svg`
   is a December 23, 2026 Codex revision of the course's existing
@@ -99,13 +109,20 @@ sequence and slide numbers. Use the headings here to locate the current placemen
 - **14D, Carbon-Balance Check through The Score.** The preexisting course-authored blank and
   completed cycle drawings remain a matched pair. Native fill-in lines distinguish G3P that
   leaves from G3P that stays. Native feedback gives 18 C total, 3 C exported, and 15 C retained
-  to regenerate 3 RuBP. Show the detailed partition diagrams after the timed response. Native
-  bookkeeping distinguishes six ATP and six NADPH for reduction from three ATP for
-  regeneration. [OpenStax, section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).
-- **14E, How Does A Saguaro Save Water? and Choose a Strategy for Each Garden Plot.**
-  `assets/lect14e-photo7-c3_c4_plants/refresh/saguaro.jpg` replaces the OpenStax Figure
-  8.20 photograph at both locations. Wikimedia served the 1280 x 1280 aspect-preserving
-  JPEG rendition. The course copied it without additional edits and credits resizing adjacent
+  to regenerate 3 RuBP. Show the detailed partition diagrams after the timed response.
+  [OpenStax, section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).
+- **14D, The Score (slide 8).** In place of the narrated tally, give 20 seconds to compute the
+  totals from the editable table, 10 to compare or check each factor, and 10 to revise after the
+  reveal. Follow the carbon counts on slides 4-6 and the reduction model on slide 7. Three RuBP
+  bind one CO2 each. Six 3-PGA each use one ATP and one NADPH. Regenerating three RuBP uses three
+  more ATP. The totals are 3 CO2, 9 ATP, and 6 NADPH per net G3P. Unit 2 practice p. 29 asks
+  students to apply the tally with an ATP limit. Lodish et al., *Molecular Cell Biology*,
+  9th ed. (2021), section 12.10, Figure 12-40, gives the accounting for six turns and two net G3P.
+- **14E, How Does A Saguaro Save Water? and Which Strategy Fits Each Plot?**
+  `assets/lect14e-photo7-c3_c4_plants/refresh/saguaro.jpg` appears on slides 8 and 11.
+  The photograph replaced OpenStax Figure 8.20. The garden plot activity shows it on the
+  feedback slide after students commit to their predictions. Wikimedia served the 1280 x 1280
+  aspect-preserving JPEG rendition. The course copied it without additional edits and credits resizing adjacent
   to each placement. The source author requests the visible credit "Matthew T Rader,
   MatthewTRader.com, License CC-BY-SA." The CC BY-SA 4.0 license and creator record were checked
   December 23, 2026. The source and subject title is *A large cactus (Carnegiea gigantea)
@@ -123,6 +140,15 @@ sequence and slide numbers. Use the headings here to locate the current placemen
   The feedback traces the gases through the open pore. Arrow lengths are qualitative.
   Campbell *Biology*, 12th ed., concept 36.4, describes the joined tips and the way turgid
   guard cells bow outward. All contours and annotations were drawn for these slides.
+- **14E, A Hot Afternoon With The Stomata Closed (slide 3).** Keep the 30-second prediction
+  and ask students to compare or check their reason. With fixation ongoing and O2 steady in the
+  model, closing the pores lowers CO2 and the CO2:O2 ratio. Slide 4 checks the gas exchange.
+  Slide 5 checks the greater share of oxygenation relative to carboxylation. Ask students to
+  correct their predictions, then apply the same comparison to C4 and CAM on slides 10-11.
+  Lodish et al., *Molecular Cell Biology*, 9th ed. (2021), section 12.10, describes the competing
+  reactions. Lars Olof Bjorn and Govindjee, "Evolution of Photosynthesis," in *Photobiology*,
+  2nd ed. (2008), sections 12.10-12.11 and the preceding text, connects this competition to C4
+  and CAM.
 
 ## Proton routes and pH
 
@@ -147,6 +173,30 @@ Problems, `problems/biochemistry-problems/buffers/ph_h_concentration_ratio.py` (
 content CC BY 4.0; see the Biology Problems repository README). The pH 6 versus pH 8 example
 applies the tenfold [H+] change per pH unit: a two-unit difference gives a 100-fold concentration
 ratio. That concentration ratio does not state a membrane voltage.
+
+## Objective check 14C
+
+Physical slide 6 uses the lumen-above orientation from slide 5. Students trace two inputs
+of lumen H+ and predict how a leak changes ATP output while electron flow continues.
+Give them 30 seconds to work alone, then let them compare their reasoning or check it on
+their own. One click reveals the sources and the effect of the leak. PSII releases H+ from
+water into the lumen. Plastoquinone picks up stromal H+ and releases it at cytochrome b6f
+on the luminal side. H+ that leaks into the stroma bypasses ATP synthase and weakens the
+gradient. The prompt specifies that the weakened gradient still drives ATP synthesis. After
+students revise, ask which compartment can supply that ATP directly to the Calvin cycle. Use
+the comparison data in Unit 2 practice for a second prediction check.
+
+[The thylakoid cross section](assets/lect14c-photo5-chemiosmosis/thylakoid-proton-routes.drawn.svg)
+is original BIOL 301 course artwork by Codex. One wall of the cutaway shows the simplified
+proton routes in a lipid bilayer. Protein placement and spacing are schematic. Solid arrows
+show H+ movement and the dashed arrow marks the bypass. The diagram focuses on proton
+movement, with the full electron route available in the study slides.
+
+Harvey Lodish et al. (2021), *Molecular Cell Biology*, 9th ed., section 12.9, stages 1-3
+and Figure 12-34, supports the proton routes and ATP synthase mechanism. The glossary entry
+"uncoupler" describes gradient dissipation in thylakoids. Elizabeth F. Barkley and Claire
+Howell Major (2018), *Interactive Lecturing: A Handbook for College Faculty*, technique 19,
+"Think-Pair-Share," informed the individual response before comparison.
 
 ## Earlier Refresh Record
 
@@ -201,7 +251,8 @@ The next pH prompt adapts a Biology Problems concentration-ratio generator; see
 reduce ATP?" case and its worked answer are in [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md)
 and [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md).
 
-Current Djot source slide 6 is the proton-leak question. Slide 9 places `openstax-figure-8-17.jpg`,
+Current Djot source slide 6 checks both proton inputs and the effect of a proton leak.
+See [Objective check 14C](#objective-check-14c). Slide 9 places `openstax-figure-8-17.jpg`,
 the unchanged OpenStax Figure 8.17, with its slide credit (Rao, Ryan, and Fletcher; CC BY-NC-SA 4.0).
 Slide 10 places the OpenStax Figure 8.6 image. The historical PDF was used to check sequence and
 context.
@@ -317,11 +368,14 @@ It does not detail C3/C4 pathways or photorespiration, or verify the legacy 50% 
 estimate. Those topics remain supplemental. The activity uses conditional predictions and makes
 no universal yield ranking. No close, ready-to-use photosynthesis BPQ match was found.
 
-"Choose a Strategy for Each Garden Plot" takes 60 seconds for individual written commitment
-and 90 seconds for partner comparison, followed by revision or defense. Adjacent "Worked
-Prediction" feedback preserves conditional reasoning about water and temperature rather than
-implying a universal C3/C4 yield ranking. Barkley and Major's question sequence grounds
-individual commitment, discussion, and revision.
+"Choose a Strategy for Each Garden Plot" uses an editable, single-panel prompt. Give 60 seconds
+to write both predictions and 45 seconds to compare with a partner or review them independently.
+"Which Strategy Fits Each Plot?" pairs the saguaro photo with the feedback. C4 separates
+capture and release across cell types and spends extra ATP to concentrate CO2. CAM separates
+capture and release between night and day. It saves water, and its overnight storage capacity
+can limit carbon gain. Give students a chance to revise or defend one choice. Ask when C3 would
+help as an oral follow-up. Barkley and Major's question sequence grounds individual commitment,
+discussion, and revision.
 
 The earlier reviewed artwork references were `c4-spatial-capture.drawn.svg` on source slides 7-8,
 `zea-leaf-bundle-sheath-400x-bcc.jpg` on slide 9,

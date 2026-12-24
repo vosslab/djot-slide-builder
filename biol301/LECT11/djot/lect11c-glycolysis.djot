@@ -25,7 +25,7 @@ Set up AV.
 - Trace glucose to pyruvate through the ten reactions of glycolysis.
 - Count ATP used, ATP made, and NADH formed per glucose.
 - Explain how GAP oxidation forms NADH, which carries high-energy electrons.
-- Predict how ATP and ADP regulate glycolysis through PFK.
+- Use ATP and ADP levels to predict PFK activity. Explain ATP's two roles.
 
 @citation
 
@@ -195,12 +195,23 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-- Phosphofructokinase (PFK) catalyzes step 3. This is the main rate-limiting control step.
-- High ATP slows PFK. High ADP signals energy demand and favors PFK activity.
+![At the catalytic site of PFK, ATP donates a phosphate to fructose 6-phosphate. Excess ATP also binds a separate allosteric site, weakening fructose 6-phosphate binding.](assets/lect11c-glycolysis/pfk-atp-roles.drawn.svg)
+
+Step 3 is the main control point. Both cells have enough ATP for catalysis. Hold other conditions equal.
+
+Predict which cell has faster PFK, one rich in ATP or one with less ATP and more ADP. Use the figure to explain ATP's two roles.
+
+=> appear
+
+The high-demand cell has faster PFK. More ADP is the clue. ATP donates phosphate. Excess ATP binds a second site and weakens sugar binding.
+
+@citation
+
+Original BIOL 301 course illustration. Lodish et al., *Molecular Cell Biology*, 9th ed., Section 12.2.
 
 @speaker-notes
 
-Connect this control point to the second ATP investment. The pathway can slow when the cell already has abundant ATP.
+Point to the catalytic site for the second ATP investment. Give 20 seconds to write a prediction and explain ATP's two roles. Give 15 seconds to compare with a neighbor or check the reason solo. Reveal the answer and give 10 seconds to revise. In this comparison, more ADP suggests higher ATP demand. Both cells can supply catalytic ATP. Less ATP occupies the allosteric site in the high-demand cell. When ATP builds up, it slows the pathway that makes more ATP.
 
 === layout: one-panel
 
@@ -283,7 +294,11 @@ Original BIOL 301 structure drawings. Question adapted from Neil R. Voss, [Biolo
 
 @speaker-notes
 
-GAPDH stands for glyceraldehyde-3-phosphate dehydrogenase. It is a protein example in the BIOL 301 semester-long sequencing project. Give students 20-30 seconds to write the abbreviations in order with arrows and circle the arrow where NADH forms. The order is GAP, 1,3-BPG, then 3-PG. At the first arrow, GAPDH oxidizes GAP to 1,3-BPG as NAD^+^ is reduced to NADH.
+GAPDH stands for glyceraldehyde-3-phosphate dehydrogenase. It is a protein example in the BIOL 301 semester-long sequencing project. Give students 20-30 seconds to write the abbreviations in order with arrows and circle the arrow where NADH forms.
+
+Before the reveal, ask aloud: "At your circled arrow, which molecule gives up electrons? Which accepts them, and which carries them away?" Give 15 seconds to jot the three names. Give 10 seconds to compare or check the reasoning solo.
+
+Reveal the order. GAP loses electrons. NAD^+^ accepts them and becomes NADH. NADH carries those high-energy electrons, which can later reach the electron transport chain. Give 5 seconds to revise a label at the circled arrow.
 
 === layout: one-panel
 
@@ -331,11 +346,11 @@ Ask every student to write the five totals before pairing. Listen for students w
 | --- | --- | --- | --- | --- | --- |
 | Total | 6 | 12 | 6 | 6 | 6 |
 
-Subtract ATP used from ATP formed: 12 - 6 = 6 net ATP. Do not add the investment to the payoff.
+12 ATP formed - 6 ATP used = 6 net ATP.
 
 @speaker-notes
 
-Have students revise their first line. During the payoff phase, two glyceraldehyde-3-phosphate molecules are oxidized per glucose. Ask how that gives six NADH for three glucose molecules.
+Have students revise their first line. Subtract the 6 ATP because the cell spent them before the payoff. During the payoff phase, two glyceraldehyde-3-phosphate molecules are oxidized per glucose. Ask how that gives six NADH for three glucose molecules.
 
 === layout: one-panel
 
@@ -363,7 +378,7 @@ This is a bookkeeping model, not a claim that cells normally stop exactly one br
 
 @speaker-notes
 
-Assign the next Study Route for quiz preparation. It covers the redox review, all ten glycolysis steps, and structure matching. For the live close, jump to Summary.
+Assign the next Study Route for quiz preparation. It covers the redox review, all ten glycolysis steps, and structure matching. For the live close, jump to Key Takeaways on slide 105.
 
 === layout: section
 
@@ -371,7 +386,7 @@ Assign the next Study Route for quiz preparation. It covers the redox review, al
 
 @speaker-notes
 
-These are the full redox review, individual pathway steps, and molecule-matching activity for independent study. Jump to Summary for the live close.
+These are the full redox review, individual pathway steps, and molecule-matching activity for independent study. Jump to Key Takeaways on slide 105 for the live close.
 
 === layout: one-panel
 hidden: true
@@ -1014,9 +1029,9 @@ Original BIOL 301 course illustration.
 
 @body
 
-- In groups of 2 or 3, draw and label all 11 glycolysis molecules in order.
-- Each group will be assigned 2 steps to explain on the projector.
-- Hints: count carbons and phosphates. Work backward from pyruvate. DHAP becomes GAP.
+- Draw and label all 11 glycolysis molecules on your own. Show their order and the DHAP-to-GAP branch.
+- Check your order on slide 96. Match the structures on slides 97–99, then check your drawings against the keys on slides 100–102.
+- Count carbons and phosphates. Work backward from pyruvate if you get stuck.
 
 === layout: one-panel
 
@@ -1236,7 +1251,7 @@ Compare each structure with your drawing.
 - Ten reactions turn one glucose into two pyruvate.
 - Glycolysis spends 2 ATP and makes 4. The net gain is 2 ATP per glucose.
 - Two GAP molecules give electrons to NAD^+^, forming 2 NADH per glucose.
-- High ATP slows PFK, the main control point (step 3). High ADP favors PFK activity.
+- PFK uses ATP in step 3. Excess ATP inhibits PFK. More ADP can signal high ATP demand.
 - Enolase makes PEP (step 9). Pyruvate kinase uses PEP to make ATP (step 10).
 
 === layout: theend

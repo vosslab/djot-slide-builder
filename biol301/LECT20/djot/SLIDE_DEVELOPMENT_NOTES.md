@@ -193,9 +193,10 @@ credits; the crop retains the scale bar. Slide 34's PDB rendering is separate fr
 Source slide 17 uses OpenStax *Biology 2e* Figure 15.11 by A. Rao, K. Ryan,
 S. Fletcher, and A. Tag, Texas A&M University. [Section 15.4](https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes).
 Source slide 50 formerly used OpenStax Figure 16.11. [Section 16.5](https://openstax.org/books/biology-2e/pages/16-5-eukaryotic-post-transcriptional-gene-regulation).
-Both are CC BY-NC-SA 4.0. Figure 15.11 retains its visible credit. The former Figure 16.11 illustrates
-exon omission while retained exons stay ordered; it does not establish that every product is
-functional. On 2026-12-23 the then-active 16.11 JPEG was compared byte for byte with the original
+Both are CC BY-NC-SA 4.0. The former slide 8 use of Figure 15.11 carried visible credit.
+The former Figure 16.11 illustrates exon omission while retained exons stay ordered. It does not
+establish that every product is functional. On 2026-12-23 the then-active 16.11 JPEG was compared
+byte for byte with the original
 image linked by the OpenStax section page (`/apps/archive/20260604.144757/resources/` followed
 by `becb64c82af9cdb46aaf0879035b9c038425e930`): both have SHA-256
 `cd995952516034443ebf5b3ad1c1dab8fb7dde52c15e95e8e2218619cb627920`; no image change was made.
@@ -223,6 +224,31 @@ The capping and 3' end-processing slides distinguish early 5' capping from later
 
 The historical human gene-count slide uses a native table of selected estimates reported by Pertea and Salzberg (2010), including 6,700,000 in 1964; the former chart gave 670,000 and spaced dates evenly despite uneven intervals. The historical estimates changed, not the genes themselves. It provides a bridge from gene-count estimates to the question of how alternative splicing contributes to protein diversity. Before the five-exon model, source slide 50 used OpenStax Figure 16.11, recovered from `biol301/old/OpenStax/biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation.docx`, member `word/media/rId23.so` (JPEG, 544 x 155; SHA-256 `cd995952516034443ebf5b3ad1c1dab8fb7dde52c15e95e8e2218619cb627920`). Its two messages retain exons 1-2-3 and 1-3-4 in order. The former visible credit read "OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org." The original image asset remains in the folder. The example shows exon omission and retained-exon order; it does not imply that all introns are removed in every case or that mRNA patterns alone establish functional proteins. Figure 16.11 supplemented the lecture's core OpenStax section 15.4 mapping.
 
+
+## Objective check 20C
+
+Physical slide 8, "Build the Mature Message," starts with a capped pre-mRNA before splicing,
+cleavage, and tail addition. Students sketch or type the mature RNA and mark the early cap
+and post-cleavage tail. The intron lies between the two exon boxes, while the separate
+cut site lies just after the exonic 3' UTR. The mature message joins the exons and retains both
+UTRs and the early cap. Cleavage separates the RNA beyond that site, and the cell adds a
+non-templated poly(A) tail at the new 3' end. Slide 9 follows with Neil R. Voss's CC BY 4.0
+mature mRNA regions diagram, a note on UTR function, and its 30-second UTR check. Slides 10-12
+show how the exon junction forms. Students next apply the order rule on BPQ slides 15-16.
+
+Allow 30 seconds to draw or type, then 15 seconds to compare with a partner or check the reason
+for one boundary or end label. Reveal the key and use 15 seconds to trace the joined exons,
+point to where the tail starts, and have students revise one feature.
+Cover the endpoint introductions on slides 6-7 in a single 25-30 second pass to make room for
+the prediction within the 45-minute block.
+
+The [editable precursor drawing](assets/lect20c-rna_processing/precursor-to-message.drawn.svg)
+is original BIOL 301 artwork created with OpenAI Codex. It replaces the live placement of
+OpenStax Figure 15.11, whose source asset remains in the deck directory. Concept verification
+used Robert F. Weaver, *Molecular Biology*, 5th ed. (2012), Figure 3.20 for coding and untranslated
+regions, section 14.1, "RNA Splicing," for exon joining, section 15.1, "Cap Synthesis," for early
+capping, section 15.2, "Basic Mechanism of Polyadenylation," Figure 15.12, for cleavage and tail
+addition, and section 25.3, "Finding Regulatory Motifs in Mammalian Genomes," for 3' UTR roles.
 
 ## April 8 course-design pass
 

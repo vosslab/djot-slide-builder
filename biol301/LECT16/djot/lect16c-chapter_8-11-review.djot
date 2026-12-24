@@ -32,12 +32,12 @@ OpenStax, _Biology 2e_, selected topics from chapters 6-9.
 
 @body
 
-Mark A, B and C *accurate* or *needs repair*. Explain one cause and effect for each. For D, name both messengers and check the claim. *Write for 4 min. Compare or underline your evidence for 3 min.*
+Which claims need repair? Explain each. Use clues in A, B and D. Name both messengers in D. *Write for 4 min. Compare or check for 3 min.*
 
 {table-style=standard}
-| Item | Claim |
+| Item | Case and claim |
 | --- | --- |
-| A | An enzyme speeds a reaction by making its &#916;_G_ more negative. |
+| A | The reaction reaches the same equilibrium sooner with an enzyme. The enzyme must make &#916;_G_ more negative. |
 | B | Leaky mitochondria still consume O~2~, so ATP output must still be high. |
 | C | Light reactions make ATP and NADPH. The Calvin cycle uses them to reduce fixed carbon to G3P. |
 | D | Epinephrine binds a GPCR, then cAMP rises inside. Even if PKA stays inactive, the usual PKA-dependent response must happen. |
@@ -48,22 +48,36 @@ Messengers in D adapted from [Neil R. Voss, Biology Problems](https://biologypro
 
 @speaker-notes
 
-After 4 minutes of writing and 3 minutes of comparing, tally answers to A, B, and D by hands, chat, or paper. Spend the most time sketching the mechanism students missed most often. For C, check that students can explain how the light reactions supply the Calvin cycle. Pause here in the recording.
+After 4 minutes of writing and 3 minutes of comparing or checking alone, tally answers to A, B, and D by hands, chat, or paper. Ask students to point to the words in the case that support each reason. Spend the most time sketching the mechanism students missed most often. For C, check that students can explain how the light reactions supply the Calvin cycle. Pause here in the recording.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # Repair the Causal Links
 
-@body
+@left
 
-- A. An enzyme lowers the activation energy. The starting and ending free energies stay the same.
-- B. O~2~ use tracks electron transfer. Proton leakage can weaken the gradient and lower ATP output.
-- C. Accurate. ATP and NADPH from the light reactions help produce G3P from fixed carbon.
-- D. Epinephrine is first. cAMP is second. A response that requires active PKA fails when PKA stays inactive.
+- *A.* Same equilibrium, same &#916;_G_ at a given composition. A lower barrier explains the faster rate.
+- *B.* O~2~ use tracks electron transfer. A proton leak can weaken the gradient and lower ATP output.
+- *C.* Accurate. ATP and NADPH from the light reactions help produce G3P from fixed carbon.
+- *D.* Epinephrine is first. cAMP is second. The PKA-dependent response fails if PKA stays inactive.
+
+@right
+
+![Two states of the same pump. ATP's terminal phosphate moves onto the pump and ADP departs. The new shape opens to the side with more ions and releases the tracked ion.](assets/lect16c-chapter_8-11-review/pump-coupling-work.drawn.svg)
+
+ATP hydrolysis &#8722;7.3. Uphill work +5.0.\
+kcal/mol of cycles (one ATP per cycle)
+
+Find net &#916;_G_. Is pumping favored? Point to the link.
+
+=> appear
+*&#8722;2.3.* The coupled cycle is favorable. Phosphate reshapes the pump. A separate ATPase leaves uphill work at +5.0.
 
 @speaker-notes
 
-For the item students missed most, ask them to explain one cause and effect and name one observation that would test it. In B, the proton gradient can weaken and ATP output can fall even while the respiratory chain transfers electrons. The setup leaves the exact change in oxygen use open. In D, focus on the response that needs PKA. cAMP can also act on other targets.
+Check the four diagnostic claims. For A, ask which clue tells you about rate and which tells you about equilibrium. Compare the same starting conditions. The enzyme lowers the activation barrier and the equilibrium composition stays the same. In B, the proton gradient can weaken and ATP output can fall while the respiratory chain still transfers electrons. The exact change in oxygen use is open. In D, focus on the response that needs PKA. cAMP can also act on other targets.
+
+Use the pump as a short application during this debrief. Give 20 seconds to add the signed changes, decide whether pumping is favorable, and point to the shared step. Give 10 seconds to compare with a neighbor or check the sketch on their own. Ask whether a separate ATPase nearby could drive this pump. Click to reveal and let students revise their line. Follow the diamond from ATP onto the pump. The pump changes shape and moves the ions, then releases phosphate and resets later. This is the one-ATP model from Lecture 10B. A single marked ion stands for the transport work, and both values apply to the same conditions. An ATPase elsewhere gives the pump no drive for that uphill work. For the diagnostic item students missed most, ask for a cause, effect, and an observation that would test the link during the existing study-figure review.
 
 === layout: one-panel
 

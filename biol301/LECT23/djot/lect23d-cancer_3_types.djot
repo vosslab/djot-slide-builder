@@ -113,7 +113,7 @@ Have students add the last line to their case notes after checking the seven ans
 
 U.S. rates per 100,000, 2013-2017. Projected invasive cases, 2021.
 
-Mark the groups, years, and rate denominator.
+Mark the groups, years, and rate unit. Why can't the breast cancer rate give the 2021 total? Use the group, years, and age mix.
 
 @citation
 
@@ -121,7 +121,7 @@ Siegel RL, et al. Cancer Statistics, 2021. _CA Cancer J Clin._ 2021 Jan;71(1):7-
 
 @speaker-notes
 
-Have students mark the table or write the answers down. Read the denominators from the sex column. The breast rate uses females, the prostate rate uses males, and the lung and bronchus rate uses both. The 2021 projections count invasive cases and round to the nearest 10. Population size and age structure affect those counts.
+Have students write a reason during the table comparison. Ask them to point to the sex group, year, and rate unit. Let them compare answers or check their own before advancing. The 2021 projections count invasive cases and round to the nearest 10.
 
 === layout: one-panel
 
@@ -130,12 +130,12 @@ Have students mark the table or write the answers down. Read the denominators fr
 @body
 
 - The female breast rate is 126.0 per 100,000 females in 2013-2017. The lung and bronchus rate uses both sexes.
-- The table's counts project cases for 2021. They depend on population size and age structure.
-- Which measure would you use to estimate the total number of diagnoses across the country?
+- The age-adjusted rate uses a standard age mix. The projected count estimates the 2021 total.
+- To estimate that total from rates, use the 2021 rates and population sizes for each age group of U.S. females.
 
 @speaker-notes
 
-Use projected counts to estimate total diagnoses. Ask students to read back the year, population group, and unit for each measure.
+Ask students to revise their explanation. Check for U.S. females, 2013-2017 for the rate and 2021 for the count, and the standard age mix used for comparison. Multiplying by the whole U.S. population uses the wrong group. Multiplying by the 2021 U.S. female population still mixes periods and age weights.
 
 === layout: bookend
 

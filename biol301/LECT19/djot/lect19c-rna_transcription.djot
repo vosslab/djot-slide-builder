@@ -198,7 +198,7 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 === layout: two-panels
 
-# *Terminator Sequence*
+# A Bacterial Intrinsic Terminator
 
 @left
 
@@ -206,9 +206,13 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 @right
 
-- This example shows intrinsic termination in bacteria.
-- An inverted repeat in the RNA folds into a hairpin. The U-rich 3&prime; tail pairs with A's on the DNA template.
-- The hairpin and weak U–A pairs help the RNA come free.
+- An inverted repeat in the RNA forms a hairpin. The U-rich tail pairs weakly with the DNA template.
+- The hairpin and weak pairs help free the RNA as copying stops.
+- Back at the promoter, sigma helps bacterial polymerase start. General transcription factors help animal Pol II start.
+
+@speaker-notes
+
+Connect the start to the preceding promoter picture. Here we finish with one kind of bacterial terminator. Follow the hairpin and tail into the free RNA. Bacteria also use other termination mechanisms.
 
 @citation
 
@@ -216,21 +220,29 @@ Conceptual reading: [OpenStax, _Biology 2e_](https://openstax.org/books/biology-
 Access for free at openstax.org.
 Mechanism: [You et al., _Nature_ (2023)](https://doi.org/10.1038/s41586-022-05604-1).
 
-=== layout: one-panel
+=== layout: two-panels
 
+# Compare the Start, Extension, and End
 
-# Cleavage and Release Are Separate
+@left
 
-@body
+*Animal Pol II example*
 
-![Cleavage and polyadenylation of an RNA transcript](assets/lect19c-rna_transcription/tx19-polyadenylation.svg)
+![The pre-mRNA is cut free. Pol II still sits on DNA farther along with the downstream RNA attached.](assets/lect19c-rna_transcription/tx19-polyadenylation.svg)
 
-- RNA polymerase II can keep transcribing after the pre-mRNA is cut free.
-- Termination occurs when the polymerase leaves DNA.
+@right
+
+Name each promoter helper and the growing RNA end. In each figure, does copying stop at main RNA release or later?
+
+=> appear
+
+- Sigma helps bacterial polymerase. General transcription factors help Pol II.
+- Both extend RNA at its 3&prime; end.
+- At the intrinsic terminator, RNA comes free as copying stops. Pol II copies farther after cleavage, then stops.
 
 @speaker-notes
 
-RNA polymerase II continues beyond the cleavage site before release. The downstream RNA is later removed.
+Give 25 seconds to write three short answers. For the last answer, compare when copying stops relative to RNA release in both figures. Give 5 seconds to compare with a partner or recheck the figures alone. Click for the key, then give 5 seconds to revise. Point to Pol II on DNA beyond the cut. The downstream RNA remains attached to Pol II in this snapshot. Pol II copies farther before it stops and leaves DNA. In the intrinsic example, the hairpin and weak U-A pairs help free the transcript as copying stops at the terminator.
 
 @citation
 

@@ -158,18 +158,34 @@ OpenStax, _Biology 2e_, §4.3 (CC BY-NC-SA 4.0); HIF-1/PDK/PDH mechanism: [Kim e
 
 HIF-1 activates PDK; PDK inhibits PDH and limits mitochondrial pyruvate oxidation.
 
-=== layout: one-panel
+=== layout: two-panels
 
-# *Cell Theory*
+# Rebuild the Five Claims of Cell Theory
 
-@body
+@left
 
-- Five parts of cell theory:
-  - Living things are composed of cells.
-  - New cells arise from existing cells.
-  - Cells contain and pass on DNA.
-  - Cells share a similar chemical composition.
-  - Cells carry out life's metabolic processes.
+Write one cell theory claim for each example. Work from memory.
+
+1. Skin tissue under a microscope
+2. A yeast cell buds
+3. A DNA copy in each daughter cell
+4. Water, proteins, and lipids in bacteria and skin cells
+5. Pyruvate oxidation in a mitochondrion
+
+@right
+
+=> appear
+1. Organisms are made of cells.
+2. New cells come from existing cells.
+3. Cells use DNA as hereditary material and pass it on during division.
+4. Cells share a basic chemical composition.
+5. Life's metabolic reactions occur within cells.
+
+@speaker-notes
+
+Give 30 seconds for five short claims without opening notes. Take 15 seconds to compare with a partner or check the claim that was hardest to recall. Ask which detail supports that claim. Reveal the key, then give 10 seconds to revise one claim or add a missing one.
+
+For item 4, name the shared ingredients. For item 5, name where the chemical reaction takes place. The DNA claim describes inheritance in cell lineages. A mature mammalian red blood cell is a specialized descendant that has lost its nucleus.
 
 === layout: section
 
@@ -268,24 +284,28 @@ For similar shapes, surface area per volume decreases as size increases.
 
 @left
 
-Which cell has the greatest SA:V? Take 60 seconds to choose. Take another 60 seconds to compare answers or check your ratios on your own. Then revise.
+Calculate each SA:V with units. Which cell has the greatest ratio?
 
-- A) Cell 1: smallest volume.
-- B) Cell 2: most surface area per volume.
-- C) Cell 3: largest surface area.
-- D) Cell 3: largest volume.
+- A) Cell 1
+- B) Cell 2
+- C) Cell 3
+- D) All three tie
+
+How could the ratio affect exchange? What else would you need to predict the waste-removal rate?
+
+60 s alone. 60 s to compare or self-check.
 
 @right
 
 {table-style=standard}
 | Cell | Volume (&#181;m^3^) | Surface area (&#181;m^2^) |
 | --- | --- | --- |
-| Cell 1 | 9.3 | 26.5 |
-| Cell 2 | 12.2 | 37.1 |
-| Cell 3 | 17.6 | 40.6 |
+| 1 | 9.3 | 26.5 |
+| 2 | 12.2 | 37.1 |
+| 3 | 17.6 | 40.6 |
 
 => appear
-[Answer: B. Compare surface area per unit volume.]{color=red}
+[B) Cell 2, 3.04 &#181;m^-1^. More membrane per volume gives more area for exchange. To predict a rate, also consider the gradient and membrane permeability.]{color=red}
 
 @citation
 
@@ -293,7 +313,7 @@ Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 @speaker-notes
 
-Before discussion, have each student record an answer and calculate all three ratios. Give them 60 seconds to compare reasoning in pairs or check their ratios alone. Then have them revise. Cell 2 has the most area per unit volume. That helps explain exchange. The ratio gives no direct measure of how fast the cell removes waste.
+Give students 60 seconds to calculate all three ratios with units, choose, and note what the ratio tells them. Give another 60 seconds to compare their denominator, units, and exchange explanation with a partner or check on their own. Reveal B and have them revise one line. Cell 2 has less total area than Cell 3 and more area per unit volume. The rate for a particular waste also depends on factors such as the gradient and how the waste crosses the membrane. Work through all three ratios on the next slide.
 === layout: one-panel
 
 # Working Out the Surface-Area-to-Volume Ratios

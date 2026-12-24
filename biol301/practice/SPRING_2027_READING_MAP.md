@@ -71,7 +71,7 @@ Student practice: [Unit 3 practice](UNIT_3_STUDENT.md).
 | Apr 13 | **21C** Translation: tRNA | [15.1](https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code), [15.5](https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis) | 47 |
 | Apr 15 | **22B** Translation: ribosomes | [15.5](https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis) | 48 |
 | Apr 15 | **22C** Stages of translation | [15.5](https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis) | 49 |
-| Apr 15 | **22D** Mutations, part 2 | [14.6](https://openstax.org/books/biology-2e/pages/14-6-dna-repair); [15.1](https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code) (see also) | 50 |
+| Apr 15 | **22D** Mutations and Protein Function | [14.6](https://openstax.org/books/biology-2e/pages/14-6-dna-repair); [15.1](https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code) (see also) | 50 |
 | Apr 15 | **22E** Cancer, part 1: what is cancer? | [10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle), [16.7](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation) (context) | 51 |
 | Apr 20 | **23B** Cancer, part 1 review | [10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle), [16.7](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation) (review from 22E) | 52 |
 | Apr 20 | **23C** Cancer, part 2: spread of cancer cells | [10.4](https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle), [16.7](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation) (background) | 53 |

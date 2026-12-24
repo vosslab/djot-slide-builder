@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1055" height="285" viewBox="7 0 1055 285" role="img" aria-labelledby="title description">
+  <title id="title">Track a glycerol oxygen into an ester</title>
+  <desc id="description">A net condensation model with one glycerol and one fatty acid on the left and one monoacylglycerol and water on the right. A teal star marks the same oxygen before and after the reaction. It lies between a glycerol carbon and hydrogen before, and between the glycerol and fatty-acid carbons after. The other two glycerol hydroxyl groups remain.</desc>
+  <style>
+    text { font-family: 'Atkinson Hyperlegible Next', sans-serif; text-anchor: middle; fill: #333333; }
+    .atom { font-size: 34px; font-weight: 600; }
+    .name { font-size: 26px; font-weight: 700; }
+    .detail { font-size: 20px; fill: #666666; }
+    .bond { fill: none; stroke: #333333; stroke-width: 3; stroke-linecap: round; }
+    .tracked { fill: #00775F; }
+    .operator { fill: none; stroke: #666666; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs>
+    <path id="star" d="M0 -10 2.9 -3.1 10.3 -2.5 4.6 2.3 6.4 9.5 0 5.6 -6.4 9.5 -4.6 2.3 -10.3 -2.5 -2.9 -3.1Z"/>
+    <g id="glycerol-backbone" class="atom">
+      <path class="bond" d="M0 98V121 M0 158V181 M37 78H76 M31 138H68 M37 198H68"/>
+      <text x="0" y="90">CH<tspan font-size="22" dy="7">2</tspan></text>
+      <text x="0" y="150">CH</text>
+      <text x="0" y="210">CH<tspan font-size="22" dy="7">2</tspan></text>
+      <text x="99" y="150">OH</text>
+      <text x="99" y="210">OH</text>
+    </g>
+    <g id="carbonyl" class="atom">
+      <path class="bond" d="M-3 63V39 M3 63V39"/>
+      <text x="0" y="30">O</text>
+      <text x="0" y="90">C</text>
+    </g>
+  </defs>
+  <g id="glycerol">
+    <use href="#glycerol-backbone" x="46"/>
+    <path class="bond" d="M163 78H199"/>
+    <text class="atom tracked" x="143" y="90">O</text>
+    <use class="tracked" href="#star" x="161" y="59"/>
+    <text class="atom" x="218" y="90">H</text>
+    <text class="name" x="123" y="250">Glycerol</text>
+  </g>
+  <path class="operator" d="M255 78H275 M265 68V88"/>
+  <g id="fatty-acid">
+    <path class="bond" d="M325 78H346 M382 78H410 M448 78H471"/>
+    <text class="atom" x="306" y="90">R</text>
+    <use href="#carbonyl" x="364"/>
+    <text class="atom" x="429" y="90">O</text>
+    <text class="atom" x="489" y="90">H</text>
+    <text class="name" x="398" y="250">Fatty acid</text>
+    <text class="detail" x="398" y="271">R = hydrocarbon tail</text>
+  </g>
+  <path class="operator" d="M526 78H591 M579 67L592 78 579 89"/>
+  <g id="monoacylglycerol">
+    <use href="#glycerol-backbone" x="644"/>
+    <path class="bond" d="M761 78H797 M833 78H863"/>
+    <text class="atom tracked" x="741" y="90">O</text>
+    <use class="tracked" href="#star" x="759" y="59"/>
+    <use href="#carbonyl" x="815"/>
+    <text class="atom" x="882" y="90">R</text>
+    <text class="name" x="759" y="250">Monoacylglycerol</text>
+  </g>
+  <path class="operator" d="M927 78H947 M937 68V88"/>
+  <g id="water">
+    <text class="atom" x="1017" y="90">H<tspan font-size="22" dy="7">2</tspan><tspan dy="-7">O</tspan></text>
+    <text class="name" x="1017" y="250">Water</text>
+  </g>
+</svg>

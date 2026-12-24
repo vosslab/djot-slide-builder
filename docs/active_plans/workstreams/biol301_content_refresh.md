@@ -52,7 +52,19 @@ current index. No public-release readiness is established.
 
 ## General biology level review
 
-The only pending content review is calibration of all 25 meetings to local OpenStax objectives and
-critical thinking while preserving course scope and presentation time. Reviewers are assigned across
-meetings 02-05, 06-09, 10-12, 13-16, 17-20, and 21-22 plus 24-26, including 22E/23B, 23C/D, and
-23E. No results are recorded yet.
+The December 24 alignment pass reviewed the current 63 academic masters across all 25 lecture
+days. OpenStax Biology 2e and Campbell 12e serve as benchmarks for a third course in general
+biology. Students explain mechanisms, predict consequences, and interpret figures or data.
+The baseline for this pass had 234 objective bullets over 2,547 physical slides. Teaching edits
+in 55 masters and fit adjustments to existing figure activities in two others retain the slide
+count. The new 22D A-site objective brings the current total to 235 bullets. The earlier closeout
+numbers above record their respective milestones. See the
+[instructor objective review](../../../biol301/OBJECTIVE_REVIEW.md) for current findings and
+`output/biol301_lecture_alignment.html` for the offline instructor reader.
+
+The 22D revision carries the A-site question from 22C into a UGG and UAG comparison, then asks
+students to interpret Glowzyme assay data and choose what to count in cells. The separate 22E
+case uses division and death counts to explain net growth. Open `output/biol301_22d.html` for
+the short walkthrough. The student visual checks are at `output/biol301_visual_checks/index.html`.
+For the current figure collection and credit reconciliation, see the
+[Open Lecture Content workstream](biol301_open_lecture_content.md#course-artwork).

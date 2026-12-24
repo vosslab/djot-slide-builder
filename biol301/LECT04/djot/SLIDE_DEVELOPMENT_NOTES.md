@@ -105,9 +105,9 @@ adaptations use `problems/matching_sets/biochemistry/macromolecules-biol301.yml`
 The archived source `biol301/old/Current-Unit_1-Spring_2024/lect04d-lipid.pdf` provides
 concept and sequence context for glycerol/fatty-acid dehydration (source slide 5),
 saturated/unsaturated fat (slide 10), phospholipid structure (slide 25), and bilayer (slide 27).
-Current slides 27 and 31 use OpenStax Figures 3.19 and 3.20, respectively, to connect the molecular
-views with bilayer orientation in sequence. Figure
-3.19's R is generalized; the slide explicitly identifies choline as the phosphate-attached group
+Physical slide 13 uses OpenStax Figure 3.19 for the molecular views. Study slide 38 uses Figure
+3.20 for bilayer orientation. Figure 3.19's R is generalized. Slide 13 identifies choline as the
+phosphate-attached group
 in the class phosphatidylcholine example and retains the original identifiers for phosphate,
 glycerol, fatty-acid tails, the cis-bond bend, hydrophilic head, hydrophobic tails, structural
 formula, space-filling model, and membrane symbol. Figure 3.20 shows hydrophilic heads meeting
@@ -125,6 +125,29 @@ attribution; neither figure caption names an additional creator. The visible sli
 
 The hydrogenation sequence says high trans-fat intake increases coronary heart disease risk,
 with support from the World Health Organization's [Trans fat fact sheet](https://www.who.int/news-room/fact-sheets/detail/trans-fat/). The feedback notes that margarine formulations vary. No individual health advice is given.
+
+## Objective check 04D
+
+On physical slide 5, students compare packing and predict the relative firmness of otherwise
+similar fats at equal tail length and temperature. Keep the 45-second write and 45-second
+comparison. Slide 6 gives the reason. Straighter saturated and trans-unsaturated tails can
+pack more closely than the cis tail shown. Fats with the straighter tails tend to be firmer.
+Let students revise in the existing 20 seconds. The butter and oil question and practice page 6
+reuse the reasoning. Slide 5 retains OpenStax *Biology 2e* Figure 3.16.
+
+On physical slide 14, students use the existing sketch pause to arrange two layers and explain
+which phospholipid parts face water. They compare or check their reasons before seeing slide 15.
+Heads interact with water on both sides, and tails face inward, reducing their contact with
+water. Students revise their sketch or reason and trace the hydrophobic middle. The original
+BIOL 301 symbol and bilayer cross-section remain on slides 14 and 15. Slide 16 shows that
+the tails can move within that arrangement. The colder-membrane study question applies tail
+shape to fluidity.
+
+George Johnson, *The Living World*, 3rd ed. (2002), section 3.9, "Lipids," Figure 3.23 and
+"Other Types of Lipids," describes close packing in hard fats and nonpolar tails inside a
+bilayer. Harvey Lodish et al., *Molecular Cell Biology*, 9th ed. (2021), section 2.2,
+"Chemical Building Blocks of Cells," describes relative packing and melting under the
+phospholipid bilayer heading near Figure 2-21.
 
 ## [lect04e-protein.djot](lect04e-protein.djot)
 
@@ -214,8 +237,9 @@ against OpenStax section 3.2; no fresh Ferrum render was available. The historic
 estimate has unresolved source and gross/net meaning and is excluded from narration. Slide 9
 instead uses Field et al. (1998) Table 1 historical annual NPP estimates, not gross fixation.
 
-Slides 5 and 6 replace the imported protein-role collages with two labeled 2 by 2 icon sets and
-native role bullets. The original `image_001.jpg` and `image_002.jpg` remain in the assets folder.
+The 04E study slides "Speed, Defend, Store, Carry" and "Signal, Sense, Move, Support"
+replace the imported protein-role collages with two labeled 2 by 2 icon sets and native role
+bullets. The original `image_001.jpg` and `image_002.jpg` remain in the assets folder.
 The six Servier Medical Art source SVGs in the local Bioicons collection are
 `OTHER_REPOS/bioicons/static/icons/cc-by-3.0/Intracellular_components/Servier/enzyme-blue.svg`,
 `OTHER_REPOS/bioicons/static/icons/cc-by-3.0/Blood_Immunology/Servier/antibody.svg`,
@@ -258,11 +282,11 @@ sections 3.1-3.4 continue as the assigned readings. Campbell Biology, 12th ed., 
   named disaccharides retain student-visible review material.
 - **04D** places OpenStax Figure 3.16 in Find the Tail That Bends. It displays 18-carbon
   stearic acid on top, cis oleic acid in the middle, and the straighter trans example at
-  the bottom. The prompt holds length and temperature constant and asks which shapes
-  allow close contact. The same comparison reappears in the butter transfer. The A-G
-  classification uses the same original art on question and key pages. OpenStax Figures
-  3.19 and 3.20 are unchanged. The motion is a course model of tail movement, with the
-  course static cross-section immediately preceding it for a visible still state.
+  the bottom. The prompt holds length and temperature constant and asks students to use
+  tail shape to predict packing and firmness. The same comparison reappears in the butter
+  transfer. The A-G classification uses the same original art on question and key pages.
+  OpenStax Figures 3.19 and 3.20 are unchanged. The course motion shows the tails moving after
+  the static cross-section.
 - **04E** keeps PDB 3PTB active-site binding views visible as different representations of
   the same coordinate model. The A-C ribbon question retains the three previously approved
   RCSB views plus their IDs and adjacent feedback. The quaternary animation uses 2HHB for
@@ -442,3 +466,40 @@ respectively. Browser comparison played both; simultaneous Impress GIF playback 
   association into fibers at low oxygen. The individual choice, comparison, and revision
   follow Barkley and Major (2018), chapter 2, "Asking Students Questions." 22D:10 references
   the same SVG and uses it to reason about the Glu6Val substitution.
+
+## Objective check 04C
+
+On physical slide 5, students sort glucose, maltose, and starch by sugar unit count (15 s).
+They then classify open-chain structures A and B by counting carbons and locating the
+carbonyl (25 s). Give 10 s to compare or explain the two clues and 10 s to revise after
+the answer reveal. A has five carbons and a terminal carbonyl, so it is an aldopentose.
+B has six carbons and an internal carbonyl, so it is a ketohexose. Reconnect the unit count
+to water and the glycosidic linkage from 04B. Apply the classification again to open-chain
+glucose and fructose in the figure on study slide 28.
+
+Mary Ann Clark, Jung Choi, and Matthew Douglas, *Biology 2e* (2018), section 3.2,
+"Carbohydrates," explains the two classification features under "Monosaccharides."
+George Johnson, *The Living World*, 3rd ed. (2002), section 3.8, "Carbohydrates,"
+provides the glucose and polymer context. A. D. Smith et al., eds., *Oxford Dictionary of
+Biochemistry and Molecular Biology*, first revised ed. (2000), confirms the terms in the
+"aldose," "aldopentose," "ketose," and "ketohexose" entries.
+
+`assets/lect04c-carbs/classify-two-sugars.drawn.svg` is an original BIOL 301 course drawing.
+Its condensed structural formulas show connectivity, with stereochemistry unspecified.
+The aligned rows make the carbon positions easy to compare. Geometric double bonds identify
+each carbonyl independently of the accent color.
+
+## Objective check 04E
+
+On physical slide 4, students write two distinct protein jobs and give one example for each
+(15 s). Give 10 s to compare or explain the jobs and 5 s to revise after revealing the two
+examples. Sucrase speeds sucrose breakdown, and hemoglobin transports oxygen. A second
+click introduces the receptor model and its existing 30 s observation question. The next
+slide shows the sucrase reaction. The HbS case on slide 23 revisits hemoglobin.
+
+Mary Ann Clark, Jung Choi, and Matthew Douglas, *Biology 2e* (2018), section 3.4,
+"Proteins," describes catalysis and transport under "Types and Functions of Proteins."
+George Johnson, *The Living World*, 3rd ed. (2002), sections 3.10, "Proteins," and
+23.14, "How Respiration Works: Gas Exchange," describes these roles. J. Stenesh,
+*Dictionary of Biochemistry and Molecular Biology*, 2nd ed. (1989), confirms the
+enzyme specificity in the "sucrase" entry.

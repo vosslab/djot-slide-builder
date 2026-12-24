@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="993" height="295" viewBox="7 1 993 295">
+  <title>Two looped DNA models with the same enhancer-bound activator</title>
+  <desc>In A and B the same activator is bound to an accessible enhancer, and the promoter below it is accessible. A short line joins the activator and Mediator in A. An open space separates the same proteins in B.</desc>
+  <defs>
+    <g id="locus">
+      <rect x="110" y="91" width="106" height="26" rx="9" fill="#80C0FF" stroke="#003366" stroke-width="3"/>
+      <rect x="111" y="223" width="104" height="26" rx="4" fill="#FFD080" stroke="#603C00" stroke-width="3"/>
+      <path d="M19 100 H388 C494 100 494 240 388 240 H19 M19 108 H388 C482 108 482 232 388 232 H19" fill="none" stroke="#0067CC" stroke-width="3.5" stroke-linecap="round"/>
+      <g stroke="#003366" stroke-width="2">
+        <path d="M125 98v12 M137 98v12 M149 98v12 M161 98v12 M173 98v12 M185 98v12 M197 98v12"/>
+      </g>
+      <path id="activator" d="M137 114 H151 L157 119 H173 L179 114 H192         Q208 122 202 138 Q198 147 183 150 Q176 160 163 160 Q150 159 144 151         Q131 148 127 137 Q123 123 137 114Z" fill="#D78DF2" stroke="#460A5C" stroke-width="3" stroke-linejoin="round"/>
+      <path id="mediator" d="M134 195 Q139 182 154 183 Q164 176 177 182 Q191 180 199 190         Q212 192 212 202 Q211 214 198 214 H140 Q123 214 119 204 Q120 197 134 195Z" fill="#80FFE5" stroke="#004D3E" stroke-width="3" stroke-linejoin="round"/>
+      <g fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round">
+        <path d="M163 78 V89 M163 251 V263 M203 135 H234 M214 202 H234"/>
+      </g>
+      <g font-size="27" font-weight="700">
+        <text x="163" y="72" text-anchor="middle" fill="#003366">Enhancer</text>
+        <text x="163" y="287" text-anchor="middle" fill="#603C00">Promoter</text>
+        <text x="246" y="144" fill="#460A5C">Activator</text>
+        <text x="246" y="210" fill="#004D3E">Mediator</text>
+      </g>
+      <text x="356" y="88" font-size="23" fill="#003366">DNA</text>
+    </g>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next,Arial,sans-serif">
+    <path d="M503 13 V280" fill="none" stroke="#CCCCCC" stroke-width="2"/>
+    <g id="case-a">
+      <text x="19" y="34" font-size="33" font-weight="700" fill="#333333">A. Contact</text>
+      <use href="#locus"/>
+      <path d="M163 162 V179" fill="none" stroke="#333333" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="case-b" transform="translate(520 0)">
+      <text x="19" y="34" font-size="33" font-weight="700" fill="#333333">B. No Contact</text>
+      <use href="#locus"/>
+    </g>
+  </g>
+</svg>

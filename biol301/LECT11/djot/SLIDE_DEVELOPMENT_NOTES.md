@@ -44,11 +44,13 @@
 - BPQ match - `problems/multiple_choice_statements/biochemistry/enzyme_inhibitors.yml`.
   The prompt adapts its competitive-inhibitor claim as evidence interpretation, without
   treating rate data as direct proof of binding location.
-- Activity - "Diagnose The Inhibitor" asks students to compare low- and high-substrate product
-  rates for no inhibitor (60, 90) and inhibitor X (30, 90). They record a claim and compare
-  both pairs for 1 minute, then explain the high-substrate result in a 1-minute pair discussion
-  or solo revision. The next slide identifies the pattern as consistent with competitive
-  inhibition and distinguishes the pattern from binding-site evidence.
+- Activity - "Diagnose The Inhibitor" (11B6–8) compares initial rates without X (60, 90) and
+  with X (30, 78) at 1 and 10 mM substrate. Students write a claim using both rows for 1 minute,
+  then compare or revise solo for 1 minute. X lowers the rate by 50% at 1 mM and about 13% at
+  10 mM. This pattern fits competitive inhibition. Students propose separate evidence on slide 8
+  to locate X. The rounded model rates use the same maximum rate (95.29 µmol product/min), with
+  a Michaelis constant of 0.588 mM without X and an apparent value of 2.176 mM with X. The
+  model predicts 78.26 µmol product/min with X at 10 mM substrate.
 - Original Chapter 6 goals - the hidden "OpenStax Chapter 6 Goals" slide preserves the
   original five goal statements on distinguishing pathway and energy terms, thermodynamics,
   free energy and cellular work, ATP, activation energy, and allostery. Slide 2 has focused
@@ -110,7 +112,8 @@
   1,3-BPG as NAD+ is reduced to NADH. The question adaptation credits Neil R. Voss and Biology
   Problems under CC BY 4.0. The structure references and drawing checks are recorded in
   `assets/lect11c-glycolysis/mol11-notes.md`. Speaker notes retain the GAPDH expansion, its
-  BIOL 301 semester-long sequencing project connection, and a 20-30-second timing.
+  BIOL 301 semester-long sequencing project connection, and 20-30 seconds for ordering. The
+  oral follow-through asks for the electron donor, acceptor, and carrier before the reveal.
 - Activity - "Check the Glycolysis ATP Balance" gives a 3-glucose case. Students show ATP used,
   ATP formed, net ATP, NADH, and pyruvate and correct the claim that 6 invested plus 12 formed
   means 18 net ATP. They write for 3 minutes, compare for 3, and revise for 2. Adjacent
@@ -119,6 +122,9 @@
   first-half accounting before the on-click reveal, then check that steps 1 and 3 spend 2 ATP,
   all six carbons are in two GAP, and no payoff ATP has yet been made. The slide's ledger is
   deliberately simplified to carbon and ATP/ADP accounting; it does not balance protons.
+- Study route - 11C29 and 30 send the live class to "Key Takeaways" on 105. During independent
+  study, students draw and label all 11 molecules on 95, compare the pathway order and branch
+  with 96, and try the structure matches on 97–99 before checking their drawings on 100–102.
 - Figures and decisions - the local 2024 PDF supports the original sequence and question/reveal order. Recovered legacy figures remain only where named below; replaced Pearson figures are not the provenance of current art. The molecule-order key retains the DHAP-to-GAP branch. PFK, not enolase, is named as the main rate-limiting control point. The cover maps to OpenStax Chapter 7.
 - Step 9 figure. 11C86 uses `enolase_highlights.drawn.svg`, an original course Ferrum illustration
   of 2-phosphoglycerate dehydration. The 2024 lecture PDF, p. 72, documents the sequence and
@@ -174,6 +180,35 @@
 
 - Transfer - the 11C case and key are in [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md)
   and [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md).
+
+## Objective check 11C
+
+- Physical slide 19 asks students to predict which cell has higher PFK activity. The ATP-rich
+  cell has excess ATP. The high-demand cell has less ATP and more ADP. Both can supply catalytic
+  ATP, and other conditions are held equal. Give 20 seconds to write, 15 to compare or check
+  solo, and 10 to revise after the answer. Students explain the two roles of ATP in step 3.
+  ATP donates a phosphate at the catalytic site. Excess ATP weakens fructose 6-phosphate
+  binding by occupying the allosteric site. The pathway slows as ATP accumulates. The fourth
+  objective on slide 2 and the takeaway on slide 105 use the same model.
+- Concept source. Harvey Lodish et al., *Molecular Cell Biology*, 9th ed. (2021), Section
+  12.2, "The Rate of Glycolysis Is Adjusted to Meet the Cell's Need for ATP," and Figure 12-4.
+  The section explains ATP's two binding sites and describes the electron transfer that
+  forms NADH in step 6. David P. Clark, Nanette J. Pazdernik, and Michelle R. McGehee,
+  *Molecular Biology*, 3rd ed. (2019), chapter 14, "Allosteric Enzymes are Affected by Signal
+  Molecules," describes rising AMP and ADP as low-energy cues. Both texts identify AMP as a
+  positive allosteric effector. The classroom comparison uses ADP as a clue to ATP demand
+  and asks students to explain the difference in PFK activity by the amount of inhibitory ATP.
+- [PFK ATP roles](assets/lect11c-glycolysis/pfk-atp-roles.drawn.svg) is an original, editable
+  BIOL 301 schematic with two pockets on a single enzyme outline. Matching ATP shapes mark
+  the same molecule in both roles. The solid arrow marks phosphate transfer and the dashed
+  arrow marks the allosteric effect on sugar binding. The diagram uses no external artwork.
+- Physical slide 24 retains the BPQ prompt and reveal. Students identify GAP as the donor,
+  NAD+ as the acceptor, and NADH as the carrier, then revise a label on their circled arrow.
+  Allow 30 seconds for the added response, comparison or solo check, and revision. Lecture
+  12B follows those electrons into respiration.
+- Physical slide 27 keeps the three-glucose ledger and gives the net calculation in one line.
+  The speaker notes explain that the 6 ATP are subtracted because the cell already spent them.
+  The full ten-step trace remains on the study route.
 
 
 ## Lecture 11 Course Pass, 2026-12-23

@@ -31,6 +31,28 @@ current exports because a static PDF can show answers immediately. For the commi
 Campbell-to-OpenStax crosswalk, see the
 [general biology chapter mapping](GENERAL_BIOLOGY_CHAPTER_MAPPING.md).
 
+## Learning objectives and practice
+
+BIOL 301 is a third course in general biology. Students use models to explain mechanisms,
+predict what changes, and judge what observations support. The course connects discoveries about
+how cells work to applications in human health. OpenStax Biology 2e and Campbell 12e benchmark
+the level. Assigned reading follows OpenStax.
+
+The December 24 alignment review covers all 63 academic masters and 235 current objective
+bullets, up from 234 before the new A-site objective in 22D. The pass revised teaching in 55
+masters and adjusted the fit of existing figure activities in two others. See
+[OBJECTIVE_REVIEW.md](OBJECTIVE_REVIEW.md) for instructor findings by unit. Open
+`output/biol301_lecture_alignment.html` for the offline instructor reader and
+`output/biol301_visual_checks/index.html` for student practice. The
+[cAMP decay comparison](practice/READ_SIGNAL_DECAY.md) has its own standalone SVG.
+
+On Apr 15, carry the A-site question from 22C70 into 22D3-4. Students compare UGG, which recruits
+Trp-tRNA, with UAG, which recruits a release factor and ends the chain early. In 22D14-18, they
+use a fictional Glowzyme assay to judge activity under the tested conditions. In 22D19, they
+choose what to count in cells. The separate case on 22E3-4 uses division and death counts to
+explain net growth. The 22D live block takes 17 minutes. Open `output/biol301_22d.html` for the short
+walkthrough.
+
 ## Thursday figure activities
 
 Use one graph from a research paper on each of the 12 teaching Thursdays. Each graph connects to
@@ -47,26 +69,26 @@ under **Printable companions** in the local instructor calendar. The optional
 ## Open Lecture Content
 
 One authoritative set of Open Lecture Content spans 63 academic and ten writing masters. The 73
-masters contain 1,388 image placements, including 1,369 visible and 19 hidden. The academic decks
-account for 1,356 placements, including 1,337 visible and 19 hidden. The writing decks add 32
-visible placements. The placements include repeats and use 1,172 distinct asset hashes. The catalog
-has 1,293 evidence components and 101 hashes with multiple components. The 99-source snapshot,
-including the 26 logistics decks, has 3,361 physical slides and 1,518 image placements. The
+masters contain 1,402 image placements, including 1,383 visible and 19 hidden. The academic decks
+account for 1,370 placements, including 1,351 visible and 19 hidden. The writing decks add 32
+visible placements. The placements include repeats and use 1,184 distinct asset hashes. The catalog
+has 1,305 evidence components and 101 hashes with multiple components. The 99-source snapshot,
+including the 26 logistics decks, has 3,361 physical slides and 1,532 image placements. The
 placement reconciliation found no missing, unmatched, stale, or unresolved records.
 
 Each of the 73 decks has a Learning Objectives slide. All 63 academic decks and seven writing
 decks close with Key Takeaways. W4, W5, and W7 end with their own checklists. The local wording
 review is at `output/biol301_bookends.html`.
 
-The December 24 collection contains 159 figure files in 183 placements, including one hidden
-placement, across 177 distinct slides in 42 academic decks and 23 lecture days. It includes 155
-drawn SVGs, three SVGs with embedded images, and one retained transmission electron micrograph as
-a JPEG. Open `output/biol301_artwork/index.html`
+The artwork collection includes 20 new lecture SVGs from the alignment pass. It now contains 179
+figure files in 205 placements, including one hidden placement, across 198 distinct slides in 46
+academic decks and 24 lecture days. It includes 175 drawn SVGs, three SVGs with embedded images,
+and one retained transmission electron micrograph as a JPEG. Open `output/biol301_artwork/index.html`
 to see the figures, credits, and slide locations. Download the files from
 `output/biol301_artwork/editable-figures.zip`. The
 [workstream plan](../docs/active_plans/workstreams/biol301_open_lecture_content.md#course-artwork)
 describes the review and teaching purpose. Keep suitable noncommercial (NC) figures. The current
-placement audit includes 118 visible and four hidden NC uses across 101 distinct hashes. The
+placement audit includes 117 visible and four hidden NC uses across 101 distinct hashes. The
 earlier audit counted 141 visible uses. On 09C:11, students compare K+ movement through the
 channel and pump under the same gradient at 0 mV and identify which arrow needs ATP. Slides
 09C:12-17 show six pump steps based on five conformations, with pauses before Steps 3 and 5.
@@ -82,10 +104,10 @@ models contain no modeled Na+ or K+. The six cutaways use schematic ion symbols.
 `output/biol301_artwork/protein-schematics.pdf`, `output/biol301_artwork/pump-sources.zip`, and
 the worked 8D3W recipe in [BIOCHEMISTRY_IMAGE_TOOLS.md](../docs/slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md).
 
-The three units have 18 illustrated checks in 18 lecture decks. Eight adapt BPQ
-questions and nine are original BIOL 301 cases inspired by textbook learning targets. The
-coordinate-based 09C18 self-check asks students which pump sites are shared and how site III
-changes the charge tally, then reveals feedback. It appears in the offline
+The illustrated knowledge-check packet covers 18 checks in 18 lecture decks across the three
+units. Eight adapt BPQ questions and nine are original BIOL 301 cases inspired by textbook
+learning targets. The coordinate-based 09C18 self-check asks which pump sites are shared and how
+site III changes the charge tally, then reveals feedback. It appears in the offline
 `output/biol301_knowledge_checks/index.html#pump-sites` after 07D and before 11B. Seventeen checks
 fit within live teaching blocks. The 14D18 check is optional after class. Seventeen answers use
 click feedback, with the 22C27 tRNA divider before feedback on 22C28. The 09C18 prompt gives
@@ -221,7 +243,7 @@ Use the [student practice pages](practice/UNIT_3_STUDENT.md) in class and retain
 | [Apr 13](LECT21/djot/SLIDE_DEVELOPMENT_NOTES.md) | [21C](LECT21/djot/lect21c-translation_2-trna.djot) Translation: tRNA | 15.1, 15.5 | 25 | 47. Diagnose a tRNA charging and codon-pairing error (BPQ) |
 | [Apr 15](LECT22/djot/SLIDE_DEVELOPMENT_NOTES.md) | [22B](LECT22/djot/lect22b-translation_3-ribosomes.djot) Translation: Ribosomes | 15.5 | 94 | 48. Trace how a secreted protein enters the ER |
 | [Apr 15](LECT22/djot/SLIDE_DEVELOPMENT_NOTES.md) | [22C](LECT22/djot/lect22c-translation_4-stages.djot) Stages of Translation | 15.5 | 71 | 49. Identify a tRNA that meets pairing and amino-acid requirements (BPQ) |
-| [Apr 15](LECT22/djot/SLIDE_DEVELOPMENT_NOTES.md) | [22D](LECT22/djot/lect22d-translation_5-mutations.djot) Mutations, Part 2 | 14.6; 15.1 (see also) | 41 | 50. Classify codon changes by their peptide outcomes |
+| [Apr 15](LECT22/djot/SLIDE_DEVELOPMENT_NOTES.md) | [22D](LECT22/djot/lect22d-translation_5-mutations.djot) Mutations and Protein Function | 14.6; 15.1 (see also) | 41 | 50. Classify codon changes and plan a comparison of protein activity |
 | [Apr 15](LECT22/djot/SLIDE_DEVELOPMENT_NOTES.md) | [22E](LECT22/djot/lect22e-cancer_1_defined.djot) Cancer, Part 1: What Is Cancer? | 10.4, 16.7 (context) | 26 | 51. Infer checkpoint response from cell-growth evidence |
 | [Apr 20](LECT23/djot/SLIDE_DEVELOPMENT_NOTES.md) | [23B](LECT23/djot/lect23b-cancer_1_defined_review.djot) Cancer, Part 1: Cancer Defined Review | 10.4, 16.7 (context) | 13 | 52. Compare cell counts and evidence for growth outside controls |
 | [Apr 20](LECT23/djot/SLIDE_DEVELOPMENT_NOTES.md) | [23C](LECT23/djot/lect23c-cancer_2_spread.djot) Cancer, Part 2: Spread of Cancer Cells | 10.4, 16.7 (context) | 19 | 53. Order observations of invasion, transport, and secondary tumor |

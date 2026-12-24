@@ -80,14 +80,6 @@ sequence.
   students predict. Barkley and Major (2018), Table 1.2,
   "Examples of Active Learning Methods," provides the think-pair-share / snapshot rationale. One
   hidden source slide (20) remains hidden. The PDF has no physical page for it.
-- 07C9, "Support Outside the Cell," uses the original course schematic `ecm-linkage.drawn.svg`.
-  The simplified drawing shows the intact route from collagen through fibronectin,
-  membrane-spanning integrin, and an intracellular adaptor to actin. Lodish et al.,
-  *Molecular Cell Biology*, 9th ed. (W. H. Freeman, 2021), chapter 20, "Integrating Cells into
-  Tissues," describes these contacts in the text accompanying Figures 20-9 and 20-34.
-  The hypothetical broken-link question draws on Review the Concepts Q13 of the same chapter
-  (`Molecular_Cell_Biology-2021.md:23960`). Students use the intact model for a 20-second diagnosis
-  before the reveal identifies the intracellular connection.
 - The retained bacterial illustration is OpenStax Figure 22.10. Its legacy filename
   `openstax-4-5.jpg` serves as a local identifier.
 - Course-created diagrams by source slide: 8 `bacterial-flagellum.drawn.svg`; 10
@@ -100,6 +92,27 @@ sequence.
 - Course SVGs were normalized and rendered for white-background inspection. External images are
   cited at the active placements; figure-source details above distinguish separate specimens.
 
+### Objective check 07C
+
+- **07C8, Flagella vs. Cilia.** Give 10 seconds to trace or sketch each motion and 10 seconds to
+  compare or self-check. Uncover the labels in the original course `motion-compare.drawn.svg`
+  and show the key. Students correct one motion. The arrows show bacterial rotation, a
+  traveling bend along a eukaryotic flagellum, and coordinated strokes in neighboring cilia.
+  Apply the distinctions again to appendage function in 08B. Alberts et al., *Molecular Biology
+  of the Cell*, 4th ed. (2002), chapter 16, Figures 16-76 and 16-79, supports the comparison.
+- **07C9, Support Outside the Cell.** Give 10 seconds to locate the plant support and 20 seconds
+  to trace the animal linkage, place the break, and explain how both structures support cells.
+  Have students compare or check both diagrams before revealing the keys. The original course
+  `wall-cross-section.drawn.svg` shows the cellulose-reinforced wall that resists expansion.
+  In `ecm-linkage.drawn.svg`, a tug travels from collagen through fibronectin, integrin, and an
+  adaptor to actin. Integrin moves while actin stays still, so either adaptor contact could be
+  broken. Have students revise one link or support claim. Reuse the failure reasoning in 07D.
+- The two checks use the comparison and figure-introduction time within the 14-minute block.
+  Lodish et al., *Molecular Cell Biology*, 9th ed. (2021), chapter 20, Figures 20-9 and 20-34,
+  describes the linkage. The tug case adapts Review the Concepts Q13. Cooper and Hausman,
+  *The Cell*, 4th ed. (2007), chapter 14, describes wall reinforcement and matrix anchoring.
+  Barkley and Major, *Interactive Lecturing* (2018), informs the response sequence.
+
 ## [lect07d-cells_6-junctions.djot](lect07d-cells_6-junctions.djot)
 
 - Reading. OpenStax Biology 2e, Clark, Choi, and Douglas (2018), section 4.6, "Connections between
@@ -111,8 +124,8 @@ sequence.
   structure-function distinction in `problems/matching_sets/cell_biology/intercellular_junctions.yml`.
   Students trace a channel through the cell wall, identify the animal junction that also links
   cytoplasms, and distinguish the imaged structure from movement the TEM does not show. The
-  200 nm scale bars and Leijon et al. (2018) image credit remain. A separate visible line credits
-  the question adaptation to Neil R. Voss, Biology Problems, CC BY 4.0. The 25-second response
+  200 nm scale bars remain. One line credits the question adaptation to Neil R. Voss, Biology
+  Problems, and the image to Leijon et al. (2018), both CC BY 4.0. The 25-second response
   pause includes individual tracing, a quick comparison, and revision before feedback.
 - Activity. "Diagnose The Junction From The Evidence" asks students to distinguish leakage, cell
   separation, and lost communication, then compare and revise before adjacent feedback.
@@ -182,3 +195,40 @@ Slide numbers above refer to the earlier source order. Use slide headings for th
   commit, 10 s to compare or check alone, and 5 s to revise after the reveal. The
   regular route still jumps from Study Reference to Key Takeaways. The response
   sequence follows Barkley and Major (2018), chapter 2, "Asking Students Questions."
+
+## Objective check 07B
+
+Physical slide 6 pairs the existing vesicle track question with an anaphase prediction.
+Students choose which left chromatid loses direct poleward pull and name the gap at its
+kinetochore. Use 15 seconds to write, 10 seconds to compare or check alone, and 5 seconds
+to revise after the reveal. Keep this within the 11-minute lesson. Slides 7 and 8 then
+ask students to locate other mechanical failures from what still works. The 07C cilia
+model gives another opportunity to trace where force is transmitted.
+
+`spindle-attachment.drawn.svg` is original BIOL 301 vector artwork. The two rows hold
+the position of both separated chromatids constant at the instant the left connection
+is lost in B. The drawing emphasizes the kinetochore fibers and simplified poles. Geoffrey M.
+Cooper and Robert E. Hausman, *The Cell: A Molecular Approach*, fourth edition (2007),
+chapter 12, "Chromosome Movement," figure 12.59, describes the shortening of kinetochore
+microtubules during poleward movement in anaphase A. The prediction sequence follows
+Elizabeth F. Barkley and Claire Howell Major, *Interactive Lecturing: A Handbook for
+College Faculty* (2018), chapter 2, "Asking Students Questions."
+
+## Objective check 07D
+
+Physical slide 10 puts both linked credits on one line. Slide 11 returns to the tissue
+failures after the junction instruction on slides 5-10. Give students 30 seconds to
+choose three junctions, explain one structure and identify the path outside the cells.
+During the figure discussion, have them compare a reason or explain it to themselves.
+Reveal the key and have students revise a name or reason. A gap junction passes ions
+between attached heart cells, a tight junction seals the bladder lining's seam, and a
+desmosome helps tissue resist pulling through its intermediate-filament attachments.
+Point to these on `epithelial-junctions.drawn.svg`, the existing BIOL 301 course
+schematic on slide 5. At 09B2, students compare the seam with a tracer path across a
+single plasma membrane. The 20-minute 07D block includes the comparison.
+
+Geoffrey M. Cooper and Robert E. Hausman, *The Cell: A Molecular Approach*, fourth
+edition (2007), chapter 14, "Cell-Cell Interactions," figures 14.23-14.28, distinguishes
+desmosome attachments to intermediate filaments, tight-junction seals and channels
+that link adjacent cytoplasms. See also Clark, Choi and Douglas, *Biology 2e* (2018),
+section 4.6, "Connections between Cells and Cellular Activities."

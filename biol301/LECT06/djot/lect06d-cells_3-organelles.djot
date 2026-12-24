@@ -59,14 +59,18 @@ Ask which parts of the route the enzymes share and where their routes split. The
 
 @body
 
-Bound ribosome / rough ER -> transport vesicle -> Golgi *_cis_* face -> *_trans_* face -> sorted vesicle.
+![A secreted enzyme (circle) and a lysosomal enzyme (diamond) travel inside the rough ER, a vesicle, and the Golgi from cis to trans. At the trans face they enter separate vesicles. One fuses with the plasma membrane and releases the circle outside the cell. The tagged diamond travels through an endosome to a lysosome.](assets/lect06d-cells_3-organelles/golgi-cargo-routes.drawn.svg)
 
-- Secreted enzyme: the vesicle fuses with the plasma membrane and releases the enzyme outside the cell.
-- Lysosomal enzyme: the Golgi sorts this enzyme for delivery to a lysosome, a digestive compartment.
+*Predict.* In this animal cell, untagged cargo is secreted. The lysosomal enzyme enters the ER as usual. Its sorting tag is missing. Mark the first sorting decision that changes. Where will more of the enzyme end up?
+
+=> appear
+*Check.* The _trans_ Golgi sends the untagged enzyme along the default secretion route. More enzyme ends up outside the cell. Less reaches the lysosome.
 
 @speaker-notes
 
-Both enzymes take the same route from the ER to the Golgi. The Golgi sorts each for a different destination. Students can revise their routes after seeing the diagrams. Save the targeting signals and intermediate endosomal steps for later. Use this same outline in 22B and 25B.
+First have students check and revise their two routes. Trace both enzymes inside the rough ER, transport vesicle, and Golgi from the _cis_ face to the _trans_ face. The Golgi sends the tagged enzyme via the endosome to the lysosome. For the other enzyme, vesicle fusion opens the vesicle lumen to the outside.
+
+For the new prediction, give 15 seconds to write and 15 seconds to compare or explain privately. Then reveal the answer and give students 10 seconds to revise the branch on their sketch. The sorting tag matters at the _trans_ Golgi. ER entry still works. Return to ER entry in 22B and cargo routing in 25B.
 
 === layout: one-panel
 
@@ -920,7 +924,7 @@ Find a similar fold in the electron micrograph.
 
 @citation
 
-BIOL 301 course model. Micrograph from [OpenStax, _Biology 2e_](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells), Fig. 4.14, Matthew Britton, scale-bar data by Matt Russell. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
+BIOL 301 model. Matthew Britton (image), Matt Russell (scale). [OpenStax, _Biology 2e_](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
 
 @speaker-notes
 

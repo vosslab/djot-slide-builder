@@ -92,19 +92,22 @@ Trace the arrows from the bound ligand to the receptor, the activated relay, and
 
 Point to ATP becoming ADP and to the phosphate marks beside the active kinases. Follow the dotted arrows back through the phosphatases, which remove phosphate. One active kinase can act on many targets. Adding phosphate can activate or inhibit a target.
 
-=== layout: big-image
+=== layout: one-panel
 
-@image
+# Trace the Kinase Relay
+
+@body
 
 ![Active kinase 3 phosphorylates a target protein, leading to a cellular response](assets/lect15d-cell_comm_3-transduction/kinase-response.drawn.svg)
 
-@caption
+Sketch from receptor to response. Mark kinase targets. Phosphate activates the final target. Predict the response if a phosphatase keeps it dephosphorylated.
 
-*Target response:* active kinase 3 phosphorylates a target protein, which contributes to a cellular response.
+=> appear
+Receptor &rarr; relay &rarr; kinase 1 &rarr; kinase 2 &rarr; kinase 3 &rarr; target &rarr; response. Each kinase phosphorylates its target. Removing the final phosphate lowers target activity and weakens the response.
 
 @speaker-notes
 
-Follow the arrow from active kinase 3. Point to ATP becoming ADP and to the phosphate on the target protein. In this example, phosphorylation activates the target and the cell responds. Remind students that the effect depends on the target protein.
+Give 35 seconds to sketch the relay from the bound receptor and predict the effect of removing the target's phosphate. Give 15 seconds to compare with a partner or check one arrow and its direction alone. Pause the recording before the reveal. Take 10 seconds to show the key and revise a step. Point to ATP becoming ADP and to the phosphate on the target. Ask what removing the inhibitory phosphate on slide 3 does to glycogen synthase. Its activity increases. The direction of the change depends on which protein and site lose phosphate.
 
 === layout: one-panel
 

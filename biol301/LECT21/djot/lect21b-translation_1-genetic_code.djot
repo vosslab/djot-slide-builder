@@ -189,9 +189,29 @@ Wait until everyone has written the sequence and marked the start. Then show the
 
 If someone starts with CCA, ask where AUG sets the frame. Save the Met-Phe case for 21C. The chart tells us the amino acid the codon specifies. The amino acid that the tRNA carries can explain the different product.
 
-=== layout: subsection
+=== layout: one-panel
 
-# Change One Base, Change the Frame
+# Predict the Effect of One Extra Base
+
+@body
+
+One C is inserted just after AUG in this model mRNA.
+
+{table-style=standard}
+| Segment | mRNA (5&prime; to 3&prime;) |
+| --- | --- |
+| Reference | *AUGGAACCUUGGUAA* |
+| Extra C | *AUGCGAACCUUGGUAA* |
+
+Start at AUG. Mark the triplets and translate both strips. Does each strip show an in-frame stop?
+
+*Code key*\
+ACC Thr &middot; AUG Met &middot; CCU Pro &middot; CGA Arg &middot; GAA Glu\
+GUA Val &middot; UAA Stop &middot; UGG Trp &middot; UUG Leu
+
+@speaker-notes
+
+Give students 40 seconds to write or type their answers. Give 15 seconds to compare with a partner or trace the triplet boundaries on their own. Ask what happened to the bases that used to form UAA. Show the feedback and give students a moment to revise.
 
 === layout: one-panel
 
@@ -199,13 +219,18 @@ If someone starts with CCA, ask where AUG sets the frame. Save the Met-Phe case 
 
 @body
 
-![A one-base insertion changes downstream codons and amino acids after the unchanged start codon.](assets/lect21b-translation_1-genetic_code/code21-insertion-frameshift.drawn.svg)
+![First four codons of each strip. Reference AUG, GAA, CCU, UGG gives Met, Glu, Pro, Trp. With an extra C, AUG, CGA, ACC, UUG gives Met, Arg, Thr, Leu.](assets/lect21b-translation_1-genetic_code/code21-insertion-frameshift.drawn.svg)
 
-A one-base insertion shifts the downstream reading frame. That changes later codons. In the new frame, the ribosome may meet a stop somewhere else or find none.
+*Reference.* UAA ends translation after Trp.\
+*Extra C.* GUA adds Val after Leu. One A remains. The strip shows no in-frame stop.
 
 @citation
 
 Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
+
+@speaker-notes
+
+Trace the original UAA. Its U and first A now group with the preceding G to make GUA. The last A falls outside a complete triplet. A stop could occur farther along the mRNA. Ask students to correct any stop they marked in this strip after the insertion. On the next slide, trace how a later deletion brings the old grouping back.
 
 === layout: one-panel
 

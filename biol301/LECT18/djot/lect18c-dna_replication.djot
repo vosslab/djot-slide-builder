@@ -513,17 +513,27 @@ In _E. coli_, MutS recognizes and binds the mismatch. MutL coordinates repair pr
 
 Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # Choose by Location and Timing
 
-@body
+@left
 
-- *New mismatch at the growing tip:* proofreading during copying.
-- *Internal mismatch left after copying:* mismatch repair.
-- *DNA damage such as a UV-linked dimer:* nucleotide excision repair.
+![A shows G opposite T at the growing 3-prime end of new DNA. B shows G opposite T inside new DNA with paired bases on both sides. C shows a solid link joining two neighboring T bases on the same strand.](assets/lect18c-dna_replication/choose-dna-repair.drawn.svg)
 
-To fill a gap, DNA polymerase needs a 3&prime; end it can extend and a template. Which one can be missing at the end of a linear chromosome?
+@right
+
+Match A-C to mismatch repair, nucleotide excision repair, or proofreading. Mark each clue.
+
+=> appear
+
+- *A. Proofreading.* Mismatch at the tip.
+- *B. Mismatch repair.* Mismatch inside new DNA.
+- *C. Nucleotide excision repair.* UV-linked bases on one strand.
+
+=> appear
+
+What can a linear DNA end lack? A template or an extendable 3&prime; end?
 
 @citation
 
@@ -531,7 +541,7 @@ OpenStax, _Biology 2e_, [section 14.6](https://openstax.org/books/biology-2e/pag
 
 @speaker-notes
 
-Ask the last question without confirming. Connect to the terminal RNA primer in 18D. UV-related DNA damage gives students a health example without turning this into an exposure or treatment lesson.
+Use the repair comparison time. Give 30 seconds to write three matches and mark the clues. Use 15 seconds to compare or explain why A and B need different responses. Click for the key and give 10 seconds to revise. Trace the paired bases past the mismatch in B. Trace the solid link between adjacent T bases on one strand in C. The link is a UV lesion. Click again for the last question. To fill a gap, DNA polymerase needs both a template and an extendable 3' end. Ask which can be missing at the end of a linear chromosome. Leave it unanswered until the terminal RNA primer example in 18D.
 
 === layout: subsection
 

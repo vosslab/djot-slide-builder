@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="650" height="262" viewBox="0 0 650 262" role="img" aria-labelledby="title description">
+  <title id="title">Two spindle attachments after sister chromatids separate</title>
+  <desc id="description">Two rows show the same pair of separated chromatids in anaphase. In A, blue spindle microtubules reach the dark kinetochore plate of each chromatid. In B, a clear gap has opened between the left microtubules and the left kinetochore. The right attachment is the same in both rows.</desc>
+  <metadata>Original BIOL 301 course artwork, December 24, 2026. Selective view of anaphase A.</metadata>
+  <defs>
+    <radialGradient id="pole-halo">
+      <stop stop-color="#84CDFA" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#CEEBFD" stop-opacity="0.35"/>
+    </radialGradient>
+    <linearGradient id="chromatid-fill" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#FFECCC"/>
+      <stop offset="1" stop-color="#FFD080"/>
+    </linearGradient>
+    <g id="pole">
+      <path d="M-16-15-29-27M-21-7-41-12M-21 5-43 9M-16 16-31 29M-3 21-5 36"
+            fill="none" stroke="#076DAD" stroke-width="2.6" stroke-linecap="round"/>
+      <circle r="23" fill="url(#pole-halo)" stroke="#076DAD" stroke-width="1.6"/>
+      <g fill="#84CDFA" stroke="#043E62" stroke-width="1.8" transform="rotate(-28)">
+        <rect x="-12" y="-4" width="16" height="8" rx="3"/>
+        <rect x="4" y="-11" width="8" height="16" rx="3"/>
+        <path d="M-6-3V3M-1-3V3M5-5H11M5 0H11" fill="none"/>
+      </g>
+    </g>
+    <g id="attached-fibers" fill="none" stroke="#076DAD" stroke-width="3.4" stroke-linecap="round">
+      <path d="M11-11C49-30 82-14 143-7M16 0H143M11 11C49 30 82 14 143 7"/>
+    </g>
+    <g id="free-fibers" fill="none" stroke="#076DAD" stroke-width="3.4" stroke-linecap="round">
+      <path d="M11-11C42-25 72-20 99-15M16 0H103M11 11C42 25 72 20 99 15"/>
+    </g>
+    <g id="chromatid">
+      <path d="M-5 0C-5-9 6-13 16-18C27-24 30-34 41-38C51-42 61-35 59-26C57-15 38-6 26 0C37 5 57 16 59 27C61 36 51 43 41 39C30 35 27 25 16 19C6 14-5 9-5 0Z"
+            fill="url(#chromatid-fill)" stroke="#603C00" stroke-width="2.8"/>
+      <path d="M10-6C21-11 35-19 45-30M10 6C21 11 35 19 45 30"
+            fill="none" stroke="#935D00" stroke-width="2" stroke-linecap="round" opacity="0.58"/>
+      <path d="M-7-9Q-13 0-7 9" fill="none" stroke="#003366" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g id="attached-sister">
+      <use href="#pole" xlink:href="#pole"/>
+      <use href="#attached-fibers" xlink:href="#attached-fibers"/>
+      <use href="#chromatid" xlink:href="#chromatid" x="151"/>
+    </g>
+  </defs>
+
+  <path d="M14 153H636" stroke="#CCCCCC" stroke-width="1.6"/>
+  <g font-family="Atkinson Hyperlegible Next" fill="#333333" text-anchor="middle">
+    <g font-size="23" font-weight="700">
+      <text x="93" y="26">Spindle pole</text>
+      <text x="250" y="26">Kinetochore</text>
+      <text x="496" y="26">Spindle microtubules</text>
+    </g>
+    <g fill="#EEEEEE" stroke="#999999" stroke-width="1.6">
+      <circle cx="28" cy="94" r="18"/>
+      <circle cx="28" cy="210" r="18"/>
+    </g>
+    <g font-size="24" font-weight="700">
+      <text x="28" y="102">A</text>
+      <text x="28" y="218">B</text>
+    </g>
+  </g>
+
+  <use href="#attached-sister" xlink:href="#attached-sister" transform="translate(105 94)"/>
+  <use href="#attached-sister" xlink:href="#attached-sister" transform="translate(597 94) scale(-1 1)"/>
+  <g transform="translate(105 210)">
+    <use href="#pole" xlink:href="#pole"/>
+    <use href="#free-fibers" xlink:href="#free-fibers"/>
+    <use href="#chromatid" xlink:href="#chromatid" x="151"/>
+  </g>
+  <use href="#attached-sister" xlink:href="#attached-sister" transform="translate(597 210) scale(-1 1)"/>
+
+  <g fill="none" stroke="#666666" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M93 34V51L105 63M248 34V77M496 34V58L516 76"/>
+  </g>
+</svg>

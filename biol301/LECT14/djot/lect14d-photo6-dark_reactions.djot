@@ -125,17 +125,22 @@ Each row displays one structure for the six molecules at that stage across three
 
 @body
 
+How many CO~2~, ATP, and NADPH does the cycle use per net G3P? Use each stage's counts and costs to show your work.
+
 {table-style=standard}
 | Three Turns | Carbon | ATP | NADPH |
 | --- | --- | --- | --- |
-| Fixation | 3 CO~2~ enter | 0 | 0 |
-| Reduction | 6 G3P form | 6 | 6 |
-| Regeneration | 3 RuBP reform | 3 | 0 |
-| Total | 1 net G3P | 9 | 6 |
+| Fixation | 3 RuBP bind 1 CO~2~ each | 0 | 0 |
+| Reduction | 6 3-PGA become G3P | 1 per 3-PGA | 1 per 3-PGA |
+| Regeneration | 3 RuBP reform | 1 per RuBP | 0 |
+| Total | 1 net G3P | ? | ? |
+
+=> appear
+*3 CO~2~, 9 ATP, and 6 NADPH.* Reduction uses 6 ATP and 6 NADPH. Regeneration uses 3 more ATP.
 
 @speaker-notes
 
-ATP supplies energy for phosphate transfer. NADPH supplies electrons for reduction. Count ATP, NADPH, and carbon separately. CO~2~ supplies the carbon.
+Replace the spoken tally with 20 seconds to compute the totals and 10 seconds to compare or check each factor. Reveal the answer and give 10 seconds to revise. Fixing one CO~2~ per RuBP adds three CO~2~ across three turns. Six 3-PGA each need ATP for phosphate transfer and NADPH for electrons. Three RuBP each need one more ATP to regenerate. Five G3P stay in the cycle, so these amounts support one net G3P. If a student gets 6 ATP, ask them to check the regeneration row.
 
 === layout: one-panel
 

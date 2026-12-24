@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="604" height="422" viewBox="0 0 604 422">
+  <title>Two routes for ATP's terminal phosphate</title>
+  <desc>Two independent reaction rows show ATP as adenosine and three phosphates. A hexagon labeled P gamma marks each terminal phosphate. In the first row, ATP and water yield ADP and a detached phosphate hexagon. In the second, ATP and glucose yield ADP and a blank product for students to identify.</desc>
+  <defs>
+    <g id="adenosine">
+      <rect x="0" y="-17" width="109" height="34" rx="9" fill="#FFFFFF"
+            stroke="#333333" stroke-width="2"/>
+      <text x="54.5" y="6" font-size="18" text-anchor="middle">adenosine</text>
+    </g>
+    <g id="phosphate">
+      <circle r="16" fill="#EEEEEE" stroke="#333333" stroke-width="2"/>
+      <text y="7" font-size="20" text-anchor="middle" font-weight="700">P</text>
+    </g>
+    <path id="marked-phosphate" d="M-11-19 H11 L22 0 11 19 H-11 L-22 0 Z"
+          fill="#FFD080" stroke="#603C00" stroke-width="2.5" stroke-linejoin="round"/>
+    <g id="terminal-phosphate">
+      <use href="#marked-phosphate"/>
+      <text y="7" font-size="19" text-anchor="middle" font-weight="700" fill="#603C00">P<tspan font-size="14" dy="3">&#947;</tspan></text>
+    </g>
+    <g id="adp">
+      <path d="M107 0 H182" fill="none" stroke="#333333" stroke-width="3"/>
+      <use href="#adenosine"/>
+      <use href="#phosphate" x="135"/>
+      <use href="#phosphate" x="178"/>
+    </g>
+    <g id="atp">
+      <path d="M178 0 H224" fill="none" stroke="#333333" stroke-width="3"/>
+      <use href="#adp"/>
+      <use href="#terminal-phosphate" x="224"/>
+    </g>
+    <g id="reaction-arrow" fill="#333333">
+      <path d="M0 0 H48" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round"/>
+      <path d="M46-7 L58 0 46 7 Z"/>
+    </g>
+  </defs>
+  <g font-family="'Atkinson Hyperlegible Next', sans-serif" fill="#333333">
+    <g id="hydrolysis">
+      <rect x="6" y="6" width="592" height="194" rx="17" fill="#CEEBFD"
+            fill-opacity=".42" stroke="#84CDFA" stroke-width="2"/>
+      <path d="M24 49 H580" fill="none" stroke="#84CDFA" stroke-width="2"/>
+      <circle cx="39" cy="28" r="13" fill="#043E62"/>
+      <text x="39" y="35" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">A</text>
+      <text x="63" y="35" font-size="23" font-weight="700" fill="#043E62">Hydrolysis</text>
+
+      <text x="33" y="77" font-size="21" font-weight="700">ATP</text>
+      <use href="#atp" x="33" y="103"/>
+      <text x="46" y="170" font-size="25" font-weight="700" text-anchor="middle">+</text>
+      <rect x="65" y="142" width="113" height="36" rx="18"
+            fill="#FFFFFF" stroke="#076DAD" stroke-width="2"/>
+      <text x="121.5" y="166" font-size="21" text-anchor="middle" fill="#043E62">water</text>
+
+      <use href="#reaction-arrow" x="292" y="112"/>
+
+      <text x="368" y="77" font-size="21" font-weight="700">ADP</text>
+      <use href="#adp" x="368" y="103"/>
+      <text x="381" y="170" font-size="25" font-weight="700" text-anchor="middle">+</text>
+      <use href="#marked-phosphate" x="425" y="160"/>
+      <text x="425" y="167" font-size="19" text-anchor="middle" font-weight="700" fill="#603C00">P<tspan font-size="14" dy="3">i</tspan></text>
+      <text x="457" y="166" font-size="20">free phosphate</text>
+    </g>
+    <g id="transfer" transform="translate(0 216)">
+      <rect x="6" y="6" width="592" height="194" rx="17" fill="#CCFFF5"
+            fill-opacity=".42" stroke="#80FFE5" stroke-width="2"/>
+      <path d="M24 49 H580" fill="none" stroke="#80FFE5" stroke-width="2"/>
+      <rect x="26" y="15" width="26" height="26" rx="5" fill="#004D3E"/>
+      <text x="39" y="35" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">B</text>
+      <text x="63" y="35" font-size="23" font-weight="700" fill="#004D3E">Phosphate Transfer</text>
+
+      <text x="33" y="77" font-size="21" font-weight="700">ATP</text>
+      <use href="#atp" x="33" y="103"/>
+      <text x="46" y="170" font-size="25" font-weight="700" text-anchor="middle">+</text>
+      <rect x="65" y="142" width="113" height="36" rx="9"
+            fill="#FFFFFF" stroke="#00775F" stroke-width="2"/>
+      <text x="121.5" y="166" font-size="21" text-anchor="middle" fill="#004D3E">glucose</text>
+
+      <use href="#reaction-arrow" x="292" y="112"/>
+
+      <text x="368" y="77" font-size="21" font-weight="700">ADP</text>
+      <use href="#adp" x="368" y="103"/>
+      <text x="381" y="170" font-size="25" font-weight="700" text-anchor="middle">+</text>
+      <rect x="401" y="141" width="152" height="38" rx="9" fill="#FFFFFF"
+            stroke="#00775F" stroke-width="2" stroke-dasharray="6 5"/>
+      <text x="477" y="169" font-size="24" text-anchor="middle" font-weight="700" fill="#004D3E">?</text>
+    </g>
+  </g>
+</svg>

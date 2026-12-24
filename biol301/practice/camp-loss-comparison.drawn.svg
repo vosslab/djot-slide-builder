@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="366" viewBox="0 1 848 366" role="img" aria-labelledby="title description">
+  <title id="title">Two possible cAMP declines after cyclase shutoff</title>
+  <desc id="description">Two hypothetical plots use the same axes. The vertical axis is cytosolic cAMP concentration and the horizontal axis is time after adenylyl cyclase shutoff. Cells A and B start at the same cAMP concentration in both plots. In Pattern 1, the curves overlap. In Pattern 2, the dashed Cell B curve lies above the solid Cell A curve at later times.</desc>
+  <g fill="#333333" font-family="Atkinson Hyperlegible Next, sans-serif">
+    <text x="48" y="30" font-size="25" font-weight="700">Match cAMP, then stop production</text>
+    <text x="48" y="59" font-size="19">Hypothetical patterns</text>
+
+    <g font-size="19" font-weight="700">
+      <path d="M572 31h44" fill="none" stroke="#003366" stroke-width="5"/>
+      <text x="625" y="37">Cell A</text>
+      <path d="M714 31h44" fill="none" stroke="#935D00" stroke-width="5" stroke-dasharray="10 6"/>
+      <text x="767" y="37">Cell B</text>
+    </g>
+
+    <text x="22" y="215" font-size="22" text-anchor="middle" transform="rotate(-90 22 215)">Cytosolic cAMP</text>
+    <g font-size="23" font-weight="700">
+      <text x="70" y="101">Pattern 1</text>
+      <text x="489" y="101">Pattern 2</text>
+    </g>
+
+    <g fill="none" stroke="#333333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M69 122v183h348m-8-5 8 5-8 5m-345-180 5-8 5 8"/>
+      <path d="M488 122v183h348m-8-5 8 5-8 5m-345-180 5-8 5 8"/>
+    </g>
+
+    <g id="matching-declines" fill="none" stroke-linecap="round">
+      <path d="M70 148c70 96 145 138 332 146" stroke="#003366" stroke-width="8"/>
+      <path d="M70 148c70 96 145 138 332 146" stroke="#FFFFFF" stroke-width="6" stroke-dasharray="10 7"/>
+      <path d="M70 148c70 96 145 138 332 146" stroke="#935D00" stroke-width="3.5" stroke-dasharray="10 7"/>
+    </g>
+    <g id="different-declines" fill="none" stroke-linecap="round">
+      <path d="M489 148c70 96 145 138 332 146" stroke="#003366" stroke-width="5"/>
+      <path d="M489 148c91 43 181 81 332 112" stroke="#935D00" stroke-width="5" stroke-dasharray="10 7"/>
+    </g>
+
+    <g font-size="19">
+      <text x="69" y="331" text-anchor="middle">0</text>
+      <text x="488" y="331" text-anchor="middle">0</text>
+    </g>
+    <text x="452" y="354" font-size="22" text-anchor="middle">Time after cyclase shutoff</text>
+  </g>
+</svg>

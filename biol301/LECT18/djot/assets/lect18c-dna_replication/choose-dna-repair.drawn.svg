@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="360" viewBox="2 3 490 360" role="img" aria-labelledby="title desc">
+  <title id="title">Three DNA problems to compare</title>
+  <desc id="desc">A has a G opposite T at the new strand's growing end. B has the same G opposite T, but other bases follow on the new strand. In C, a solid bridge joins two neighboring T bases on the same strand, across from two A bases.</desc>
+  <style>
+    text { font-family: Atkinson Hyperlegible Next, sans-serif; font-weight: 700; }
+    .case { fill: #333333; font-size: 27px; }
+    .base-label { fill: #333333; font-size: 20px; text-anchor: middle; }
+    .new-label { fill: #603C00; font-size: 20px; }
+    .end-label { fill: #603C00; font-size: 24px; }
+    .old { fill: #CEEBFD; stroke: #043E62; }
+    .new { fill: #FFECCC; stroke: #935D00; }
+    .focus { fill: #FFCCEE; stroke: #660044; }
+    .strand { fill: none; stroke-width: 4; stroke-linecap: round; }
+    .pair { fill: none; stroke: #666666; stroke-width: 2; stroke-dasharray: 2 4; stroke-linecap: round; }
+  </style>
+  <defs>
+    <rect id="base" x="-13" width="26" height="25" rx="5" stroke-width="1.8"/>
+    <g id="base-row">
+      <use href="#base" x="109"/>
+      <use href="#base" x="164"/>
+      <use href="#base" x="219"/>
+      <use href="#base" x="274"/>
+      <use href="#base" x="329"/>
+      <use href="#base" x="384"/>
+      <use href="#base" x="439"/>
+    </g>
+    <g id="template">
+      <path class="old strand" d="M71 107 H480"/>
+      <use class="old" href="#base-row" y="83"/>
+    </g>
+    <g id="left-four-letters" class="base-label">
+      <text y="59"><tspan x="109">A</tspan><tspan x="164">C</tspan><tspan x="219">A</tspan><tspan x="274">T</tspan></text>
+    </g>
+    <g id="lower-letters" class="base-label">
+      <text y="102"><tspan x="109">T</tspan><tspan x="164">G</tspan><tspan x="219">T</tspan><tspan x="274">A</tspan><tspan x="384">C</tspan><tspan x="439">T</tspan></text>
+    </g>
+    <path id="first-four-pairs" class="pair" d="M109 68 V80 M164 68 V80 M219 68 V80 M274 68 V80"/>
+    <path id="last-two-pairs" class="pair" d="M384 68 V80 M439 68 V80"/>
+    <g id="mismatch">
+      <use class="focus" href="#base" x="329" y="40"/>
+      <use class="focus" href="#base" x="329" y="83"/>
+      <text class="base-label" x="329" y="59">G</text>
+      <text class="base-label" x="329" y="102">T</text>
+    </g>
+  </defs>
+
+  <g id="case-a">
+    <text class="case" x="12" y="83">A</text>
+    <text class="new-label" x="71" y="25" font-size="20">New DNA</text>
+    <path class="new strand" d="M71 40 H350"/>
+    <use class="new" href="#base" x="109" y="40"/>
+    <use class="new" href="#base" x="164" y="40"/>
+    <use class="new" href="#base" x="219" y="40"/>
+    <use class="new" href="#base" x="274" y="40"/>
+    <use href="#left-four-letters"/>
+    <text class="end-label" x="360" y="45">3&#8242;</text>
+    <use href="#template"/>
+    <use href="#lower-letters"/>
+    <use href="#first-four-pairs"/>
+    <use href="#mismatch"/>
+  </g>
+
+  <g id="case-b" transform="translate(0 122)">
+    <text class="case" x="12" y="83">B</text>
+    <text class="new-label" x="71" y="25" font-size="20">New DNA</text>
+    <path class="new strand" d="M71 40 H480"/>
+    <use class="new" href="#base-row" y="40"/>
+    <use href="#left-four-letters"/>
+    <text class="base-label" y="59"><tspan x="384">G</tspan><tspan x="439">A</tspan></text>
+    <use href="#template"/>
+    <use href="#lower-letters"/>
+    <use href="#first-four-pairs"/>
+    <use href="#last-two-pairs"/>
+    <use href="#mismatch"/>
+  </g>
+
+  <g id="case-c" transform="translate(0 244)">
+    <text class="case" x="12" y="83">C</text>
+    <path class="old strand" d="M71 40 H219 C242 40 248 30 274 30 H329 C355 30 360 40 384 40 H480"/>
+    <use class="old" href="#base" x="109" y="40"/>
+    <use class="old" href="#base" x="164" y="40"/>
+    <use class="old" href="#base" x="219" y="40"/>
+    <use class="old" href="#base" x="384" y="40"/>
+    <use class="old" href="#base" x="439" y="40"/>
+    <use href="#template"/>
+    <path class="pair" d="M109 68 V80 M164 68 V80 M219 68 V80"/>
+    <use href="#last-two-pairs"/>
+    <use href="#lower-letters"/>
+    <text class="base-label" x="329" y="102">A</text>
+    <path d="M283 46 H320" fill="none" stroke="#660044" stroke-width="6" stroke-linecap="round"/>
+    <use class="focus" href="#base" x="274" y="30"/>
+    <use class="focus" href="#base" x="329" y="30"/>
+    <text class="base-label" y="49"><tspan x="274">T</tspan><tspan x="329">T</tspan></text>
+    <text class="base-label" y="59"><tspan x="109">A</tspan><tspan x="164">C</tspan><tspan x="219">A</tspan><tspan x="384">G</tspan><tspan x="439">A</tspan></text>
+  </g>
+</svg>

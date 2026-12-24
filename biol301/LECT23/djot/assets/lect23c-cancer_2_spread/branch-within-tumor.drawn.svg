@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="463" viewBox="0 7 720 463" role="img" aria-labelledby="title description">
+  <title id="title">Two branches of one tumor lineage</title>
+  <desc id="description">Time runs left to right. A cell marked with a dot has two daughters that keep the dot. Along the lower branch, a dashed arrow follows one daughter over time, from having a dot to having both a dot and a diamond. Its daughters have both marks. The upper branch keeps the dot alone. All cells stay in the colon lining above a continuous tissue boundary. This is a teaching model.</desc>
+  <defs>
+    <g id="one-mutation">
+      <path d="M-26 1C-26-14-15-26 0-26C15-26 26-16 26-1C26 15 16 26 0 26C-15 26-26 16-26 1Z" fill="#FFCCE6" stroke="#660033" stroke-width="2.6"/>
+      <circle cx="-9" cy="0" r="6" fill="#660033"/>
+    </g>
+    <g id="two-mutations">
+      <path d="M-26 1C-26-14-15-26 0-26C15-26 26-16 26-1C26 15 16 26 0 26C-15 26-26 16-26 1Z" fill="#BFE3DC" stroke="#004D3E" stroke-width="2.6"/>
+      <circle cx="-9" cy="0" r="6" fill="#660033"/>
+      <path d="M9-8L17 0L9 8L1 0Z" fill="#004D3E"/>
+    </g>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1L11 6 1 11Z" fill="#333333"/>
+    </marker>
+  </defs>
+  <g id="time-axis" fill="#333333">
+    <text x="20" y="35" font-family="Atkinson Hyperlegible Next, sans-serif" font-weight="700" font-size="24">Time</text>
+    <path d="M89 28H699" fill="none" stroke="#333333" stroke-width="2.5" marker-end="url(#arrow)"/>
+  </g>
+  <g id="colon-lining">
+    <path d="M0 71C110 53 192 75 292 73C425 70 491 48 593 62C643 69 680 76 720 69V365C603 383 528 361 416 365C312 369 234 389 127 376C73 369 40 361 0 365Z" fill="#FFDFCC" opacity=".47"/>
+    <path d="M0 365C40 361 73 369 127 376C234 389 312 369 416 365C528 361 603 383 720 365V415H0Z" fill="#FFECCC"/>
+    <path d="M0 71C110 53 192 75 292 73C425 70 491 48 593 62C643 69 680 76 720 69" fill="none" stroke="#B74300" stroke-width="2" opacity=".55"/>
+    <path d="M0 365C40 361 73 369 127 376C234 389 312 369 416 365C528 361 603 383 720 365" fill="none" stroke="#003366" stroke-width="5"/>
+    <text x="20" y="110" fill="#662500" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="700">Colon lining</text>
+    <text x="360" y="402" text-anchor="middle" fill="#003366" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="700">Tissue boundary</text>
+  </g>
+  <g id="cell-history" fill="none" stroke="#333333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g id="parent-to-daughter">
+      <path d="M105 216H128"/>
+      <path d="M128 216C161 216 159 142 210 142H215" marker-end="url(#arrow)"/>
+      <path d="M128 216C161 216 159 282 210 282H215" marker-end="url(#arrow)"/>
+      <path d="M274 142H516"/>
+      <path d="M516 142C550 142 550 108 581 108H589" marker-end="url(#arrow)"/>
+      <path d="M516 142C550 142 550 176 581 176H589" marker-end="url(#arrow)"/>
+      <path d="M426 282H516"/>
+      <path d="M516 282C550 282 550 247 581 247H589" marker-end="url(#arrow)"/>
+      <path d="M516 282C550 282 550 317 581 317H589" marker-end="url(#arrow)"/>
+    </g>
+    <path id="same-cell-over-time" d="M274 282H367" stroke-dasharray="7 7" marker-end="url(#arrow)"/>
+  </g>
+  <g id="cells">
+    <use id="common-ancestor" xlink:href="#one-mutation" x="77" y="216"/>
+    <use id="upper-daughter" xlink:href="#one-mutation" x="246" y="142"/>
+    <use id="lower-daughter-before" xlink:href="#one-mutation" x="246" y="282"/>
+    <use id="lower-daughter-after" xlink:href="#two-mutations" x="398" y="282"/>
+    <use xlink:href="#one-mutation" x="620" y="108"/>
+    <use xlink:href="#one-mutation" x="620" y="176"/>
+    <use xlink:href="#two-mutations" x="620" y="247"/>
+    <use xlink:href="#two-mutations" x="620" y="317"/>
+  </g>
+  <g id="legend" fill="#333333" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24">
+    <circle cx="32" cy="451" r="6" fill="#660033"/>
+    <text x="48" y="459">Mutation 1</text>
+    <path d="M230 443L238 451L230 459L222 451Z" fill="#004D3E"/>
+    <text x="248" y="459">Mutation 2</text>
+    <path d="M416 451H459" fill="none" stroke="#333333" stroke-width="3" stroke-dasharray="7 7" marker-end="url(#arrow)"/>
+    <text x="473" y="459">Same cell over time</text>
+  </g>
+</svg>

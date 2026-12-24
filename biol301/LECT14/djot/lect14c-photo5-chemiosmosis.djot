@@ -70,10 +70,10 @@ The challenge and correction use the same orientation: the mitochondrial interme
 
 ![The higher-H+ intermembrane space and thylakoid lumen are above their membranes. Protons move down through ATP synthase into the lower-H+ mitochondrial matrix and chloroplast stroma. ATP forms in those lower compartments.](assets/lect14c-photo5-chemiosmosis/refresh/chemiosmosis-organelles.drawn.svg)
 
-At pH 6 in the lumen and pH 8 in the stroma, how many times as concentrated are H^+^ ions in the lumen? (20 seconds)
+What is the H^+^ concentration ratio, lumen (pH 6) to stroma (pH 8)? (20 s)
 
 => appear
-100 times as concentrated. Each unit drop in pH multiplies the H^+^ concentration by 10.
+100 to 1. Each unit drop in pH raises H^+^ concentration tenfold.
 
 @citation
 
@@ -85,20 +85,26 @@ The mitochondrion keeps the 12B orientation. Compared with slides 3-4, the chlor
 
 === layout: one-panel
 
-# Would A Proton Leak Stop ATP Production?
+# What Does A Proton Leak Do?
 
 @body
 
-A thylakoid in the light has a leak. H^+^ leaks from the lumen into the stroma. Electrons keep flowing as the gradient gets smaller.
+![Thylakoid cross section with the lumen above the lower membrane and stroma below. Path A rises from the lumen-facing side of PSII into the lumen. Path B rises from the stroma past PQ and cytochrome b6f into the lumen. A solid arrow returns protons through ATP synthase, with ATP on the stroma side. A dashed arrow crosses a separate leak from lumen to stroma.](assets/lect14c-photo5-chemiosmosis/thylakoid-proton-routes.drawn.svg)
 
-Predict ATP output compared with an intact thylakoid. Give the two steps from the leak to your answer (30 seconds).
+Trace A and B. Name both H^+^ sources. How do light-driven electrons enable B?
+
+Light and electron flow continue. Enough of the gradient remains to drive ATP synthesis. Predict and explain the change in ATP output. (30 seconds)
 
 => appear
-ATP output drops. The leak bypasses ATP synthase and weakens the gradient that drives it.
+*A.* PSII releases H^+^ from water. *B.* As PQ gains electrons, it takes up stromal H^+^ and releases it in the lumen at b~6~f. *Less ATP.* The leak bypasses ATP synthase and weakens the gradient.
+
+@citation
+
+Thylakoid cross section: original BIOL 301 course artwork.
 
 @speaker-notes
 
-Ask a student which quantity changes first. ATP output falls. If a gradient remains, ATP production can continue. Electron flow continues in this model. Ask where the remaining ATP can be used.
+Give students 30 seconds to trace both inputs and write a prediction on their own. Have them compare their reasoning with a partner or explain it to themselves. Click to reveal the key and have them revise one detail. At PSII, water oxidation releases H+ directly into the lumen. Light-driven electrons reduce plastoquinone (PQ), which picks up H+ on the stroma side. Reduced PQ releases H+ at cytochrome b6f on the lumen side. The blue arrows trace protons. The dashed leak returns H+ to the stroma around ATP synthase. Ask which quantity changes first. The gradient weakens, so less ATP forms than in an intact thylakoid. The prompt assumes the weakened gradient still drives ATP synthesis. Ask where the Calvin cycle can use that ATP.
 
 === layout: section
 

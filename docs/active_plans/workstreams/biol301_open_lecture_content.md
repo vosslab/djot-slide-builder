@@ -19,14 +19,14 @@ The editorial pass spans 63 academic and ten writing masters. The academic decks
 physical slides, including 2,525 visible and 22 hidden. The writing decks contain 320 physical
 slides, including 306 visible and 14 hidden. The 26 introductory and announcement decks contain
 494 slides for course logistics. Some announcements still have placeholders. The latest 99-source
-snapshot has 3,361 physical slides and 1,518 image placements. The 26 logistics decks account for
+snapshot has 3,361 physical slides and 1,532 image placements. The 26 logistics decks account for
 130 of those placements, with four shared course illustrations and one class QR per deck.
 
-The 73 academic and writing masters contain 1,388 image placements, including 1,369 visible and
-19 hidden. Academic masters have 1,356 placements, including 1,337 visible and 19 hidden, and
+The 73 academic and writing masters contain 1,402 image placements, including 1,383 visible and
+19 hidden. Academic masters have 1,370 placements, including 1,351 visible and 19 hidden, and
 writing masters have 32 visible placements. Counts include repeated uses. The
-[artwork evidence catalog](../../../biol301/artwork_evidence.tsv) records 1,172 distinct asset
-hashes and 1,293 evidence components. Of those hashes, 101 have
+[artwork evidence catalog](../../../biol301/artwork_evidence.tsv) records 1,184 distinct asset
+hashes and 1,305 evidence components. Of those hashes, 101 have
 multiple components. The credit reconciliation found no missing, unmatched, stale, or unresolved
 records. The workflow generates `output/biol301_image_credits.html` and per-master Markdown
 reports in `output/biol301_credits/`. Use `output/biol301_credits/placement_audit.tsv` for private
@@ -58,6 +58,21 @@ example. Open the 12-page question-only student packet `output/pdf/biol301_thurs
 under **Printable companions** in the local instructor calendar.
 The optional [rice enzyme practice](../../../biol301/practice/READ_A_FIGURE.md) includes a key.
 
+The December 24 objective alignment pass reviewed all 63 academic masters as a third course in
+general biology. OpenStax Biology 2e and Campbell 12e set the benchmark for tasks that ask
+students to explain mechanisms, predict consequences, and interpret evidence. The pass edited
+teaching in 55 masters and adjusted the fit of existing figure activities in 09C and 13C. The new
+22D A-site objective brings the count from 234 to 235 objective bullets. See
+[OBJECTIVE_REVIEW.md](../../../biol301/OBJECTIVE_REVIEW.md) and the offline instructor reader at
+`output/biol301_lecture_alignment.html`.
+
+In the 17-minute 22D block, carry the A site forward from 22C70 to compare UGG and UAG at
+22D3-4. Have students compare Glowzyme activity at 22D14-18, then choose separate division and
+death counts at 22D19. Use the same reasoning with the separate colon epithelial case on
+22E3-4. Open `output/biol301_22d.html` for the short walkthrough. Share
+`output/biol301_visual_checks/index.html` for student practice. The standalone
+[cAMP decay practice](../../../biol301/practice/READ_SIGNAL_DECAY.md) includes a comparison SVG.
+
 The writing pass replaced unsuitable legacy images, kept assignment requirements, and added
 question and feedback sequences. The
 [Worked concept maps for W1 and W3](../../../biol301/WRITING_ASSIGN/djot/concept_maps/README.md) connect 24
@@ -73,7 +88,7 @@ approval. The instructor also checks submitted papers with Paper snapshot.
 
 Keep suitable noncommercial (NC) images. Change a figure when the change improves teaching or
 reuse rights are unclear. The earlier audit found 141 visible NC placements. The current audit
-finds 118 visible and four hidden NC placements across 101 distinct hashes. The visual triage
+finds 117 visible and four hidden NC placements across 101 distinct hashes. The visual triage
 covered 915 prior SVGs, including 884 with a course-origin evidence record and 31 additional SVGs.
 Reviewers made targeted comparisons with earlier lecture PDFs and textbook art.
 
@@ -84,12 +99,14 @@ evidence and adapted components to their sources. Check readability in a placeme
 using labels and shapes as well as color. The
 [image replacement checklist](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) covers this review.
 
-The collection spans 159 figure files in 183 placements, including one hidden placement, across
-177 distinct slides in 42 academic decks and 23 lecture days. It contains 155 drawn SVGs, three
-SVGs with embedded images, and one retained TEM image as a JPEG. The sarcomere model shows how
-overlap changes while filament lengths stay fixed.
+The alignment pass adds 20 lecture SVGs to the collection. It now spans 179 figure files in 205
+placements, including one hidden placement, across 198 distinct slides in 46 academic decks and
+24 lecture days. It contains 175 drawn SVGs, three SVGs with embedded images, and one retained TEM
+image as a JPEG. The sarcomere model shows how overlap changes while filament lengths stay fixed.
 A pair of tracheal cilia micrographs lets students distinguish surface from section evidence.
 A matched pair of ribosome density views asks where two stacked bases can be distinguished.
+On 25C:11, students trace the path from MyoD-mediated gene expression to myosin production and
+identify cell-cycle exit as a separate outcome of the same program.
 Browse `output/biol301_artwork/index.html` and download
 `output/biol301_artwork/editable-figures.zip` for the figure files, credits, and slide locations.
 The review covers source placements and standalone figures, with targeted provenance comparisons.
@@ -132,11 +149,12 @@ study prompts and timing cues. The existing packet below still contains its 18 c
 
 ## Illustrated knowledge checks
 
-Eighteen illustrated checks span 18 lecture decks across all three units. Teach 17 within the
-timed blocks and offer 14D18 as an optional after-class self-check. Give students time to commit
-and point to evidence. Seventeen answers appear on a click, including the synapse answer on 15B10
-and the optional 14D18 answer. The 09C18 coordinate-based offline self-check asks which pump sites
-are shared and how site III changes the charge tally, then reveals feedback. It appears after 07D
+The illustrated knowledge-check packet covers 18 checks in 18 lecture decks across all three
+units. Teach 17 within the timed blocks and offer 14D18 as an optional after-class self-check.
+Give students time to commit and point to evidence. Seventeen answers appear on a click,
+including the synapse answer on 15B10 and the optional 14D18 answer. The 09C18 coordinate-based
+offline self-check asks which pump sites are shared and how site III changes the charge tally,
+then reveals feedback. It appears after 07D
 and before 11B at `output/biol301_knowledge_checks/index.html#pump-sites`. Give students 15 seconds
 to write and 15 seconds to compare before feedback. For tRNA, advance from 22C26 through the
 divider on 22C27 to the feedback on 22C28. The offline checks, figure archive, guide, and

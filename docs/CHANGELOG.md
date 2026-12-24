@@ -2,6 +2,12 @@
 
 ### Additions and New Features
 
+- Review 235 learning objective bullets across 63 BIOL 301 lectures. Revise teaching in 55
+  masters and fit existing figure activities in two others. Carry the 22C A-site question through
+  the 22D Glowzyme assay and into the separate 22E cell-count case. Add 20 lecture SVGs and a
+  standalone cAMP comparison, bringing the lecture gallery to 179 figures in 205 placements.
+  Reconcile 1,402 image placements across the academic and writing masters. See
+  [OBJECTIVE_REVIEW.md](../biol301/OBJECTIVE_REVIEW.md).
 - Revise slide wording across all 73 BIOL 301 masters so Learning Objectives name what students will
   do and Key Takeaways state what the evidence shows. Add five missing closing slides and revise
   16B5's existing summary in place on slide 29. The deck remains at 30 slides.

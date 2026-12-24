@@ -88,11 +88,15 @@ Ask for a revised claim. The original TMV scale bar belongs only to its own imag
 
 @body
 
-A virus genome can be DNA or RNA. Genome length is counted in nucleotides (nt) or base pairs (bp).
+*Genome* 3,000 nucleotides to 1,200,000 base pairs. *Diameter* 20 to 1,000 nm.
 
-![On the shared logarithmic fold scale, genome length goes from about 3,000 nucleotides to 1,200,000 base pairs, a 400-fold span. Particle diameter goes from about 20 to 1,000 nanometers, a 50-fold span. Each smaller endpoint is 1×.](assets/lect26b-virus_1-mini/virus26-fold-spans.drawn.svg)
+Find both fold spans. Fix the claim "The biggest genome is eight times wider than the biggest particle."
 
-Giant-virus genomes can exceed 2 Mbp. The largest virus particles and smallest cells overlap in size.
+=> appear
+![On the shared logarithmic fold scale, genome length spans about 400-fold and particle diameter spans about 50-fold. Each row has its own 1&times; baseline.](assets/lect26b-virus_1-mini/virus26-fold-spans.drawn.svg)
+
+=> appear
+Eight compares the fold spans. Genome length counts positions. Diameter measures width.
 
 @citation
 
@@ -100,7 +104,11 @@ Original BIOL 301 chart. Size context from [Koonin et al.](https://doi.org/10.11
 
 @speaker-notes
 
-The endpoints are rounded examples. The rows start independently at the smaller value in each pair. Divide 1,200,000 by 3,000 to get 400 for the genome example, and divide 1,000 by 20 to get 50 for the diameter example. Genome length counts positions along a sequence. In double-stranded DNA each base pair is one position. Each equal tick interval on the plot represents a tenfold change. The rows illustrate separate comparisons.
+A virus genome can be DNA or RNA. Count one position per nucleotide (nt) in a single strand or per base pair (bp) in a double strand. Give 35 seconds to write both ratios and repair the caption. Give 15 seconds to compare with a partner or check units alone.
+
+Click to show the chart. Give 20 seconds to bracket each bar's right end with labeled ticks and find the factor between adjacent ticks. Take 10 seconds to hear one response and confirm 100&times; to 1,000&times; for genome length, 10&times; to 100&times; for diameter, and a factor of 10 per tick. Click for the caption key. Give 10 seconds to revise.
+
+Point to each row's own 1&times; baseline. Let the chart carry the calculations (1,200,000 / 3,000 = 400, 1,000 / 20 = 50, 400 / 50 = 8). Ask which units compare two widths. The endpoints are rounded. Giant-virus genomes can exceed 2 Mbp. The largest virus particles overlap the smallest cells in size.
 
 === layout: two-panels
 
