@@ -28,9 +28,8 @@ comparisons.
 | 15C:20.1-22.1 | `lgic-model-closed.drawn.svg`, `lgic-model-open.drawn.svg`, `lgic-model-reset.drawn.svg` | Ligand binding at a side pocket opens a continuous ion path. Ions that crossed remain in the cytosol after closure. |
 | 15C:50.1 and 16C:44.1 | `rtk-model-recap.drawn.svg` | Review the four RTK states in one membrane strip. |
 
-15C:12.1 follows with a folded structure, the BIOL 301 Goodsell Oxillustrate rendering of
-the beta2-adrenergic receptor-Gs complex [PDB 3SN6](https://www.rcsb.org/structure/3SN6).
-The deposited coordinates are CC0 1.0. 16C:45.1 applies the same three LGIC states to a
+15C:12.1 follows with a folded complex. See [Protein structure studies](#protein-structure-studies).
+16C:45.1 applies the same three LGIC states to a
 [course recap](../../LECT16/djot/assets/lect16c-chapter_8-11-review/lgic-model-recap.drawn.svg).
 
 The earlier course models occupied the same 15C slots. They were `gpcr-seven-transmembrane.drawn.svg`
@@ -54,6 +53,27 @@ and `lgic-reset-state.drawn.svg` (20-22), and `rtk-activation-review.drawn.svg` 
 These models replace Neil R. Voss's `phosphorylation-energy.drawn.svg` and `kinase-transfer.drawn.svg`
 at 15D:3.1 and 4.1, and the course team's `phosphorylation-cycle.drawn.svg` at 15D:23.1.
 Spring 2024 Lecture 15D pp. 4-5 and 8 supplied context for the earlier teaching sequence.
+
+## Protein structure studies
+
+- **15C:12.1, beta2-adrenergic receptor and Gs.** The
+  [BIOL 301 cutaway](assets/lect15c-cell_comm_2-reception/gpcr-g-protein-coupling.drawn.svg)
+  shows where BI-167107 binds in the outer half of the receptor and where the G alpha s alpha5
+  helix docks below the membrane. The agonist and the helix positions follow the deposited
+  agonist-bound, nucleotide-free complex. The membrane orientation follows OPM. The bilayer
+  and the cutaway are schematic. The drawing omits the T4 lysozyme fusion and Nb35 nanobody
+  used for crystallization. [PDB 3SN6](https://www.rcsb.org/structure/3SN6),
+  [wwPDB CC0 coordinate policy](https://www.wwpdb.org/about/usage-policies),
+  [Rasmussen et al. (2011)](https://doi.org/10.1038/nature10361),
+  [OPM orientation](https://www.oprlm.org/proteins/419).
+- Students use the docking site and nucleotide-free state to place the snapshot after GDP
+  release and before GTP binding in the working cycle. The cutaway replaces
+  `beta2-gs-3sn6.image.webp`, the earlier BIOL 301 view of the published assembly with
+  course-assigned chain colors. Both views credit the rendering tool. Its upstream source
+  code carries AGPL-3.0 and its upstream non-code materials carry CC BY 4.0.
+  [Goodsell Oxillustrate](https://github.com/vosslab/goodsell-oxillustrate-rs).
+- The topology model on 11 still shows the seven crossings, and the cycle on 13 still
+  shows the full sequence.
 
 ## [lect15b-cell_comm_1-intro.djot](lect15b-cell_comm_1-intro.djot)
 
@@ -197,13 +217,7 @@ partner, or check their own written evidence. The question sequence follows Bark
   individual response and 60-second check. Take the Thursday break between the two slides. Read
   out the GPCR GTP, RTK tyrosine phosphate and LGIC ion-flux observations early in the return
   block. In the typical mammalian smell example, a second messenger gates an ion channel after
-  the first GPCR event. The complete 3SN6 rendering uses course-generated chain colors and
-  the published assembly. The rendered image has a course provenance row. The coordinate data
-  have a separate CC0 row. Goodsell Oxillustrate credits the tool. Its source code is AGPL-3.0
-  and the repository's non-code materials are CC BY 4.0. These apply to the respective upstream
-  materials. [3SN6 assembly](https://www.rcsb.org/structure/3SN6),
-  [Goodsell Oxillustrate](https://github.com/vosslab/goodsell-oxillustrate-rs),
-  [original structure paper](https://doi.org/10.1038/nature10361).
+  the first GPCR event.
 - **15C, Does the Receptor Matter? and Cells with 1A1 Respond.**
   The Thursday graph exercise follows the olfactory cascade and precedes *Order These GPCR Steps*.
   Students trace the 1A1 and mock lines in the top-middle plot and write one clue to the receptor's

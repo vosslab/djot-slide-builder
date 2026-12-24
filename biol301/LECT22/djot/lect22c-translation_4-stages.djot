@@ -61,19 +61,35 @@ Use the translation outline to preview the deck. What enters the ribosome? What 
 
 # How does the ribosome work?
 
-=== layout: big-image
+=== layout: image-comparison
 
-@image
+# Which tRNAs Can Pass the Growing Chain?
+
+@top-left
 
 ![Two unequal ribosomal subunits surround three tRNAs and mRNA. A growing polypeptide runs from the P-site tRNA through the large subunit and emerges N-terminus first.](assets/lect22c-ribosome-refresh/tr22_anatomy.drawn.svg)
 
-@caption
+@top-right
 
-The ribosome has large and small subunits and three tRNA sites. The growing polypeptide passes through an exit tunnel.
+![A cutaway of a bacterial ribosome shows tRNAs at E, P, and A along mRNA between the subunits. The unoccupied tips of the P and A tRNAs sit close together in the large subunit.](assets/lect22c-translation_4-stages/ribosome-trna-sites.drawn.svg)
+
+@bottom-left
+
+Schematic of the growing chain and exit tunnel.
+
+@bottom-right
+
+In this structure, all three tRNA tips are unoccupied.
 
 @citation
 
-Original BIOL 301 course artwork.
+Original BIOL 301 course artwork. Structure drawing from [PDB 6QNR](https://www.rcsb.org/structure/6QNR) coordinate data (CC0 1.0).
+
+@speaker-notes
+
+Give students 15 seconds to write which tRNA passes the chain to which and point to a clue. Give them 15 seconds to compare with a partner or check both panels on their own.
+
+Point to the close pair of unoccupied P and A tRNA tips in the large subunit on the right. The left schematic shows the chain attached to P before transfer. During elongation the chain moves from the tRNA in P to the amino acid on the tRNA in A. Have students revise their arrows and trace the growing chain through the exit tunnel on the left. The 6QNR structure contains no nascent chain. Its cutaway and dashed mRNA ends help orient the reader. Point to the codon-anticodon contacts along the small subunit where the subunits meet.
 
 === layout: big-image
 

@@ -315,9 +315,13 @@ Original BIOL 301 diagram.
 
 @left
 
-![PDB 1GAX: class I valyl-tRNA synthetase bound to tRNA(Val).](assets/lect21c-translation_2-trna/tr21-pdb-class-i-editing.webp)
+![Teal tRNA binds Class I ValRS. Its gold 3-prime tip sits in the editing site, apart from the purple Val-AMP analog in the charging site. The anticodon sits at the opposite tip.](assets/lect21c-translation_2-trna/valrs-editing-charging.drawn.svg)
 
-Class I example.
+Class I ValRS. If only editing fails, what could reach the ribosome?
+
+=> appear
+
+A tRNA carrying the wrong amino acid.
 
 @right
 
@@ -326,7 +330,14 @@ Class I example.
 Class II example. This is one complex, not a universal binding pose.
 
 @citation
-RCSB PDB 1GAX and 1ASY (CC0 1.0); rendered with Goodsell Oxillustrate.
+
+BIOL 301 drawing from [PDB 1GAX](https://www.rcsb.org/structure/1GAX). Goodsell Oxillustrate render of [PDB 1ASY](https://www.rcsb.org/structure/1ASY). Coordinate data CC0 1.0.
+
+@speaker-notes
+
+In the study section, give students 20 seconds to write a prediction and locate a clue on the left. Compare with a partner or check the two pockets again for 15 seconds before revealing the answer. The gold 3-prime A76 sits in the editing pocket. The purple Val-AMP analog marks a separate pocket where ValRS uses ATP to activate valine. A76 carries no amino acid in this structure, and the analog is a separate molecule. The drawing shows one pose, with the tRNA tip and analog exposed for clarity.
+
+If editing fails, a tRNA with threonine attached by mistake could reach the ribosome. Normally the editing site can hydrolyze the bond linking the misattached amino acid to tRNA. Have students revise their predictions by naming the cargo that could get through and the site that would normally remove it. For self-study, write a prediction before revealing the answer. The right panel shows one Class II AspRS complex for comparison.
 
 === layout: one-panel
 

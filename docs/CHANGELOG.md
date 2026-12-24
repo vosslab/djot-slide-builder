@@ -2,6 +2,12 @@
 
 ### Additions and New Features
 
+- Adopt 12 BIOL 301 protein structure studies on 13 existing slides in 12 decks across 11 lecture
+  days. Add six oral feedback prompts and seven optional click reveals. Update the artwork
+  collection to 159 files and use the 13D8 Photosystem II cutaway in the existing 18-check figure
+  guide and ZIP. Add the tagged `student-questions.pdf` and answer the 12 follow-up questions in
+  the instructor key and gallery at `output/biol301_structure_studies/`. See the
+  [workstream plan](active_plans/workstreams/biol301_open_lecture_content.md#protein-structure-studies).
 - Add the 09C:18 pump binding-site comparison from 3WGU and 2ZXE, and clarify schematic ion
   occupancy across the six Goodsell-derived pump steps. Add site data to the source ZIP and update
   the student handout to compare binding before the cycle and method.
@@ -15,10 +21,10 @@
   Use matched sarcomere views to compare overlap, paired tracheal cilia micrographs to distinguish
   surfaces from sections, and ribosome density views to compare resolution. Add the offline gallery
   `output/biol301_artwork/index.html` and `output/biol301_artwork/editable-figures.zip`.
-- Add the standalone protein-structure study set at `output/biol301_structure_studies/`, with an
-  offline gallery comparing 12 candidate drawings with their Goodsell projections, a 12-question
-  PDF with a two-page key, and a ZIP of 12 editable SVGs, notes, and projections. The studies stay
-  outside the live figure and check counts and have no live slide placements.
+- First release the protein structure studies as a standalone set at
+  `output/biol301_structure_studies/`, with an offline gallery comparing 12 drawings with their
+  Goodsell projections, a 12-question PDF with a two-page key, and a ZIP of 12 editable SVGs,
+  notes, and projections.
 - Illustrate six sodium-potassium pump steps in 09C:12-17 from five PDB-based conformations,
   with pauses before Steps 3 and 5. On 09C:11, compare K+ movement through the channel and pump
   under the same gradient at 0 mV and identify which arrow needs ATP. Add

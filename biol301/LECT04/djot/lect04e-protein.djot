@@ -327,23 +327,35 @@ Write or type one level and one observation (30 s).
 
 One chain changed shape while the two chains stayed together. We still need more evidence to tell which contacts affected binding or whether anything else changed. Ask students to revise their first answer if the observation they proposed could fit both ideas. The Unit 1 practice case uses a variant and gives independent measurements.
 
-=== layout: big-image
+=== layout: image-comparison
 
-@image
+# Sickle Hemoglobin at Low Oxygen
+
+@top-left
 
 ![OpenStax comparison of normal and sickle-cell hemoglobin, showing the beta-globin amino-acid substitution and aggregation of sickle-cell hemoglobin into fibers](assets/lect04e-protein/openstax-fig-3-26-sickle-hemoglobin.jpg)
 
-@caption
+@top-right
 
-*A One-Residue Change Can Reshape a Cell.* Compare normal and sickle-cell hemoglobin. HbS still assembles with two alpha and two beta chains. At low oxygen, HbS tetramers can join into fibers.
+![Two deoxygenated HbS tetramers each contain two alpha and two beta chains. The close-up shows Val6 from tetramer 1 next to Phe85 and Leu88 in a pocket on tetramer 2.](assets/lect04e-protein/sickle-hemoglobin-contact.drawn.svg)
+
+@bottom-left
+
+HbS fibers distort red blood cells.
+
+@bottom-right
+
+Do chains or tetramers join?
 
 @citation
 
-Rao, Tag, Ryan & Fletcher. OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+[OpenStax, Rao et al.](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0. Access for free at openstax.org. BIOL 301 drawing from [PDB 2HBS](https://www.rcsb.org/structure/2HBS) coordinate data (CC0 1.0).
 
 @speaker-notes
 
-Figure 3.26 by A. Rao, A. Tag, K. Ryan and S. Fletcher, Department of Biology, Texas A&M University. [OpenStax, _Biology 2e_](https://openstax.org/books/biology-2e/pages/3-4-proteins), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org.
+Give 15 s to write a choice and a clue, then 10 s to compare with a partner or check both panels alone. Count two alpha and two beta chains in each HbS tetramer. Point to the contact between Val6 on tetramer 1 and the pocket on tetramer 2. This is one contact that helps whole tetramers associate at low oxygen. Trace the fiber at left. Give 5 s to revise which units join.
+
+Left: Figure 3.26 by A. Rao, A. Tag, K. Ryan and S. Fletcher, Department of Biology, Texas A&M University. [OpenStax, _Biology 2e_](https://openstax.org/books/biology-2e/pages/3-4-proteins), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Access for free at openstax.org. Right: simplified drawing of a static deoxy HbS contact from [Harrington, Adachi, and Royer](https://doi.org/10.1006/jmbi.1997.1253).
 
 === layout: two-panels
 

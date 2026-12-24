@@ -171,6 +171,20 @@ cycle. Ions are not explicit in these five human structures. The
 (shark). Use the paired view to ask students to infer the one net positive charge moved out per ATP
 and connect the cycle to the electrochemical gradient. The cutaways, ions, and arrows are schematic.
 
+### BIOL 301 kinase and proteasome
+
+The [PKA close-up](../../biol301/LECT25/djot/assets/lect25b-post-translation/pka-substrate.drawn.svg)
+uses 3X2W because the active site holds ATP and a substrate peptide. The earlier 1ATP model
+contains a peptide inhibitor. Measure the 3D separation for both Ser21 conformations and keep both
+results. For conformer B, project the hydroxyl oxygen and ATP's terminal phosphorus at their modeled
+centers. Simplify the surrounding contours. The dashed line marks the measured 3.27 Å gap between
+those atoms.
+
+In the [6MSK proteasome cutaway](../../biol301/LECT25/djot/assets/lect25b-post-translation/proteasome-open-gate.drawn.svg),
+the solid trace follows the modeled substrate. A dashed arrow extends the inferred route into the
+core. Explain each cue with its figure. The archive `output/biol301_structure_studies/protein-structures.zip`
+contains both recipes in `sources/pka/compose.py` and `sources/proteasome/simplify.py`.
+
 ## Protein motion aids
 
 The `protein-structure-animator` example uses deposited GroEL 1OEL assembly 1 to show a rigid

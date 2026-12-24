@@ -1,5 +1,36 @@
 # Lecture 22 development notes
 
+## Protein structure studies
+
+**22C:7.2.** The right-hand BIOL 301
+[`ribosome-trna-sites.drawn.svg`](assets/lect22c-translation_4-stages/ribosome-trna-sites.drawn.svg)
+uses CC0 1.0 coordinates for a *Thermus thermophilus* 70S ribosome with synthetic mRNA
+and three *E. coli* phenylalanine tRNAs. The A76 O3&prime; atoms in P and A are about 8.8 &Aring;
+apart. The cutaway and dashed mRNA ends guide reading of the model. The tRNA tips are
+unoccupied. The retained left schematic
+`tr22_anatomy.drawn.svg` supplies the growing chain and its path through the exit tunnel.
+Students name the donor and recipient, then use the close P and A tips and the schematic's
+chain on P to compare and revise. Give 15 seconds each for the first response and comparison.
+[PDB 6QNR](https://www.rcsb.org/structure/6QNR),
+[Rozov et al. (2019)](https://doi.org/10.1038/s41467-019-10409-4),
+[Jenner et al. (2010)](https://doi.org/10.1038/nsmb.1790).
+
+**22D:10.2.** The shared 04E and 22D BIOL 301
+[`sickle-hemoglobin-contact.drawn.svg`](../../LECT04/djot/assets/lect04e-protein/sickle-hemoglobin-contact.drawn.svg)
+replaces the right-hand single-tetramer render from [PDB 2HHB](https://www.rcsb.org/structure/2HHB).
+The new drawing projects two intact deoxygenated HbS tetramers. In the enlarged contact, beta
+Val6 on one tetramer lies beside beta Phe85 and Leu88 on the other. All three residue outlines
+come from the HbS coordinates. Use the sequence change from slide 9 and allow 15 seconds each
+to predict and compare how the substitution affects the contact. Oral feedback explains why
+nonpolar Val fits the hydrophobic pocket and charged Glu would be less compatible. The retained
+OpenStax schematic on the left shows the larger-scale consequence of fiber formation.
+[PDB 2HBS](https://www.rcsb.org/structure/2HBS) (CC0 1.0 coordinate data),
+[Harrington, Adachi, and Royer (1997)](https://doi.org/10.1006/jmbi.1997.1253),
+[OpenStax Biology 2e, Fig. 3.26](https://openstax.org/books/biology-2e/pages/3-4-proteins).
+
+Both activities adapt the individual response, comparison, and revision sequence in Barkley
+and Major, *Interactive Lecturing* (2018), "Asking Students Questions."
+
 ## December 24, 2026 course artwork
 
 The BIOL 301 course team authored these vector figures. Placement numbers follow the current
@@ -84,7 +115,7 @@ would require.
 
 22B 7 and 61 are original BIOL 301 smoothed modern models generated from [PDB 7K00](https://www.rcsb.org/structure/7K00) coordinate data (CC0); subunits were translated apart, not rotated. They illustrate, but do not reproduce, Lake's plaster models. 22B 63 combines an original course schematic crystal and an original plot based on [PDB 1FFK](https://www.rcsb.org/structure/1FFK) observed amplitudes (CC0); the cropped hk0 plane duplicates symmetry-related positions and brightness and size encode amplitude. It is neither a historical photo nor a detector image. Yonath et al. (1980) describe bacterial 50S crystallization; see [Ramakrishnan's Nobel lecture](https://www.nobelprize.org/uploads/2018/06/ramakrishnan_lecture.pdf). No DOI is asserted. 22B 64-65 use later 1FFK model-weighted 2Fo-Fc validation coefficients filtered to 9 and 5 angstroms, not the historical maps. Original render, map, plot and composition recipes and input checksums are retained in `artwork_recipes/ribosome_history/`; generation details are in `_temp/recording/ribohistory/` and the corrected composition record is in `_temp/recording/history_fix/`. Course-generated renderings are course art; deposited data are separately CC0. The 9/5 comparison changes only the cutoff, not the historical experimental conditions.
 
-22C 7-9, 20-21, 24, 26, 28, 30, 32, 34-35 use original BIOL 301 artwork authored for this lecture with `svg-creative-tools/illustrations/biol301/translation.py` and `svg-creative-tools/svg_tools/ribosome.py`. No publisher artwork or coordinate data are embedded. Production and stage verification are recorded in `_temp/recording/ribosome/report.md` and `_temp/recording/translation_fix/report.md`; the latter supersedes the former for slide 20. The schematic eukaryotic initiation sequence places the initiator tRNA on the small subunit before scanning; factors and cap are omitted. The retrieval image gives letters only; the subsequent first cycle retains AUG/Met and UUC/Phe and moves mRNA and tRNAs together. Mechanism: [Hinnebusch and Lorsch 2012](https://cshperspectives.cshlp.org/content/4/10/a011544.full), [eukaryotic initiation review](https://pmc.ncbi.nlm.nih.gov/articles/PMC4461372/), and [OpenStax Biology 2e section 15.5](https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis). The shapes and bead counts are schematic.
+The schematics at 22C:7.1 and slides 8-9, 20-21, 24, 26, 28, 30, 32, and 34-35 use original BIOL 301 artwork authored for this lecture with `svg-creative-tools/illustrations/biol301/translation.py` and `svg-creative-tools/svg_tools/ribosome.py`. No publisher artwork or coordinate data are embedded in those schematics. Production and stage verification are recorded in `_temp/recording/ribosome/report.md` and `_temp/recording/translation_fix/report.md`; the latter supersedes the former for slide 20. The schematic eukaryotic initiation sequence places the initiator tRNA on the small subunit before scanning; factors and cap are omitted. The retrieval image gives letters only; the subsequent first cycle retains AUG/Met and UUC/Phe and moves mRNA and tRNAs together. Mechanism: [Hinnebusch and Lorsch 2012](https://cshperspectives.cshlp.org/content/4/10/a011544.full), [eukaryotic initiation review](https://pmc.ncbi.nlm.nih.gov/articles/PMC4461372/), and [OpenStax Biology 2e section 15.5](https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis). The shapes and bead counts are schematic.
 
 The codon-reading prompt names mRNA as the strand read 5' to 3' and asks learners to identify the A-site codon and the amino acid its matching tRNA carries. Feedback identifies UUC/Phe, retains AUG with initiator tRNA carrying Met in P, places GCU before the start, and notes that peptide-bond formation has not yet occurred.
 
@@ -120,10 +151,11 @@ a figure is identified below. OpenStax CC BY-NC-SA 4.0 includes the NonCommercia
 | 22B 61-65 | Original BIOL 301 schematics based on Yonath and Wittmann (1980), [DOI](https://doi.org/10.1038/285344a0), and Ban et al. (1998), [DOI](https://doi.org/10.1016/S0092-8674(00)81455-5), and (1999), [DOI](https://doi.org/10.1038/23641). | Abstract course diagrams, not reproductions of published maps or photographs. No third-party figure license applies. |
 | 22B 66-69, 76-77, 83-84 | Local Goodsell Oxillustrate renders from RCSB coordinate models: PDB 1FFK (Ban et al. 2000), 1FKA (Schluenzen et al. 2000), 1FJG (Carter et al. 2000), and 4V42 (Yusupov et al. 2001); [RCSB 1FFK](https://www.rcsb.org/structure/1FFK), [1FKA](https://www.rcsb.org/structure/1FKA), [1FJG](https://www.rcsb.org/structure/1FJG), [4V42](https://www.rcsb.org/structure/4V42). PDB coordinate data CC0 1.0. | Renders are locally generated, labels are not baked in, and paired 1FFK views rotate the same model. 1FJG omits mRNA chain X and ligands. 4V42 is the historical 5.5 A model, with mRNA and three tRNAs but no nascent chain. Coordinates are not published figure artwork. |
 | 22B 78-82, 86, 88, 91, 93 | Original BIOL 301 schematics; slides 78-82 preserve the five-part course learning sequence. Slide 90 is an editable table, not artwork. | Course diagrams are schematic and not-to-scale where the notes say so. No external figure is copied. |
-| 22C image placements 5, 7-9, 11, 14, 17-22, 24, 26, 28, 30, 32, 34-35, 37, 39, 43, 45-46, 49-53, 55, 59-60 | Original BIOL 301 course diagrams, with editable titles, labels, and captions in Djot. OpenStax section 15.5 is the concept source. | Course authorship. Repeated source art remains grouped by placement in the Djot map. |
+| 22C image placements 5, 7.1, 8-9, 11, 14, 17-22, 24, 26, 28, 30, 32, 34-35, 37, 39, 43, 45-46, 49-53, 55, 59-60 | Original BIOL 301 course diagrams, with editable titles, labels, and captions in Djot. OpenStax section 15.5 is the concept source. | Course authorship. Repeated source art remains grouped by placement in the Djot map. |
+| 22C:7.2 | Original BIOL 301 drawing after [PDB 6QNR](https://www.rcsb.org/structure/6QNR) coordinates, CC0 1.0. | The left exit-tunnel schematic and the right coordinate drawing support different parts of the chain-transfer comparison. |
 | 22C 38; shared with 20C 9 | Xu Yi, Eric J. Vajaria, Yong Chen, Daniel J. Dickinson, and David W. Taylor (2019), Fig. 3A, [article](https://doi.org/10.1074/jbc.RA118.006686), CC BY 4.0. | Cropped panel A from the published composite to remove panel B and its plot; yellow cluster circles and 200 nm bar retained. Both course placements share the same crop. It is a micrograph; individual mRNA strands are not resolved. |
 | 22D 9, 11, 17-19, 22-29, 34-36 (current) | Original BIOL 301 sequence, cell, Glowzyme assay, and gene-expression diagrams. | Course-authored artwork. The observed sequences alone leave protein function open. |
-| 22D 10 (current) | Rao, Tag, Ryan, and Fletcher, Texas A&M University, [OpenStax Biology 2e, Fig. 3.26](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0. | Left matches the local section 3.4 DOCX exactly. Right is a course render from [PDB 2HHB](https://www.rcsb.org/structure/2HHB) (CC0 coordinates) using Goodsell Oxillustrate. The adjacent `mut22-hemoglobin-2hhb.scene.json` records the view. |
+| 22D 10 (current) | Left panel by Rao, Tag, Ryan, and Fletcher, Texas A&M University, [OpenStax Biology 2e, Fig. 3.26](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0. Right panel is original BIOL 301 artwork from [PDB 2HBS](https://www.rcsb.org/structure/2HBS) coordinates, CC0 1.0. | Left matches the local section 3.4 DOCX exactly. Right shows a contact between two HbS tetramers, using the shared 04E asset. The retired [PDB 2HHB](https://www.rcsb.org/structure/2HHB) Goodsell Oxillustrate render and `mut22-hemoglobin-2hhb.scene.json` remain in the deck asset directory. |
 | 22D 12 (current) | Ed Uthman blood-smear photograph, original Flickr [record](https://www.flickr.com/photos/78147607@N00/5610746554), CC BY 2.0; reused inside OpenStax Biology 2e Fig. 3.27, [protein chapter](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0 (NC applies); scale-bar data Matt Russell. Book contact index confirms Fig. 3.27 is in `3-4-proteins.docx` and records the Ed Uthman and scale-bar credits. | Reused OpenStax composite unchanged from its local source copy; actual blood-smear photo is evidence, not a schematic. |
 | 22E, *Feedback: Count Up, Rate Down* | Original course chart `c22e-rate-vs-count.drawn.svg`, artist unrecorded. Rates from CDC NCHS Data Brief 427, Fig. 4, [source](https://www.cdc.gov/nchs/data/databriefs/db427-tables.pdf#page=4). Data are public domain. | Chart separates counts from age-adjusted rates. |
 | 22E, *Six Capabilities in the 2000 Model* | Original BIOL 301 course diagram summarizing the six hallmarks described by Hanahan and Weinberg (2000), [article](https://pubmed.ncbi.nlm.nih.gov/10647931/). | Plain-language capability cards in `c22e-original-six.drawn.svg`. |

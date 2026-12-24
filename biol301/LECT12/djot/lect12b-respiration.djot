@@ -501,21 +501,29 @@ NADH donates electrons at Complex I and leaves as NAD^+^. Complex II oxidizes su
 
 ![Electrons lose free energy overall as they move through the chain. NADH donates at Complex I. Succinate donates via bound FAD at Complex II. Both routes join at coenzyme Q and continue through Complex III, cytochrome c, and Complex IV to oxygen.](assets/lect12b-respiration/drawn/redox-route.drawn.svg)
 
-=== layout: two-panels
+=== layout: one-panel
 
-# *Two Parts to ATP Synthase*
+@body
 
-@left
+![ATP synthase cutaway. Dashed proton paths connect the intermembrane space and matrix to different points on the c-ring. The ring connects to the central shaft. A peripheral stalk anchors the matrix-facing F1 head, with a catalytic site marked.](assets/lect12b-respiration/atp-synthase.drawn.svg)
 
-![ATP synthase spans the inner mitochondrial membrane. Protons flow through the membrane F0 sector and drive its rotor. The matrix-facing F1 head makes ATP from ADP and phosphate.](assets/lect12b-respiration/drawn/atp-synthase-parts.drawn.svg)
+If the c-ring spins but the shaft stalls, can ATP synthase make ATP?
 
-@right
+=> appear
 
-![A Goodsell-rendered model of bovine mitochondrial F0F1 ATP synthase from PDB 6ZPO assembly 1.](assets/lect12b-respiration/original/atp-synthase-6zpo-goodsell.webp)
+No. Shaft rotation changes the catalytic head's shape to make ATP.
 
 @citation
 
-Goodsell, D. S. _oxillustrate-rs_. RCSB PDB 6ZPO, bovine mitochondrial ATP synthase, assembly 1. https://www.rcsb.org/structure/6ZPO.
+Bovine ATP synthase, [PDB 6ZPO](https://www.rcsb.org/structure/6ZPO), assembly 1. Spikes et al. (2020). Goodsell _oxillustrate-rs_.
+
+@speaker-notes
+
+Pause for 20 seconds to write a prediction and point to the break in coupling. Take 10 seconds to compare which part turns and which part holds the head in place, using the drawing or discussing with a partner. Advance once to reveal the answer, then take 10 seconds to revise using the evidence.
+
+A proton enters from the intermembrane space through one F~0~ half-channel and binds the c-ring. Rotation carries the binding site to the separate outlet half-channel, where the proton returns to the matrix. The c-ring normally turns the central shaft. The peripheral stalk holds the F~1~ head in place. Shaft rotation changes the shapes of the beta catalytic sites, where ADP and inorganic phosphate become ATP. If the c-ring turns without driving the shaft, its motion can no longer drive those changes. Connect this loss of coupling to the earlier proton bypass and then to the approximate proton cost on the next slide.
+
+The coordinates capture one state with the inhibitor IF~1~ bound. The cutaway hides IF~1~. The bilayer, proton paths, rotation arrow and catalytic-site symbol are schematic. The pocket marker is anchored to a modeled ADP position.
 
 === layout: one-panel
 

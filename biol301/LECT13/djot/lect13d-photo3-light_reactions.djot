@@ -130,19 +130,23 @@ Use the dish to show how a larger area collects more of the incoming signal. The
 
 @image
 
-![Antenna pigments pass energy to P680, which transfers one electron to the primary acceptor. On the lumen side, the water oxidation complex sends a replacement electron toward P680 and releases oxygen and protons over a series of reactions.](assets/lect13d-photo3-light_reactions/psii-light-harvesting.drawn.svg)
+![Photosystem II cutaway with the stromal side above and the lumen below. Schematic arrows lead from the lumen-side water oxidation cluster via TyrZ to the P680 region, then from that region to pheophytin inside the membrane and quinone QA nearer the stromal edge.](assets/lect13d-photo3-light_reactions/photosystem-ii.drawn.svg)
 
 @caption
 
-The antenna captures light. Water supplies replacement electrons to PS II.
+The antenna still delivers energy to PS II. If water oxidation stalls, can PS II keep transferring electrons?
 
 @citation
 
-Original BIOL 301 artwork.
+Original BIOL 301 artwork. Suga et al. (2015), [PDB 4UB6](https://www.rcsb.org/structure/4UB6). Membrane orientation from OPM.
 
 @speaker-notes
 
-Return to the dish analogy. More pigments give PS II more chances to capture light. Follow one excited electron to the acceptor. Then trace its replacement from water to P680. Point back to the overall equation on the isotope feedback slide. One O~2~ molecule takes four rounds of light-driven electron transfer.
+Recall the dish analogy. More antenna pigments increase the chances of capturing light, and the antenna passes excitation energy to the reaction center. Give 20 seconds to commit to a prediction and 10 seconds to compare which arrow provides the evidence. After the feedback, give 10 seconds to revise.
+
+Simpler schematics show electron transfer heading toward the stroma. Use this cutaway to locate the first stop after the excited P680 region. The electron reaches pheophytin inside the membrane, then quinone Q~A~ nearer the stromal edge. Trace its replacement from the lumen-side water oxidation cluster to P680 via TyrZ. If water oxidation stalls, PS II loses its ongoing supply of replacement electrons even though energy still reaches the reaction center. Return to the isotope feedback. Released O~2~ was enriched only when water carried the label. That traces the oxygen atoms from water into the gas. The overall equation accounts for one O~2~, four H^+^ and four electrons across four light-driven turnovers.
+
+4UB6 shows a cyanobacterial PS II monomer in the dark-stable S~1~ state. The stromal side marks the side corresponding to the chloroplast stroma. Cofactor positions come from the model. The membrane drawing and electron-transfer paths are schematic. The antenna path was shown on the earlier slide.
 
 === layout: one-panel
 

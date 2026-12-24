@@ -163,3 +163,22 @@ Slide numbers above refer to the earlier source order. Use slide headings for th
   order. The animal diagrams follow in exposed-edge-to-basal orientation. The OpenStax figures
   keep the existing figure credits with shorter linked labels. The Leijon et al. poplar image
   remains a local transport comparison with the two original scale bars retained.
+
+## Protein structure studies
+
+- **07B:19.1.** The original course drawing `arp23-actin-branch.drawn.svg` replaces
+  the earlier course schematic `branching.drawn.svg` in Study Reference, following the
+  retained actin-polarity schematic. It shows the contact between a continuous mother
+  filament, fission yeast Arp2/3 and the first two daughter actins in model 1, assembly 1
+  of a 3.5-angstrom cryo-EM reconstruction with chicken skeletal muscle actin. The
+  fitted 3D filament axes give a branch angle of about 74 degrees. The dashed angle
+  guide and plus-end arrows are schematic overlays. The modeled junction is static.
+  [PDB 8E9B, CC0 data](https://www.rcsb.org/structure/8E9B) and
+  [Chou, Chatterjee, and Pollard (2022), Figure 1](https://doi.org/10.1073/pnas.2206722119).
+- Students locate the daughter's base at Arp2 and Arp3 and trace the barbed (plus)
+  direction. They predict what happens if the complex can bind the mother but loses
+  its ability to start a daughter. The answer distinguishes fewer new branches from
+  continued elongation at free plus ends. The optional review gives 20 s to trace and
+  commit, 10 s to compare or check alone, and 5 s to revise after the reveal. The
+  regular route still jumps from Study Reference to Key Takeaways. The response
+  sequence follows Barkley and Major (2018), chapter 2, "Asking Students Questions."

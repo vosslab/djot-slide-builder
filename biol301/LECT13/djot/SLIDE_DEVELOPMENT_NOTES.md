@@ -2,6 +2,26 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## Protein structure studies
+
+- **13D:8.1, Photosystem II.** The original [BIOL 301 structural cutaway](assets/lect13d-photo3-light_reactions/photosystem-ii.drawn.svg)
+  replaces `psii-light-harvesting.drawn.svg` at the live placement and ties the antenna and
+  oxygen-isotope discussions together. Students predict whether PS II can sustain electron
+  transfer if water oxidation stalls while the antenna keeps supplying energy. Compare and revise
+  by tracing the first acceptor, pheophytin inside the membrane, then quinone QA toward the
+  stromal edge. Trace the separate replacement electron path from the lumen-side cluster via TyrZ
+  to the P680 region. Use the isotope feedback equation for the four-turnover balance.
+- The projection uses one cyanobacterial PS II monomer from *Thermosynechococcus vulcanus* in
+  the dark-stable S1 state. Pheophytin, quinone QA, the selected chlorophylls, TyrZ and the
+  Mn4CaO5 cluster have anchors in the modeled coordinates. The arrows illustrate electron-transfer
+  directions. The membrane drawing follows OPM orientation and uses the chloroplast equivalent
+  side names. [PDB 4UB6](https://www.rcsb.org/structure/4UB6),
+  [Suga et al. (2015)](https://doi.org/10.1038/nature13991),
+  [OPM-oriented coordinates](https://storage.googleapis.com/opm-assets/pdb/4ub6.pdb).
+- The earlier course figure `psii-light-harvesting.drawn.svg` still shows water oxidation,
+  replacement electron transfer and product release at study-route slide 23. The antenna-energy
+  and primary-acceptor schematic `psii-structural-context.drawn.svg` still serves slides 6 and 24.
+
 ## December 24, 2026 course artwork
 
 - **13B:21.1, linear electron flow.** The BIOL 301 course team drew
@@ -180,15 +200,16 @@ sequence and its slide numbers. Use the headings in this section to locate curre
   abundance and is a teaching summary. Oxygen-18 labels the oxygen atoms. The existing
   photosystem images explain how water also supplies electrons for linear flow.
   [Ruben, Randall, Kamen, and Hyde (1941)](https://doi.org/10.1021/ja01848a512).
-- **13D, Photosystem II diagrams (slides 6, 8, 23, and 24).** Two original BIOL 301
+- **13D, Photosystem II diagrams (slides 6, 23, and 24).** Two original BIOL 301
   drawings in `assets/lect13d-photo3-light_reactions/` use a common cross-section of the
   thylakoid. `psii-structural-context.drawn.svg` shows excitation energy reaching P680 and
   one electron leaving for the primary acceptor on slides 6 and 24. The same source is
   shared with 16C. `psii-light-harvesting.drawn.svg` adds the lumen-side water oxidation
   complex, replacement electron route via donors, and release of O&#x2082; and H&#x207A;
-  on slides 8 and 23. The isotope feedback equation accounts for the products across all four
+  on slide 23. The isotope feedback equation accounts for the products across all four
   photoacts. The scientific reference is Lodish et al., *Molecular Cell Biology*, 9th ed.,
-  chapter 12, stage 1 and Figures 12-34, 12-37, and 12-38.
+  chapter 12, stage 1 and Figures 12-34, 12-37, and 12-38. The active slide 8 cutaway is
+  credited under [Protein structure studies](#protein-structure-studies).
 - **13D, Mitochondrial Electron Transport Chain (slide 22).** This slide links to the
   original BIOL 301 drawing `respiration-routes.drawn.svg` in Lecture 12B. It shows succinate
   donating electrons through FAD bound to complex II. The teaching cue follows O&#x2082; as a

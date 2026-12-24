@@ -47,15 +47,15 @@ under **Printable companions** in the local instructor calendar. The optional
 ## Open Lecture Content
 
 One authoritative set of Open Lecture Content spans 63 academic and ten writing masters. The 73
-masters contain 1,387 image placements, including 1,368 visible and 19 hidden. The academic decks
-account for 1,355 placements, including 1,336 visible and 19 hidden. The writing decks add 32
-visible placements. The placements include repeats and use 1,171 distinct asset hashes. The catalog
-has 1,288 evidence components and 97 hashes with multiple components. The 99-source snapshot,
-including the 26 logistics decks, has 3,356 physical slides and 1,517 image placements. The
+masters contain 1,388 image placements, including 1,369 visible and 19 hidden. The academic decks
+account for 1,356 placements, including 1,337 visible and 19 hidden. The writing decks add 32
+visible placements. The placements include repeats and use 1,172 distinct asset hashes. The catalog
+has 1,293 evidence components and 101 hashes with multiple components. The 99-source snapshot,
+including the 26 logistics decks, has 3,356 physical slides and 1,518 image placements. The
 placement reconciliation found no missing, unmatched, stale, or unresolved records.
 
-The December 24 collection contains 147 figure files in 170 placements, including one hidden
-placement, across 164 distinct slides in 39 academic decks and 22 lecture days. It includes 143
+The December 24 collection contains 159 figure files in 183 placements, including one hidden
+placement, across 177 distinct slides in 42 academic decks and 23 lecture days. It includes 155
 drawn SVGs, three SVGs with embedded images, and one retained transmission electron micrograph as
 a JPEG. Open `output/biol301_artwork/index.html`
 to see the figures, credits, and slide locations. Download the files from
@@ -90,9 +90,22 @@ carbon from CO2 to net G3P and oxygen from water to released O2. It also shows t
 between the light reactions and the Calvin cycle. The offline self-check, six-page figure guide,
 and ZIP of 18 SVG figures, including two sealed views and the paired close-up from 09C:13, 16,
 and 18, are in
-`output/biol301_knowledge_checks/`. The 14C3/4 proton drawing challenge is a separate warm-up.
+`output/biol301_knowledge_checks/`. The guide and ZIP use the adopted Photosystem II cutaway
+from 13D8. The 14C3/4 proton drawing challenge is a separate warm-up.
 For timing and sources, use the development notes linked by date below and the
 [teaching guide](SPRING_2027_TEACHING_GUIDE.md).
+
+The artwork collection includes 12 protein structure studies on 13 existing visible slides in
+12 decks across 11 lecture days. Use oral feedback on 04E23, 13D8, 15C12, 22C7, 22D10, and
+24B34. The optional slides 07B19, 12B38 (visible slide 35), 14D13, 19C32, 21C21, 25B20, and
+25B22 use click reveals. On 13D8, the PDB 4UB6 cutaway supports the live water-oxidation prompt.
+The earlier schematic stays on study-route slide 13D23. The 18-check packet retains its own
+sequence. The [teaching guide](SPRING_2027_TEACHING_GUIDE.md) maps the studies to class use.
+
+For independent practice, share the tagged `output/biol301_structure_studies/student-questions.pdf`
+with 12 questions. The same folder contains `protein-structures.pdf` with the two-page instructor
+key, the offline `index.html` gallery with Goodsell projections, and `protein-structures.zip`
+with 12 editable SVGs, notes, and projection files.
 
 [artwork_evidence.tsv](artwork_evidence.tsv) is the authoritative artwork evidence catalog.
 The credit workflow rebuilds the public `output/biol301_image_credits.html` and per-master

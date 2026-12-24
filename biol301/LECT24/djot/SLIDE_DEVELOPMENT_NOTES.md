@@ -56,6 +56,26 @@ The retired `splice24-alternative-isoforms.svg`, `splice24-rna-processing.svg`,
 were course artwork by Neil R. Voss, CC BY 4.0. The current troponin T model uses numbered
 blocks within the displayed region.
 
+## Protein structure studies
+
+- **24B:34.1, LacI bound to operator DNA.** The
+  [BIOL 301 drawing](assets/lect24b-prok_gene_expression/laci-operator.drawn.svg) shows two LacI
+  heads contacting a synthetic operator and two separate regulatory pockets in the protein
+  cores. The deposited construct is an engineered dimer. The purple rings mark the locations
+  of the bound anti-inducer ONPF (PDB ligand NPF), which favors the operator-bound state.
+  The helix follows the modeled bend with simplified backbones and rungs.
+  [PDB 1EFA](https://www.rcsb.org/structure/1EFA),
+  [wwPDB CC0 coordinate policy](https://www.wwpdb.org/about/usage-policies),
+  [Goodsell Oxillustrate](https://github.com/vosslab/goodsell-oxillustrate-rs),
+  [Bell and Lewis (2000)](https://doi.org/10.1038/78907).
+- Students compare the pockets with the DNA-binding heads and predict how a ligand might
+  reduce operator binding at a distance. Allolactose lowers LacI affinity for the operator.
+  The structure depicts ONPF, and the next operon model explains induction by allolactose.
+  The existing adjacent operon models still supply the repressed and induced states.
+- The drawing replaces `regul24-lac-repressor-pdb.png`, the unchanged Rich0 image
+  [Lac repressor protein bound to DNA](https://commons.wikimedia.org/wiki/File:Lac_repressor_protein_bound_to_DNA.png),
+  [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
 ## Active artwork credit inventory
 
 The 24B entries use current Djot slide numbers. The 24C entries use headings and filenames. Artwork
@@ -64,8 +84,8 @@ separate. Course diagrams without documented individual creator or license are c
 artwork only.
 
 - **24B course diagrams:** Slides 10, 12, 19, 21–23, 30, 33, 36–37, 41–43, 45–46, 53–55, 57–60, and 66 use course artwork. The ten active 2026 trp/lac schematics were newly authored by OpenAI Codex for BIOL 301 with `svg-creative-tools/illustrations/biol301/operons.py` and `svg_tools/operons.py`; the legacy artwork remains in the asset folder. Their concepts follow [OpenStax section 16.2](https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation) and [Brown](https://www.ncbi.nlm.nih.gov/sites/books/NBK21115/?report=classic), which are concept sources, not figure licenses. The reproducibility and comparison records are in `_temp/recording/operons/report.md`; no personal license grant is asserted. The diagrams use schematic geometry, a single operator, and relative RNA counts; the lac-on state leaves CAP and glucose unspecified. The prediction graphics leave answers unassigned; the lactose-cleavage and X-Gal reaction drawings were authored for the course refresh, with no personal byline or license grant asserted.
+  - **24B:34.1** uses an original BIOL 301 drawing from coordinate data. See [Protein structure studies](#protein-structure-studies).
 - **24B external artwork.** 24B:16.1 uses OpenStax Figure 16.4. 24B:31.1 uses Figure 16.6. Both are from OpenStax, *Biology 2e*, CC BY-NC-SA 4.0 (NonCommercial, with ShareAlike applying to adaptations). The slide credits identify this license. [OpenStax book page](https://openstax.org/details/books/biology-2e).
-  - **24B:34.1** uses Rich0's unchanged "Lac repressor protein bound to DNA," CC BY-SA 3.0. [Commons source](https://commons.wikimedia.org/wiki/File:Lac_repressor_protein_bound_to_DNA.png).
   - **24B:48.1** uses Stefan Walkowski's (Navaho) unchanged "Blue-white test," CC BY-SA 4.0. [Commons source](https://commons.wikimedia.org/wiki/File:Blue-white_test.jpg).
   - **24B:65.1** uses NEUROtiker's unchanged "X-Gal.svg," public domain as a formula ineligible for copyright. [Commons source](https://commons.wikimedia.org/wiki/File:X-Gal.svg).
 - **24C course diagrams:** The active `splice24-*` drawings credit Neil R. Voss, CC BY 4.0.

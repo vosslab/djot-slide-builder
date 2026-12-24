@@ -2,6 +2,30 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## Protein structure studies
+
+**21C:21.1 (Study the Adaptor).** The BIOL 301 drawing
+[`valrs-editing-charging.drawn.svg`](assets/lect21c-translation_2-trna/valrs-editing-charging.drawn.svg)
+replaces the earlier `tr21-pdb-class-i-editing.webp` view of the same Class I complex.
+The separate Class II aspartyl-tRNA synthetase render from
+[PDB 1ASY](https://www.rcsb.org/structure/1ASY) stays on the right. Both coordinate sets are
+CC0 1.0. Goodsell Oxillustrate produced the right-side render and the outlines for the drawing.
+
+The Class I drawing uses a *Thermus thermophilus* ValRS complex. The terminal A76 sits in
+the editing domain and a separate Val-AMP analog marks the charging site. Fukai et al. report
+37 &Aring; between the two sites. The exposed outlines of the tRNA tip and analog preserve their
+projected positions. The structure captures one pose with uncharged A76. The transfer and
+hydrolysis steps are taught with the earlier reaction and editing slides.
+[PDB 1GAX](https://www.rcsb.org/structure/1GAX),
+[Fukai et al. (2000)](https://doi.org/10.1016/S0092-8674(00)00182-3).
+
+Students predict what happens when editing fails while charging still works. Give 20 seconds
+to commit, then 15 seconds to compare or recheck the two pockets. The reveal gives the outcome
+for self-study too. The oral feedback connects the two pockets to the risk of sending a tRNA
+with a misattached amino acid to the ribosome. Ask students to revise using that mechanism.
+The decision, comparison, and revision sequence adapts Barkley and Major,
+*Interactive Lecturing* (2018), "Asking Students Questions."
+
 ## December 2026 redesign
 
 - **One case across 21B and 21C.** The ungrouped mature message is
@@ -125,9 +149,9 @@ OpenStax *Biology 2e* section 15.5, "Ribosomes and Protein Synthesis," supports 
 
 Repairs: on original PDF p. 4, the imported A, C, C labels were detached from the cloverleaf. The slide now explains the single RNA strand, how it folds, and its 3' CCA tail in sequence order. On p. 6, figure labels had become orphan bullets; the answer slide now repeats the preceding cloverleaf image and locates both termini at the top of the acceptor stem (5' G at upper right; unpaired 3' CCA tail at upper left, ending in the amino-acid attachment site A). It also identifies paired stems, loops, and the anticodon opposite the acceptor stem. The repeated image keeps the question linked to its answer; no new figure was recovered. On the charging stages slide, stage numbers were removed because they made tRNA recognition look like a universal step in the same temporal sequence as the two chemical reactions. Synthetase recognition is now described as a specificity feature. The two chemical events remain ordered: ATP activation forms aminoacyl-AMP and pyrophosphate; transfer to the terminal A of the 3' CCA tail releases AMP and forms charged tRNA. The tyrosyl-tRNA example is specific to a synthetase that recognizes several features, including the anticodon. The wobble graphic remains, with an explanation that 3'-GCI-5' can pair with CGA, CGU, or CGC through inosine pairing to A, U, or C at the codon's third base. The codon-table slide gives a left/top/right reading cue in 5' to 3' order. On the proofreading slide, the synthetase removes the wrong amino acid by hydrolyzing the amino-acid-to-tRNA bond; the tRNA stays intact. Active 21C course diagrams are grouped at slides 4-10, 12, 14, 17-19, 24, and 28-33. They are
 original course figures created by Neil Voss. The annotated cloverleaf has its own CC BY 4.0 notice; no additional license is asserted for the other diagrams.
-The active RCSB PDB views on slides 11, 13, and 20-23 are distinct coordinate-based renderings
-documented below; PDB supplies the structural data, while Goodsell Oxillustrate supplies the
-rendered artwork. Retained legacy files are not active figures.
+The active coordinate-based views are the PDB 1EHZ animation on slide 8 and the PDB 1GAX
+study and PDB 1ASY render on slide 21. See the molecular motion and protein structure study
+records above.
 
 ### Adaptor pairing illustration repair (December 23, 2026)
 

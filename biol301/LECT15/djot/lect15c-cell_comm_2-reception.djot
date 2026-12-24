@@ -131,19 +131,21 @@ Trace the continuous chain from the N terminus through crossings 1–7 to the C 
 
 @image
 
-![Goodsell molecular rendering of agonist-bound beta2-adrenergic receptor and Gs from PDB 3SN6](assets/lect15c-cell_comm_2-reception/beta2-gs-3sn6.image.webp)
+![The beta2 receptor spans a schematic membrane. A cutaway shows the agonist in the outer half of the receptor. On the cytosolic side, the alpha5 helix of nucleotide-free G alpha s docks into the receptor beside the other two G protein subunits.](assets/lect15c-cell_comm_2-reception/gpcr-g-protein-coupling.drawn.svg)
 
 @caption
 
-*Active beta2-adrenergic receptor-Gs complex (PDB 3SN6).* The receptor holds an agonist. Gs has no bound nucleotide. Colors distinguish the proteins in the full complex, including the lysozyme fusion and bound antibody fragment used for crystallization.
+The receptor has bound an agonist. Where does this receptor-Gs complex fit in the GDP-to-GTP exchange cycle?
 
 @citation
 
-BIOL 301 rendering with [Goodsell Oxillustrate](https://github.com/vosslab/goodsell-oxillustrate-rs). [PDB 3SN6](https://www.rcsb.org/structure/3SN6) coordinates, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+BIOL 301 drawing from [PDB 3SN6](https://www.rcsb.org/structure/3SN6) coordinates ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)) with [Goodsell Oxillustrate](https://github.com/vosslab/goodsell-oxillustrate-rs).
 
 @speaker-notes
 
-Point to the agonist in the receptor and use the colors to pick out Gs, the receptor, the lysozyme fusion, and the bound antibody fragment. The structure captures Gs without a nucleotide. In the working model, that state falls between GDP release and GTP binding. Structure source: Rasmussen et al. (2011), https://doi.org/10.1038/nature10361.
+Give 10 seconds to write what just happened to GDP and what happens next. Give 5 seconds to compare with a partner or recheck alone and point to a clue.
+
+Point to the agonist pocket toward the extracellular side and the G alpha s helix at the cytosolic docking site. Gs is docked and nucleotide-free in this snapshot. In the exchange cycle, GDP has left and GTP has yet to bind. The membrane and cutaway are schematic. Give 5 seconds to revise the order, then check it against the cycle on the next slide. [Rasmussen et al. (2011)](https://doi.org/10.1038/nature10361).
 
 === layout: big-image
 

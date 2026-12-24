@@ -7,6 +7,23 @@ OpenStax passages below are by Mary Ann Clark, Jung Choi, and Matthew Douglas (2
 "Asking Students Questions," grounds individual commitment, peer explanation, and revision as
 design rationale. It does not evaluate these activities.
 
+## Protein structure studies
+
+- **14D:13.1, Rubisco.** The [BIOL 301 assembly and cutaway study](assets/lect14d-photo6-dark_reactions/rubisco-active-site.drawn.svg)
+  replaces `rubisco-spinach-1rcx.webp` at this study-route site. The WebP and its scene stay in
+  the asset archive. The new whole-assembly view retains the distinction between eight large
+  blue and eight small orange subunits. The right view adds a pocket at the interface between
+  large subunits L and B. Students predict how a contact change in one large subunit could affect
+  binding and compare their prediction with the contact dots or with a partner. One advance
+  reveals how the shared pocket supports the prediction, then students revise. The adjacent
+  regeneration slide returns to RuBP as the carbon acceptor.
+- The Goodsell OXillustrate projection shows the nonactivated spinach assembly with bound RuBP.
+  In the selected pocket, His327 ND1 of chain L lies 2.60 angstroms from RuBP O5P, and
+  Asn123 ND2 of chain B lies 2.46 angstroms from RuBP O4. The two marks show modeled heavy-atom
+  proximity. The window, its depth and the zoom locator are schematic. Activated Rubisco adds
+  CO2 to RuBP. [PDB 1RCX](https://doi.org/10.2210/pdb1rcx/pdb),
+  [Taylor and Andersson (1997)](https://doi.org/10.1006/jmbi.1996.0738).
+
 ## December 24, 2026 course artwork
 
 - **14D:7.1 and 14D:20.1** use `calvin-reduction-carbon-bonds.drawn.svg`, an original BIOL 301
@@ -269,8 +286,8 @@ defense. The case and worked answer are in [UNIT_2_STUDENT.md](../../practice/UN
   these SVG placements as new drawings, which is the evidence for classifying them as course
   diagrams. The historical full-cycle map and old image-015 credit statements are not active
   placements and are omitted here.
-- The spinach RuBisCO structure on slide 13 uses RCSB PDB 1RCX, Taylor and Andersson
-  (1997), rendered with Goodsell OXillustrate. [RCSB PDB 1RCX](https://doi.org/10.2210/pdb1rcx/pdb).
+- The spinach Rubisco cutaway on slide 13 uses PDB 1RCX, Taylor and Andersson (1997), with
+  a Goodsell OXillustrate projection. See [Protein structure studies](#protein-structure-studies).
 
 ### LECT14E
 

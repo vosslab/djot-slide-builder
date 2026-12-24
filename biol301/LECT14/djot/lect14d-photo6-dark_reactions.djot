@@ -185,27 +185,27 @@ In class, go to Key Takeaways after discussing where exported G3P goes. The foll
 
 [Answer\: A]{color=red}
 
-=== layout: two-panels
+=== layout: one-panel
 
-# *RuBisCO*
+@body
 
-@left
+![Nonactivated spinach Rubisco with eight blue large and eight orange small subunits. A schematic cutaway enlarges one pocket, showing purple RuBP with contact marks leading to both blue large subunits.](assets/lect14d-photo6-dark_reactions/rubisco-active-site.drawn.svg)
 
-![Spinach RuBisCO assembly 1RCX: eight large subunits in blue and eight small subunits in orange.](assets/lect14d-photo6-dark_reactions/rubisco-spinach-1rcx.webp)
+Could changing Large 2 alone weaken RuBP binding in Rubisco?
 
-@right
+=> appear
 
-- RuBisCO (ribulose-1,5-bisphosphate carboxylase-oxygenase) catalyzes carbon fixation.
-- This spinach complex has eight large subunits (blue) and eight small subunits (orange).
-- The active sites are on the large subunits.
+Yes. A dark dot from each large subunit sits next to RuBP.
 
 @citation
 
-RCSB PDB 1RCX; Taylor & Andersson (1997); Goodsell OXillustrate.
+Spinach Rubisco, [PDB 1RCX](https://doi.org/10.2210/pdb1rcx/pdb). Taylor and Andersson (1997). Goodsell OXillustrate.
 
 @speaker-notes
 
-Full credit: Spinach RuBisCO structure: Taylor and Andersson (1997), RCSB PDB 1RCX, https://doi.org/10.2210/pdb1rcx/pdb. Rendered with Goodsell OXillustrate.
+Recall that Rubisco (ribulose-1,5-bisphosphate carboxylase-oxygenase) catalyzes carbon fixation. Pause for 20 seconds to write a prediction and take 10 seconds to compare it with the contact marks or with a partner. Advance once to reveal the answer, then take 10 seconds to revise the reasoning.
+
+The pocket sits at the interface. Both large subunits contribute residues close to the modeled RuBP, so a change to a contact residue in Large 2 could weaken binding even if Large 1 is intact. Point to one contact mark from each subunit. The small subunits sit farther from this pocket. The contact dots represent atomic proximity in a nonactivated structure with RuBP bound. The window and its depth are schematic. In the activated enzyme, Rubisco adds CO~2~ to RuBP. The next slide follows regeneration of that carbon acceptor.
 
 === layout: two-panels
 

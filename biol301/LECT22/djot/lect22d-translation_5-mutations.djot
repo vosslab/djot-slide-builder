@@ -112,23 +112,37 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0); original sequence diagram.
 
 Read the template DNA from 3' to 5'. Read the coding DNA and mRNA from 5' to 3'. The template triplet changes from CTC to CAC. The mRNA codon changes from GAG to GUG. The new codon specifies valine in place of glutamic acid.
 
-=== layout: two-panels
+=== layout: image-comparison
 
-@left
+# How Could Glu6Val Help Tetramers Stick?
+
+@top-left
 
 ![OpenStax schematic compares normal hemoglobin with sickle-cell hemoglobin and fiber formation](assets/lect22d-translation_5-mutations/mut22-openstax-sickle-hemoglobin.jpg)
 
-@right
+@top-right
 
-![Goodsell rendering of the hemoglobin tetramer from PDB entry 2HHB](assets/lect22d-translation_5-mutations/mut22-hemoglobin-2hhb.webp)
+![Two deoxygenated HbS tetramers meet at a circled Val6. The close-up shows Val6 from one tetramer next to Phe85 and Leu88 in a hydrophobic pocket on the other. Each tetramer has two alpha and two beta chains.](repo:biol301/LECT04/djot/assets/lect04e-protein/sickle-hemoglobin-contact.drawn.svg)
+
+@bottom-left
+
+Glu is negatively charged. Val is nonpolar.
+
+@bottom-right
+
+Two deoxygenated HbS tetramers.
 
 @citation
 
-Left: [OpenStax, Rao et al.](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0. Access for free at openstax.org. Right: course Oxillustrate render; PDB 2HHB data CC0.
+[OpenStax, Rao et al.](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0. Access for free at openstax.org. BIOL 301 drawing from [PDB 2HBS](https://www.rcsb.org/structure/2HBS) coordinate data (CC0 1.0).
 
 @speaker-notes
 
-Left: [OpenStax, _Biology 2e_, Figure 3.26](https://openstax.org/books/biology-2e/pages/3-4-proteins), Rao, Tag, Ryan, and Fletcher, Texas A&M University (CC BY-NC-SA 4.0). Access for free at openstax.org. Right: course rendering with Goodsell Oxillustrate from [RCSB PDB 2HHB](https://www.rcsb.org/structure/2HHB) coordinates (CC0 1.0).
+Recall the intact tetramers from 04E and the Glu-to-Val substitution on the preceding slide. Give students 15 seconds to predict how replacing Glu with Val changes the contact and write one reason. Compare with a partner or trace the contact on the right for 15 seconds. Ask which tetramer supplies Val6 and which supplies the pocket.
+
+For feedback, point to the labeled Val6 side chain and the neighboring Phe85 and Leu88 on the other tetramer. Nonpolar Val6 fits this hydrophobic pocket. Negatively charged Glu would be less compatible with it. Ask students to revise their predictions with the side-chain property and the contact they see. Both tetramers remain intact in the drawing. This deoxygenated HbS structure shows a single noncovalent contact that helps stabilize fibers, which the OpenStax schematic shows at a larger scale. The effect of restoring Glu is a prediction from this comparison.
+
+OpenStax Biology 2e, Figure 3.26, Rao, Tag, Ryan, and Fletcher, Texas A&M University (CC BY-NC-SA 4.0). Access for free at openstax.org. The BIOL 301 contact drawing uses Harrington, Adachi, and Royer's PDB 2HBS coordinates and Goodsell Oxillustrate projections.
 
 === layout: two-panels
 

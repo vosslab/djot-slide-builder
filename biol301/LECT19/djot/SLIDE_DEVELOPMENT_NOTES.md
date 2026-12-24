@@ -52,6 +52,26 @@ The previous course drawings in these slots were `tx19-promoter.svg`, `tx19-begi
 eukaryotic initiation model `tx19-euk-initiation.svg` remains at 19C:14.1. The archived
 Spring 2024 lectures supply the teaching sequence (19B pp. 27 and 31, 19C pp. 24-27 and 62).
 
+## Protein structure studies
+
+- **19C:32.1, bacterial RNA polymerase during elongation.** The
+  [BIOL 301 cutaway](assets/lect19c-rna_transcription/rna-polymerase-transcription.drawn.svg)
+  locates the terminal RNA 3&prime; hydroxyl beside active-site magnesium in an *E. coli*
+  elongation complex. The gold template DNA pairs with the rose RNA in the hybrid. The break
+  in the teal coding DNA represents seven unresolved nucleotides in a continuous strand.
+  The cutaway and dashed guide toward the older 5&prime; region are schematic. The model
+  contains a nonhydrolyzable CTP analog beside template dG14, which the drawing omits.
+  [PDB 7MKO](https://www.rcsb.org/structure/7MKO),
+  [wwPDB CC0 coordinate policy](https://www.wwpdb.org/about/usage-policies),
+  [Qayyum et al. (2021)](https://doi.org/10.1016/j.jbc.2021.101404).
+- In Study Reference, students choose an incoming nucleotide for template G and identify its
+  attachment site using the hybrid and magnesium markers, then click for feedback.
+  The cutaway replaces `tx19-rnap-23.webp`, the earlier
+  BIOL 301 rendering of the same complex. Both views credit
+  [Goodsell Oxillustrate](https://github.com/vosslab/goodsell-oxillustrate-rs) as the rendering
+  tool. Slide 31 still shows the bacterial open promoter complex, and slide 33 still compares
+  transcription and translation rates alongside mammalian polymerase II.
+
 ## [lect19b-genes.djot](lect19b-genes.djot)
 
 The deck's cover crosswalk lists OpenStax *Biology 2e* sections 14.3-14.5 and 15.1-15.5. Sections 14.3-14.5 are prior DNA-replication context; the gene-to-protein and transcription material here chiefly connects to 15.1-15.3. The broader 15.1-15.5 range is a course sequence, not a claim that this deck teaches every section in equal depth.
@@ -87,9 +107,8 @@ citations identify the reading and its CC BY-NC-SA 4.0 terms; that license, incl
 noncommercial condition, applies to OpenStax material and does not license the separately made
 course diagrams.
 
-The locally rendered structures on slides 23, 47, and 55 use deposited coordinates from RCSB PDB
-entries [7MKO](https://www.rcsb.org/structure/7MKO),
-[6CA0](https://www.rcsb.org/structure/6CA0), and [5FLM](https://www.rcsb.org/structure/5FLM).
+The retained structures on 19C:31.1 and 19C:33.1 use deposited coordinates from RCSB PDB
+entries [6CA0](https://www.rcsb.org/structure/6CA0) and [5FLM](https://www.rcsb.org/structure/5FLM).
 Deposited coordinates are CC0 1.0 under the [wwPDB usage policy](https://www.rcsb.org/pages/usage-policy).
 These are BIOL 301 course renders made with Goodsell Oxillustrate; the renderer's software
 license is not the license for the output. The slide credits identify each accession,

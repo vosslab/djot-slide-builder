@@ -287,22 +287,25 @@ Original BIOL 301 diagrams. Cooling (2015); Australian Red Cross Lifeblood.
 
 Glycosyltransferases can change the identity of cell-surface carbohydrates on proteins or lipids. These models show common ABO patterns. Ask which sugar distinguishes A from B. Recall that immune recognition depends on the exposed structure.
 
-=== layout: two-panels
+=== layout: one-panel
 
-# A Protein Kinase Up Close
+@body
 
-@left
+![A silhouette locates the PKA active site. The enlargement shows intact ATP and one of two modeled positions of the substrate serine. A dashed line marks the 3.27 angstrom gap between ATP's terminal phosphorus and the serine hydroxyl oxygen.](assets/lect25b-post-translation/pka-substrate.drawn.svg)
 
-![Molecular rendering of the PKA catalytic subunit with nucleotide and a peptide inhibitor.](assets/lect25b-post-translation/mod25-kinase.webp)
+In PKA, what would alanine lack if it replaced the labeled serine?
 
-@right
+=> appear
 
-- Substrates bind at the catalytic site, where phosphate can be transferred from ATP.
-- Edwin Krebs and Edmond Fischer shared the 1992 Nobel Prize for discoveries about reversible protein phosphorylation.
+Alanine lacks the hydroxyl facing ATP's terminal phosphorus.
 
 @citation
 
-Rendered from RCSB PDB 1ATP coordinate data (CC0 1.0). View reoriented.
+Original BIOL 301 diagram from [PDB 3X2W](https://www.rcsb.org/structure/3X2W) coordinate data (CC0 1.0). [Das et al. (2015)](https://doi.org/10.1016/j.str.2015.10.005).
+
+@speaker-notes
+
+Ask students to write the missing group before revealing the answer. Have them compare their prediction with the labeled gap and revise it to name the side-chain oxygen. The synthetic substrate peptide is unphosphorylated, and ATP is intact. The close-up shows one of the two modeled serine conformations, with the hydroxyl positioned near ATP's terminal phosphorus. The dashed line marks the measured gap between these atoms. Connect the geometry to the kinase arrow on Follow One Phosphate. Transfer to this hydroxyl would form phosphoserine and leave ADP.
 
 === layout: image-comparison
 
@@ -334,17 +337,23 @@ Lys48 is one possible linkage in a ubiquitin chain. Other lysines and the amino 
 
 === layout: one-panel
 
-# Human 26S Proteasome
-
 @body
 
-![Surface-style rendering of a human 26S proteasome assembly.](assets/lect25b-post-translation/mod25-26s-proteasome.webp)
+![Aligned exterior and cutaway views of the human 26S proteasome. In the cutaway, a solid target trace runs through the ATPase motor in the 19S cap. A dashed arrow shows a schematic route into the 20S core chamber, where diamonds mark three cleavage sites.](assets/lect25b-post-translation/proteasome-open-gate.drawn.svg)
 
-This structure view shows the assembled complex from one orientation. The cutaway in the main lesson follows the target through the core.
+Why must a target unfold to enter the proteasome's core?
+
+=> appear
+
+The 19S motor uses ATP to unfold and thread the chain through its narrow pore.
 
 @citation
 
-Rendered from [RCSB PDB 5GJR](https://www.rcsb.org/structure/5GJR) coordinate data (CC0 1.0), biological assembly 1. View reoriented.
+Original BIOL 301 diagram from [PDB 6MSK](https://www.rcsb.org/structure/6MSK) coordinate data (CC0 1.0). [Dong et al. (2019)](https://doi.org/10.1038/s41586-018-0736-4).
+
+@speaker-notes
+
+Ask students to write a reason and point to the part of the cutaway that supports it before revealing the answer. Compare their path with the solid modeled segment through the motor pore. Have them revise it to mark where the evidence ends and the dashed route begins. The diamonds mark three catalytic threonine sites on the chamber walls. The open-gate structure captures a segment of the target during threading. Use the main lesson's degradation sequence for tag recognition and release and for the production of short peptides.
 
 === layout: theend
 

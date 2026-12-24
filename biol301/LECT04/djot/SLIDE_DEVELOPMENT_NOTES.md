@@ -233,8 +233,8 @@ Unchanged OpenStax Figures 3.26, 3.28, 3.29, and 3.30 from [Section 3.4, Protein
 are credited on-slide under CC BY-NC-SA 4.0. They respectively show sickle-cell hemoglobin
 sequence and aggregation, secondary backbone folds, tertiary side-chain interactions, and
 the four levels of protein structure. Figure 3.26 credits A. Rao, A. Tag, K. Ryan and
-S. Fletcher, Department of Biology, Texas A&M University, on *A One-Residue Change Can
-Reshape a Cell*. The source names A. Rao, K. Ryan, S. Fletcher and A. Tag (Texas A&M)
+S. Fletcher, Department of Biology, Texas A&M University, on *Sickle Hemoglobin at
+Low Oxygen*. The source names A. Rao, K. Ryan, S. Fletcher and A. Tag (Texas A&M)
 for Figure 3.28, and A. Rao, K. Ryan and A. Tag for Figure 3.30. Their source credits
 remain visible on the slides.
 
@@ -265,9 +265,9 @@ sections 3.1-3.4 continue as the assigned readings. Campbell Biology, 12th ed., 
   course static cross-section immediately preceding it for a visible still state.
 - **04E** keeps PDB 3PTB active-site binding views visible as different representations of
   the same coordinate model. The A-C ribbon question retains the three previously approved
-  RCSB views plus their IDs and adjacent feedback. Hemoglobin uses 2HHB; 1BKV is explicitly
-  called a collagen-like peptide model. The receptor text is an original stipulated teaching
-  model. Its changed observation separates one-chain shape from subunit dissociation.
+  RCSB views plus their IDs and adjacent feedback. The quaternary animation uses 2HHB for
+  hemoglobin and 1BKV for a collagen-like peptide. The receptor text is an original
+  teaching model. Its changed observation separates one-chain shape from subunit dissociation.
   Peptide bond formation is taught through two matching native static frames, with the current
   OpenStax and course figures in the review sequence. The frames track the net H/OH accounting
   and keep the side-chain fragments in the same columns. They do not depict the ribosome's
@@ -422,3 +422,23 @@ respectively. Browser comparison played both; simultaneous Impress GIF playback 
   `diff22-lysozyme-diffraction.png` at 22B:52.1 and 93.1. The previous course drawing
   was `xray-workflow.svg`. Page 65 of the archived 2024 lecture provides apparatus
   context. [Del45's image and public-domain dedication](https://commons.wikimedia.org/wiki/File:Lysozym_diffraction.png).
+
+## Protein structure studies
+
+- **04E:23.1-2.** The left panel retains the credited OpenStax Figure 3.26
+  (`openstax-fig-3-26-sickle-hemoglobin.jpg`, CC BY-NC-SA 4.0) to compare the normal and
+  sickle-cell forms and show fiber formation. The new right panel,
+  `sickle-hemoglobin-contact.drawn.svg`, uses both complete tetramers from the asymmetric
+  unit of the 2.05-angstrom X-ray model of deoxy HbS. The inset enlarges the same projection
+  to show beta-chain Val6 (H) beside Phe85 and Leu88 (B) on the neighboring tetramer.
+  Smoothed outlines, colors and the inset guide are drawing choices. The structure shows
+  one noncovalent contact at a static interface. The OpenStax panel shows the overall fiber.
+  [OpenStax, Biology 2e, section 3.4](https://openstax.org/books/biology-2e/pages/3-4-proteins),
+  [PDB 2HBS, CC0 data](https://www.rcsb.org/structure/2HBS), and
+  [Harrington, Adachi, and Royer (1997)](https://doi.org/10.1006/jmbi.1997.1253).
+- Students write which units join and cite a figure clue (15 s), compare or check alone
+  (10 s), then revise after oral feedback (5 s). Each HbS tetramer contains two alpha
+  and two beta chains. The figure links the contact between two intact tetramers to
+  association into fibers at low oxygen. The individual choice, comparison, and revision
+  follow Barkley and Major (2018), chapter 2, "Asking Students Questions." 22D:10 references
+  the same SVG and uses it to reason about the Glu6Val substitution.

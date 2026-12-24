@@ -212,9 +212,9 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 @citation
 
-Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
-
-Mechanism: [You et al., Nature (2023)](https://doi.org/10.1038/s41586-022-05604-1).
+Conceptual reading: [OpenStax, _Biology 2e_](https://openstax.org/books/biology-2e), CC BY-NC-SA 4.0.
+Access for free at openstax.org.
+Mechanism: [You et al., _Nature_ (2023)](https://doi.org/10.1038/s41586-022-05604-1).
 
 === layout: one-panel
 
@@ -462,11 +462,23 @@ BIOL 301 course render (Goodsell Oxillustrate). [PDB 6CA0 coordinates](https://w
 
 @body
 
-![An E. coli RNA polymerase elongation complex shows blue polymerase, gold and teal DNA strands, and a rose RNA transcript](assets/lect19c-rna_transcription/tx19-rnap-23.webp)
+If the next template base is G, which RNA nucleotide is added, and where?
+
+![Cutaway of E. coli RNA polymerase. Rose RNA pairs with gold template DNA in a short hybrid. The RNA 3-prime end is next to active-site magnesium. The teal coding DNA is continuous through a stretch missing from the model. A dashed rose guide points toward the older 5-prime region of the RNA.](assets/lect19c-rna_transcription/rna-polymerase-transcription.drawn.svg)
+
+=> appear
+
+CTP pairs with template G. C joins the RNA at its 3&prime; end.
 
 @citation
 
-BIOL 301 course render (Goodsell Oxillustrate). [PDB 7MKO coordinates](https://www.rcsb.org/structure/7MKO), CC0 1.0.
+BIOL 301 drawing from [PDB 7MKO](https://www.rcsb.org/structure/7MKO) coordinates ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)) with [Goodsell Oxillustrate](https://github.com/vosslab/goodsell-oxillustrate-rs).
+
+@speaker-notes
+
+Give 10 seconds to choose the incoming nucleotide and mark where it joins. Give 5 seconds to compare or recheck alone using the RNA-DNA hybrid and the magnesium marker. Click for feedback.
+
+Point to the gold template strand that pairs with RNA in the hybrid. The incoming CTP pairs with the next template G. RNA polymerase adds C to the RNA's 3' end beside magnesium. The enzyme reads template DNA 3' to 5' as the RNA grows 5' to 3'. The teal coding strand is continuous, with an unresolved segment. The dashed rose guide toward the older RNA is schematic. Give 5 seconds to revise the nucleotide or position before moving on to the rate of addition. [Qayyum et al. (2021)](https://doi.org/10.1016/j.jbc.2021.101404).
 
 === layout: two-panels
 

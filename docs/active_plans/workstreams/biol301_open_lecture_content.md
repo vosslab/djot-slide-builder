@@ -19,14 +19,14 @@ The editorial pass spans 63 academic and ten writing masters. The academic decks
 physical slides, including 2,520 visible and 22 hidden. The writing decks contain 320 physical
 slides, including 306 visible and 14 hidden. The 26 introductory and announcement decks contain
 494 slides for course logistics. Some announcements still have placeholders. The latest 99-source
-snapshot has 3,356 physical slides and 1,517 image placements. The 26 logistics decks account for
+snapshot has 3,356 physical slides and 1,518 image placements. The 26 logistics decks account for
 130 of those placements, with four shared course illustrations and one class QR per deck.
 
-The 73 academic and writing masters contain 1,387 image placements, including 1,368 visible and
-19 hidden. Academic masters have 1,355 placements, including 1,336 visible and 19 hidden, and
+The 73 academic and writing masters contain 1,388 image placements, including 1,369 visible and
+19 hidden. Academic masters have 1,356 placements, including 1,337 visible and 19 hidden, and
 writing masters have 32 visible placements. Counts include repeated uses. The
-[artwork evidence catalog](../../../biol301/artwork_evidence.tsv) records 1,171 distinct asset
-hashes and 1,288 evidence components. Of those hashes, 97 have
+[artwork evidence catalog](../../../biol301/artwork_evidence.tsv) records 1,172 distinct asset
+hashes and 1,293 evidence components. Of those hashes, 101 have
 multiple components. The credit reconciliation found no missing, unmatched, stale, or unresolved
 records. The workflow generates `output/biol301_image_credits.html` and per-master Markdown
 reports in `output/biol301_credits/`. Use `output/biol301_credits/placement_audit.tsv` for private
@@ -84,8 +84,8 @@ evidence and adapted components to their sources. Check readability in a placeme
 using labels and shapes as well as color. The
 [image replacement checklist](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) covers this review.
 
-The collection spans 147 figure files in 170 placements, including one hidden placement, across
-164 distinct slides in 39 academic decks and 22 lecture days. It contains 143 drawn SVGs, three
+The collection spans 159 figure files in 183 placements, including one hidden placement, across
+177 distinct slides in 42 academic decks and 23 lecture days. It contains 155 drawn SVGs, three
 SVGs with embedded images, and one retained TEM image as a JPEG. The sarcomere model shows how
 overlap changes while filament lengths stay fixed.
 A pair of tracheal cilia micrographs lets students distinguish surface from section evidence.
@@ -110,15 +110,25 @@ five human models contain no modeled Na+ or K+. The six cutaways use schematic i
 the worked 8D3W recipe in
 [BIOCHEMISTRY_IMAGE_TOOLS.md](../../slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md).
 
-The standalone study set at `output/biol301_structure_studies/` includes an offline
-`index.html` gallery comparing 12 candidate drawings with their Goodsell projections, a
-12-question `protein-structures.pdf` with a two-page key, and a `protein-structures.zip` with
-12 editable SVGs, notes, and projection files. The studies are excluded from the 147-figure
-and 18-check counts and have no live slide placements. Start with the 19C:32 candidate to locate
-the growing 3′ end of RNA. The 25B:20 candidate shows a substrate serine where the current image
-shows an inhibitor. In the 24B:34 candidate, compare the regulatory pockets with the distant
-DNA-binding heads.
-Keep the 22C:7 exit drawing because model 6QNR has no nascent chain.
+## Protein structure studies
+
+Twelve structure studies appear on 13 existing visible slides in 12 decks across 11 lecture
+days. The artwork collection includes all 12 figures. The two hemoglobin discussions share one
+HbS drawing and retain their OpenStax comparisons. Use the 19C32 RNA polymerase study to locate
+the growing 3&prime; end of RNA, the 25B20 PKA study to locate the substrate serine, and the 24B34
+LacI study to compare the regulatory pockets with the distant DNA-binding heads. On 22C7, pair
+the tRNA-site study with the existing exit drawing because model 6QNR has no nascent chain.
+
+- Give oral feedback on 04E23, 13D8, 15C12, 22C7, 22D10, and 24B34.
+- Use the optional click reveals on 07B19, 12B38 (visible slide 35), 14D13, 19C32, 21C21,
+  25B20, and 25B22.
+
+Use the tagged `output/biol301_structure_studies/student-questions.pdf` for the 12 student
+questions. In the same directory, `protein-structures.pdf` adds a two-page instructor key,
+`index.html` compares the adopted drawings with their Goodsell projections, and
+`protein-structures.zip` includes the 12 editable SVGs, notes, and projection files. The
+[teaching guide](../../../biol301/SPRING_2027_TEACHING_GUIDE.md) gives the
+study prompts and timing cues. The existing packet below still contains its 18 checks.
 
 ## Illustrated knowledge checks
 
@@ -143,7 +153,8 @@ proton-flow handouts are in `output/biol301_knowledge_checks/`.
   inhibition (24B10), and trace phosphate after a kinase stops (25B9).
 
 The six-page `figure-guide.pdf` and 18-SVG `course-figures.zip` include two sealed pump views and
-the paired close-up from 09C:13, 09C:16, and 09C:18.
+the paired close-up from 09C:13, 09C:16, and 09C:18. Both use the adopted 13D8 Photosystem II
+cutaway for the water-oxidation comparison.
 
 On the separate 14C3/4 warm-up, have students correct the arrows before connecting downhill H+
 flow to ATP synthesis.
@@ -162,9 +173,10 @@ model and includes a key. The deck development notes document question sources a
   Calvin cycle in the stroma, then follow ADP plus inorganic phosphate and NADP+ back to the
   light reactions. On 16C30, ask what happens to fixed-carbon reduction if NADPH delivery stops.
   The offline 14D18 self-check, figure guide, and editable ZIP use this same model.
-- **Photosystem II.** Two revised course drawings cover 13D6, 13D8, 13D23, 13D24, and 16C34.
-  On 13D6, 13D24, and 16C34, follow excitation energy to P680 and one electron to the primary
-  acceptor. On 13D8 and 13D23, trace replacement electrons from water.
+- **Photosystem II.** On 13D6, 13D24, and 16C34, follow excitation energy to P680 and one
+  electron to the primary acceptor. On 13D8, use the PDB 4UB6 cutaway to predict what happens
+  to electron transfer if water oxidation stalls while excitation continues. On study-route
+  slide 13D23, use the earlier schematic to trace replacement electrons and product release.
 
 During a review, ask students to sketch the NADH and succinate entry points from memory. Check
 whether they keep the proton routes distinct before showing the shared figure again.

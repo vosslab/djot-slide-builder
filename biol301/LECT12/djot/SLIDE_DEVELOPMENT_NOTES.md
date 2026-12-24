@@ -2,6 +2,26 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## Protein structure studies
+
+- **12B:38.1, ATP synthase.** One full-width [BIOL 301 cutaway](assets/lect12b-respiration/atp-synthase.drawn.svg)
+  replaces `drawn/atp-synthase-parts.drawn.svg` and `original/atp-synthase-6zpo-goodsell.webp` at
+  this site. The former schematic and molecular rendering stay in the asset archive. The cutaway
+  uses the same bovine mitochondrial complex and combines membrane orientation, proton flow and
+  mechanical coupling. In the study route, students predict the effect of losing coupling
+  between the c-ring and shaft, then compare their prediction with the cutaway or with a partner.
+  One advance reveals why shaft rotation is needed to drive shape changes in the catalytic head.
+  Students revise using both half-channels, the rotor, the peripheral stalk and the matrix-facing
+  catalytic head. The next slide gives approximate proton costs and ATP yields.
+- The Goodsell `oxillustrate-rs` projection uses bovine ATP synthase assembly 1 in rotational
+  state 1 with IF1 bound. The cutaway hides IF1. Modeled glutamates anchor the c-ring ends of the
+  separate inlet and outlet half-channel paths, and a deposited ADP position anchors the gold
+  catalytic-site marker. The membrane placement follows OPM orientation. The bilayer, proton
+  paths, rotation arrow and marker shape are schematic.
+  [PDB 6ZPO](https://www.rcsb.org/structure/6ZPO),
+  [Spikes, Montgomery and Walker (2020), Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC7519299/#fig02),
+  [OPM-oriented coordinates](https://opm-assets.storage.googleapis.com/pdb/6zpo.pdb).
+
 ## December 24, 2026 course artwork
 
 - **12B:31.1** uses the original BIOL 301 course model `glycolysis-carbon-tally.drawn.svg`.
@@ -131,14 +151,16 @@ continues to apply where the figures are used in the new sequence.
 - Current Djot source references include the 11 active glycolysis cards under
   `assets/lect12b-respiration/original/`, pyruvate and cycle refresh diagrams under
   `assets/lect12b-respiration/tca_refresh/`, electron transport and
-  chemiosmosis diagrams under `drawn/`, and the ATP synthase structure under `original/`.
+  chemiosmosis diagrams under `drawn/`, and the ATP synthase cutaway described in
+  [Protein structure studies](#protein-structure-studies).
   The `12Btca` refresh inventory maps slide placements and files; the formerly recovered
   Pearson cycle and pyruvate figures are not the current active references.
-- ATP synthase structure - The molecular view uses Goodsell `oxillustrate-rs` with bovine
-  mitochondrial ATP synthase PDB 6ZPO, biological assembly 1. Source: [RCSB PDB 6ZPO](https://www.rcsb.org/structure/6ZPO).
-  Rendered from the PDB-ID route with scene `assets/lect12b-respiration/original/atp-synthase-6zpo-goodsell.json`;
-  output is `assets/lect12b-respiration/original/atp-synthase-6zpo-goodsell.webp`. The adjacent
-  original schematic labels F0 in the membrane and the F1 catalytic head on the matrix side.
+- Earlier ATP synthase molecular view at pre-redesign source slide 49 - Goodsell
+  `oxillustrate-rs` rendered bovine mitochondrial ATP synthase assembly 1. The scene and WebP
+  are archived as `atp-synthase-6zpo-goodsell.json` and `atp-synthase-6zpo-goodsell.webp` under
+  `assets/lect12b-respiration/original/`. Its companion schematic labeled F0 in the membrane
+  and the F1 catalytic head on the matrix side. [RCSB PDB 6ZPO](https://www.rcsb.org/structure/6ZPO).
+
 ### Active artwork credits
 
 - Current Djot source slide 11 uses the original BIOL 301 illustration
@@ -158,9 +180,8 @@ continues to apply where the figures are used in the new sequence.
   See [TCA annotation fit](#tca-annotation-fit-december-23-2026) for the revised step cards.
 - Other current course diagrams appear at source slides 38-39, 43, 47-49, and 52-53; the 11
   glycolysis cards at slides 2-4 use course SMILES and Ferrum-generated coordinates. OpenStax
-  section 7.4 is a scientific reference, not an art source. The source slide 49 molecular model
-  uses Goodsell `oxillustrate-rs` with bovine mitochondrial ATP synthase PDB 6ZPO, biological
-  assembly 1: [RCSB PDB 6ZPO](https://www.rcsb.org/structure/6ZPO).
+  section 7.4 is a scientific reference. See [Protein structure studies](#protein-structure-studies)
+  for the active ATP synthase artwork credit.
 
 - Transfer - "12B - When electron flow and ATP separate" and its worked answer are in
   [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md) and

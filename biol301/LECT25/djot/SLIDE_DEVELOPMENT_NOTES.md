@@ -47,7 +47,7 @@ separate distinction between protein activity per equal amount and abundance per
 
 OpenStax *Biology 2e* §§16.6 and 16.7 are the assigned readings. Urry et al., *Campbell Biology*,
 12th ed., Concept 18.2, "Protein Processing and Degradation," is a development benchmark. Detailed
-terminus chemistry, sugar and ABO examples, kinase history/structure, ubiquitin bond chemistry,
+terminus chemistry, sugar and ABO examples, the kinase active site, ubiquitin bond chemistry,
 and the human 26S structure are available after the `Study Reference: Protein Processing` divider.
 Use the [student practice](../../practice/UNIT_3_STUDENT.md) and [key](../../practice/UNIT_3_KEY.md)
 for the p. 58 transfer. The Unit 3 Biology Problems match review found no close ready-to-use
@@ -93,18 +93,38 @@ The editable tag prediction assumes the target is produced at the same rate and 
 this degradation pathway. Lower targeted removal can allow accumulation. Other routes may remove
 some targets, and ubiquitin can mark proteins for purposes besides proteasomal degradation.
 
-### Active structure views
+## Protein structure studies
 
-These images were rendered for BIOL 301 from PDB coordinate data using goodsell-oxillustrate-rs.
-The PDB archive's [CC0 1.0 policy](https://www.rcsb.org/pages/usage-policy) applies to those data.
+The original BIOL 301 drawings use Goodsell projections of coordinate data under the
+[PDB archive's CC0 1.0 policy](https://www.rcsb.org/pages/usage-policy). Both slides remain
+after the optional study divider. Ask students to commit to an explanation before clicking
+for feedback and revise their answer using the drawing.
 
-- `mod25-kinase.webp` uses [PDB 1ATP](https://www.rcsb.org/structure/1ATP). The view is reoriented,
-  and the deposited nucleotide, metal, and peptide inhibitor are retained.
-- `mod25-ubiquitin.webp` uses [PDB 1UBQ](https://www.rcsb.org/structure/1UBQ). The view is reoriented
-  and uses course chain coloring.
-- `mod25-26s-proteasome.webp` uses [PDB 5GJR](https://www.rcsb.org/structure/5GJR), biological
-  assembly 1. It is the reoriented 26S view of the former 20S/26S comparison. The 20S cutaway
-  remains visible in the course degradation schematic.
+- **25B:20.1** uses `pka-substrate.drawn.svg` to locate the active site and ask what alanine
+  would lack in place of the substrate serine. The mouse PKA catalytic subunit in 3X2W
+  contains intact ATP and unphosphorylated SP20, a synthetic peptide substrate. The close-up
+  shows Ser21 conformer B, one of two modeled conformations. Its hydroxyl oxygen lies 3.27
+  angstroms from ATP's terminal phosphorus. The dashed line marks that measured gap.
+  This geometry supports the inference that serine can accept ATP's terminal phosphoryl group.
+  The drawing replaces the 1ATP inhibitor view at this placement. The reversible cycle and
+  kinase-off prediction stay on *Follow One Phosphate* (25B:9). [PDB 3X2W](https://www.rcsb.org/structure/3X2W),
+  [Das et al. (2015)](https://doi.org/10.1016/j.str.2015.10.005).
+- **25B:22.1** uses `proteasome-open-gate.drawn.svg` to compare the exterior and cutaway of
+  the substrate-engaged human 26S assembly and ask why a folded target must unfold. The
+  solid trace follows modeled substrate coordinates through the 19S ATPase motor in the open-gate
+  state. The dashed extension into the 20S chamber is schematic. Three diamonds mark selected
+  modeled catalytic Thr1 side-chain oxygen positions. This pair replaces the exterior-only 5GJR
+  view at this placement. The main lesson's `mod25-proteasome-degradation.drawn.svg` (25B:12)
+  still teaches tag recognition and release, unfolding, and production of short peptides.
+  The ubiquitin motion and linkage drawing stay on *Ubiquitin Up Close* (25B:21).
+  [PDB 6MSK](https://www.rcsb.org/structure/6MSK), [Dong et al. (2019)](https://doi.org/10.1038/s41586-018-0736-4).
+
+The earlier course renderings remain in the deck's assets. `mod25-kinase.webp` reorients
+[PDB 1ATP](https://www.rcsb.org/structure/1ATP) with MnATP and a peptide inhibitor.
+`mod25-ubiquitin.webp` reorients [PDB 1UBQ](https://www.rcsb.org/structure/1UBQ) with course chain
+coloring. `mod25-26s-proteasome.webp` reorients assembly 1 from [PDB 5GJR](https://www.rcsb.org/structure/5GJR)
+and preserves the 26S view from the former 20S/26S comparison. The earlier kinase slide noted that Edwin Krebs
+and Edmond Fischer shared the 1992 Nobel Prize for discoveries about reversible protein phosphorylation.
 
 The former composite `mod25-proteasome-structures.svg`, the duplicate OpenStax degradation image
 from §16.6, and the seven earlier unattributed candidate adaptations remain in the local source

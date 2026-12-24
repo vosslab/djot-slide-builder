@@ -369,11 +369,19 @@ When lactose is scarce, the repressor occupies the operator and suppresses trans
 
 @body
 
-![Crystal-structure view of lac repressor bound to DNA](assets/lect24b-prok_gene_expression/regul24-lac-repressor-pdb.png)
+This structure shows ONPF-bound LacI. Could allolactose loosen LacI's grip without touching operator DNA?
+
+![Two LacI subunits contact a bent operator DNA double helix through two lower heads. Purple rings mark where ONPF binds in regulatory pockets higher in the protein, away from the DNA interface.](assets/lect24b-prok_gene_expression/laci-operator.drawn.svg)
 
 @citation
 
-Rich0, [lac repressor bound to DNA](https://commons.wikimedia.org/wiki/File:Lac_repressor_protein_bound_to_DNA.png), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); unchanged.
+BIOL 301 drawing from [PDB 1EFA](https://www.rcsb.org/structure/1EFA) coordinates ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)) with [Goodsell Oxillustrate](https://github.com/vosslab/goodsell-oxillustrate-rs).
+
+@speaker-notes
+
+Give 10 seconds for a prediction and a clue from the drawing. Give 5 seconds to compare or recheck alone.
+
+Point to the purple regulatory pockets in the cores and the two heads contacting the operator. A ligand can act at a distance through a change in the repressor. The rings mark ONPF, an anti-inducer that favors operator binding. Allolactose binds in regulatory pockets and lowers LacI's affinity for the operator. The structure locates the sites and the DNA helix is simplified. Give 5 seconds to revise or defend the prediction, then use the following operon model to connect weaker binding to transcription. [Bell and Lewis (2000)](https://doi.org/10.1038/78907).
 
 === layout: section
 

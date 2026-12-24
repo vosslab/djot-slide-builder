@@ -63,6 +63,28 @@ binding-site comparison. At 13B13, students move the carbon-fixing enzyme label 
 14C3, they reverse both proton arrows and
 move the ATP labels.
 
+For the 12 protein structure studies, give students
+`output/biol301_structure_studies/student-questions.pdf`. In the same folder, `index.html`
+compares each drawing with its Goodsell projection, and `protein-structures.pdf` includes the
+questions and a two-page instructor key. The table follows the student PDF page order. Use each
+live check in place of the explanation it covers. On optional slides, students write a prediction
+and cite a visual clue before clicking for feedback, then revise with the figure in view.
+
+| PDF page | Study | Lecture use |
+| --- | --- | --- |
+| 1 | Sickle hemoglobin | Live Jan 28 at 04E23 (which units join?) and Apr 15 at 22D10 (why does Val6 help?). |
+| 2 | ATP synthase | Optional 12B38 (visible slide 35), in `Study Route: From Pyruvate To The Chain`. |
+| 3 | GPCR and G protein | Live Mar 18 at 15C12, before the break. |
+| 4 | Rubisco | Optional 14D13, in `Study Fixation, Reduction, And Regeneration`. |
+| 5 | Lac repressor | Live Apr 22 at 24B34, before the four-condition prediction. |
+| 6 | 26S proteasome | Optional 25B22, after `Key Takeaways`. |
+| 7 | Arp2/3 and actin | Optional 07B19, in `Study Reference`. |
+| 8 | Photosystem II | Live Mar 11 at 13D8, after the isotope feedback. |
+| 9 | RNA polymerase | Optional 19C32, in `Study Reference`. |
+| 10 | Valyl-tRNA synthetase | Optional 21C21, in `Study the Adaptor`. |
+| 11 | Bacterial ribosome | Live Apr 15 at 22C7, before the translation stages. |
+| 12 | Protein kinase A | Optional 25B20, after `Key Takeaways`. |
+
 Practice IDs match deck labels. Pages are numbered across all three units in both the student
 set and the key. See [SPRING_2027_READING_MAP.md](practice/SPRING_2027_READING_MAP.md) for assigned
 OpenStax Biology 2e sections and the page lookup.
@@ -139,8 +161,10 @@ OpenStax Biology 2e sections and the page lookup.
   hemoglobin chains, then trace one of the three collagen-like peptide chains; the views use
   independent scales. At `Diagnose the Structural Change` (BPQ, 2 min
   solo, 1 min compare), ask which level each observation addresses. Reveal `Feedback: Trace The
-  Level And The Consequence`. Follow with the ceviche question about loss of fold and activity
-  while the chain remains intact. Skip `Protein Structures for Review`.
+  Level And The Consequence`. At 04E23, ask whether single chains or whole tetramers join the HbS
+  fiber at low oxygen (15/10/5 s). Use the Val6 contact between two intact four-chain tetramers
+  to check the answer, then trace the fiber at left. Follow with the ceviche question about loss
+  of fold and activity while the chain remains intact. Skip `Protein Structures for Review`.
 
 ### 05 - Tue Feb 2
 
@@ -335,9 +359,10 @@ OpenStax Biology 2e sections and the page lookup.
 - **11:00 | 13D, 45 min | 13D p. 26.** Resume with `Which Molecule Supplies Released O2?`.
   Give 2 min to mark the competing isotope predictions and 2 min to compare the evidence before
   `Isotope Evidence: Feedback`. Released O2 follows the water label. On 13D6, trace excitation
-  energy from antenna pigments to P680, then follow one electron to the primary acceptor. On
-  13D8, trace the replacement electrons back to water. Follow the electron route through both
-  photosystems.
+  energy from antenna pigments to P680, then follow one electron to the primary acceptor. At
+  13D8, ask whether continued excitation can sustain electron transfer if water oxidation stalls
+  (20/10/10 s). For feedback, trace the replacement route from the lumen-side water oxidation
+  cluster through TyrZ to P680. Follow the electron route through both photosystems.
   Trace oxygen, ATP and NADPH separately. Use a quick crop-energy estimate to distinguish seasonal
   biomass from photon absorption. Give the amaranth graph 3.5 min. Sketch the filled circles' steep
   rise at low light and gentler rise at high light. Added light gives a smaller boost to net CO2
@@ -381,8 +406,11 @@ OpenStax Biology 2e sections and the page lookup.
   the synapse still visible. Advance to `Read the Rest of the Route` (15B11) for the relay, then
   jump past the study figures.
 - **9:30 continued | 15C, 54 min | 15C p. 32.** Keep a membrane sketch with the ligand and what
-  crosses it. Compare aldosterone, GPCR, RTK and an ion channel. **Stop on `Predict the Receptor's
-  First Move`** (BPQ, 90 s solo, 60 s compare) after students mark their three answers. Keep the
+  crosses it. Compare aldosterone, GPCR, RTK and an ion channel. At 15C12, place the docked
+  G protein in the exchange cycle (10/5/5 s). Point to the outer agonist pocket and the cytosolic
+  docking helix. The docked G protein is nucleotide-free, after GDP release and before GTP
+  binding. Check the sequence against the next slide. **Stop on `Predict the Receptor's First
+  Move`** (BPQ, 90 s solo, 60 s compare) after students mark their three answers. Keep the
   feedback closed across the break.
 - **11:00 | 15C, 18 min.** Resume at `What Changed First?`. Revise A to GPCR (more GTP-bound
   G protein), B to RTK (receptor phosphorylation), and C to the channels' ion flux. Keep the
@@ -528,8 +556,10 @@ OpenStax Biology 2e sections and the page lookup.
   `Ribosome Snapshot: Reasoning Check`. Small subunit binds mRNA, large subunit joins amino acids.
   Take the last 2 min to check both roles and finish at `Key Takeaways`. Leave the extended
   crystallography, model history and extra comparisons in `Study Reference: Stop Live Here`.
-- **9:30 continued | 22C, 47 min | 22C p. 49.** Use the oriented initiation, elongation, and
-  termination frames. On slide 26, give 20-30 seconds to identify the mRNA codon at A and use
+- **9:30 continued | 22C, 47 min | 22C p. 49.** At 22C7, ask which tRNA passes the chain to which
+  (15/15/5 s). Use the neighboring unoccupied P- and A-site tips at right and the chain in the
+  schematic at left to check P to A. Use the oriented initiation, elongation, and termination frames.
+  On slide 26, give 20-30 seconds to identify the mRNA codon at A and use
   the lookup to name the incoming tRNA's amino acid. Advance through the step divider on slide
   27. On slide 28, confirm that UUC specifies Phe. Track the incoming tRNA at A, chain-bearing
   tRNA moving to P, and empty tRNA leaving from E. Compare one polysome view with its model. At
@@ -545,7 +575,9 @@ OpenStax Biology 2e sections and the page lookup.
 - **11:00 continued | 22D, 17 min | 22D p. 50.** At `Interpret the Observed Protein Sequences`,
   keep 6 min (2/3/1) to classify A unchanged, B missense, C nonsense, D frameshift. At
   `Feedback: Sequence Effect and Function Are Different Claims`, separate the sequence labels
-  from a claim about activity. Keep the existing BPQ beginning `Which steps both help
+  from a claim about activity. At 22D10, ask why Glu6Val could help tetramers stick (15/15/5 s).
+  Point to Phe85 and Leu88 on the neighboring tetramer. Nonpolar Val fits that pocket more
+  readily than negatively charged Glu. Keep the existing BPQ beginning `Which steps both help
   translation add the correct amino acid?` closed until students choose and give a reason; reveal
   C, pairing and correct attachment. Calibrate the fictional Glowzyme assay quickly: the blank
   gives 0 nmol and the reference 8 nmol in one minute. Take the brief A/B and C/D predictions,
@@ -592,7 +624,10 @@ OpenStax Biology 2e sections and the page lookup.
   to point to the usual allosteric site and predict the effect of losing binding. Reveal the loss
   of the rapid slowdown and distinguish enzyme activity from enzyme amount. Use trp to predict
   decreased output when product is abundant, then lac to separate removal of repression from
-  activation. Keep the four-condition prediction before `Regulatory cues across four lac conditions`.
+  activation. At 24B34, ask how allolactose could weaken DNA binding from a distance (10/5/5 s).
+  Point to the pockets marked by the anti-inducer ONPF, away from the DNA-binding heads.
+  In the next model, allolactose weakens LacI binding and frees the operator. Keep the
+  four-condition prediction before `Regulatory cues across four lac conditions`.
   Read the plate as a reporter of enzyme activity. At `Return to the Output Pattern`, ask what the
   readout would tell you and what would still need binding evidence. Skip
   `Study Reference: The Color Readout`. **Stop at `THE END`** after `Key Takeaways`.
@@ -616,9 +651,10 @@ OpenStax Biology 2e sections and the page lookup.
   cleavage examples. At `Follow One Phosphate`, give 25 s to trace what happens when the kinase
   stops and the phosphatase keeps working. Reveal the dephosphorylated protein and free inorganic
   phosphate. The activity change depends on the target. Predict the effect of a missing tag before
-  the proteasome frames. Follow the ubiquitin sequence trace toward its gold tail and use the
-  adjacent diagram to discuss linkage. Close at `Can We Tell Why Less Protein Remains?` by asking
-  how to separate production and removal. Jump from `Key Takeaways` to `THE END`.
+  the proteasome frames. After the feedback on 25B12, jump directly to `Ubiquitin Up Close` (25B21).
+  Follow the sequence trace toward its gold tail and use the adjacent diagram to discuss linkage.
+  Return to `Can We Tell Why Less Protein Remains?` (25B13) and ask how to separate production and
+  removal. Jump from `Key Takeaways` to `THE END`.
 - **25C, 24 min | 25C p. 59.** At `Read a Cell Lineage Carefully` (90 s solo, 2 min compare, 45 s
   revise), separate ancestry and outcome from the time of commitment. On `Feedback: Lineage Shows
   Ancestry and Outcome`, ask what changing the surroundings of equivalent precursors would test.
