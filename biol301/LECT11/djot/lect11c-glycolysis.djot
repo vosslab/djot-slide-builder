@@ -22,9 +22,10 @@ Set up AV.
 
 @body
 
-- Trace the ten reactions that convert glucose to pyruvate in glycolysis.
-- Track ATP use, ATP production, and NADH production per glucose.
-- Explain how oxidation transfers energy to NADH. Describe how cells regulate glycolysis.
+- Trace glucose to pyruvate through the ten reactions of glycolysis.
+- Count ATP used, ATP made, and NADH formed per glucose.
+- Explain how GAP oxidation forms NADH, which carries high-energy electrons.
+- Predict how ATP and ADP regulate glycolysis through PFK.
 
 @citation
 
@@ -1232,10 +1233,11 @@ Compare each structure with your drawing.
 
 @body
 
-- Follow carbon through glycolysis: one glucose becomes two pyruvate in ten reactions.
-- Per glucose, glycolysis uses 2 ATP and forms 4, for a net gain of 2 ATP.
-- Two GAP molecules are oxidized, forming two NADH per glucose.
-- PFK at step 3 is a key control point. Enolase at step 9 forms PEP.
+- Ten reactions turn one glucose into two pyruvate.
+- Glycolysis spends 2 ATP and makes 4. The net gain is 2 ATP per glucose.
+- Two GAP molecules give electrons to NAD^+^, forming 2 NADH per glucose.
+- High ATP slows PFK, the main control point (step 3). High ADP favors PFK activity.
+- Enolase makes PEP (step 9). Pyruvate kinase uses PEP to make ATP (step 10).
 
 === layout: theend
 

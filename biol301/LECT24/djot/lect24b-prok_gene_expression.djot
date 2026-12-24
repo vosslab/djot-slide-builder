@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Explain how an operon coordinates related bacterial genes.
-- Predict *_trp_* or *_lac_* transcription from molecule conditions.
-- Use output patterns to distinguish repression, induction, and positive activation.
+- Explain how an operon lets bacteria transcribe related genes together.
+- Predict *_trp_* transcription from tryptophan levels and *_lac_* transcription from lactose and glucose levels.
+- Match transcription patterns to models of repression, induction, and positive control.
 
 @citation
 
@@ -737,8 +737,8 @@ Beta-galactosidase cleaves X-Gal. The reaction ultimately produces an insoluble 
 @body
 
 - Operons coordinate transcription of related bacterial genes.
-- Predict output by tracking repressor state and positive activation.
-- Output changes show regulation; identifying the mechanism requires more evidence.
+- Tryptophan activates the Trp repressor. Allolactose inactivates the Lac repressor, freeing the *_lac_* operator. CAP-cAMP boosts *_lac_* transcription when glucose is scarce and lactose is available.
+- The model gave 8 units of transcription without P and 1 with P. That fits repression. Direct binding needs separate evidence.
 
 === layout: theend
 

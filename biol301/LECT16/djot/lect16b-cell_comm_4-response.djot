@@ -62,10 +62,11 @@ Ask what we'd see if Cell B's receptor stayed active longer. It would take longe
 
 @body
 
-- Compare gene regulation and cytoplasmic enzyme regulation as cellular responses to signals.
-- Trace how a signaling cascade can amplify one signal into a large response.
-- Explain why the same signal can produce different responses in different cells.
-- Identify how a cell terminates a signaling response.
+- Compare a change in cytoplasmic enzyme activity with a change in gene expression.
+- Find a cascade step where one molecule acts on many targets.
+- Predict how different cells could respond to the same signal.
+- Compare when pathway steps return to baseline.
+- Explain how cells end a response.
 
 @citation
 
@@ -405,6 +406,17 @@ The scaffold holds relay proteins from one pathway close together.
 @citation
 
 Original BIOL 301 course illustration.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- The same signal can change enzyme activity or transcription, depending on the cell.
+- One adenylyl cyclase can make many cAMP molecules. One kinase can phosphorylate many targets.
+- In our model, receptor activity returned to baseline 10 sec after the pulse ended. cAMP took 20 sec in Cell A and 90 sec in Cell B. Test whether cAMP production or breakdown differed.
+- Phosphodiesterases break down cAMP. Phosphatases remove phosphate from proteins.
 
 === layout: theend
 

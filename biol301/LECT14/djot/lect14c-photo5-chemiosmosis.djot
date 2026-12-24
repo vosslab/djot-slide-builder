@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Compare where protons accumulate and where ATP is made in mitochondria and chloroplasts.
+- Compare where protons build up and where ATP forms in mitochondria and chloroplasts.
 - Trace how light-driven electron flow builds the thylakoid proton gradient.
-- Explain how ATP synthase uses that gradient to make ATP.
+- Explain how proton flow through ATP synthase drives ATP production.
 
 @citation
 
@@ -213,9 +213,9 @@ What are the final products of linear photophosphorylation?
 
 @body
 
-- The membrane separates compartments with different H^+^ concentrations.
-- ATP synthase makes ATP on the low-H^+^ side, where protons exit.
-- Light-driven electron flow helps build the thylakoid gradient. In chemiosmosis, ATP synthase uses proton flow to make ATP.
+- ATP synthase makes ATP on the low-H^+^ side as protons flow through it.
+- In mitochondria, H^+^ flows from the intermembrane space to the matrix. In chloroplasts, it flows from the thylakoid lumen to the stroma.
+- Light-driven electron flow helps build the thylakoid H^+^ gradient.
 
 === layout: theend
 

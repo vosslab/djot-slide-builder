@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Trace how tRNAs and the growing polypeptide move through the ribosome during elongation.
-- Explain how a stop codon and release factor end translation and release the polypeptide.
-- Connect the steps of translation with the energy needed to build a polypeptide.
+- Trace the tRNAs and growing polypeptide through one cycle of elongation.
+- Explain how a release factor frees the polypeptide at a stop codon.
+- Use ATP and GTP counts to calculate the energy cost of translation.
 
 @citation
 
@@ -912,11 +912,11 @@ Sort each item as T, P, or L:
 {table-style=standard}
 | Stage | Key event |
 | --- | --- |
-| Initiation | The first tRNA pairs with the start codon in the ribosome. |
-| Elongation | tRNAs move A -> P -> E as the chain grows. |
-| Termination | A release factor recognizes a stop codon. The polypeptide is freed. |
+| Initiation | The initiator tRNA pairs with the start codon at the P site. |
+| Elongation | Incoming tRNAs move A -> P -> E as the chain grows. |
+| Termination | A release factor recognizes the stop codon at A and frees the chain. |
 
-GTP powers tRNA delivery and translocation. Peptide-bond formation uses energy stored in the bond to the P-site tRNA.
+GTP powers tRNA delivery and translocation. Peptide bond formation uses energy stored in the bond to the P-site tRNA.
 
 === layout: bookend
 
@@ -924,9 +924,9 @@ GTP powers tRNA delivery and translocation. Peptide-bond formation uses energy s
 
 @body
 
-- Track the codon, tRNA sites, and growing polypeptide together.
-- A stop codon recruits a release factor to end synthesis.
-- Translation uses energy to charge tRNAs, deliver them, and move the ribosome.
+- The chain moves from the P-site tRNA to the A-site tRNA. The ribosome advances one codon.
+- At a stop codon, a release factor triggers hydrolysis to free the chain from the P-site tRNA.
+- In our simplified bacterial model, 100 residues cost 400 ATP equivalents. Charging costs 2 per amino acid (200 total). Initiation, 99 deliveries, 99 translocations, and one release-factor recycling cycle cost 200 GTP altogether.
 
 === layout: theend
 

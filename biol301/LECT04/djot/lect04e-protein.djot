@@ -19,9 +19,9 @@ color-theme: genetics
 @body
 
 - Give examples of what proteins do in cells and tissues.
-- Explain how amino-acid sequence and side-chain chemistry shape a protein.
+- Explain how amino-acid sequence and side-chain interactions shape proteins.
 - Distinguish primary, secondary, tertiary, and quaternary structure.
-- Predict how structural changes can alter protein function.
+- Predict how changes in sequence, shape, or assembly can affect function.
 
 @citation
 
@@ -1002,11 +1002,11 @@ OpenStax, _Biology 2e_, senior contributing authors Mary Ann Clark, Jung Choi, a
 
 @body
 
-- Amino-acid sequence and side-chain chemistry help determine protein shape.
-- Backbone hydrogen bonds stabilize local folds. Side-chain interactions help shape one chain.
-- Quaternary structure describes assembly of multiple polypeptides.
-- A sequence change can alter protein behavior. A change in shape or assembly can also alter behavior while the sequence stays the same.
-- At low oxygen, HbS tetramers associate into fibers that distort red blood cells.
+- Primary structure is the amino-acid sequence.
+- Backbone hydrogen bonds stabilize helices and sheets (secondary structure).
+- Side-chain interactions help shape one chain (tertiary structure). Quaternary structure is how multiple chains fit together.
+- Sequence changes can affect function. So can changes in folding or assembly, even if the sequence stays the same.
+- At low oxygen, HbS tetramers can form fibers that distort red blood cells.
 
 === layout: theend
 

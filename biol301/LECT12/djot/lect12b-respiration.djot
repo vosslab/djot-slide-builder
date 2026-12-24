@@ -22,10 +22,10 @@ Set up AV.
 
 @body
 
-- Explain how pyruvate becomes acetyl-CoA and enters the citric acid cycle.
-- Trace carbon, electron carriers, and direct ATP or GTP production.
-- Explain how electron transport builds an H^+^ gradient. Explain how the gradient powers ATP synthesis.
-- Use oxygen, gradient, and ATP measurements to distinguish two faults that can reduce ATP production.
+- Trace pyruvate through acetyl-CoA into the citric acid cycle.
+- Count CO~2~, NADH, FADH~2~, and ATP or GTP made per glucose before electron transport.
+- Explain how electron transport builds an H^+^ gradient that drives ATP synthase.
+- Distinguish a chain block from an H^+^ leak using O~2~ consumption, the H^+^ gradient, and ATP output.
 
 @citation
 
@@ -581,10 +581,11 @@ Stage review adapted from Neil R. Voss, [Biology Problems](https://biologyproble
 
 @body
 
-- Follow carbon to CO~2~ and electrons to NADH and FADH~2~ before the respiratory chain.
-- Electron flow to O~2~ drives H^+^ pumping. Downhill H^+^ return powers ATP synthase.
-- A bypass can reduce ATP output while electron flow continues and more energy dissipates as heat.
-- Glycolysis needs a way to recover NAD^+^ when electrons cannot leave through the respiratory chain.
+- Pyruvate oxidation and the citric acid cycle release CO~2~. NADH feeds Complex I. Succinate feeds Complex II via bound FAD.
+- Electron flow to O~2~ drives H^+^ pumping. H^+^ return powers ATP synthase.
+- In our model, a chain block cuts O~2~ use. A proton leak weakens the gradient and lowers ATP output while O~2~ use continues.
+- At equal fuel oxidation, a greater leak can release more heat.
+- If the chain stops, fermentation can restore NAD^+^ for glycolysis.
 
 === layout: theend
 

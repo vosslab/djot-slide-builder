@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Identify major cancer classes by the tissue or cell type where they begin.
+- Name the cell or tissue of origin for each major cancer class.
 - Classify examples as carcinomas, sarcomas, lymphomas, or leukemias.
-- Tell an incidence rate per 100,000 from a case count, and explain why a rate alone does not give the total.
+- Distinguish an incidence rate per 100,000 people from a case count. Explain why the rate alone cannot give the total.
 
 === layout: one-panel
 
@@ -143,8 +143,8 @@ Use projected counts to estimate total diagnoses. Ask students to read back the 
 
 @body
 
-- The tissue of origin identifies the cancer class. A secondary tumor keeps its original classification.
-- Incidence measures new diagnoses. A count and an age-adjusted rate describe different population quantities.
+- The cell or tissue of origin identifies the cancer class, even after the cancer spreads.
+- Incidence measures new diagnoses. A case count gives a total for a group and time period. An age-adjusted rate per 100,000 people helps compare groups with different age distributions.
 
 === layout: one-panel
 

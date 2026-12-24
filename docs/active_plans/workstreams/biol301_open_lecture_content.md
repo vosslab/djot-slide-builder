@@ -15,11 +15,11 @@ noncommercial terms for the planned nonmonetized YouTube channel.
 
 ## Current state
 
-The editorial pass spans 63 academic and ten writing masters. The academic decks contain 2,542
-physical slides, including 2,520 visible and 22 hidden. The writing decks contain 320 physical
+The editorial pass spans 63 academic and ten writing masters. The academic decks contain 2,547
+physical slides, including 2,525 visible and 22 hidden. The writing decks contain 320 physical
 slides, including 306 visible and 14 hidden. The 26 introductory and announcement decks contain
 494 slides for course logistics. Some announcements still have placeholders. The latest 99-source
-snapshot has 3,356 physical slides and 1,518 image placements. The 26 logistics decks account for
+snapshot has 3,361 physical slides and 1,518 image placements. The 26 logistics decks account for
 130 of those placements, with four shared course illustrations and one class QR per deck.
 
 The 73 academic and writing masters contain 1,388 image placements, including 1,369 visible and

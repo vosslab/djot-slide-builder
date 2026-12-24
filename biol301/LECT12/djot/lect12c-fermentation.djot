@@ -18,9 +18,10 @@ color-theme: genetics
 
 @body
 
-- Explain how fermentation returns NAD^+^ so glycolysis can continue.
-- Trace the carbon and electrons through alcohol and lactic acid fermentation.
-- Locate ATP production and distinguish fermentation from anaerobic respiration.
+- Explain how fermentation regenerates NAD^+^ so glycolysis can continue.
+- Trace carbon atoms and electrons through alcohol and lactic acid fermentation.
+- Locate ATP production in the pathway from glucose to lactate or ethanol.
+- Use the electron route to distinguish fermentation from anaerobic respiration.
 
 @citation
 
@@ -246,10 +247,11 @@ This is a reference for the shared pathways from 10B. OpenStax 7.6 provides opti
 
 @body
 
-- Glycolysis makes ATP and needs NAD^+^ to accept electrons.
-- Fermentation transfers electrons from NADH to an organic molecule and returns NAD^+^.
-- From one glucose, the alcohol branch makes two ethanol and two CO~2~. The lactate branch makes two lactate.
-- Aerobic and anaerobic respiration use electron transport chains. The fermentation branches shown rely on glycolysis for ATP.
+- Fermentation regenerates NAD^+^ when an organic molecule accepts electrons from NADH.
+- Alcohol fermentation yields 2 ethanol and 2 CO~2~ per glucose. Acetaldehyde accepts electrons.
+- Lactate fermentation yields 2 lactate per glucose. Pyruvate accepts electrons.
+- Both branches get 2 net ATP per glucose from glycolysis.
+- Both aerobic and anaerobic respiration use electron transport chains. Only aerobic respiration uses O~2~ as the final acceptor.
 
 === layout: theend
 

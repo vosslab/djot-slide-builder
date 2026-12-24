@@ -18,9 +18,10 @@ color-theme: genetics
 
 @body
 
-- Compare intracellular and cell-surface receptors by ligand access and location.
+- Compare how ligands reach intracellular and cell-surface receptors.
 - Predict what changes first when a ligand activates a GPCR, RTK, or ligand-gated ion channel.
-- Trace receptor activation in smell, GPCRs, RTKs, and ligand-gated ion channels.
+- Trace the steps from odorant binding to ion flow.
+- Use reporter data to compare cells with and without an odorant receptor.
 
 @citation
 
@@ -776,6 +777,18 @@ What can a steroid-receptor complex do?
 @body
 
 [Khan Academy, GPCR video](https://www.youtube.com/watch?v=ZBSo_GFN3qI)
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Steroids can cross membranes to reach intracellular receptors.
+- Activated GPCRs help G proteins swap GDP for GTP.
+- Paired RTKs can phosphorylate each other's tyrosines, creating docking sites.
+- Outside ligands can open channels directly. In the odor model, cAMP opens the channel.
+- Reporter light rose with _l_-carvone dose in cultured cells with 1A1. Mock cells stayed near baseline.
 
 === layout: theend
 

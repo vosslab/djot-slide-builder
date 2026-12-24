@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Use location, abundance, and activity measurements to narrow down where protein regulation occurred.
+- Use protein location, amount, and activity to narrow down which step changed.
 - Explain how cleavage and chemical modification can change protein function after translation.
-- Predict how a degradation tag can affect protein abundance.
+- Predict how losing a degradation tag affects protein amount when production stays the same.
 
 @citation
 
@@ -219,9 +219,9 @@ A larger share of tagged Q could fit faster degradation. It could also reflect t
 
 @body
 
-- Compare protein amount and activity per equal amount under the same conditions.
-- Cleavage and chemical modification can change what a protein does after it reaches a destination.
-- Ubiquitin tagging can change how long a protein lasts. Production and removal together determine abundance.
+- Both groups released the same amount of enzyme per cell. With equal amounts in the same assay, B gave three times the activity of A (72 vs. 24).
+- In the small intestine, cleavage turns trypsinogen into active trypsin. The effect of adding phosphate depends on the protein.
+- A ubiquitin tag can send a protein to the proteasome. Protein amount depends on how fast cells make and remove it.
 
 @speaker-notes
 

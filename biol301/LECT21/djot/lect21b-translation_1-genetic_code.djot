@@ -18,10 +18,10 @@ color-theme: genetics
 
 @body
 
-- Describe how mRNA codons specify amino acids and stop signals.
+- Identify the amino acid or stop signal specified by an mRNA codon.
 - Translate an mRNA from its start codon in the correct reading frame.
-- Explain why the genetic code is redundant, unambiguous, and nearly universal.
-- Predict how a reading-frame shift changes the downstream protein message.
+- Explain what redundant, unambiguous, and nearly universal mean for the genetic code.
+- Predict how a frameshift affects downstream codons and the amino acid sequence.
 
 @citation
 
@@ -406,10 +406,10 @@ Figure credit: Rao, Ryan, Fletcher, and Tag, Texas A&M, in OpenStax, Biology 2e.
 @body
 
 - A codon is a three-base mRNA word.
-- Start and stop codons set the translated region.
-- Several codons can specify the same amino acid (redundancy). In a given code, each codon has one meaning (unambiguous).
-- Nearly all species use the same codon meanings, with a few exceptions.
-- Reading-frame changes alter the downstream protein message.
+- The start codon sets the frame. The first in-frame stop ends translation.
+- Several codons can specify the same amino acid (redundancy). Each codon has one meaning in a given code (unambiguous).
+- The genetic code is nearly universal. Vertebrate mitochondria use a different code.
+- A frameshift changes downstream codons and can change the amino acid sequence.
 
 === layout: theend
 

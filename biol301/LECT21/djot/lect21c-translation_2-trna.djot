@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Explain how tRNA's structure lets it act as an adaptor in translation.
+- Explain how a tRNA's attachment site and anticodon make it an adaptor.
 - Explain how aminoacyl-tRNA synthetases attach amino acids to tRNAs.
-- Distinguish amino-acid attachment from codon-anticodon pairing.
+- Check whether a tRNA matches its codon and carries the expected amino acid.
 
 @citation
 
@@ -372,8 +372,8 @@ If editing fails, a tRNA with threonine attached by mistake could reach the ribo
 
 @body
 
-- The anticodon lets a tRNA pair with one or more codons. Charging determines which amino acid it carries.
-- Synthetase recognition and ribosome pairing are separate steps in accurate translation.
+- A synthetase attaches an amino acid to the tRNA's 3&prime; end. The anticodon can pair with one or more mRNA codons.
+- A tRNA can pair with the right codon and still carry the wrong amino acid.
 
 === layout: theend
 

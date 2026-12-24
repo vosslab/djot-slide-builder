@@ -18,10 +18,10 @@ color-theme: genetics
 
 @body
 
-- Identify the template and coding strands from their polarity and the direction of transcription.
-- Predict an RNA sequence from a short DNA template.
-- Explain how transcription begins, elongates, and ends in bacteria and eukaryotes.
-- Compare the main roles of eukaryotic RNA polymerases.
+- Use strand polarity and transcription direction to identify the template and coding strands.
+- Given a DNA template, write its RNA transcript 5&prime; to 3&prime;.
+- Compare initiation, elongation, and termination in bacteria and eukaryotes.
+- Match the eukaryotic nuclear RNA polymerases to the main RNAs they make.
 
 @citation
 
@@ -583,9 +583,9 @@ BIOL 301 drawing from [PubChem CID 135398735](https://pubchem.ncbi.nlm.nih.gov/c
 
 @body
 
-- Check strand direction first. Polymerase reads the template 3&prime; to 5&prime;. It makes RNA 5&prime; to 3&prime;.
-- RNA is complementary to the template and matches the coding strand, except RNA has U where DNA has T.
-- Promoters, polymerases, and termination mechanisms vary, but RNA synthesis follows the same polarity rule.
+- RNA polymerase reads the DNA template 3&prime; to 5&prime; and makes RNA 5&prime; to 3&prime;.
+- The transcript is complementary to the template. In that region, it matches the coding strand with U in place of T.
+- Bacterial and eukaryotic nuclear transcription use different promoters, polymerases, and termination mechanisms.
 
 === layout: theend
 

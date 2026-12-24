@@ -19,8 +19,8 @@ color-theme: genetics
 @body
 
 - Trace linear electron flow from water through PS II and PS I to NADP^+^.
-- Compare the electron routes and products of linear and cyclic flow.
-- Predict which products change when PS II is absent or electrons cycle through PS I.
+- Compare electron paths and products in linear and cyclic flow.
+- Predict which products can form if PS II is absent or if electrons cycle through PS I.
 
 @citation
 
@@ -279,12 +279,12 @@ Which observation is the best evidence that PSII is active?
 @body
 
 {table-style=comparison}
-| Route | Electron destination | Outputs this route supports |
+| Route | Electron path | Outputs this route supports |
 | --- | --- | --- |
 | Linear | Water &#8594; NADP^+^ | O~2~, NADPH, ATP |
 | Cyclic | PS I &#8594; carriers &#8594; PS I | ATP |
 
-Both routes help build the gradient. Which way do protons move through ATP synthase?
+Both routes help build the proton gradient. Which way do protons move through ATP synthase?
 
 === layout: theend
 

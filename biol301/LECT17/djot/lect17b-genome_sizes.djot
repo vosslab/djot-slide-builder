@@ -19,7 +19,7 @@ color-theme: genetics
 @body
 
 - Distinguish chromosome number, DNA amount, and protein-coding gene count.
-- Use the genome data to test this claim: More DNA means more genes.
+- Use the genome data to test whether a larger genome has more protein-coding genes.
 - Explain why genome size and gene count alone do not rank biological complexity.
 
 @citation
@@ -324,9 +324,9 @@ Use the in-class reports when reviewing _Test the Claim: More DNA, More Genes?_.
 
 @body
 
-- Count chromosome packages, DNA bases, and genes separately.
-- Use both columns to test whether more DNA means more genes.
-- Ask what was counted before interpreting a number or percentage.
+- The human cell in the diagram has 15% more chromosomes than the mouse cell (46 vs. 40).
+- Genome size counts base pairs in one complete chromosome set.
+- The human reference has more DNA and fewer annotated protein-coding genes than the corn reference.
 - Neither DNA amount nor gene count ranks organismal complexity.
 
 === layout: theend

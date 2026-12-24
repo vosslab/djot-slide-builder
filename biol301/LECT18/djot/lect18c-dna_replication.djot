@@ -18,10 +18,10 @@ color-theme: genetics
 
 @body
 
-- Compare three replication models using evidence from Meselson and Stahl.
+- Compare the bands Meselson and Stahl saw with predictions from three replication models.
 - Explain how each parental strand serves as a template for a complementary new strand.
-- Use the 5&prime; and 3&prime; ends to trace how new strands grow at a fork.
-- Describe replication proteins, proofreading, and repair.
+- Mark the growing 3&prime; ends on a fork diagram and trace both new strands.
+- Predict which step fails when a fork protein is missing. Distinguish proofreading, mismatch repair, and nucleotide excision repair.
 
 @citation
 
@@ -621,8 +621,9 @@ Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
 @body
 
 - Semiconservative replication gives each daughter molecule one parental and one new strand.
-- DNA polymerase extends strands 5&prime; to 3&prime;. At each fork, the leading strand grows continuously. The lagging strand grows in fragments.
-- Primase supplies primers. DNA polymerase extends them, and ligase joins fragments. Proofreading, mismatch repair, and nucleotide excision repair address different errors.
+- Both new strands grow 5&prime; to 3&prime;. The leading strand grows continuously toward the fork. The lagging strand grows away in fragments.
+- Primase makes primers. DNA polymerase extends them, and ligase joins fragments.
+- Proofreading fixes a mismatch at the growing end. Mismatch repair fixes mismatches left after copying. Nucleotide excision repair removes damaged DNA.
 
 === layout: theend
 

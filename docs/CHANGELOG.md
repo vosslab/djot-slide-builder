@@ -2,6 +2,9 @@
 
 ### Additions and New Features
 
+- Revise slide wording across all 73 BIOL 301 masters so Learning Objectives name what students will
+  do and Key Takeaways state what the evidence shows. Add five missing closing slides and revise
+  16B5's existing summary in place on slide 29. The deck remains at 30 slides.
 - Adopt 12 BIOL 301 protein structure studies on 13 existing slides in 12 decks across 11 lecture
   days. Add six oral feedback prompts and seven optional click reveals. Update the artwork
   collection to 159 files and use the 13D8 Photosystem II cutaway in the existing 18-check figure

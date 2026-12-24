@@ -18,10 +18,10 @@ color-theme: genetics
 
 @body
 
-- Explain how nutritional-mutant evidence connects genes to metabolic pathway steps.
-- Use growth and rescue patterns to infer where a pathway is blocked.
-- Describe how the one gene-one enzyme hypothesis was refined to one gene-one polypeptide.
-- Trace genetic information from DNA through RNA to protein, and compare gene expression in prokaryotes and eukaryotes.
+- Explain how bread mold experiments linked inherited defects to steps in metabolism.
+- Use growth with different supplements to locate a block in arginine synthesis.
+- Explain why the one gene-one enzyme hypothesis changed to one gene-one polypeptide.
+- Trace genetic information from DNA through RNA to protein. Compare where transcription and translation happen in bacteria and eukaryotes.
 
 @citation
 
@@ -489,10 +489,10 @@ After processing, mRNA leaves the nucleus. A ribosome translates it into a polyp
 
 @body
 
-- A supplement downstream of a block can restore a needed pathway product.
-- Mutant rescue patterns support connections between genes and pathway steps.
-- Genes specify RNA or polypeptide products; a protein may contain several polypeptides.
-- DNA -> RNA -> protein summarizes the usual direction of genetic information flow.
+- A supplement downstream of a block can restore growth. Class II mold can make arginine when citrulline bypasses its block.
+- Rescue patterns link mutations to blocked intervals in a linear pathway. Identifying the gene or its product takes other evidence.
+- Genes can specify functional RNAs or polypeptides. Some proteins contain several polypeptides.
+- DNA -> RNA -> protein shows the usual flow of genetic information.
 
 === layout: theend
 

@@ -18,10 +18,10 @@ color-theme: genetics
 
 @body
 
-- Explain how changes in cell-cycle control can contribute to cancer.
-- Compare treatment approaches by the cellular process or target they address.
-- Distinguish what a T cell recognizes from signals that can weaken its response.
-- Compare how tumor and healthy cells respond. Explain what the counts tell us about selectivity and what questions remain.
+- Explain how stronger growth signals or failed checkpoints can contribute to cancer.
+- Compare treatments by where they act and what they change.
+- Explain how a T cell can recognize a tumor cell and still respond weakly.
+- Compare tumor and healthy cell counts with and without treatment. Explain what they show about selectivity and what else you would measure.
 
 @citation
 
@@ -233,9 +233,9 @@ Invite a pair to read its first conclusion and its revision. Ask what happened t
 
 @body
 
-- Name the process or target a treatment changes.
-- Use an untreated comparison and check both tumor and healthy cells.
-- Separate what the data show from the mechanism the data leave open.
+- Checkpoint blockade can weaken a signal that restrains T cells. A new receptor can help a T cell recognize another target.
+- In the model, treated counts fell by 70 for tumor cells and 20 for healthy cells. Both untreated counts stayed at 100.
+- The counts show a net loss of cells. Measure division and death separately to tell which changed.
 
 @speaker-notes
 

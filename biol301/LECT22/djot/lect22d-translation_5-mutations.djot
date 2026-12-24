@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Classify substitutions, insertions, and deletions by their sequence effects.
-- Use evidence to identify silent, missense, nonsense, and frameshift outcomes.
-- Separate a protein-sequence change from evidence about function.
+- Classify DNA changes as substitutions, insertions, or deletions.
+- Compare codons and amino acid sequences to identify silent, missense, nonsense, and frameshift outcomes.
+- Choose a test to find out whether a sequence change affects protein function.
 
 @citation
 
@@ -566,10 +566,9 @@ A point mutation that changes a codon specifying an amino acid into a stop codon
 
 @body
 
-- A DNA mutation can change the codons or the reading frame.
-- Substitutions can leave a sequence unchanged, replace an amino acid, or create an early stop.
-- One-base insertions or deletions in the coding sequence shift the frame. Three-base insertions or deletions change the length and preserve the downstream frame.
-- Sequence changes and changes in protein function are distinct claims.
+- A base substitution can yield a codon for the same amino acid, a different amino acid, or an early stop.
+- In coding DNA, a one-base insertion or deletion shifts the reading frame. A three-base change in length preserves the downstream frame.
+- Test equal molar amounts of the variant and reference proteins under identical conditions. Compare their activity.
 
 === layout: theend
 

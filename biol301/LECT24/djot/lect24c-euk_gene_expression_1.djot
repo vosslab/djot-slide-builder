@@ -18,10 +18,10 @@ color-theme: genetics
 
 @body
 
-- Explain how chromatin state affects DNA access and transcription.
-- Describe how enhancer-bound activators help recruit transcription machinery.
+- Explain how chromatin packing affects access to DNA for transcription.
+- Describe how activators at enhancers help recruit RNA polymerase II.
 - Compare gene expression in cell types with the same genome.
-- Use a simplified enhancer model to predict expression.
+- Predict which genes turn on in the enhancer matching puzzle.
 
 @citation
 
@@ -1175,10 +1175,10 @@ Genes 1 and 4 share orange, blue, and green in that order. Gene 1 also has black
 
 @body
 
-- Gene expression depends on which genes are accessible and transcribed in a cell.
-- Activators bound to enhancers can help coordinate transcription at a distant promoter.
+- When chromatin is less tightly packed, transcription machinery can reach DNA more easily.
+- DNA can bend so an enhancer-bound activator can help recruit RNA polymerase II to a distant promoter.
 - Cells with the same DNA can express different genes when they have different regulatory proteins.
-- Use a model's assumptions to make a prediction, and keep those assumptions distinct from real biology.
+- In the puzzle, every enhancer element needs a matching activator to turn the gene on. The puzzle leaves out chromatin state and repressors.
 
 === layout: theend
 

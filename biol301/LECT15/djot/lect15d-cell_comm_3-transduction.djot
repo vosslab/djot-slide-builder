@@ -18,10 +18,11 @@ color-theme: genetics
 
 @body
 
-- Trace a signal from receptor activation through relay proteins to a cellular response
-- Explain how phosphorylation switches protein activity on or off
-- Distinguish first messengers, receptors, relay proteins, and second messengers
-- Describe how cAMP, Ca^2+^, IP~3~, and DAG propagate signals
+- Trace a signal through a kinase cascade from receptor to response.
+- Explain how adding or removing phosphate can change a protein's activity.
+- Identify the first messenger, receptor, relay protein, and second messenger in a pathway.
+- Trace how cAMP, Ca^2+^, IP~3~, and DAG relay signals.
+- Predict which steps still work when a relay is blocked.
 
 @citation
 
@@ -398,6 +399,17 @@ Which signal appears twice with different receptor routes? Name each route, then
 @speaker-notes
 
 Ask students to compare the two vasopressin routes. V2 signals through Gs and raises cAMP. V1a signals through PLC and IP~3~/Ca^2+^. The taste row shows the canonical mammalian sweet-taste pathway. The odorant row shows a typical cAMP route, which some odorant receptors do not use. Rod phototransduction lowers cGMP. Sources: V2 and V1a receptor routes, https://www.ncbi.nlm.nih.gov/sites/books/NBK279157/; sweet taste, https://pmc.ncbi.nlm.nih.gov/articles/PMC11105013/; olfaction, https://www.ncbi.nlm.nih.gov/books/NBK11039/.
+
+=== layout: bookend
+
+# Key Takeaways
+
+@body
+
+- Kinases use ATP to phosphorylate proteins. Phosphatases remove phosphate. Phosphorylation can raise or lower activity.
+- Adenylyl cyclase makes cAMP from ATP. cAMP activates PKA.
+- PLC makes IP~3~ and DAG. IP~3~ opens an ER Ca^2+^ channel.
+- Blocking the model's ER channel prevents the Ca^2+^ rise. DAG still forms in the membrane. Measure a DAG-dependent response separately.
 
 === layout: theend
 

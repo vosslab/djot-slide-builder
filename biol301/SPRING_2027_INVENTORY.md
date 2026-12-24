@@ -23,7 +23,7 @@ lists Social Justice Day on Mar 11; its class status is unconfirmed. No cancella
 so Mar 11 teaching remains scheduled. LECT26 has no official final-exam slot yet. Finals week
 begins Tue May 4.
 
-The 63 academic Djot masters contain 2,542 physical slides, including 2,520 visible and 22 hidden.
+The 63 academic Djot masters contain 2,547 physical slides, including 2,525 visible and 22 hidden.
 The tables count all physical slides, including study slides. Follow the live route in the teaching
 guide. The 26 introductory and announcement decks contain 494 slides for course logistics. Some
 announcements still have placeholders. Use the editable Djot masters for instruction. Check
@@ -51,8 +51,12 @@ masters contain 1,388 image placements, including 1,369 visible and 19 hidden. T
 account for 1,356 placements, including 1,337 visible and 19 hidden. The writing decks add 32
 visible placements. The placements include repeats and use 1,172 distinct asset hashes. The catalog
 has 1,293 evidence components and 101 hashes with multiple components. The 99-source snapshot,
-including the 26 logistics decks, has 3,356 physical slides and 1,518 image placements. The
+including the 26 logistics decks, has 3,361 physical slides and 1,518 image placements. The
 placement reconciliation found no missing, unmatched, stale, or unresolved records.
+
+Each of the 73 decks has a Learning Objectives slide. All 63 academic decks and seven writing
+decks close with Key Takeaways. W4, W5, and W7 end with their own checklists. The local wording
+review is at `output/biol301_bookends.html`.
 
 The December 24 collection contains 159 figure files in 183 placements, including one hidden
 placement, across 177 distinct slides in 42 academic decks and 23 lecture days. It includes 155
@@ -191,12 +195,12 @@ Use the [student practice pages](practice/UNIT_2_STUDENT.md) in class and retain
 | [Mar 16](LECT14/djot/SLIDE_DEVELOPMENT_NOTES.md) | [14C](LECT14/djot/lect14c-photo5-chemiosmosis.djot) Photosynthesis: ATP Production | 8.2 | 14 | 28. Explain how a proton leak reduces ATP |
 | [Mar 16](LECT14/djot/SLIDE_DEVELOPMENT_NOTES.md) | [14D](LECT14/djot/lect14d-photo6-dark_reactions.djot) Photosynthesis: The Calvin Cycle | 8.3 | 22 | 29. Balance Calvin-cycle carbon and resource budgets |
 | [Mar 16](LECT14/djot/SLIDE_DEVELOPMENT_NOTES.md) | [14E](LECT14/djot/lect14e-photo7-c3_c4_plants.djot) Photosynthesis: C3, C4, and CAM Plants | 8.3 (context) | 18 | 30. Match carbon-fixation strategies to conditions |
-| [Mar 18](LECT15/djot/SLIDE_DEVELOPMENT_NOTES.md) | [15B](LECT15/djot/lect15b-cell_comm_1-intro.djot) Cell Communication, Part 1 | 9.1 | 19 | 31. Distinguish signal reach, reception, and response |
-| [Mar 18](LECT15/djot/SLIDE_DEVELOPMENT_NOTES.md) | [15C](LECT15/djot/lect15c-cell_comm_2-reception.djot) Cell Communication, Part 2: Reception | 9.1 | 62 | 32. Classify receptors and predict the first event (BPQ) |
-| [Mar 18](LECT15/djot/SLIDE_DEVELOPMENT_NOTES.md) | [15D](LECT15/djot/lect15d-cell_comm_3-transduction.djot) Cell Communication, Part 3: Transduction | 9.2 | 28 | 33. Trace an IP3 pathway after PLC block |
-| [Mar 23](LECT16/djot/SLIDE_DEVELOPMENT_NOTES.md) | [16B4](LECT16/djot/lect16b-cell_comm_4-response.djot) Cell Communication, Part 4: Response | 9.3 | 27 | 34. Predict second-messenger effects of blocking E (BPQ) |
+| [Mar 18](LECT15/djot/SLIDE_DEVELOPMENT_NOTES.md) | [15B](LECT15/djot/lect15b-cell_comm_1-intro.djot) Cell Communication, Part 1 | 9.1 | 20 | 31. Distinguish signal reach, reception, and response |
+| [Mar 18](LECT15/djot/SLIDE_DEVELOPMENT_NOTES.md) | [15C](LECT15/djot/lect15c-cell_comm_2-reception.djot) Cell Communication, Part 2: Reception | 9.1 | 63 | 32. Classify receptors and predict the first event (BPQ) |
+| [Mar 18](LECT15/djot/SLIDE_DEVELOPMENT_NOTES.md) | [15D](LECT15/djot/lect15d-cell_comm_3-transduction.djot) Cell Communication, Part 3: Transduction | 9.2 | 29 | 33. Trace an IP3 pathway after PLC block |
+| [Mar 23](LECT16/djot/SLIDE_DEVELOPMENT_NOTES.md) | [16B4](LECT16/djot/lect16b-cell_comm_4-response.djot) Cell Communication, Part 4: Response | 9.3 | 28 | 34. Predict second-messenger effects of blocking E (BPQ) |
 | [Mar 23](LECT16/djot/SLIDE_DEVELOPMENT_NOTES.md) | [16B5](LECT16/djot/lect16b-cell_comm_5-cell_death.djot) Cell Communication, Part 5: Cell Death | 9.3; see also 10.4 | 30 | 35. Assess autophagy's contribution to cell death |
-| [Mar 23](LECT16/djot/SLIDE_DEVELOPMENT_NOTES.md) | [16C](LECT16/djot/lect16c-chapter_8-11-review.djot) Exam 2 Review | Selected topics, chapters 6-9 | 53 | 36. Repair claims about energy, photosynthesis, and signaling (BPQ) |
+| [Mar 23](LECT16/djot/SLIDE_DEVELOPMENT_NOTES.md) | [16C](LECT16/djot/lect16c-chapter_8-11-review.djot) Exam 2 Review | Selected topics, chapters 6-9 | 54 | 36. Repair claims about energy, photosynthesis, and signaling (BPQ) |
 
 ## Unit 3
 
