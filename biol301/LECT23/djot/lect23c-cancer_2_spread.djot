@@ -18,23 +18,20 @@ color-theme: genetics
 
 @body
 
-- Explain how mutations can build up and why some tumor cells leave more descendants.
+- Explain how mutations accumulate and why some tumor cells leave more descendants.
 - Compare localized benign growth with malignant invasion.
 - Trace how cancer cells can travel and establish a secondary tumor.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Where Did the Descendants Go?
 
-@left
+@body
 
-Fictional teaching case, observation 2. Our tracked lineage began in the epithelial lining of the colon.
+*Fictional colon case, observation 2.* We tracked growth B from the epithelium.\
+Mark A and B relative to the basement membrane. Which shows malignant invasion? Explain both.
 
-Look at the tissue model. Where would its descendants be if the growth stayed contained? Where would you look for invasion?
-
-@right
-
-![A cutaway locates the epithelium on the inner colon wall above deeper tissues](assets/lect23c-cancer_2_spread/spread23-colon-wall.svg)
+![Two matching colon sections show the lumen above the epithelium and the connective tissue beneath the basement membrane. In A, a wide patch of ring-marked cells lies above an unbroken membrane. In B, a narrower patch extends through a gap in the membrane into connective tissue. Cells in the extension carry the same ring mark as the patch above.](assets/lect23c-cancer_2_spread/spread23-colon-growth-evidence.drawn.svg)
 
 @citation
 
@@ -42,7 +39,7 @@ Look at the tissue model. Where would its descendants be if the growth stayed co
 
 @speaker-notes
 
-Have students point to or name the deeper tissue. The epithelium is the cell layer lining the colon. Use the drawing to find the boundary. We'll return to the boundary after tracing how the cells are related.
+Point out the epithelium as the cell layer lining the colon and the basement membrane as the line below it. Use 45 seconds in place of the location-only walkthrough. Give 20 seconds to mark or name each location and write a reason. Give 10 seconds to compare with a partner or recheck solo. Use 10 seconds for the key. In A, the section shows all marked cells above the basement membrane. The case independently establishes that A is benign. Trace B's marked cells from the epithelium through the gap into connective tissue. Crossing the membrane shows malignant invasion. Give 5 seconds to revise a size-based answer using the cells' positions relative to the membrane. We'll use that same boundary after tracing how the cells are related.
 
 === layout: two-panels
 
@@ -50,12 +47,12 @@ Have students point to or name the deeper tissue. The epithelium is the cell lay
 
 @left
 
-Trace the lineage in this model. Where does mutation 2 first appear? Which cells inherit both mutations?
+Trace the lineage. Where does mutation 2 appear? Who inherits both?
 
-Both branches divide equally often. If cells with both mutations die less often, what happens to their share of the tumor? Why?
+*Equal division rates.* Cells with both mutations die less often. Predict their share over time. Why?
 
 => appear
-One cell along the dashed arrow gains mutation 2. Its daughters inherit both. Their share rises because they survive at a higher rate.
+The cell on the dashed arrow gains mutation 2. Its daughters inherit both. Better survival raises their share.
 
 @right
 
@@ -75,20 +72,20 @@ Introduce the solid arrows as links from parents to daughters. Give students 25 
 
 @body
 
-Fictional teaching case, observation 2. All three findings match the lineage that began in the colon epithelium.
+Fictional case 2 continued. All findings match the lineage from the colon epithelium.
 
 {table-style=standard}
 | Record | Finding |
 | --- | --- |
-| A | Descendants appear in a blood sample. |
-| B | A patch of descendants in the liver keeps growing. |
-| C | Descendants lie beyond the boundary of the colon lining. |
+| A | Descendants in a blood sample |
+| B | Descendants still growing in a liver patch |
+| C | Descendants beyond the boundary of the colon lining |
 
-Order the findings and explain what each shows (60 s). Compare or revise solo (60 s). What evidence shows a secondary tumor?
+Order the findings. Explain each step. Which shows a secondary tumor?
 
 @speaker-notes
 
-Give students time to write an answer before we discuss. Label 'invasion', 'transport', or 'distant growth'. Ask what C and A can show on their own. Which record shows a tumor growing at the new site?
+Give 60 seconds to write before we discuss. Give 60 seconds to compare or revise solo. Label 'invasion', 'transport', or 'distant growth'. Ask what C and A can show on their own. Which record shows a tumor growing at the new site?
 
 === layout: one-panel
 
@@ -96,13 +93,13 @@ Give students time to write an answer before we discuss. Label 'invasion', 'tran
 
 @body
 
-*C -> A -> B* traces one possible route.
+*One possible route* — C → A → B
 
-- *C:* Crossing the nearby boundary shows invasion.
-- *A:* A blood sample shows the cells reached circulation.
-- *B:* A growing patch of the same lineage in the liver shows a secondary tumor.
+- *C — Invasion.* Descendants crossed into nearby tissue.
+- *A — Circulation.* A blood sample contains descendants.
+- *B — Secondary tumor.* The same lineage grows in the liver.
 
-Keep one line in your case notes: *2. The colon lineage invaded and established growth in the liver.*
+*Case note 2.* The colon lineage invaded and grew in the liver.
 
 @citation
 
@@ -110,7 +107,7 @@ Keep one line in your case notes: *2. The colon lineage invaded and established 
 
 @speaker-notes
 
-C shows local invasion. A and B fit a route through the blood. To follow one traveling cell, we would have to track it over time. Blood or lymph can carry some of the cells. Many die, stay in a vessel, or fail to grow at a new site.
+C shows local invasion. A and B fit a route through the blood. To follow one traveling cell, we would have to track it over time. Blood or lymph can carry some of the cells. Many die, stay in a vessel, or fail to grow at a new site. Have students record case note 2.
 
 === layout: two-panels
 
@@ -120,7 +117,9 @@ C shows local invasion. A and B fit a route through the blood. To follow one tra
 
 *Angiogenesis* means new blood vessels form.
 
-The new branches can supply oxygen and nutrients. What evidence from observation 2 would show that cells also moved and grew elsewhere?
+New branches can supply oxygen and nutrients.
+
+Which record from case 2 shows growth after the cells moved?
 
 @right
 
@@ -144,11 +143,11 @@ The diagram shows new vessel branches. Ask students to reread line 2 of the case
 
 @left
 
-This scanning electron micrograph shows a whole CD8+ T cell.
+Whole CD8+ T cell (scanning electron micrograph)
 
-*White scale bar: 1 µm.* About how many bars fit across the cell at its widest?
+*White scale bar = 1 µm.* How many bars span the widest part?
 
-Write or type an estimate (30 s). For a text-only calculation, use a width of about 260 image units and a bar of about 43.
+*Image units.* Cell width ≈ 260. Bar width ≈ 43.
 
 @right
 
@@ -160,7 +159,7 @@ Write or type an estimate (30 s). For a text-only calculation, use a width of ab
 
 @speaker-notes
 
-Pause before advancing. Read the prompt or offer the numeric equivalent. The paper's label is T cell only. This actual image is separate from the fictional case.
+Give students 30 seconds to write or type an estimate before advancing. Read the prompt or offer the numeric equivalent. The paper's label is T cell only. This actual image is separate from the fictional case.
 
 === layout: one-panel
 
@@ -168,9 +167,11 @@ Pause before advancing. Read the prompt or offer the numeric equivalent. The pap
 
 @body
 
-About six 1 µm bars fit across the image of the cell. At the broadest part, 260 / 43 ~ 6.
+260 ÷ 43 ≈ 6 scale bars at the widest point
 
-A cytotoxic T cell can recognize a protein fragment displayed by another cell. The outline and texture in this image show the cell's shape. To find what it recognizes, we would need different evidence.
+6 × 1 µm ≈ 6 µm
+
+The image shows shape and texture. A cytotoxic T cell can recognize a displayed protein fragment. Which fragment? We need different evidence.
 
 @speaker-notes
 
@@ -182,9 +183,9 @@ Accept estimates near 6 µm. The outer edge is irregular, and we're measuring th
 
 @left
 
-In the fictional case, our T cell recognized a marker. Its response was weak.
+Our case T cell recognized a marker. Its response was weak.
 
-What else can happen at the contact between a T cell and a tumor cell? Point to the separate restraining signal.
+What else can happen where the cells touch? Point to the separate restraining signal.
 
 @right
 
@@ -204,9 +205,9 @@ A T cell can recognize a target and still receive a signal that restrains it. PD
 
 @body
 
-- A new mutation can arise in one cell and pass to its descendants. A branch that divides more often or survives better can make up more of the tumor.
-- Crossing into nearby tissue shows invasion. A blood sample can show that tumor cells reached circulation. Growth of the same lineage at a distant site shows metastasis.
-- A T cell can recognize a target and still receive a signal that weakens its response.
+- Descendants inherit a cell's mutation. Faster division or better survival can expand their share.
+- Crossing into nearby tissue shows invasion. Cells in blood show circulation. Distant growth of the same lineage shows metastasis.
+- A T cell can recognize its target while an inhibitory signal weakens its response.
 
 === layout: one-panel
 
@@ -214,7 +215,7 @@ A T cell can recognize a target and still receive a signal that restrains it. PD
 
 @body
 
-Compare contained tissue growth with invasion. Trace a possible route from the original tumor to distant growth and identify where the route can fail.
+Compare contained growth with invasion. Trace a possible route from the original tumor to distant growth. Where can it fail?
 
 @speaker-notes
 
@@ -290,10 +291,10 @@ This H&E micrograph shows where a squamous-cell carcinoma has invaded tissue. Th
 
 @right
 
-1. A primary tumor grows in the colon lining.
-2. Some cells cross the basement membrane and invade deeper tissue.
-3. Some cells enter a blood vessel and travel in the bloodstream.
-4. Cells that leave a vessel and keep growing can form a distant tumor.
+1. Primary tumor grows in the colon lining.
+2. Some cells cross the basement membrane into deeper tissue.
+3. Some enter a vessel and travel in blood.
+4. Cells can leave the vessel and grow into a distant tumor.
 
 @citation
 
@@ -313,11 +314,10 @@ Trace the route from the primary tumor through the epithelial basement membrane 
 
 @right
 
-- Relatively Few Cancer Cells Survive the Voyage Through the Bloodstream
-- Hostile bloodstream environment
-- Only a small fraction establish a secondary tumor
-- Blood-flow routes and tissue conditions influence where secondary tumors form
-- A cell lodged in a small vessel does not by itself establish a metastasis
+- Few cancer cells survive the hostile bloodstream.
+- Only a small fraction establish a secondary tumor.
+- Blood flow and tissue conditions influence where tumors form.
+- A trapped cell must survive and grow to establish a metastasis.
 
 @citation
 

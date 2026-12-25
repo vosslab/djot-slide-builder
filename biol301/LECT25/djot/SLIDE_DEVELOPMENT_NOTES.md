@@ -63,6 +63,21 @@ explain several ways to regulate protein function. The BIOL 301 prompt asks stud
 arrow in the original course diagram and predict what happens to a bound phosphate when the kinase
 stops and the phosphatase keeps working.
 
+### Objective check 25B
+
+Slide 7 uses two equally supplied tubes to test whether the precursor cut is necessary for
+digestion. Both receive trypsinogen, food protein, and enteropeptidase. Tube B differs only at the
+trypsinogen cut site. The model keeps its precursor fold intact and enteropeptidase leaves the
+food protein intact. Give 25 seconds to predict, 15 seconds to compare or recheck, and 10 seconds
+to hear one chain of events. Reveal for 20 seconds, then give 10 seconds to revise. In A,
+enteropeptidase removes the N-terminal activation peptide. The new end stabilizes trypsin's active
+site, allowing trypsin to cut the food protein. B keeps its activation peptide. The bottom panel
+gives a separate contrast in the site and timing of processing. The prediction replaces narrating
+the two panels. Slide 9 still traces the covalent phosphate cycle and asks what an activity
+comparison could establish. Lodish et al., *Molecular Cell Biology*, 7th ed. (2013), §3.4,
+"Proteolytic Cleavage Irreversibly Activates or Inactivates Some Proteins," grounds the activation
+mechanism.
+
 ### Active course art
 
 The 25B refresh drew signal routing, translation termini and N-terminal processing schematics
@@ -145,9 +160,8 @@ induction stronger than a map or a record of descendants in one setting. [Speman
 (1924), English translation](https://pubmed.ncbi.nlm.nih.gov/39079784/) and
 [Gilbert, *Developmental Biology*, amphibian axis formation](https://www.ncbi.nlm.nih.gov/books/NBK10101/).
 
-The germ-layer question asks for one trio and one reason before feedback. Its answer maps a neuron
-to ectoderm, skeletal muscle to mesoderm, and intestinal epithelium to endoderm. The distractors
-each repeat a mesoderm example.
+The germ-layer question asks which layer is missing from a trio and why one swap supplies it.
+The neuron is ectodermal. Skeletal muscle and the red blood cell are both mesodermal.
 
 The reading is OpenStax §§16.4 and 43.6-43.7, with §27.2 for animal-axis terms. Campbell 12e,
 Concept 18.4, "Cytoplasmic Determinants and Inductive Signals" and "Sequential Regulation of Gene
@@ -215,9 +229,30 @@ setting and one that normally produces another tissue. Muscle in both settings s
 commitment under the tested conditions.
 A different fate among surviving descendants shows flexibility. The conceptual comparison follows
 Bruce Alberts et al., *Molecular Biology of the Cell*, 4th ed. (2002), chapter 21, "A Cell Makes
-Developmental Decisions Long Before It Shows a Visible Change," Fig. 21-7. The hypothetical
-lineage table is original BIOL 301 course material. The fish signal task on slide 14 and
-Unit 3 p. 59 ask students to design another comparison.
+Developmental Decisions Long Before It Shows a Visible Change," Fig. 21-7. Slide 4 uses
+`precursor-lineage.drawn.svg`, an original BIOL 301 diagram by OpenAI Codex. The diamonds
+track one marked precursor's descendants into skeletal muscle, where muscle-specific proteins
+show specialization. The fish signal task on slide 14 and Unit 3 p. 59 ask students to
+design another comparison.
+
+**Slide 6, cell number and form.** Students use the pictured stages to check whether an embryo
+with more cells has grown. Before the click, they explain how cell arrangement changes the
+blastula's form and cite and interpret a specialization observation from the earlier lineage.
+Give 25 seconds to write, 15 seconds to compare or recheck, and 10 seconds to hear a reason.
+Give 25 seconds for the click key and 10 seconds to revise a link between evidence and process.
+Cleavage divides the starting cytoplasm into more, smaller cells. The layer around a cavity gives
+the embryo a hollow interior. Muscle-specific proteins show the marked descendants developed
+specialized features. The question replaces the definitions walkthrough.
+Urry et al., *Campbell Biology*, 12th ed., Concept 18.4, "A Genetic Program for Embryonic
+Development," and Concept 47.1, "Cleavage," ground this comparison. OpenStax *Biology 2e*, §43.6
+and Fig. 43.24, supply the pictured stages.
+
+**Slides 9-10, cue origin.** Students compare what happens in the two models if the neighbor
+never sends its signal. Slide 9 shows the egg supplying different maternal molecules to the
+daughters. Slide 10 shows an external cue reaching one receiver and starting a relay. The
+prediction and reveal replace the earlier narration of the receiver diagram. The diagrams
+illustrate two mechanisms that can interact in real embryos. Urry et al., *Campbell Biology*,
+12th ed., Concept 18.4, "Cytoplasmic Determinants and Inductive Signals," supports the comparison.
 
 **Slide 11, From MyoD to Muscle Proteins.** Use 20 seconds to sketch, 5 seconds to compare or
 recheck, and 5 seconds to revise after one click. Students trace the dashed branch from MyoD
@@ -239,6 +274,17 @@ Thomas D. Pollard, William C. Earnshaw, and Jennifer Lippincott-Schwartz, *Cell 
 (2007), chapter 39, "Thick Filaments," Fig. 39-6, supports the filament anatomy. Chapter 41,
 "G1 Phase and Regulation of Cell Proliferation," Fig. 41-3 and its accompanying text, support
 p21-mediated cell-cycle exit during muscle differentiation.
+
+**Slides 13-15, map and test.** The fish field notes replace the axis vocabulary walkthrough
+with two locations to describe. The side view identifies dorsal and posterior. The top view
+shows which fin is the fish's own left. The fin base supplies the reference point for distal.
+The next prompt asks students to propose a controlled cue comparison and a readout before
+feedback. Listen for equivalent same-stage cells, a single cue difference, and a neural gene
+expression or later tissue location measure. The adult map and the embryo schematic are
+independent models. OpenStax *Biology 2e*, §27.2, supplies body-axis terminology. Gilbert,
+*Developmental Biology*, 6th ed. (2000), chapter 6, "Induction and Competence," relates
+inducer exposure and tissue response. The newt observation provides a documented example on
+slide 16.
 
 ## Teaching-design references
 

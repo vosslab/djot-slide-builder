@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="559" height="500" viewBox="0 0 559 500" role="img"
+     aria-labelledby="clue-records-title clue-records-description">
+  <title id="clue-records-title">Three records from the same colon cell lineage</title>
+  <desc id="clue-records-description">1. At the same cell count, a larger share of glucose carbon goes into new cell material. 2. A T cell recognizes a marker. Another signal weakens its response. 3. Some ring-marked cells show specialized surface features, lose them, then regain them in those same cells.</desc>
+
+  <defs>
+    <g id="record-tracking-ring">
+      <circle r="6" fill="#fff8ea" stroke="#74431e" stroke-width="2.8"/>
+      <circle r="2" fill="#74431e"/>
+    </g>
+
+    <g id="record-brush-border-cell">
+      <path d="M-21 -24 Q0 -29 21 -24 L17 18 Q16 23 10 25 H-10 Q-16 23 -17 18 Z"
+            fill="#f3d9cf" stroke="#763e3a" stroke-width="3.2"/>
+      <path d="M-18 -26 V-34 M-12 -28 V-36 M-6 -29 V-37 M0 -29 V-37
+               M6 -29 V-37 M12 -28 V-36 M18 -26 V-34"
+            fill="none" stroke="#763e3a" stroke-width="3.2" stroke-linecap="round"/>
+      <ellipse cy="9" rx="8" ry="10" fill="#b97b78"/>
+      <use xlink:href="#record-tracking-ring" x="7" y="-10"/>
+    </g>
+
+    <g id="record-smooth-surface-cell">
+      <path d="M-22 -6 C-20 -19 -9 -24 5 -22 C18 -20 25 -14 24 -1
+               C23 14 14 22 2 23 C-12 24 -25 12 -22 -6 Z"
+            fill="#f3d9cf" stroke="#763e3a" stroke-width="3.2"/>
+      <ellipse cx="-5" cy="5" rx="9" ry="8.5" fill="#b97b78"/>
+      <use xlink:href="#record-tracking-ring" x="7" y="-10"/>
+    </g>
+
+    <path id="record-time-arrow" d="M0 0 H40 M30 -8 L40 0 L30 8"
+          fill="none" stroke="#4c5960" stroke-width="3.5"
+          stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+
+  <g fill="none" stroke="#b0bbc1" stroke-width="1.4">
+    <path d="M12 164 H547 M12 327 H547"/>
+  </g>
+
+  <g font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#172834">
+    <g id="record-carbon-allocation">
+      <text x="21" y="33" font-weight="700">1</text>
+      <text x="60" y="33" font-weight="700">Glucose carbon</text>
+      <text x="534" y="33" text-anchor="end">Same cell count</text>
+
+      <rect x="61" y="50" width="20" height="20" rx="3" fill="#206a70"/>
+      <text x="91" y="68">Share to new cell material</text>
+
+      <text x="60" y="106">Comparison</text>
+      <text x="60" y="142">Case cells</text>
+      <g stroke="#607078" stroke-width="2">
+        <rect x="222" y="85" width="311" height="24" rx="4" fill="#edf1f2"/>
+        <rect x="222" y="121" width="311" height="24" rx="4" fill="#edf1f2"/>
+      </g>
+      <g fill="#206a70">
+        <path d="M226 86 H304 V108 H226 Q223 108 223 105 V89 Q223 86 226 86 Z"/>
+        <path d="M226 122 H404 V144 H226 Q223 144 223 141 V125 Q223 122 226 122 Z"/>
+      </g>
+    </g>
+
+    <g id="record-t-cell-signals">
+      <text x="21" y="197" font-weight="700">2</text>
+      <text x="60" y="197" font-weight="700">Marker recognized</text>
+      <text x="399" y="197" text-anchor="middle">Another signal</text>
+
+      <path d="M62 251 C62 228 85 215 110 217 C137 219 159 227 160 247
+               C161 267 147 281 127 288 C101 299 63 277 62 251 Z"
+            fill="#f3d9cf" stroke="#763e3a" stroke-width="3.2"/>
+      <ellipse cx="100" cy="254" rx="15" ry="12" fill="#b97b78"/>
+      <use xlink:href="#record-tracking-ring" x="129" y="237"/>
+
+      <path d="M182 247 C184 230 206 214 237 215 C267 213 293 228 297 246
+               C303 268 282 287 256 291 C221 297 183 281 182 247 Z"
+            fill="#def0f2" stroke="#20626d" stroke-width="3.5"/>
+      <text x="240" y="261" text-anchor="middle" font-weight="700">T cell</text>
+
+      <path d="M157 247 H162" fill="none" stroke="#763e3a" stroke-width="3.2"/>
+      <path d="M168 240 L175 247 L168 254 L161 247 Z" fill="#7a3b67"/>
+      <path d="M183 247 H178 L173 238 M178 247 L173 256"
+            fill="none" stroke="#20626d" stroke-width="3.2" stroke-linejoin="round"/>
+      <path d="M167 204 V231" fill="none" stroke="#6b4560" stroke-width="2.4"/>
+
+      <path d="M303 251 H380" fill="none" stroke="#20626d"
+            stroke-width="13" stroke-linecap="round"/>
+      <path d="M399 204 V219 Q399 225 393 225 H390 V251 M390 238 V264"
+            fill="none" stroke="#7a3b67" stroke-width="3.8" stroke-linecap="round"/>
+      <path d="M400 251 H517 M506 242 L517 251 L506 260"
+            fill="none" stroke="#4f6c73" stroke-width="4"
+            stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="532" y="303" text-anchor="end">Weaker response</text>
+    </g>
+
+    <g id="record-tracked-cell-states">
+      <text x="21" y="361" font-weight="700">3</text>
+      <text x="60" y="361" font-weight="700">Same tracked cells</text>
+
+      <g id="record-cells-before">
+        <use xlink:href="#record-brush-border-cell" x="112" y="419"/>
+        <use xlink:href="#record-brush-border-cell" x="159" y="419"/>
+        <text x="135" y="479" text-anchor="middle">Features present</text>
+      </g>
+      <use xlink:href="#record-time-arrow" x="198" y="419"/>
+      <g id="record-cells-during">
+        <use xlink:href="#record-smooth-surface-cell" x="278" y="419"/>
+        <use xlink:href="#record-smooth-surface-cell" x="325" y="419"/>
+        <text x="302" y="479" text-anchor="middle">Lost</text>
+      </g>
+      <use xlink:href="#record-time-arrow" x="365" y="419"/>
+      <g id="record-cells-after">
+        <use xlink:href="#record-brush-border-cell" x="447" y="419"/>
+        <use xlink:href="#record-brush-border-cell" x="494" y="419"/>
+        <text x="471" y="479" text-anchor="middle">Regained</text>
+      </g>
+    </g>
+  </g>
+</svg>

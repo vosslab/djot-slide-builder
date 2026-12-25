@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Explain how closing stomata changes the ratio of CO~2~ to O~2~ near Rubisco.
+- Explain how closing stomata changes CO~2~:O~2~ near Rubisco.
 - Compare how C4 and CAM plants separate CO~2~ capture from the Calvin cycle.
 - Predict which strategy may help in a given environment. Name one trade-off.
 
@@ -32,9 +32,9 @@ OpenStax, _Biology 2e_, section 8.3 for context.
 
 @left
 
-Two hot C3 leaves get the same bright light. One closes its stomata to save water, and CO~2~ fixation continues. Assume O~2~ stays steady.
+Two hot C3 leaves in the same bright light. One closes its stomata to save water. CO~2~ fixation continues. Assume steady O~2~.
 
-How does its CO~2~:O~2~ ratio near Rubisco change? Which reaction takes a larger share, adding CO~2~ or O~2~ to RuBP? Write one reason (30 seconds).
+How does CO~2~:O~2~ change near Rubisco in that leaf? Which gains share, CO~2~ or O~2~ addition to RuBP? Give one reason (30 s).
 
 @right
 
@@ -50,9 +50,9 @@ Have students write first, then compare reasons or check their own ratio. Use th
 
 @left
 
-- Open stomata admit CO~2~. Water vapor also escapes.
-- Closed stomata slow water loss and limit CO~2~ entry.
-- Continued fixation lowers CO~2~. If O~2~ holds steady, the CO~2~:O~2~ ratio falls.
+- *Open* CO~2~ in. Water vapor out.
+- *Closed* Less water loss. Less CO~2~ enters.
+- Fixation uses CO~2~. With steady O~2~, CO~2~:O~2~ falls.
 
 How could a leaf keep CO~2~ available to Rubisco?
 
@@ -76,7 +76,7 @@ In C3 plants, Rubisco fixes CO2 directly in mesophyll chloroplasts. CO2 can drop
 | CO~2~ | 2 3-PGA | Carbon enters the Calvin cycle. |
 | O~2~ | 1 3-PGA + 1 two-carbon compound | Photorespiration uses energy and releases CO~2~. |
 
-When CO~2~:O~2~ falls, adding O~2~ accounts for a larger share of Rubisco reactions. Photorespiration recovers some carbon and uses energy.
+Lower CO~2~:O~2~ &#8594; a larger share of Rubisco reactions with O~2~. Photorespiration recovers some carbon.
 
 === layout: two-panels
 
@@ -84,10 +84,9 @@ When CO~2~:O~2~ falls, adding O~2~ accounts for a larger share of Rubisco reacti
 
 @left
 
-- In mesophyll cells, PEP carboxylase fixes inorganic carbon in a four-carbon compound.
-- O~2~ does not compete with inorganic carbon at PEP carboxylase.
-- Four-carbon carriers enter bundle-sheath cells and release CO~2~.
-- Concentrating CO~2~ near Rubisco reduces photorespiration and costs extra energy.
+- *Mesophyll* PEP carboxylase fixes inorganic carbon into a 4-carbon compound. No O~2~ competition.
+- *Bundle sheath* 4-carbon carriers enter and release CO~2~ near Rubisco.
+- *Trade-off* Less photorespiration. Extra energy cost.
 
 @right
 
@@ -115,9 +114,9 @@ Use this micrograph after showing the C4 pathway. Ask students where CO~2~ enter
 
 @left
 
-- At night, stomata open. The cactus stores captured carbon in organic acids.
-- By day, stomata close. The cactus releases CO~2~ from those acids for Rubisco.
-- What can the photo show you? What would gas-exchange measurements show?
+- *Night* Stomata open. Carbon stored in organic acids.
+- *Day* Stomata close. Acids release CO~2~ for Rubisco.
+- What can you see in the photo? What needs gas-exchange measurements?
 
 @right
 
@@ -141,8 +140,8 @@ Find the saguaro's photosynthetic stem in the photo. When does it exchange gas? 
 
 @right
 
-- *C4* plants capture CO~2~ in mesophyll cells. They release it near Rubisco in bundle-sheath cells.
-- *CAM* plants capture CO~2~ at night. They release it near Rubisco by day.
+- *C4* Mesophyll captures CO~2~. Bundle sheath releases CO~2~ near Rubisco.
+- *CAM* CO~2~ capture at night. Release near Rubisco by day.
 - C4 spends extra energy. CAM storage and night uptake limit carbon gain.
 
 === layout: one-panel
@@ -151,14 +150,17 @@ Find the saguaro's photosynthetic stem in the photo. When does it exchange gas? 
 
 @body
 
-- *Plot A* has hot, bright afternoons and irrigation. Aim for steady daytime carbon gain.
-- *Plot B* has very little water. Slower growth is acceptable.
-- For each plot, write C4 or CAM, a mechanism, and a trade-off (60 s, solo).
-- Compare with a partner or check your reasoning on your own (45 s). Revise or defend one choice.
+{table-style=comparison}
+| Plot | Conditions | Growth goal |
+| --- | --- | --- |
+| A | Hot, bright afternoons. Irrigation. | Steady daytime carbon gain |
+| B | Very little water | Slower growth is fine |
+
+C4 or CAM for each plot? Give a mechanism and trade-off.
 
 @speaker-notes
 
-Have students commit before they talk. Ask them to link each strategy to a feature of its plot. Reveal the feedback after comparison. Ask students to revise or defend one choice using both a mechanism and a trade-off.
+Give students 60 seconds to make both choices on their own. Ask them to link each strategy to a feature of its plot. Give 45 seconds to compare or check their reasoning solo. Show the feedback, then have students revise or defend one choice using both a mechanism and a trade-off.
 
 === layout: two-panels
 
@@ -166,8 +168,8 @@ Have students commit before they talk. Ask them to link each strategy to a featu
 
 @left
 
-- *Plot A: C4.* Mesophyll cells capture CO~2~. Bundle-sheath cells release it near Rubisco, reducing photorespiration at an extra ATP cost.
-- *Plot B: CAM.* The plant captures CO~2~ at night and releases it near Rubisco by day. Closing stomata by day saves water. Limited overnight storage can restrict carbon gain.
+- *Plot A, C4.* Mesophyll capture. CO~2~ release near Rubisco in bundle-sheath cells. Extra ATP to cut photorespiration.
+- *Plot B, CAM.* Night capture. Daytime CO~2~ release near Rubisco. Closed daytime stomata save water. Overnight storage can limit carbon gain.
 
 @right
 
@@ -195,9 +197,9 @@ For live teaching, go to Key Takeaways after the garden predictions. These slide
 
 @body
 
-- Could photorespiration protect a cell when the Calvin cycle isn't using ATP and NADPH?
+Suppose the Calvin cycle stops using ATP and NADPH.
 
-What evidence would show whether photorespiration protects the cell?
+Could photorespiration protect the cell? What evidence would show protection?
 
 @speaker-notes
 
@@ -209,9 +211,9 @@ Photorespiration costs carbon and energy. Under some stresses, it can protect so
 
 @body
 
-![Marked oxygen atoms in two water molecules lead through the light reactions at the thylakoid membrane to the two marked atoms in O₂. Light enters from above. A separate row traces three marked carbons from three CO₂ through the Calvin cycle in the stroma to the carbon skeleton of one net G3P. ATP and NADPH arrows point down to the Calvin cycle. ADP plus inorganic phosphate and NADP+ arrows point up to the light reactions.](repo:biol301/LECT14/djot/assets/lect14d-photo6-dark_reactions/photosynthesis-atom-routes.drawn.svg)
+![Marked oxygen atoms in two water molecules lead through the light reactions at the thylakoid membrane to the two marked atoms in O₂. Light enters from above. A separate row compares the three carbons that enter as CO₂ with the three carbons that leave in one net G3P over three turns of the Calvin cycle in the stroma. ATP and NADPH arrows point down to the Calvin cycle. ADP plus inorganic phosphate and NADP+ arrows point up to the light reactions.](repo:biol301/LECT14/djot/assets/lect14d-photo6-dark_reactions/photosynthesis-atom-routes.drawn.svg)
 
-Stomata admit CO~2~. Roots supply water to the leaf. The plant uses carbon in G3P to make sucrose for transport and starch for storage.
+CO~2~ enters through stomata. Water comes from roots. G3P supplies carbon for sucrose (transport) and starch (storage).
 
 @citation
 
@@ -258,9 +260,9 @@ Rao, Ryan, and Tag, Texas A&M. [OpenStax, _Biology 2e_](https://openstax.org/boo
 
 @right
 
-- Chloroplast photosynthesis *7* stores light energy in sugar and releases O~2~.
-- Mitochondrial respiration *8* uses sugar and O~2~ to make ATP. It releases CO~2~ and H~2~O.
-- *9-11:* membrane movement, energy transformations, and an ATP-powered transport pump.
+- *7* Chloroplasts store light energy in sugar and release O~2~.
+- *8* Mitochondria use sugar and O~2~ to make ATP. They release CO~2~ and H~2~O.
+- *9-11* Membrane movement, energy transformations, and an ATP-powered pump.
 
 === layout: bookend
 
@@ -268,9 +270,9 @@ Rao, Ryan, and Tag, Texas A&M. [OpenStax, _Biology 2e_](https://openstax.org/boo
 
 @body
 
-- C3 plants fix CO~2~ with Rubisco in mesophyll chloroplasts.
-- C4 mesophyll cells capture CO~2~. Bundle-sheath cells release it for the Calvin cycle. That costs extra energy and can cut photorespiration on hot, bright days.
-- CAM plants store carbon in organic acids at night and release CO~2~ by day. Closing stomata by day saves water in dry conditions. Night uptake and storage limit carbon gain.
+- *C3* Rubisco fixes CO~2~ in mesophyll chloroplasts. Fits cool, moist conditions.
+- *C4* Mesophyll cells capture CO~2~. Bundle-sheath cells release it for the Calvin cycle. Concentrating CO~2~ takes extra energy compared with C3. It can cut photorespiration on hot, bright days.
+- *CAM* Organic acids store carbon at night and release CO~2~ by day. Closed daytime stomata save water in dry conditions. Night uptake and storage limit carbon gain.
 
 === layout: theend
 

@@ -19,10 +19,10 @@ color-theme: genetics
 @body
 
 - Explain how cell division, differentiation, and morphogenesis shape development.
-- Compare cytoplasmic determinants from the egg with inductive signals from neighboring cells.
-- Use a lineage record to describe what a cell's descendants became. Propose a test for prior commitment.
+- Compare egg cytoplasmic determinants with inductive signals from neighbors.
+- Use a lineage record to identify the descendants' fate. Propose a test for prior commitment.
 - Explain how MyoD helps turn on skeletal-muscle genes.
-- Use body axes to locate tissues. Propose a test for a signal's effect on tissue patterns.
+- Use body axes to locate tissues. Propose a test for a signal's role in patterning.
 
 @citation
 
@@ -38,24 +38,22 @@ Reading: OpenStax, _Biology 2e_, sections 16.4 and 43.6-43.7. For axis vocabular
 
 @left
 
-{table-style=standard}
-| When | What was observed |
-| --- | --- |
-| Early embryo | One precursor was marked and followed. |
-| Later embryo | Its descendants included myoblasts. |
-| Developing muscle | Marked descendants were in skeletal muscle and made muscle-specific proteins. |
+![A downward timeline follows one hypothetical animal. In the early embryo, one precursor carries a diamond lineage mark. Later, marked descendants include myoblasts. In developing skeletal muscle, multinucleate fibers contain marked nuclei, and marked descendants make muscle-specific proteins.](assets/lect25c-develop_biology/precursor-lineage.drawn.svg)
 
 @right
 
-A *lineage* is a record of ancestry and descendants. A *determined* precursor is committed to a fate.
+*Lineage* tracks ancestry and descendants.\
+A *determined* cell is committed to a fate.
 
-Was the first precursor already committed to muscle? Use the record to justify what you can conclude. Then propose a comparison and one result that would support commitment (90 seconds).
+Was the one early precursor already committed to muscle? Cite the evidence.
 
-Compare for 2 minutes or review your own evidence. Keep your first answer.
+What would you compare? What result would support commitment?
+
+Keep your first answer.
 
 @speaker-notes
 
-Recall the same-DNA comparison in Lecture 24C and the protein activity case in Lecture 25B. Read the rows as observations in one hypothetical animal. Ask what the later rows tell us about the first cell. Give students 90 seconds on their own to propose what to compare and what result to look for. During the 120 seconds to compare or recheck, ask when the test starts and what they would observe. Show the next slide after students compare their reasons. Pause here in a recording.
+Recall the same-DNA comparison in Lecture 24C and the protein activity case in Lecture 25B. Follow the diamonds down the timeline of observations in one hypothetical animal. Ask what the later observations tell us about the first cell. Give students 90 seconds on their own to propose what to compare and what result to look for. During the 120 seconds to compare or recheck, ask when the test starts and what they would observe. Have students keep their first answer for revision beside it on the next slide. Show the next slide after students compare their reasons. Pause here in a recording.
 
 === layout: two-panels
 
@@ -63,15 +61,21 @@ Recall the same-DNA comparison in Lecture 24C and the protein activity case in L
 
 @left
 
-- We followed the precursor's descendants into skeletal muscle. Their specialized protein expression supports *differentiation*.
-- The first cell's *determination* remains open. The record follows its fate in one setting.
+*Differentiation*\
+We traced descendants into skeletal muscle. Muscle-specific proteins show specialization.
 
-Revise your first answer (45 seconds).
+*Prior commitment*\
+One setting leaves determination open.
 
 @right
 
-- Follow marked, same-stage precursors of the same kind in two settings. Use the original setting and one that normally produces another tissue.
-- Muscle in both settings supports prior commitment in those settings. A different fate in the new setting shows that the first fate could change.
+*Hold constant* &nbsp; Marked precursor type and stage
+
+*Original setting* &nbsp; Matched control\
+*Shifted setting* &nbsp; Normally makes another tissue
+
+Muscle in both &rarr; Supports commitment in this test\
+New fate &rarr; Fate can change
 
 @speaker-notes
 
@@ -87,9 +91,13 @@ Show the key, then give students 45 seconds to revise beside their first answer.
 
 @right
 
-- *Cell division* increases cell number. In early cleavage, cells subdivide the existing zygote.
-- *Differentiation* specializes their structures and functions.
-- *Morphogenesis* shapes tissues and organs by changing how cells are arranged.
+"More cells, bigger embryo." Check cell count, cell size, and embryo size. How does the blastula's cell arrangement shape it?
+
+Which lineage observation shows specialization? Why?
+
+=> appear
+
+*Cleavage* makes more, smaller cells without growth. A cell layer around a cavity shows *morphogenesis*. Muscle-specific proteins show *differentiation*.
 
 @citation
 
@@ -97,7 +105,11 @@ Show the key, then give students 45 seconds to revise beside their first answer.
 
 @speaker-notes
 
-Point to an increase in cell number without an increase in overall size in the cleavage schematic. Compare with the lineage record: that record also names a specialization, a different kind of change. Gastrulation rearranges cells to establish germ layers. Organogenesis is the formation of organs, which can involve more than one layer.
+Give 25 seconds to note how size and form change and cite one lineage observation. Give 15 seconds to compare or recheck using the diagram and the earlier lineage record. Take 10 seconds to hear a reason before showing the key.
+
+Reveal and take 25 seconds for the key. Cleavage subdivides the original cell. The number of cells rises and their average size decreases. The embryo gains a hollow interior when the cells form a layer around the cavity. That change in form illustrates morphogenesis. The descendants made muscle-specific proteins, so they acquired features of a specialized cell type. That illustrates differentiation. Give 10 seconds to add a missing link from an observation to its developmental process.
+
+Use this check in place of the definitions walkthrough. Lead into gastrulation, when cells rearrange to establish the germ layers.
 
 === layout: two-panels
 
@@ -107,11 +119,11 @@ Point to an increase in cell number without an increase in overall size in the c
 
 - Gastrulation forms ectoderm, mesoderm, and endoderm in many animals.
 - Neuron, skeletal muscle, red blood cell. Which layer is missing?
-- Swap one to cover all three. Explain from the figure (20-30 seconds).
+- Swap one to cover all three. Explain from the figure (20-30 s).
 
 => appear
 
-Endoderm is missing. Swap muscle or a red blood cell (mesoderm) for intestinal or lung epithelium. The neuron covers ectoderm.
+Endoderm is missing. Swap skeletal muscle or a red blood cell (mesoderm) for intestinal or lung epithelium (endoderm). Keep the neuron (ectoderm).
 
 @right
 
@@ -139,9 +151,10 @@ Accept either epithelial example in place of either mesoderm example. Ask studen
 
 @right
 
-- The egg can have RNA or proteins concentrated in different parts of its cytoplasm.
-- After division, daughter cells with the same genome may inherit different amounts of these *cytoplasmic determinants*.
-- Those differences can influence which genes are expressed.
+- *Cytoplasmic determinants* are maternal RNA or proteins that influence development.
+- The egg can distribute these molecules unevenly.
+- Same DNA, different inherited amounts
+- Different determinants can change gene expression.
 
 @citation
 
@@ -161,9 +174,13 @@ Point to the nucleus in each cell and trace the two types of maternal molecules.
 
 @right
 
-- In *induction*, a signal from one embryonic cell or tissue influences how another develops.
-- In this example, a receptor and signal relay affect transcription in the responding cell.
-- Two cells can carry the same genes and receive different signals.
+In *induction*, a cell's cue influences another cell's development.
+
+Sender silent from the start. Could expression still differ between cells in each model? Trace both cues to their sources.
+
+=> appear
+
+Unequal inheritance from the egg can change expression. Without the neighbor's cue, the relay stays off. Neither receiver expresses the target gene.
 
 @citation
 
@@ -171,7 +188,11 @@ Original BIOL 301 diagram.
 
 @speaker-notes
 
-Ask which cell sends the message and where the response is measured. Connect the relay to changes in protein activity from Lecture 25B and the gene response to enhancers from Lecture 24C. The figure illustrates a nearby secreted signal. Induction can also involve contact, and a cell's capacity to respond matters.
+Give 25 seconds to write the prediction and draw both cue paths, then 15 seconds to compare or recheck. Take 10 seconds to hear a prediction and its reason.
+
+Reveal and take 25 seconds for feedback. The daughters can still differ in the egg model because they inherit different maternal RNA or protein as the egg divides. In the neighbor model, a secreted cue normally binds the receiver's receptor and a relay turns on the target gene. With a silent sender, neither receiver turns on the target gene in this model. Give 10 seconds to revise and put the cue's origin on each path. Use this check in place of the figure narration.
+
+Connect the receptor relay to protein activity in Lecture 25B. Induction can also involve contact. Responses depend on the receiving cell's state.
 
 === layout: two-panels
 
@@ -185,11 +206,12 @@ Ask which cell sends the message and where the response is measured. Connect the
 
 MyoD is a transcription factor.
 
-Complete the dashed path to myosin (20 seconds). Show how MyoD and its partners help turn on a muscle gene. Label the missing steps. What does myosin help a muscle fiber do?
+- Complete the dashed path from MyoD and partners to myosin (20 s).
+- Label the steps. What does myosin help a muscle fiber do?
 
 => appear
 
-MyoD and its partners help activate transcription of muscle genes. Ribosomes translate the mRNA to make myosin. Myosin helps the fiber contract.
+MyoD and partners help start muscle-gene transcription. Ribosomes translate mRNA into myosin. Myosin helps the fiber contract.
 
 @citation
 
@@ -209,9 +231,10 @@ Give 20 seconds to sketch and 5 seconds to compare or recheck what comes between
 
 @left
 
-- *Anterior* is toward the head. *Posterior* is toward the tail.
-- *Dorsal* is toward the back. *Ventral* is toward the belly.
-- On the fin, *proximal* is toward the attachment. *Distal* is toward the tip.
+- A is on the back, just behind the head.
+- B is at the tip of the lower pectoral fin in the top view.
+
+Label each mark with two axis terms. Name each reference point.
 
 @right
 
@@ -223,7 +246,9 @@ Original BIOL 301 diagram.
 
 @speaker-notes
 
-The fish is an adult model, with no scale implied. Left and right in the top view are the fish's own left and right, with the head pointing to page left. Students can orient the fin drawing verbally if they cannot point. The body-axis labels describe spatial relationships. They do not reveal how embryonic cells became different at those locations.
+Use the labeled arrows in place of reading the axis definitions aloud. Give 20 seconds to write both locations. Give 15 seconds to compare or recheck against the arrows, then take 10 seconds to hear a location and its reference point.
+
+Take 15 seconds for the key. A is dorsal and just posterior to the head. B is distal to the attachment of the fish's left pectoral fin. The head points to page left in the top view, and the fish's left fin is lower on the page. Give 5 seconds to revise and underline what each direction is relative to. Students can place the marks verbally. The adult drawing gives us a map. The next model asks why a tissue forms in one place.
 
 === layout: two-panels
 
@@ -235,10 +260,10 @@ The fish is an adult model, with no scale implied. Left and right in the top vie
 
 @right
 
-- The fish drawing locates directions. This embryo model proposes that neighbors influence cell fate.
-- If head-end and tail-end precursors develop differently, what would distinguish an effect of a signal from an effect of their starting cell states?
+In this model, head-end and tail-end precursors develop differently.
 
-Write one comparison (30 seconds).
+- Could a neighbor's cue explain where neural tissue forms?
+- Propose a comparison and a result that supports the cue's role.
 
 @citation
 
@@ -246,7 +271,7 @@ Original BIOL 301 diagram.
 
 @speaker-notes
 
-The adult fish gives us a map. The embryo schematic shows a possible mechanism. It gives us no measurement of a head-to-tail gradient. Ask how we could compare equivalent cells at the same stage with and without the proposed signal. Could moving equivalent precursors change their response? Tell students to pause before the feedback slide.
+The embryo schematic illustrates a local cue. The head and tail comparison is hypothetical. Give 30 seconds to write and 15 seconds to compare or recheck. Before showing the next slide, take 15 seconds to hear one proposed comparison and the evidence the student expects. Ask what changes between groups and what they would measure. Pause here in a recording.
 
 === layout: one-panel
 
@@ -254,13 +279,17 @@ The adult fish gives us a map. The embryo schematic shows a possible mechanism. 
 
 @body
 
-- Compare equivalent precursors with and without the proposed signal. Keep the other conditions the same.
-- If their gene expression and later fates change with the signal, that supports a role for the signal in patterning.
-- Measuring a difference across positions is a start. Changing a candidate cue helps test its effect.
+{table-style=standard}
+| Compare | Cue present | Cue absent |
+| --- | --- | --- |
+| Start | Same cell type, stage, and position | Same cell type, stage, and position |
+| Readout | Neural gene expression and later fate | Neural gene expression and later fate |
+
+Keep other conditions the same. Different neural outcomes with the cue support a role in patterning.
 
 @speaker-notes
 
-Pattern formation organizes tissues in space. A body axis gives us terms to describe positions. Return to the early precursor: the lineage shows the result, and a comparison can test what produced the result. Recall the embryonic mouse-foot image from Lecture 16B Part 5: the tissue bridge was visible, and the signal initiating its removal was an open question.
+Take 20 seconds to connect the key to the proposed comparison you just heard. Match cell type, stage, and position. A change in where neural tissue forms supports a role for the cue. Neural gene expression can trace an earlier response. Give 10 seconds to revise by naming a matched group or adding a readout. This debrief replaces the general explanation of how axes and signals differ. Carry it into the newt case and ask how pigment let investigators follow host cells into the second neural tissue.
 
 === layout: one-panel
 
@@ -268,9 +297,9 @@ Pattern formation organizes tissues in space. A body axis gives us terms to desc
 
 @body
 
-- Hilde Mangold and Hans Spemann tracked tissue from one newt embryo in a differently pigmented host embryo.
-- A second body axis formed. Host cells contributed to its neural tissue.
-- The host contribution showed that the introduced tissue had changed the developmental outcome of neighbors.
+- Hilde Mangold and Hans Spemann tracked donor tissue in a differently pigmented newt embryo.
+- A second body axis formed. Its neural tissue included host cells.
+- The donor tissue changed the fate of neighboring host cells.
 
 @citation
 
@@ -286,10 +315,10 @@ Ask why different pigmentation mattered: it distinguished donor descendants from
 
 @body
 
-- Division adds cells, differentiation specializes them, and morphogenesis shapes tissues.
-- Egg molecules and signals from neighbors can make cells with the same DNA express different genes.
-- A lineage record shows what descendants became. The same fate in different settings can support prior commitment.
-- Body axes locate tissues. The newt transplant induced a second axis. Host cells formed part of its neural tissue.
+- Division adds cells. Differentiation specializes them. Morphogenesis shapes tissues.
+- Cells with the same DNA can express different genes. Egg molecules or neighbor signals can cause the difference.
+- Lineage tracks fate. The same fate in different settings can support prior commitment.
+- Body axes locate tissues. Transplanted newt tissue induced a second axis. Host cells formed part of its neural tissue.
 
 @speaker-notes
 
@@ -330,7 +359,7 @@ The panels show two stages of the course model before the expression of muscle-s
 @right
 
 - A cell can concentrate an mRNA in one region of its cytoplasm.
-- Local translation can concentrate its protein product in that region and help give the cell functional polarity.
+- Local translation can concentrate the protein there. This can help give the cell functional polarity.
 
 @citation
 

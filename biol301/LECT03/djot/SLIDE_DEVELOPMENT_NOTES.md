@@ -22,11 +22,11 @@ replace the lecture's examples and practice.
 
 The C6H12O6 formula question gives students 30 seconds to choose and explain what the formula
 determines, then 60 seconds to compare reasoning with a partner and revise or keep the answer
-before the retained reveal. "Functional Group Match" gives 60 seconds
+before the retained reveal. The functional-group BPQ on 03C25 gives 60 seconds
 for an individual structure match and energy-transfer choice, followed by 60 seconds of pair
 explanation and its reveal. It adapts
 `problems/matching_sets/biochemistry/biochemical_functional_groups.yml`. The ambiguous methyl
-compound-name clue was not used. The later functional-group transfer prompt
+compound-name clue was not used. The later functional-group transfer prompt in the study block
 asks for an individual answer and reason (30 seconds), a 45-second comparison, and the existing
 reveal with phosphate explanation.
 
@@ -119,7 +119,31 @@ The original course pie charts `organic-chemistry-pie.drawn.svg` and
 the archived 2024 carbon lecture supplied the hexagon and reaction jokes. The new sketches
 carry those jokes into the line-angle exercise with independently drawn artwork.
 
-## Objective check 03C
+## Live objective checks 03C
+
+On physical slides 4-8, students count carbon bonds and use three C5H12 cards to distinguish a
+chain and two branching patterns. Slide 12 revisits the unbranched card with a notebook claim
+that ring closure keeps all 12 H. Students sketch or type the new bond and formula for 45 seconds,
+compare H counts for 30 seconds, then spend 30 seconds revising from the reveal. The two end carbons
+gain a carbon neighbor and each gives up one H in the sketch. Counting four bonds at every carbon
+gives C5H10. This replaces the former skeleton overview and uses the four-bond rule and the
+cyclopentane example from OpenStax, *Biology 2e* (2018), Section 2.3, Figure 2.23.
+
+On 03C23 students retrieve seven names and seven properties from condensed structures and the
+assigned reading before the key on 03C24. They write for 90 seconds, compare a tricky name and
+property for 45 seconds, then revise an entry or mark structural evidence for 45 seconds. The key
+uses the carbonyl and carboxyl cards to diagnose naming only part of a larger group. This replaces
+the two table lectures and the separate carboxyl question. The BPQ and follow-up molecule examples
+remain after the key. OpenStax, *Biology 2e* (2018), Section 2.3, "Functional Groups," and Figure
+2.27 support the seven group patterns and chemical properties. Section 3.4, Figure 3.25 gives a
+cysteine disulfide example. The slide 24 key connects phosphate charge to loss of H+. Slide 23
+shows the protonated pattern and the BPQ on slide 25 shows a charged form.
+
+The local OpenStax copies are `biol301/old/OpenStax/biology-2e/2-3-carbon.docx` and
+`3-4-proteins.docx` in the same directory. The response sequence follows Barkley and Major
+(2018), Chapter 2, "Asking Students Questions." The prompt before the visible key uses the
+short retrieval routine in James M. Lang, *Small Teaching*, 2nd ed. (2021), Chapter 1,
+"Retrieving," under "Opening Questions."
 
 Physical slides 29-30 locate and trace ATP's terminal phosphate. On slide 30,
 students trace the marked phosphate in hydrolysis, predict the product of transfer

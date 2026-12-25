@@ -21,7 +21,7 @@ color-theme: genetics
 - Explain how four covalent bonds let carbon form chains, branches, and rings.
 - Distinguish structural, cis-trans, and mirror-image isomers.
 - Identify seven common functional groups. Give one chemical property of each.
-- Trace ATP's terminal phosphate during hydrolysis and transfer. Explain how ATP helps drive cellular work.
+- Trace ATP's terminal phosphate in hydrolysis and transfer. Explain how ATP helps drive cellular work.
 
 @citation
 
@@ -41,10 +41,11 @@ Write on the board, "What would tell these molecules apart?" Keep the three carb
 
 @body
 
-- Carbon makes four covalent bonds in these molecules. Count a double bond as two.
-- Carbon can join other carbons and atoms such as H, O, and N.
-- Living matter contains mainly C, H, O, and N, plus smaller amounts of P and S.
-- A formula counts atoms. Draw the connections to see where the four bonds go.
+- Four covalent bonds per carbon in these models
+- Count a double bond as two.
+- Carbon bonds with C, H, O, and N.
+- Mainly C, H, O, and N in living matter. Less P and S.
+- Formula gives counts. Structure gives connections.
 
 @speaker-notes
 
@@ -69,7 +70,7 @@ Use methane, then ethene on the next slide. On ethene, trace two C-H bonds and o
 
 @question
 
-Compare the five carbon models. How many covalent bonds does each carbon make? Write one number before the answer appears.
+In the five models, how many covalent bonds does each carbon make? Write one number before the reveal.
 
 - 1
 - 2
@@ -87,22 +88,20 @@ Compare the five carbon models. How many covalent bonds does each carbon make? W
 
 @body
 
-All three candidates have the formula C~5~H~12~. In these models, parentheses mark a branch.
+All three are C~5~H~12~. Parentheses show branches.
 
-{table-style=comparison}
+{table-style=comparison table-group=five-carbon-skeletons}
 | Card | Condensed structure |
 | --- | --- |
 | A | CH~3~-CH~2~-CH~2~-CH~2~-CH~3~ |
 | B | CH~3~-CH(CH~3~)-CH~2~-CH~3~ |
 | C | C(CH~3~)~4~ |
 
-One carbon in the unknown connects directly to *four other carbons*. Which card fits?
-
-Write a letter and the carbon you counted (45 s). Compare or check solo (45 s).
+Which card has a carbon bonded to *four other carbons*? Mark that carbon.
 
 @speaker-notes
 
-Collect the answers before naming the molecules. A has a five-carbon chain. B has a four-carbon chain with one branch. C has a central carbon attached to four CH3 groups. Read the formulas aloud or let students type the neighbor counts. Ask whether rotating B changes how many carbon neighbors the branch carbon has. It still has three carbon neighbors and one hydrogen. Pause here in the recording.
+Read the formulas aloud or let students type the neighbor counts. Give 45 seconds to mark the card and carbon, then 45 seconds to compare or check solo. Collect the answers before naming the molecules. A has a five-carbon chain. B has a four-carbon chain with one branch. C has a central carbon attached to four CH3 groups. Ask whether rotating B changes how many carbon neighbors the branch carbon has. It still has three carbon neighbors and one hydrogen. Pause here in the recording.
 
 === layout: one-panel
 
@@ -110,11 +109,14 @@ Collect the answers before naming the molecules. A has a five-carbon chain. B ha
 
 @body
 
-- A, pentane. At most *two* carbon neighbors per carbon.
-- B, 2-methylbutane. The branch carbon has *three* carbon neighbors and one H.
-- C, 2,2-dimethylpropane. The middle carbon has *four* carbon neighbors.
+{table-style=comparison table-group=five-carbon-skeletons}
+| Card | Most carbon neighbors at one atom |
+| --- | --- |
+| A | Pentane &mdash; *2* |
+| B | 2-methylbutane &mdash; *3* at the branch, plus one H |
+| C | 2,2-dimethylpropane &mdash; *4* at the center |
 
-Changing which atoms are connected gives *structural isomers*. Rotating a drawing keeps the same connections.
+Different connections give *structural isomers*. Turning the drawing preserves connections.
 
 @speaker-notes
 
@@ -128,7 +130,7 @@ Leave A, B, and C on the board. Ask which clue stays the same if we rotate all t
 
 @caption
 
-Pentane and 2-methylbutane both have the formula C~5~H~12~. Their atoms connect differently, so they are structural isomers.
+Pentane and 2-methylbutane are *structural isomers*. Same C~5~H~12~, different connections.
 
 === layout: one-panel
 
@@ -136,16 +138,21 @@ Pentane and 2-methylbutane both have the formula C~5~H~12~. Their atoms connect 
 
 @body
 
-- Which property can you calculate directly from the formula C~6~H~12~O~6~?
-  - A) Structure
-  - B) Molecular mass
-  - C) Solubility in water
-  - D) Smell
-- Write or type one letter and one sentence explaining what the formula tells you. Pick your answer before discussing.
-- Take 30 seconds to decide. Compare reasoning for 60 seconds or check solo. Then revise or keep your answer.
+Which property can you calculate directly from C~6~H~12~O~6~?
+
+- A) Structure
+- B) Molecular mass
+- C) Solubility in water
+- D) Smell
+
+Give one sentence to support your choice.
 
 => appear
 - [Answer\: B, molecular mass]{color=red}
+
+@speaker-notes
+
+Give 30 seconds to write a letter and one sentence, then 60 seconds to compare or check solo. Let students revise if needed before the reveal.
 
 === layout: one-panel
 
@@ -153,19 +160,32 @@ Pentane and 2-methylbutane both have the formula C~5~H~12~. Their atoms connect 
 
 @body
 
-- A molecular formula gives the number and kinds of atoms, so you can calculate molecular mass.
-- The formula alone does not show how atoms connect or how the molecule is arranged in 3D.
-- A structure can help predict solubility. A solubility measurement tests that prediction.
+- Formula gives atom counts and kinds for calculating mass.
+- Structure shows connections and 3D arrangement.
+- Structure helps predict solubility. A measurement tests that prediction.
 
 === layout: one-panel
 
-# *Carbon Skeletons and Diversity*
+# Can the Ring Keep All 12 H?
 
 @body
 
-- Carbon chains form the skeletons of most organic molecules.
-- These skeletons vary in [*length*]{underline=true}. They can be [*straight*]{underline=true}, [*branched*]{underline=true}, or closed into [*rings*]{underline=true}.
-- A carbon skeleton can also contain [*double bonds*]{underline=true}.
+CH~3~-CH~2~-CH~2~-CH~2~-CH~3~
+
+My notebook says five-carbon ring, all 12 H.
+
+Draw one new single bond. Keep four bonds per carbon. Count the H at each new bond end and write the ring's formula.
+
+Sketch or type (45 s). Compare the H counts (30 s).
+
+=> appear
+Join the ends. Each trades one H for a carbon neighbor. Five CH~2~ units give C~5~H~10~.
+
+@speaker-notes
+
+Reuse Card A from the three skeletons. Number the chain C1 through C5 aloud. Give 45 seconds to draw the new bond or type its endpoints, the changed H counts, and the formula. Take 30 seconds to compare the bond counts with a neighbor or recount solo. Pause the recording here.
+
+Reveal and take 30 seconds to check and revise. A bond to an interior carbon leaves fewer than five carbons in the ring. Keeping all 12 H would give C1 and C5 five bonds each. Have students mark four bonds at each end after the change. Each end now has two bonds to carbon and two to H. The middle three carbons already had that count. This is a sketch repair. "My pencil says magic. Carbon says four." Return to other possible skeletons at the six-carbon problem.
 
 === layout: one-panel
 
@@ -173,14 +193,18 @@ Pentane and 2-methylbutane both have the formula C~5~H~12~. Their atoms connect 
 
 @body
 
-- *Isomers* have the same molecular formula and different structures. Their properties may differ.
+*Isomers* share a formula. Their structures and sometimes properties differ.
 
 {table-style=comparison}
 | Isomer type | What differs? |
 | --- | --- |
-| Structural | Covalent connections between atoms |
-| _Cis-trans_ | Spatial arrangement of groups with the same connections |
-| Enantiomers | Non-superimposable mirror-image arrangement |
+| Structural | Covalent connections |
+| _Cis-trans_ | Group positions across a rigid bond or ring |
+| Enantiomers | Non-superimposable mirror images |
+
+@speaker-notes
+
+The last two cases share covalent connections and differ in 3D arrangement. Use the next cases to show the restricted rotation around an alkene and the mirror-image relationship in alanine.
 
 === layout: one-panel
 
@@ -188,18 +212,18 @@ Pentane and 2-methylbutane both have the formula C~5~H~12~. Their atoms connect 
 
 @body
 
-Both cards have the same connections: CH~3~-CH=CH-CH~3~.
+Both cards show CH~3~-CH=CH-CH~3~.
 
-- A. The two CH~3~ groups sit on the same side of the C=C.
-- B. One CH~3~ group sits above the C=C and the other sits below it.
+- A. Both CH~3~ groups on the same side of C=C.
+- B. CH~3~ groups on opposite sides of C=C.
 
-Which card is _cis_? Can rotating around the C=C turn it into the other card under ordinary conditions?
+Which card is _cis_?
 
-Write a letter and one reason (30 s). Check it with a partner or on your own (30 s).
+Can rotation around C=C turn it into the other under ordinary conditions? Give one reason.
 
 @speaker-notes
 
-Remind students that cis means same side and trans means opposite sides. Some students may rotate the whole drawing. Ask whether that moves the methyl groups to opposite sides of the double bond. Pause here in the recording.
+Give 30 seconds to write a letter and one reason, then 30 seconds to check with a partner or solo. Remind students that cis means same side and trans means opposite sides. Some students may rotate the whole drawing. Ask whether that moves the methyl groups to opposite sides of the double bond. Pause here in the recording.
 
 === layout: big-image
 
@@ -209,7 +233,7 @@ Remind students that cis means same side and trans means opposite sides. Some st
 
 @caption
 
-*Same Connections, Different Sides.* A is _cis_. B is _trans_. The double bond restricts rotation. Turning the whole page keeps both groups in the same positions relative to each other.
+*Same Connections, Different Sides.* A is _cis_. B is _trans_. C=C restricts rotation. Turning the page preserves the relative positions.
 
 === layout: big-image
 
@@ -219,7 +243,7 @@ Remind students that cis means same side and trans means opposite sides. Some st
 
 @caption
 
-*Try to Match These Mirror Images.* Keep the bonds intact. Can you rotate either model so all four groups match the other? Try placing two matching groups first.
+*Try to Match These Mirror Images.* Keep the bonds intact. Match two groups first. Can rotation align all four?
 
 @citation
 
@@ -231,9 +255,10 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Rao, Hawkins, Fletcher & Ryan. Access fo
 
 @body
 
-- The left model is L-alanine and the right model is D-alanine.
-- Each central carbon is bonded to H, CH~3~, NH~2~, and CO~2~H. All four groups differ, so these mirror images cannot be superimposed.
-- If two groups align, the other two are swapped. These are *enantiomers*.
+- Left L-alanine. Right D-alanine.
+- Four different groups at each center (H, CH~3~, NH~2~, CO~2~H)
+- Align two groups. The other two are swapped.
+- *Enantiomers* are non-superimposable mirror images.
 
 === layout: big-image
 
@@ -243,32 +268,25 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Rao, Hawkins, Fletcher & Ryan. Access fo
 
 @caption
 
-*Can R or S Predict Activity?* Compare the mirror images in each row. Which R/S labels appear in the left column? Could shape alone tell you which form has a stronger effect?
+*Can R or S Predict Activity?* Does shape alone tell you which form has the stronger effect?
 
 @speaker-notes
 
-S-ibuprofen is on the upper left. R-albuterol is on the lower left. The images show configuration. We need evidence to compare their activity. Compare the effects on the next slide.
+Ask students to compare each mirror pair and find the R/S labels on the left. S-ibuprofen is on the upper left. R-albuterol is on the lower left. The images show configuration. We need evidence to compare their activity. Compare the effects on the next slide.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Enantiomer Activity Depends on the Compound
 
-@left
+@body
 
-*Ibuprofen*
+{table-style=comparison}
+| Compound | Effect | Relative activity |
+| --- | --- | --- |
+| Ibuprofen | Reduces inflammation and pain | S more directly active. Some R converts to S in the body. |
+| Albuterol | Relaxes airway muscles | R more active. S has weaker effects on airway muscles. |
 
-- Effect: reduces inflammation and pain.
-- S-ibuprofen is more directly active for this effect.
-- The body can convert some R-ibuprofen to S-ibuprofen.
-
-@right
-
-*Albuterol*
-
-- Effect: relaxes airway muscles.
-- R-albuterol relaxes airway muscles. S-albuterol has a weaker effect on those muscles.
-
-R/S describes molecular configuration. Its relationship to activity depends on the compound and the biological target.
+R/S describes configuration. Activity depends on the target.
 
 @speaker-notes
 
@@ -278,7 +296,9 @@ Use these as comparisons of stereoselective biological effects, not as treatment
 
 @question
 
-How many distinct six-carbon structures are possible if hydrogen count, rings, and multiple bonds can vary? Take 45 seconds to write one letter and one reason. Take another 45 seconds to compare with a neighbor or check on your own. Revise if needed.
+H count, rings, and multiple bonds can vary. How many distinct six-carbon structures are possible?
+
+Give one reason for your choice.
 
 - A) 1
 - B) 2
@@ -292,7 +312,7 @@ How many distinct six-carbon structures are possible if hydrogen count, rings, a
 
 @speaker-notes
 
-There are already five distinct C~6~H~14~ carbon skeletons. Other hydrogen counts give more structures, including cyclohexane and benzene.
+Give 45 seconds to choose an answer and give a reason, then 45 seconds to compare or check solo. Let students revise if needed before the reveal. There are already five distinct C~6~H~14~ carbon skeletons. Other hydrogen counts give more structures, including cyclohexane and benzene.
 
 === layout: section
 
@@ -304,64 +324,70 @@ There are already five distinct C~6~H~14~ carbon skeletons. Other hydrogen count
 
 @body
 
-- Functional groups are parts of organic molecules that often take part in chemical reactions.
-- Their number and arrangement help determine each molecule's properties.
+- Functional groups can take part in reactions.
+- Their number and arrangement help determine molecular properties.
 
 @speaker-notes
 
-The carbon skeleton gives the molecule its framework. Attached groups help determine its polarity, charge, and reactivity.
+The carbon skeleton gives the molecule its framework. Attached groups help determine its polarity, charge, and reactivity. Recall the assigned reading in OpenStax 2.3. Ask students to put it aside for the next slide.
 
 === layout: one-panel
 
-# The Seven Most Important Chemical Groups
+# Seven Tags, Seven Predictions
 
 @body
 
-{table-style=comparison}
-| Group | Pattern | Chemical clue |
-| --- | --- | --- |
-| Hydroxyl | -OH | Hydrogen-bonds with water |
-| Carbonyl | C=O | Polar; found in aldehydes and ketones |
-| Carboxyl | -C(=O)OH | Can lose H^+^ |
-| Amino | -NH~2~ | Can gain H^+^ |
+*A.* R-C(=O)-R &#183; *B.* R-SH &#183; *C.* R-OH &#183; *D.* R-CH~3~
+
+*E.* R-NH~2~ &#183; *F.* R-C(=O)OH &#183; *G.* R-O-P(=O)(OH)~2~
+
+R = rest of the molecule. Name each full group and give one chemical property.
+
+Write A-G (90 s). Compare a name and a property you found tricky (45 s).
 
 @speaker-notes
 
-For carboxyl, point out both oxygens. An O-H or C=O can be part of a larger group.
+Read the fragments aloud. A group's property might involve water, charge, or a reaction. Let students commit to seven short entries on paper or in a typed note for 90 seconds. Take 45 seconds to compare a name and a property with a neighbor. Students working solo can point to the atoms that back up each prediction. Keep the next slide off screen until they commit. Pause here in the recording.
 
-=== layout: one-panel
+=== layout: two-panels
 
-# Sulfhydryl, Phosphate, and Methyl
+# What the Tags Tell You
 
-@body
+@left
 
-{table-style=comparison}
-| Group | Pattern | Chemical clue |
-| --- | --- | --- |
-| Sulfhydryl | -SH | Two cysteines can form an S-S link |
-| Phosphate | -OPO~3~^2-^ | Can carry negative charge |
-| Methyl | -CH~3~ | Nonpolar |
+- *A. Carbonyl.* O accepts H bonds.
+- *B. Sulfhydryl.* Oxidation can link two -SH groups by S-S.
+- *C. Hydroxyl.* H-bonds with water.
+- *D. Methyl.* Nonpolar.
+
+@right
+
+- *E. Amino.* Can accept H^+^.
+- *F. Carboxyl.* Can donate H^+^.
+- *G. Phosphate.* Can carry negative charge.
 
 @speaker-notes
 
-The table shows one charged form of an attached phosphate group. Point students to the seven labeled examples in the review slides. In the next question, ask them to find each group first. Then ask what the group they choose does.
+Take 45 seconds to check and revise. Ask students to correct one entry or underline the atoms that support an entry they got right. Compare A and F. F includes C=O and an -OH on the same carbon. Those oxygens are part of the carboxyl group. The carboxyl loses H+ to give carboxylate. Amino groups can take up H+ and become positively charged. G shows the attached phosphate in its protonated form. Its negative charge develops as it loses H+. For B, two cysteine side chains can oxidize to form a disulfide. Point students to the labeled study examples for other properties. Then keep the BPQ match and energy-transfer choice.
 
 === layout: multiple-choice
 
 @question
 
-Match structures A-D to the four functional groups. Which structure shows the group used in cellular energy transfer? On paper or in a typed note, write the matches, the letter of that structure, and one reason. Take 60 seconds. Then take 60 seconds to compare with a neighbor or check on your own. Revise or keep your answer.
+Match A-D to the four groups. Which group helps transfer energy in cells?
+
+Give its letter and a reason.
 
 - A) CH~3~CH~2~OH
 - B) CH~3~COCH~3~
 - C) CH~3~COOH
 - D) -OPO~3~^2-^
 
-Groups: hydroxyl, carbonyl, carboxyl, phosphate.
+Groups to match &mdash; hydroxyl, carbonyl, carboxyl, phosphate
 
 @answer
 
-[A hydroxyl; B carbonyl; C carboxyl; D phosphate. Phosphate is used in cellular energy transfer.]{color=red}
+[A hydroxyl, B carbonyl, C carboxyl, D phosphate. Phosphate is used in cellular energy transfer.]{color=red}
 
 @citation
 
@@ -369,7 +395,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Give students 60 seconds to write their answers and 60 seconds to explain them to a partner. Give them a chance to revise. Ask which features identify phosphate and what phosphate does in cells.
+Give students 60 seconds to write all four matches, the letter for the energy-transfer group, and a reason. Give 60 seconds to explain their answers to a partner or check solo. Give them a chance to revise before the reveal. Ask which features identify phosphate and what phosphate does in cells.
 
 === layout: two-panels
 
@@ -403,7 +429,7 @@ Give students 20 seconds to find the group. Estradiol's phenolic OH can donate a
 
 @right
 
-On paper, name the group in salmon, then the group in yellow. Take 20 seconds before the answer appears.
+Name the salmon group, then the yellow group. Write both before the reveal (20 s).
 
 => appear
 [Answer\: amino and carboxyl]{color=red}
@@ -422,9 +448,13 @@ On paper, name the group in salmon, then the group in yellow. Take 20 seconds be
 
 @right
 
-- ATP consists of adenosine attached to three phosphate groups.
-- Gamma is the terminal phosphate, farthest from adenosine.
-- When ATP becomes ADP, which phosphate leaves? Point to it.
+- ATP has adenosine and three phosphates.
+- Gamma is the terminal phosphate.
+- Point to the phosphate lost when ATP becomes ADP.
+
+@speaker-notes
+
+Find adenosine in the figure. Trace all three phosphates from the one nearest adenosine out to gamma.
 
 === layout: two-panels
 
@@ -436,14 +466,14 @@ On paper, name the group in salmon, then the group in yellow. Take 20 seconds be
 
 @right
 
-Trace the marked phosphate in both rows. Predict B's missing product.
+Trace the marked phosphate in both rows. Predict B's product.
 
-Adding free phosphate to glucose raises free energy. ATP hydrolysis lowers it by more. Why does ATP help?
+Free phosphate + glucose raises free energy. ATP hydrolysis lowers it by more. Why does ATP help?
 
-Write or type (30 s). Compare or check solo (30 s).
+Write or type (30 s). Compare or check (30 s).
 
 => appear
-*A.* Inorganic phosphate (P~i~). *B.* ATP transfers phosphate directly to glucose, making glucose 6-phosphate. Free energy drops overall.
+*A.* Free inorganic phosphate (P~i~). *B.* Direct transfer gives glucose 6-phosphate. Free energy drops overall.
 
 @speaker-notes
 
@@ -461,23 +491,17 @@ In 04B, track what water contributes when a polymer splits. Ask students to foll
 
 The next slides are study references in the distributed deck. In class, jump to Key Takeaways. Practice 3 gives new samples with charge and structural clues.
 
-=== layout: two-panels
+=== layout: reference
 
 # OpenStax 2.1-2.3 Review
 
-@left
+@body
 
-- *OpenStax 2.1:* atoms, isotopes, ions, compounds, elements, and the periodic table.
-- Covalent, ionic, and hydrogen bonds; molecular shape.
-- *OpenStax 2.2:* water properties, hydrogen bonding, hydrophobic/hydrophilic behavior, solutions, pH, and buffers.
+- *OpenStax 2.1* covers atoms, isotopes, ions, compounds, elements, and the periodic table. Review covalent, ionic, and hydrogen bonds and molecular shape.
+- *OpenStax 2.2* covers water properties, hydrogen bonding, hydrophobic and hydrophilic behavior, solutions, pH, and buffers.
+- *OpenStax 2.3* covers carbon-based organic molecules, varied carbon skeletons, structural and stereoisomers, seven functional groups, and ATP as a source of transferable chemical energy. Compare cis-trans isomers and enantiomers.
 
-@right
-
-- *OpenStax 2.3:* carbon-based organic molecules and varied carbon skeletons.
-- Structural, cis-trans, and enantiomeric isomers.
-- Seven functional groups and ATP as a source of transferable chemical energy.
-
-=== layout: one-panel
+=== layout: reference
 
 # Covalent Bonds In Common Elements
 
@@ -491,8 +515,6 @@ The next slides are study references in the distributed deck. In class, jump to 
 | Nitrogen | 5 | 3 |
 | Carbon | 4 | 4 |
 
-The four common elements in organic molecules are shown with their valences: hydrogen 1, oxygen 2, nitrogen 3, and carbon 4.
-
 === layout: big-image
 
 @image
@@ -501,20 +523,24 @@ The four common elements in organic molecules are shown with their valences: hyd
 
 @caption
 
-Methane (CH~4~), ethane (C~2~H~6~), and ethene (C~2~H~4~) show how carbon count and bond order affect structure.
+Methane (CH~4~), ethane (C~2~H~6~), ethene (C~2~H~4~). Compare carbon count and bond order.
 
 @citation
 
 OpenStax, _Biology 2e_, Figure 2.22 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Use the three models to show how carbon count and bond order affect structure. Compare methane with ethane for carbon count, then ethane with ethene for bond order.
 
 === layout: two-panels
 
 
 @left
 
-- Carbon atoms can partner with atoms other than hydrogen; for example\:
-  - Carbon dioxide\: CO~2~
-  - Urea\: CO(NH~2~)~2~
+- Carbon can bond to O and N.
+- Carbon dioxide (CO~2~)
+- Urea (CO(NH~2~)~2~)
 
 @right
 
@@ -529,17 +555,17 @@ OpenStax, _Biology 2e_, Figure 2.22 (CC BY-NC-SA 4.0). Access for free at openst
 
 @caption
 
-Urea, CO(NH~2~)~2~, has a carbonyl carbon bonded directly to one oxygen and two nitrogen atoms. Each nitrogen is bonded to two hydrogens.
+Urea (CO(NH~2~)~2~). A carbonyl carbon bonds to two nitrogens, each with two H atoms.
 
-=== layout: one-panel
+=== layout: reference
 
 # *Organic Chemistry*
 
 @body
 
-- *Organic chemistry* is the study of compounds that contain carbon
-- Organic compounds range from simple molecules to colossal ones
-- Most organic compounds contain hydrogen atoms in addition to carbon atoms
+- *Organic chemistry* studies carbon compounds.
+- Organic compounds range from simple molecules to colossal ones.
+- Most organic compounds contain H as well as C.
 
 === layout: one-panel
 
@@ -547,7 +573,7 @@ Urea, CO(NH~2~)~2~, has a carbonyl carbon bonded directly to one oxygen and two 
 
 @body
 
-Each unlabeled corner is a carbon. How many carbons did I draw each time?
+One carbon per unlabeled corner. How many carbons did I draw each time?
 
 ![Three uneven closed sketches. Each bends at the top, upper right, lower right, bottom, lower left, and upper left.](assets/lect03c-ch04-carbon/hexagon-notebook.drawn.svg)
 
@@ -561,7 +587,7 @@ Each unlabeled corner is a carbon. How many carbons did I draw each time?
 
 @body
 
-Find the changed bond. How many hydrogens does each carbon at that bond have in each drawing?
+Find the changed bond. Count the H on each of its carbons in both drawings.
 
 ![Two matching ring outlines. The right drawing has a second line parallel to its upper-right edge. The note between them reads "MAGIC?"](assets/lect03c-ch04-carbon/one-line-ring-comparison.drawn.svg)
 
@@ -577,21 +603,21 @@ Find the changed bond. How many hydrogens does each carbon at that bond have in 
 
 @caption
 
-Carbon skeletons vary in length, branching, and ring structure. OpenStax illustrates cyclopentane, cyclohexane, benzene, and pyridine.
+Carbon skeletons vary in length, branching, and rings. Compare cyclopentane, cyclohexane, benzene, and pyridine.
 
 @citation
 
 OpenStax, _Biology 2e_, Figure 2.23 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-=== layout: one-panel
+=== layout: reference
 
 # *_Hydrocarbons_*
 
 @body
 
-- *Hydrocarbons* are organic molecules consisting of only carbon and hydrogen
-- Many organic molecules, such as fats, have hydrocarbon components
-- Hydrocarbons can undergo reactions that release a large amount of energy
+- *Hydrocarbons* contain only C and H.
+- Fats and many other organic molecules have hydrocarbon components.
+- Hydrocarbon reactions can release a large amount of energy.
 
 === layout: big-image
 
@@ -631,7 +657,7 @@ Ganimedes, "Tejido adiposo," Wikimedia Commons (CC BY-SA 3.0; resized); 400x H&E
 
 ![Ferrum drawings compare alpha-D-glucopyranose and beta-D-glucopyranose.](assets/lect03c-ch04-carbon/glucose-anomers-vector.drawn.svg)
 
-At carbon 1, compare which way the hydroxyl group points. This difference matters when glucose units link in Lecture 04C.
+Compare the OH direction at carbon 1. See Lecture 04C for how glucose units link.
 
 === layout: big-image
 
@@ -669,7 +695,11 @@ Original BIOL 301 course drawing.
 
 @caption
 
-*Carboxyl Reference.* The carboxyl group (-COOH) can donate H+ and become a negatively charged carboxylate group (-COO-). Acetic acid gives vinegar its sour taste.
+*Carboxyl Reference.* -COOH can donate H^+^ and become carboxylate (-COO^-^). Acetic acid gives vinegar its sour taste.
+
+@speaker-notes
+
+Trace the H+ leaving the hydroxyl oxygen. The carboxylate group carries a negative charge.
 
 @citation
 
@@ -697,7 +727,11 @@ Original BIOL 301 course drawing.
 
 @caption
 
-*Sulfhydryl Reference.* The sulfhydryl group (-SH), also called a thiol, can form cross-links between cysteine residues. These links help stabilize protein structure.
+*Sulfhydryl Reference.* -SH (thiol). Cross-links between cysteines can stabilize proteins.
+
+@speaker-notes
+
+Trace the two sulfhydryl groups to the sulfur-sulfur cross-link. These links can help stabilize the protein's structure.
 
 @citation
 
@@ -725,7 +759,11 @@ Original BIOL 301 course drawing.
 
 @caption
 
-*Methyl Reference.* The methyl group (-CH~3~) is nonpolar and can affect gene expression when added to DNA.
+*Methyl Reference.* -CH~3~ (nonpolar). DNA methylation can affect gene expression.
+
+@speaker-notes
+
+Point to the methyl group added to cytosine. The methyl group is nonpolar. Adding methyl groups to DNA can affect gene expression.
 
 @citation
 
@@ -735,7 +773,9 @@ Original BIOL 301 course drawing.
 
 @question
 
-Which functional group do cells commonly use to transfer energy from one organic molecule to another? Take 30 seconds to write one letter and one reason on paper. Compare with a neighbor for 45 seconds.
+Which functional group do cells commonly use to transfer energy between organic molecules?
+
+Give one reason for your choice.
 
 - a) carboxyl
 - b) sulfhydryl
@@ -747,7 +787,11 @@ Which functional group do cells commonly use to transfer energy from one organic
 
 [Answer\: D, phosphate]{color=red}
 
-=== layout: one-panel
+@speaker-notes
+
+Give 30 seconds to write one letter and one reason on paper. Allow 45 seconds to compare with a neighbor.
+
+=== layout: reference
 
 # Why Phosphate?
 
@@ -755,7 +799,7 @@ Which functional group do cells commonly use to transfer energy from one organic
 
 - A phosphate group can carry negative charge.
 - Cells use phosphate groups in ATP to transfer chemical energy between reactions.
-- The matching clue is the group's role in the molecule, not merely the presence of phosphorus.
+- Match by what the phosphate group does in ATP.
 
 === layout: bookend
 
@@ -764,9 +808,9 @@ Which functional group do cells commonly use to transfer energy from one organic
 @body
 
 - Carbon's four bonds form chains, branches, and rings.
-- Use the formula to calculate molecular mass. Isomers share a formula and differ in structure.
-- Functional groups help predict charge and interaction with water. Hydroxyl groups hydrogen-bond with water.
-- ATP hydrolysis yields ADP and inorganic phosphate. In phosphate transfer, another molecule receives the terminal phosphate.
+- Calculate molecular mass from the formula. Isomers have the same formula and different structures.
+- Functional groups help predict charge and water interactions. Hydroxyl groups H-bond with water.
+- ATP hydrolysis → ADP + inorganic phosphate. Phosphate transfer moves the terminal phosphate to another molecule.
 - Next time, follow water as biological molecules join and split.
 
 === layout: theend

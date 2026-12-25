@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-An uncharged solute can pass through this membrane. The two compartments have equal volumes.
+Uncharged solute can cross. Equal compartment volumes.
 
 {table-style=standard}
 | Time | Left | Right |
@@ -26,7 +26,7 @@ An uncharged solute can pass through this membrane. The two compartments have eq
 | Start | 8 units/L | 2 units/L |
 | Later | 5 units/L | 5 units/L |
 
-Draw or describe the *net* movement at each time. Can one molecule still cross when both sides are at 5 units/L?
+Show *net* movement at each time. At 5 units/L on both sides, can one molecule still cross?
 
 @speaker-notes
 
@@ -42,8 +42,8 @@ These are model values for two equal volumes at the same temperature. Allow 30 s
 
 @bottom
 
-- *Start.* More crossings to the right than to the left.
-- *Later.* Equal crossing rates in both directions. Net movement is zero.
+- *Start.* More crossings to the right.
+- *Later.* Equal crossing rates both ways. Zero net movement.
 
 @speaker-notes
 
@@ -63,9 +63,9 @@ Photo: [Barfooz](https://commons.wikimedia.org/wiki/File:Paramecium.jpg), [CC BY
 
 @bottom
 
-The two bright vacuoles collect and expel water. The pond water has fewer noncrossing solute particles per liter than the cell.
+Two bright vacuoles collect and expel water. Pond water has fewer noncrossing solute particles per liter than the cell.
 
-Which way does water move across the cell membrane? What would happen if water stopped leaving through the vacuoles?
+Draw the water arrow across the cell membrane. What happens if the vacuoles stop emptying?
 
 @speaker-notes
 
@@ -81,15 +81,13 @@ Point out the two bright vacuoles in the still photo. Tell students that these v
 
 @right
 
-- *Osmosis* is net movement of water across a selectively permeable membrane.
-- In this model, water enters from the more dilute pond water.
-- Contractile vacuoles remove excess water. With the outlet stopped, the cell would gain water and swell.
-
-*Two paths.* Water enters across the cell membrane. The vacuoles expel it.
+- *In by osmosis.* Dilute pond water → cell
+- *Out through contractile vacuoles.* Cell → pond
+- *Outlet stops.* Cell gains water and swells.
 
 @speaker-notes
 
-Ask students to draw the entry and exit arrows separately. Hold temperature and other conditions fixed. Treat the relevant solutes as trapped. In this example the pressure difference is too small to stop osmosis. Use the next diagram to show how aquaporins can speed up water movement.
+Ask students to draw the entry and exit arrows separately. Osmosis is net water movement across a selectively permeable membrane. Hold temperature and other conditions fixed. Treat the relevant solutes as trapped. In this example the pressure difference is too small to stop osmosis. Use the next diagram to show how aquaporins can speed up water movement.
 
 === layout: bookend
 
@@ -100,8 +98,8 @@ Ask students to draw the entry and exit arrows separately. Hold temperature and 
 - Use a solute's gradient to predict net passive transport.
 - Use tonicity to predict net water movement by osmosis.
 - Compare facilitated diffusion, active transport, and vesicle transport.
-- Find the Na^+^ and K^+^ binding sites. How much net charge does the pump move per ATP?
-- Trace how H^+^ moving down its gradient drives sucrose into a plant cell.
+- Find pump sites for Na^+^ and K^+^. Calculate net charge moved per ATP.
+- Trace how downhill H^+^ flow drives sucrose into a plant cell.
 
 @citation
 
@@ -121,11 +119,11 @@ OpenStax, _Biology 2e_, sections 5.2-5.4.
 
 @bottom-left
 
-If only the pore in subunit A is blocked, how many water paths remain?
+Block only subunit A's pore. How many water paths remain?
 
 @bottom-right
 
-Water can pass either way, moving single file through the narrow part of each pore.
+Water passes single file at the narrow point. Either direction.
 
 @citation
 
@@ -142,9 +140,14 @@ Ask students to count the pore markers before tracing subunit A into the cutaway
 
 @body
 
-- An *isotonic* solution has the same effective concentration of noncrossing solutes as the cell. There is no net water movement across the plasma membrane.
-- A *hypertonic* solution has a higher effective concentration of noncrossing solutes than the cell. The cell loses water.
-- A *hypotonic* solution has a lower effective concentration of noncrossing solutes than the cell. The cell gains water.
+Compare effective concentrations of solutes that can't cross.
+
+{table-style=standard}
+| Outside solution | Outside vs. cell | Initial net water movement |
+| --- | --- | --- |
+| *Isotonic* | Equal | Zero |
+| *Hypertonic* | Higher | Out of cell |
+| *Hypotonic* | Lower | Into cell |
 
 @speaker-notes
 
@@ -175,13 +178,13 @@ Reveal after students commit to a prediction. Each solution is labeled relative 
 
 ![Cutaway of an open MthK potassium channel. An arrow follows the same pore from the cytoplasm to the extracellular fluid.](assets/lect09c-membranes_2/open-mthk-pore.drawn.svg)
 
-*Channel.* An open pore connects both sides.
+*Channel.* One open pore across the membrane.
 
 @right
 
 ![Cutaways of the same SemiSWEET carrier in two shapes. In the first, only the outside can reach the empty binding pocket. In the second, only the cytoplasm can reach it.](assets/lect09c-membranes_2/semisweet-alternating-access.drawn.svg)
 
-*Carrier.* The same protein changes shape to open its binding pocket to the other side.
+*Carrier.* Shape change opens the pocket to the other side.
 
 @citation
 
@@ -199,7 +202,7 @@ Ask which picture shows a pore all the way across. The arrow shows one possible 
 
 ![Both models have a higher potassium concentration in the cytoplasm on the left than outside on the right. In both, membrane voltage is held at 0 mV. The open archaeal channel has a pore and its net potassium arrow points out. The human sodium-potassium pump has a broad cytoplasmic head and its net potassium arrow points in. Only potassium is shown.](assets/lect09c-membranes_2/potassium-channel-and-pump.drawn.svg)
 
-Point to the arrow that requires ATP. How can you tell?
+Which net K^+^ arrow needs ATP? Use voltage and concentration.
 
 @citation
 
@@ -217,7 +220,7 @@ Give students 15 seconds to choose an arrow and name the side with higher K^+^ c
 
 ![An opening from the cytoplasm at left leads to three sodium circles in sites I, II and III within the membrane. ATP is docked in the cytoplasmic headpiece. Two potassium squares are outside.](assets/lect09c-membranes_2/sodium-potassium-cutaway-01.drawn.svg)
 
-Trace the route to sites I, II and III. Where does ATP dock?
+Trace Na^+^ to I, II and III. Where does ATP dock?
 
 @citation
 
@@ -235,7 +238,7 @@ Advance the steps by hand. Have students trace from the cytoplasm to the three N
 
 ![Both gates are closed around three sodium circles in sites I, II and III. A phosphate from ATP stays attached at the cytoplasmic headpiece, and ADP moves into the cytoplasm.](assets/lect09c-membranes_2/sodium-potassium-cutaway-02.drawn.svg)
 
-Predict which side opens next. Where will all three Na^+^ ions go?
+Which side opens next? Predict where all three Na^+^ go.
 
 @citation
 
@@ -253,7 +256,7 @@ Point to the phosphate attached at the cytoplasmic head and the departing ADP. T
 
 ![An opening from extracellular fluid at right leads to empty sites I and II. An arrow points right toward three released sodium circles. Phosphate stays attached at the cytoplasmic headpiece.](assets/lect09c-membranes_2/sodium-potassium-cutaway-03.drawn.svg)
 
-Trace Na^+^ out. Which empty sites can K^+^ reach from outside?
+Trace Na^+^ out. Which empty sites can K^+^ reach?
 
 @citation
 
@@ -271,7 +274,7 @@ Check the prediction by tracing all three Na^+^ ions to the extracellular fluid.
 
 ![An arrow leads from extracellular fluid into the outward-open pocket, where potassium squares occupy sites I and II. Phosphate stays attached and the three sodium circles remain outside.](assets/lect09c-membranes_2/sodium-potassium-cutaway-04.drawn.svg)
 
-Which sites hold ions in both Steps 1 and 4? Which gate closes next?
+Compare occupied sites in Steps 1 and 4. Which gate closes next?
 
 @citation
 
@@ -289,7 +292,7 @@ Give students 15 seconds to name the two shared sites and predict which gate mus
 
 ![Both gates are closed around two potassium squares in sites I and II. An arrow shows inorganic phosphate leaving the cytoplasmic headpiece toward the left.](assets/lect09c-membranes_2/sodium-potassium-cutaway-05.drawn.svg)
 
-Check the gate prediction. What leaves the cytoplasmic head as K^+^ is sealed in?
+Check the gate. What leaves the head as K^+^ is sealed in?
 
 @citation
 
@@ -307,7 +310,7 @@ Confirm that the outside gate closed. Both access routes are now shut and K^+^ r
 
 ![The pocket reopens to the cytoplasm and exposes empty sites I and II. An arrow points left toward two released potassium squares. Three sodium circles remain outside at right.](assets/lect09c-membranes_2/sodium-potassium-cutaway-06.drawn.svg)
 
-Tally Na^+^ out and K^+^ in. How much net charge moves per ATP, and which way?
+Count Na^+^ out and K^+^ in. Net charge per ATP? Which way?
 
 @citation
 
@@ -325,10 +328,10 @@ Have students subtract the two entering positive charges from the three leaving.
 
 ![Matched views of the membrane-spanning region. The sodium-bound pig pump at left has circles at sites I, II and III. The potassium-bound shark pump at right has squares at sites I and II. Over a cycle, the pump carries sodium out and potassium in.](assets/lect09c-membranes_2/pump-binding-sites.drawn.svg)
 
-Use site III to explain the net charge moved per ATP. An ion's concentration difference and the membrane voltage determine its *electrochemical gradient*.
+Match occupied sites in pig and shark. Use III to explain net charge per ATP. Concentration difference and voltage set an ion's *electrochemical gradient*.
 
 => appear
-*I and II* bind both ions in turn. *III* binds only Na^+^. One net positive charge moves out per ATP.
+*I and II* bind both ions in turn. *III* binds only Na^+^. One net positive charge out per ATP.
 
 @citation
 
@@ -344,11 +347,14 @@ Give students 15 seconds to write the shared site labels and a charge tally. Giv
 
 @left
 
-A pump uses ATP to move H^+^ out of a plant cell. The H^+^ gradient favors movement back in. Sucrose is more concentrated inside. A cotransporter brings both H^+^ and sucrose in.
+- ATP powers H^+^ export from a plant cell.
+- The H^+^ gradient favors re-entry.
+- Sucrose is more concentrated inside.
+- Both enter through the cotransporter.
 
 @right
 
-Draw and label both arrows. Mark which solute moves down its gradient and which goes against it. Name the driving force. Take 45 s for these steps. Compare or self-check (60 s), then revise or defend (15 s).
+Draw both arrows. Label each downhill or uphill. Name the driving force.
 
 @citation
 
@@ -356,7 +362,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Give 45 seconds before discussion, 60 to compare, and 15 to revise or defend. Pause before showing the labeled picture. Accept a text answer that specifies both directions, which is uphill, and what drives the uphill step.
+Give 45 seconds to answer, 60 to compare or self-check, and 15 to revise or defend. Pause before showing the labeled picture. Accept a text answer that specifies both directions, which is uphill, and what drives the uphill step.
 
 === layout: one-panel
 
@@ -383,10 +389,10 @@ Point to ATP use at the pump's cytoplasmic head, then trace the H^+^ export arro
 {table-style=standard}
 | Protein | What moves? |
 | --- | --- |
-| Pump | The pump uses ATP to move H^+^ out of the cell. |
-| Cotransporter | H^+^ moves downhill. Sucrose moves uphill into the cell. |
+| Pump | ATP drives H^+^ out. |
+| Cotransporter | H^+^ downhill and sucrose uphill, both in. |
 
-ATP supplies energy to the pump. The inward H^+^ gradient drives the cotransporter.
+H^+^ return drives sucrose uptake.
 
 @speaker-notes
 
@@ -398,8 +404,12 @@ The pump uses ATP directly to move H^+^ out (primary active transport). H^+^ flo
 
 @left
 
-- In [*endocytosis*]{color=red underline=true}, the plasma membrane forms a vesicle around material outside the cell and brings it in.
-- In [*exocytosis*]{color=#000080 underline=true}, a vesicle fuses with the plasma membrane and releases its contents outside.
+*0 mV.* Equal K^+^ concentrations inside and out. Pump running with cytosolic Na^+^ and ATP.
+
+- Draw K^+^ crossings at the open channel.
+- Mark initial net K^+^ movement at both proteins. Why?
+- Cytosolic dye can't cross membranes. Can it reach the captured particle? Why?
+- Which cargo crosses a bilayer? Name all three transport types.
 
 @top-right
 
@@ -408,6 +418,14 @@ The pump uses ATP directly to move H^+^ out (primary active transport). H^+^ flo
 @bottom-right
 
 ![Exocytosis releases vesicle contents outside the cell.](assets/lect09c-membranes_2/refreshed/exocytosis.drawn.svg)
+
+@speaker-notes
+
+Point to the newly captured particle in the upper drawing. The pump has enough cytosolic Na^+^ and ATP to cycle normally. Ask about the starting conditions before transport changes them. Give 30 seconds to sketch short channel-crossing arrows, mark net K^+^ movement in each path, and predict dye access. Use 20 seconds to compare or recheck which cargo crosses a bilayer and name the three mechanisms.
+
+Take 20 seconds for the oral key and revision. “K^+^ crosses both ways at equal rates through the channel by facilitated diffusion. With no electrochemical gradient, net channel movement is zero. The pump takes K^+^ in with ATP by active transport. Endocytosis is vesicle transport. The membrane wraps the particle and keeps the dye out.”
+
+If students draw one channel arrow or leave crossings blank, have them check concentrations and voltage, then mark equal crossings and zero net movement. For a dye prediction of yes, have them mark the membrane between the dye and the particle. Use the lower drawing to show how exocytosis opens the vesicle lumen to the outside and releases cargo.
 
 
 === layout: one-panel
@@ -432,7 +450,7 @@ The pump uses ATP directly to move H^+^ out (primary active transport). H^+^ flo
 
 @right
 
-Use the particles to mark the high-H^+^ side and predict the H^+^ return path. If the driving gradient disappears, what happens to uphill sucrose entry?
+Mark the high-H^+^ side. Trace the return path. If the gradient disappears, what happens to uphill sucrose entry?
 
 @citation
 
@@ -461,7 +479,7 @@ In class, jump to Key Takeaways. The following slides are available for study.
 @left
 
 - Membranes have distinct inner and outer faces.
-- The ER and Golgi help establish the uneven distribution of proteins, lipids, and carbohydrates in the plasma membrane.
+- ER and Golgi help distribute proteins, lipids, and carbohydrates unevenly between plasma membrane faces.
 
 @right
 
@@ -484,15 +502,15 @@ Hydrophilic heads face water. Hydrophobic tails meet in the bilayer core.
 ![Labelled phospholipid movement: rapid lateral movement and slower flip-flop between bilayer leaflets.](assets/lect09c-membranes_2/refreshed/phospholipid-movement.drawn.svg)
 
 
-=== layout: one-panel
+=== layout: reference
 
 # *Permeability of the Lipid Bilayer*
 
 @body
 
-- Hydrophobic (nonpolar) molecules, such as hydrocarbons, dissolve in the lipid bilayer and cross it readily.
-  - Many steroid hormones are hydrophobic and pass directly through the membrane.
-- Polar molecules, such as sugars, do not cross the lipid bilayer easily.
+Nonpolar molecules dissolve in the lipid bilayer and cross readily. Examples include hydrocarbons and many steroid hormones.
+
+Polar molecules such as sugars cross the lipid bilayer poorly.
 
 === layout: one-panel
 
@@ -527,21 +545,19 @@ Original BIOL 301 course diagram.
 - The [semipermeable]{underline=true} membrane lets some substances cross but blocks others. Nutrients can enter, and wastes can leave.
 - Movement across the membrane can be [passive]{underline=true} or [active]{underline=true}.
 
-=== layout: one-panel
+=== layout: reference
 
 # *Concentration Gradients*
 
 @body
 
-- A [*concentration gradient*]{color=red} is a difference in the concentration of a substance between two areas.
-- Net diffusion is down the gradient, from higher to lower concentration.
-- Diffusion across a membrane is [*passive transport*]{color=green}; the cell supplies no energy for it.
+A [*concentration gradient*]{color=red} is a difference in concentration between two areas. Diffusion across a membrane is [*passive transport*]{color=green}. The cell supplies no energy.
 
 {table-style=standard}
 | Gradient | Net diffusion |
 | --- | --- |
 | Unequal concentrations | Higher to lower |
-| Equal concentrations | No net movement; molecules still move |
+| Equal concentrations | No net movement. Molecules still cross. |
 
 @speaker-notes
 
@@ -567,7 +583,7 @@ Ask students to trace each solute separately. Which way is its net movement befo
 
 @top
 
-- If a marine algal cell is suddenly transferred from seawater to freshwater, the algal cell will initially
+- A marine algal cell is suddenly transferred from seawater to freshwater. The cell will initially
   - A. lose water and decrease in volume.
   - B. stay the same\: neither absorb nor lose water.
   - C. absorb water and increase in volume.
@@ -609,10 +625,10 @@ Tag, Rao, Hawkins, and Fletcher; [OpenStax](https://openstax.org/books/biology-2
 
 @right
 
-- *Inside the cell*: 0.03 M sucrose, 0.02 M glucose
-- *Outside the cell*: 0.01 M sucrose, 0.01 M glucose, 0.01 M fructose
+- *Inside* · 0.03 M sucrose, 0.02 M glucose
+- *Outside* · 0.01 M sucrose, 0.01 M glucose, 0.01 M fructose
 
-Assuming the membrane is impermeable to these solutes, is the outside solution isotonic, hypotonic, or hypertonic?
+These solutes can't cross. Is the outside solution isotonic, hypotonic, or hypertonic?
 
 => appear
 [Water enters the cell. The solution is hypotonic.]{color=red}
@@ -628,10 +644,10 @@ Assuming the membrane is impermeable to these solutes, is the outside solution i
 
 @right
 
-- *Inside the cell*: 0.03 M sucrose, 0.02 M glucose
-- *Outside the cell*: 0.01 M sucrose, 0.01 M glucose, 0.08 M fructose
+- *Inside* · 0.03 M sucrose, 0.02 M glucose
+- *Outside* · 0.01 M sucrose, 0.01 M glucose, 0.08 M fructose
 
-Assuming the membrane is impermeable to these solutes, is the outside solution isotonic, hypotonic, or hypertonic?
+These solutes can't cross. Is the outside solution isotonic, hypotonic, or hypertonic?
 
 => appear
 [Water leaves the cell. The solution is hypertonic.]{color=red}
@@ -647,10 +663,10 @@ Assuming the membrane is impermeable to these solutes, is the outside solution i
 
 @right
 
-- *Inside the cell*: 0.03 M sucrose, 0.02 M glucose
-- *Outside the cell*: 0.01 M sucrose, 0.01 M glucose, 0.02 M CaCl~2~
+- *Inside* · 0.03 M sucrose, 0.02 M glucose
+- *Outside* · 0.01 M sucrose, 0.01 M glucose, 0.02 M CaCl~2~
 
-Assuming the membrane is impermeable to these solutes and CaCl~2~ fully dissociates, is the outside solution isotonic, hypotonic, or hypertonic?
+The solutes can't cross. CaCl~2~ fully dissociates. Is the outside isotonic, hypotonic, or hypertonic?
 
 => appear
 [Water leaves the cell. The solution is hypertonic.]{color=red}
@@ -686,7 +702,7 @@ Assuming the membrane is impermeable to these solutes and CaCl~2~ fully dissocia
 | 1&#160;M glucose | 1 | 1 | [1]{underline=true} |
 | 1&#160;M NaCl | 1 | 2 | [2]{underline=true} |
 
-- The NaCl value assumes complete dissociation; real solutions are not perfectly ideal.
+- The NaCl value assumes complete dissociation and ideal behavior.
 - Body-fluid osmolarity is approximately 300&#160;mOsm/L.
 
 @speaker-notes
@@ -703,8 +719,8 @@ Osmolarity is osmoles per liter of solution. Osmolality is osmoles per kilogram 
 
 @right
 
-- Plant cell contents are [*hypertonic*]{color=#0000CC underline=true} to distilled water.
-- Water enters the celery cells, increasing turgor pressure and [*crispness*]{color=#0000CC underline=true}.
+- Cell contents are [*hypertonic*]{color=#0000CC underline=true} to distilled water.
+- Water in → higher turgor → [*crisper celery*]{color=#0000CC underline=true}
 
 @citation
 
@@ -721,23 +737,21 @@ Beaker adapted from [Servier Medical Art](https://bioicons.com/icons/cc-by-3.0/C
 @right
 
 - Saltwater is [*hypertonic*]{color=#CC9900 underline=true} to the cell contents.
-- Water leaves the celery cells, so the protoplast shrinks and the celery [*shrivels*]{color=#CC9900 underline=true}.
+- Water out → protoplast shrinks → celery [*shrivels*]{color=#CC9900 underline=true}
 
 @citation
 
 Beaker adapted from [Servier Medical Art](https://bioicons.com/icons/cc-by-3.0/Chemistry/Servier/beaker-empty.svg) via Bioicons &#183; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
-=== layout: one-panel
+=== layout: reference
 
 # *Facilitated Diffusion*
 
 @body
 
-- In *facilitated diffusion*, transport proteins help molecules cross the plasma membrane by passive transport.
-- Channel proteins form pathways for particular molecules or ions.
-- Channel proteins include:
-  - aquaporins, which help water cross the membrane
-  - *ion channels*. Some open or close in response to a stimulus (*gated channels*).
+In *facilitated diffusion*, a protein helps a solute or water cross a membrane passively. Each channel provides a path for particular molecules or ions.
+
+Aquaporins let water cross. Some *ion channels* open or close in response to a stimulus. These are *gated channels*.
 
 === layout: one-panel
 
@@ -821,13 +835,13 @@ Structures from [PDB 5KSD](https://www.rcsb.org/structure/5KSD) (Focht et al.) a
 
 Ask students to pick a side before they discuss. The pump moves H^+^ from the cytoplasm into the extracellular fluid. More H^+^ outside means lower pH there.
 
-=== layout: one-panel
+=== layout: reference
 
 # *The pH Scale*
 
 @body
 
-- In a dilute aqueous solution at 25&#176;C, the water ion product is constant:
+- The water ion product in dilute solution at 25&#176;C
   - \[H^+^\]\[OH^&#8211;^\] = 10^&#8211;14^ M^2^
 - *pH* = &#8211;log~10~\[H^+^\], where \[H^+^\] is in mol/L.
 - At 25&#176;C, a neutral dilute solution has \[H^+^\] = 10^&#8211;7^ M and pH = 7.
@@ -849,27 +863,25 @@ What is the main difference between [*exocytosis*]{color=red} and [*endocytosis*
 
 [Answer\: A]{color=red}
 
-=== layout: one-panel
+=== layout: reference
 
 # *Exocytosis*
 
 @body
 
-- In *exocytosis*, a transport vesicle moves to the membrane and fuses with it. The vesicle releases its contents outside the cell.
-- Many secretory cells use exocytosis to release their products.
+In *exocytosis*, a transport vesicle moves to the plasma membrane and fuses with it. Its contents spill outside. Many secretory cells release their products this way.
 
-=== layout: one-panel
+=== layout: reference
 
 # *Endocytosis*
 
 @body
 
-- In *endocytosis*, the plasma membrane folds inward to bring material into the cell in a vesicle.
-- Endocytosis and exocytosis move material in opposite directions and use different proteins.
-- The three types of endocytosis are:
-  - [Phagocytosis]{underline=true} ("cellular eating")
-  - [Pinocytosis]{underline=true} ("cellular drinking")
-  - [Receptor-mediated endocytosis]{underline=true}
+In *endocytosis*, the plasma membrane folds inward and encloses material in a vesicle. Endocytosis moves material in. Exocytosis uses different proteins to move it out.
+
+- [Phagocytosis]{underline=true} ("cellular eating")
+- [Pinocytosis]{underline=true} ("cellular drinking")
+- [Receptor-mediated endocytosis]{underline=true}
 
 === layout: one-panel
 
@@ -895,7 +907,9 @@ What is the main difference between [*exocytosis*]{color=red} and [*endocytosis*
 
 @question
 
-An oligosaccharide covalently linked to a lipid in the lumen (inside) of the rough ER may end up on the
+An oligosaccharide is covalently linked to a lipid in the rough ER lumen.
+
+It may end up on the
 
 - A. cytoplasmic face of the plasma membrane.
 - B. extracellular face of the plasma membrane.
@@ -986,11 +1000,11 @@ Both phagocytosis and pinocytosis require energy. In class, explain that phagocy
 
 @body
 
-- Net passive transport goes downhill. At equilibrium, crossing rates match in both directions.
+- Net passive transport goes downhill. At equilibrium, crossing rates match both ways.
 - Tonicity compares effective concentrations of solutes that can't cross.
-- Na^+^ binds at pump sites I, II, and III. K^+^ binds at I and II. One net positive charge moves out per ATP.
-- A plant pump uses ATP to move H^+^ out. Returning H^+^ drives sucrose uphill through a cotransporter. Uphill uptake by this route stops if the H^+^ gradient collapses.
-- Channels and carriers move solutes. Vesicles move bulk material.
+- Na^+^/K^+^ pump per ATP → 3 Na^+^ out (sites I, II, III), 2 K^+^ in (sites I, II). Net +1 charge out.
+- Plant pump uses ATP to export H^+^. H^+^ returns downhill through the cotransporter → sucrose moves uphill. Lose the H^+^ gradient and uphill uptake stops.
+- Channels and carriers move solutes across bilayers. Vesicles enclose bulk cargo.
 
 @speaker-notes
 

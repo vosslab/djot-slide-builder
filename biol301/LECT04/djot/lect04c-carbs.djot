@@ -18,10 +18,10 @@ color-theme: genetics
 
 @body
 
-- Tell monosaccharides, disaccharides, and polysaccharides apart by counting sugar units.
+- Tell monosaccharides, disaccharides, and polysaccharides apart by sugar unit count.
 - Use the carbonyl position and carbon count to classify a monosaccharide.
-- Trace glycosidic bonds in a sugar chain. Identify where the chain branches.
-- Use the linkages and branches to predict whether a polysaccharide stores glucose or forms fibers.
+- Trace glycosidic bonds in a sugar chain. Identify branch points.
+- Use a polysaccharide's linkages and branches to predict glucose storage or fiber formation.
 
 @citation
 
@@ -39,13 +39,13 @@ OpenStax, _Biology 2e_, sections 3.1 and 3.2.
 
 ![A plastid stores starch as a compact granule of glucose units.](assets/lect04c-carbs/starch-in-plant.drawn.svg)
 
-*Starch granule.* A plant keeps a glucose reserve.
+*Starch granule* &mdash; plant glucose reserve
 
 @right
 
 ![Beta-linked cellulose chains lie side by side in a microfibril.](assets/lect04c-carbs/cellulose-microfibril.drawn.svg)
 
-*Cellulose microfibril.* Long strands support a plant cell wall.
+*Cellulose microfibril* &mdash; strands that support the cell wall
 
 @citation
 
@@ -65,12 +65,12 @@ Give students 30 seconds to spot one difference. The starch forms a compact gran
 
 @right
 
-One unit = *monosaccharide*, two = *disaccharide*, many = *polysaccharide*. Sort glucose, maltose, and starch.
+*Sort glucose, maltose, and starch.* One unit = monosaccharide, two = disaccharide, many = polysaccharide.
 
-Find the carbonyl (C=O). End = *aldose*, internal = *ketose*. Count carbons. 5 = *pentose*, 6 = *hexose*. Combine both terms for each sugar.
+*Classify A and B by both clues.* C=O at end = aldose, internal = ketose. 5 C = pentose, 6 C = hexose.
 
 => appear
-Glucose (1 unit), maltose (2), starch (many). A is an *aldopentose* (5 C, end C=O). B is a *ketohexose* (6 C, internal C=O).
+Glucose 1, maltose 2, starch many. *A* aldopentose (5 C, end C=O). *B* ketohexose (6 C, internal C=O).
 
 @speaker-notes
 
@@ -97,7 +97,9 @@ Return to the glucose rings at the maltose setup and ask how linkages can change
 | Water | H~2~O | 0, 2, 1 |
 | Glucose | C~6~H~12~O~6~ | 6, 12, 6 |
 
-Many simple carbohydrates have a carbon-to-hydrogen-to-oxygen ratio of 1\:2\:1. Which input supplies carbon for glucose?
+*Many simple carbohydrates* &mdash; 1 C / 2 H / 1 O
+
+Which input supplies carbon for glucose?
 
 === layout: one-panel
 
@@ -106,7 +108,13 @@ Many simple carbohydrates have a carbon-to-hydrogen-to-oxygen ratio of 1\:2\:1. 
 
 @body
 
-Plants use photosynthesis to make the glucose in both structures. Which molecule in the table supplies the carbon? Write its formula (20 s).
+Plants make glucose by photosynthesis.
+
+Which input supplies the carbon, CO~2~ or H~2~O? Write its formula (20 s).
+
+@speaker-notes
+
+The glucose in starch and cellulose comes from photosynthesis. Refer back to the two inputs in the table.
 
 === layout: one-panel
 
@@ -119,7 +127,9 @@ Net reaction for photosynthesis
 
 6 CO~2~ + 6 H~2~O -> C~6~H~12~O~6~ + 6 O~2~
 
-CO~2~ supplies the carbon. Plants use light energy to fix carbon and build sugars.
+*Carbon source* &mdash; CO~2~
+
+Light energy powers carbon fixation and sugar production.
 
 === layout: two-panels
 
@@ -131,8 +141,11 @@ CO~2~ supplies the carbon. Plants use light energy to fix carbon and build sugar
 
 @right
 
-- Net primary production (NPP) is the carbon producers fix by photosynthesis minus the carbon they release through respiration.
-- Field et al. estimated similar totals for land and ocean. Annual NPP was 56.4 billion metric tons of carbon on land and 48.5 billion in the ocean.
+*NPP* = carbon fixed &minus; carbon lost to producer respiration
+
+*Land* 56.4 &emsp; *Ocean* 48.5
+
+Billion metric tons of carbon per year
 
 @citation
 
@@ -140,7 +153,7 @@ Field et al., _Science_ 281, 237-240 (1998), Table 1; annual NPP estimates.
 
 @speaker-notes
 
-Each bar shows an estimate of annual global NPP from Field et al. (1998). The estimates use satellite data and models, averaged over 1982-1990 for land and 1978-1983 for the ocean. We are counting carbon left after producers respire. Gross fixation counts carbon before that subtraction. CO~2~ emissions are a different measure.
+Each bar shows an estimate of annual global NPP from Field et al. (1998). The totals for land and ocean are similar. The estimates use satellite data and models, averaged over 1982-1990 for land and 1978-1983 for the ocean. We are counting carbon left after producers respire. Gross fixation counts carbon before that subtraction. CO~2~ emissions are a different measure.
 
 === layout: section
 
@@ -154,11 +167,15 @@ Each bar shows an estimate of annual global NPP from Field et al. (1998). The es
 
 @caption
 
-*One OH Points a Different Way.* Find carbon 1. Its OH points down in &alpha; and up in &beta; D-glucose. That difference changes how the rings can link.
+Find C1 in both D-glucose rings. *&alpha;* OH down &emsp; *&beta;* OH up
 
 @citation
 
 Original course figure; structures rendered with Ferrum Chemical Forge.
+
+@speaker-notes
+
+The direction of the C1 hydroxyl changes how the rings can link.
 
 === layout: one-panel
 
@@ -168,7 +185,7 @@ Original course figure; structures rendered with Ferrum Chemical Forge.
 
 ![Maltose structure with two glucose units joined by an alpha(1-4) glycosidic linkage.](assets/lect04c-carbs/openstax-3.8-maltose.jpg)
 
-Trace from carbon 1 (&alpha; configuration) of the first glucose through oxygen to carbon 4 of the second. Read the linkage as &alpha;(1&ndash;4).
+Trace C1 (&alpha;) of the first glucose &rarr; O &rarr; C4 of the second. *&alpha;(1&ndash;4)*
 
 @citation
 
@@ -184,9 +201,13 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-- Amylose in starch links glucose mainly with &alpha;(1&ndash;4) bonds. Its chain tends to coil.
-- Cellulose links glucose with &beta;(1&ndash;4) bonds. Long chains can lie side by side.
-- Trace the connection from carbon 1 to carbon 4 in each model.
+{table-style=comparison}
+| Glucose polymer | Linkage | Chain shape |
+| --- | --- | --- |
+| Amylose (starch) | Mainly &alpha;(1&ndash;4) | Tends to coil |
+| Cellulose | &beta;(1&ndash;4) | Long chains align side by side |
+
+Trace C1 to C4 in each model.
 
 === layout: two-panels
 
@@ -195,9 +216,11 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @left
 
-- Amylose in starch, with &alpha;(1&ndash;4) linkages, tends to coil.
-- Cellulose (beta configuration) forms straight, unbranched chains
-  - Hydroxyl groups on neighboring cellulose chains can form hydrogen bonds.
+*Amylose* &mdash; &alpha;(1&ndash;4) chains tend to coil
+
+*Cellulose* &mdash; &beta;(1&ndash;4), straight and unbranched
+
+Neighboring cellulose chains can H-bond at their OH groups.
 
 @right
 
@@ -215,7 +238,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @caption
 
-*Why Cellulose Makes Fibers.* Straight cellulose chains line up. Hydrogen bonds help hold them together. Point to a covalent linkage along a chain, then a hydrogen bond between chains.
+*Cellulose fibers* &mdash; straight chains held together by hydrogen bonds. Point to a covalent link along a chain and a hydrogen bond between chains.
 
 @citation
 
@@ -231,8 +254,9 @@ Original course diagram.
 
 @right
 
-- Human amylase breaks &alpha;(1&ndash;4) bonds within starch chains. We lack cellulase, so cellulose stays in our diet as fiber.
-- Microbes in a cow's rumen make enzymes that can hydrolyze cellulose.
+- *Human amylase* &mdash; cuts &alpha;(1&ndash;4) bonds within starch
+- *We lack cellulase* &mdash; cellulose remains dietary fiber
+- *Rumen microbes* &mdash; make enzymes that hydrolyze cellulose
 
 @citation
 
@@ -244,10 +268,16 @@ Original course diagram.
 
 @left
 
-- *Amylose*: mostly unbranched &alpha;(1&ndash;4) chains.
-- *Amylopectin*: &alpha;(1&ndash;4) chains with &alpha;(1&ndash;6) branches.
-- *Glycogen*: similar linkages with more frequent branches.
-- *Cellulose*: straight, unbranched &beta;(1&ndash;4) chains.
+Find a branch junction. Model it with three glucose units.
+
+*A* C1 links to *B* C4.
+
+*C* C1 links to *B* C6.
+
+Sketch both oxygen bridges. Mark the cut that frees the branch. Which units stay joined?
+
+=> appear
+*Keep* A(C1)&ndash;O&ndash;B(C4). *Cut* C(C1)&ndash;O&ndash;B(C6) to free C.
 
 @right
 
@@ -257,6 +287,10 @@ Original course diagram.
 
 Original course diagram.
 
+@speaker-notes
+
+Point to a junction in the branched half of the diagram. The picture shows where branches are. The letters supply the carbon positions in our three-unit model. Give 35 seconds to write or sketch, then 15 seconds to compare or check both paths alone. Reveal and trace the paths in 10 seconds. Give 10 seconds to redraw one oxygen bridge or move the cut to the C6 connection. The maltose link traced earlier gives the alpha(1–4) backbone pattern. Amylopectin adds alpha(1–6) branches. Glycogen uses the same links with more frequent branches. Amylose is mostly unbranched, and cellulose is a straight, unbranched beta(1–4) chain. Carry the same comparison into the match.
+
 === layout: one-panel
 
 # *Glycogen in Muscle*
@@ -265,7 +299,7 @@ Original course diagram.
 
 ![Compact glycogen reserves in muscle and liver cells.](assets/lect04c-carbs/glycogen-in-muscle.drawn.svg)
 
-Glycogen is a compact glucose reserve in liver and muscle cells.
+Compact glucose reserve in liver and muscle cells
 
 @citation
 
@@ -277,9 +311,9 @@ Original course diagram.
 
 @body
 
-Match all four polymers to three jobs. Two polymers share one job.
+Match four polymers to three jobs. Two share one job.
 
-Choices: glycogen, cellulose, amylopectin, amylose.
+*Glycogen, cellulose, amylopectin, amylose*
 
 {table-style=standard}
 | Job | Match |
@@ -288,7 +322,11 @@ Choices: glycogen, cellulose, amylopectin, amylose.
 | Potato starch | |
 | Muscle fuel reserve | |
 
-Write or type your matches and one structural clue for each (60 s). How do the fibers in your plant wall match help the wall bear a load? Compare with a partner or check the clues yourself (90 s). Keep your first answers.
+*60 s* &mdash; Write or type your matches and one structural clue each.
+
+How do the plant wall fibers help bear a load?
+
+*90 s* &mdash; Compare with a partner or check solo. Keep your first answers.
 
 @citation
 
@@ -307,10 +345,10 @@ Have students write their matches before comparing. If an answer names only the 
 {table-style=standard}
 | Polymer | Where | Structural clue |
 | --- | --- | --- |
-| Cellulose | Plant wall | Beta (1-4) chains form fibers |
-| Amylose | Potato starch | Mostly unbranched alpha (1-4) |
-| Amylopectin | Potato starch | Alpha (1-4) with alpha (1-6) branches |
-| Glycogen | Muscle and liver | Same linkages as amylopectin, with more branches and ends |
+| Cellulose | Plant wall | &beta;(1&ndash;4) chains align and H-bond into fibers |
+| Amylose | Potato starch | Mostly unbranched &alpha;(1&ndash;4) |
+| Amylopectin | Potato starch | &alpha;(1&ndash;4) chains, &alpha;(1&ndash;6) branches |
+| Glycogen | Muscle and liver | Same links as amylopectin, more branches and ends |
 
 @speaker-notes
 
@@ -324,7 +362,7 @@ Potato starch has both amylose and amylopectin. Ask how beta linkages help cellu
 
 @caption
 
-In A, compare the potato squares (HP) and triangles (MP). *Is the blood glucose gap wider at 30 or 90 min?* Mark one time (45 s).
+*Panel A* &mdash; Potato squares (HP) and triangles (MP). When is the blood glucose gap wider, 30 or 90 min? Mark one (45 s).
 
 @citation
 
@@ -347,7 +385,7 @@ arrow: 24.9 30.8 20.6 30.8
 
 @caption
 
-At 30 min, the higher HP square shows a larger blood glucose rise after highly cooked potato. Both means were near baseline by 90 min.
+*30 min* &mdash; HP square higher. Highly cooked potato gives a larger rise. *90 min* &mdash; both means near baseline.
 
 @citation
 
@@ -365,7 +403,7 @@ Take 45 seconds to hear a claim and point to the gap at 30 min, then the two pot
 
 ![Chitin is a polymer of N-acetylglucosamine units that supports arthropod exoskeletons and fungal cell walls.](assets/lect04c-carbs/chitin-roles.drawn.svg)
 
-Chitin is a structural polysaccharide in arthropod exoskeletons and fungal cell walls.
+*Structural polysaccharide* &mdash; arthropod exoskeletons and fungal cell walls
 
 @citation
 
@@ -572,7 +610,7 @@ Figure 3.10 by K. Ryan, A. Rao and A. Hawkins, Department of Biology, Texas A&M 
 
 OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0); photo credit: Louise Docker. Access for free at openstax.org.
 
-=== layout: one-panel
+=== layout: reference
 
 # Carbohydrate Reference
 
@@ -596,10 +634,10 @@ OpenStax, _Biology 2e_, senior contributing authors Mary Ann Clark, Jung Choi, a
 
 @body
 
-- The carbonyl position distinguishes aldoses from ketoses. Monosaccharides also differ in carbon count.
+- Monosaccharide clues &mdash; carbon count and carbonyl position. End = aldose. Internal = ketose.
 - Dehydration joins sugars with a glycosidic bond.
-- Starch and glycogen store glucose in &alpha;(1&ndash;4) chains. Glycogen has more frequent &alpha;(1&ndash;6) branches than amylopectin.
-- Cellulose's &beta;(1&ndash;4) bonds give it straight chains. Hydrogen bonds hold those chains together in fibers.
+- Starch and glycogen store glucose in &alpha;(1&ndash;4) chains. Glycogen branches more often at &alpha;(1&ndash;6) than amylopectin.
+- Cellulose &beta;(1&ndash;4) bonds give straight chains. Hydrogen bonds hold the chains together in fibers.
 
 === layout: one-panel
 
@@ -607,9 +645,9 @@ OpenStax, _Biology 2e_, senior contributing authors Mary Ann Clark, Jung Choi, a
 
 @body
 
-- Starch and cellulose both contain glucose. The linkages change the shape of the chains.
-- Cellulose chains align into load-bearing fibers in plant walls.
-- After the break, predict which fatty acid tails can pack close together.
+- Same glucose, different linkages and chain shapes
+- Straight cellulose chains &rarr; load-bearing fibers in plant walls
+- After the break, which fatty acid tails pack closely?
 
 @speaker-notes
 

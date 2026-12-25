@@ -19,8 +19,8 @@ color-theme: genetics
 @body
 
 - Use protein location, amount, and activity to narrow down which step changed.
-- Explain how cleavage and chemical modification can change protein function after translation.
-- Predict how losing a degradation tag affects protein amount when production stays the same.
+- Explain how cleavage and chemical changes affect protein function after translation.
+- Predict how losing a degradation tag changes protein amount at constant production.
 
 @citation
 
@@ -46,16 +46,17 @@ Reading: OpenStax, _Biology 2e_, sections 16.6 and 16.7.
 
 @right
 
-Same secreted enzyme, same test. Values are relative units.
+Same secreted enzyme, same assay. Relative units.
 
-- Which measure changes? Cite the values.
-- What could happen after translation? What would you measure next?
+- Which measure changes? Cite both values.
+- What might change after translation?
+- What would you measure next?
 
-Write 90 seconds. Compare with a partner or self-check for 90 seconds, then revise.
+Answer on your own. Keep your work for feedback.
 
 @speaker-notes
 
-Return to the salivary enzyme from Lecture 06D and the ribosome decision in Lecture 22B. Ask students to recall the route before you point at Outside. Each condition is a hypothetical endpoint, with values in relative units within a row. Activity comes from testing equal quantities of recovered enzyme in the same assay. Pause here in a recording. Keep first answers for the feedback slide.
+Return to the salivary enzyme from Lecture 06D and the ribosome decision in Lecture 22B. Ask students to recall the route before you point at Outside. Each condition is a hypothetical endpoint, with values in relative units within a row. Activity comes from testing equal quantities of recovered enzyme in the same assay. Give students 90 seconds to write, then 90 seconds to compare with a partner or recheck alone. Pause here in a recording. Keep first answers for the 2 minutes of feedback and revision.
 
 === layout: one-panel
 
@@ -63,9 +64,9 @@ Return to the salivary enzyme from Lecture 06D and the ribosome decision in Lect
 
 @body
 
-- Same amount outside the cell. Both samples made it to the destination.
-- In the same assay, an equal amount from B does three times the work per unit time (72 vs. 24).
-- Compare the protein forms to test whether processing changed. The activity result alone leaves the mechanism open.
+- Same amount released per cell
+- B gives 3 times the activity (72 vs. 24) at equal amounts in the same assay.
+- Mechanism still open. Compare protein forms to test for different processing.
 
 
 @speaker-notes
@@ -88,8 +89,13 @@ In 06D, we followed the enzyme from the rough ER to the Golgi. It then entered a
 
 @right
 
-- *Trypsinogen.* A cut removes an end segment and activates the digestive enzyme trypsin.
-- *Proinsulin.* Processing releases C-peptide from the middle. Two disulfide bonds hold the A and B chains of mature insulin together.
+Both tubes get equal trypsinogen, food protein, and enteropeptidase. Only B's cut is blocked. Same fold. Enteropeptidase leaves food protein intact.
+
+Which tube makes more food-protein fragments in the same time? Trace both cuts.
+
+=> appear
+
+A. Enteropeptidase removes the activation peptide → trypsin's active site stabilizes → trypsin cuts food protein. B keeps the peptide.
 
 @citation
 
@@ -97,7 +103,11 @@ Original BIOL 301 diagrams. Nemoda and Sahin-Toth (2005); Asadi et al. (2015).
 
 @speaker-notes
 
-The pancreas secretes trypsinogen. It becomes active in the small intestine. Compare this with the salivary enzyme. Trypsinogen shows how an enzyme can reach its destination before it becomes active. The cell processes proinsulin in the secretory pathway before releasing mature insulin. Ask students to point to each removed segment. For each protein, ask where it goes and what processing does to it.
+Give 25 seconds to predict and draw or write the chain of events. Give 15 seconds to compare or recheck using the top diagram. Take 10 seconds to hear why the tubes differ even though both receive enteropeptidase.
+
+Reveal and take 20 seconds for the key. Enteropeptidase removes the N-terminal activation peptide in A. The new end stabilizes trypsin's active site, so A produces more food-protein fragments in the same time. In this model the site change is the only difference and B stays in its precursor form. Give 10 seconds to revise. If a response gives enteropeptidase credit for digesting the food protein, label the two cuts with what each enzyme cuts.
+
+Compare the bottom panel. Trypsinogen travels to the small intestine before activation. Proinsulin loses the middle C-peptide in the secretory pathway before release. Two disulfide bonds hold the A and B chains together. Use the prediction in place of narrating the two panels.
 
 === layout: two-panels
 
@@ -109,9 +119,9 @@ The pancreas secretes trypsinogen. It becomes active in the small intestine. Com
 
 @right
 
-- *Glycosylation* adds a sugar group.
-- *Phosphorylation* adds a phosphate group.
-- *Ubiquitination* attaches a small protein called ubiquitin.
+- *Glycosylation* adds sugars.
+- *Phosphorylation* adds phosphate.
+- *Ubiquitination* attaches the small protein ubiquitin.
 
 @citation
 
@@ -127,13 +137,13 @@ Original BIOL 301 diagram.
 
 @right
 
-The kinase stops. The phosphatase keeps working. Start with a protein that has a phosphate.
+Start with phosphorylated protein. Kinase off. Phosphatase on.
 
-Trace one arrow. What form remains? Where does the phosphate go? Can you tell if activity rises? (25 seconds.)
+Trace one arrow (25 s). What protein form remains? Where does phosphate go? Can you predict the activity change?
 
 => appear
 
-The lower arrow returns the protein to its form without a phosphate. Free inorganic phosphate goes into solution. ATP supplies phosphate on the kinase arrow. The effect on activity depends on the target.
+Lower arrow gives dephosphorylated protein + free inorganic phosphate. Activity depends on the target. Active kinase uses ATP on the upper arrow.
 
 @citation
 
@@ -155,9 +165,9 @@ Give students 25 seconds to write the final protein form and phosphate destinati
 
 Ubiquitin can tag a protein for degradation.
 
-The target usually goes to the proteasome with this tag. Assume the cell keeps making it at the same rate. What happens to its amount if the cell cannot attach the tag?
+This tagged target usually goes to the proteasome.
 
-Write a prediction and a reason (30 seconds).
+Same production rate, missing tag. What happens to the target amount? Predict and explain (30 s).
 
 @right
 
@@ -179,7 +189,7 @@ Give students time to predict before moving on. Point at the first ubiquitin on 
 
 @caption
 
-*The proteasome cuts the target into peptides.* With slower removal and the same production rate, the target can accumulate. The proteasome and ubiquitin can be reused.
+*The proteasome cuts the target into peptides.* Same production + slower removal can raise target levels. The proteasome and ubiquitin can be reused.
 
 @citation
 
@@ -195,9 +205,10 @@ Ask which species decreases in amount when this process runs: the intact target 
 
 @body
 
-A cell has half as much protein Q after a condition changes. Equal amounts of Q from both samples perform equally in the same assay.
+- After the change, half as much protein Q
+- Equal amounts of Q give equal activity in the same assay.
 
-Which changed? Write two explanations for the difference (30 seconds).
+What changed? Give two explanations (30 s).
 
 === layout: one-panel
 
@@ -205,9 +216,9 @@ Which changed? Write two explanations for the difference (30 seconds).
 
 @body
 
-- *Amount changed.* Activity per equal amount stayed the same.
-- The cell could be making Q more slowly or degrading it more rapidly.
-- Measuring how fast existing Q disappears would help distinguish these explanations.
+- *Less Q.* Same activity per equal amount.
+- Slower production or faster degradation could explain it.
+- How fast does existing Q disappear?
 
 @speaker-notes
 
@@ -219,9 +230,9 @@ A larger share of tagged Q could fit faster degradation. It could also reflect t
 
 @body
 
-- Both groups released the same amount of enzyme per cell. With equal amounts in the same assay, B gave three times the activity of A (72 vs. 24).
-- In the small intestine, cleavage turns trypsinogen into active trypsin. The effect of adding phosphate depends on the protein.
-- A ubiquitin tag can send a protein to the proteasome. Protein amount depends on how fast cells make and remove it.
+- Same amount released per cell. Equal amounts gave 72 (B) vs. 24 (A) in the same assay.
+- In the small intestine, cleavage activates trypsinogen. The effect of added phosphate depends on the target.
+- A ubiquitin tag can send a protein to the proteasome. The amount of the target protein depends on production and removal.
 
 @speaker-notes
 

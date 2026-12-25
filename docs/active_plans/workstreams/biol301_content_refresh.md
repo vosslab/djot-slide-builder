@@ -27,7 +27,8 @@ The instructor-approved refresh closed within its 10-hour window, 2026-12-23 05:
 
 Lossless compression reduced export sizes without changing the generator. Of the 63 complete academic PDFs, 42 are below 1 MiB. Of 25 `LIVE` PDFs, 21 are below 1 MiB. The four larger `LIVE` files are 04, 15, 18, and 22. Static PDFs expose answers, so use editable `LIVE` decks for instruction. Figure-specific rights still require source-level review where not established.
 
-No later test or build result is claimed here. The final evidence references are `_temp/biol301_refresh/end_native.log`, `_temp/biol301_refresh/end_LECT01_capacity.log`, and `_temp/biol301_refresh/tests5.log`.
+The December 23 build and test evidence is in `_temp/biol301_refresh/end_native.log`,
+`_temp/biol301_refresh/end_LECT01_capacity.log`, and `_temp/biol301_refresh/tests5.log`.
 
 ## Accepted teaching milestone
 
@@ -46,9 +47,9 @@ links, and 249 PDF tables were checked. Independent SPEC and QUALITY reviews pas
 to the missing answer bank, a cut word in 09C, an isotope overlap, nine labels on 22E16, and
 answer limits on 26E18. Tests and integration remain pending at this milestone.
 
-The artwork review for possible recording is open. Keep private teaching materials local and make
-no uploads. Begin with 591 `LIVE` placements across 25 meetings; 521 remain unresolved by the
-current index. No public-release readiness is established.
+At the December 23 milestone, the artwork index had 521 unresolved `LIVE` placements out of 591
+across 25 meetings. See the [current artwork audit](biol301_open_lecture_content.md#current-state).
+Keep private teaching materials local and make no uploads. No public-release readiness is established.
 
 ## General biology level review
 
@@ -62,9 +63,43 @@ numbers above record their respective milestones. See the
 [instructor objective review](../../../biol301/OBJECTIVE_REVIEW.md) for current findings and
 `output/biol301_lecture_alignment.html` for the offline instructor reader.
 
+At the live-check milestone, 139 existing slides had changed across 51 of the 63 academic
+masters. In 48 masters, students have a planned response and diagnostic feedback for the 77
+previously Partial objectives and 11C objective 1, previously assigned for study. With the 157
+objectives checked during the first alignment, the scheduled routes cover all 235. The live-check
+pass also strengthened 15C and 16B5 and updated the image description in 14E. The academic source
+count remains 2,547 physical slides, including 22 hidden. These results document the source and
+the planned routes. Timing, live presentation behavior, and student mastery require classroom
+evidence.
+
+Choose **New check delivery** in `output/biol301_lecture_alignment.html` for the prompt, key, and
+slide evidence. The instructor reader includes 31 figures. The
+[teaching guide debriefs](../../../biol301/SPRING_2027_TEACHING_GUIDE.md#when-two-answers-sound-right)
+help students work through plausible competing answers. The 78 checks use 34 oral debriefs, 24
+click reveals, and 20 later feedback slides. Open `output/biol301_lecture_questions.html` for the
+same questions grouped by lecture day, with 25 figures and learner-controlled feedback. See the
+[editable lecture questions](../../../biol301/practice/lecture_questions.html.in).
+For the 12 independent Thursday graph handouts, open `output/biol301_thursday_figures.html` or print
+`output/pdf/biol301_thursday_figures.pdf`. The
+[editable Thursday figures](../../../biol301/practice/thursday_figures.html.in) use the class graphs
+with selected observations and links to the sources.
+
 The 22D revision carries the A-site question from 22C into a UGG and UAG comparison, then asks
 students to interpret Glowzyme assay data and choose what to count in cells. The separate 22E
 case uses division and death counts to explain net growth. Open `output/biol301_22d.html` for
 the short walkthrough. The student visual checks are at `output/biol301_visual_checks/index.html`.
 For the current figure collection and credit reconciliation, see the
 [Open Lecture Content workstream](biol301_open_lecture_content.md#course-artwork).
+
+## Classroom projection
+
+The projection pass reviewed all 63 academic masters. Short labels and questions give the
+drawings and comparisons room. The speaker notes carry walkthroughs, timing, and feedback
+cues. The planned live routes retain their teaching and checks. The native reference layout
+marks 90 study slides, up from 31. The nine new evidence drawings appear in the
+[artwork record](biol301_open_lecture_content.md#course-artwork). Ten original check illustrations
+now support the 78 new questions across the live-check and projection updates.
+
+Open `output/biol301_lecture_visuals.html` offline to skim selected projection slides, their
+figures, and earlier slide text. The projection review checked the editable sources. Assembled
+deck behavior and classroom timing remain to be verified.

@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Locate the Calvin cycle in the chloroplast. Name the carbon input and the sugar that leaves.
+- Locate the cycle in the chloroplast. Name its carbon input and sugar output.
 - Trace carbon through fixation, reduction, and RuBP regeneration.
 - Count the CO~2~, ATP, and NADPH needed for one net G3P.
 
@@ -32,15 +32,15 @@ OpenStax, _Biology 2e_, section 8.3.
 
 @body
 
-- In the stroma, Rubisco attaches CO~2~ to a 5-carbon acceptor called RuBP.
-- ATP supplies energy. NADPH supplies reducing power.
-- The cycle makes glyceraldehyde-3-phosphate (G3P).
+- *Stroma* Rubisco adds CO~2~ to RuBP, a five-carbon acceptor.
+- *ATP* Energy. *NADPH* Reducing power.
+- *Product* Glyceraldehyde 3-phosphate (G3P).
 
-How much carbon can leave the cycle? How much must stay so the cycle can start again?
+How much carbon leaves? How much stays for the next turn?
 
 @speaker-notes
 
-Follow ATP and NADPH from the light reactions in 14B-C into the stroma. The Calvin cycle needs both carriers and runs without direct light input. It proceeds through fixation, reduction, and regeneration.
+Follow ATP and NADPH from the light reactions in 14B-C into the stroma. The Calvin cycle needs both carriers and runs without direct light input. It proceeds through fixation, reduction, and regeneration. Introduce RuBP as the five-carbon acceptor that the cycle rebuilds.
 
 === layout: two-panels
 
@@ -52,10 +52,9 @@ Follow ATP and NADPH from the light reactions in 14B-C into the stroma. The Calv
 
 @right
 
-- *RuBisCO* adds one CO~2~ to one five-carbon RuBP.
-- The unstable six-carbon intermediate splits into two three-carbon 3-PGA molecules.
-- Across three turns, 3 CO~2~ + 3 RuBP (15 C) -> 6 3-PGA (18 C).
-- The carbon count stays the same. 3 + 15 = 6 x 3.
+- *Rubisco* CO~2~ (1 C) + RuBP (5 C)
+- *Unstable intermediate* 6 C &#8594; two 3-PGA (3 C each)
+- *Three turns* 3 CO~2~ (3 C) + 3 RuBP (15 C) &#8594; 6 3-PGA (18 C)
 
 === layout: two-panels
 
@@ -67,19 +66,19 @@ Follow ATP and NADPH from the light reactions in 14B-C into the stroma. The Calv
 
 @right
 
-Start with 3 RuBP (5 C each) + 3 CO~2~. After reduction, 6 G3P (3 C each) are available.
+Start with 3 RuBP (5 C each) + 3 CO~2~. After reduction, 6 G3P (3 C each).
+
+Label the compartment and the source of new carbon.
 
 *Leaves* &#8594; ___ G3P or ___ C.
 
 *Stays* &#8594; ___ G3P or ___ C to rebuild 3 RuBP.
 
-What would happen to the next CO~2~ if all six G3P left?
-
-Write for 60 s. Compare or check the totals for 45 s. Revise for 30 s.
+If all six leave, what happens to the next CO~2~?
 
 @speaker-notes
 
-Have students record their own carbon count in 60 seconds. Give partners 45 seconds to compare totals. Then give students 30 seconds to revise in a second color. Show the feedback slide after they revise.
+Use the same 60 seconds to label location and incoming carbon and calculate what leaves and stays. Give 45 seconds to compare or review the labels and totals. Show the feedback slide and give students 30 seconds to revise in a second color. Use the feedback to check location, input, output and carbon balance together.
 
 === layout: two-panels
 
@@ -91,13 +90,14 @@ Have students record their own carbon count in 60 seconds. Give partners 45 seco
 
 @right
 
-- Across three turns, 3 CO~2~ + 3 RuBP (15 C) yield 6 G3P (18 C).
-- One G3P (3 C) leaves as the net product. Five G3P (15 C) stay.
-- The cycle uses the five G3P and 3 ATP to rebuild 3 RuBP (15 C). If all six leave, the next CO~2~ has no acceptor.
+- *Stroma* 3 new C from CO~2~ + 15 C from RuBP.
+- *6 G3P* 1 leaves (3 C). 5 stay (15 C).
+- *Return* 5 G3P rebuild 3 RuBP (15 C), using 3 ATP.
+- If all six leave, the next CO~2~ has no acceptor.
 
 @speaker-notes
 
-Five G3P remain, carrying 15 C. They regenerate three five-carbon RuBP molecules, using 3 ATP. RuBP must be present to accept the next batch of CO~2~.
+Recall the compartment around the thylakoid stacks and check the stroma label. Label CO~2~ on the incoming arrow and G3P on the exit arrow. RuBP carries carbon already in the cycle. Five G3P remain, carrying 15 C. They regenerate three five-carbon RuBP molecules, using 3 ATP. RuBP must be present to accept the next batch of CO~2~.
 
 === layout: one-panel
 
@@ -107,9 +107,10 @@ Five G3P remain, carrying 15 C. They regenerate three five-carbon RuBP molecules
 
 ![Six 3-PGA before reduction and six G3P after reduction. Each has three carbons. C1 changes from a carboxylate to an aldehyde. C2 keeps its hydroxyl and C3 keeps its phosphate ester.](repo:biol301/LECT14/djot/assets/lect14d-photo6-dark_reactions/calvin-reduction-carbon-bonds.drawn.svg)
 
-- 6 ATP transfer phosphate and become 6 ADP.
-- 6 NADPH supply electrons and become 6 NADP^+^.
-- The C1 carboxylate becomes an aldehyde. One net G3P leaves and five stay.
+- *Phosphate transfer* 6 ATP &#8594; 6 ADP.
+- *Electron transfer* 6 NADPH &#8594; 6 NADP^+^.
+
+Trace one labeled CO~2~ carbon to G3P. Must it leave in the next net G3P? Show both possible paths.
 
 @citation
 
@@ -117,7 +118,7 @@ Original BIOL 301 course model by Codex.
 
 @speaker-notes
 
-Each row displays one structure for the six molecules at that stage across three turns. Compare the bonds at C1, C2, and C3. All 18 carbons are still present after reduction. ATP transfers a phosphate during activation. NADPH supplies the electrons for reduction, and the added phosphate is released. One G3P is the net product. The other five stay to regenerate RuBP.
+Replace the narrated walk through all the bonds with 25 seconds to trace the label and 10 seconds to compare or check both outcomes. Then give the key aloud and allow 10 seconds to revise. Rubisco adds the labeled CO~2~ to RuBP. The unstable six-carbon intermediate splits into two 3-PGA molecules, and one carries the new carbon. ATP transfers a phosphate during activation. NADPH supplies electrons as 3-PGA is reduced to G3P. The labeled carbon stays in the three-carbon skeleton. A labeled G3P could leave as net product, or it could stay and contribute its carbon to regenerated RuBP. If students say the newest carbon must leave, ask them to trace a label on one of the five retained G3P molecules. Point to the C1 bond change as evidence of reduction. The molecule still has three carbons.
 
 === layout: one-panel
 
@@ -125,7 +126,7 @@ Each row displays one structure for the six molecules at that stage across three
 
 @body
 
-How many CO~2~, ATP, and NADPH does the cycle use per net G3P? Use each stage's counts and costs to show your work.
+Find CO~2~, ATP, and NADPH per net G3P. Show the cost of each stage.
 
 {table-style=standard}
 | Three Turns | Carbon | ATP | NADPH |
@@ -196,11 +197,11 @@ In class, go to Key Takeaways after discussing where exported G3P goes. The foll
 
 ![Nonactivated spinach Rubisco with eight blue large and eight orange small subunits. A schematic cutaway enlarges one pocket, showing purple RuBP with contact marks leading to both blue large subunits.](assets/lect14d-photo6-dark_reactions/rubisco-active-site.drawn.svg)
 
-Could changing Large 2 alone weaken RuBP binding in Rubisco?
+Could a change in Large 2 alone weaken RuBP binding?
 
 => appear
 
-Yes. A dark dot from each large subunit sits next to RuBP.
+Yes. Both large subunits have contact marks next to RuBP.
 
 @citation
 
@@ -222,10 +223,9 @@ The pocket sits at the interface. Both large subunits contribute residues close 
 
 @right
 
-- The five G3P that stay in the cycle contain 15 carbon atoms.
-- The cycle rearranges them into three five-carbon RuBP molecules. 5 x 3 C = 3 x 5 C.
-- Regenerating RuBP uses 3 ATP.
-- The cycle needs RuBP to accept the next CO~2~ input.
+- *15 C* 5 G3P (3 C each) &#8594; 3 RuBP (5 C each).
+- *3 ATP* Rebuild the RuBP acceptors.
+- RuBP accepts the next CO~2~.
 
 === layout: multiple-choice
 
@@ -301,13 +301,13 @@ Which statement best describes the relationship between photosynthesis and respi
 
 @body
 
-![Marked oxygen atoms in two water molecules lead through the light reactions at the thylakoid membrane to the two marked atoms in O₂. Light enters from above. A separate row traces three marked carbons from three CO₂ through the Calvin cycle in the stroma to the carbon skeleton of one net G3P. ATP and NADPH arrows point down to the Calvin cycle. ADP plus inorganic phosphate and NADP+ arrows point up to the light reactions.](assets/lect14d-photo6-dark_reactions/photosynthesis-atom-routes.drawn.svg)
+![Marked oxygen atoms in two water molecules lead through the light reactions at the thylakoid membrane to the two marked atoms in O₂. Light enters from above. A separate row compares the three carbons that enter as CO₂ with the three carbons that leave in one net G3P over three turns of the Calvin cycle in the stroma. ATP and NADPH arrows point down to the Calvin cycle. ADP plus inorganic phosphate and NADP+ arrows point up to the light reactions.](assets/lect14d-photo6-dark_reactions/photosynthesis-atom-routes.drawn.svg)
 
-A student traces both the carbon in G3P and the released O~2~ back to CO~2~. Which route needs a correction? Trace both paths. (25 seconds)
+A student says G3P carbon and released O~2~ both come from CO~2~. Trace both routes. (25 s)
 
 => appear
 
-Three CO~2~ supply the carbon in one net G3P. The released O~2~ comes from H~2~O split in the light reactions.
+*Net count* 3 C in (3 CO~2~). 3 C out (1 net G3P). A new carbon can stay and enter RuBP. Water splitting releases O~2~.
 
 @citation
 
@@ -315,7 +315,7 @@ Original BIOL 301 course schematic by Codex.
 
 @speaker-notes
 
-Use this as an optional self-check. Give students 25 seconds to trace both routes before revealing the answer. Keep the figure visible and have students point to both starting molecules. The Calvin cycle fixes three CO~2~ in three turns. It yields one net G3P.
+Use this as an optional self-check. Give students 25 seconds to trace both routes and state what each line shows before revealing the answer. Keep the figure visible and have students point to both starting molecules. The Calvin cycle fixes three CO~2~ in three turns and yields one net G3P. The carbon row counts net input and output. An individual newly fixed carbon can stay in the cycle and contribute to regenerated RuBP.
 
 ATP supplies energy to the cycle. NADPH supplies electrons. ADP, P~i~, and NADP^+^ return to the light reactions. ATP and NADPH form on the stromal side of the thylakoid membrane.
 
@@ -344,7 +344,7 @@ Trace electrons from H~2~O to NADPH. Mark the proton gradient that drives ATP sy
 
 @caption
 
-Which bond changes during reduction, and what stays the same? Use the numbered carbons and the molecule counts as evidence.
+Which bond changes in reduction? What stays the same? Check the numbered carbons and molecule counts.
 
 @citation
 
@@ -363,8 +363,8 @@ Across three turns, 3 CO~2~ (3 C) and 3 RuBP (15 C) supply the 18 carbons in the
 @body
 
 - Three turns fix 3 CO~2~ and yield one net G3P.
-- One of the six G3P leaves. The other five regenerate three RuBP.
-- The cycle uses 9 ATP and 6 NADPH per net G3P. Regeneration uses 3 of those ATP.
+- Of six G3P, one leaves and five rebuild three RuBP.
+- Per net G3P, 9 ATP and 6 NADPH. Regeneration uses 3 of those ATP.
 
 === layout: theend
 

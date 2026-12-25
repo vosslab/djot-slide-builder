@@ -41,11 +41,13 @@ OpenStax, _Biology 2e_, section 7.5.
 
 @right
 
-Both contain CO~2~. Which sample traps gas and rises? Do bubbles alone establish alcoholic fermentation? What other product could support it?
+- Both contain CO~2~. Which traps gas and rises?
+- Do bubbles prove alcoholic fermentation?
+- What other product could support it?
 
 => appear
 
-Trapped gas expands the dough. Sparkling water releases dissolved CO~2~. Yeast can release CO~2~ by respiration, too. Look for *ethanol* as evidence of alcoholic fermentation.
+Dough traps CO~2~. Water releases dissolved CO~2~. Yeast releases CO~2~ during respiration, too. Look for *ethanol*.
 
 @citation
 
@@ -61,9 +63,11 @@ Pause for 20-30 seconds. Have students decide which sample traps gas and rises, 
 
 @body
 
-Buchner mixed yeast extract with sugar and found ethanol and CO~2~. The extract fermented even without intact living yeast.
+Buchner mixed yeast extract and sugar.
 
-What could the extract contain that carried out those reactions?
+Ethanol and CO~2~ formed without intact living yeast.
+
+What in the extract could carry out those reactions?
 
 @citation
 
@@ -83,9 +87,10 @@ Ask for a claim and one observation before naming enzymes. Both products matched
 
 @body
 
-- Glycolysis turns one 6-carbon glucose into two 3-carbon pyruvates.
-- NAD^+^ accepts electrons and becomes NADH.
-- If the respiratory chain cannot restore NAD^+^, *fermentation* can. An organic molecule accepts electrons from NADH, restoring NAD^+^.
+- 1 glucose (6 C) &#8594; 2 pyruvate (3 C each)
+- Oxidizing glyceraldehyde 3-phosphate (GAP) reduces NAD^+^ to NADH.
+- When the chain can't recycle NAD^+^, *fermentation* can.
+- An organic acceptor takes electrons from NADH, restoring NAD^+^.
 
 @speaker-notes
 
@@ -97,15 +102,13 @@ Revisit the end of 12B. NADH and NAD^+^ are two forms of the carrier. Glycolysis
 
 @body
 
-Start with glucose (6 C) &#8594; 2 pyruvate (3 C each) &#8594; 2 lactate (3 C each).
+Glucose (6 C) &#8594; 2 pyruvate (3 C each) &#8594; 2 lactate (3 C each)
 
-- *1 min:* Sketch the arrows or write the two steps. Mark which step makes ATP. Mark the direction of NAD^+^ &#8644; NADH in each step.
-- *1 min:* Compare with a partner or trace the electron donor and acceptor yourself.
-- *1 min:* Revise one arrow or justify your first choice.
+Sketch or write both steps. Mark ATP production and both NAD^+^ &#8644; NADH directions.
 
 @speaker-notes
 
-Pause in class or in the recording. Collect a labeled arrow or ask a student how NADH becomes NAD^+^ again. If students say lactate formation makes ATP, ask which step transfers a phosphate to ADP.
+Give a minute to sketch or write both steps. Use the second minute to compare or trace the donor and acceptor on your own. Advance to the balance table for the third minute. Have students revise an arrow or defend their choice using the key. Collect a labeled arrow or ask a student how NADH becomes NAD^+^ again. If students say lactate formation makes ATP, ask which step transfers a phosphate to ADP.
 
 === layout: one-panel
 
@@ -116,18 +119,26 @@ Pause in class or in the recording. Collect a labeled arrow or ask a student how
 {table-style=standard}
 | Per glucose | Carbon | Electron carriers | ATP |
 | --- | --- | --- | --- |
-| Glycolysis | 2 pyruvate | 2 NAD^+^ become 2 NADH | 2 net |
-| Lactate fermentation | 2 lactate | Pyruvate accepts electrons. 2 NADH become 2 NAD^+^. | 0 added |
+| Glycolysis | 2 pyruvate | 2 NAD^+^ &#8594; 2 NADH | 2 net |
+| Lactate fermentation | 2 lactate | 2 NADH &#8594; 2 NAD^+^. Pyruvate accepts electrons. | 0 added |
 
-With no route for NAD^+^ to return, glycolysis slows as NAD^+^ runs low.
+Pyruvate reduction stops. No other NAD^+^ recycling. What would restore GAP oxidation, NAD^+^ or ATP? Explain.
+
+Predict glycolytic ATP output over time if you add neither.
+
+=> appear
+
+Added NAD^+^ accepts electrons from GAP. Without it, NAD^+^ runs low, GAP oxidation slows, and glycolytic ATP falls.
 
 @speaker-notes
 
-Have students check both carrier arrows and fix them if needed. Glycolysis makes ATP by substrate-level phosphorylation. A substrate transfers a phosphate directly to ADP. Lactate formation regenerates NAD^+^. The homolactic pathway shown releases no CO~2~. Lactate can still be oxidized as fuel under other conditions.
+Use the third minute from the previous slide to check the table and revise the ATP location and both carrier arrows. Glycolysis makes ATP by substrate-level phosphorylation. A substrate transfers a phosphate directly to ADP. Lactate formation regenerates NAD^+^ as NADH donates electrons to pyruvate. The homolactic pathway shown releases no CO~2~.
+
+Then give 20 seconds to choose an addition and predict the change in ATP output without it. Give 15 seconds to compare the broken arrow or explain it alone, then click. With pyruvate reduction blocked and no other recycling route, available NAD^+^ falls and NADH builds up. GAP oxidation slows, so less substrate reaches the glycolytic ATP-producing steps. Adding NAD^+^ can supply the missing reactant temporarily. ATP cannot accept the electrons in that reaction. Give 10 seconds to correct the NAD^+^ return arrow or the link to ATP output.
 
 === layout: two-panels
 
-# *Where Do The Bubbles Come From?*
+# *What Can Form Without NADH Donation?*
 
 @left
 
@@ -135,13 +146,16 @@ Have students check both carrier arrows and fix them if needed. Glycolysis makes
 
 @right
 
-- Pyruvate (3 C) gives off CO~2~ (1 C), leaving acetaldehyde (2 C).
-- Acetaldehyde accepts electrons from NADH and becomes ethanol. This restores NAD^+^.
-- Per glucose: 2 ethanol + 2 CO~2~. Glycolysis supplies the 2 net ATP.
+- Start with one 3 C pyruvate per branch.
+- Draw both normal paths. Label carbon counts.
+- Block NADH donation for one turnover in both branches. Other reactions can run.
+- Mark both blocked acceptors. Which products still form?
 
 @speaker-notes
 
-Ask where the carbon goes. Then ask where the electrons go. The first step releases CO~2~. In step two, alcohol dehydrogenase restores NAD^+^. Return to the dough and Buchner's two products. CO~2~ alone cannot show that the second step works. What would ethanol or NAD^+^ tell us? Assign the related practice on page 23. The study figure shows both branches.
+Give 30 seconds to draw and predict, then 10 to compare the products and blocked acceptors or check both independently. Take 20 seconds for the oral key. NADH normally donates to pyruvate to make 3C lactate, or to 2C acetaldehyde to make 2C ethanol. Both reductions regenerate NAD^+^. Block donation and neither reduction runs. Pyruvate in the lactate branch stays at 3C. The first alcohol step still makes 1C CO~2~ and 2C acetaldehyde from 3C pyruvate. These fermentation steps recycle no NAD^+^ during the block.
+
+Give 10 seconds to move a misplaced blocked arrow to the reactant accepting electrons or fix the list of products. Check that each branch accounts for all three starting carbons. Return to the dough. Seeing bubbles alone cannot tell us whether acetaldehyde was reduced. In the normal paths, double the carbon counts for one glucose. Glycolysis supplies 2 net ATP in either case. Assign the related practice on page 23.
 
 === layout: two-panels
 
@@ -153,9 +167,9 @@ Ask where the carbon goes. Then ask where the electrons go. The first step relea
 
 @right
 
-- During intense exercise, lactate formation can help sustain rapid glycolysis.
-- Lactate production can occur when oxygen is present.
-- Lactate still contains usable chemical energy.
+- Lactate formation can help sustain rapid glycolysis during intense exercise.
+- Lactate can form with O~2~ present.
+- Lactate still holds usable chemical energy.
 
 @speaker-notes
 
@@ -175,13 +189,13 @@ Connect the lactate pathway to intense muscle work. Lactate production alone tel
 
 @right
 
-Neither uses O~2~. Which is fermentation? Which is anaerobic respiration? Cite an arrow and locate ATP production for each.
+No O~2~. Which route is fermentation? Which is anaerobic respiration? Cite an arrow and locate ATP production for each.
 
 => appear
 
-- *A. Fermentation.* NADH reduces acetaldehyde. Glycolysis makes 2 net ATP per glucose.
-- *B. Anaerobic respiration.* The chain ends at nitrate. H^+^ return drives ATP synthase.
-- *Aerobic respiration* uses O~2~ as the chain's final acceptor.
+- *A. Fermentation.* NADH reduces acetaldehyde. 2 net ATP per glucose from glycolysis.
+- *B. Anaerobic respiration.* Chain ends at nitrate. H^+^ return drives ATP synthase.
+- *Aerobic respiration.* Chain ends at O~2~.
 
 @citation
 
@@ -201,11 +215,13 @@ On the next slide, have students apply the same ATP reasoning to a switch from l
 
 @body
 
-Imagine sprinting to catch a bus while using alcohol fermentation. Compared with the lactate pathway, what new products would appear? Would you get more ATP?
+Imagine sprinting for the bus with alcohol fermentation.
+
+What products replace lactate? Would you get more ATP?
 
 => appear
 
-You would make ethanol and CO~2~. Glycolysis still makes 2 net ATP per glucose in this model. The hypothetical does not tell us how much ethanol would reach the brain.
+Ethanol and CO~2~. Still 2 net ATP per glucose from glycolysis. Ethanol dose to the brain is unknown.
 
 @speaker-notes
 
@@ -225,8 +241,8 @@ Give students a moment to predict before advancing. Would you be drunk by the ti
 
 @right
 
-- *Lactate branch:* 2 pyruvate accept electrons. The products are 2 lactate (3 C each).
-- *Alcohol branch:* 2 acetaldehyde accept electrons. Count 2 ethanol (2 C each) and 2 CO~2~ (1 C each).
+- *Lactate branch* &nbsp; 2 pyruvate accept electrons &#8594; 2 lactate (3 C each).
+- *Alcohol branch* &nbsp; 2 acetaldehyde accept electrons &#8594; 2 ethanol (2 C each). The branch also releases 2 CO~2~ (1 C each).
 - Both return 2 NAD^+^. Glycolysis supplies 2 net ATP.
 
 @speaker-notes
@@ -243,9 +259,9 @@ The alcohol branch makes acetaldehyde from pyruvate before the electron transfer
 
 @right
 
-- Sugars and glycerol can join glycolysis.
+- Sugars and glycerol can enter glycolysis.
 - Fatty acids can yield acetyl-CoA.
-- Amino acid breakdown can release ammonia. The remaining carbon skeletons can enter at pyruvate, acetyl-CoA, or cycle intermediates.
+- Amino acid breakdown can release ammonia. Carbon skeletons can enter at pyruvate, acetyl-CoA, or cycle intermediates.
 - What happens to NAD^+^ when ethanol formation is blocked? Try practice page 23.
 
 @speaker-notes
@@ -258,11 +274,11 @@ This is a reference for the shared pathways from 10B. OpenStax 7.6 provides opti
 
 @body
 
-- Fermentation regenerates NAD^+^ when an organic molecule accepts electrons from NADH.
-- Alcohol fermentation yields 2 ethanol and 2 CO~2~ per glucose. Acetaldehyde accepts electrons.
-- Lactate fermentation yields 2 lactate per glucose. Pyruvate accepts electrons.
+- In fermentation, an organic acceptor takes electrons from NADH, restoring NAD^+^.
+- *Alcohol* Acetaldehyde accepts electrons. Each glucose yields 2 ethanol and 2 CO~2~.
+- *Lactate* Pyruvate accepts electrons. Each glucose yields 2 lactate.
 - Both branches get 2 net ATP per glucose from glycolysis.
-- Both aerobic and anaerobic respiration use electron transport chains. Only aerobic respiration uses O~2~ as the final acceptor.
+- Aerobic and anaerobic respiration use electron transport chains. *Final acceptor* O~2~ in aerobic respiration. A different acceptor in anaerobic respiration.
 
 === layout: theend
 

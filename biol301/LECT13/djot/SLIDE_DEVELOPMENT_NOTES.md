@@ -4,7 +4,16 @@
 
 ## Objective check 13B
 
-Slide 15 uses the original BIOL 301 `carbon-fixation-label.drawn.svg` cutaway from slide 13
+Slide 14 replaces the carrier-table walkthrough with a short ATP synthase shutdown. Electron
+flow continues briefly in the scenario. Take 25 seconds to trace both carrier pathways, 10 to
+compare, and 10 to revise after the reveal. Follow light-driven electron transfer to NADP+
+reduction and to the lumen proton gradient. Return through ATP synthase makes ATP in the
+stroma. This adapts the mitochondrial gradient model from 12B and uses George Johnson,
+*The Living World*, 3rd ed. (2002), section 5.9, "How Photosystems Convert Light to Chemical
+Energy," and Lodish et al., *Molecular Cell Biology*, 9th ed. (2021), section 12.9,
+stages 2 and 3 and Figure 12-34, for the chloroplast pathways.
+
+Slide 15 recalls the original BIOL 301 `carbon-fixation-label.drawn.svg` cutaway from slide 13
 as a reference for a student sketch. Students place the light reactions at the thylakoid
 membrane and the Calvin cycle in the stroma, then add separate carbon, ATP, and NADPH
 arrows. Take 25 seconds for the sketch, 10 for comparison or self-explanation, and 10 to
@@ -18,13 +27,14 @@ The stage-specific budget at 14D:8 uses the same carbon and carrier distinction.
 
 ## Objective check 13D
 
-After students answer the antenna question at slide 5, give them 20 seconds to draw one
-labeled arrow from the antenna to P680 and another from P680 to the primary acceptor.
-Allow 10 seconds to compare or explain the arrows and 10 seconds to revise against the
-original BIOL 301 `psii-structural-context.drawn.svg` on slide 6. The dashed path transfers
-excitation among pigments to P680. The solid path transfers an electron from excited P680
-to the primary acceptor. This replaces the slide 6 walkthrough and leads into the slide 8
-water-oxidation stall prediction using the separate replacement-electron path. George Johnson,
+At slide 5, take the antenna vote and ask how P680 can lose an electron even when an antenna
+pigment absorbs the photon. Give students 25 seconds to label two arrows and explain what
+happens in neighboring pigments. Allow 10 seconds to compare, reveal B, then give 10 seconds
+to revise using the original BIOL 301 `psii-structural-context.drawn.svg` on slide 6. As one
+pigment returns to its ground state, it passes energy that excites its neighbor's own
+electron. This reaches P680, whose excited electron moves to the acceptor. The response
+replaces the slide 6 walkthrough and leads into the separate replacement-electron path at
+slide 8. George Johnson,
 *The Living World*, 3rd ed. (2002), chapter 5, section 5.8, "Organizing Pigments into
 Photosystems," and Figure 5.16 support the two-arrow distinction. Harvey Lodish et al.,
 *Molecular Cell Biology*, 9th ed. (2021), section 12.9, stage 1, supports the PS II mechanism.
@@ -58,6 +68,13 @@ Photosystems," and Figure 5.16 support the two-arrow distinction. Harvey Lodish 
   light. The fall between the photosystems supplies energy for the proton gradient. The adjacent
   membrane schematic locates the reactions. The references are *Campbell Biology*, 12th ed.,
   Concept 10.3, Fig. 10.14 (pp. 197-198), and [OpenStax *Biology 2e*, section 8.2][os82].
+- **13C:3.1, Which Peaks Line Up?**
+  [Absorption and action peaks](assets/lect13c-photo2-light/absorption-action-peaks.drawn.svg)
+  is an original BIOL 301 diagram by OpenAI Codex. It places PS II reaction-center chlorophyll
+  *a* absorption peaks and separate leaf action measurements on a shared linear wavelength
+  scale. Students compare the two gaps and use the reported absorbed photons per CO2 fixed
+  to infer relative yield before seeing the answer on slide 4.
+  [Plants in Action 2e, section 1.2.2](https://asps.org.au/publications/plants-in-action/edition2/content/122-chlorophyll-absorption-and-photosynthetic-action-spectra.html).
 - **13C:12.1, 13.1, 19.1, and 20.1, Engelmann's experiment.** The BIOL 301 course team
   drew [engelmann-observation.drawn.svg](assets/lect13c-photo2-light/engelmann-observation.drawn.svg)
   as the updated qualitative model of prism-separated light along one algal filament, with
@@ -189,7 +206,7 @@ sequence and its slide numbers. Use the headings in this section to locate curre
   showed the repaired label legible at both widths. The later numeric XML character
   references decode byte-for-byte to the repaired SVG with SHA-256
   `b77ec9341289e32dcd27a996116a2ce03588e745bf728f2e8ae5347736b7b106`.
-- **13C, Which Peaks Line Up?** The three-panel diagram is original editable vector work
+- **13C, earlier artwork for Which Peaks Line Up?** The three-panel diagram is original editable vector work
   generated for BIOL 301 with Codex. It places the reported 437 and 672 nm chlorophyll
   peaks, 472 nm supplementary peak, and 653 nm shoulder in the pigment panel, plus the
   approximate 450 nm and 600-625 nm action regions in a second panel, then uses illustrative

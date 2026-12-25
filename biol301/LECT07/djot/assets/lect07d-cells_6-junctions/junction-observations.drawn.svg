@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="559" height="475" viewBox="0 0 559 475"
+     role="img" aria-labelledby="observations-title observations-desc">
+  <title id="observations-title">Four observations about neighboring cells</title>
+  <desc id="observations-desc">A. Heart muscle cells stay attached when an electrical signal stops between them. B. Purple dots show where a tracer was placed at the top of the seam between two bladder lining cells and where it appeared below the lining. C. Cells pull apart when a tissue sheet is stretched. D. A small tracer moves across the wall from one plant cell’s cytoplasm to the next.</desc>
+
+  <g font-family="Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+    <g id="observation-a">
+      <rect x="1" y="1" width="273" height="230" rx="13" fill="#fcf8f7" stroke="#c4b9bb" stroke-width="2"/>
+      <rect x="13" y="12" width="36" height="35" rx="7" fill="#283545"/>
+      <text x="31" y="38" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">A</text>
+      <text x="59" y="38" font-size="25" font-weight="700" fill="#182332">Heart muscle</text>
+      <g id="attached-heart-cells" fill="#f4d9d7" stroke="#733d48" stroke-width="3.5">
+        <path d="M19 111 Q19 88 45 85 Q80 78 132 88 L140 103 L133 116 L142 129 L134 143 L140 157 Q99 172 46 165 Q19 162 19 138 Z"/>
+        <path d="M132 88 Q181 77 226 85 Q256 90 256 113 V138 Q256 161 229 165 Q179 173 140 157 L134 143 L142 129 L133 116 L140 103 Z"/>
+      </g>
+      <g aria-hidden="true" stroke="#b8878b" stroke-width="2.5">
+        <path d="M44 90v16m0 36v15 M66 86v17m0 42v16 M91 86v12m0 48v16 M114 87v16m0 42v16"/>
+        <path d="M162 86v23m0 35v15 M186 84v24m0 40v17 M211 87v21m0 37v16 M234 91v17m0 35v14"/>
+      </g>
+      <g aria-hidden="true" fill="#ae777d">
+        <ellipse cx="72" cy="147" rx="13" ry="6"/>
+        <ellipse cx="204" cy="128" rx="13" ry="6"/>
+      </g>
+      <g id="stopped-signal" fill="none" stroke="#95214d" stroke-width="5">
+        <path d="M34 123h18l9-12 9 27 11-34 10 19h25"/>
+        <path d="M119 111v24" stroke-width="5.5"/>
+      </g>
+      <text x="137.5" y="215" text-anchor="middle" font-size="22" font-weight="700" fill="#792040">Electrical signal stops</text>
+    </g>
+
+    <g id="observation-b" transform="translate(284 0)">
+      <rect x="1" y="1" width="273" height="230" rx="13" fill="#f6fafb" stroke="#b4c1c9" stroke-width="2"/>
+      <rect x="13" y="12" width="36" height="35" rx="7" fill="#283545"/>
+      <text x="31" y="38" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">B</text>
+      <text x="59" y="38" font-size="25" font-weight="700" fill="#182332">Bladder lining</text>
+      <path id="extracellular-seam" d="M127 92H149V172H127Z" fill="#fff"/>
+      <g id="adjacent-bladder-cells" fill="#dbeaf0" stroke="#38576d" stroke-width="3.5">
+        <path d="M21 103 Q21 84 42 82 Q83 78 114 85 Q129 89 129 104 V152 Q129 169 111 170 H40 Q21 170 21 152Z"/>
+        <path d="M147 103 Q147 87 167 84 Q203 79 234 82 Q254 84 254 103 V152 Q254 170 234 170 H166 Q147 170 147 152Z"/>
+      </g>
+      <g aria-hidden="true" fill="#8da7ba">
+        <ellipse cx="78" cy="135" rx="15" ry="10"/>
+        <ellipse cx="198" cy="135" rx="15" ry="10"/>
+      </g>
+      <g id="tracer-observations" fill="#562587">
+        <circle cx="138" cy="104" r="6"/>
+        <circle cx="138" cy="186" r="6"/>
+      </g>
+      <text x="137.5" y="215" text-anchor="middle" font-size="22" font-weight="700" fill="#562587">Tracer leaks</text>
+    </g>
+
+    <g id="observation-c" transform="translate(0 243)">
+      <rect x="1" y="1" width="273" height="230" rx="13" fill="#f6fafb" stroke="#b4c1c9" stroke-width="2"/>
+      <rect x="13" y="12" width="36" height="35" rx="7" fill="#283545"/>
+      <text x="31" y="38" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">C</text>
+      <text x="59" y="38" font-size="25" font-weight="700" fill="#182332">Stretched sheet</text>
+      <g id="outward-pulls" fill="#21445d">
+        <path d="M101 78H32m142 0h69" fill="none" stroke="#21445d" stroke-width="5"/>
+        <path d="M42 68v20L22 78z M233 68v20l20-10z"/>
+      </g>
+      <g id="separated-cells" fill="#dbeaf0" stroke="#38576d" stroke-width="3.5">
+        <path d="M18 119 Q19 105 35 103 L64 104 L69 128 L64 154 L65 175 L34 175 Q18 174 18 158 Z"/>
+        <path d="M64 104 Q92 101 111 105 Q117 109 116 123 L112 138 L118 154 Q120 171 107 175 L65 175 L64 154 L69 128 Z"/>
+        <path d="M164 104 L210 104 L206 127 L212 153 L209 175 L169 175 Q158 174 158 154 L152 138 L158 121 Q154 110 164 104 Z"/>
+        <path d="M210 104 L240 103 Q257 105 257 120 V157 Q257 173 242 175 H209 L212 153 L206 127 Z"/>
+      </g>
+      <g aria-hidden="true" fill="#8da7ba">
+        <ellipse cx="43" cy="143" rx="9" ry="8"/>
+        <ellipse cx="90" cy="143" rx="9" ry="8"/>
+        <ellipse cx="182" cy="143" rx="9" ry="8"/>
+        <ellipse cx="233" cy="143" rx="9" ry="8"/>
+      </g>
+      <text x="137.5" y="215" text-anchor="middle" font-size="22" font-weight="700" fill="#21445d">Cells pull apart</text>
+    </g>
+
+    <g id="observation-d" transform="translate(284 243)">
+      <rect x="1" y="1" width="273" height="230" rx="13" fill="#f8faf5" stroke="#b8c2b1" stroke-width="2"/>
+      <rect x="13" y="12" width="36" height="35" rx="7" fill="#283545"/>
+      <text x="31" y="38" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">D</text>
+      <text x="59" y="38" font-size="25" font-weight="700" fill="#182332">Plant cells</text>
+      <rect id="plant-cytoplasms" x="21" y="76" width="233" height="102" rx="5" fill="#dbe9cd"/>
+      <path id="shared-plant-wall" d="M119 76h37v39h-37z M119 143h37v35h-37z"
+            fill="#d7b77b" stroke="#765930" stroke-width="3.5"/>
+      <path d="M138 77v36m0 32v32" fill="none" stroke="#99794b" stroke-width="2.5"/>
+      <rect id="outer-plant-walls" x="17" y="72" width="241" height="110" rx="7"
+            fill="none" stroke="#765930" stroke-width="7"/>
+      <g aria-hidden="true" fill="#91a987">
+        <ellipse cx="65" cy="152" rx="14" ry="9"/>
+        <ellipse cx="210" cy="152" rx="14" ry="9"/>
+      </g>
+      <g id="tracer-across-wall" fill="#562587">
+        <circle cx="72" cy="129" r="5"/>
+        <path d="M72 129h124" fill="none" stroke="#562587" stroke-width="5"/>
+        <path d="M192 120v18l17-9z"/>
+      </g>
+      <text x="137.5" y="215" text-anchor="middle" font-size="22" font-weight="700" fill="#562587">Small tracer crosses</text>
+    </g>
+  </g>
+</svg>

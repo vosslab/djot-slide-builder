@@ -19,8 +19,8 @@ color-theme: genetics
 @body
 
 - Explain how water's polarity leads to hydrogen bonding.
-- Explain how cohesion and adhesion help water move through xylem.
-- Explain why water resists temperature changes, sweat cools skin, and ice floats.
+- Explain cohesion and adhesion in xylem flow.
+- Explain water's high specific heat, sweat cooling, and floating ice.
 - Predict which ionic and polar substances dissolve. Sketch an ion's hydration shell.
 - Calculate and compare H^+^ concentrations from pH. Explain how buffers limit pH changes.
 
@@ -34,9 +34,11 @@ OpenStax, _Biology 2e_, section 2.2.
 
 @body
 
-- In our model, two equal-sized cubes went into ordinary liquid water. One floated and one sank.
-- Their molecules have different masses. The liquid is the same for both cubes.
-- What makes ordinary ice less dense than ordinary liquid water?
+- Equal-sized cubes, different molecular masses
+- Same ordinary liquid water
+- One floats. One sinks.
+
+Why is ordinary ice less dense than ordinary liquid water?
 
 === layout: two-panels
 
@@ -48,17 +50,18 @@ OpenStax, _Biology 2e_, section 2.2.
 
 @right
 
-- O pulls shared electrons closer. O is partially negative. Each H is partially positive.
-- The bent shape gives water a dipole.
+- Shared electrons closer to O
+- O&#160;&#948;&#8722; and H&#160;&#948;+
+- Bent H-O-H (~104.5&#176;) gives a dipole.
 
-Why do the atoms joined by the dashed line attract? Use their partial charges.
+Why do the atoms across the dashed line attract? Use partial charges.
 
 => appear
-A partially positive H attracts a partially negative O on another molecule. In liquid water, hydrogen bonds break and reform.
+H&#160;&#948;+ attracts O&#160;&#948;&#8722; on another molecule. In liquid water, H bonds break and reform.
 
 @speaker-notes
 
-Use the 15-second check to have students point to the dashed line and write the two atoms and their charge signs. Ask them to compare or check alone, then reveal the reason and let them correct a sign. Point to the solid covalent bond within one molecule. Keep the same atom colors and line types in the examples that follow. The full BPQ is in 02B.
+Use the 15-second check to have students point to the dashed line and write the two atoms and their charge signs. Ask them to compare or check alone, then reveal the reason and let them correct a sign. Point to the solid covalent bond within one molecule. O attracts the shared electrons more strongly. The bent bond directions keep the two bond dipoles from canceling. These are partial charges, and the picture is schematic. Keep the same atom colors and line types in the examples that follow. The full BPQ is in 02B.
 
 === layout: section
 
@@ -74,9 +77,9 @@ Use the 15-second check to have students point to the dashed line and write the 
 
 @right
 
-- *Cohesion* is attraction between water molecules.
-- Molecules at the surface still attract their neighbors. This cohesion contributes to *surface tension*.
-- The strider's legs spread its weight over the surface.
+- *Cohesion* between water molecules
+- Cohesion at the surface gives *surface tension*.
+- Legs spread the strider's weight.
 
 @citation
 
@@ -92,17 +95,19 @@ Cohesion helps the surface support the insect. The surface is liquid and can def
 
 @left
 
-![Simplified plant xylem drawing shows water moving from the roots toward the leaves.](assets/lect02c-ch03-water/xylem-transport-original.drawn.svg)
+![Two lengthwise xylem views show water vapor above leaves and roots below each vessel. In A, water fills the space between the walls. In B, an air gap spans the vessel between upper and lower water. Water molecules are drawn within the liquid, including near each wall.](assets/lect02c-ch03-water/xylem-water-gap.drawn.svg)
 
 @right
 
-- Evaporation from leaves pulls on the water column in xylem.
-- *Cohesion* holds the water molecules together. *Adhesion* makes water stick to the xylem walls.
-- Point to where each attraction acts.
+Water evaporates from both leaves.
+
+- Trace the pull in A and B. What carries it?
+- Where does the pull stop in B? Why?
+- Label water-water and water-wall contacts. How does adhesion still help B?
 
 @speaker-notes
 
-Give students 15 seconds to point to each attraction or write it down. Cohesion is water to water. Adhesion is water to wall. Transpiration supplies the pull here. The study route shows how water rises in a narrow tube.
+Orient students to the leaf, vessel walls, and water in both views. In B the gap spans the vessel. Use this check in place of the extended water strider explanation. Give students 30 seconds to trace the pull in both cases, label both contacts, and jot why the pull reaches as far as it does and what wall contact still does. Give 20 seconds to compare or check those reasons, then 25 seconds for the key and a revision. Evaporation at the leaf puts the liquid under tension. Hydrogen bonds give water cohesion, transmitting that tension toward the roots through the continuous column in A as water moves toward the leaf. The air gap in B breaks that liquid path. Adhesion at the wet walls above and below the gap helps support the water against gravity. Stop any trace at the gap and move any adhesion mark to the wall.
 
 === layout: two-panels
 
@@ -110,16 +115,25 @@ Give students 15 seconds to point to each attraction or write it down. Cohesion 
 
 @left
 
-- *Specific heat* is energy needed to warm a given mass by one degree.
-- Adding energy to water rearranges its hydrogen-bond network as well as increasing molecular motion.
+Equal masses absorb the same energy.
+
+{table-style=standard}
+| Sample | Rise (&#176;C) |
+| --- | --- |
+| Water | 4 |
+| Oil | 8 |
 
 @right
 
-Water's high specific heat helps moderate temperature swings in bodies of water and organisms.
+*Specific heat* = energy to warm 1 g by 1 &#176;C.
+
+Which has higher specific heat?
+
+Besides molecular speed, what changes in water?
 
 @speaker-notes
 
-Imagine equal masses of water and a substance with lower specific heat. Add the same amount of energy to each. Ask which warms more. The substance with lower specific heat warms more. The coastal station table in the study route shows observations. Those stations alone cannot tell us what causes the difference in climate.
+Use the original quick warming comparison. Specific heat is the energy per unit mass needed to raise the temperature by one degree. The numbers are illustrative. Give 15 seconds to record a claim and a reason, 10 seconds to compare or check alone, and 20 seconds for feedback and correction. Water has higher specific heat because it warms less for the same energy per mass. Some of the energy goes into rearranging the hydrogen-bond network as well as speeding molecular motion. Ask anyone who chose oil to match the smaller temperature rise to the larger energy needed per degree. This property moderates temperature swings in organisms and bodies of water.
 
 === layout: two-panels
 
@@ -131,10 +145,13 @@ Imagine equal masses of water and a substance with lower specific heat. Add the 
 
 @right
 
-One water molecule escapes intact. Which connection gives way, A or B? Point to it and give one reason.
+One water molecule escapes intact.
+
+- Which link gives way, A or B?
+- Where does the separation energy come from?
 
 => appear
-*B is a hydrogen bond between molecules.* The covalent O-H bond at A stays intact. Water has a high *heat of vaporization*. Separating molecules takes energy. As faster molecules escape, the remaining sweat cools.
+*H bond B breaks. O-H bond A stays intact.* Faster waters escape. Sweat cools. Heat flows from skin to sweat.
 
 @citation
 
@@ -142,7 +159,7 @@ Figure: original BIOL 301 artwork. Question adapted from Neil R. Voss, [Biology 
 
 @speaker-notes
 
-Give students 25 seconds: pause for 15 seconds to choose and point to the connection, then use 10 seconds to compare and revise one reason (or self-check and revise). Reveal the answer after the pause. Water has a high *heat of vaporization*: separating water molecules from their neighbors takes energy. Warming liquid water changes its temperature; evaporation changes its phase. Water molecules keep their covalent O-H bonds when they enter the air. Humidity affects evaporation. Keep the focus on where the energy goes.
+Keep 15 seconds to choose a bond and write the energy path, then 10 seconds to compare or check solo. In place of the separate quick sweating explanation, reveal and use 15 seconds for the key and one correction. Point to the intact molecule leaving its neighbor. Water has a high heat of vaporization because separating its molecules takes energy. Faster molecules escape, the remaining sweat cools, and heat transfers from skin to sweat. If an energy arrow points toward the skin, reverse it.
 
 === layout: section
 
@@ -158,9 +175,11 @@ Give students 25 seconds: pause for 15 seconds to choose and point to the connec
 
 @right
 
-- An iceberg floats in Tasman Glacier Lake.
-- Ice and the surrounding fresh water are made of the same kind of molecule.
-- What must differ if the ice floats?
+Tasman Glacier Lake. Freshwater ice floats in freshwater.
+
+- Sketch the spacing in a bubble-free chip and its meltwater.
+- Same mass. Which takes more space?
+- Use hydrogen bonds and density to explain why the chip floats.
 
 @citation
 
@@ -168,7 +187,7 @@ Give students 25 seconds: pause for 15 seconds to choose and point to the connec
 
 @speaker-notes
 
-Give students 20 seconds to compare ice and liquid water, then collect the word "density" with a reason. The photograph shows floating ice. It does not show molecular geometry or measure density. The next slide supplies the molecular explanation.
+Use the iceberg photo as evidence for a density difference. Replace the quick density-word response and lattice explanation with 25 seconds to sketch or describe equal numbers of molecules in ice and liquid, then 15 seconds to compare or check alone. Ask what role hydrogen bonds could play in holding one arrangement open. Hold the molecular model until students have committed their spacings and reasons.
 
 === layout: big-image
 
@@ -180,11 +199,11 @@ Give students 20 seconds to compare ice and liquid water, then collect the word 
 
 *Why Ordinary Ice Floats*
 
-When ordinary water freezes, hydrogen bonds hold its molecules in an open lattice. The same mass takes up more space as ice, so the ice is less dense.
+H bonds hold ice in an open lattice. Same mass, larger volume, lower density.
 
 @speaker-notes
 
-Contrast flexible liquid hydrogen bonding with the open, persistent arrangement in ordinary ice. The diagram shows where oxygen centers sit and omits the H positions. At ordinary pressure, fresh water is densest near 4 degrees Celsius. Use the same-mass comparison here: larger volume means lower density.
+Give 25 seconds for feedback and revision. Point to the wider spacing of the oxygen centers in ice. Hydrogen bonds hold the ice lattice open. Melting lets water pack closer, so the same mass takes less space as liquid. The chip floats because its mass is spread through a larger volume than the same mass of liquid, making ice less dense. Have students leave the molecule count fixed and correct the spacing or the density comparison.
 
 === layout: two-panels
 
@@ -198,12 +217,11 @@ Contrast flexible liquid hydrogen bonding with the open, persistent arrangement 
 
 *Original Raytraced Model*
 
-- Top: ordinary H~2~O ice
-- Liquid: ordinary H~2~O water
-- Bottom: deuterated D~2~O ice
+- Top cube. H~2~O ice, open lattice, floats.
+- Liquid. Ordinary H~2~O water.
+- Bottom cube. D~2~O ice, denser than the liquid, sinks.
 
-
-Ordinary ice has an open lattice and floats in ordinary liquid water. The D~2~O cube has more mass for the same volume. It is denser than ordinary liquid water, so it sinks.
+Same cube volume. More mass in D~2~O ice.
 
 @citation
 
@@ -211,7 +229,7 @@ Original BIOL 301 artwork.
 
 @speaker-notes
 
-On the lattice slide, compare the same mass in two phases. In the glass, compare each cube's density with the liquid's. Even the denser of the two cubes would float if it were less dense than the liquid. Read the labels aloud for the recording.
+On the lattice slide, compare the same mass in two phases. Both ice cubes have open lattices. In the glass, compare each cube's density with the liquid's. Even the denser of the two cubes would float if it were less dense than the liquid. Read the labels aloud for the recording.
 
 === layout: big-image
 
@@ -221,7 +239,7 @@ On the lattice slide, compare the same mass in two phases. In the glass, compare
 
 @caption
 
-Trace the 3 m and 35 m temperature lines. *When are they far apart and when are they close again?* Mark a month for each (40 s).
+Trace the 3 m and 35 m lines. Mark a month with a wide gap. When do the lines come close again?
 
 @citation
 
@@ -247,7 +265,7 @@ arrow: 95.8 5 95.8 14.5
 
 @caption
 
-*Liquid Water Stayed Below the Ice.* In March, water was near 0 &#176;C at 3 m and about 1.3 &#176;C at 35 m. By September, the lines nearly overlap.
+*Liquid Water Stayed Below the Ice.* March &mdash; 3 m near 0 &#176;C, 35 m about 1.3 &#176;C. September &mdash; lines nearly overlap.
 
 @citation
 
@@ -263,9 +281,9 @@ Use 60 seconds for feedback and a follow-up. At the March cue, point to the high
 
 @body
 
-Ordinary ice forms an insulating layer at the surface of a pond. Liquid water can remain underneath.
+Surface ice insulates the liquid below.
 
-If ordinary pond ice sank, what would happen to the water exposed to the cold air?
+If the ice sank, what would happen to the water exposed to cold air?
 
 @speaker-notes
 
@@ -277,14 +295,14 @@ Give students 20 seconds to think before discussing. Without a surface ice layer
 
 @body
 
-Water's O end is partially negative. Its H ends are partially positive. Salt separates into Na^+^ and Cl^-^ ions in water.
+- Water's O end is &#948;&#8722;. Its H ends are &#948;+.
+- Dissolved salt gives Na^+^ and Cl^-^.
 
-- For each ion, draw an arrow from the water end that points toward it, or write O or H beside the ion.
-- Compare your two choices. Give one reason for each.
+Sketch at least two bent waters per ion, or describe their orientation. Mark the inward ends. Compare shells and explain each attraction.
 
 @speaker-notes
 
-Start here after the Thursday break. Give students 30 seconds to draw or type two answers. Give them 30 seconds to compare and 15 seconds to revise or defend one answer. Students can write O or H and check on their own. Ask whether the end they chose is partially positive or partially negative. Save the hydration picture for the next slide.
+Start here after the Thursday break. Give students 30 seconds to sketch both shells or describe which end of each surrounding water faces inward. Give them 30 seconds to compare or check the charges alone and 15 seconds to revise or defend one answer. Save the hydration picture for the next slide.
 
 === layout: two-panels
 
@@ -296,13 +314,13 @@ Start here after the Thursday break. Give students 30 seconds to draw or type tw
 
 @right
 
-- Na^+^ attracts the partially negative oxygen end.
-- Cl^-^ attracts the partially positive hydrogen ends.
-- Water molecules around an ion form a *hydration shell*. The attractions are *ion-dipole* interactions.
+- Na^+^ attracts O&#160;&#948;&#8722;.
+- Cl^-^ attracts H&#160;&#948;+.
+- *Ion-dipole* attractions orient water in each *hydration shell*.
 
 @speaker-notes
 
-Show both orientations together. Water is the solvent. Salt is the solute. The uniform mixture is an aqueous solution. At saturation, hydrated ions can be present alongside undissolved salt. Compare these ion-dipole attractions with the hydrogen bonds between water molecules in 02B.
+Show both shells and give 10 seconds to turn a water molecule around if its inward end has the same charge sign as the ion. Water is the solvent. Salt is the solute. The uniform mixture is an aqueous solution. At saturation, hydrated ions can be present alongside undissolved salt. Compare these ion-dipole attractions with the hydrogen bonds between water molecules in 02B.
 
 === layout: one-panel
 
@@ -310,10 +328,10 @@ Show both orientations together. Water is the solvent. Salt is the solute. The u
 
 @body
 
-- A *solution* is a homogeneous mixture in which one or more solutes are distributed in a solvent
-- A *solvent* is the dissolving agent of a solution
-- The *solute* is the substance that is dissolved
-- An *aqueous solution* is one in which water is the solvent
+- *Solution* &mdash; uniform mixture of solute and solvent
+- *Solvent* &mdash; dissolving agent
+- *Solute* &mdash; dissolved substance
+- *Aqueous solution* &mdash; water is the solvent
 
 === layout: two-panels
 
@@ -325,12 +343,17 @@ Show both orientations together. Water is the solvent. Salt is the solute. The u
 
 @right
 
-- Polar groups can interact with water. Oils are largely nonpolar and dissolve poorly.
-- A phospholipid has a head that interacts with water and nonpolar tails. In membranes, the heads face water and the tails pack inward.
+Small amounts in separate glasses of room-temperature meltwater.
+
+- Potassium chloride (K^+^ and Cl^-^)
+- Glucose (many polar O-H groups)
+- Cooking oil (mostly nonpolar groups)
+
+Which give a uniform solution? Use water contacts to explain each.
 
 @speaker-notes
 
-Connect the highlighted parts of the drawing to later membrane lectures. Association buries exposed nonpolar surface area. Poor mixing is a property of interactions in the system, not a separate repulsive force from water.
+Use the time for the polarity and solubility explanation. Give students 25 seconds to write three predictions, 20 seconds to compare or check each proposed water contact, and 25 seconds for feedback and revision. Read the assay as separate glasses of room-temperature meltwater with small amounts of solute. Potassium chloride dissolves as water stabilizes separated K+ and Cl− with opposite partial charges facing each ion. Glucose dissolves because its polar O-H groups form hydrogen bonds with water. Cooking oil largely separates because its nonpolar groups make few favorable contacts with water. Ask students to replace "it's polar" with the particular attraction. Use the bilayer to point out the analogy: polar heads face water, and nonpolar tails pack inward. Favorable water contacts help explain what dissolves here. Other compounds also depend on their starting interactions and the amount added.
 
 === layout: section
 
@@ -346,11 +369,9 @@ Connect the highlighted parts of the drawing to later membrane lectures. Associa
 
 @right
 
-Two water molecules can exchange a proton:
-
 2 H~2~O &#8652; H~3~O^+^ + OH^&#8722;^
 
-- Dynamic equilibrium: water molecules dissociate and reform at equal rates.
+*Dynamic equilibrium.* Forward and reverse proton transfers occur at equal rates.
 
 === layout: one-panel
 
@@ -358,7 +379,9 @@ Two water molecules can exchange a proton:
 
 @body
 
-In pure water, H^+^ and OH^&#8722;^ concentrations are equal. A solute captures some H^+^. Which ion will be more abundant? Choose an answer before the next slide.
+Pure water has equal H^+^ and OH^&#8722;^ concentrations.
+
+A solute captures some H^+^. Which ion becomes more abundant? Choose before we advance.
 
 @speaker-notes
 
@@ -374,8 +397,11 @@ At a fixed temperature, the dilute solution reaches a new equilibrium. OH^&#8722
 
 @right
 
-- An acid increases H^+^ concentration. If a base takes up H^+^, OH^-^ becomes more abundant than H^+^.
-- Acidic: H^+^ > OH^-^. Neutral: H^+^ = OH^-^. Basic: H^+^ < OH^-^.
+- Acid increases H^+^ concentration.
+- Base takes up H^+^. OH^-^ becomes more abundant.
+- Acidic &emsp; &#91;H^+^&#93; > &#91;OH^-^&#93;
+- Neutral &emsp; &#91;H^+^&#93; = &#91;OH^-^&#93;
+- Basic &emsp; &#91;H^+^&#93; < &#91;OH^-^&#93;
 
 @citation
 
@@ -391,9 +417,11 @@ The ion counts are qualitative. Water molecules and other ions are omitted. In a
 
 @body
 
-- For dilute water-based solutions at 25&#176;C: &#91;H^+^&#93;&#91;OH^-^&#93; = 10^-14^ in (mol/L)^2^.
-- pH = -log~10~ of the numerical value of &#91;H^+^&#93; in mol/L.
-- Neutral water: &#91;H^+^&#93; = 10^&#8722;7^ mol/L; pH = 7.
+Dilute aqueous solutions at 25 &#176;C
+
+- &#91;H^+^&#93;&#91;OH^-^&#93; = 10^-14^ (mol/L)^2^
+- pH = -log~10~ of &#91;H^+^&#93; in mol/L
+- Neutral water has 10^&#8722;7^ mol/L H^+^ and pH 7.
 
 === layout: two-panels
 
@@ -401,19 +429,25 @@ The ion counts are qualitative. Water molecules and other ions are omitted. In a
 
 @left
 
-Two aqueous samples have pH 7 and pH 5. Would you expect the larger pH number to mean more H^+^?
+Two aqueous samples, pH 7 and pH 5.
 
-Use &#91;H^+^&#93; = 10^-pH^ mol/L. Which has more H^+^ per liter? By what factor?
+Predict which has more H^+^ per liter.
+
+Use &#91;H^+^&#93; = 10^-pH^ mol/L. By what factor do they differ?
 
 @right
 
-- Write or type both concentrations (90 s).
-- Compare with a partner or check your negative signs (90 s).
-- Revise or defend your answer (30 s).
+{table-style=standard}
+| pH | &#91;H^+^&#93; (mol/L) |
+| --- | --- |
+| 7 | \_\_\_\_\_ |
+| 5 | \_\_\_\_\_ |
+
+Ratio (higher / lower) = \_\_\_\_\_
 
 @speaker-notes
 
-Pause on this slide in the recording. The assigned p. 2 exercise compares buffered tubes with the same pH values. Ask students which sample has the higher concentration and what information they would need to compare totals. Have them mark the original prediction before working the ratio. If they finish early, ask how pH 8 versus pH 6 would compare.
+Pause on this slide in the recording. The assigned p. 2 exercise compares buffered tubes with the same pH values. Have students mark which sample they expect to have the higher concentration. Give them 90 seconds to calculate both concentrations and the ratio, then 90 seconds to compare or check the exponent signs on their own. Give 30 seconds to revise or defend. Ask what information they would need to compare totals. If they finish early, ask how pH 8 versus pH 6 would compare.
 
 === layout: one-panel
 
@@ -427,7 +461,9 @@ Pause on this slide in the recording. The assigned p. 2 exercise compares buffer
 | 7 | 10^-7^ mol/L |
 | 5 | 10^-5^ mol/L |
 
-10^-5^ divided by 10^-7^ is 10^2^. The pH 5 sample has a *100-fold higher* H^+^ concentration.
+10^-5^ &#247; 10^-7^ = 10^2^.
+
+pH 5 has *100 times* the H^+^ concentration of pH 7.
 
 @speaker-notes
 
@@ -443,9 +479,15 @@ We need the sample volumes to compare total amount. Subtract the exponents for t
 
 @body
 
-A buffer contains a weak acid and its conjugate base. The base can accept added H^+^. The acid can donate H^+^ when a base is added.
+Weak acid can donate H^+^ to added base.
 
-Cells depend on a suitable pH. How much does a buffer help when more acid keeps coming?
+Conjugate base can accept added H^+^.
+
+What happens to pH as more acid comes in?
+
+@speaker-notes
+
+Cells depend on a suitable pH. The next plot compares a solution with both buffer partners against a solution with the same initial pH after acidification.
 
 === layout: big-image
 
@@ -455,9 +497,7 @@ Cells depend on a suitable pH. How much does a buffer help when more acid keeps 
 
 @caption
 
-*Which Solution Resists A pH Change?*
-
-The unbuffered sample was acidified to the same starting pH (4.75). Which solution's pH changes less after adding 2 mmol/L of acid? What happens to the buffer curve as more acid is added?
+Both start at pH 4.75 (unbuffered sample acidified). Which pH changes less at 2 mmol/L added acid? How does the buffer curve change with more acid?
 
 @speaker-notes
 
@@ -469,18 +509,21 @@ This is an ideal calculation. The dashed curve shows the acidified unbuffered so
 
 @left
 
-At 2 mmol/L added acid:
+*2 mmol/L added acid*
 
-- Buffer: pH 4.75 to about 4.4.
-- Initially acidified, unbuffered solution: pH 4.75 to about 2.7.
+{table-style=standard}
+| Solution | Starting pH | Final pH (approx.) |
+| --- | --- | --- |
+| Buffer | 4.75 | 4.4 |
+| Unbuffered, initially acidified | 4.75 | 2.7 |
 
 @right
 
-Which buffer partner acts when acid is added? When base is added? Say whether each partner donates or accepts H^+^.
+Separate samples. Add acid to one, base to the other. Which partner donates or accepts H^+^ in each?
 
 => appear
-- With added acid, the conjugate base accepts H^+^. The pH drops less. The curve steepens as less conjugate base remains.
-- With added base, the weak acid donates H^+^ to the added base. The pH rises less.
+- Acid added. Conjugate base accepts H^+^, slowing the pH drop. The curve steepens as this reserve falls.
+- Base added. Weak acid donates H^+^. The pH rises less.
 
 @speaker-notes
 
@@ -492,9 +535,9 @@ Compare the vertical changes at the same acid addition. Use the oral debrief for
 
 @body
 
-- When ice floats, compare a solid with its liquid surroundings.
-- When an ion dissolves, compare the signs on the ion and water.
-- To compare pH or buffer response, use values under the same conditions. Calculate the change.
+- Ice and liquid. Compare densities.
+- Ion and water. Compare charge signs.
+- pH or buffer response. Match conditions. Calculate the change.
 
 @speaker-notes
 
@@ -504,7 +547,7 @@ For the live wrap, jump to Key Takeaways. The study route contains the optional 
 
 # Study Route: Water In Other Settings
 
-=== layout: one-panel
+=== layout: reference
 
 # How To Use The Study Route
 
@@ -514,7 +557,7 @@ For the live wrap, jump to Key Takeaways. The study route contains the optional 
 - Practice glucose solubility, oil and water, and the calcium chloride concentration problem.
 - Use OpenStax 2.2 for the assigned reading. Practice page 2 has the pH comparison and worked key.
 
-=== layout: one-panel
+=== layout: reference
 
 # Six Properties Of Water
 
@@ -522,7 +565,7 @@ For the live wrap, jump to Key Takeaways. The study route contains the optional 
 
 - Liquid at room temperature
 - Dissolves many ionic and polar substances
-- Cohesive; adheres to other materials
+- Cohesive and adheres to other materials
 - High specific heat
 - High heat of vaporization
 - Ice is less dense than liquid water
@@ -579,8 +622,9 @@ Ask the class to point to one bond that crosses between molecules and one bond w
 
 @left
 
-- Water adheres to the tube wall. Cohesion connects those molecules to the rest of the liquid.
-- A narrower tube supports a greater rise in this comparison.
+- Adhesion at the wall
+- Cohesion links the water molecules.
+- Narrower tube, higher water level
 
 @right
 
@@ -596,8 +640,8 @@ Pearson-Scott Foresman, [public-domain capillary diagram](https://commons.wikime
 
 @left
 
-- Surface tension describes how strongly a liquid's surface resists being stretched to cover more area.
-- It results from cohesion among surface molecules.
+- Cohesion among surface molecules
+- Surface tension resists stretching the surface.
 
 @right
 
@@ -617,10 +661,10 @@ Cory Zanker. [OpenStax, Biology 2e](https://openstax.org/books/biology-2e/pages/
 
 @right
 
-- Two types of water-conducting cells.
-- The schematic compares cell types and is not to scale.
+- Tracheids and vessel elements conduct water.
+- Schematic only
 
-=== layout: one-panel
+=== layout: reference
 
 # Coastal And Inland Summer Temperatures
 
@@ -634,8 +678,7 @@ Cory Zanker. [OpenStax, Biology 2e](https://openstax.org/books/biology-2e/pages/
 | San Diego International (77.3 &#176;F) | Imperial (107.7 &#176;F) |
 | Santa Ana, near coast (80.4 &#176;F) | Palm Springs (108.1 &#176;F) |
 
-- For these selected stations, August average daily highs are lower at coastal and near-coastal sites than at inland sites.
-- These are 1991-2020 climate normals, not one day's weather.
+August average highs are lower at these coastal and near-coastal stations.
 
 @citation
 
@@ -669,8 +712,9 @@ Water has an unusually [high specific heat]{color=red}. This is directly related
 
 @right
 
-- Ice crystals can damage a specimen.
-- Under suitable cooling conditions, water can form glass-like, noncrystalline ice. This is useful when preserving small biological structures for imaging.
+- Ice crystals can damage the sample.
+- Under suitable cooling conditions, water forms glass-like ice without crystals.
+- Glass-like ice helps preserve small structures for imaging.
 
 @speaker-notes
 
@@ -717,7 +761,7 @@ The diagram uses NASA-reported dimensions to compare a 6 m crater with a 35 m im
 
 @right
 
-- When an ionic compound dissolves in water, a sphere of water molecules surrounds each ion. This is a hydration shell.
+- Hydration shell around each dissolved ion
 
 === layout: one-panel
 
@@ -733,10 +777,10 @@ The diagram uses NASA-reported dimensions to compare a 6 m crater with a 35 m im
 
 @left
 
-- Dissolved Na^+^ and Cl^-^ ions each have a sphere of water molecules, a [*hydration shell.*]{underline=true}
-- At saturation, excess solid salt can remain even while dissolved ions have hydration shells.
-- Many polar molecules can hydrogen-bond with water and dissolve.
-- Many proteins are soluble when charged and polar surface regions face water.
+- Dissolved Na^+^ and Cl^-^ each have a *hydration shell*.
+- At saturation, excess salt stays solid.
+- Many polar solutes H-bond with water.
+- Many soluble proteins expose charged and polar surfaces.
 
 @right
 
@@ -782,10 +826,14 @@ Glucose is soluble because its hydroxyl groups can form hydrogen bonds with wate
 
 @body
 
-- *Molecular mass* is the sum of all masses of all atoms in a molecule
-  - Numbers of molecules are usually measured in moles, where 1 *mole (mol)* = 6.02 x 10^23^ molecules
-  - Avogadro's number and the unit _dalton_ were defined such that 6.02 x 10^23^ daltons = 1 g
-- *Molarity* (*M*) is the number of moles of solute per liter of solution.
+- *Molecular mass* &mdash; sum of the atom masses in one molecule
+  - 1 *mole (mol)* = 6.02 &times; 10^23^ molecules
+  - 6.02 &times; 10^23^ _daltons_ = 1 g
+- *Molarity* (*M*) &mdash; moles of solute per liter of solution
+
+@speaker-notes
+
+We usually count molecules in moles. Avogadro's number connects the count in one mole to the mass conversion from daltons to grams.
 
 === layout: multiple-choice
 
@@ -842,9 +890,7 @@ Ask students to count and commit before revealing the comparison. Use the same f
 
 @caption
 
-*Feedback: Less Nonpolar Surface Faces Water*
-
-Clustering buries some edges and reduces the surface touching water. With less exposed surface, fewer nearby water molecules are constrained and the water's entropy can rise.
+Clustering leaves 8 nonpolar edges exposed (down from 16). Fewer nearby water molecules are constrained, so water's entropy can rise.
 
 @speaker-notes
 
@@ -864,7 +910,9 @@ A has four exposed edges per square, for a total of 16. Each of the cluster's fo
 | Wax | Long hydrocarbon chains |
 | Phosphatidylcholine | Polar head and nonpolar tails |
 
-Classify each from its structure, then connect the phospholipid head and tails to their orientation in a membrane.
+Classify each by polarity. Use its structure.
+
+Which way do the phospholipid head and tails face in a membrane? Why?
 
 @citation
 
@@ -889,7 +937,7 @@ Glucose and glycerol are polar; wax is mostly nonpolar; phosphatidylcholine has 
 @body
 
 - An *acid* [increases H^+^ concentration]{underline=true} in solution.
-- HCl added to water dissociates: HCl &#8594; H^+^ + Cl^&#8722;^.
+- In water, HCl &#8594; H^+^ + Cl^&#8722;^.
 
 === layout: one-panel
 
@@ -897,13 +945,13 @@ Glucose and glycerol are polar; wax is mostly nonpolar; phosphatidylcholine has 
 
 @body
 
-- A *base* reduces [H^+^ concentration]{underline=true}; some accept H^+^ directly.
+- A *base* lowers [H^+^ concentration]{underline=true}.
 
 {table-style=standard}
 | Base action | Example | Effect on H^+^ |
 | --- | --- | --- |
 | Accepts H^+^ | NH~3~ + H^+^ &#8594; NH~4~^+^ | NH~3~ binds H^+^ |
-| Releases OH^&#8722;^ | NaOH &#8594; Na^+^ + OH^&#8722;^ | OH^&#8722;^ + H^+^ &#8594; H~2~O; OH^&#8722;^ combines with H^+^ |
+| Releases OH^&#8722;^ | NaOH &#8594; Na^+^ + OH^&#8722;^ | OH^&#8722;^ + H^+^ &#8594; H~2~O |
 
 @speaker-notes
 
@@ -943,17 +991,18 @@ Moving down the scale, what happens to the relative abundance of H^+^ and OH^-^?
 
 As pH rises, H^+^ becomes less abundant relative to OH^-^. At pH 7 and 25 C, their concentrations are equal.
 
-=== layout: one-panel
+=== layout: reference
 
 # Examples Along The pH Scale
 
 @body
 
-- At 25&#176;C: below pH 7 is acidic and above pH 7 is basic.
-- pH 1: battery acid; 2: gastric juice, lemon juice; 3: vinegar, wine, cola.
-- pH 4: tomato juice, beer; 5: black coffee, rainwater; 6: urine, saliva.
-- pH 7: pure water; near pH 7.4: blood, tears; 8: seawater, small-intestine fluid.
-- pH 10: milk of magnesia; 11: ammonia; 12: bleach; 14: oven cleaner.
+At 25 &#176;C, below pH 7 is acidic and above pH 7 is basic.
+
+- pH 1 (battery acid), 2 (gastric juice, lemon juice), 3 (vinegar, wine, cola)
+- pH 4 (tomato juice, beer), 5 (black coffee, rainwater), 6 (urine, saliva)
+- pH 7 (pure water), near 7.4 (blood, tears), 8 (seawater, small-intestine fluid)
+- pH 10 (milk of magnesia), 11 (ammonia), 12 (bleach), 14 (oven cleaner)
 
 === layout: multiple-choice
 
@@ -961,7 +1010,9 @@ As pH rises, H^+^ becomes less abundant relative to OH^-^. At pH 7 and 25 C, the
 
 *Check: A One-Unit pH Change*
 
-Blood pH is about 7.4. If the pH falls to 6.4, how does the number of H^+^ ions per liter change?
+Suppose blood pH falls from about 7.4 to 6.4.
+
+What happens to the number of H^+^ ions per liter?
 
 - A) One-tenth as many
 - B) One-seventh as many
@@ -973,17 +1024,21 @@ Blood pH is about 7.4. If the pH falls to 6.4, how does the number of H^+^ ions 
 
 [Answer\: E]{color=red}
 
+@speaker-notes
+
+A drop of one pH unit gives ten times as many H+ ions per liter.
+
 === layout: bookend
 
 # Key Takeaways
 
 @body
 
-- Hydrogen bonds keep water liquid at room temperature. They raise its specific heat and heat of vaporization.
+- H bonds help keep water liquid at room temperature. They raise specific heat and heat of vaporization.
 - Cohesion holds water together. Adhesion holds it to surfaces.
-- Ordinary ice's open lattice makes it float. D~2~O ice sinks because it's denser than ordinary water.
-- Partial charges help water surround ions and dissolve polar substances.
-- &#91;H^+^&#93; = 10^-pH^ mol/L. Concentration rises tenfold per pH unit drop and 100-fold from 7 to 5.
+- H~2~O ice floats because of its open lattice. Denser D~2~O ice sinks in ordinary water.
+- Partial charges orient water around ions and help dissolve polar solutes.
+- &#91;H^+^&#93; = 10^-pH^ mol/L. A 1-unit pH drop gives 10&times; &#91;H^+^&#93;. pH 7 → 5 gives 100&times;.
 - Buffers take up or release H^+^ to limit pH change.
 
 === layout: theend

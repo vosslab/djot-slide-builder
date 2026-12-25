@@ -122,8 +122,8 @@ constant helix width, and DNA structure. OpenStax is CC BY-NC-SA 4.0; the NonCom
 applies to the cited OpenStax material, not to original course artwork. These readings support
 the stated concepts, not every disputed detail of the historical narrative.
 
-The Chargaff calculation on slide 9 asks for an individual written commitment (60 seconds),
-partner comparison (45 seconds), and revision (30 seconds), followed by a worked reveal. The
+The Chargaff calculation on slide 7 asks for an individual written commitment (60 seconds)
+and partner comparison (45 seconds). Slide 8 gives the worked result and 30 seconds to revise. The
 standalone practice asks students to calculate A, T, and C from G = 22% with arithmetic: work
 alone 2 minutes, compare 2 minutes, revise 1 minute. Feedback checks A + T + G + C = 100%, A = T,
 and G = C; the key gives 28%, 28%, 22%, and 22%. This adapted task comes from Biology Problems,
@@ -149,6 +149,22 @@ measured evidence. Unit 3 practice p. 38 returns to inheritance.
 Robert F. Weaver, *Molecular Biology*, 5th ed. (2012), section 2.1, describes the inherited
 change and the evidence identifying DNA. The original Neil Voss `dna18-evidence-path.drawn.svg`
 traces the structural evidence that follows the recall.
+
+### Photo 51 model check
+
+Physical slide 11 replaces the open sketch discussion with 15 seconds to sketch the X and
+commit to a shape. Reveal the separate classroom simulation and give students 20 seconds to
+mark a vertical gap between spot rows and choose a model with a reason. Give 20 seconds to compare
+both claims and 15 seconds to revise using slide 12. The X supports a helix. Model 1 predicts
+the simulated 4 mm gap, and its closer rows indicate a longer repeat along the fiber than model 2
+with its predicted 8 mm gap. The millimeter values describe the classroom simulation, while the
+approximately 2 nm DNA width sets up the base-pairing comparison on slides 14-16.
+
+James D. Watson et al., *Molecular Biology of the Gene*, 7th ed. (2013), chapter 4, Box 4-2,
+identifies the X and horizontal layer lines and links layer-line spacing to the roughly 3.4 nm
+B-form pitch. Stephen Neidle, *Principles of Nucleic Acid Structure* (2008), §3.1.1, explains
+the reciprocal relationship and how fiber diffraction constrains the diameter. Barkley and
+Major, *Interactive Lecturing* (2018), ALT 19, informs the solo response and peer comparison.
 
 ### Course-authored DNA structure diagrams
 
@@ -213,8 +229,9 @@ fork mechanics, bacterial and eukaryotic examples, telomere replication, proofre
 repair. OpenStax is CC BY-NC-SA 4.0; the NonCommercial term applies to that source. Slide 2 and
 figure citations preserve the course reading coverage.
 
-The strand-direction activity on slides 37-38 gives 2 minutes to draw and label, 2 minutes to
-compare, then asks students to revise; feedback traces 5' to 3' polymerase extension. Standalone
+The strand-direction activity on slide 18 gives 2 minutes to draw and label and 2 minutes to
+compare and revise before the break. Slide 19 gives feedback after the break and traces 5' to 3'
+polymerase extension. Standalone
 practice uses a bacterial four-protein fork-triage case: match helicase, single-strand binding
 protein, primase, and ligase to observations; work 3 minutes alone, compare 3 minutes, revise
 and defend for 2 minutes. Feedback distinguishes opening the duplex, stabilizing open strands,
@@ -319,6 +336,19 @@ original vector schematics. The lecture assets folder also contains the two earl
   qualitative and the strand lengths are schematic. [Meselson and Stahl (1958), Figs. 4 and 6](https://doi.org/10.1073/pnas.44.7.671).
 
 ### Objective check 18C
+
+On physical slide 9, keep the feedback on the two density-band comparisons. Replace the
+walkthrough of strand inheritance with 30 seconds to draw the original paired A G and T C
+strands and both first-round duplexes. Give 15 seconds to compare or trace each original strand
+to its product and 15 seconds for the spoken key and revision. Old A G pairs with new T C.
+Old T C pairs with new A G. The products share the same base pairs in this segment, and each
+retains a different template strand. Show both duplexes side by side on the board. The slide's
+figure continues to depict the round-two bands and examples.
+
+Campbell *Biology*, 12th ed. (2020 local copy), Concept 16.2, “The Basic Principle: Base
+Pairing to a Template Strand,” gives the original duplex, strand separation, and production of
+two new complements. Barkley and Major, *Interactive Lecturing* (2018), ALT 19, informs the
+draw, compare, and revise sequence.
 
 On physical slide 33, **Choose by Location and Timing**, use the repair comparison time.
 Give 30 seconds to match the mechanisms and mark the clues, 15 to compare or explain, and 10

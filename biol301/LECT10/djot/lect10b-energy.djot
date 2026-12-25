@@ -18,11 +18,11 @@ color-theme: genetics
 
 @body
 
-- Distinguish catabolic from anabolic pathways and kinetic from potential energy in examples.
+- Distinguish catabolic and anabolic pathways, and kinetic and potential energy, in examples.
 - State the first two laws of thermodynamics. Apply them to a cell and its surroundings.
-- Use &#916;G to predict net direction and classify reactions as exergonic or endergonic.
-- Explain why two paths with the same &#916;G can have different rates.
-- Calculate net &#916;G for ATP-coupled reactions. Explain how ATP hydrolysis drives cellular work.
+- Use &#916;G to predict net direction and classify exergonic and endergonic reactions.
+- Explain different rates at the same &#916;G.
+- Calculate net &#916;G for ATP coupling. Explain how hydrolysis drives cell work.
 
 @citation
 
@@ -40,11 +40,11 @@ OpenStax, _Biology 2e_, sections 6.1-6.4.
 
 ![On one free-energy scale, both paths start at the same reactant level and finish at the same lower product level. Path A crosses a higher peak than Path B.](assets/lect10b-energy/same-endpoints.drawn.svg)
 
-Which feature is the same in both paths? Which path has the smaller barrier? Write or type two observations (30 s).
+What stays the same? Which barrier is smaller?
 
 @speaker-notes
 
-Ask students to mark two changes in height. First, go from the start to the end. Then go from the start to the peak. Read the axes aloud and describe the two paths. The horizontal axis shows reaction progress. Pause before advancing.
+Give 30 seconds to write or type two observations. Ask students to mark two changes in height. First, go from the start to the end. Then go from the start to the peak. Read the axes aloud and describe the two paths. The horizontal axis shows reaction progress. Pause before advancing.
 
 === layout: one-panel
 
@@ -52,14 +52,16 @@ Ask students to mark two changes in height. First, go from the start to the end.
 
 @body
 
-- At fixed temperature and pressure, the drop in *free energy* (_G_) limits how much work is available apart from expansion.
-- Both paths have the same negative &#916;G (products minus reactants). The forward reaction is favored.
-- Path B has a lower *activation barrier*. A catalyst can provide such a path.
-- To measure speed, track how much product forms in a given time.
+{table-style=standard}
+| Read the profile | Compare A and B |
+| --- | --- |
+| &#916;G = _G_~products~ &#8722; _G_~reactants~ | Same negative &#916;G. Forward favored. |
+| Activation barrier | Lower peak on path B |
+| Reaction rate | Measure product formed per unit time |
 
 @speaker-notes
 
-If students used the peak height as the net change, ask them to try again. A lower barrier can speed up a reaction when other conditions are the same. These two paths share endpoints in a model. The curves aren't measurements of sucrose hydrolysis.
+At fixed temperature and pressure, the drop in free energy limits the work available apart from expansion. If students used the peak height as the net change, ask them to try again. A catalyst can provide a lower barrier and speed up a reaction when other conditions are the same. These two paths share endpoints in a model. The curves aren't measurements of sucrose hydrolysis.
 
 === layout: one-panel
 
@@ -67,12 +69,12 @@ If students used the peak height as the net change, ask them to try again. A low
 
 @body
 
-Sucrose + water &#8594; glucose + fructose.
+Sucrose + water &#8594; glucose + fructose
 
-- In water at 25 &deg;C, the estimated half-life without a catalyst is *440 years*.
-- Yeast invertase catalyzes the same hydrolysis.
+- Water at 25 &deg;C, no catalyst. Estimated half-life *440 years*.
+- Yeast invertase catalyzes the same reaction.
 
-Which part of the energy profiles explains how yeast can break down sucrose so much faster?
+Which feature of the profile explains the faster reaction?
 
 @citation
 
@@ -96,9 +98,12 @@ The authors estimated the half-life from rates measured at higher temperatures i
 
 @right
 
-- *Potential energy* depends on position or arrangement.
-- *Kinetic energy* comes from motion.
-- A ball falls and rebounds to a lower height. Where did some of the mechanical energy go? Include the ball, floor, Earth, and nearby air.
+- *Potential energy* from position or arrangement
+- *Kinetic energy* from motion
+
+Lower bounce. Where did the mechanical energy go?
+
+Include the ball, floor, Earth, and nearby air.
 
 @speaker-notes
 
@@ -110,13 +115,13 @@ Ask what changes as the ball falls, hits the floor, and bounces. The falling bal
 
 @body
 
-- *First law:* Energy changes form or crosses a boundary. The total is conserved.
-- *Second law:* A spontaneous change increases the total entropy of the system and surroundings.
-- *Entropy* describes how widely matter and energy can spread. A cell can build local order while energy disperses in its surroundings.
+*First law* &#8211; Energy changes form or location. Total energy is conserved.
+
+*Second law* &#8211; Spontaneous change increases total entropy (system + surroundings).
 
 @speaker-notes
 
-At equilibrium under fixed conditions, there's no net driving force. Forward and reverse reactions still go at equal rates. For the second law, draw a boundary around the cell. Include the surroundings when you count the total entropy change. Thermal energy is tied to random molecular motion. Heat is energy that moves because of a temperature difference. Keep that distinction as you follow the arrows.
+Energy can cross a boundary. Entropy describes how widely matter and energy can spread. A cell can build local order while energy disperses in its surroundings. At equilibrium under fixed conditions, there's no net driving force. Forward and reverse reactions still go at equal rates. For the second law, draw a boundary around the cell. Include the surroundings when you count the total entropy change. Thermal energy is tied to random molecular motion. Heat is energy that moves because of a temperature difference. Keep that distinction as you follow the arrows.
 
 === layout: two-panels
 
@@ -128,13 +133,21 @@ At equilibrium under fixed conditions, there's no net driving force. Forward and
 
 @right
 
-- Food molecules carry chemical potential energy.
-- Some energy supports work such as muscle contraction. Energy also disperses as heat.
-- Metabolic pathways release CO~2~ and H~2~O. Follow the carbon atoms separately from the energy.
+Spontaneous muscle-cell recovery
+
+- Chemical stores change by &#8722;12 and +4 energy units.
+- Other stores fixed. Only heat crosses the boundary.
+- Cell entropy falls.
+
+Sketch the cell. Label heat direction and amount.
+
+State and apply both laws (cell + surroundings).
 
 @speaker-notes
 
-Use the bear and its surroundings as the second-law example. Resting tissue still uses energy to carry out cellular work. Ask whether the heat arrow could be used to count carbon atoms. Track carbon in CO~2~ and other molecules. Return to heat when brown fat appears in Lecture 12B.
+Both bears release heat. Zoom in on one muscle cell after a run. In this model the change occurs without outside intervention, and all energy stores other than the two named stay constant. Give 35 seconds to draw and write both laws, then 25 seconds to compare or check solo.
+
+Use 45 seconds for feedback. First law, energy is conserved for the cell and surroundings together. The cell loses 8 units and the surroundings gain 8 as heat. Draw the arrow outward across the cell boundary. Second law, total entropy increases in a spontaneous process. Here the surroundings gain more entropy than the cell loses. Have students check the two balances and correct an arrow or a law statement in the last 15 seconds. Track carbon in molecules separately from heat. Return to heat when brown fat appears in Lecture 12B.
 
 === layout: two-panels
 
@@ -146,14 +159,22 @@ Use the bear and its surroundings as the second-law example. Resting tissue stil
 
 @right
 
-- *Metabolism* includes all the chemical reactions in a cell.
-- *Catabolic* pathways break molecules down. Glucose oxidation releases free energy overall.
-- *Anabolic* pathways build molecules. Building protein needs an energy input overall.
-- A *pathway* is a series of linked reactions.
+A stretched pod flings a seed.
+
+Label the energy in the pod and moving seed.
+
+In the sprout
+
+- A. Stored oil &#8594; glycerol + fatty acids
+- B. Glucose units &#8594; cellulose
+
+Catabolic or anabolic? Cite a molecule change for each.
 
 @speaker-notes
 
-Use sucrose hydrolysis as an example of breakdown. Recall the polymer examples from Unit 1. Dehydration releases water. Hydrolysis uses it. Breaking a bond takes energy. Forming a bond releases energy. Look at the whole reaction for its free-energy change. Glucose oxidation and protein synthesis illustrate the overall direction of each pathway. An individual step can have a different sign.
+Point to the linked reactions in the diagram. Metabolism is all the chemical reactions in a cell. Use invertase and a growing protein chain as quick examples of breakdown and synthesis. Give 25 seconds to label the four items and cite the molecule changes, then 20 seconds to compare or check solo.
+
+Use 30 seconds for feedback. The stretched pod has elastic potential energy because of its arrangement. The moving seed has kinetic energy. A is catabolic because it produces smaller glycerol and fatty acid molecules from larger storage lipids. B is anabolic because it joins sugar units into a larger polymer. Give 15 seconds to revise one label and underline the evidence for it. Then ask what the free-energy change of a whole pathway can tell us.
 
 === layout: section
 
@@ -165,18 +186,18 @@ Use sucrose hydrolysis as an example of breakdown. Recall the polymer examples f
 
 @body
 
-At fixed temperature and pressure, &#916;G = &#916;H &#8722; T&#916;S. T is in Kelvin.
+&#916;G = &#916;H &#8722; T&#916;S (fixed temperature and pressure, T in kelvin)
 
 {table-style=standard}
-| &#916;G | Net forward reaction |
-| --- | --- |
-| Negative | Exergonic. The forward direction is favored. |
-| Positive | Endergonic. The forward direction needs energy input. |
-| Zero | At equilibrium, both directions proceed at equal rates. |
+| &#916;G | Forward reaction | Net direction |
+| --- | --- | --- |
+| Negative | Exergonic | Forward favored |
+| Positive | Endergonic | Reverse favored |
+| Zero | Equilibrium | Equal forward and reverse rates |
 
 @speaker-notes
 
-Enthalpy change is &#916;H and entropy change is &#916;S. A positive forward &#916;G favors the reverse direction if that direction is available. Actual cellular values depend on conditions. Ask whether an equation with negative &#916;G gives time to completion.
+Enthalpy change is &#916;H and entropy change is &#916;S. An endergonic forward reaction needs free-energy input, for example through coupling. A positive forward &#916;G favors the reverse direction if that direction is available. Actual cellular values depend on conditions. Ask whether an equation with negative &#916;G gives time to completion.
 
 === layout: one-panel
 
@@ -184,16 +205,14 @@ Enthalpy change is &#916;H and entropy change is &#916;S. A positive forward &#9
 
 @body
 
-Classify each forward process from its standard biochemical &#916;G. What can each value tell you about its rate?
+Classify each forward process. Does &#916;G predict its rate?
 
 {table-style=standard}
-| Net process | &#916;G (kcal/mol) |
+| Net process | Standard biochemical &#916;G (kcal/mol) |
 | --- | --- |
 | Glucose oxidation | &#8722;686 |
 | Glutamine synthesis alone | +3.4 |
 | Synthesis coupled to ATP hydrolysis | &#8722;3.9 |
-
-Write or type the classifications and one rate statement (90 s). Compare with a partner or check each sign yourself (90 s). Mark one revision or defend an answer.
 
 @citation
 
@@ -201,7 +220,7 @@ Adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.org/) (CC 
 
 @speaker-notes
 
-Ask students to keep their first answer visible when they revise. Take one answer about rate before showing the feedback. What units would we use to measure a rate?
+Give 90 seconds to write or type the classifications and one rate statement, then 90 seconds to compare with a partner or check each sign solo. Give 30 seconds for revision or a defense. Ask students to keep their first answer visible when they revise. Take one answer about rate before showing the feedback. What units would we use to measure a rate?
 
 === layout: one-panel
 
@@ -209,10 +228,14 @@ Ask students to keep their first answer visible when they revise. Take one answe
 
 @body
 
-- *Glucose oxidation:* &#8722;686 kcal/mol, exergonic.
-- *Glutamine synthesis alone:* +3.4 kcal/mol, endergonic.
-- *Coupled synthesis:* +3.4 + (&#8722;7.3) = &#8722;3.9 kcal/mol, exergonic.
-- Even a favorable reaction can be slow if it has a high barrier.
+{table-style=standard}
+| Process | &#916;G (kcal/mol) | Classification |
+| --- | --- | --- |
+| Glucose oxidation | &#8722;686 | Exergonic |
+| Glutamine synthesis alone | +3.4 | Endergonic |
+| With ATP hydrolysis | +3.4 + (&#8722;7.3) = &#8722;3.9 | Exergonic |
+
+High barrier &#8594; slow, even with negative &#916;G
 
 @speaker-notes
 
@@ -230,9 +253,9 @@ Have students check the direction and revise their statement about rate. Each va
 
 Which polymer can use this building block?
 => appear
-- *RNA.* ATP supplies an adenine-bearing nucleotide.
-- ATP also powers cell work when hydrolysis is coupled to another process.
-- ATP + H~2~O &#8594; ADP + P~i~ (inorganic phosphate).
+- *RNA building block* (adenine-bearing nucleotide)
+- *Coupled hydrolysis* powers cell work.
+- ATP + H~2~O &#8594; ADP + P~i~ (inorganic phosphate)
 
 @citation
 
@@ -266,13 +289,17 @@ Trace glutamate as it receives ATP's last phosphate. Ammonia displaces that phos
 
 @right
 
-Recall the sodium-potassium pump from 09C. In this model, moving the ions uphill costs +5.0 kcal per mole of pump cycles. Under the same conditions, ATP hydrolysis has a &#916;G of &#8722;7.3 kcal/mol.
+Model pump at fixed conditions
 
-For one ATP per cycle, write the net &#916;G. Where does ATP act?
+- Uphill ion transport costs +5.0 kcal/mol of cycles.
+- ATP hydrolysis &#916;G = &#8722;7.3 kcal/mol.
+- One ATP per cycle
+
+Calculate net &#916;G. Where does ATP act?
 
 @speaker-notes
 
-Give 60 seconds to write or type the calculation and mark where ATP acts. Ask one student to trace the ringed ion and explain their answer. In this model the pump hydrolyzes one mole of ATP per mole of cycles. These are teaching values for one set of conditions. They don't come from measurements of a human pump.
+Recall the sodium-potassium pump from 09C. Give 60 seconds to write or type the calculation and mark where ATP acts, then 2 minutes to compare the mechanism. Ask one student to trace the ringed ion and explain their answer. In this model the pump hydrolyzes one mole of ATP per mole of cycles. These are teaching values for one set of conditions. They don't come from measurements of a human pump.
 
 === layout: one-panel
 
@@ -280,9 +307,11 @@ Give 60 seconds to write or type the calculation and mark where ATP acts. Ask on
 
 @body
 
-- Net &#916;G = +5.0 + (&#8722;7.3) = *&#8722;2.3 kcal* per mole of pump cycles.
-- The pump takes a phosphate from ATP. The pump changes shape to move the ions, then resets.
-- A separate ATPase could split ATP nearby. What would drive this pump's shape changes then?
+Net &#916;G = +5.0 + (&#8722;7.3) = *&#8722;2.3 kcal/mol of cycles*
+
+Phosphate transfer to pump &#8594; shape change &#8594; ion movement &#8594; reset
+
+Could a separate ATPase drive those shape changes?
 
 @speaker-notes
 
@@ -298,13 +327,13 @@ The net change is favorable in this model. The pump takes a phosphate from ATP a
 
 @right
 
-- Food breakdown supplies the energy to remake ATP. ADP and P~i~ from ATP hydrolysis are used again.
-- Cells exchange matter and energy with their surroundings. The flow keeps pathways away from equilibrium.
-- Next time: enzymes change the barrier. Then follow carbon, electrons, and ATP through glucose breakdown.
+- Food breakdown &#8594; ATP synthesis &#8594; cell work
+- ADP + P~i~ return to ATP synthesis.
+- Matter and energy exchange sustain pathways away from equilibrium.
 
 @speaker-notes
 
-Practice page 19 returns to glutamine. Trace the energy path from food breakdown to cellular work and point out where heat leaves. Then trace ATP from synthesis to hydrolysis and ADP and phosphate back to synthesis. Before students leave, ask them to name one kind of work, what energy transfer makes it possible, and where heat goes. Return to yeast invertase in Lecture 11B with OpenStax section 6.5. Today glucose oxidation supplies energy for work. Later we'll count the carbon atoms and electrons that move and track the energy separately.
+Practice page 19 returns to glutamine. Trace the energy path from food breakdown to cellular work and point out where heat leaves. Then trace ATP from synthesis to hydrolysis and ADP and phosphate back to synthesis. Before students leave, ask them to name one kind of work, what energy transfer makes it possible, and where heat goes. Send the salt and sugar study checks to practice. Ask how an enzyme can change the rate without changing the endpoints. Return to yeast invertase in Lecture 11B with OpenStax section 6.5. Today glucose oxidation supplies energy for work. Later we'll count the carbon atoms and electrons that move and track the energy separately.
 
 === layout: section
 
@@ -316,13 +345,15 @@ Practice page 19 returns to glutamine. Trace the energy path from food breakdown
 
 @body
 
-At room temperature, NaCl dissolves spontaneously in unsaturated water. The solution cools.
+NaCl dissolves spontaneously in unsaturated water at room temperature.
 
-In this example, which term must outweigh the positive &#916;H in &#916;G = &#916;H &#8722; T&#916;S?
+The solution cools, so &#916;H > 0.
+
+&#916;G = &#916;H &#8722; T&#916;S. Which term outweighs &#916;H?
 
 => appear
 
-*T&#916;S.* Dissolution absorbs heat here. Entropy of the solution increases enough for &#916;G to be negative.
+*T&#916;S > &#916;H.* The solution's entropy rises enough for &#916;G < 0.
 
 @speaker-notes
 
@@ -338,9 +369,13 @@ Use for study or if a student asks about the signs. The conclusion assumes disso
 
 @right
 
-- Building sugar from CO~2~ and H~2~O is endergonic under standard biochemical conditions. Light drives photosynthesis.
-- Oxidizing glucose to CO~2~ and H~2~O is exergonic. Cells capture part of the free-energy drop for work.
-- Practice the sign and the coupling calculation on page 19.
+- Build sugar from CO~2~ and H~2~O. Endergonic under standard biochemical conditions. Driven by light.
+- Oxidize glucose to CO~2~ and H~2~O. Exergonic. Some free energy goes to cell work.
+- Practice the sign and coupling calculation on page 19.
+
+@speaker-notes
+
+Light drives photosynthesis. Cells capture part of the free-energy drop in glucose oxidation for work.
 
 === layout: bookend
 
@@ -348,10 +383,10 @@ Use for study or if a student asks about the signs. The conclusion assumes disso
 
 @body
 
-- Energy is conserved as it changes form or leaves the cell as heat.
-- A cell can build order while total entropy (cell plus surroundings) rises.
-- The sign of &#916;G gives net direction. The activation barrier affects speed.
-- ATP transfers phosphate to the ion pump, changing its shape. Negative net &#916;G favors the coupled process.
+- Energy is conserved when it changes form or leaves the cell as heat.
+- Cell order can rise as entropy rises for the cell and surroundings combined.
+- &#916;G predicts net direction. The activation barrier affects speed.
+- ATP transfers phosphate to the pump, changing its shape. Negative net &#916;G favors coupled transport.
 - Track carbon, electrons, and ATP separately.
 
 === layout: theend

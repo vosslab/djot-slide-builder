@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="555" height="172" viewBox="0 0 555 172"
+     role="img" aria-labelledby="samples-title samples-desc">
+  <title id="samples-title">Observations from three separate cell samples</title>
+  <desc id="samples-desc">Left, a cell shrinks into several pieces, each bounded by a continuous membrane. Middle, a swollen cell has a break in its outer membrane. Right, the lysosome in a surviving cell recycles cargo.</desc>
+  <metadata>Original BIOL 301 course illustration. Fictional observations shown schematically.</metadata>
+
+  <path d="M184 12V150 M371 12V150" fill="none" stroke="#c0c7cf" stroke-width="2"/>
+
+  <g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" font-size="24" fill="#25263a"
+     text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+    <g id="shrunken-fragments">
+      <g id="continuous-fragment-membranes" fill="#ead6f0" stroke="#59416e" stroke-width="4">
+        <path d="M27 49 C21 34 32 22 46 22 C61 20 74 28 75 42 C77 57 66 68 52 70 C40 72 31 64 27 49Z"/>
+        <path d="M82 69 C79 55 88 47 101 47 C116 45 127 55 126 67 C125 79 114 86 101 87 C91 88 83 81 82 69Z"/>
+        <path d="M117 25 C121 16 131 14 140 18 C149 21 153 29 147 37 C142 44 134 46 125 42 C117 38 113 33 117 25Z"/>
+      </g>
+      <g id="fragment-contents" fill="#59416e">
+        <path d="M39 42 Q47 35 57 41 Q63 47 54 52 Q45 57 39 51Z"/>
+        <circle cx="103" cy="66" r="5"/>
+        <circle cx="133" cy="31" r="4"/>
+      </g>
+      <text x="92" y="117">Shrinks into</text>
+      <text x="92" y="143" font-weight="700">sealed pieces</text>
+    </g>
+
+    <g id="swollen-cell">
+      <path id="broken-plasma-membrane"
+            d="M327 37 L336 34 L334 27 L343 26 C330 11 312 8 290 8 C263 5 227 12 214 37 C200 66 222 88 252 92 C281 97 330 91 343 73 L335 72 L337 66 L329 63"
+            fill="none" stroke="#375b70" stroke-width="4"/>
+      <ellipse cx="264" cy="49" rx="23" ry="17" fill="#b8c9dc" stroke="#4c5e7f" stroke-width="3"/>
+      <g id="swollen-cell-contents" fill="#4c5e7f">
+        <circle cx="306" cy="44" r="4"/>
+        <circle cx="301" cy="69" r="4"/>
+      </g>
+      <text x="277" y="117">Swells, then</text>
+      <text x="277" y="143" font-weight="700">ruptures</text>
+    </g>
+
+    <g id="surviving-cell">
+      <path id="intact-plasma-membrane"
+            d="M403 52 C401 29 423 16 451 15 C484 13 510 25 518 42 C529 68 505 86 474 89 C438 93 404 81 403 52Z"
+            fill="#d7ecf0" stroke="#375b70" stroke-width="4"/>
+      <ellipse cx="438" cy="49" rx="17" ry="13" fill="#b8c9dc" stroke="#4c5e7f" stroke-width="3"/>
+      <g id="lysosome-and-cargo">
+        <circle cx="483" cy="50" r="19" fill="#f8dfab" stroke="#755526" stroke-width="3"/>
+        <g fill="#755526">
+          <path d="M471 48l5-6 7 3-1 7-8 2Z"/>
+          <circle cx="489" cy="43" r="2.5"/>
+          <circle cx="491" cy="54" r="3.5"/>
+          <circle cx="481" cy="59" r="2.5"/>
+        </g>
+      </g>
+      <path id="lysosome-leader" d="M483 70v8l-18 17" fill="none" stroke="#755526" stroke-width="2.5"/>
+      <text x="463" y="117">Lysosome</text>
+      <text x="463" y="142">recycles cargo</text>
+      <text x="463" y="167" font-weight="700">Cell survives</text>
+    </g>
+  </g>
+</svg>

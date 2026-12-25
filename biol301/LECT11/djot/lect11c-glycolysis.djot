@@ -37,14 +37,15 @@ OpenStax, _Biology 2e_, sections 7.1-7.2.
 
 @body
 
-One 6-carbon glucose becomes two 3-carbon GAP molecules. The cell spends 2 ATP before the split. Each GAP later yields 2 ATP and 1 NADH.
+1 glucose (6 C) &#8594; 2 GAP (3 C each)
 
-- For one glucose, how many ATP are formed? What is the net gain?
-- Write your ledger (1 minute). Compare or revise solo (1 minute).
+- Before the split, spend 2 ATP.
+- Each GAP yields 2 ATP and 1 NADH.
+- ATP formed per glucose? Net ATP?
 
 @speaker-notes
 
-Collect predictions and return to them after the pathway. Both branches make 4 ATP total. Subtract the 2 invested to get 2 net ATP. Each branch makes 1 NADH, so 2 NADH carry electrons away. All six carbons end up in two 3-carbon pyruvate molecules. Heat transfers energy. The carbon stays in the molecules.
+Give students a minute to write both ATP counts. Give another minute to compare or revise on their own. Collect predictions and return to them after the pathway. Both branches make 4 ATP total. Subtract the 2 invested to get 2 net ATP. Each branch makes 1 NADH, so 2 NADH carry electrons away. All six carbons end up in two 3-carbon pyruvate molecules. Heat transfers energy. The carbon stays in the molecules.
 
 === layout: one-panel
 
@@ -54,11 +55,11 @@ Collect predictions and return to them after the pathway. Both branches make 4 A
 
 | Per glucose | Investment and split | Payoff |
 | --- | --- | --- |
-| Carbon | 6 C becomes two 3 C GAP | Two 3 C pyruvate |
-| Electron carriers | NAD+ enters later | 2 NADH formed |
-| ATP | 2 used | 4 formed; 2 net |
+| Carbon | 6 C &#8594; two 3 C GAP | Two 3 C pyruvate |
+| Electron carriers | NAD^+^ enters at payoff | 2 NADH formed |
+| ATP | 2 used | 4 formed, 2 net |
 
-We will build this ledger and test it with three glucose molecules.
+We'll test this ledger with 3 glucose.
 
 === layout: section
 
@@ -93,9 +94,13 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 {table-style=standard}
 | Stage | What changes |
 | --- | --- |
-| Glycolysis | Glucose becomes two pyruvate molecules |
-| Pyruvate oxidation and citric acid cycle | Pyruvate becomes acetyl-CoA, then acetyl-CoA is oxidized in the cycle |
-| Oxidative phosphorylation | Electron transfer drives most ATP synthesis |
+| Glycolysis | Glucose &#8594; 2 pyruvate |
+| Pyruvate oxidation and citric acid cycle | Pyruvate &#8594; acetyl-CoA. Cycle oxidizes the acetyl group. |
+| Oxidative phosphorylation | Electron transfer powers most ATP synthesis |
+
+@speaker-notes
+
+Use at most 90 seconds across the respiration preview through the yield figure. Locate glycolysis, name where the carbon and electrons go next, and point to the split in the yield figure. Save the full accounting for the ledger work. Use the redox refresh to follow one electron transfer to NADH.
 
 === layout: one-panel
 @body
@@ -126,7 +131,7 @@ Original BIOL 301 course illustration.
 - Oxidation is loss of electrons (LEO).
 - Reduction is gain of electrons (GER).
 
-In the next reaction, identify the substance that loses electrons.
+Who loses electrons in the next reaction?
 
 === layout: big-image
 
@@ -136,7 +141,7 @@ In the next reaction, identify the substance that loses electrons.
 
 @caption
 
-The organic substrate loses electrons and is oxidized. NAD^+^ accepts them and is reduced to NADH.
+Organic substrate loses electrons. NAD^+^ accepts them &#8594; NADH.
 
 @citation
 
@@ -147,9 +152,13 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-- NAD^+^ is a coenzyme that accepts electrons from organic compounds.
-- NAD^+^ acts as an oxidizing agent in respiration because it accepts electrons.
-- NADH carries those high-energy electrons to the electron transport chain. Their transfer releases energy that helps power ATP synthesis. NADH is an electron carrier, not ATP.
+- *NAD^+^* &nbsp; Coenzyme and electron acceptor
+- *NADH* &nbsp; Carrier of high-energy electrons
+- Electron transfer helps power ATP synthesis.
+
+@speaker-notes
+
+NAD^+^ oxidizes organic compounds by accepting their electrons. In respiration, NADH carries those electrons to the transport chain. Their transfer releases energy the cell uses to make ATP.
 
 === layout: section
 
@@ -161,13 +170,14 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-- Glycolysis is the first step in energy production from glucose
-  - Specifically, it converts glucose into 2 pyruvate molecules
-- Central energy-yielding pathway
-  - Overlaps with pyruvate &#8594; glucose pathway
-- Provides precursors for many biosynthetic pathways
-- Illustrates enzyme catalysis and regulatory mechanisms
-- Dysregulation of glycolysis is associated with many diseases, including diabetes and cancer.
+Glucose &#8594; 2 pyruvate
+
+- First stage of energy harvest from glucose
+- ATP, NADH, and biosynthetic precursors
+
+@speaker-notes
+
+Introduce glycolysis in one sentence as the route from glucose to two pyruvate, with energy transferred to ATP and NADH. Continue to the first reaction. If the class asks about connections, several reactions overlap with the pathway from pyruvate back to glucose. Glycolysis gives us examples of enzyme catalysis and regulation. Dysregulation is associated with diseases including diabetes and cancer.
 
 === layout: one-panel
 @body
@@ -189,6 +199,10 @@ Original BIOL 301 course illustration. Reading in [OpenStax, *Biology 2e*, Secti
 
 OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
+@speaker-notes
+
+Follow reaction arrows 1 to 3 from glucose through G6P and F6P to F1,6BP. Map both products of reaction 4. One is already GAP. Reaction 5 turns DHAP into a second GAP. Have students follow the carbons from each half into their own GAP molecule before comparing the two PFK conditions.
+
 === layout: one-panel
 
 # Phosphofructokinase Regulates Glycolysis
@@ -197,13 +211,13 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 ![At the catalytic site of PFK, ATP donates a phosphate to fructose 6-phosphate. Excess ATP also binds a separate allosteric site, weakening fructose 6-phosphate binding.](assets/lect11c-glycolysis/pfk-atp-roles.drawn.svg)
 
-Step 3 is the main control point. Both cells have enough ATP for catalysis. Hold other conditions equal.
+Step 3 is the main control point. Both cells have enough ATP for catalysis. Other conditions equal.
 
-Predict which cell has faster PFK, one rich in ATP or one with less ATP and more ADP. Use the figure to explain ATP's two roles.
+*A* has high ATP. *B* has less ATP and more ADP. Which has faster PFK? Explain ATP's two roles using the figure.
 
 => appear
 
-The high-demand cell has faster PFK. More ADP is the clue. ATP donates phosphate. Excess ATP binds a second site and weakens sugar binding.
+*B is faster.* More ADP signals demand. ATP donates phosphate. Excess ATP binds a second site and weakens sugar binding.
 
 @citation
 
@@ -219,13 +233,13 @@ Point to the catalytic site for the second ATP investment. Give 20 seconds to wr
 
 @body
 
-- Predict the first-half ledger: glucose + ?? &#8594; 2 GAP + ??
-- Record the carbon and ATP/ADP totals before the answer appears.
+- Glucose + ?? &#8594; 2 GAP + ??
+- Predict the carbon and ATP/ADP totals.
 
 => appear
-- Glucose + 2 ATP &#8594; 2 GAP + 2 ADP.
-- This ledger tracks only carbon and ATP/ADP. It leaves protons unbalanced.
-- Steps 1 and 3 use 2 ATP. All 6 carbons are now in two 3-carbon GAP molecules. No payoff ATP has formed yet. Both GAP molecules continue through the pathway.
+- Glucose + 2 ATP &#8594; 2 GAP + 2 ADP
+- Carbon and ATP/ADP only. Protons unbalanced.
+- Steps 1 and 3 spend ATP. Both 3 C GAP continue. 0 payoff ATP so far.
 
 === layout: one-panel
 
@@ -236,6 +250,10 @@ Point to the catalytic site for the second ATP investment. Give 20 seconds to wr
 @citation
 
 OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Both copies of GAP take reactions 6 to 10, one copy per half of the original glucose. Trace GAP to 1,3-BPG, 3-PG, 2-PG, PEP, and pyruvate. Point to the NADH step and the two ATP transfers along the way. Slide 24 lets students reconstruct the first two arrows of this phase from structures.
 
 === layout: one-panel
 @body
@@ -282,11 +300,11 @@ Original BIOL 301 course illustration. Reading in [OpenStax, *Biology 2e*, Secti
 
 @bottom-right
 
-Write the abbreviations in pathway order with arrows between them. Circle the arrow where NADH forms.
+Order the abbreviations with arrows. Circle the NADH-forming arrow.
 
 => appear
 
-GAP &#8594; 1,3-BPG &#8594; 3-PG. NADH forms as GAPDH oxidizes GAP to 1,3-BPG.
+[GAP &#8594; 1,3-BPG]{underline=true} &#8594; 3-PG. GAPDH oxidizes GAP and makes NADH.
 
 @citation
 
@@ -313,9 +331,9 @@ Reveal the order. GAP loses electrons. NAD^+^ accepts them and becomes NADH. NAD
 | Payoff phase | 0 | 4 | 2 | 2 |
 | Overall totals | 2 | 4 | 2 | 2 |
 
-- Net ATP gain: 4 formed - 2 used = 2 ATP.
-- Carbon: glucose &#8594; 2 pyruvate. Water is also formed.
-- Carrier balance: 2 NAD^+^ + 4 e^-^ + 4 H^+^ &#8594; 2 NADH + 2 H^+^.
+- 4 ATP formed - 2 used = *2 net ATP*
+- Glucose &#8594; 2 pyruvate. Water also forms.
+- 2 NAD^+^ + 4 e^-^ + 4 H^+^ &#8594; 2 NADH + 2 H^+^
 
 === layout: one-panel
 
@@ -323,13 +341,19 @@ Reveal the order. GAP loses electrons. NAD^+^ accepts them and becomes NADH. NAD
 
 @body
 
-A lab team tracks 3 glucose molecules entering glycolysis. A student says: "The 6 ATP invested plus the 12 ATP formed means 18 net ATP." Correct the claim. For all 3 glucose, show ATP used, ATP formed, net ATP, NADH formed, and pyruvate formed. Why do you subtract the ATP investment?
+A lab team tracks *3 glucose* through glycolysis.
 
-Write all five totals (3 min). Compare with a partner, or check each total solo (3 min). Revise one line (2 min).
+A student claims "6 ATP invested + 12 ATP formed = 18 net ATP."
+
+Fill all five totals to correct the claim. Why subtract the ATP investment?
+
+| ATP used | ATP formed | Net ATP | NADH formed | Pyruvate formed |
+| --- | --- | --- | --- | --- |
+| ? | ? | ? | ? | ? |
 
 @speaker-notes
 
-Ask every student to write the five totals before pairing. Listen for students who add ATP used to ATP formed. Ask them why the ATP investment is subtracted. This activity takes 8 minutes.
+Give students 3 minutes to write the five totals, then 3 minutes to compare or check their own totals. Use the last 2 minutes to revise one line. Listen for students who add ATP used to ATP formed. Ask them why the ATP investment is subtracted. Keep 2 minutes after the activity for the feedback slide.
 
 === layout: stacked-panels
 
@@ -358,19 +382,20 @@ Have students revise their first line. Subtract the 6 ATP because the cell spent
 
 @body
 
-A model starts with one glucose and spends 2 ATP. Only one GAP branch completes the payoff reactions. Assume it makes 2 ATP, 1 NADH, and 1 pyruvate. The other GAP remains unprocessed.
+Model the payoff from 1 glucose. Spend 2 ATP.
 
-- What are the net ATP and carbon products in this model?
-- Write a prediction (1 minute). Compare or revise solo (1 minute).
+- One GAP completes payoff &#8594; 2 ATP, 1 NADH, 1 pyruvate.
+- The other GAP stays unprocessed.
+- Predict net ATP and carbon products.
 
 => appear
 
-- 2 ATP formed - 2 used = 0 net ATP. One NADH forms.
-- One 3-carbon pyruvate and one 3-carbon GAP retain all 6 carbons.
+- 2 ATP formed - 2 used = *0 net ATP*. 1 NADH forms.
+- 1 pyruvate (3 C) + 1 GAP (3 C) account for all 6 carbons.
 
 @speaker-notes
 
-This is a bookkeeping model, not a claim that cells normally stop exactly one branch. Ask where the remaining three carbons went before revealing the answer.
+Give students a minute to write both predictions and another minute to compare or revise on their own. We stop exactly one branch here to keep track of the ATP and carbons. Ask where the remaining three carbons went before revealing the answer.
 
 === layout: section
 
@@ -378,7 +403,7 @@ This is a bookkeeping model, not a claim that cells normally stop exactly one br
 
 @speaker-notes
 
-Assign the next Study Route for quiz preparation. It covers the redox review, all ten glycolysis steps, and structure matching. For the live close, jump to Key Takeaways on slide 105.
+Keep the quiz assignment. The study route has the detailed reaction figures, a drawing task for all 11 molecule types, and structure matching and keys on 97–102. Jump to slide 95 for the live trace, use 96 to check it, then jump to Key Takeaways on 105.
 
 === layout: section
 
@@ -386,7 +411,7 @@ Assign the next Study Route for quiz preparation. It covers the redox review, al
 
 @speaker-notes
 
-These are the full redox review, individual pathway steps, and molecule-matching activity for independent study. Jump to Key Takeaways on slide 105 for the live close.
+The redox review and individual reaction figures are for independent study. The live route jumps from 29 to the trace on 95, checks it on 96, then jumps to Key Takeaways on 105. Use 97–102 to practice and check the structures on your own.
 
 === layout: one-panel
 hidden: true
@@ -408,7 +433,7 @@ hidden: true
 
 OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-=== layout: one-panel
+=== layout: reference
 
 # *Redox Energy*
 
@@ -440,9 +465,9 @@ In an oxidation-reduction (*redox*) reaction, electrons transfer between reactan
 
 ## X e^-^ + Y &#8594; X + Y e^-^
 
-X e^-^ means that X carries the electron we are tracking.
+X e^-^ is X carrying the tracked electron.
 
-Before the next slide, mark the electron on each side and trace its path with an arrow.
+Mark the electron on both sides. Trace it with an arrow.
 
 === layout: one-panel
 
@@ -688,12 +713,11 @@ Recall the flavin from the previous slides. Ask students to find where FAD accep
 
 @body
 
-- Cellular respiration has three stages\:
-  - *Glycolysis* (breaks down glucose into two molecules of pyruvate)
-  - *Pyruvate oxidation and the citric acid cycle* (pyruvate becomes acetyl-CoA, which enters the cycle)
-  - *Oxidative phosphorylation* (accounts for most of the ATP synthesis) &#8211; includes the electron transport chain and chemiosmosis
+- *Glycolysis* &nbsp; Glucose &#8594; 2 pyruvate
+- *Pyruvate oxidation and the citric acid cycle* &nbsp; Pyruvate &#8594; acetyl-CoA &#8594; cycle
+- *Oxidative phosphorylation* &nbsp; Electron transport chain and chemiosmosis. Most ATP forms here.
 
-Name the molecule passed from each stage to the next.
+Which molecule passes from each stage to the next?
 
 === layout: one-panel
 @body
@@ -1025,14 +1049,25 @@ Original BIOL 301 course illustration.
 
 === layout: one-panel
 
-# *Glycolysis Activity*
+# *Rebuild Glycolysis*
 
 @body
 
-- Draw and label all 11 glycolysis molecules on your own. Show their order and the DHAP-to-GAP branch.
-- Check your order on slide 96. Match the structures on slides 97–99, then check your drawings against the keys on slides 100–102.
-- Count carbons and phosphates. Work backward from pyruvate if you get stuck.
-- Infer omitted hydrogens on carbon and oxygen from the bonds and charges shown.
+## In class
+
+- Trace one glucose using all 11 names.
+- Number reactions 1-10. Repeat shared numbers on both paths.
+- Tag split products A and B. Carry both tags to pyruvate.
+
+*Bank* &nbsp; PEP, F6P, 3-PG, glucose, DHAP, 1,3-BPG, G6P, pyruvate, 2-PG, GAP, F1,6BP
+
+*Quiz study* &nbsp; Draw and label all 11 structures. Count carbons and phosphates. Infer omitted H from bonds and charges. Check order (96) and structures (97-102).
+
+@speaker-notes
+
+Give 90 seconds to rebuild the path individually. The bank names molecule types. The arrows are numbered by reaction, with the same number on each copy of a shared reaction. A and B tag the two sets of carbons, so the same abbreviation can appear on both routes. After 60 seconds, cue students to recall the two separate ATP investments and to check that both halves of glucose have a route into the payoff. Give 60 seconds to compare with a neighbor or check solo. Ask where the tags first share the same molecule name. Advance to 96 only after everyone has a chance to commit.
+
+For independent quiz preparation, draw and label each of the 11 entire structures. Use 96 to check order. Match the structures on 97–99 first, then use 100–102 to check the drawings. The study sheets write 1,3BPG, PG3, and PG2 for 1,3-BPG, 3-PG, and 2-PG. Work backward from pyruvate if stuck. Count carbons and phosphates and infer hydrogens on carbon and oxygen from the bonds and charges.
 
 === layout: one-panel
 
@@ -1040,13 +1075,15 @@ Original BIOL 301 course illustration.
 
 @body
 
-1. Glucose &#8594; 2. G6P &#8594; 3. F6P &#8594; 4. F1,6BP
+![One six-carbon glucose passes through G6P, F6P, and F1,6BP in reactions 1–3. Reaction 4 splits F1,6BP into two three-carbon molecules, GAP on path A and DHAP on path B. Reaction 5 converts DHAP to a second GAP. Each GAP then passes through 1,3-BPG, 3-PG, 2-PG, and PEP to its own three-carbon pyruvate in reactions 6–10.](assets/lect11c-glycolysis/glycolysis-two-trioses.drawn.svg)
 
-4. F1,6BP splits into 5. DHAP + 6. GAP.
+Trace A and B. Reaction numbers here, molecule numbers on 100-102.
 
-5. DHAP isomerizes to a second 6. GAP. Both GAP molecules continue.
+@speaker-notes
 
-6. GAP &#8594; 7. 1,3BPG &#8594; 8. PG3 &#8594; 9. PG2 &#8594; 10. PEP &#8594; 11. Pyruvate
+Use 90 seconds to check and revise. The arrows carry the reaction numbers and each dot represents one carbon. Trace reaction 1 from glucose to G6P, 2 from G6P to F6P, and 3 from F6P to F1,6BP. At reaction 4 follow both arrows from the same six-carbon sugar to direct GAP (A) and DHAP (B), each with three carbons. Only DHAP takes reaction 5, becoming a second GAP. The paths now share a molecule type and still carry two separate sets of carbons. Tags can be reversed if they are consistent.
+
+For each GAP, reaction 6 makes 1,3-BPG, 7 makes 3-PG, 8 makes 2-PG, 9 makes PEP, and 10 makes pyruvate. Point to both pyruvates and count three carbons in each. Show how to write A and B over one shared sequence to record both copies. Ask, "Suppose I draw a step 5 arrow on both routes. Which arrow do I erase?" Erase the one on the direct GAP route. Ask students to circle the direct GAP from step 4, pencil in any missing route, and correct one out-of-order arrow. Jump to 105. The structure matching and keys on 97–102 are for study.
 
 === layout: four-panels
 
@@ -1232,7 +1269,7 @@ Compare each structure with your drawing.
 
 # Summary
 
-=== layout: one-panel
+=== layout: reference
 
 # Summary
 
@@ -1250,10 +1287,10 @@ Compare each structure with your drawing.
 @body
 
 - Ten reactions turn one glucose into two pyruvate.
-- Glycolysis spends 2 ATP and makes 4. The net gain is 2 ATP per glucose.
-- Two GAP molecules give electrons to NAD^+^, forming 2 NADH per glucose.
-- PFK uses ATP in step 3. Excess ATP inhibits PFK. More ADP can signal high ATP demand.
-- Enolase makes PEP (step 9). Pyruvate kinase uses PEP to make ATP (step 10).
+- Per glucose, glycolysis spends 2 ATP and makes 4. Net gain is 2 ATP.
+- Two GAP molecules donate electrons to NAD^+^, making 2 NADH per glucose.
+- *Step 3* PFK uses ATP. Excess ATP inhibits PFK. More ADP can signal high ATP demand.
+- *Step 9* Enolase makes PEP. *Step 10* Pyruvate kinase uses PEP to make ATP.
 
 === layout: theend
 

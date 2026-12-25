@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="416" viewBox="0 0 1040 416" role="img" aria-labelledby="bilayer-title bilayer-description">
+  <title id="bilayer-title">Saturated and cis-unsaturated model bilayers</title>
+  <desc id="bilayer-description">In each cross section, two rows of round heads face water on opposite sides, and two tails per head point inward. The saturated patch has straight tails in closely spaced rows. The cis-unsaturated patch has more space between heads, with one kinked tail and one straight tail per head. A dark center dot marks an upper-row head in each patch.</desc>
+
+  <defs>
+    <g id="bilayer-environment">
+      <rect x="0" y="78" width="484" height="304" rx="12" fill="#e4f2f7"/>
+      <rect x="0" y="146" width="484" height="168" fill="#fbefdc"/>
+    </g>
+
+    <circle id="bilayer-head" r="14" fill="#f1bd55" stroke="#744d16" stroke-width="2.8"/>
+    <circle id="bilayer-head-mark" r="5" fill="#19324a"/>
+
+    <!-- Each tail centerline is approximately 67 units long. -->
+    <g id="bilayer-saturated-lipid">
+      <path d="M-7 11 V78 M7 11 V78" fill="none" stroke="#3c6276" stroke-width="5" stroke-linecap="round"/>
+      <use href="#bilayer-head"/>
+    </g>
+    <g id="bilayer-cis-lipid">
+      <path d="M-7 11 L-9 78 M7 11 V40 L27.5 72" fill="none" stroke="#3c6276" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <use href="#bilayer-head"/>
+    </g>
+  </defs>
+
+  <g id="bilayer-saturated-patch" transform="translate(18 0)">
+    <text x="242" y="47" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="30" font-weight="700" fill="#19324a">Saturated</text>
+    <use href="#bilayer-environment"/>
+    <g transform="translate(0 146)">
+      <use href="#bilayer-saturated-lipid" x="21"/>
+      <use href="#bilayer-saturated-lipid" x="61"/>
+      <use href="#bilayer-saturated-lipid" x="101"/>
+      <use href="#bilayer-saturated-lipid" x="141"/>
+      <use href="#bilayer-saturated-lipid" x="181"/>
+      <use href="#bilayer-saturated-lipid" x="221"/>
+      <use href="#bilayer-saturated-lipid" x="261"/>
+      <use href="#bilayer-saturated-lipid" x="301"/>
+      <use href="#bilayer-saturated-lipid" x="341"/>
+      <use href="#bilayer-saturated-lipid" x="381"/>
+      <use href="#bilayer-saturated-lipid" x="421"/>
+      <use href="#bilayer-saturated-lipid" x="461"/>
+      <use href="#bilayer-head-mark" x="221"/>
+    </g>
+    <g transform="translate(0 314) scale(1 -1)">
+      <use href="#bilayer-saturated-lipid" x="27"/>
+      <use href="#bilayer-saturated-lipid" x="67"/>
+      <use href="#bilayer-saturated-lipid" x="107"/>
+      <use href="#bilayer-saturated-lipid" x="147"/>
+      <use href="#bilayer-saturated-lipid" x="187"/>
+      <use href="#bilayer-saturated-lipid" x="227"/>
+      <use href="#bilayer-saturated-lipid" x="267"/>
+      <use href="#bilayer-saturated-lipid" x="307"/>
+      <use href="#bilayer-saturated-lipid" x="347"/>
+      <use href="#bilayer-saturated-lipid" x="387"/>
+      <use href="#bilayer-saturated-lipid" x="427"/>
+      <use href="#bilayer-saturated-lipid" x="467"/>
+    </g>
+  </g>
+
+  <g id="bilayer-cis-patch" transform="translate(538 0)">
+    <text x="242" y="47" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="30" font-weight="700" fill="#19324a">Cis-unsaturated</text>
+    <use href="#bilayer-environment"/>
+    <g transform="translate(0 146)">
+      <use href="#bilayer-cis-lipid" x="26"/>
+      <use href="#bilayer-cis-lipid" x="78"/>
+      <use href="#bilayer-cis-lipid" x="130"/>
+      <use href="#bilayer-cis-lipid" x="182"/>
+      <use href="#bilayer-cis-lipid" x="234"/>
+      <use href="#bilayer-cis-lipid" x="286"/>
+      <use href="#bilayer-cis-lipid" x="338"/>
+      <use href="#bilayer-cis-lipid" x="390"/>
+      <use href="#bilayer-cis-lipid" x="442"/>
+      <use href="#bilayer-head-mark" x="234"/>
+    </g>
+    <g transform="translate(484 314) scale(-1 -1)">
+      <use href="#bilayer-cis-lipid" x="27"/>
+      <use href="#bilayer-cis-lipid" x="79"/>
+      <use href="#bilayer-cis-lipid" x="131"/>
+      <use href="#bilayer-cis-lipid" x="183"/>
+      <use href="#bilayer-cis-lipid" x="235"/>
+      <use href="#bilayer-cis-lipid" x="287"/>
+      <use href="#bilayer-cis-lipid" x="339"/>
+      <use href="#bilayer-cis-lipid" x="391"/>
+      <use href="#bilayer-cis-lipid" x="443"/>
+    </g>
+  </g>
+</svg>

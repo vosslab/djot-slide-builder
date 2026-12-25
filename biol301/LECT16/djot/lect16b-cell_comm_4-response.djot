@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-In this model, two cells receive the same brief epinephrine pulse. The table shows when each readout returns to baseline after the pulse ends.
+Same brief epinephrine pulse. Time from pulse end to baseline.
 
 {table-style=standard}
 | Readout | Cell A | Cell B |
@@ -27,12 +27,11 @@ In this model, two cells receive the same brief epinephrine pulse. The table sho
 | Cytosolic cAMP | 20 sec | 90 sec |
 | Glycogen breakdown rate | 30 sec | 100 sec |
 
-Which step in the pathway is the first to show different return times? Circle a readout and write one
-reason. *30 sec alone, 30 sec to compare or check.*
+Circle the first readout with different return times. Give one reason.
 
 @speaker-notes
 
-These data are made up for class. Define baseline as the level before the pulse. Ask which step in the pathway first shows a difference in the table. Read each row aloud if needed. Pause here in the recording, then reveal the next slide.
+These data are made up for class. Define baseline as the level before the pulse. Ask which step in the pathway first shows a difference in the table. Give 30 seconds alone and 30 seconds to compare or check. Read each row aloud if needed. Pause here in the recording, then reveal the next slide.
 
 === layout: two-panels
 
@@ -44,14 +43,16 @@ These data are made up for class. Define baseline as the level before the pulse.
 
 @right
 
-Both receptors reset at 10 sec. cAMP is the first readout with different return times.
+Both receptors reset at 10 sec. cAMP differs first.
 
-Match starting cAMP, then stop production in both cells. Which supports slower removal in B? A slower drop in B or matching drops?
+Equal starting cAMP. Stop production in both cells.\
+Which supports slower removal in B?\
+Slower drop in B or matching drops?
 
 => appear
 
-- A slower drop in B. Matching drops leave longer production possible.
-- Phosphodiesterases break down cAMP. Phosphatases remove target phosphates.
+- Slower drop in B. Matching drops still allow longer production.
+- Phosphodiesterase clears cAMP. Phosphatase removes target phosphates.
 
 @citation
 
@@ -67,9 +68,9 @@ Read the dot plot from the top row to the bottom in pathway order. Cell B keeps 
 
 @body
 
-- Compare a change in cytoplasmic enzyme activity with a change in gene expression.
-- Find a cascade step where one molecule acts on many targets.
-- Predict how different cells could respond to the same signal.
+- Compare cytoplasmic enzyme activity and gene expression as responses.
+- Find where one molecule acts on many targets.
+- Predict how different cells may respond to one signal.
 - Compare when pathway steps return to baseline.
 - Explain how cells end a response.
 
@@ -91,9 +92,8 @@ Original BIOL 301 course illustration.
 
 @right
 
-- In the three boxes, write *reception*, *transduction*, and *response*.
-- Point to the signaling molecule, the receptor, the relay molecules, and the cellular response.
-- Work solo for 45 seconds. Use 15 seconds to check one link with a partner or revise it solo.
+- Label the boxes *reception*, *transduction* and *response*.
+- Point to the signal, receptor, relay molecules and response.
 
 @speaker-notes
 Give students 45 seconds to label the three boxes and point to all four features on their own. Give them 15 seconds to check one link with a partner or revise it solo. Label ligand binding at the membrane as reception and the intracellular relay as transduction. Label the endpoint as the cellular response. Then show the labeled diagram on the next slide.
@@ -106,7 +106,7 @@ Give students 45 seconds to label the three boxes and point to all four features
 
 @caption
 
-The ligand binds its receptor at the membrane. Relay proteins carry the message to the target that produces the response.
+Ligand binds at membrane &rarr; relay proteins &rarr; target response
 
 @citation
 
@@ -120,7 +120,7 @@ Original BIOL 301 course illustration.
 
 @caption
 
-Activated G proteins turn on adenylyl cyclase. The cyclase makes many cAMP molecules. cAMP activates protein kinase A.
+Active G protein &rarr; adenylyl cyclase &rarr; many cAMP molecules &rarr; active PKA
 
 @citation
 
@@ -134,11 +134,18 @@ Original BIOL 301 course illustration.
 
 @caption
 
-Successive kinase activation amplifies the signal and produces many active glycogen phosphorylase molecules.
+cAMP is back at baseline. Glycogen breakdown stays high.\
+Pick a phosphorylated target. How could resetting it slow breakdown?
 
 @citation
 
 Original BIOL 301 course illustration.
+
+@speaker-notes
+
+Use the cascade explanation time for the reset check. Point out that each kinase can phosphorylate many target molecules. Give 20 seconds to pick a target and write an enzyme, a chemical change, and its effect. Give 10 seconds to compare with a partner or check the phosphate marks. Pause the recording before the oral key.
+
+Take 15 seconds to give feedback and let students revise one link. A protein phosphatase removes the activating phosphate from glycogen phosphorylase. With less active glycogen phosphorylase, the breakdown rate falls. A phosphatase can also remove activating phosphates from an upstream kinase, which reduces new phosphorylation farther down the pathway. Ask students to connect the loss of the activating phosphate to the rate change. The previous cAMP test tracks messenger removal. Phosphodiesterase hydrolyzes cAMP to AMP. A protein phosphatase resets a different step.
 
 === layout: one-panel
 
@@ -146,14 +153,12 @@ Original BIOL 301 course illustration.
 
 @body
 
-In the glycogen pathway, active adenylyl cyclase makes cAMP. Glycogen phosphorylase helps release glucose 1-phosphate.
+Active adenylyl cyclase makes cAMP. Glycogen phosphorylase helps release glucose 1-phosphate.
 
-Pick a step where one active molecule acts on many targets. Name the products or targets.
-
-*30 sec to write. 45 sec to compare or check your example.*
+Find one active molecule acting on many targets. Name the products or targets.
 
 @speaker-notes
-Ask students how the pathway reaches that large final number. Have pairs point to the first step where one active molecule affects multiple targets. Reveal the feedback before the review questions.
+Give 30 seconds to write and 45 seconds to compare or check. Ask students how the pathway reaches that large final number. Have pairs point to the first step where one active molecule affects multiple targets. Reveal the feedback before the review questions.
 
 === layout: one-panel
 
@@ -161,9 +166,9 @@ Ask students how the pathway reaches that large final number. Have pairs point t
 
 @body
 
-- One active adenylyl cyclase can make many cAMP molecules from ATP.
-- One active kinase can phosphorylate many targets.
-- At the end, active glycogen phosphorylase acts repeatedly on glycogen.
+- One active adenylyl cyclase &rarr; many cAMP from ATP
+- One active kinase &rarr; many phosphorylated targets
+- Glycogen phosphorylase &rarr; repeated action on glycogen
 
 @speaker-notes
 
@@ -175,7 +180,7 @@ Ask students to revise their example by naming the enzyme and what it acts on. H
 
 @body
 
-The same ligand binds both cells. Their pathways activate different targets.
+Same ligand binds both cells. Different targets activate.
 
 {table-style=standard}
 | Cell | Pathway target |
@@ -183,10 +188,10 @@ The same ligand binds both cells. Their pathways activate different targets.
 | A | A glycogen breakdown enzyme |
 | B | A transcription factor |
 
-What would you measure first in each cell? *Write for 30 sec. Compare or check for 45 sec.*
+What would you measure first in each cell?
 
 @speaker-notes
-Use the two model cells as examples. Accept an outcome only if the student connects it to the protein or pathway target in that cell. Invite a student to connect the answer to the opening prediction.
+Use the two model cells as examples. Give 30 seconds to write and 45 seconds to compare or check. Accept an outcome only if the student connects it to the protein or pathway target in that cell. Invite a student to connect the answer to the opening prediction.
 
 === layout: one-panel
 
@@ -194,10 +199,11 @@ Use the two model cells as examples. Accept an outcome only if the student conne
 
 @body
 
-- A. A change in the activity of an enzyme already present, or more product from glycogen.
-- B. A change in the amount of a target mRNA, followed in some cases by a protein change.
-
-The cells can read the same signal and produce different responses.
+{table-style=comparison column-widths="1,3,5"}
+| Cell | Pathway target | What to measure |
+| --- | --- | --- |
+| A | Glycogen breakdown enzyme | Change in existing enzyme activity or more glycogen breakdown product |
+| B | Transcription factor | Change in target mRNA, sometimes followed by a protein change |
 
 @speaker-notes
 
@@ -209,9 +215,11 @@ Ask what you can measure before the cell makes new protein. Transcription can st
 
 @body
 
-Recall the mating projection from Lecture 15B. In the yeast model that follows, cells without Fus3 or without a formin have disrupted polarized growth.
+Recall the yeast mating projection (15B).
 
-Name one intracellular step that could separate factor exposure from the shape change.
+Loss of Fus3 or formin disrupts polarized growth.
+
+Name one intracellular step linking mating factor exposure to shape change.
 
 @speaker-notes
 
@@ -225,7 +233,8 @@ Return to yeast and ask what has to happen inside the cell for it to change shap
 
 @caption
 
-Schematic: wild type forms a shmoo; loss of Fus3 or formin disrupts polarized growth. What links the signal to cell shape?
+Wild type forms a shmoo. Loss of Fus3 or formin disrupts polarized growth.\
+What links the signal to cell shape?
 
 @citation
 
@@ -387,7 +396,7 @@ Original BIOL 301 course illustration.
 
 ![Signals can branch to different targets, converge on a shared target, or change the output of another pathway](assets/lect16b-cell_comm_4-response/response-signal-integration.svg)
 
-A signal from one receptor can branch to two outputs. Signals from different receptors can converge on a shared target. Pathways can also change one another's output through cross-talk.
+Branch to two outputs &nbsp; · &nbsp; Converge on one target &nbsp; · &nbsp; Cross-talk changes output
 
 @citation
 
@@ -399,14 +408,12 @@ Original BIOL 301 course illustration.
 
 @left
 
-- *Scaffolding proteins* are large relay proteins to which other relay proteins are attached
-- Scaffolding proteins can make signal transduction more efficient by grouping proteins from the same pathway.
+- *Scaffolding proteins* hold relay proteins from one pathway together.
+- The group can transduce signals more efficiently.
 
 @right
 
 ![Three blue relay proteins are held together along one pink scaffold protein](assets/lect16b-cell_comm_4-response/response-scaffold-simple.svg)
-
-The scaffold holds relay proteins from one pathway close together.
 
 @citation
 
@@ -418,10 +425,10 @@ Original BIOL 301 course illustration.
 
 @body
 
-- The same signal can change enzyme activity or transcription, depending on the cell.
-- One adenylyl cyclase can make many cAMP molecules. One kinase can phosphorylate many targets.
-- In our model, receptor activity returned to baseline 10 sec after the pulse ended. cAMP took 20 sec in Cell A and 90 sec in Cell B. Test whether cAMP production or breakdown differed.
-- Phosphodiesterases break down cAMP. Phosphatases remove phosphate from proteins.
+- Same signal, different cells &rarr; enzyme activity or transcription
+- One adenylyl cyclase &rarr; many cAMP molecules. One kinase &rarr; many phosphorylated targets.
+- After our pulse ends, both receptors reset at 10 sec. cAMP takes 20 sec in A and 90 sec in B. Test cAMP production versus breakdown.
+- Phosphodiesterase breaks down cAMP. Phosphatase removes protein phosphates.
 
 === layout: theend
 

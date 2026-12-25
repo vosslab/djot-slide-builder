@@ -19,8 +19,8 @@ color-theme: genetics
 @body
 
 - Distinguish a fictional scene, a dated report, a scientific publication, and an opinion.
-- Say what each source supports and which questions it leaves open.
-- Use dated evidence to judge where the film follows biology and where it invents events.
+- Say what each source supports and what stays open.
+- Use dated evidence to judge the film's real parallels and invented events.
 
 @citation
 
@@ -32,11 +32,11 @@ OpenStax, _Biology 2e_, sections 21.1-21.3 for context.
 
 @body
 
-This lecture uses a 2020-era discussion of COVID-19 and outbreak films. Reports and estimates are historical, not current medical information.
+*COVID-19 reports and outbreak films*
 
-For each claim, ask who made it, when, what evidence supports it, and what remains uncertain.
+*Historical estimates* &emsp; Who said it? When? What supports it? What stays open?
 
-Background: OpenStax Biology 2e, Section 21.1, *Viral Evolution, Morphology, and Classification* ([textbook](https://openstax.org/details/books/biology-2e)).
+*Background* Viral evolution, form, and classification ([OpenStax Biology 2e](https://openstax.org/details/books/biology-2e), Section 21.1)
 
 @citation
 
@@ -52,11 +52,11 @@ Frame this deck as a historical media-literacy case. Do not present its dated es
 
 @body
 
-- *Epidemic*: cases exceed the expected level for a population, place, and time.
-- *Outbreak*: an epidemic, often in a smaller area.
-- *Pandemic*: an epidemic spreading across countries or continents, usually affecting many people.
+- *Epidemic* More cases than expected for that population, place, and time
+- *Outbreak* Epidemic, often in a smaller area
+- *Pandemic* Epidemic across countries or continents, usually affecting many people
 
-Headline: 40 cases. What else do you need to call it an outbreak?
+*40 cases.* What else do you need to call it an outbreak?
 
 @citation
 
@@ -72,10 +72,13 @@ Expected response: compare 40 cases with the expected level for the relevant pop
 
 @body
 
-- The film's bat-to-pig-to-person MEV-1 route is fictional.
-- SARS-CoV-2 is the virus; COVID-19 is the disease.
-- SARS-CoV-2's exact origin pathway remains unresolved; evidence does not establish direct bat-to-human transmission.
-- WHO called COVID-19 a pandemic on March 11, 2020. This is a historical classification.
+*Film virus* MEV-1 &emsp; *Real virus* SARS-CoV-2 &emsp; *Disease* COVID-19
+
+{table-style=standard}
+| WHO record | Finding |
+| --- | --- |
+| March 11, 2020 | COVID-19 characterized as a pandemic |
+| 2025 origins assessment | Exact SARS-CoV-2 origin pathway unresolved |
 
 @citation
 
@@ -83,7 +86,7 @@ WHO (March 11, 2020); WHO SAGO origins assessment (2025).
 
 @speaker-notes
 
-Keep the film's invented MEV-1 origin separate from scientific uncertainty about SARS-CoV-2 origins. Do not present the fictional plot as a confirmed zoonotic route.
+Introduce the names and date both WHO records. Save the verdict on which real event parallels the film for the closing caption check.
 
 === layout: one-panel
 
@@ -91,12 +94,15 @@ Keep the film's invented MEV-1 origin separate from scientific uncertainty about
 
 @body
 
-1. *Contagion* (2011) depicts MEV-1 spreading across borders. Its closing scene traces bat to pig to person.
-2. WHO webpage, West Africa Ebola (2014-16). 11,325 deaths, more than 28,600 reported cases.
-3. *China CDC Weekly* table, through Feb 11, 2020. 1,023 deaths among 44,672 confirmed COVID-19 cases (2.3%).
-4. Comment after a screening: "This is a good film."
+1. *_Contagion_ (2011)* &emsp; MEV-1 spreads across borders
+2. *WHO webpage* &emsp; West Africa Ebola (2014-16)\
+   11,325 deaths among >28,600 reported cases
+3. *_China CDC Weekly_* &emsp; Mainland China through Feb 11, 2020\
+   1,023 deaths among 44,672 confirmed COVID-19 cases (2.3%)
+4. *Screening comment* &emsp; "This is a good film."
 
-Sort by source type. Give a claim and limit for each. Name both outcomes and denominators. Using WHO's records on slide 5, what matches the film and what belongs to the plot?
+Sort by type. Give a claim and limit for each.\
+Name the outcome and denominator in records 2 and 3.
 
 @citation
 
@@ -104,7 +110,7 @@ Sort by source type. Give a claim and limit for each. Name both outcomes and den
 
 @speaker-notes
 
-Give students 3 minutes to sort and write their first claims. Point back to the WHO pandemic statement and origins assessment on slide 5 if they need the comparison evidence. Give them 2 minutes to compare or explain their reasoning to themselves. Advance to the key for the 2-minute revision.
+Give students 3 minutes to sort and write their first claims. Give them 2 minutes to compare or explain their reasoning to themselves. Advance to the key for the 2-minute revision.
 
 === layout: one-panel
 
@@ -115,16 +121,14 @@ Give students 3 minutes to sort and write their first claims. Point back to the 
 {table-style=standard}
 | Source type | Supported claim | Limit |
 | --- | --- | --- |
-| 1. Fictional scene | MEV-1 follows a bat-to-pig-to-person route. | A plot event |
+| 1. Fictional scene | MEV-1 spreads across borders | Film plot |
 | 2. Dated report | 11,325 deaths among >28,600 reported Ebola cases | West Africa, 2014-16 |
 | 3. Scientific publication | 1,023 deaths among 44,672 confirmed COVID-19 cases (2.3%) | Mainland China through Feb 11, 2020 |
-| 4. Opinion | The commenter liked the film. | A personal judgment |
-
-Cross-border spread is the parallel (WHO, March 11, 2020). The film scripts MEV-1's route. WHO's 2025 assessment left the SARS-CoV-2 origin route unresolved.
+| 4. Opinion | The commenter liked the film | Personal reaction |
 
 @speaker-notes
 
-Ask what gave away the source type in each record once students have committed. The scene shows the route written for the film. WHO's March 11, 2020 pandemic characterization supports the broad parallel of spread across countries. WHO's 2025 assessment leaves the exact origin of SARS-CoV-2 unresolved. The viewer's comment describes a reaction and gives no evidence about the film's biology.
+Ask what gave away the source type in each record once students have committed. The scene supports a claim about where the outbreak goes in the story. To check for a parallel, students will need a real outbreak record. Save that comparison for the closing activity. The viewer's comment describes a reaction and gives no evidence about the film's biology.
 
 WHO reported 11,325 deaths among more than 28,600 cases in the 2014-16 West Africa Ebola outbreak. Those counts depend on the population and case definition. In both numerical records the outcome is deaths. Ebola uses reported cases. The COVID-19 estimate uses confirmed cases.
 
@@ -138,13 +142,15 @@ The reports differ in source, date, population, and case definition. Those diffe
 
 @body
 
-Claim: "The 2.3% is the chance any infected person dies."
+*"The 2.3% is the chance any infected person dies."*
 
-What has changed between the report and the claim? Write one sentence, then compare (2 min).
+What changed? Restore the date, population, and denominator.
+
+Write one sentence, then compare (2 min).
 
 @speaker-notes
 
-The report counts deaths among confirmed cases, not all infections. The reported fraction and its historical setting do not support that universal claim.
+The report counts deaths among confirmed cases, not all infections. The reported fraction and its historical setting do not support that universal claim. Have students name mainland China, the report's case cutoff of February 11, 2020, and the 44,672 confirmed cases.
 
 === layout: one-panel
 
@@ -152,7 +158,13 @@ The report counts deaths among confirmed cases, not all infections. The reported
 
 @body
 
-The reported fraction uses confirmed cases in a particular place and period. It does not measure all infections or establish a fixed risk for every person.
+*Mainland China &emsp; Through Feb 11, 2020*
+
+1,023 deaths &divide; 44,672 *confirmed cases* &asymp; 2.3%
+
+@speaker-notes
+
+Ask which denominator would be needed for a share of all infections. This historical fraction describes the confirmed cases in the record, and individual risk can vary.
 
 === layout: one-panel
 
@@ -160,8 +172,13 @@ The reported fraction uses confirmed cases in a particular place and period. It 
 
 @body
 
-- Films mix biology with fictional events. Historical claims need their dates and sources.
-- Opinions can suggest questions, but are not evidence by themselves.
+- *Film* Where does biology meet fiction?
+- *Historical claim* Which source and date?
+- *Opinion* What could you check?
+
+@speaker-notes
+
+Films mix real biology with invented events. An opinion can give us a question to ask. Use dated records to evaluate historical claims.
 
 === layout: big-image
 
@@ -171,7 +188,7 @@ The reported fraction uses confirmed cases in a particular place and period. It 
 
 @caption
 
-*Did Every Age Group Look the Same?* Sketch each group's first bar (China, % of confirmed cases who died). Mark the biggest jump (60 s). Compare or check solo (60 s).
+*Did Every Age Group Look the Same?* Sketch China's bars, first in each age group. Mark the biggest jump in % of confirmed cases who died.
 
 @citation
 
@@ -194,7 +211,7 @@ outline: 76.5 55.65 17.2 2.95
 
 @caption
 
-*The Largest Jump.* Compare each group's first bar. China's case-fatality rate rose most from ages 70–79 to 80+. The overall 2.3% hides that rise. Revise (60 s).
+*The Largest Jump* China, ages 70–79 to 80+ (7.96% &rarr; 14.77%). Overall, 2.3% of confirmed cases died.
 
 @citation
 
@@ -214,11 +231,25 @@ Take 30 seconds for transfer. Ask where to look if a headline reports one percen
 
 What do you know, and how do you know it?
 
-A form, a model, a count, and a scene each support different claims. Name the evidence before extending the conclusion.
+*MEV-1 scenes tagged "Based on real events"*\
+Spread across borders &emsp; Bat &rarr; Pig &rarr; Person
+
+*WHO, March 11, 2020* &emsp; COVID-19 pandemic\
+*WHO origins assessment, 2025* &emsp; Exact SARS-CoV-2 pathway unresolved
+
+Rewrite the label. Give one line and one dated reason per scene.
+
+=> appear
+- *Spread* A real parallel across countries (WHO, March 11, 2020)
+- *Origin* A scripted route for MEV-1. Exact SARS-CoV-2 route open (WHO, 2025).
 
 @speaker-notes
 
-Invite students to return to their first image claim and name a limit. A model can represent a mechanism, but its presence on screen is not itself an observation.
+Use the film comparison formerly discussed with the sort and replace the general closing discussion. Give 40 seconds to write a line per scene. Give 20 seconds to compare or check solo that both lines cite the right WHO date. Reveal the key and give 30 seconds to revise either line.
+
+The WHO statement documents the broad pattern in COVID-19. Details of individual border crossings in the film belong to the plot. An unresolved origin in the 2025 assessment leaves room for competing possibilities without certifying or ruling out a specific chain. Ask students to replace any wording that claims WHO verified the scene or disproved a route. Return to the course question by asking what each date lets them claim.
+
+Save the separate film example on p. 63 until after this check.
 
 === layout: bookend
 
@@ -226,8 +257,8 @@ Invite students to return to their first image claim and name a limit. A model c
 
 @body
 
-- The film invents MEV-1's bat-to-pig-to-person route. WHO's 2025 assessment left the exact origin pathway for SARS-CoV-2 unresolved.
-- China CDC Weekly reported 1,023 deaths among 44,672 confirmed COVID-19 cases (2.3%) in mainland China through February 11, 2020.
+- MEV-1's bat-to-pig-to-person route is scripted. WHO's 2025 assessment left the exact SARS-CoV-2 route open.
+- China CDC Weekly, mainland China through Feb 11, 2020. Of 44,672 confirmed COVID-19 cases, 1,023 died (2.3%).
 - "This is a good film" is an opinion. Check the film's biology against evidence.
 
 === layout: theend

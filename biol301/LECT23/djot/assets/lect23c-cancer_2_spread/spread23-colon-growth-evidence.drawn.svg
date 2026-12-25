@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1040" height="405" viewBox="0 0 1040 405" role="img"
+     aria-labelledby="colon-growth-title colon-growth-description">
+  <title id="colon-growth-title">Two growths in the colon lining</title>
+  <desc id="colon-growth-description">Two matched schematic sections show the colon lumen above the epithelium and the deeper connective tissue below the basement membrane. In A, a broad patch of ring-marked cells lies entirely above the continuous membrane. In B, a narrower patch of ring-marked cells extends through a gap in the membrane and into the connective tissue.</desc>
+
+  <defs>
+    <clipPath id="section-frame">
+      <rect x="0" y="12" width="400" height="381" rx="19"/>
+    </clipPath>
+
+    <g id="normal-flat-cell">
+      <path d="M24 146 Q22 175 24 212" fill="none" stroke="#a4746e" stroke-width="1.4"/>
+      <ellipse cx="12" cy="188" rx="3.9" ry="9" fill="#906c6e" transform="rotate(-6 12 188)"/>
+    </g>
+
+    <g id="lineage-ring">
+      <circle r="7.3" fill="#fff9ec" stroke="#654018" stroke-width="2.7"/>
+      <circle r="2.4" fill="#654018"/>
+    </g>
+
+    <g id="colon-section">
+      <rect x="0" y="12" width="400" height="381" fill="#edf5f6"/>
+      <path d="M0 212 H271
+               C286 212 287 224 290 248
+               C294 295 308 317 336 317
+               C365 317 380 289 384 247
+               C387 224 390 212 400 212
+               V393 H0 Z" fill="#efe4d5"/>
+      <g fill="none" stroke="#ae927e" stroke-width="2" stroke-linecap="round" opacity=".70">
+        <path d="M13 255 Q27 244 46 251 M67 283 Q86 277 99 286 M13 327 Q27 314 46 318
+                 M57 367 Q75 354 95 359 M106 238 Q121 243 132 239 M116 340 Q132 329 150 335
+                 M160 369 Q172 355 191 359 M212 256 Q230 251 241 258 M217 324 Q231 313 251 316
+                 M240 364 Q255 355 273 361 M269 282 Q279 291 283 302
+                 M299 341 Q309 353 321 354 M355 365 Q368 353 382 357 M375 321 Q386 310 394 298"/>
+      </g>
+      <path d="M0 146 H278
+               C305 146 306 178 309 211
+               C311 240 321 271 336 271
+               C352 271 359 241 363 212
+               C368 180 371 146 400 146
+               V212 C390 212 387 224 384 247
+               C380 289 365 317 336 317
+               C308 317 294 295 290 248
+               C287 224 286 212 271 212 H0 Z" fill="#f3d5cc"/>
+      <g id="ordinary-surface-cells">
+        <use xlink:href="#normal-flat-cell"/>
+        <use xlink:href="#normal-flat-cell" x="24"/>
+        <use xlink:href="#normal-flat-cell" x="48"/>
+        <use xlink:href="#normal-flat-cell" x="72"/>
+        <use xlink:href="#normal-flat-cell" x="96"/>
+        <use xlink:href="#normal-flat-cell" x="120"/>
+        <use xlink:href="#normal-flat-cell" x="144"/>
+        <use xlink:href="#normal-flat-cell" x="168"/>
+        <use xlink:href="#normal-flat-cell" x="192"/>
+        <use xlink:href="#normal-flat-cell" x="216"/>
+        <use xlink:href="#normal-flat-cell" x="240"/>
+      </g>
+      <g id="crypt-cell-detail">
+        <path d="M294 152 Q282 177 278 214 M304 174 Q287 184 282 219
+                 M308 200 L287 230 M311 225 L291 254
+                 M316 246 L298 281 M324 263 L312 305
+                 M336 271 V317 M347 264 L358 307 M354 246 L372 287
+                 M360 222 L381 259 M366 193 L388 222 M377 159 L398 212"
+              fill="none" stroke="#a4746e" stroke-width="1.4"/>
+        <g fill="#906c6e">
+          <ellipse cx="274" cy="188" rx="4" ry="9" transform="rotate(9 274 188)"/>
+          <ellipse cx="289" cy="195" rx="4" ry="8" transform="rotate(19 289 195)"/>
+          <ellipse cx="297" cy="219" rx="4" ry="7.7" transform="rotate(25 297 219)"/>
+          <ellipse cx="300" cy="246" rx="4" ry="8" transform="rotate(28 300 246)"/>
+          <ellipse cx="306" cy="271" rx="4" ry="8" transform="rotate(31 306 271)"/>
+          <ellipse cx="317" cy="292" rx="4" ry="8" transform="rotate(18 317 292)"/>
+          <ellipse cx="328" cy="305" rx="4" ry="7.4" transform="rotate(9 328 305)"/>
+          <ellipse cx="345" cy="303" rx="4" ry="8" transform="rotate(-15 345 303)"/>
+          <ellipse cx="359" cy="289" rx="4" ry="8" transform="rotate(-31 359 289)"/>
+          <ellipse cx="370" cy="264" rx="4" ry="8" transform="rotate(-33 370 264)"/>
+          <ellipse cx="375" cy="237" rx="4" ry="8" transform="rotate(-29 375 237)"/>
+          <ellipse cx="384" cy="204" rx="4" ry="8" transform="rotate(-29 384 204)"/>
+          <ellipse cx="393" cy="185" rx="4" ry="8" transform="rotate(-19 393 185)"/>
+        </g>
+      </g>
+      <path d="M264 146 H278 C305 146 306 178 309 211
+               C311 240 321 271 336 271 C352 271 359 241 363 212
+               C368 180 371 146 400 146"
+            fill="none" stroke="#885e59" stroke-width="2.8"/>
+    </g>
+
+    <path id="crypt-basement-membrane"
+          d="M267 212 H271
+             C286 212 287 224 290 248
+             C294 295 308 317 336 317
+             C365 317 380 289 384 247
+             C387 224 390 212 400 212"/>
+  </defs>
+
+  <g id="section-a" transform="translate(214 0)">
+    <g clip-path="url(#section-frame)">
+      <use xlink:href="#colon-section"/>
+      <g id="a-marked-patch" stroke="#805122" stroke-width="2.5" stroke-linejoin="round">
+        <path d="M48 146 C70 146 74 129 91 120
+                 C119 105 158 105 187 111
+                 C218 118 222 138 240 146
+                 L240 212 H48 Z" fill="#f2bf71"/>
+        <path d="M72 136 Q71 171 72 212 M96 118 Q94 164 96 212
+                 M120 111 Q117 159 120 212 M144 108 Q144 161 144 212
+                 M168 109 Q165 157 168 212 M192 112 Q190 164 192 212
+                 M216 125 Q215 170 216 212" fill="none"/>
+        <use xlink:href="#lineage-ring" x="60" y="179"/>
+        <use xlink:href="#lineage-ring" x="84" y="173"/>
+        <use xlink:href="#lineage-ring" x="108" y="162"/>
+        <use xlink:href="#lineage-ring" x="132" y="151"/>
+        <use xlink:href="#lineage-ring" x="156" y="148"/>
+        <use xlink:href="#lineage-ring" x="180" y="151"/>
+        <use xlink:href="#lineage-ring" x="204" y="161"/>
+        <use xlink:href="#lineage-ring" x="228" y="177"/>
+      </g>
+      <path d="M0 146 H48 M240 146 H267" fill="none" stroke="#885e59" stroke-width="2.8"/>
+      <g id="a-basement-membrane" fill="none" stroke="#183d51" stroke-width="6">
+        <path d="M0 212 H269"/>
+        <use xlink:href="#crypt-basement-membrane"/>
+      </g>
+    </g>
+    <rect x="0" y="12" width="400" height="381" rx="19" fill="none" stroke="#a0aeb0" stroke-width="1.5"/>
+  </g>
+
+  <g id="section-b" transform="translate(628 0)">
+    <g clip-path="url(#section-frame)">
+      <use xlink:href="#colon-section"/>
+      <g id="b-marked-patch" stroke="#805122" stroke-width="2.5" stroke-linejoin="round">
+        <path d="M120 146 Q134 141 145 143 Q158 137 169 143 Q180 141 192 146
+                 L192 212
+                 C187 230 205 239 205 258
+                 C205 275 196 282 185 280
+                 C182 296 168 305 151 300
+                 C136 296 132 285 135 273
+                 C122 271 118 264 118 252
+                 C118 235 130 232 120 212 Z" fill="#f2bf71"/>
+        <path d="M145 143 Q141 170 145 186 Q141 205 145 218
+                 M169 143 Q171 175 169 187 Q170 204 168 220
+                 M123 222 Q136 229 145 218
+                 M145 218 Q157 223 168 220 Q179 229 191 222
+                 M145 218 Q151 236 148 251 Q145 265 135 273
+                 M168 220 Q167 235 171 243 Q189 239 200 247
+                 M148 251 Q158 246 171 243
+                 M171 243 Q183 264 185 280"
+              fill="none"/>
+        <use xlink:href="#lineage-ring" x="132" y="177"/>
+        <use xlink:href="#lineage-ring" x="156" y="171"/>
+        <use xlink:href="#lineage-ring" x="180" y="178"/>
+        <use xlink:href="#lineage-ring" x="135" y="248"/>
+        <use xlink:href="#lineage-ring" x="159" y="233"/>
+        <use xlink:href="#lineage-ring" x="188" y="259"/>
+        <use xlink:href="#lineage-ring" x="158" y="279"/>
+      </g>
+      <path d="M0 146 H120 M192 146 H267" fill="none" stroke="#885e59" stroke-width="2.8"/>
+      <g id="b-basement-membrane" fill="none" stroke="#183d51" stroke-width="6">
+        <path d="M0 212 H115 M197 212 H269" stroke-linecap="round"/>
+        <use xlink:href="#crypt-basement-membrane"/>
+      </g>
+    </g>
+    <rect x="0" y="12" width="400" height="381" rx="19" fill="none" stroke="#a0aeb0" stroke-width="1.5"/>
+  </g>
+
+  <g id="shared-anatomy-labels" fill="#193748"
+     font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="600">
+    <text x="12" y="105">Colon lumen</text>
+    <text x="12" y="181">Epithelium</text>
+    <text x="12" y="221">Basement<tspan x="12" dy="27">membrane</tspan></text>
+    <text x="12" y="313">Connective<tspan x="12" dy="27">tissue</tspan></text>
+    <g fill="none" stroke="#56737d" stroke-width="1.8" stroke-linecap="round">
+      <path d="M180 96 H246 M158 173 H227 M151 213 H214 M165 305 H241"/>
+    </g>
+    <g fill="#56737d">
+      <circle cx="246" cy="96" r="3"/>
+      <circle cx="227" cy="173" r="3"/>
+      <circle cx="241" cy="305" r="3"/>
+    </g>
+  </g>
+  <g id="panel-labels" fill="#193748" font-family="Atkinson Hyperlegible Next, sans-serif"
+     font-size="39" font-weight="700" text-anchor="middle">
+    <text x="414" y="65">A</text>
+    <text x="828" y="65">B</text>
+  </g>
+</svg>

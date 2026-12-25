@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Choose a method that resolves the feature. Must the specimen stay alive?
+- Choose a method by resolution and whether live imaging is needed.
 - Compare what light microscopy, SEM, and TEM show.
 - Explain what confocal and super-resolution add to light microscopy.
 - Identify shared cell features. Distinguish prokaryotes from eukaryotes.
@@ -57,10 +57,9 @@ OpenStax, _Biology 2e_, fig. 4.6 (CC BY-NC-SA 4.0): https://openstax.org/books/b
 
 @body
 
-- The quality of an image depends on
-  - [*Magnification*]{underline=true}, the ratio of an object's image size to its real size
-  - [*Resolution*]{underline=true}, the minimum distance between two points that can still be distinguished
-  - [*Contrast*]{underline=true}, visible differences in parts of the sample
+- *Magnification* = image size / actual size
+- *Resolution* = smallest gap between points you can tell apart
+- *Contrast* = visible differences within the sample
 
 === layout: one-panel
 
@@ -68,17 +67,20 @@ OpenStax, _Biology 2e_, fig. 4.6 (CC BY-NC-SA 4.0): https://openstax.org/books/b
 
 @body
 
-*Teaching model:* A particle is 300 nm across. Two features on it are 100 nm apart.
+*Teaching model* &nbsp; 300 nm particle, features 100 nm apart
 
-- A: live-cell light image; resolution limit 200 nm.
-- B: the same A image enlarged on screen; resolution limit 200 nm.
-- C: electron image of a comparable fixed specimen; resolution limit 10 nm.
+{table-style=standard}
+| Record | Image | Resolution limit |
+| --- | --- | --- |
+| A | Live-cell light image | 200 nm |
+| B | A enlarged on screen | 200 nm |
+| C | Electron image, comparable fixed specimen | 10 nm |
 
-Which record separates the two features? Which could follow movement in a series of frames? Take 45 seconds to write a choice and a reason for each. Compare or check your work alone for 60 seconds. Take 30 seconds to revise.
+Which image separates the pair? Which could track motion across frames? Why?
 
 @speaker-notes
 
-Ask which distance matters when you try to see two separate features. Use the 100 nm between them. The 300 nm width tells you how big the particle is. B is an enlargement of A. Seeing the particle still leaves open whether you can tell its two features apart.
+Give 45 seconds to write a choice and reason for each question, 60 seconds to compare or self-check, and 30 seconds to revise after the answer slide. For motion, ask what would happen if you recorded a series of frames. For resolution, ask which distance matters. Use the 100 nm between the two features. The 300 nm width tells you how big the particle is. B is an enlargement of A. Seeing the particle still leaves open whether you can tell its two features apart.
 
 === layout: one-panel
 
@@ -86,14 +88,13 @@ Ask which distance matters when you try to see two separate features. Use the 10
 
 @body
 
-- *Separation:* C. The 100 nm separation exceeds 10 nm but falls below 200 nm.
-- *Movement:* A, or a series of enlarged A frames, could follow a detectable object in a living cell. B adds no detail to A.
-- *C:* the fixed specimen can show structure, but this record cannot follow that living cell's movement.
-- Contrast makes features distinguishable from their surroundings; it is a different issue from resolution.
+![Idealized images of a 300 nm particle with features 100 nm apart. Live light image A blends the pair into one spot at a 200 nm resolution limit. B doubles the size of A and its 100 nm scale bar. The spot stays blended. Electron image C shows two spots 100 nm apart in a comparable fixed specimen at a 10 nm resolution limit. B and C use the same displayed scale.](assets/lect06c-cells_2-microscopy/microscopy-resolution.drawn.svg)
+
+C resolves the pair. A or B can show detectable motion across live frames.
 
 @speaker-notes
 
-Ask students to revise using the distance between the features and how each image was made. The resolution values are for this model. Actual instrument performance can vary.
+Ask students to revise using the distance between the features and how each image was made. The 100 nm gap is smaller than A and B's 200 nm limit and larger than C's 10 nm limit. Enlarging A or a whole series of its frames in B adds no detail. A series of live frames can show detectable motion. C gives a structural image of a fixed specimen. Contrast helps a feature stand out against its background. Resolution tells you whether two nearby features can be distinguished. The resolution values are for this model. Actual instrument performance can vary.
 
 === layout: big-image
 
@@ -103,7 +104,7 @@ Ask students to revise using the distance between the features and how each imag
 
 @caption
 
-*How wide is the large, round, dark-rimmed cell just below tick 6?* It spans about 6 small spaces. From tick 6 to 7, 10 spaces span 11 &micro;m. Choose 0.7, 7, or 70 &micro;m. Take 45 seconds to write your choice and how you used the ruler. Compare or self-check (30 s).
+*Large, round, dark-rimmed cell below tick 6* is about 6 spaces wide. Ticks 6–7 span 10 spaces (11 &micro;m). Width (0.7, 7, or 70 &micro;m)? Show your work.
 
 @citation
 
@@ -111,7 +112,7 @@ Blaylock CC BY-SA 3.0; Weston CC BY-NC 4.0; Federici and Poiriera et al. CC BY 4
 
 @speaker-notes
 
-In the left panel, point just below and to the right of the long tick labeled 6. Use the widest horizontal part of the round, dark-rimmed cell. Read both ruler counts aloud. Ask for an estimate before moving on. The panels show different fields of view. Use each panel's own calibration when comparing sizes.
+In the left panel, point just below and to the right of the long tick labeled 6. Use the widest horizontal part of the round, dark-rimmed cell. Read both ruler counts aloud. Give 45 seconds for the estimate and 30 seconds to compare or self-check. The panels show different fields of view. Use each panel's own calibration when comparing sizes.
 
 Sources: Bob Blaylock, _Saccharomyces cerevisiae_ live light micrograph, [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:20100911_232323_Yeast_Live.jpg) (CC BY-SA 3.0; numbered ruler intervals of 11 &micro;m). Anne Weston, _Rat neurones, SEM_, Wellcome Collection, [source](https://wellcomecollection.org/works/d7xdqtxv) (CC BY-NC 4.0; image width 39 &micro;m). Fern&aacute;n Federici, _Arabidopsis thaliana plant cells containing chloroplasts_, Wellcome Collection, [source](https://wellcomecollection.org/works/gwmfux6b) (CC BY 4.0; image width 200 &micro;m). Mackenzie Poiriera, Pomona Osmers, Kieran Wilkins, Rachael M. Morgan-Kiss, and Marina Cvetkovska, _Chlamydomonas priscuii_, [source](https://doi.org/10.1080/15592324.2023.2184588) (CC BY 4.0; original 10 &micro;m scale bar). The comparison layout preserves the source micrographs.
 
@@ -121,13 +122,17 @@ Sources: Bob Blaylock, _Saccharomyces cerevisiae_ live light micrograph, [Wikime
 
 @body
 
-*Roughly 7 &micro;m across.* The cell spans about 6 of 10 spaces, or 0.6 of a numbered interval. 0.6 &times; 11 &micro;m is about 6.6 &micro;m.
+*About 7 &micro;m across*
 
-The ruler measures width in this image. It does not establish whether two closer features could be resolved, and a single still does not show motion.
+6 of 10 spaces &rarr; 0.6 &times; 11 &micro;m &asymp; 6.6 &micro;m
+
+- Ruler &rarr; width
+- Resolution &rarr; separable detail
+- Frames over time &rarr; motion
 
 @speaker-notes
 
-Ask students to revise their estimate using the ruler. One small space is about 1.1 &micro;m, so six spaces give roughly 7 &micro;m. An estimate of 0.7 &micro;m is smaller than one small space. An estimate of 70 &micro;m spans more than six numbered intervals. The cell rim is fuzzy, so report an approximate width.
+Ask students to revise their estimate using the ruler. One small space is about 1.1 &micro;m, so six spaces give roughly 7 &micro;m. An estimate of 0.7 &micro;m is smaller than one small space. An estimate of 70 &micro;m spans more than six numbered intervals. The cell rim is fuzzy, so report an approximate width. The ruler measures width in this image. To claim two closer features can be separated, we need the resolution limit. To claim motion, we need frames over time.
 
 === layout: section
 
@@ -139,8 +144,11 @@ Ask students to revise their estimate using the ruler. One small space is about 
 
 @left
 
-- Scientists use microscopes to see cells too small to see with the naked eye.
-- In a *light microscope (LM)*, visible light passes through the specimen. Glass lenses magnify the image.
+See cells too small for the naked eye.
+
+*Light microscope (LM)*
+
+Visible light &rarr; specimen &rarr; glass lenses &rarr; enlarged image
 
 @right
 
@@ -160,9 +168,10 @@ OpenStax, _Biology 2e_, fig. 4.2a, CC BY-NC-SA 4.0; photograph by GcG, public do
 
 @body
 
-- LMs can magnify an image to about 1,000 times the specimen's actual size.
-- Scientists can make cell components easier to see by using [*stains*]{underline=true} or [*labels*]{underline=true} to increase contrast.
-- Better contrast can make larger components easier to see. Many organelle details are too small for an ordinary LM to resolve.
+- About 1,000 &times; magnification
+- *Stains and labels* increase contrast.
+- Better contrast helps larger components stand out.
+- Many organelle details are below ordinary LM resolution.
 
 === layout: one-panel
 # Light Microscopy Methods
@@ -171,7 +180,7 @@ OpenStax, _Biology 2e_, fig. 4.2a, CC BY-NC-SA 4.0; photograph by GcG, public do
 
 ![Matched rows of brightfield, differential interference contrast, and confocal views of pollen and spores, with original 10 micrometer scale bars](assets/lect06c-cells_2-microscopy/method-brightfield-dic-confocal-2025.jpg)
 
-Compare the images across each row for the same specimen. The 10 &micro;m bars are part of the source figure.
+Compare the same specimen across each row. Original scale bars, 10 &micro;m.
 
 @citation
 
@@ -183,10 +192,10 @@ Jaramillo, Punyasena et al., 2025, fig. 1, [CC BY 4.0](https://creativecommons.o
 
 @left
 
-- Left: Gram-positive *Staphylococcus aureus* cocci.
-- Right: Gram-stained Gram-negative *Haemophilus aegyptius* rods.
+- Gram-positive _Staphylococcus aureus_ cocci
+- Gram-stained Gram-negative _Haemophilus aegyptius_ rods
 
-What differences do you observe between the stained preparations?
+What differs between the stained preparations?
 
 @right
 
@@ -208,10 +217,10 @@ Staining increases contrast so cell shapes and arrangements are easier to distin
 
 @left
 
-- Left: phase-contrast image of SF9 cells.
-- Right: DIC views from the matched-method pollen and spore figure.
+- Phase contrast &rarr; SF9 cells
+- DIC &rarr; pollen and spores
 
-How do the edges and internal details appear in these different specimens?
+Compare edges and internal details.
 
 @right
 
@@ -235,11 +244,11 @@ The DIC images make the edges look shadowed on one side. That 3D appearance come
 
 @left
 
-- Fluorescent labels make selected structures stand out against a dark background.
-- The displayed colors distinguish labeled signals; they are not the cell's natural colors.
-- The source does not provide a scale bar.
+- Selected structures glow against a dark background.
+- Display colors mark label signals.
+- No scale bar in the source.
 
-What information would you need to name the green structures?
+What would identify the green structures?
 
 @right
 
@@ -251,29 +260,34 @@ Paul Appleton, University of Dundee, CC BY 4.0, [Wellcome Collection source](htt
 
 @speaker-notes
 
-Different labels let you tell selected structures apart in the same cell. The colors mark fluorescence signals. Use a key to identify the labeled structures.
+Different labels let you tell selected structures apart in the same cell. The displayed colors mark fluorescence signals. They were assigned to distinguish the labels. Use a key to identify the labeled structures.
 
 === layout: one-panel
 # Confocal Microscopy
 
 @body
 
-- Recent advances in light microscopy
-  - Confocal and deconvolution microscopy reduce out-of-focus blur in three-dimensional samples.
-  - New labeling methods make selected components easier to distinguish from their surroundings.
+- Confocal and deconvolution &rarr; less out-of-focus blur in 3D samples
+- New labels &rarr; better contrast for selected structures
+
+@speaker-notes
+
+Confocal rejects some out-of-focus light at acquisition. Deconvolution uses computation to reduce out-of-focus blur in an image. Labels help selected components stand out from their surroundings.
 
 === layout: one-plus-two-panels
 # Confocal Microscopy Uses a Pinhole
 
 @left
 
-A confocal microscope uses a pinhole to reject out-of-focus light.
+Confocal pinhole rejects out-of-focus light.
 
-Keep the focus fixed and widen the pinhole. Would you see more or less blur? Take 25 seconds to choose and use the labels A, B, and C to explain your prediction.
+Same focus, wider pinhole. More blur or less?
+
+Predict using A, B, and C.
 
 => appear
 
-*More blur.* A wider opening lets more light from A and C outside the outlined slice reach the detector. B still looks sharp.
+*More blur.* More light from A and C reaches the detector. B stays sharp.
 
 @top-right
 
@@ -301,7 +315,9 @@ Give students 25 seconds before the reveal. Ask them to point to the labels that
 
 ![Two schematic front views of the same pinhole opening. The small spot from B fits through. The broader spot from A or C overlaps the opaque plate, which blocks the outer part while light through the center passes.](assets/lect06c-cells_2-microscopy/confocal-pinhole.drawn.svg)
 
-Light from A, B, and C reaches the detection pinhole. B forms a compact spot that fits through the opening. The plate blocks the outer light from A and C, while light near the center still passes through.
+*B* &nbsp; Compact spot fits through.
+
+*A and C* &nbsp; Plate blocks outer light. Some central light passes.
 
 @right
 
@@ -311,6 +327,10 @@ Light from A, B, and C reaches the detection pinhole. B forms a compact spot tha
 
 Equipment photograph: Mark, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), [source](https://commons.wikimedia.org/wiki/File:Confocal_Microscope.jpg). The source image is unaltered.
 
+@speaker-notes
+
+Follow light from all three points to the detection pinhole. In-focus B forms a compact spot centered on the opening. The broader spots from A and C overlap the opaque plate, which blocks their outer light while some light from the center still gets through.
+
 === layout: big-image
 
 @image
@@ -319,7 +339,7 @@ Equipment photograph: Mark, [CC BY-SA 2.0](https://creativecommons.org/licenses/
 
 @caption
 
-Find the first and last M6 circles in B. *Which slices in A share their pressures?* Mark both matches (45 s).
+Find the first and last M6 circles in B. *Which slices in A share their pressures?* Mark both matches.
 
 @citation
 
@@ -345,7 +365,7 @@ arrow: 98 55 94.3 66
 
 @caption
 
-First circle, top-left slice. Last circle, bottom-right slice. Stacks give nuclear volume estimates. Mean volume falls as pressure rises.
+First circle &rarr; top-left slice. Last circle &rarr; bottom-right slice. Stacks estimate nuclear volume. Higher pressure &rarr; lower mean volume.
 
 @citation
 
@@ -361,17 +381,17 @@ Take 45 seconds to point from the upper-left slice to the leftmost M6 circle, th
 
 @left
 
-Two labels fluoresce *100 nm apart* in one focal plane.
+Fluorescent labels *100 nm apart* in one focal plane.
 
 *Modeled in-plane limits*
 
-- *A.* Confocal with a pinhole (180 nm)
+- *A.* Pinhole confocal (180 nm)
 - *B.* Super-resolution (50 nm)
 
 What does A's pinhole do? Which resolves the pair? Use the limits.
 
 => appear
-*A's pinhole* reduces off-plane light. A gives one peak (100 nm &lt; 180 nm). *B* gives two peaks (100 nm &gt; 50 nm).
+*A's pinhole* reduces off-plane light. A &rarr; one peak (100 nm &lt; 180 nm). *B* &rarr; two peaks (100 nm &gt; 50 nm).
 
 @top-right
 
@@ -421,20 +441,23 @@ A toy microscope gives nearly the same magnification as a college microscope. Wh
 
 @body
 
-- Two basic types of *electron microscopes (EMs)* are used to study subcellular structures
-- [*Scanning electron microscopes (SEMs)*]{color=red} focus a beam of electrons onto the surface of a specimen
-  - providing images that look 3-D
-- [*Transmission electron microscopes (TEMs)*]{color=green} focus a beam of electrons through a specimen
-  - TEMs are used mainly to study the internal structure of cells
+Two EM views of subcellular structure
+
+{table-style=standard}
+| Method | Electron beam | What you see |
+| --- | --- | --- |
+| [*Scanning (SEM)*]{color=red} | Scans surface | 3D-looking surface |
+| [*Transmission (TEM)*]{color=green} | Passes through specimen | Internal detail |
 
 === layout: two-panels
 # *Transmission Electron Microscopy*
 
 @left
 
-- A typical light microscope resolves details about 200 nm apart.
-- Electron microscopes use electrons with much shorter wavelengths than visible light.
-- Some electron microscopes resolve sub-nanometer details. The practical limit depends on the instrument and specimen.
+- Typical light microscope &asymp; 200 nm resolution
+- Some electron microscopes &lt; 1 nm
+- Electrons have much shorter wavelengths than visible light.
+- Limits vary by instrument and specimen.
 
 @right
 
@@ -495,7 +518,11 @@ Pause for students to identify the components along the electron path. Reveal th
 
 @bottom-left
 
-In 2019, CU Boulder reported a price of USD 5 million. Purdue's request that year listed USD 6.91 million. Each figure applies to that institution at the time.
+*2019 institutional figures*
+
+CU Boulder reported USD 5 million.
+
+Purdue request, USD 6.91 million.
 
 @bottom-right
 
@@ -510,9 +537,9 @@ FEI Titan Krios. Instrument information: [New York Structural Biology Center](ht
 
 @body
 
-- Light: illumination passes through a specimen to lenses.
-- TEM: electrons pass through a thin specimen.
-- SEM: a focused beam scans a surface.
+- Light &rarr; specimen &rarr; lenses
+- TEM electrons &rarr; through thin specimen
+- SEM electrons &rarr; scan surface
 
 ![Three schematic imaging paths: light microscope, transmission electron microscope, and scanning electron microscope](assets/lect06c-cells_2-microscopy/em-paths.drawn.svg)
 
@@ -524,7 +551,7 @@ FEI Titan Krios. Instrument information: [New York Structural Biology Center](ht
 
 ![SEM surface view of cilia with the original 5 micrometer scale bar](assets/lect06c-cells_2-microscopy/serial-cilia-sem.jpg)
 
-What can you observe at the surface? The bar represents 5 &micro;m.
+What can you see at the surface? Scale bar, 5 &micro;m.
 
 @citation
 
@@ -538,7 +565,7 @@ CNX/OpenStax Microbiology, CC BY 4.0, https://commons.wikimedia.org/wiki/File:OS
 
 ![TEM sections of primary cilia, with original source labels and arrows; no scale bar is visible](assets/lect06c-cells_2-microscopy/serial-cilia-tem-research-figure.png)
 
-What internal structures can you see? This separate specimen has no visible scale bar.
+Which internal structures can you see? Separate specimen. No visible scale bar.
 
 @citation
 
@@ -550,7 +577,7 @@ Use the two specimens to compare a surface view and a section. Ask what the stud
 
 === layout: two-panels
 
-# *Which Image Is SEM?*
+# The Cilia Are Still There. Are They Still Beating?
 
 @left
 
@@ -558,14 +585,11 @@ Use the two specimens to compare a surface view and a section. Ask what the stud
 
 @right
 
-Both images show cilia from mouse trachea. Which image is a scanning electron micrograph (SEM)? Give one visual clue.
-
-- A. Left
-- B. Right
+Tufts look unchanged after treatment. What would you record and compare to test beating? Match A and B to SEM or TEM. One clue each.
 
 => appear
 
-*Answer\: B.* The SEM shows tufts of cilia projecting from the cell surface. The round profiles in A show internal detail in a thin section imaged by TEM.
+*Live light microscopy video* of treated and untreated cilia. *A* &rarr; TEM (internal detail). *B* &rarr; SEM (surface tufts).
 
 @citation
 
@@ -573,7 +597,9 @@ Teves et al. (2014), [Figs. 4C and 3C](https://doi.org/10.1371/journal.pone.0107
 
 @speaker-notes
 
-Ask students to point to a visible feature before revealing the answer. Both views come from wild-type mouse tracheal epithelium. They show separate preparations at different scales. In A, the source authors drew red lines to mark the orientation of the central microtubule pair in each cilium. In B, the strands and rounded forms show surface relief. Ask what each method reveals about the tissue.
+Give 30 seconds to choose a record and match the two images. Give 20 seconds to compare or point to both clues on your own. Reveal and take 15 seconds to revise one choice or justification. Use light microscopy with enough frames per beat to see motion in both live groups. The surface view shows the tufts are there. The live video measures their motion. A thin section can resolve the internal microtubule profiles and their orientation.
+
+The treatment claim is hypothetical. Both photos are separate wild-type mouse tracheal preparations at different scales. In A, the red lines are author annotations of the orientation of the central microtubule pair. In B, look for strands projecting from the surface. Keep this comparison in place of narrating both separate cilia images.
 
 A is adapted from [Fig. 4C](https://doi.org/10.1371/journal.pone.0107271.g004) and B from [Fig. 3C](https://doi.org/10.1371/journal.pone.0107271.g003). Both crops preserve the printed bars.
 
@@ -598,7 +624,7 @@ Darren J. Obbard, *Drosophila melanogaster*, CC BY-NC 4.0, [source](https://obba
 - Larval abdominal nerve-cord volume
 - 77,000 image tiles
 - 462 sections
-- 91 x 73 x 21 µm
+- 91 &times; 73 &times; 21 &micro;m
 
 @right
 
@@ -616,7 +642,7 @@ Schneider-Mizell et al., 2016, *eLife* 5:e12059, CC BY 4.0, [doi:10.7554/eLife.1
 
 ![TEM montage of a first-instar Drosophila brain section with source labels and overlays; 4 micrometer scale bar](assets/lect06c-cells_2-microscopy/emcc-flybrain-fig2-panel-a.png)
 
-The source figure identifies cortex and neuropile; its bar represents 4 &micro;m.
+Source labels mark cortex and neuropile. Scale bar, 4 &micro;m.
 
 @citation
 
@@ -630,7 +656,7 @@ Cardona et al. (2010), fig. 2A, *PLOS Biology* 8(10):e1000502, [CC BY 4.0](https
 
 ![Higher-magnification TEM detail from the same larval-brain figure, with source annotations; 0.5 micrometer scale bar](assets/lect06c-cells_2-microscopy/emcc-flybrain-fig2-panel-b.png)
 
-Panel B shows an axon fascicle and glial processes; the printed bar represents 0.5 &micro;m.
+Panel B shows an axon fascicle and glial processes. Scale bar, 0.5 &micro;m.
 
 @citation
 
@@ -646,7 +672,7 @@ Cardona et al. (2010), fig. 2B, *PLOS Biology* 8(10):e1000502, [CC BY 4.0](https
 
 @right
 
-- Serial sections can be assembled to inspect a 3D tissue volume.
+Serial sections &rarr; 3D tissue volume
 
 @citation
 
@@ -656,7 +682,9 @@ Z. Zheng et al., 2018, "Complete Fly Brain Image," Janelia, CC BY-NC 4.0, [sourc
 
 @question
 
-A modern transmission electron microscope (TEM) can resolve sub-nanometer details. The best super-resolution light microscopes resolve details tens of nanometers apart. Why can a TEM resolve finer details?
+Modern TEM can resolve sub-nanometer detail. The best super-resolution light microscopes resolve tens of nanometers.
+
+Why can TEM resolve finer detail?
 
 - A) The focal length of the electron microscope is significantly longer.
 - B) Contrast is enhanced by staining with atoms of heavy metal.
@@ -681,11 +709,10 @@ A modern transmission electron microscope (TEM) can resolve sub-nanometer detail
 
 @body
 
-- Basic features of typical prokaryotic and eukaryotic cells\:
-  - [Plasma membrane]{color=red} - separates the cell's interior from its environment
-  - [Cytoplasm]{color=red} - cytosol plus the components within it
-  - [DNA]{color=red} - carries genetic information
-  - [Ribosomes]{color=red} - synthesize proteins
+- [Plasma membrane]{color=red} &rarr; boundary with the environment
+- [Cytoplasm]{color=red} &rarr; cytosol and its contents
+- [DNA]{color=red} &rarr; genetic information
+- [Ribosomes]{color=red} &rarr; protein synthesis
 
 === layout: section
 
@@ -698,8 +725,8 @@ A modern transmission electron microscope (TEM) can resolve sub-nanometer detail
 @body
 
 - [_No nucleus, mitochondria, or endoplasmic reticulum (ER)_]{color=red}
-- DNA in a region called the [nucleoid]{color=red}, without a surrounding nuclear envelope
-- [Cytoplasm]{color=red} enclosed by the plasma membrane
+- DNA in a [nucleoid]{color=red} without a nuclear envelope
+- Plasma membrane encloses the [cytoplasm]{color=red}.
 
 Must a cell with internal membranes have a nucleus?
 
@@ -713,12 +740,17 @@ No. Some bacteria have specialized internal membranes, including thylakoids in m
 
 @left
 
-- Early life forms were prokaryotic, adapting to the extreme environments of early Earth
-  - Greek\: _Pro-_ = before, and _-karyon_ = nut or kernel, i.e., nucleus
+- Early life &rarr; prokaryotic cells
+- _Pro-_ = before
+- _-karyon_ = kernel (nucleus)
 
 @right
 
 ![Diagram of a rod-shaped bacterium with a labeled cell envelope, nucleoid, ribosomes, fimbriae, and flagellum.](assets/lect06c-cells_2-microscopy/bacterial-anatomy.drawn.svg)
+
+@speaker-notes
+
+Early cells had prokaryotic organization. When discussing adaptation to early Earth, note that some proposed habitats were extreme by today's standards.
 
 === layout: two-panels
 
@@ -730,9 +762,10 @@ No. Some bacteria have specialized internal membranes, including thylakoids in m
 
 @right
 
-- Prokaryotes include Bacteria and Archaea.
+- Bacteria and Archaea
 - Find the DNA in the [nucleoid]{underline=true}. Does a membrane enclose it?
-- These cells lack a nucleus, mitochondria, and ER. They generally have fewer compartments than eukaryotic cells.
+- No nucleus, mitochondria, or ER
+- Generally fewer compartments than eukaryotes
 
 @speaker-notes
 
@@ -749,8 +782,8 @@ The nucleoid has no nuclear envelope. In some bacteria, internal membranes carry
 
 @right
 
-- The diagram is a simplified model.
-- The SEM shows the surface of *Escherichia coli*. Its scale bar is 10 &micro;m.
+- Diagram &rarr; simplified cross section
+- SEM &rarr; _Escherichia coli_ surface, 10 &micro;m scale bar
 
 @citation
 
@@ -774,14 +807,14 @@ Some cyanobacteria have thylakoid membranes for photosynthesis. Revisit the dist
 
 @body
 
-- [DNA in a nucleus]{color=red} that is bounded by a membranous nuclear envelope
+- [Most DNA in a nucleus]{color=red} with a nuclear envelope
 - [Membrane-bound organelles]{color=red}
-- [Cytoplasm]{color=red} in the region between the plasma membrane and nucleus
+- [Cytoplasm]{color=red} between plasma membrane and nucleus
 - Generally [much larger]{color=red} than prokaryotic cells
 
 === layout: two-panels
 
-# *Boundaries in a Eukaryotic Cell*
+# When Does a DNA Stain Mark a Nucleus?
 
 @left
 
@@ -789,9 +822,13 @@ Some cyanobacteria have thylakoid membranes for photosynthesis. Revisit the dist
 
 @right
 
-- Trace the plasma membrane and the nuclear envelope in this animal cell model. What does each separate?
-- The nucleus and mitochondrion are examples of membrane-bound organelles.
-- Animals, plants, and fungi are eukaryotes.
+A lab tech calls every DNA-stained region a nucleus.
+
+Sketch a typical bacterium and this animal cell.
+
+Label four shared features. Place the chromosomal DNA.
+
+Which boundary shows a nucleus? What does each outer cell boundary separate?
 
 @citation
 
@@ -799,7 +836,11 @@ BIOL 301 course illustration.
 
 @speaker-notes
 
-Give students 15 seconds to trace both boundaries. Have them name the regions on either side of each. The plasma membrane separates the cell interior from its environment. The nuclear envelope separates the interior of the nucleus, which contains chromosomal DNA, from the cytosol. The drawing widens the gap between the two membranes of the nuclear envelope so students can see both. Next, look at the structure of the plasma membrane.
+Teach with the shared-features list and the bacterial diagram first. Give 30 seconds for two simple outlines and labels. Give 20 seconds to compare or check privately. Ask which boundary the tech needs to find before giving the oral key.
+
+Check in 20 seconds. Both drawings need a plasma membrane, cytoplasm, DNA, and ribosomes. The model omits ribosomes so add them to both sketches. A bacterium's chromosome is in a nucleoid without a nuclear envelope. Most animal-cell DNA is inside the double nuclear envelope. Each plasma membrane separates the cell interior from its environment. Trace it around the entire cell, then trace the nuclear envelope between nucleus and cytosol. Give 10 seconds to fix one label or boundary before looking at the plasma membrane.
+
+The drawing widens the gap between nuclear membranes. The nucleus and mitochondrion are membrane-bound organelles. Animals, plants, and fungi are eukaryotes.
 
 Greek roots of _eukaryote_\: _eu-_ means good or true, and _karyon_ means nut or kernel, referring to the nucleus.
 
@@ -809,8 +850,9 @@ Greek roots of _eukaryote_\: _eu-_ means good or true, and _karyon_ means nut or
 
 @body
 
-- The plasma membrane separates a cell's interior from its environment and controls what enters and leaves.
-- Its basic structure is a phospholipid bilayer with associated proteins.
+- Boundary between cell and environment
+- Controls entry and exit
+- Phospholipid bilayer with associated proteins
 
 === layout: one-panel
 
@@ -822,7 +864,7 @@ Greek roots of _eukaryote_\: _eu-_ means good or true, and _karyon_ means nut or
 
 === layout: two-panels
 
-# *Membrane Surface and Section*
+# Two Routes Across the Membrane
 
 @left
 
@@ -832,8 +874,7 @@ Greek roots of _eukaryote_\: _eu-_ means good or true, and _karyon_ means nut or
 
 ![Bilayer diagram with labels for the hydrophilic heads, hydrophobic tails, proteins, and carbohydrate side chains.](assets/lect06c-cells_2-microscopy/membrane-bilayer.drawn.svg)
 
-- Freeze-fracture TEM reveals ridges on the yeast plasma-membrane surface.
-- The model shows a bilayer in section. Compare its labeled layers with the TEM surface view.
+Driving forces favor O~2~ and Na^+^ entry. Here, only the open channel passes Na^+^. Sketch both routes. Label heads, tails, and channel. What still crosses if the channel closes? Why?
 
 @citation
 
@@ -841,7 +882,11 @@ TEM: Kevin Mackenzie, University of Aberdeen / Wellcome Collection, CC BY 4.0; a
 
 @speaker-notes
 
-The source is a freeze-fracture and etching TEM of yeast plasma membrane, not a thin section. Its catalogue specifies a 14 &micro;m image width; the added 1 &micro;m scale bar is 1/14 of the full image width. Pair its membrane ridges with the original BIOL 301 bilayer model. The original TEM credit is Kevin Mackenzie, University of Aberdeen, Wellcome Collection, CC BY 4.0. Source: https://wellcomecollection.org/works/rz9fhb2m.
+Teach the bilayer with the section model. Point out that the left image is a freeze-fracture TEM showing ridges at the membrane surface. The concentration gradient favors O₂ entry. The electrochemical gradient favors Na⁺ entry. Before students sketch, point to the spanning protein on the right and say, "This open channel is the only path for Na⁺ in our model." Give 25 seconds to sketch, 20 seconds to compare or check the two paths privately, 15 seconds for the oral key, and 10 seconds to make a correction.
+
+Two layers of phospholipids put water-facing heads on both sides and tails in the hydrophobic center. Draw small nonpolar O₂ through that center. Draw charged Na⁺ through the open channel protein. Close the channel. Na⁺ loses its route in this model and O₂ still diffuses down its concentration gradient. Ask students who drew both molecules through the lipid to move the ion arrow to the protein and cross it out for the closed state.
+
+The left image uses freeze-fracture and etching. Its catalogue specifies a 14 &micro;m image width. The added 1 &micro;m scale bar is 1/14 of the full image width. The original TEM credit is Kevin Mackenzie, University of Aberdeen, Wellcome Collection, CC BY 4.0. Source: https://wellcomecollection.org/works/rz9fhb2m.
 
 === layout: multiple-choice
 
@@ -872,12 +917,12 @@ Prokaryotic cells lack mitochondria, although some bacteria have specialized int
 
 @body
 
-- Magnification enlarges images. Resolution lets you tell nearby features apart.
-- Use light microscopy if the specimen must stay alive.
+- Magnification enlarges images. Resolution lets you distinguish nearby features.
+- Must the specimen stay alive? Use light microscopy.
 - SEM scans surfaces. TEM shows internal detail in thin sections.
-- Typical cells have a plasma membrane, cytosol, DNA, and ribosomes.
+- Typical cells share a plasma membrane, cytosol, DNA, and ribosomes.
 - Prokaryotes lack a nucleus, mitochondria, and ER. Eukaryotes keep most DNA in a nucleus.
-- A phospholipid bilayer with proteins controls what enters and leaves.
+- A phospholipid bilayer with proteins controls entry and exit.
 
 @citation
 

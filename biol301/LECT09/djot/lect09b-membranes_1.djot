@@ -18,14 +18,14 @@ color-theme: genetics
 
 @body
 
-The same charged tracer starts above two model cell layers.
+Same charged tracer above each model cell layer.
 
 | Report | Where the tracer traveled |
 | --- | --- |
-| A | Between the cells, past a failed seam |
-| B | From the surface of one cell into its cytoplasm |
+| A | Between cells, past a failed seam |
+| B | Cell surface to cytoplasm |
 
-Which route crossed a plasma membrane? Point to the boundary or write its name.
+Which route crossed a plasma membrane? Point to or name the boundary.
 
 @speaker-notes
 
@@ -37,10 +37,10 @@ Give students 20 seconds to think, then ask for one or two fingers. B crosses a 
 
 @body
 
-- Describe the fluid mosaic model. Explain how a phospholipid bilayer limits what can cross.
-- Predict how temperature and lipid composition affect fluidity. Describe how phospholipids move.
+- Describe the fluid mosaic model. Explain what limits passage through a phospholipid bilayer.
+- Predict how temperature and lipid composition affect fluidity. Describe phospholipid movement.
 - Compare how integral and peripheral proteins contact the bilayer.
-- Distinguish transport, signaling, and cell recognition by tracking what crosses or binds.
+- Distinguish transport, signaling, and cell recognition. Track what crosses or binds.
 
 @citation
 
@@ -56,9 +56,8 @@ OpenStax, _Biology 2e_, section 5.1.
 
 @right
 
-- *Hydrophilic heads* face the aqueous fluid on both sides of the membrane.
-- *Hydrophobic tails* face inward, away from the aqueous surroundings.
-- The two layers form a bilayer: heads at both surfaces, tails in the middle.
+- *Hydrophilic heads* face water on both sides.
+- *Hydrophobic tails* meet in the middle.
 
 @citation
 
@@ -66,7 +65,7 @@ Course drawing (schematic). OpenStax, _Biology 2e_ §5.1 (CC BY-NC-SA 4.0). Acce
 
 @speaker-notes
 
-Trace one phospholipid from its head to its two tails. Why do the heads face water and the tails face inward? Use the answer to introduce selective permeability.
+Trace one phospholipid from its head to its two tails. Where are the other leaflet's heads? Why do both sets face water? Use the hydrophobic middle to introduce selective permeability.
 
 === layout: one-panel
 
@@ -79,7 +78,7 @@ Which crosses an intact lipid bilayer more readily without transport proteins?
 - A. A small, nonpolar oxygen molecule (O~2~)
 - B. A sodium ion (Na^+^)
 
-Write A or B and one reason (30 s). Compare with a partner or check your reason alone (60 s). Revise or defend your choice (30 s).
+Give one reason for your choice.
 
 @citation
 
@@ -87,7 +86,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Compare the paths through lipid alone. Ask students to explain their choice using charge and polarity. Size alone can't predict what crosses. Collect revised choices before showing the feedback. Pause the recording here. If students go by size, ask what surrounds Na^+^ in water and what it would meet in the middle of the bilayer.
+Give students 30 seconds to choose and give one reason, 60 seconds to compare or self-check, and 30 seconds to revise or defend. Ask them to compare the paths through lipid alone using charge and polarity. Size alone can't predict what crosses. Collect revised choices before showing the feedback. Pause the recording here. If students go by size, ask what surrounds Na^+^ in water and what it would meet in the middle of the bilayer.
 
 === layout: two-panels
 
@@ -95,9 +94,8 @@ Compare the paths through lipid alone. Ask students to explain their choice usin
 
 @left
 
-- *A. O~2~* is small and nonpolar, so it can cross the hydrophobic interior.
-- *B. Na^+^* is charged, so it does not readily cross without a suitable protein.
-- Other substances have different permeabilities.
+- *A. O~2~* readily crosses the hydrophobic core. It's small and nonpolar.
+- *B. Na^+^* is charged. It crosses poorly without a protein.
 
 @right
 
@@ -105,7 +103,7 @@ Compare the paths through lipid alone. Ask students to explain their choice usin
 
 @speaker-notes
 
-Trace the route through the center using the same cross-section as 04D. A freely diffusing oxygen molecule and a sodium ion meet the same hydrophobic core. Go back to the tracer reports. B crosses this boundary. A goes through a seam between cell membranes.
+Trace the route through the center using the same cross-section as 04D. A freely diffusing oxygen molecule and a sodium ion meet the same hydrophobic core. Other molecules cross at different rates. Go back to the tracer reports. B crosses this boundary. A goes through a seam between cell membranes.
 
 === layout: stacked-panels
 
@@ -121,25 +119,27 @@ Original BIOL 301 course schematic. Experiment reported by Frye and Edidin (1970
 
 @bottom
 
-At first, Frye and Edidin saw two labels on separate sides of a fused cell. Later, both labels were spread across the surface. At least some membrane proteins had moved sideways.
+"A rigid lipid sheet holds one kind of protein."
+
+Fix the model. Sketch or describe the parts and what moves. Cite the later labels.
 
 @speaker-notes
 
-Point out the two parent cells and the two views of the fused cell. The cut ends of each strip meet around the perimeter. Ask students to point to the pattern they would expect later if the labels stayed fixed. Then ask which markers in the later view rule out that pattern. Did the labels move across the bilayer or along the surface? The labels spread along one continuous membrane. At least some proteins can move sideways. That's the fluid part of the fluid mosaic model.
+Point out the two parent cells and the two views of the fused cell. The cut ends of each strip meet around the perimeter. The circles and diamonds mark proteins from the two parent cells. Give students 20 seconds to sketch or write a corrected model and a clue. Give them 15 seconds to compare or check again solo. Take 15 seconds for the key and revision. The fluid mosaic is a phospholipid bilayer with a mix of proteins embedded in it or attached to it. Lipids and at least some proteins move sideways within the membrane. Labels from both cells now appear on both halves of the same surface. The experiment tracked proteins. We will consider lipid motion next. Have students replace any arrow through the membrane with one along it and add both sets of proteins to a patch. Keep the two leaflets in the revised model.
 
 === layout: one-panel
 
-# Which Tails Pack More Tightly?
+# How Does Cooling Change Each Patch’s Fluidity?
 
 @body
 
-![Kinked unsaturated tails leave gaps in a fluid bilayer, while straight saturated tails pack tightly](assets/lect09b-membranes_1/tail-packing.drawn.svg)
+![Two bilayer cross sections have round heads facing water on both sides and paired tails pointing inward. The saturated patch has closely spaced straight tails. The cis-unsaturated patch has more widely spaced heads and one kinked tail per lipid. A dot marks one upper-row head in each patch.](assets/lect09b-membranes_1/bilayer-head-paths.drawn.svg)
+
+Same starting temperature. Cool both equally. Fluidity change in each? Which stays more fluid? Why? Trace a slide and flip from one dot. Which is easier?
 
 @speaker-notes
 
-Ask students to compare the two tails. Which one leaves more room for neighboring phospholipids, and how could that affect fluidity?
-
-At the same temperature, kinked tails pack less tightly. Lipid composition affects membrane fluidity.
+Cool both model bilayers from the same warm temperature to the same lower temperature. Give students 25 seconds to predict the fluidity change of each patch and trace both paths from either dotted head. Give them 20 seconds to compare or retrace the paths solo, then 20 seconds to check and revise. Both tend to become less fluid when cooled. At the same temperature, the cis-kinked tails pack less tightly, so that patch stays more fluid. Sideways diffusion is easier because the polar head stays next to water in its own leaflet. A flip carries the head through the hydrophobic core to the opposite leaflet and is rare in an unassisted bilayer. If a student equates sideways and flipping, have them mark water on both sides of their sketch and circle where the flip crosses the tails.
 
 === layout: one-panel
 
@@ -148,16 +148,22 @@ At the same temperature, kinked tails pack less tightly. Lipid composition affec
 
 ![Cholesterol sits among phospholipid tails. Its effect on membrane fluidity depends on temperature.](assets/lect09b-membranes_1/cholesterol-fluidity.drawn.svg)
 
+@speaker-notes
+
+Point to cholesterol among the tails. In a warm membrane it restrains phospholipid motion. In a cold membrane it disrupts regular packing and helps keep the bilayer fluid. Use the cold panel to connect this effect to the packing prediction.
+
 === layout: stacked-panels
 
 # Membrane Proteins At The Cell Surface
 
 @top
 
-A touches only lipid heads. B reaches tails in one leaflet. Classify each as peripheral or integral. Give a depth clue.
+A touches only heads. B reaches tails in one leaflet.
+
+Peripheral or integral? Use contact depth.
 
 => appear
-*A* is peripheral at the surface. *B* is integral in one leaflet. Carbohydrates face out. Matrix fibers are outside. Cytoskeletal filaments attach inside.
+*A* is peripheral at the heads. *B* is integral in one leaflet. Sugars face out. Matrix outside. Cytoskeleton inside.
 
 @bottom
 
@@ -176,17 +182,17 @@ Point to the outside face. Carbohydrates on glycolipids and glycoproteins face o
 
 @body
 
-Choose the main event in each report: transport, signaling, or cell-cell recognition. What crosses or binds?
+Label each case *transport*, *signaling*, or *cell-cell recognition*. What crosses or binds?
 
 {table-style=standard column-widths="1,3,6"}
 | Case | Final location | Observation |
 | --- | --- | --- |
-| A | Inside the cell | It passed through a membrane protein. |
-| B | Still outside the cell | It binds a receptor. The cell responds inside. |
-| C | On a neighbor | The cells bind only with this carbohydrate. |
+| A | Inside the cell | Passed through a membrane protein |
+| B | Still outside | Binds a receptor. Cell responds inside. |
+| C | On a neighbor | Cells bind only with this carbohydrate. |
 
 => appear
-*A: Transport.* The molecule crosses. *B: Signaling.* Binding outside triggers a response inside. *C: Cell-cell recognition.* A surface sugar identifies the neighbor. Recognition can also trigger signaling.
+*A. Transport* through a membrane protein. *B. Signaling.* Binding outside, response inside. *C. Recognition* by a neighbor's sugar.
 
 @speaker-notes
 
@@ -198,13 +204,13 @@ Give 30 seconds to classify all three reports and mark which molecule crosses. A
 
 @body
 
-- Cells recognize one another by binding to surface molecules, often carbohydrates, on the plasma membrane.
-- Membrane carbohydrates can be covalently bonded to lipids (*glycolipids*) or, more often, to proteins (*glycoproteins*).
-- These outer-surface carbohydrates vary among species, individuals, and cell types.
+- Bind a neighbor's surface marker, often a sugar.
+- Sugar bonded to lipid → *glycolipid*
+- Sugar bonded to protein → *glycoprotein* (more common)
 
 @speaker-notes
 
-Point to a carbohydrate on the cell surface. Which face can a molecule outside the cell bind to? Return to that face when sketching a vesicle in 09C.
+Point to a carbohydrate on the cell surface. Which face can a molecule outside the cell bind to? These covalently attached carbohydrates vary among species, individuals, and cell types. Return to the outer face when sketching a vesicle in 09C.
 
 === layout: two-panels
 
@@ -216,7 +222,9 @@ Point to a carbohydrate on the cell surface. Which face can a molecule outside t
 
 @right
 
-Here, "universal donor" and "universal receiver" refer to ABO compatibility for packed red blood cells. Plasma antibodies and Rh factor also matter. Transfusions require compatibility testing.
+*ABO compatibility for packed red cells*
+
+"Universal donor" and "universal receiver" apply to this comparison. Plasma antibodies and Rh factor also matter. Transfusions require compatibility testing.
 
 === layout: reference
 
@@ -241,15 +249,15 @@ In class, jump to Key Takeaways. The following slides are available for study.
 
 Rao, Ryan, Fletcher, Hawkins, and Tag; [OpenStax](https://openstax.org/books/biology-2e/pages/5-1-components-and-structure), CC BY-NC-SA 4.0 (NonCommercial). Access for free at openstax.org.
 
-=== layout: one-panel
+=== layout: reference
 
 # *Fluid Mosaic Membranes*
 
 @body
 
-- [*Phospholipids*]{color=red} are the most abundant lipids in the plasma membrane, but they are not its only components.
-- The [*fluid mosaic model*]{color=red} describes a fluid membrane with a mosaic of proteins embedded in the lipid bilayer.
-- Chemical analyses show that membranes contain both proteins and lipids.
+[*Phospholipids*]{color=red} are the most abundant membrane lipids. Chemical analyses find both proteins and lipids in membranes.
+
+In the [*fluid mosaic model*]{color=red}, different proteins sit in or on a fluid phospholipid bilayer.
 
 === layout: big-image
 
@@ -283,7 +291,10 @@ In freeze fracture, a frozen membrane splits through its hydrophobic interior. P
 
 @right
 
-In this example, a phospholipid moves sideways in its layer about 10^7^ times per second. It flips to the other layer about once a month. The polar heads face water. The hydrophobic tails meet in the bilayer core.
+- Sideways in one leaflet, about 10^7^ times per second
+- Flip to the other leaflet, about once a month
+
+These rates are examples. Heads face water. Tails meet in the hydrophobic core.
 
 === layout: one-panel
 
@@ -304,14 +315,14 @@ In this example, a phospholipid moves sideways in its layer about 10^7^ times pe
 
 Scramblase is a membrane protein that moves phospholipids between the two layers.
 
-=== layout: one-panel
+=== layout: reference
 
 # *Membrane Fluidity*
 
 @body
 
-- Cooling can solidify a membrane; lipid composition affects the transition temperature.
-- At the same temperature, more unsaturated fatty acids increase membrane fluidity.
+- Cooling can solidify a membrane. Its lipids set the transition temperature.
+- At the same temperature, cis-unsaturated tails keep membranes more fluid.
 - Membranes must stay fluid to work properly; they're about as fluid as salad oil.
 
 Sketch saturated and unsaturated tails. Mark which leaves more space.
@@ -354,7 +365,7 @@ The small polar hydroxyl group sits near the phospholipid heads. The rigid rings
 - [D) They are involved in cellular signaling and communication.]{color=#CCCCCC}
 - [E) Some membrane proteins have enzymatic activity.]{color=#CCCCCC}
 
-- Lipid composition and temperature are primary determinants of lipid bilayer fluidity; membrane proteins are not.
+- Lipid composition and temperature primarily determine bilayer fluidity.
 
 === layout: two-panels
 
@@ -366,7 +377,7 @@ The small polar hydroxyl group sits near the phospholipid heads. The rigid rings
 
 @right
 
-In this model, trace the chain from its N terminus to its C terminus. How many times does it cross the whole bilayer?
+Trace the chain from N to C terminus. Count its crossings of the entire bilayer.
 
 @citation
 
@@ -382,14 +393,14 @@ Ask students to trace from the N terminus outside the cell to the C terminus in 
 
 @body
 
-Sketch a bilayer. Show a protein at the surface, one that enters just one leaflet, and one that crosses both.
+Sketch three proteins. Surface, one leaflet, both leaflets.
 
 {table-style=standard}
 | Type | Membrane contact |
 | --- | --- |
 | Peripheral | Binds at a surface |
 | Integral | Enters the hydrophobic core |
-| Transmembrane | Spans the bilayer; a type of integral protein |
+| Transmembrane | Integral protein spanning the bilayer |
 
 @speaker-notes
 
@@ -495,13 +506,18 @@ Original BIOL 301 course artwork.
 
 Course rendering of PDB 1PRN chain A (Kreusch and Schulz). Structure data: CC0 1.0. [RCSB PDB 1PRN](https://www.rcsb.org/structure/1PRN).
 
-=== layout: one-panel
+=== layout: reference
 
 # *Six Major Functions Of Membrane Proteins*
 
 @body
 
-Membrane proteins transport substances, catalyze reactions, relay signals, and help cells recognize and join one another. They also connect the membrane to the cytoskeleton and extracellular matrix (ECM).
+- Transport solutes
+- Catalyze reactions
+- Relay signals
+- Recognize neighboring cells
+- Join neighboring cells
+- Attach to the cytoskeleton or extracellular matrix (ECM)
 
 === layout: big-image
 
@@ -528,7 +544,7 @@ Ask which clue identifies each function.
 
 @left
 
-A ligand binds and activates a membrane receptor. The receptor starts a chain of events inside the cell that leads to a response.
+Ligand binding activates the receptor. An internal relay leads to a cell response.
 
 @right
 
@@ -540,7 +556,7 @@ A ligand binds and activates a membrane receptor. The receptor starts a chain of
 
 @left
 
-This model shows the same sodium channel at two voltages. In the right view, the cell interior is less negative.
+Same Na^+^ channel at two voltages. Inside is less negative at right.
 
 What changes in the channel? Trace the path a sodium ion can take.
 
@@ -562,7 +578,7 @@ Ask students to trace the pore in both views. At resting voltage, the walls meet
 
 @left
 
-This model shows one nicotinic receptor before and after acetylcholine (ACh) binds.
+Same nicotinic receptor before and after acetylcholine (ACh) binds.
 
 Where does ACh bind? How does the pore change?
 
@@ -578,15 +594,15 @@ Original BIOL 301 course artwork.
 
 Ask students to find the two binding pockets on the extracellular surface and trace the pore in both views. Binding changes the receptor's shape, opening a path across the membrane. Sodium is an example of a positive ion that crosses the open receptor. The muscle nicotinic acetylcholine receptor also conducts K⁺.
 
-=== layout: one-panel
+=== layout: reference
 
 # *Ligand*
 
 @body
 
-- A *ligand* is a molecule that binds to a protein. Hormones, neurotransmitters, and drugs are common examples.
-- Binding can change a receptor's activity and affect other cell processes.
-  - Lipids, nucleic acids, carbohydrates, and proteins can also act as ligands, though small molecules are more common.
+A *ligand* binds to a protein. Ligands include hormones, neurotransmitters, and drugs. Binding can change receptor activity and trigger a cell response.
+
+Small molecules are more common as ligands. Lipids, nucleic acids, carbohydrates, and proteins can also bind as ligands.
 
 === layout: one-panel
 
@@ -648,11 +664,11 @@ An animal cell membrane will be more fluid at room temperature if it contains
 
 @question
 
-Regions of the plasma membrane called &#8220;lipid rafts&#8221; have high concentrations of cholesterol. Consequently, the proteins in lipid rafts
+Lipid rafts are cholesterol-rich regions of the plasma membrane. Proteins in lipid rafts
 
 - A) diffuse more freely in the membrane.
-- B) tend to stay clustered together.
-- C) are able to flip across the lipid bilayer from inside to outside and vice versa.
+- B) can form temporary clusters.
+- C) can flip between the bilayer's two sides.
 - D) cannot function as receptors.
 - E) cannot undergo endocytosis.
 
@@ -730,9 +746,9 @@ What did Frye and Edidin's experiment show about membrane proteins?
 @body
 
 - Hydrophilic heads face water. The hydrophobic core limits what crosses.
-- At the same temperature, cis double bonds loosen tail packing and increase fluidity. Cholesterol's effect depends on temperature.
+- At the same temperature, cis double bonds loosen packing and increase fluidity. Cholesterol's effect depends on temperature.
 - Membrane proteins move solutes, relay signals, join cells, and attach to fibers.
-- Outer-surface carbohydrates help cells recognize one another.
+- Outer-surface sugars help cells recognize one another.
 
 Sketch O~2~ and Na^+^ paths through a bilayer.
 

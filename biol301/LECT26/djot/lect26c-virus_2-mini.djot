@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Describe icosahedral capsid geometry. Use a model to count capsid protein subunits.
+- Describe icosahedral capsid geometry. Use a model to count protein subunits.
 - Match claims about capsid shape, genome, and host to the evidence each needs.
 - Explain how retroviruses use RNA and reverse transcriptase in their life cycle.
 
@@ -32,7 +32,9 @@ OpenStax, _Biology 2e_, sections 21.1-21.2 (capsid morphology/classification and
 
 @body
 
-A recurring shape can be described by faces, edges, and vertices. What can the shape establish about a particle?
+*Faces &emsp; Edges &emsp; Vertices*
+
+What can shape tell us about a particle?
 
 === layout: two-panels
 
@@ -56,8 +58,8 @@ A recurring shape can be described by faces, edges, and vertices. What can the s
 
 @right
 
-- T=1: 20 triangular faces; 60 protein subunits
-- T=3: 60 triangles; 180 protein subunits
+- *T=1* &emsp; 20 triangles &rarr; 60 protein subunits
+- *T=3* &emsp; 60 triangles &rarr; 180 protein subunits
 
 @citation
 
@@ -73,26 +75,45 @@ Geometry reference: [RCSB PDB-101, Quasisymmetry in Icosahedral Viruses](https:/
 
 @right
 
-- T=3 capsid: 12 pentamers (filled dots) and 20 hexamers (open dots)
-- Soccer ball: 12 pentagons, 20 hexagons, 60 vertices, 90 edges
+*T=3 capsid*
+
+- 12 pentamers (filled dots)
+- 20 hexamers (open dots)
+
+*Soccer ball*
+
+- 12 pentagons, 20 hexagons
+- 60 vertices, 90 edges
 
 @citation
 
 Geometry reference: [RCSB PDB-101, Quasisymmetry in Icosahedral Viruses](https://pdb101.rcsb.org/motm/200).
 
-=== layout: one-panel
+=== layout: two-panels
 
 # Predict: Count A T=4 Shell
 
-@body
+@left
 
-A regular icosahedron has 20 original triangular faces. In this model each face contains 4 smaller triangles. Each smaller triangle corresponds to 3 protein subunits.
+*Exhibit label*\
+60 original edges, 60 original vertices.\
+Each edge and corner counted once per face.
 
-How many smaller triangles are there? How many protein subunits? Write both counts and explain how you got them (2 min). Compare with a partner or revise on your own (2 min).
+*20 original triangular faces*
+
+Check the label using the model. Show your work.\
+Original edges, original vertices,\
+small triangles, protein subunits
+
+2 min to count. 2 min to compare or check solo.
+
+@right
+
+![A ring marks the vertex where five original faces meet. Two original faces share the bold edge. One highlighted face is shown flat beside the shell, with four small triangles and three protein subunit symbols in each.](assets/lect26c-virus_2-mini/t4-shell-count.drawn.svg)
 
 @speaker-notes
 
-20 x 4 = 80 triangles. 80 x 3 = 240 subunits in this model. Point out that we're counting four triangles per face and three subunits per triangle. Other viruses may need a different model.
+Use the existing four response minutes. Point to the bold edge, the circled vertex, and the enlarged face. Ask students who disagree about the original vertices to trace the faces meeting at one corner. Then advance to the key and give 30 seconds from the T=4 walkthrough to revise a calculation. The original edges and vertices belong to the large icosahedron, which also underlies the subdivided mesh.
 
 === layout: two-panels
 
@@ -104,14 +125,18 @@ How many smaller triangles are there? How many protein subunits? Write both coun
 
 @right
 
-- T=1: 60 protein subunits
-- T=3: 180 protein subunits
-- T=4: 80 triangles; 240 protein subunits
-- The highlighted face contains four triangles
+- Original edges (20 × 3) ÷ 2 = 30
+- Original vertices (20 × 3) ÷ 5 = 12
+- Small triangles 20 × 4 = 80
+- Protein subunits 80 × 3 = 240
 
 @citation
 
 Geometry reference: [RCSB PDB-101, Quasisymmetry in Icosahedral Viruses](https://pdb101.rcsb.org/motm/200).
+
+@speaker-notes
+
+Point to the highlighted original face and its four small triangles. The repeated 60 counts face-edge or face-corner incidences. Count each original edge only once by dividing by two and each original vertex only once by dividing by five. Subdivision adds edges and vertices inside the mesh. Each small triangle lies on one original face and contributes its own three subunits in this counting model. During the 30-second revision, have students add a divisor to any count that repeats a shared feature.
 
 === layout: two-panels
 
@@ -123,17 +148,15 @@ Geometry reference: [RCSB PDB-101, Quasisymmetry in Icosahedral Viruses](https:/
 
 @right
 
-A classmate claims "RNA genome, animal host." What can this T=4 model establish?
+*Exhibit caption* &nbsp; T=4 capsid, RNA genome, animal host
 
-- A. Capsid shape alone
-- B. An RNA genome only
-- C. An animal host only
+Which claim does the model support? Cite a feature.
 
-Write a choice and reason (45 s). Compare evidence with a partner, or compare your reasoning with each choice on your own (60 s). Revise or defend (30 s).
+For each other claim, name a record and what it must show.
 
 @speaker-notes
 
-Emphasize that capsid geometry supports a morphology description. The prompt provides no genome or host evidence. Ask students to name the evidence type behind any claim they retain.
+Use the former multiple-choice time. Give 45 seconds to write the model evidence and the record and finding for each other claim. Give 60 seconds to compare with a partner or check solo. Ask whether one proposed record actually addresses the claim next to it. Advance to the key for the 30-second revision.
 
 === layout: one-panel
 
@@ -141,15 +164,18 @@ Emphasize that capsid geometry supports a morphology description. The prompt pro
 
 @body
 
-The first choice is supported: the T=4 model shows capsid architecture, or morphology.
+{table-style=standard}
+| Claim | Evidence |
+| --- | --- |
+| *T=4 capsid* | Model shows 4 small triangles per original face |
+| *RNA genome* | Genome record must identify RNA as the genetic material |
+| *Animal host* | Host record must document infection in identified animal cells |
 
-It does not show genome type or host. Classification can describe morphology, genome, host, and mRNA production; evidence for one does not establish the others.
-
-Revise any RNA or animal-host claim: *T=4 describes capsid architecture; genome type and host are not given.*
+Keep T=4. Mark genome and host as open.
 
 @speaker-notes
 
-Invite one pair to share a revision. Keep the distinction between morphology and genome or host evidence explicit; do not extend the example into infection or experimental procedure.
+Give 30 seconds for the revision. If a student uses a record of a particle near an animal, ask what the record would have to say about that animal's cells. For the genome claim, the record must identify the material as the particle's genome. Ask students to change any vague cue to a specific recorded finding.
 
 === layout: one-panel
 
@@ -160,10 +186,10 @@ Invite one pair to share a revision. Keep the distinction between morphology and
 {table-style=standard}
 | Feature | Description |
 | --- | --- |
-| *Helical capsid* | Protein subunits follow a spiral; particle often elongated |
-| *Icosahedral capsid* | 20 triangular faces; particle often roughly spherical |
-| *Lipid envelope* | Layer around some capsids, not a shape category |
-| *Complex particle* | T4 bacteriophage combines parts such as head and tail |
+| *Helical capsid* | Protein spiral, often elongated |
+| *Icosahedral capsid* | 20 triangular faces, often roughly spherical |
+| *Lipid envelope* | Outer layer around some capsids |
+| *Complex particle* | Head and tail in T4 bacteriophage |
 
 === layout: one-panel
 
@@ -171,7 +197,8 @@ Invite one pair to share a revision. Keep the distinction between morphology and
 
 @body
 
-A capsid is a protein shell. An envelope is a lipid membrane surrounding some capsids.
+- *Capsid* Protein shell
+- *Envelope* Lipid membrane surrounding some capsids
 
 Can an enveloped particle also have a helical capsid? Explain.
 
@@ -185,11 +212,18 @@ Yes. An envelope is an outer layer. Helical describes the shape of the capsid.
 
 @body
 
-A generic account has these events: new particles leave; viral information and proteins are produced using cell resources; a particle enters; components assemble.
+- New particles leave
+- Cell resources make viral genomes and proteins
+- A particle enters
+- Components assemble
 
-Order them alone (1 min), compare or revise independently (1 min). Does a still image establish the order?
+Put the events in order on your own.
+
+Can a still image tell you the order?
 
 @speaker-notes
+
+Give students 1 minute to put the events in order. Give them 1 minute to compare with a partner or revise alone.
 
 Entry -> production of components -> assembly -> release. The generic diagram is a model, not a still image of a completed sequence. Actual cycles differ.
 
@@ -199,9 +233,13 @@ Entry -> production of components -> assembly -> release. The generic diagram is
 
 @body
 
-Entry -> production of components -> assembly -> release.
+Entry &rarr; Component production &rarr; Assembly &rarr; Release
 
-A still image of one stage alone does not establish the full sequence. The model summarizes a broad pattern; cycles differ.
+*Still image* One stage &emsp; *Model* A common sequence
+
+@speaker-notes
+
+Actual cycles differ. A still image can show a stage. Work through what it would take to establish the order.
 
 === layout: one-panel
 
@@ -229,9 +267,11 @@ Original diagram; concepts: OpenStax Biology 2e §21.2, CC BY-NC-SA 4.0.
 
 @body
 
-- Retroviruses have RNA genomes.
-- Reverse transcription copies viral RNA into DNA.
-- HIV is a retrovirus.
+*Retrovirus genome* RNA
+
+*Reverse transcription* Viral RNA &rarr; DNA
+
+*Example* HIV
 
 @citation
 
@@ -245,8 +285,8 @@ OpenStax Biology 2e §21.2, CC BY-NC-SA 4.0.
 
 ![Information flow from DNA to RNA to protein, with a return path from RNA to DNA](assets/lect26c-virus_2-mini/concept26-information-flow.svg)
 
-- Cells commonly use DNA information to make RNA, then protein.
-- Retroviruses add an RNA-to-DNA information step.
+*Common in cells* DNA &rarr; RNA &rarr; Protein\
+*Added step in retroviruses* RNA &rarr; DNA
 
 @citation
 
@@ -260,13 +300,15 @@ Original diagram; concepts: OpenStax Biology 2e §§21.1-21.2, CC BY-NC-SA 4.0.
 
 *RNA from the particle* &emsp; *Viral DNA* &emsp; *New viral RNA*
 
-Connect the stages with two arrows. Label each with the enzyme or process. Circle the template for new viral RNA.
+Draw two arrows. Label each with the enzyme or process.
+
+Circle the template for new viral RNA.
 
 => appear
-- Reverse transcriptase copies particle RNA into DNA.
-- The host cell transcribes that DNA to make new viral RNA.
+- *Reverse transcriptase* Particle RNA &rarr; DNA
+- *Host transcription* DNA template &rarr; New viral RNA
 
-A particle picture shows structure. The arrows model how viral information is copied.
+*Particle picture* Structure &emsp; *Arrows* Information flow
 
 @speaker-notes
 
@@ -278,11 +320,11 @@ Use the existing information-flow recap time. Give 25 seconds to sketch or type 
 
 @body
 
-- An icosahedron has 20 triangular faces. The T=4 capsid model has 240 protein subunits.
-- The model shows capsid shape. Genome type and host need separate evidence.
-- Genome structure and how a virus makes mRNA are two ways to classify it.
+- Icosahedron: 20 triangular faces. T=4 model: 240 protein subunits.
+- The model shows shape. Genome type and host need separate evidence.
+- Classify by genome structure and how the virus makes mRNA.
 - Retroviruses use reverse transcriptase to copy RNA into DNA.
-- An envelope can surround a helical capsid. A label like "plant virus" identifies a host group.
+- An envelope can surround a helical capsid. "Plant virus" gives the host group.
 
 === layout: theend
 

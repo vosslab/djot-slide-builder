@@ -22,17 +22,20 @@ The dated announcements deck is separate from this redesign.
 "Two Ice Cubes, One Glass" is an image-free prediction. Students record a result for each cube
 and a reason before they see the modeled result. Teach the proton, neutron, and electron counts
 using "Reading an Element Tile," "Which Count Answers Which Question?," and the nuclei in
-"Three Ways To Be Hydrogen." "Two Extra Neutrons Per Molecule" compares neutral H&#x2082;O and D&#x2082;O.
-Both model diagrams specify what the nuclear drawings omit. Return to the students' first
-prediction with "Which Cube Floats?" and compare both solids with ordinary liquid water.
-Carry the open-lattice explanation to 02C.
+"Three Ways To Be Hydrogen." At 02B7 students correct a lab entry by applying the three counts
+to a charged helium isotope. At 02B9 they check a D&#x2082;O bottle label against the nuclear
+drawing and distinguish an element, atom, isotope, ion, and compound. The oral keys link each
+answer to the relevant count or bond. The nuclei omit electrons, and both water molecules shown
+are neutral. Return to the first predictions with "Which Cube Floats?" and compare both solids
+with ordinary liquid water. Carry the open-lattice explanation to 02C.
 
 "Inside Or Between Particles?" preserves the four examples and the 90/60/30-second timing
 adapted from Neil R. Voss, [Biology Problems][bpq], `problems/matching_sets/biochemistry/bond_types.yml`,
 CC BY 4.0. The examples are O-H in water, C-C in ethane, Na&#8314; with Cl&#8315; in a salt crystal,
-and O-H***O between waters. Classify by endpoints and how the particles interact. Practice page
-1 has distinct examples. "Which Bonds Are Polar Covalent?" keeps the click reveal and puts
-the letter key on screen. "Reactants Become Products" keeps its separate conservation reveal.
+and O-H***O between waters. Case E adds the gecko grip decision and compares the short-range
+attraction with the original examples. Practice page 1 has distinct examples. "Which Bonds Are
+Polar Covalent?" keeps the click reveal and puts the letter key on screen. At "Reactants Become
+Products," students trace changed bonds and check both element totals before the reveal.
 
 ### Original render and drawings
 
@@ -108,6 +111,12 @@ classification of [spinach as a nonheme-iron source][iron].
 
 ## Objective check 02B
 
+- Physical slide 7 uses the element tile on slide 6 to separate proton identity, nuclear mass
+  number, and charge in a lab-log correction. Physical slide 9 reuses the original neutral-water
+  comparison and the earlier isotope and charge rules to distinguish chemical categories.
+  Both checks replace a teacher walkthrough. Campbell Biology, 12th ed., Concept 2.2 under
+  "Atomic Number and Atomic Mass" and "Isotopes," supplies the identity and mass rules. Concept
+  2.3 under "Ionic Bonds" supplies the electron-count explanation for ion charge.
 - On physical slide 14, students use the 2/8 shell model and the four supplied valence counts
   to predict the common neutral covalent bond counts. The reveal confirms H 1, O 2, N 3, and
   C 4 and counts the shared electrons on O in water. Slides 15-18 revisit the atom models.
@@ -117,38 +126,46 @@ classification of [spinach as a nonheme-iron source][iron].
   shows that the equal arrows cancel in the straight model. In bent water, the components
   toward the oxygen side add. In 02C, students use water's poles to predict its orientation
   around ions.
-- Both checks use 20 seconds solo, 15 seconds to compare or check a reason, and 5 seconds to
+- The slide 14 and 29 checks use 20 seconds solo, 15 seconds to compare or check a reason, and 5 seconds to
   revise after feedback within the existing 50-minute block.
 - Colleen Belk and Virginia Borden, *Biology: Science for Life* (2003), Appendix B,
   "Basic Chemistry for the Biology Student," pp. 430-434, covers the shell model, shared
   pairs, and water's bond polarity. The straight H-O-H sketch applies the vector comparison
   from slide 22 to an imagined geometry.
-- Both checks reuse original BIOL 301 drawings. Slide 14 uses
+- Slides 14 and 29 reuse original BIOL 301 drawings. Slide 14 uses
   `refresh-valence-shell.drawn.svg`, produced by the course refresh's 02A artwork job.
   Slide 29 uses `water-methane-models.drawn.svg`, the existing course comparison of
   space-filling, ball-and-stick, and hybrid-orbital models.
+- The original gecko photo and BPQ examples stay on slides 26–28. The grip comparison uses the
+  same timed sort and the answer discussion. Campbell Concept 2.3 under "Weak Chemical
+  Interactions" describes transient charge distributions and the sum of many small contacts.
+- The slide 32 response expands the conservation check using the same reaction schematic.
+  Students mark net changes in covalent bonds and then use both atom tallies to check their
+  work. Campbell Concept 2.4 uses the same net reaction to distinguish the bond changes from
+  atom conservation.
 
 ## [02C Water](lect02c-ch03-water.djot)
 
 02C uses water's bent shape and charge distribution to connect each observation to its
-mechanism. Cohesion and adhesion explain a water strider and xylem. Thermal buffering and
-sweat contrast warming a liquid with changing its phase. "A Glacier Leaves A Clue" presents a
-real iceberg and "Why Ordinary Ice Floats" uses a separate, original oxygen-center model to
-explain an open lattice, larger volume for the same mass, and lower density. "If Pond Ice Sank"
-is the Thursday break hinge. Resume at "Which End Of Water Faces Each Ion?" Commit two
-orientations before showing the course hydration schematic. Practice page 2 uses pH 7 and pH 5.
+mechanism. Cohesion contributes to surface tension for the strider. Cohesion and adhesion
+support water transport in xylem. "A Glacier Leaves A Clue" presents a real iceberg and
+"Why Ordinary Ice Floats" checks the students' equal-mass sketch against the original
+oxygen-center model. "If Pond Ice Sank" is the Thursday break hinge. Resume at
+"Which End Of Water Faces Each Ion?" Commit both shell sketches before showing the course
+hydration schematic. Practice page 2 uses pH 7 and pH 5.
 The slide's two-concentration feedback includes values in mol/L before calculating the 100-fold
 ratio. Record the prompt and answer on different pages.
 
 - Slide 9, "Why Does Sweat Cool You?" adapts the distinction in
   `problems/matching_sets/biochemistry/bond_types.yml`: students identify the intermolecular
   hydrogen bond that gives way while the polar covalent O-H bonds stay intact. The feedback
-  connects escaping faster-moving molecules to energy lost from the liquid and cooling sweat.
+  connects escaping faster-moving molecules to heat flowing from skin to sweat.
   The [original BIOL 301 molecular snapshot](assets/lect02c-ch03-water/evaporation-bonds.drawn.svg)
   is a simplified illustration: A marks a covalent O-H bond and B marks the hydrogen bond to a
   neighboring oxygen. The arrow shows the intact donor molecule escaping toward vapor. Figure
   credit is distinct from the question credit for Neil R. Voss, Biology Problems, CC BY 4.0.
-  Students get 25 seconds to choose, point, compare, and revise before the reveal.
+  Students retain the 25 seconds to mark a link, write its energy path, and compare before the
+  reveal. Use the former quick sweating explanation to check the heat direction.
 
 ### Ice, solution, and buffer evidence
 
@@ -231,6 +248,34 @@ correct one afterward. A partially positive H is attracted to a partially negati
 neighboring molecule. The water snapshot is an original BIOL 301 drawing. Slide 9 reuses the
 intermolecular distinction in evaporation, and slide 17 applies the partial charges to ion
 hydration.
+
+Physical slide 7 compares an intact vessel (A) with a full-width air gap (B) so students can
+distinguish upward water flow from transmission of tension from the leaf. Before the key,
+students label water–water and water–wall contacts and explain what transmits tension, where the
+gap stops it, and how adhesion helps support water at wet walls. The check uses the
+surface-behavior time in place of the extended strider explanation. Campbell Concept 36.3 under
+"Pulling Xylem Sap: The Cohesion-Tension Hypothesis" gives the leaf-driven tension, water–water
+cohesion, and wall adhesion mechanisms. For slide 7, Codex drew the original, editable BIOL 301
+[xylem comparison](assets/lect02c-ch03-water/xylem-water-gap.drawn.svg). The enlarged water
+molecules make both contacts visible. The molecules, vessels, and plant parts use separate
+scales. Campbell and Reece, *Biology* (Pearson, 2008), Figures 3.3 and 36.15, locate evaporation,
+the water column, and vessel walls. The local copies are `03_03WaterTransport-L.jpg` and
+`36_15-XylemSapAscent-L.jpg` in `../biol_301-lecture/campbell_reece/images/` from the repository root.
+
+Physical slides 8, 9, and 11–12 use three responses in the existing warming, evaporation,
+and ice time. A matched heating comparison tests specific heat and why the network changes.
+Students apply the A/B figure to the transfer of heat from skin to sweat. They sketch equal
+numbers of water molecules in ice and liquid, then use the lattice diagram to check the
+spacing and density. Campbell Concept 3.2 under "Moderation of Temperature by Water" and
+"Floating of Ice on Liquid Water" supplies the three thermal mechanisms.
+
+On physical slides 17–18, students sketch hydration shells for both ions and correct water
+orientations from the model. On slide 20, students predict which of three small additions to
+meltwater dissolve and explain why, in place of the polarity exposition. The bilayer is a
+comparison of water-facing polar groups and buried nonpolar groups. Campbell Concept 3.2 under
+"Water: The Solvent of Life" and Figure 3.8 supply the ion orientations and water–solute
+interactions. The amounts and identities in the check give concrete cases without assuming
+that all salts and polar compounds dissolve.
 
 On physical slide 31, use the existing buffer graph debrief to have students sketch proton
 transfer for acid and base added to separate samples. Reveal both directions after students

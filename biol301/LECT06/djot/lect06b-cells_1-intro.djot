@@ -20,7 +20,7 @@ color-theme: genetics
 
 - Summarize the five parts of cell theory.
 - Compare cell measurements and distinguish diameter from length.
-- Calculate surface-area-to-volume ratios and explain how they relate to material exchange.
+- Calculate surface area per volume and explain its link to material exchange.
 
 @citation
 
@@ -40,13 +40,14 @@ OpenStax, _Biology 2e_, sections 4.1-4.3.
 
 @body
 
-- Cells are the basic unit of life; cell theory has five parts.
-- Cell structure relates to function, and cells descend from earlier cells.
-- Cells differ in shape and size.
+- Basic units of life
+- Structure shapes function
+- Cells descend from earlier cells
+- Many shapes and sizes
 
 @speaker-notes
 
-The human body contains 10-100 trillion cells. Cells are highly organized and dynamic.
+The human body contains 10-100 trillion cells. Cells are highly organized and dynamic. Use the next five claims to build cell theory.
 
 === layout: one-panel
 
@@ -66,7 +67,7 @@ OpenStax, _Biology 2e_, chapter 4 (CC BY-NC-SA 4.0). Access for free at openstax
 
 @body
 
-All cells arise from pre-existing cells through cell division.
+Cell division makes new cells.
 
 === layout: one-panel
 
@@ -76,7 +77,7 @@ All cells arise from pre-existing cells through cell division.
 
 ![Side-by-side diagrams show mitosis producing two daughter cells and meiosis producing four.](assets/lect06b-cells_1-intro/mitosis-and-meiosis-outcomes.drawn.svg)
 
-One DNA replication; one division in mitosis, two in meiosis.
+One DNA replication. Mitosis &rarr; 1 division. Meiosis &rarr; 2 divisions.
 
 @citation
 
@@ -88,7 +89,7 @@ OpenStax, _Biology 2e_, chapters 10-11 (CC BY-NC-SA 4.0). Access for free at ope
 
 @body
 
-Cells contain hereditary material (DNA). They pass it to daughter cells during cell division.
+DNA &rarr; daughter cells at division
 
 === layout: two-panels
 
@@ -116,7 +117,7 @@ Banding is illustrative; this is not a patient karyotype.
 
 @body
 
-The chemical composition of all cells is quite similar.
+Shared basic chemistry
 
 === layout: one-panel
 
@@ -124,11 +125,11 @@ The chemical composition of all cells is quite similar.
 
 @body
 
-All percentages refer to total cell mass.
+Percentages of total cell mass
 
 ![The bacterial sample shown is 70% water and 30% dry mass. As percentages of total cell mass, ions and small molecules make up 4%, phospholipids 2%, DNA 1%, RNA 6%, proteins 15%, and polysaccharides 2%.](assets/lect06b-cells_1-intro/bacterial-cell-composition-and-source-value-check.drawn.svg)
 
-A 2.0 mg sample of bacteria is 70% water. What is its dry mass?
+2.0 mg of bacteria, 70% water. How much dry mass?
 
 @citation
 
@@ -144,7 +145,9 @@ The dry mass is 0.60 mg (30% of 2.0 mg). Add the six components other than water
 
 @left
 
-  - The metabolic processes associated with life occur within cells.
+Mitochondrial example
+
+*Pyruvate oxidation*
 
 @right
 
@@ -164,7 +167,7 @@ HIF-1 activates PDK; PDK inhibits PDH and limits mitochondrial pyruvate oxidatio
 
 @left
 
-Write one cell theory claim for each example. Work from memory.
+From memory, write one claim per example.
 
 1. Skin tissue under a microscope
 2. A yeast cell buds
@@ -177,7 +180,7 @@ Write one cell theory claim for each example. Work from memory.
 => appear
 1. Organisms are made of cells.
 2. New cells come from existing cells.
-3. Cells use DNA as hereditary material and pass it on during division.
+3. Cells pass hereditary DNA on during division.
 4. Cells share a basic chemical composition.
 5. Life's metabolic reactions occur within cells.
 
@@ -193,7 +196,7 @@ For item 4, name the shared ingredients. For item 5, name where the chemical rea
 
 === layout: one-panel
 
-# *Smallest and Largest Cells*
+# Across the Cell
 
 @body
 
@@ -206,7 +209,12 @@ For item 4, name the shared ingredients. For item 5, name where the chemical rea
 | Human egg | Width | 120 &#181;m |
 | Some nerve cells, spinal cord toward toes | Length | Over 1 m |
 
-- These examples compare diameter and length. They do not establish a complete ranking of the smallest and largest human cells.
+Sketch shows 3 sperm-head widths across one red cell.
+
+One scale? Show the width ratio. Why skip 55 &micro;m?
+
+=> appear
+8 &divide; 3.5 &asymp; 2.3 head widths. Revise to about 2.3. The 55 &micro;m runs head to tail.
 
 @citation
 
@@ -214,7 +222,7 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @speaker-notes
 
-Ask which rows give a length and which give a width. A diameter and a cell's full length answer different questions. Use these examples to compare dimensions. A ranking would need more data.
+Give 20 seconds to select the two rows and write a ratio. Give 15 seconds to compare or defend the two axes privately. Reveal, then give 10 seconds to fix an axis or flip a ratio. Point across a red cell face for its diameter and across the sperm head for its width. Three head widths would span 10.5 &micro;m, so revise to about 2.3 head widths. Trace the full sperm length from head to tail. A full size ranking would need more data and a common definition of size.
 Source for sperm measurements: ICRP Publication 89, paragraph 358. https://psec.uchicago.edu/Simulation/icrpp89.pdf#page=169
 
 === layout: section
@@ -227,21 +235,21 @@ Source for sperm measurements: ICRP Publication 89, paragraph 358. https://psec.
 
 @left
 
-*Group A:* One cube, 30 &micro;m on each side.
+*Group A* &nbsp; One cube, side 30 &micro;m
 
-*Group B:* 27 separate cubes, each 10 &micro;m on each side.
+*Group B* &nbsp; 27 separate cubes, side 10 &micro;m
 
-Each group contains 27,000 &micro;m^3^.
+*Each group* &nbsp; 27,000 &micro;m^3^
 
 @right
 
-Fluid touches every face of every cube.
+Fluid reaches every face.
 
-Which group exposes more total area? Take 45 seconds to calculate or sketch. Then take 45 seconds to compare or check your work on your own.
+Which group exposes more area? Calculate or sketch.
 
 @speaker-notes
 
-Have students choose a group before showing the next slide. Each group has a volume of 27,000 &micro;m^3^. Count every face of each separate cube, including faces that would touch another cube in an assembled array. The model gives the exposed area. Exchange rate also depends on membrane properties, gradients, and other factors.
+Give 45 seconds to calculate or sketch, then 45 seconds to compare or self-check. Have students choose a group before showing the next slide. Each group has a volume of 27,000 &micro;m^3^. Count every face of each separate cube, including faces that would touch another cube in an assembled array. The model gives the exposed area. Exchange rate also depends on membrane properties, gradients, and other factors.
 
 === layout: two-panels
 
@@ -253,9 +261,17 @@ Have students choose a group before showing the next slide. Each group has a vol
 
 @right
 
-- One 30 &#181;m cube: V = 30^3^ = 27,000 &#181;m^3^; SA = 6 x 30^2^ = 5,400 &#181;m^2^.
-- 27 cubes, each 10 &#181;m: V = 27 x 10^3^ = 27,000 &#181;m^3^; SA = 27 x 6 x 10^2^ = 16,200 &#181;m^2^.
-- Equal volume; small cubes have 3 times the total surface area.
+*One 30 &#181;m cube*
+
+- V = 30^3^ = 27,000 &#181;m^3^
+- SA = 6 &times; 30^2^ = 5,400 &#181;m^2^
+
+*27 separate 10 &#181;m cubes*
+
+- V = 27 &times; 10^3^ = 27,000 &#181;m^3^
+- SA = 27 &times; 6 &times; 10^2^ = 16,200 &#181;m^2^
+
+Same volume. *3 &times; the area.*
 
 @speaker-notes
 
@@ -269,14 +285,14 @@ If each length scales by n, surface area scales by n^2^ and volume by n^3^.
 
 ![Two similar cells illustrate higher surface-area-to-volume ratio in the smaller cell.](assets/lect06b-cells_1-intro/cell-size-and-surface-area-to-volume-ratio.drawn.svg)
 
-For similar shapes, surface area per volume decreases as size increases.
+Same shape, larger cell &rarr; lower SA:V
 
 @right
 
-- The demands of cellular metabolism limit cell size.
-- The plasma membrane is the exchange surface between a cell and its environment.
-- Surface-area-to-volume ratio = surface area / volume.
-- Area divided by volume has inverse-length units: &#181;m^2^ / &#181;m^3^ = &#181;m^-1^.
+- Metabolic demands limit size.
+- Plasma membrane = exchange surface
+- SA:V = surface area / volume
+- &#181;m^2^ / &#181;m^3^ = &#181;m^-1^ (inverse length)
 
 === layout: two-panels
 
@@ -284,16 +300,14 @@ For similar shapes, surface area per volume decreases as size increases.
 
 @left
 
-Calculate each SA:V with units. Which cell has the greatest ratio?
+Calculate each SA:V with units. Which is greatest?
 
 - A) Cell 1
 - B) Cell 2
 - C) Cell 3
 - D) All three tie
 
-How could the ratio affect exchange? What else would you need to predict the waste-removal rate?
-
-60 s alone. 60 s to compare or self-check.
+How could SA:V affect exchange? What else determines the waste-removal rate?
 
 @right
 
@@ -305,7 +319,7 @@ How could the ratio affect exchange? What else would you need to predict the was
 | 3 | 17.6 | 40.6 |
 
 => appear
-[B) Cell 2, 3.04 &#181;m^-1^. More membrane per volume gives more area for exchange. To predict a rate, also consider the gradient and membrane permeability.]{color=red}
+[B) Cell 2, 3.04 &#181;m^-1^. Most exchange membrane per volume. Rate also depends on gradient and membrane permeability.]{color=red}
 
 @citation
 
@@ -320,12 +334,18 @@ Give students 60 seconds to calculate all three ratios with units, choose, and n
 
 @body
 
-- Cell 2 has less total area than Cell 3, but more area per unit volume.
-- Cell 1: 26.5 &#181;m^2^ / 9.3 &#181;m^3^ = 2.85 &#181;m^-1^.
-- Cell 2: 37.1 &#181;m^2^ / 12.2 &#181;m^3^ = 3.04 &#181;m^-1^.
-- Cell 3: 40.6 &#181;m^2^ / 17.6 &#181;m^3^ = 2.31 &#181;m^-1^.
-- Units reduce to &#181;m^-1^: &#181;m^2^ / &#181;m^3^ = &#181;m^-1^.
-- SA:V helps explain exchange limits; it does not measure waste-removal rate.
+{table-style=standard}
+| Cell | SA (&#181;m^2^) | V (&#181;m^3^) | SA &divide; V (&#181;m^-1^) |
+| --- | --- | --- | --- |
+| 1 | 26.5 | 9.3 | 2.85 |
+| 2 | 37.1 | 12.2 | *3.04* |
+| 3 | *40.6* | 17.6 | 2.31 |
+
+&#181;m^2^ / &#181;m^3^ = &#181;m^-1^
+
+Cell 3 has the most area. Cell 2 has the most area *per volume*.
+
+Rate also depends on gradient and membrane permeability.
 
 @citation
 
@@ -339,11 +359,11 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @caption
 
-In C, fluid reaches all six faces of each small cube. In 20 seconds, find the equal-volume pair. Which exposes more area to fluid, and why?
+In C, fluid reaches all 6 faces of every small cube. Find the equal-volume pair. Which exposes more area? Why?
 
 @speaker-notes
 
-Answer: B and C each have a volume of 125 units^3^. C exposes more total surface area: 750 vs. 150 units^2^ for B.
+Give students 20 seconds for a pair and reason. B and C each have a volume of 125 units^3^. C exposes 750 units^2^. B exposes 150 units^2^.
 
 === layout: one-panel
 
@@ -369,7 +389,7 @@ Compare the 5-unit cube with the 125 one-unit cubes. Both have a total volume of
 
 @left
 
-You have a fixed volume of clay. Which change gives it the *least* surface area? Take 30 seconds to record one answer. Take 45 seconds to compare or check your reasoning on your own. Then revise.
+Same volume of clay. Which change gives the *least* surface area?
 
 - A) Pinch the edges into small folds.
 - B) Flatten it into a pancake.
@@ -382,7 +402,7 @@ You have a fixed volume of clay. Which change gives it the *least* surface area?
 
 @speaker-notes
 
-Have students record their own choice. Give them 45 seconds to explain it to a partner or check their reasoning alone. Have them revise if needed. At fixed volume, a sphere has the least surface area.
+Give students 30 seconds to record their choice. Give them 45 seconds to explain it to a partner or check their reasoning alone. Have them revise if needed. At fixed volume, a sphere has the least surface area.
 
 === layout: one-panel
 
@@ -391,18 +411,20 @@ Have students record their own choice. Give them 45 seconds to explain it to a p
 @body
 
 => appear
-[Answer: C. Rounding the clay into a sphere decreases surface area for the same volume.]{color=red}
+[C) A sphere has the least surface area at fixed volume.]{color=red}
 === layout: one-panel
 
 # *The Atlas of Bacterial & Archaeal Cell Structure*
 
 @body
 
-- [https\://www.cellstructureatlas.org/](https://www.cellstructureatlas.org/)
+Catherine M. Oikonomou & Grant J. Jensen
 
-- The Atlas of Bacterial & Archaeal Cell Structure
-- by Catherine M. Oikonomou & Grant J. Jensen
-- This open-access digital textbook uses 3D electron microscopy to explore microbial cells.
+Microbial cells in 3D electron microscopy
+
+Open-access digital textbook
+
+[https\://www.cellstructureatlas.org/](https://www.cellstructureatlas.org/)
 
 === layout: section
 
@@ -443,11 +465,11 @@ SA:V has inverse-length units. It decreases as a cell grows without changing its
 
 @body
 
-- Cells are the basic units of life. New cells come from existing cells.
-- When comparing cell sizes, check whether you're given a diameter or a length.
+- Cells are life's basic units. Cells come from cells.
+- Check the measurement axis (diameter or length).
 - Divide surface area by volume to get SA:V in inverse-length units.
-- When a cell grows without changing shape, volume increases faster than surface area.
-- A lower SA:V leaves less plasma membrane for exchange per unit of cell volume.
+- At fixed shape, volume grows faster than surface area.
+- Lower SA:V means less plasma membrane for exchange per volume.
 
 === layout: theend
 

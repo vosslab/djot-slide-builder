@@ -26,9 +26,11 @@ Louisa Howard and Katherine Connolly, Dartmouth Electron Microscope Facility, vi
 
 @right
 
-Compare equal widths of a flat cell edge and this intestinal brush border.
+Compare equal widths of a flat edge and intestinal brush border.
 
-Trace or describe the membrane. What happens to the exposed area if the projections flatten? Write one reason (30 s).
+Trace or describe the membrane.
+
+If the projections flatten, what happens to exposed area? Write one reason (30 s).
 
 @speaker-notes
 
@@ -42,7 +44,7 @@ Point to the side of the cell that faces the gut lumen. Which part of a projecti
 
 ![Actin bundles run up the center of the microvilli. The membrane follows the sides and tips of each projection.](assets/lect07b-cells_4-cytoskeleton/microvilli.drawn.svg)
 
-The sides of the projections add exposed membrane. Actin bundles support the projections.
+Projection sides add exposed membrane.
 
 @speaker-notes
 
@@ -54,8 +56,8 @@ Point to the center of a projection. Trace the membrane from base to tip and bac
 
 @body
 
-- Compare the structures and support roles of microtubules, microfilaments, and intermediate filaments.
-- Predict which filament provides the support a cell has lost.
+- Compare structures and support roles of microtubules, microfilaments, and intermediate filaments.
+- Predict which filament provided the missing support.
 - Explain how filaments shape cells, position organelles, and help separate chromosomes.
 
 @citation
@@ -64,11 +66,20 @@ OpenStax, _Biology 2e_, section 4.5.
 
 === layout: one-panel
 
-# Cytoskeleton
+# Sketch Three Filament Supports
 
 @body
 
-![Simplified comparison: two-stranded actin filaments resist tension, rope-like intermediate filaments support and anchor organelles, and hollow microtubules resist compression and guide cargo](assets/lect07b-cells_4-cytoskeleton/filament-comparison.drawn.svg)
+![An actin filament with two intertwined strands, an intermediate filament shaped like a rope, and a hollow tubulin microtubule](assets/lect07b-cells_4-cytoskeleton/filament-comparison.drawn.svg)
+
+=> disappear
+cover: 0 56.5 100 43.5
+
+@speaker-notes
+
+Use the diagram in place of the usual figure walkthrough. With the cover on, name and describe the choices aloud. Actin has two intertwined strands. An intermediate filament looks like a rope. A microtubule is a hollow tubulin tube. Ask students to choose a different filament for each job in this model cell. One edge is pulled, the middle is squeezed, and the nucleus drifts. Sketch or describe each support and label its name, shape, and job. Give 30 seconds solo and 15 seconds to compare or check all three matches. Uncover the diagram and say the matches aloud. Actin takes the pull at the edge. Microtubules take the squeeze. Intermediate filaments tether the nucleus. Use this 10-second slot to correct one match or shape.
+
+The uncovered figure pairs two intertwined actin strands with tension, rope-like intermediate filaments with organelle anchorage, and hollow tubulin tubes with compression resistance. It also identifies microtubules as cargo tracks and as part of the chromosome-separation machinery. Carry those roles into the next slide. Both actin and intermediate filaments can bear tension in cells.
 
 === layout: two-panels
 
@@ -78,16 +89,20 @@ OpenStax, _Biology 2e_, section 4.5.
 
 ![Course schematic compares myosin and kinesin carrying vesicles along polarized cytoskeletal tracks](assets/lect07b-cells_4-cytoskeleton/motor_tracks.drawn.svg)
 
-If a vesicle stops but its track is still present, what part of the system could have failed?
+Vesicle stalled. Track intact.
+
+What else could have failed?
 
 @right
 
 ![Anaphase in two rows. In A, spindle microtubules reach both separated chromatids at their kinetochores. In B, a gap opens between the microtubules and the left kinetochore.](assets/lect07b-cells_4-cytoskeleton/spindle-attachment.drawn.svg)
 
-Anaphase has begun. Which left chromatid loses the direct pull of the shortening microtubules, A or B? Why?
+*Anaphase.* Which left chromatid loses the direct pull from shortening microtubules?
+
+A or B? Point to the break.
 
 => appear
-*B.* The gap at its kinetochore breaks the link to the shortening microtubules.
+*B.* The kinetochore gap breaks the link to the shortening microtubules.
 
 @speaker-notes
 
@@ -100,7 +115,9 @@ On the right, the sisters have already separated. Point to the kinetochore label
 @question
 
 *Structural Failure Diagnosis*\
-A cell collapses under compression. It still resists tension and anchors its organelles. Which filament would you repair first? Choose in 30 seconds. Take 45 seconds to compare answers or check your reasoning on your own. Revise if needed.
+The cell collapses under compression. It still resists tension and anchors organelles.
+
+Which filament would you repair first?
 
 - A) Actin microfilaments in the cortex
 - B) Intermediate filaments anchoring organelles
@@ -108,11 +125,11 @@ A cell collapses under compression. It still resists tension and anchors its org
 
 @answer
 
-Choose C. Microtubules resist compression. Actin resists tension. Intermediate filaments anchor organelles.
+*C.* Microtubules resist compression. Actin resists tension. Intermediate filaments anchor organelles.
 
 @speaker-notes
 
-Give students 30 seconds to choose. Give them 45 seconds to compare or check alone and revise. Ask how each filament supports the cell. If students choose B, ask which filament helps the cell resist compression and which one anchors organelles.
+Give students 30 seconds to choose on their own. Give them 45 seconds to compare or check alone and revise. Ask how each filament supports the cell. If students choose B, ask which filament helps the cell resist compression and which one anchors organelles.
 
 === layout: one-panel
 
@@ -120,12 +137,16 @@ Give students 30 seconds to choose. Give them 45 seconds to compare or check alo
 
 @body
 
-In this model cell, the nucleus drifts out of position. The brush border keeps its shape. Vesicles and chromosomes still move normally.
+*Model cell*
 
-Which filament would you check first? Which observation led to your choice?
+- Nucleus drifts.
+- Brush border holds its shape.
+- Vesicles and chromosomes move normally.
+
+Which filament would you check first? Point to your clue.
 
 => appear
-*Intermediate filaments.* The nucleus moved out of position. Brush border shape, vesicle transport, and chromosome movement stayed the same.
+*Intermediate filaments.* Only nuclear positioning changed.
 
 @speaker-notes
 
@@ -326,10 +347,10 @@ Spherocytosis is associated with a defective cytoskeletal protein in red blood c
 
 @body
 
-- Actin microfilaments at the cell surface resist tension. Their bundles support microvilli.
+- Actin microfilaments resist tension at the cell surface. Their bundles support microvilli.
 - Rope-like intermediate filaments support the cell and anchor organelles.
-- Microtubules are hollow tubes of tubulin. They resist compression, guide cargo, and help separate chromosomes.
-- Match lost support to the filament. Cargo stalled on an intact track? Check the motor, its link to cargo, and ATP.
+- Tubulin forms hollow microtubules. They resist compression, guide cargo, and help separate chromosomes.
+- Match lost support to the filament. Intact track? Check motor, cargo attachment, and ATP.
 
 @speaker-notes
 

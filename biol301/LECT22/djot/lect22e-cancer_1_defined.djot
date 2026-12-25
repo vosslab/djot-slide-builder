@@ -32,7 +32,7 @@ color-theme: genetics
 
 @body
 
-Fictional teaching case, observation 1. Both dishes contain cells from the colon lining.
+Colon lining cells in both dishes (fictional case, observation 1).
 
 {table-style=standard}
 | Dish | Starting cells | Added by division | Lost by apoptosis |
@@ -40,11 +40,11 @@ Fictional teaching case, observation 1. Both dishes contain cells from the colon
 | A | 100 | 8 | 8 |
 | B | 100 | 8 | 2 |
 
-Write each final count and what changed (45 s). Compare or check your arithmetic (30 s).
+Find both final counts. What changed?
 
 @speaker-notes
 
-In the Glowzyme case, we measured dye to test enzyme activity. In this separate case, we track cells from the colon lining. Use the same question: What does each measurement tell us? Ask for the two final counts and whether division or loss changed.
+In the Glowzyme case, we measured dye to test enzyme activity. In this separate case, we track cells from the colon lining. Ask what each measurement tells us. Give 45 seconds to write both final counts and say whether division or loss changed. Give 30 seconds to compare with a partner or check the arithmetic solo.
 
 === layout: two-panels
 
@@ -56,16 +56,14 @@ In the Glowzyme case, we measured dye to test enzyme activity. In this separate 
 
 @right
 
-- Dish A: 100 + 8 - 8 = *100 cells*.
-- Dish B: 100 + 8 - 2 = *106 cells*.
-- Both added 8 cells. Fewer cells died in Dish B.
-- The final total shows net growth. The separate counts tell us which process changed.
+- Dish A &emsp; 100 + 8 &minus; 8 = *100 cells*
+- Dish B &emsp; 100 + 8 &minus; 2 = *106 cells*
 
-Keep one line in your case notes: *1. Net growth rose because fewer cells died.*
+Case notes &emsp; *1. B gained 6 cells because fewer died.*
 
 @speaker-notes
 
-A common first response is 'B sped up division.' Have students point to 8 in both rows and revise that claim. The counts cover one interval. We'd need more evidence to find the molecular cause or see whether the change persists.
+A common first response is 'B sped up division.' Point to 8 in both rows, then to the two loss counts. The final total shows net change. The separate counts show that fewer cells died in Dish B. Have students revise their claim. The counts cover one interval. We'd need more evidence to find the molecular cause or see whether the change persists.
 
 === layout: one-panel
 
@@ -73,15 +71,17 @@ A common first response is 'B sped up division.' Have students point to 8 in bot
 
 @body
 
-- Tissue homeostasis depends on when cells divide, die, and specialize.
-- Leukemia usually forms no solid mass. A malignant solid tumor invades nearby tissue.
+Tissues depend on division, death, and specialization.
 
-Write one definition of cancer that fits both. What do these diseases have in common?
+- Leukemia usually forms no solid mass.
+- A malignant solid tumor invades nearby tissue.
+
+Write a cancer definition that fits both.
 
 => appear
 
-- Cancer is a group of diseases in which abnormal cells grow outside normal controls.
-- A benign tumor stays contained. A malignant solid tumor invades nearby tissue and may spread.
+- Cancer is a group of diseases. Abnormal cells grow outside normal controls.
+- Benign tumors stay contained. Malignant solid tumors invade and may spread.
 
 @citation
 
@@ -99,9 +99,9 @@ Growth, appearance, tissue invasion, and distant growth answer different questio
 
 @left
 
-- Some cells in a lining keep dividing. Others specialize for the tissue's job.
-- Controlled cell death, called *apoptosis*, also removes cells.
-- Which process changed in Dish B? What evidence would tell us whether that change persists?
+Division, specialization, and *apoptosis* (controlled cell death)
+
+What changed in Dish B? How would you check if it lasts?
 
 @right
 
@@ -113,7 +113,7 @@ Original course schematic.
 
 @speaker-notes
 
-Ask for the recorded decrease in apoptosis and a repeated observation. A single cartoon shows the model; the counts are the evidence for our case.
+Point to the basal layer. Some cells in the lining keep dividing, and others specialize for the tissue's job. Apoptosis removes cells. Ask for the recorded decrease in apoptosis and a repeated observation. The drawing shows how a tissue can become disorganized. The counts are the evidence for our case.
 
 === layout: section
 
@@ -125,9 +125,11 @@ Ask for the recorded decrease in apoptosis and a repeated observation. A single 
 
 @left
 
-- A *proto-oncogene* normally helps cells respond to a growth cue.
-- More protein can strengthen the signal. So can greater activity per protein molecule. An altered gene that promotes excess growth can act as an *oncogene*.
-- Same amount of protein, stronger signal. Which change fits?
+*Proto-oncogenes* help cells respond to growth cues. An *oncogene* can drive excess growth.
+
+X and Y have equal amounts of Ras. The growth cue ends. Only X's Ras stays active.
+
+Which culture can still signal division? Why?
 
 @right
 
@@ -139,7 +141,7 @@ Original course schematic based on OpenStax 16.7.
 
 @speaker-notes
 
-Ask for 20 seconds of written reasoning. Higher activity per molecule fits because the amount of protein stayed the same. Hyperactive Ras is an example. We would need molecular evidence to make that claim about the dishes.
+Give 25 seconds to predict, 15 to compare or trace the relay alone, and 15 to revise after oral feedback. Point to Ras. At equal Ras amounts, X's Ras stays active and keeps the relay on. If students write that X makes more Ras, have them revise the activity step. More protein can also strengthen a growth signal. An altered proto-oncogene can act as an oncogene when it promotes excess growth. The colon-lining case has its own count evidence. Ask what happens when a stop response fails.
 
 === layout: two-panels
 
@@ -147,9 +149,11 @@ Ask for 20 seconds of written reasoning. Higher activity per molecule fits becau
 
 @left
 
-- *Tumor-suppressor genes* help restrain excess growth.
-- After DNA damage, p53 can help pause division. If the damage is severe, p53 can help trigger apoptosis.
-- What would you expect to see if the pause failed?
+*Tumor-suppressor genes* help restrain excess growth.
+
+DNA is damaged. The p53-dependent pause fails.
+
+What could the cell do next? What could its descendants inherit?
 
 @right
 
@@ -161,7 +165,7 @@ Original course schematic based on OpenStax 10.4.
 
 @speaker-notes
 
-Give students a prediction before the case's new observation. p53 helps mediate the response to signals from damaged DNA; it does not directly sense all forms of damage. Contrasting repair and stopping division sets up the gatekeeper/caretaker study page.
+Give 15 seconds to write, 10 to compare or trace the checkpoint alone, and 10 to revise after oral feedback. Point to the pause and to the branch leading to apoptosis. p53 helps mediate the response to signals from damaged DNA. If damage is severe or persists, p53 can help trigger apoptosis. If the pause fails, a cell can divide before its DNA is repaired. Its descendants may inherit damage or changes that arose from it. Ask students to connect failed arrest to division before repair. Next, use the separate A and B case to look for evidence of a failed stop response. Keep the molecular cause open.
 
 === layout: one-panel
 
@@ -169,17 +173,17 @@ Give students a prediction before the case's new observation. p53 helps mediate 
 
 @body
 
-Fictional teaching case, observation 1 continued. Both groups receive a stop signal after DNA damage.
+Observation 1 continued. Both groups receive a stop signal after DNA damage.
 
 {table-style=standard}
 | Group | Response | Later finding |
 | --- | --- | --- |
-| A | Division pauses. | Cells repair the damage or die. |
-| B | Division continues. | Descendants still carry the damage. |
+| A | Division pauses | Cells repair the damage or die |
+| B | Division continues | Descendants still carry the damage |
 
-Use both observations to name the capability. If losses are equal during A's pause, which group would have the higher net cell change? Explain why.
+What cancer capability fits both findings?
 
-Write (2 min). Compare with a partner or check your reasoning (2 min).
+Suppose losses are equal during A's pause. Which group has the higher net change? Why?
 
 @speaker-notes
 
@@ -191,17 +195,15 @@ Leave the table open for two minutes of solo writing or typing and two minutes o
 
 @body
 
-- *Claim:* Group B failed to pause division after the stop signal.
-- *Evidence:* Division continued, and descendants still carried the damage.
-- *Prediction:* While A pauses, B adds cells by dividing. With equal losses, B's net change is higher.
+- B kept dividing after the stop signal.
+- B's descendants still carried DNA damage.
+- Equal losses during A's pause &rarr; higher net change in B.
 
-This observation fits *evading growth suppressors*. You would need molecular evidence to name the altered gene.
-
-Revise your prediction (1 min).
+Fits *evading growth suppressors*. Identifying an altered gene takes molecular evidence.
 
 @speaker-notes
 
-Give one minute to check both findings and revise the net-count prediction. B's count can still fall if deaths outnumber the cells added. The earlier count showed reduced cell death. This later test shows that division continued after a stop signal.
+Give one minute to check both findings and revise the net-count prediction. B adds cells while A pauses. B's count can still fall if deaths outnumber the cells added. The earlier count showed reduced cell death. This later test shows that division continued after a stop signal.
 
 === layout: two-panels
 
@@ -242,7 +244,7 @@ The 2000 model described the first six items. The later framework groups nine ca
 
 @caption
 
-*Which Cell Count Levels Off?* In C, follow diamonds (control) and squares (added active Ras) after day 3. *Sketch or describe both* (60 s). Focus on days 10 to 13.
+*Which Cell Count Levels Off?* Panel C. Sketch or describe diamonds (control) and squares (+ active Ras), days 3&#8211;13 (60 s). Focus on days 10&#8211;13.
 
 @citation
 
@@ -262,7 +264,7 @@ outline: 46 51.7 4.1 4.1
 
 @caption
 
-*The Control Count Nearly Levels Off.* From day 10 to 13, diamonds barely rise and squares climb. More divisions, fewer deaths, or both could explain the gain.
+Days 10&#8211;13. Diamonds nearly flat. Squares rise. More divisions, fewer deaths, or both could explain the gain.
 
 @citation
 
@@ -270,7 +272,7 @@ Zhang et al. (2010), [PLOS ONE, Fig. 3](https://doi.org/10.1371/journal.pone.001
 
 @speaker-notes
 
-Take 50 s for feedback and transfer (3 min 25 s total). Trace the day 10 and 13 marks on each line. Ask students to check their sketches or descriptions. Division can continue when a count holds steady if deaths balance the cells added by division. Cell counts show net growth. Ask what separate observations helped explain the count in Dish B. The earlier table gave cells added by division and cells lost to apoptosis. That same distinction guides us here.
+Take 50 s for feedback and transfer (3 min 25 s total). Trace the day 10 and 13 marks on each line. Ask students to check their sketches or descriptions. The rise in the active Ras group could come from more divisions, fewer deaths, or both. Division can continue when a count holds steady if deaths balance the cells added. Ask what separate observations helped explain the count in Dish B. The earlier table gave cells added by division and cells lost to apoptosis. Which two measurements would help us here?
 
 === layout: one-panel
 
@@ -278,9 +280,11 @@ Take 50 s for feedback and transfer (3 min 25 s total). Trace the day 10 and 13 
 
 @body
 
-- Observation 1: Fewer cells died in Dish B. In a later test, descendants of the survivors kept dividing after a stop signal.
-- Find one claim your evidence supports. Under it, write what you would want to see before calling a solid growth malignant.
-- Bring that second line to Lecture 23.
+Fewer cells died in Dish B. Later, descendants of the survivors kept dividing after a stop signal.
+
+Write one claim these facts support. Below it, write what would show a solid growth is malignant.
+
+Bring that second line to Lecture 23.
 
 @speaker-notes
 
@@ -383,7 +387,7 @@ Ask: What can change in a cancer cell without a new DNA mutation? Its pattern of
 
 Original course figure; OpenStax, _Biology 2e_, section 16.7.
 
-=== layout: one-panel
+=== layout: reference
 
 # Gatekeepers and Caretakers
 

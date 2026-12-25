@@ -10,6 +10,10 @@ centers on apoptosis in 9.3 and includes supplemental autophagy and necrosis.
 
 ## December 24, 2026 course artwork
 
+- **16C:5.1** uses `separate-cell-samples.drawn.svg`, an original BIOL 301 course
+  illustration based on the fictional review observations. Compare the boundaries of the
+  sealed fragments and ruptured cell, then use cargo recycling and survival in the third
+  sample. The native prompts ask students to match processes and identify leakage before 16C6.
 - **16B5:2.1 and 16B5:3.1** use `interdigital-marked-foot-model.image.svg`. The micrograph is
   OpenStax *Biology 2e* Figure 9.15, adapted from Michal Manas, CC BY-NC-SA 4.0. The resized
   image preserves the payload and 500 &micro;m scale bar from the earlier course composite.
@@ -67,6 +71,16 @@ and text choices. [READ_SIGNAL_DECAY.md](../../practice/READ_SIGNAL_DECAY.md) ex
 with original hypothetical decay curves, an equivalent text description, and a target
 dephosphorylation case. Unit 2 practice p. 34 applies related reasoning to a pathway.
 
+At physical slide 8, use the cascade narration time to revisit the lag between cAMP and glycogen
+breakdown. Allow 20 seconds to select a phosphorylated target and explain its reset, 10 to compare,
+and 15 to key and revise. A protein phosphatase removes an activating phosphate from glycogen
+phosphorylase, so its activity and the breakdown rate fall. An upstream phosphatase can also
+reduce new phosphorylation along the cascade. The slide 7 cAMP figure and slide 8 cascade figure
+locate the messenger and target reactions. Compare the phosphodiesterase reaction in 15D12
+with phosphatase hydrolysis in 15D4. The practice case and Lodish sections 15.1 and 15.4 above
+support the same distinction. The one-to-many kinase mechanism remains visible in the cascade
+figure and is checked separately at slides 9–10.
+
 ## [lect16b-cell_comm_5-cell_death.djot](lect16b-cell_comm_5-cell_death.djot)
 
 Section 9.3, "Response to the Signal," supports apoptosis signaling and developmental digit
@@ -89,12 +103,14 @@ Autophagy is recycling that often supports survival. Vacuole counts alone do not
 
 ### Objective check 16B5
 
-- **Slide 7, Trace the Signal to the Fragments.** In the existing trigger explanation, give
-  15 seconds to trace severe DNA damage through caspases to membrane-bound fragments and mark
-  what limits leakage. Allow 5 seconds to compare or check, then show the key and ask for a
-  missing step. Caspases cut target proteins. Fragment membranes contain cell contents before
-  clearance. An outside ligand binding a death receptor is the extrinsic starting cue.
-  Refer to the original course stage diagram on slide 6.
+- **Slide 7, Trace the Signal to the Fragments.** Use slide 6 to introduce the two relays, define
+  caspases and leave both routes for students to build. In place of the trigger explanation,
+  give 30 seconds to trace possible routes from severe DNA damage and an outside ligand binding
+  a death receptor. Allow 10 seconds to check the starting links and mark what limits leakage.
+  Reveal the key and give 20 seconds to revise. The DNA damage route can relay through
+  mitochondria. A bound death receptor recruits relay proteins. Both routes activate caspases,
+  which cut target proteins. Fragment membranes contain cell contents before clearance. The
+  damage cue allows other outcomes, such as arrest and repair.
 - **Slide 9, Recycling, Leakage, or Fragments?** In place of the terminology-table reading,
   give 10 seconds to match three fictional observations and underline the leakage clue, then
   5 seconds to compare or check. Reveal the matches and ask for one revision. Lysosomal delivery
@@ -160,7 +176,8 @@ Physical slide 3 asks students to use the case clues in A, B and D in their orig
 the same equilibrium sooner with an enzyme. The two parts of that observation support different
 judgments. Slide 4 ties the shorter time to a lower activation barrier and the unchanged
 equilibrium to unchanged reaction free energy at a given composition. Students can revise their
-explanation and draw both values on an energy profile using the existing study move on slide 5.
+explanation during the debrief. The energy profile with and without enzyme is available for
+later practice at physical slide 10.
 Bruce Alberts, Alexander Johnson, Julian Lewis, Martin Raff, Keith Roberts, and Peter Walter,
 *Molecular Biology of the Cell*, 4th ed. (2002), chapter 2, "Catalysis and the Use of Energy by
 Cells," Figure 2-53, compares the catalyzed and uncatalyzed rates and equilibrium compositions.
@@ -185,6 +202,34 @@ Lewis, Martin Raff, Keith Roberts, and Peter Walter, 2002), chapter 11, "The Pla
 Na+-K+ Pump Is an ATPase," and *Biology 2e* (Mary Ann Clark, Jung Choi, and Matthew Douglas,
 2018), sections [5.3, "Active Transport"](https://openstax.org/books/biology-2e/pages/5-3-active-transport)
 and [6.4, "ATP: Adenosine Triphosphate"](https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate).
+
+Physical slides 5–6 replace the most-missed figure detour and one-choice study task with a shared
+mechanism check. Keep 4 minutes solo and 3 minutes compare for the original claims. Tally, debrief
+and run the pump check in minutes 7–11. At 11:00 elapsed, give all students 3 minutes for all
+three cases. Suggest 45 seconds each for B and C and 90 for D with the death evidence. Use 90
+seconds to compare missing links and leakage evidence or check the reasons alone. At 15:30,
+show the keys. Give about a minute each to work through B, C and D. Use the final 90 seconds to
+revise all three answers. Keep the topic figures for follow-up.
+
+- **B. Fermentation.** Trace glycolysis to ATP by direct phosphate transfer and glucose-derived
+  electrons to NADH. Pyruvate accepts the electrons and becomes lactate, restoring the NAD⁺
+  that glycolysis needs. The model uses lactate formation as the route for NAD⁺ regeneration.
+  [Lecture 12C, Glycolysis Needs NAD⁺ and Lactate During Muscle Work](../../LECT12/djot/lect12c-fermentation.djot)
+  states the chemistry and per-glucose accounting. See also the review's glycolysis and lactate
+  figures at 16C20 and 16C26.
+- **C. Photosynthesis.** Locate light reactions at the thylakoid membrane and the Calvin cycle in
+  stroma. ATP and NADPH form on the stroma side and reach the cycle there. ATP transfers a
+  phosphate during 3-PGA activation and NADPH supplies electrons for reduction to G3P.
+  [Lecture 14D, Reduction Uses ATP And NADPH and Light Reactions Supply The Calvin Cycle](../../LECT14/djot/lect14d-photo6-dark_reactions.djot)
+  locates these steps. The original atom-route diagram is available at 16C30.
+- **D. Signaling and death evidence.** Students trace binding, Gs, cyclase, cAMP and PKA from
+  [Lecture 15D slides 10–12](../../LECT15/djot/lect15d-cell_comm_3-transduction.djot).
+  With PKA already active, students choose which downstream target to test. The model uses the
+  named phosphorylase kinase and glycogen phosphorylase route for the cascade diagram from
+  [16B4 slide 8](lect16b-cell_comm_4-response.djot). The morphology clues come from
+  [16B5 slides 6–10](lect16b-cell_comm_5-cell_death.djot). Fragment membranes retain contents,
+  ruptured cells leak, and cargo recycling in a surviving cell supports autophagy. The study
+  bank revisits the distinctions at 16C50–52.
 
 ## Figure provenance before the course pass
 

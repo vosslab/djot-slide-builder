@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="558" height="510" viewBox="-5 47 558 510" role="img" aria-labelledby="rna-trace-title rna-trace-description">
+  <title id="rna-trace-title">Three linked units with bases A, G, and C</title>
+  <desc id="rna-trace-description">Three matching five-membered rings descend diagonally from A to G to C. Each ring has an O at the top and a base at the upper right. On each ring, the lower right corner bears OH and the upper left corner branches to CH₂. A P at the upper left connects by O to the A ring’s CH₂. From A and G, each lower left corner connects through O, P, and O to the next ring’s CH₂. The C ring’s lower left corner bears a second OH.</desc>
+  <metadata>Original schematic for BIOL 301, slide 05C21. See provenance.md for conventions and conceptual sources.</metadata>
+  <style>
+    .bond { fill: none; stroke: #26394b; stroke-width: 3.6; stroke-linecap: round; stroke-linejoin: round; }
+    .sugar { fill: #d9f2eb; }
+    .base, .phosphate { stroke: #26394b; stroke-width: 3; }
+    .base { fill: #e5bf63; }
+    .phosphate { fill: #f2d88f; }
+    text { fill: #26394b; font: 700 24px 'Atkinson Hyperlegible Next', Arial, sans-serif; text-anchor: middle; }
+  </style>
+
+  <g id="rna-trace-end-phosphate">
+    <path class="bond" d="M44 86 L54 89 M78 90 L91 87"/>
+    <circle class="phosphate" cx="26" cy="80" r="18"/>
+    <text x="26" y="88">P</text>
+    <text x="66" y="101">O</text>
+  </g>
+
+  <g id="rna-trace-adenine-unit">
+    <path class="sugar" d="M156 108 L197 88 Q210 105 223 88 L264 108 L247 161 L177 161 Z"/>
+    <path class="bond" d="M197 88 L156 108 L177 161 L247 161 L264 108 L223 88"/>
+    <path class="bond" d="M156 108 L141 98 M264 108 L294 91 M247 161 L258 183"/>
+    <rect class="base" x="294" y="70" width="40" height="38" rx="5"/>
+    <text x="314" y="97">A</text>
+    <text x="114" y="89">CH₂</text>
+    <text x="210" y="90">O</text>
+    <text x="264" y="206">OH</text>
+  </g>
+
+  <g id="rna-trace-adenine-guanine-bridge">
+    <path class="bond" d="M177 161 L154 184 M139 205 L130 221 M138 246 L154 255 M177 258 L192 255"/>
+    <circle class="phosphate" cx="122" cy="237" r="18"/>
+    <text x="145" y="202">O</text>
+    <text x="122" y="245">P</text>
+    <text x="165" y="269">O</text>
+  </g>
+
+  <g id="rna-trace-guanine-unit" transform="translate(101 169)">
+    <path class="sugar" d="M156 108 L197 88 Q210 105 223 88 L264 108 L247 161 L177 161 Z"/>
+    <path class="bond" d="M197 88 L156 108 L177 161 L247 161 L264 108 L223 88"/>
+    <path class="bond" d="M156 108 L141 98 M264 108 L294 91 M247 161 L258 183"/>
+    <rect class="base" x="294" y="70" width="40" height="38" rx="5"/>
+    <text x="314" y="97">G</text>
+    <text x="114" y="89">CH₂</text>
+    <text x="210" y="90">O</text>
+    <text x="264" y="206">OH</text>
+  </g>
+
+  <g id="rna-trace-guanine-cytosine-bridge" transform="translate(101 169)">
+    <path class="bond" d="M177 161 L154 184 M139 205 L130 221 M138 246 L154 255 M177 258 L192 255"/>
+    <circle class="phosphate" cx="122" cy="237" r="18"/>
+    <text x="145" y="202">O</text>
+    <text x="122" y="245">P</text>
+    <text x="165" y="269">O</text>
+  </g>
+
+  <g id="rna-trace-cytosine-unit" transform="translate(202 338)">
+    <path class="sugar" d="M156 108 L197 88 Q210 105 223 88 L264 108 L247 161 L177 161 Z"/>
+    <path class="bond" d="M197 88 L156 108 L177 161 L247 161 L264 108 L223 88"/>
+    <path class="bond" d="M156 108 L141 98 M264 108 L294 91 M247 161 L258 183 M177 161 L157 184"/>
+    <rect class="base" x="294" y="70" width="40" height="38" rx="5"/>
+    <text x="314" y="97">C</text>
+    <text x="114" y="89">CH₂</text>
+    <text x="210" y="90">O</text>
+    <text x="264" y="206">OH</text>
+    <text x="149" y="206">HO</text>
+  </g>
+</svg>

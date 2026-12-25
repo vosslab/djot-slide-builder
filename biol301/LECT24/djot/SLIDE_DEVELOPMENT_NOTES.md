@@ -185,6 +185,21 @@ Bacteria_, 4th ed. (2004), chapter 3, section 3.2.3, "Induction and Repression: 
 Proteins," including "The lac operon" and "Catabolite repression." The key uses the
 off/basal/strong conventions in the deck's simplified model.
 
+Slides 62-63 now match three RNA-output patterns to control models. Use the summary
+diagrams on 53-60 as quick visual references and spend 30 seconds of their recap narration
+on the expanded check. Students write a model and a binding prediction for each record
+(45 seconds), compare or check solo (20 seconds), then use the key (15 seconds) and revise
+one prediction (10 seconds). The 8-to-1 result from slides 3-4 fits greater repressor
+occupancy, as illustrated in the _trp_ recap. The _lac_ comparisons reuse A to B and B to C
+from slides 44-46. They both increase transcription. Induction predicts less LacI binding
+while CAP stays unbound. Positive control predicts more CAP-cAMP binding and increased RNA
+polymerase recruitment with LacI still off the operator. The RNA values alone leave all
+three binding predictions untested. Comparing the two increases helps students distinguish
+their causes. The Dale and Park passages above ground the _lac_ comparisons. Benjamin
+Lewin, *Genes IX* (2008), chapter 12, "The Operon," discusses the tryptophan example
+and corepressors after Figure 12.6. The response and revision sequence follows Barkley and Major,
+*Interactive Lecturing* (2018), "Asking Students Questions."
+
 ## [lect24c-euk_gene_expression_1.djot](lect24c-euk_gene_expression_1.djot)
 
 OpenStax, *Biology 2e*, sections 16.1 and 16.3-16.5 supports differential expression, chromatin

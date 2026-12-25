@@ -25,7 +25,7 @@ Set up AV.
 - Trace pyruvate through acetyl-CoA into the citric acid cycle.
 - Count CO~2~, NADH, FADH~2~, and ATP or GTP made per glucose before electron transport.
 - Explain how electron transport builds an H^+^ gradient that drives ATP synthase.
-- Distinguish a chain block from an H^+^ leak using O~2~ consumption, the H^+^ gradient, and ATP output.
+- Distinguish a chain block from an H^+^ leak. Use O~2~ consumption, the H^+^ gradient, and ATP output.
 
 @citation
 
@@ -41,7 +41,7 @@ OpenStax, _Biology 2e_, sections 7.1, 7.3-7.4, and 7.7.
 
 @body
 
-Teaching model. Equal amounts of mitochondria, equal run times. Fuel, O~2~, and ADP available. Values are % of control.
+Teaching model. Equal amounts of mitochondria and equal run times. Fuel, O~2~, and ADP available. Values in % of control.
 
 {table-style=standard}
 | Sample | O~2~ use | H^+^ gradient | ATP output |
@@ -50,11 +50,13 @@ Teaching model. Equal amounts of mitochondria, equal run times. Fuel, O~2~, and 
 | X | 115 | 25 | 20 |
 | Y | 5 | 20 | 15 |
 
-A fault blocks electron flow to O~2~ or lets H^+^ bypass ATP synthase. Which sample used more O~2~ than the control? Write or type its ID and O~2~ use (30 s).
+A fault blocks electron flow to O~2~ or lets H^+^ bypass ATP synthase.
+
+Give the sample ID and O~2~ use.
 
 @speaker-notes
 
-Collect X and 115. O~2~ use tracks electron flow to oxygen. Ask how a chain can still use oxygen rapidly when ATP output is low. Hold the explanation until the later reveal. These model values are percentages of the matched control for each measurement. Compare samples within each column.
+Give students 30 seconds to write or type the ID and value. Collect X and 115. O~2~ use tracks electron flow to oxygen. Ask how a chain can still use oxygen rapidly when ATP output is low. Hold the explanation until the later reveal. These model values are percentages of the matched control for each measurement. Compare samples within each column.
 
 === layout: section
 
@@ -68,15 +70,15 @@ Collect X and 115. O~2~ use tracks electron flow to oxygen. Ask how a chain can 
 
 ![One 3-carbon pyruvate loses CO2. The remaining 2-carbon group joins CoA. NAD+ becomes NADH.](assets/lect12b-respiration/tca_refresh/pyruvate-oxidation.drawn.svg)
 
-For two pyruvates per glucose, how many acetyl groups, CO~2~, and NADH leave this step?
+Two pyruvates per glucose. Count acetyl groups, CO~2~, and NADH.
 
 @speaker-notes
 
-Before the next slide, collect 2 acetyl groups, 2 CO~2~, and 2 NADH. Recall the two net ATP and two NADH that glycolysis made alongside the two pyruvates in 11C. Oxidation is loss of electrons. Reduction is gain of electrons. NAD^+^ accepts electrons from fuel and becomes NADH. The pyruvate dehydrogenase complex has three enzymes and works with five coenzymes. Follow the carbon and reduced carriers into the next slide.
+Before the next slide, collect 2 acetyl groups, 2 CO~2~, and 2 NADH. Recall the two net ATP and two NADH that glycolysis made alongside the two pyruvates in 11C. NAD^+^ accepts electrons from fuel and becomes NADH. Follow one of the pyruvates into the cycle next.
 
 === layout: two-panels
 
-# *Why Is It A Cycle?*
+# *Can the Next Acetyl Group Enter?*
 
 @left
 
@@ -84,31 +86,36 @@ Before the next slide, collect 2 acetyl groups, 2 CO~2~, and 2 NADH. Recall the 
 
 @right
 
-- One acetyl group joins oxaloacetate.
-- Two CO~2~ leave per turn. The 4-carbon acceptor is rebuilt.
-- A turn also yields 3 NADH, 1 FADH~2~, and 1 ATP or GTP.
+- Trace one 3 C pyruvate to citrate. Label carbon counts and CO~2~ releases.
+- Two CO~2~ leave per turn. Loop the rebuilt 4 C acceptor back.
+- No rebuilt acceptor or other supply. Which reaction loses which reactant next turn?
 
 @speaker-notes
 
-Ask why another turn can start. The entering acetyl carbons stay in the cycle through their first turn. The two CO~2~ are the net count per turn. Succinate dehydrogenase's bound FAD accepts electrons. Energy from a pathway intermediate powers ATP or GTP formation by substrate-level phosphorylation before the respiratory chain steps.
+Give 25 seconds to draw, then 15 to compare with a partner or check that carbon balances. Ask for the reaction that would fail if this loop had no other source of the acceptor. Take 20 seconds for the key and 10 seconds for students to revise. A 3C pyruvate loses 1C as CO~2~ and its 2C acetyl group joins CoA. The acetyl group joins 4C oxaloacetate to form 6C citrate, releasing CoA. The cycle releases two CO~2~ and regenerates 4C oxaloacetate. Without that acceptor, the next acetyl group cannot form citrate. Have students draw an arrow from regenerated oxaloacetate to the reaction that makes citrate. Circle the one CO~2~ before entry and the two inside the cycle. The two carbons released during the first turn come from the starting oxaloacetate. Both carbons that just entered as acetyl stay in the cycle through that turn. The net carbon count and the origin of those atoms answer different questions.
 
 === layout: one-panel
 
-# *What is the score?*
+# *Balance the Ledger Before the Chain*
 
 @body
 
 {table-style=standard}
-| Stage per glucose | Carbon | Reduced carriers | Direct gain |
+| Stage and basis | Carbon products | Reduced carriers | Direct gain |
 | --- | --- | --- | --- |
-| Glycolysis | 2 pyruvate | 2 NADH | 2 net ATP |
-| Pyruvate oxidation | 2 acetyl-CoA + 2 CO~2~ | 2 NADH | 0 |
-| Citric acid cycle, 2 turns | 4 CO~2~ | 6 NADH + 2 FADH~2~ | 2 ATP or GTP |
-| Total before the chain | 6 CO~2~ released | 10 NADH + 2 FADH~2~ | 4 ATP equivalents |
+| Glycolysis, 1 glucose | 2 pyruvate | 2 NADH | 2 net ATP |
+| Oxidation, 1 pyruvate | 1 acetyl-CoA + 1 CO~2~ | 1 NADH | 0 |
+| Cycle, 1 turn | 2 CO~2~ | 3 NADH + 1 FADH~2~ | 1 ATP or GTP |
+
+Per glucose, total CO~2~, NADH, FADH~2~, and direct ATP or GTP. Which rows double?
+
+=> appear
+
+Double the pyruvate and cycle rows. *6 CO~2~, 10 NADH, 2 FADH~2~, 4 direct ATP equivalents* per glucose.
 
 @speaker-notes
 
-Have students point to the two rows that account for the six CO~2~. Which column lists carriers that can pass electrons to oxygen? Recall 10B: ATP transfers energy. Carbon counts track matter. Reduced carriers track electron transfer. Glycolysis occurs in the cytosol. In animal cells, the mitochondrial matrix is where pyruvate oxidation and most citric acid cycle reactions occur.
+Give 30 seconds to write all four totals, then 15 seconds to compare which rows scale or to double-check the units alone. Reveal the totals. Each of the two pyruvates makes an acetyl group, so pyruvate oxidation happens twice and there are two turns. Have students take 15 seconds to correct a total by naming its contributing rows. CO~2~ is 2 from pyruvate oxidation plus 4 from the two turns. NADH is 2 plus 2 plus 6. Both FADH~2~ come from the cycle. Direct yield is 2 net ATP from glycolysis plus 2 ATP or GTP from the cycle. If a total includes ATP made later, circle the column that tracks electrons and underline the direct gain. Succinate dehydrogenase's bound FAD accepts electrons. Energy from a pathway intermediate powers ATP or GTP production by substrate-level phosphorylation. In animal cells, glycolysis is in the cytosol. Pyruvate oxidation and most cycle reactions occur in the mitochondrial matrix. Hand the two kinds of reduced carriers to the chain next.
 
 === layout: section
 
@@ -124,9 +131,9 @@ Have students point to the two rows that account for the six CO~2~. Which column
 
 @right
 
-- *09C, plant cell:* H^+^ returns into the cell through a cotransporter and drives sucrose uphill.
-- *Here, mitochondrion:* H^+^ returns into the matrix through ATP synthase and drives ATP formation.
-- A difference in H^+^ concentration and charge favors return. This is an *electrochemical gradient*.
+- *09C, plant cell* &nbsp; H^+^ returns through a cotransporter. Sucrose moves uphill.
+- *Mitochondrion* &nbsp; H^+^ returns to the matrix through ATP synthase. ATP forms.
+- *Electrochemical gradient* &nbsp; H^+^ concentration and charge differences favor return.
 
 @speaker-notes
 
@@ -140,11 +147,13 @@ Draw the downhill arrow from 09C's Proton Pump And The H+ Gradient and Proton-Po
 
 ![Solid arrows run from NADH through I and from succinate through FAD bound in II. The routes meet at coenzyme Q and continue through III, cytochrome c, and IV to make water from oxygen. Dashed H+ arrows point up from the matrix at I, III, and IV and down to the matrix at ATP synthase.](assets/lect12b-respiration/drawn/respiration-routes.drawn.svg)
 
-Trace an electron pair from NADH and one from succinate to Q. Which route drives less H^+^ pumping on the way to O~2~? Point to the pump it skips. (25 seconds)
+Trace one electron pair from NADH and one from succinate to Q (25 s).
+
+Which route pumps less H^+^ on the way to O~2~? Point to the skipped pump.
 
 => appear
 
-Succinate enters at II and skips pump I. Both routes use III and IV.
+Succinate enters at II and skips I. Both use pumps III and IV.
 
 @citation
 
@@ -164,7 +173,7 @@ Carry the distinction between the two kinds of arrows into the next slide. Let s
 
 @body
 
-Fuel and O~2~ are available. Imagine an H^+^ return route that bypasses ATP synthase.
+Fuel and O~2~ available. H^+^ can return around ATP synthase.
 
 {table-style=standard}
 | Teaching model (% of control) | O~2~ use | H^+^ gradient | ATP output |
@@ -172,7 +181,7 @@ Fuel and O~2~ are available. Imagine an H^+^ return route that bypasses ATP synt
 | X | 115 | 25 | 20 |
 | Y | 5 | 20 | 15 |
 
-*45 s:* Predict the gradient, electron flow, and ATP after a leak. Circle the matching sample's evidence. *60 s:* Explain your reasoning to a partner or check each arrow yourself. *30 s:* Revise or defend one prediction.
+Predict the leak's effects on the gradient, electron flow, and ATP. X or Y? Circle your evidence.
 
 @citation
 
@@ -180,7 +189,7 @@ Question adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.o
 
 @speaker-notes
 
-Ask for three brief predictions (arrows or words) on paper or typed. Recall the two faults from the first prompt. Compare all three measurements to choose. In the recording, offer a pause before students see feedback.
+Give 45 seconds for three predictions in arrows or words and a choice of X or Y. Recall the two faults from the first prompt. Give 60 seconds to explain to a partner or check each arrow solo. Have students use all three measurements to choose. Give 30 seconds to revise or defend one prediction. In the recording, offer a pause before students see feedback.
 
 === layout: two-panels
 
@@ -192,9 +201,9 @@ Ask for three brief predictions (arrows or words) on paper or typed. Recall the 
 
 @right
 
-- *X fits a leak.* The H^+^ bypass lowers the gradient and ATP. Electrons still reach O~2~.
-- *Y fits a chain block.* Little electron flow remains to build the gradient.
-- O~2~ use separates X and Y. A leak can speed electron flow if it eases resistance to proton pumping.
+- *X fits a leak.* Weaker gradient, less ATP. Electrons still reach O~2~.
+- *Y fits a block.* Little electron flow to build the gradient.
+- Compare O~2~ use. Easier H^+^ pumping can speed electron flow.
 
 @speaker-notes
 
@@ -209,14 +218,16 @@ The model gives two possible faults. Here, low ATP plus continued oxygen use sup
 {table-style=standard}
 | H^+^ return route | Energy transfer |
 | --- | --- |
-| Through ATP synthase | Some gradient energy powers ATP synthesis. |
-| Around ATP synthase | Gradient energy dissipates without making ATP through that route. |
+| Through ATP synthase | Gradient energy helps make ATP |
+| Around ATP synthase | Gradient energy dissipates |
 
-For the same amount of fuel oxidized, greater leak can send more energy to heat. What additional measurement would test that?
+Equal fuel oxidation. More leak could release more heat.
+
+What else would you measure to test this?
 
 @speaker-notes
 
-Measure heat output or work out an energy balance. O~2~ use tracks respiration in this model. Neither ATP nor O~2~ use alone tells us how much heat is released. Compare samples that oxidized the same amount of fuel. Recall 10B's two laws and the bear. Energy is conserved and can spread as heat. Heat transfers energy and carries no carbon. It can warm the body, and ATP synthesis is a different kind of work.
+Measure heat output or work out an energy balance. H^+^ returning around ATP synthase dissipates gradient energy without making ATP through that route. O~2~ use tracks respiration in this model. Neither ATP nor O~2~ use alone tells us how much heat is released. Compare samples that oxidized the same amount of fuel. Recall 10B's two laws and the bear. Energy is conserved and can spread as heat. Heat transfers energy and carries no carbon. It can warm the body, and ATP synthesis is a different kind of work.
 
 === layout: one-panel
 
@@ -224,9 +235,11 @@ Measure heat output or work out an energy balance. O~2~ use tracks respiration i
 
 @body
 
-- Brown fat uses UCP1 to let H^+^ return to the matrix around ATP synthase.
-- Mice lacking UCP1 were more sensitive to cold.
-- Adult human brown fat samples used less O~2~ when the UCP1-dependent leak was suppressed.
+| Condition | Observation |
+| --- | --- |
+| UCP1 in brown fat | H^+^ bypasses ATP synthase and returns to the matrix |
+| Mice without UCP1 | More cold-sensitive |
+| Adult human brown fat samples with UCP1 leak suppressed | Less O~2~ use |
 
 Which observation tested the role in staying warm? Which measured respiration?
 
@@ -244,13 +257,13 @@ The mouse result supports a role in thermoregulation. For the human tissue resul
 
 @body
 
-If O~2~ is unavailable to the chain, electrons can no longer leave through this route.
+No O~2~ available to accept electrons from this chain.
 
-Glycolysis needs NAD^+^ as an electron acceptor. Where else could NADH send its electrons?
+Glycolysis needs NAD^+^. Where else could NADH send its electrons?
 
 @speaker-notes
 
-Hold this question for the yeast observation that opens 12C. Point students to the study slides before jumping to the bookend, or use those slides in an untimed review.
+Point students to the study slides. Hold this question for the yeast observation and jump to 12C. In an untimed review, use the study slides before the 12B bookend.
 
 === layout: section
 
@@ -262,10 +275,10 @@ Hold this question for the yeast observation that opens 12C. Point students to t
 
 @body
 
-- Find which cycle steps make CO~2~, NADH, FADH~2~, and ATP or GTP.
-- Use the electron route and redox potential table. Where do electrons go? Which complexes pump H^+^?
-- Use the proton accounting to explain why estimated ATP yields are approximate.
-- Practice page 22 applies the same reasoning to a second set of measurements.
+- *Citric acid cycle.* Which steps make CO~2~, NADH, FADH~2~, and ATP or GTP?
+- *Electron route and redox potential table.* Where do electrons go? Which complexes pump H^+^?
+- *Proton accounting.* Why are estimated ATP yields approximate?
+- *Practice page 22.* Apply the same reasoning to a second set of measurements.
 
 === layout: section
 hidden: true
@@ -431,7 +444,7 @@ Ask students to write all three yields and a carbon-count explanation. Click onc
 
 ![Two acetyl carbons and four oxaloacetate carbons combine in citrate. In the first turn, two oxaloacetate-derived carbons leave as CO2. The regenerated oxaloacetate contains four carbons, including the incoming acetyl pair.](assets/lect12b-respiration/tca_refresh/citric-cycle-carbon-tally.drawn.svg)
 
-Predict the reduced carriers and ATP or GTP yield per turn. Write each quantity and the steps that produce it.
+Give the reduced carrier and ATP or GTP yields. Name the producing steps.
 
 => appear
 
@@ -453,11 +466,11 @@ Ask students to commit to quantities and step numbers, then click once and have 
 
 @caption
 
-Read and complete the blank "What goes in" and "What comes out" rows aloud for electron transport only. Where does ATP belong?
+Fill in "What goes in" and "What comes out" for electron transport. Where does ATP belong?
 
 @speaker-notes
 
-NADH donates electrons at Complex I and leaves as NAD^+^. Complex II oxidizes succinate to fumarate. The electrons reduce bound FAD to FADH~2~. The cofactor passes those electrons along and stays bound. Oxygen is the terminal electron acceptor. It is reduced to water at Complex IV. Complexes I, III, and IV pump protons from the matrix into the intermembrane space. ATP synthase is a separate complex. It uses the downhill return of protons to make ATP.
+Have students fill both rows aloud. NADH donates electrons at Complex I and leaves as NAD^+^. Complex II oxidizes succinate to fumarate. The electrons reduce bound FAD to FADH~2~. The cofactor passes those electrons along and stays bound. Oxygen is the terminal electron acceptor. It is reduced to water at Complex IV. Complexes I, III, and IV pump protons from the matrix into the intermembrane space. ATP synthase is a separate complex. It uses the downhill return of protons to make ATP.
 
 === layout: one-panel
 
@@ -465,9 +478,10 @@ NADH donates electrons at Complex I and leaves as NAD^+^. Complex II oxidizes su
 
 @body
 
-- NADH gives electrons to Complex I. In Complex II, bound FAD accepts electrons from succinate. Bound FADH~2~ passes the electrons along.
-- Coenzyme Q, also called CoQ or ubiquinone, carries electrons from Complex I or II to Complex III.
-- Within Complex III, cytochrome c~1~ passes electrons to cytochrome c, which carries them to Complex IV.
+- *Complex I* &nbsp; Electrons from NADH
+- *Complex II* &nbsp; Electrons from succinate reduce bound FAD. Bound FADH~2~ passes them on.
+- Complex I or II &#8594; coenzyme Q (CoQ, ubiquinone) &#8594; Complex III
+- Cytochrome c~1~ in Complex III &#8594; cytochrome c &#8594; Complex IV
 
 === layout: one-panel
 
@@ -485,14 +499,15 @@ NADH donates electrons at Complex I and leaves as NAD^+^. Complex II oxidizes su
 | Cytochrome a | +0.384 |
 | Oxygen/water | +0.818 |
 
-=== layout: one-panel
+=== layout: reference
 
 # *Reading The Redox Potentials*
 
 @body
 
-- These representative standard reduction potentials are in volts at pH 7 and 30 C (BioNumbers, Table 2.2). Potentials depend on the chemical environment. The values in the table do not progress in a steady ladder. Complex III passes electrons from cytochrome c~1~ to cytochrome c. The table omits the c~1~ value.
-- From NADH to oxygen, &#916;E&#176;&#8242; = acceptor - donor = +0.818 V - (-0.320 V) = +1.138 V. Do not divide voltage by electron count. Actual values vary with conditions.
+These representative standard reduction potentials are in volts at pH 7 and 30 C (BioNumbers, Table 2.2). The chemical environment affects actual values. Complex III passes electrons from cytochrome c~1~, which is absent from the table, to cytochrome c. The listed values vary along the route.
+
+Subtract the donor potential from the acceptor potential. From NADH to O~2~, &#916;E&#176;&#8242; = +0.818 V - (-0.320 V) = +1.138 V. Use the potential difference directly, regardless of electron count.
 
 === layout: one-panel
 
@@ -531,15 +546,12 @@ The coordinates capture one state with the inhibitor IF~1~ bound. The cutaway hi
 
 @body
 
-- H^+^ pumped per NADH oxidized\:
-  - Complex I    4
-  - Complex III   4
-  - Complex IV   2
-- Total\: 10 H^+^ per NADH
-- About 4 protons per ATP synthesized\:  4\*
-- Estimated yield\: 10/4 &#8776; [2.5]{color=red} ATP per NADH and 6/4 &#8776; [1.5]{color=red} ATP per FADH~2~.
-- \* About 3&#160;protons pass through ATP synthase per ATP. About 1&#160;proton equivalent supports phosphate import in this estimate.
-- The proton cost and ATP yield vary with coupling conditions. The 4-proton cost is an estimate.
+| Electron source | Complex I | Complex III | Complex IV | Total H^+^ pumped | Est. ATP |
+| --- | --- | --- | --- | --- | --- |
+| NADH | 4 | 4 | 2 | 10 | 10 / 4 &#8776; [2.5]{color=red} |
+| FADH~2~ | 0 | 4 | 2 | 6 | 6 / 4 &#8776; [1.5]{color=red} |
+
+Estimate per ATP &#8776; 4 H^+^ equivalents (3 through ATP synthase + 1 for phosphate import). Proton cost and ATP yield vary with coupling.
 
 === layout: one-panel
 
@@ -582,9 +594,9 @@ Stage review adapted from Neil R. Voss, [Biology Problems](https://biologyproble
 @body
 
 - Pyruvate oxidation and the citric acid cycle release CO~2~. NADH feeds Complex I. Succinate feeds Complex II via bound FAD.
-- Electron flow to O~2~ drives H^+^ pumping. H^+^ return powers ATP synthase.
-- In our model, a chain block cuts O~2~ use. A proton leak weakens the gradient and lowers ATP output while O~2~ use continues.
-- At equal fuel oxidation, a greater leak can release more heat.
+- Electron flow to O~2~ drives H^+^ pumps. H^+^ return through ATP synthase makes ATP.
+- In our model, a chain block cuts O~2~ use. A proton leak lowers the gradient and ATP output while O~2~ use continues.
+- At equal fuel oxidation, a bigger leak can release more heat.
 - If the chain stops, fermentation can restore NAD^+^ for glycolysis.
 
 === layout: theend

@@ -19,7 +19,7 @@ color-theme: genetics
 @body
 
 - Distinguish chromosome number, DNA amount, and protein-coding gene count.
-- Use the genome data to test whether a larger genome has more protein-coding genes.
+- Use genome data to test whether more DNA means more protein-coding genes.
 - Explain why genome size and gene count alone do not rank biological complexity.
 
 @citation
@@ -32,8 +32,8 @@ OpenStax, _Biology 2e_, sections 17.2-17.3 for context and 17.5 for protein sets
 
 @body
 
-- *More DNA Gives You More Genes.* What two things would we have to count?
-- *DNA Carries the Trait.* What would have to follow the DNA?
+- *More DNA Gives You More Genes.* Which two things would you count?
+- *DNA Carries the Trait.* What would follow the DNA?
 
 @speaker-notes
 
@@ -45,10 +45,10 @@ I want a number for the first claim and a result for the second. Take one quick 
 
 @body
 
-- Genome: the complete set of DNA, including genes and noncoding regions.
-- Chromosome number: how many chromosomes are in the specified set.
-- Genome size: the amount of DNA in one complete set. Mbp means million base pairs.
-- Protein-coding gene count: how many genes the reference annotation lists as encoding proteins.
+- Genome: all DNA in a complete set, including noncoding DNA.
+- Chromosome number: chromosomes in the specified set.
+- Genome size: DNA in one complete set (Mbp = million base pairs).
+- Protein-coding gene count: genes the reference annotation lists as encoding proteins.
 
 @speaker-notes
 
@@ -72,7 +72,8 @@ For chromosome counts, name the cell type or set. Many human body cells have 46 
 | Corn | 2,100 | 37,380 |
 | Human | 3,100 | 19,853 |
 
-*Find two rows that break the rule.* Write a sentence using both columns. Then name something that could add DNA without adding a protein-coding gene.
+- Find two rows that break the rule. Write a sentence with both columns.
+- What could add DNA without adding a protein-coding gene?
 
 @citation
 
@@ -92,9 +93,10 @@ Ensembl Fungi release 63 and NCBI RefSeq releases 101 and 110. Assembly details 
 
 @right
 
-- The human assembly is larger than the corn assembly (3,100 vs. 2,100 Mbp). It has fewer listed genes (19,853 vs. 37,380).
-- Human and rice also break the rule.
-- Of these three NCBI reports, corn lists the most protein-coding genes. What can add DNA without adding a protein-coding gene?
+- Human vs. corn &rarr; 3,100 vs. 2,100 Mbp
+- More DNA. Fewer listed genes.
+- Human vs. rice also breaks the rule.
+- What adds DNA without adding coding genes?
 
 @citation
 
@@ -102,7 +104,7 @@ Course chart from NCBI RefSeq releases 101 and 110. See _Where the Counts Came F
 
 @speaker-notes
 
-Let someone give the rice comparison first if it comes up. A yeast-versus-plant pair can fit the rule without proving it. The chart keeps the three reports with the same NCBI category together. Different annotation releases and methods can change a count.
+Let someone give the rice comparison first if it comes up. Point to the body of the chart: human has 19,853 annotated protein-coding genes to corn's 37,380. Corn has the highest coding count of the three NCBI reports. A yeast-versus-plant pair can fit the rule without proving it. The chart keeps the three reports with the same NCBI category together. Different annotation releases and methods can change a count.
 
 === layout: two-panels
 
@@ -114,9 +116,9 @@ Let someone give the rice comparison first if it comes up. A yeast-versus-plant 
 
 @right
 
-- South American lungfish: about 91 billion base pairs, roughly 30 human genomes' worth of DNA.
-- Much of the extra length lies in repeat-rich introns and DNA between genes.
-- How could this change one column of our table and leave the other unchanged?
+- About 91 billion base pairs (roughly 30 human genomes)
+- Much of the extra DNA &rarr; repeat-rich introns and DNA between genes
+- Which column grows? Which can stay put?
 
 @citation
 
@@ -124,7 +126,7 @@ Study: [Schartl et al. (2024), _Nature_](https://www.nature.com/articles/s41586-
 
 @speaker-notes
 
-Look at that fish. Give students a few seconds to point to the length column. Repeated DNA can add lots of bases without adding a protein-coding gene. Repeats alone do not explain every row. We compared the study's estimate with the rounded human assembly length to show the scale.
+Look at that fish. Give students a few seconds to point to the length column. Much of the extra DNA is in repeat-rich introns and DNA between genes. Repeated DNA can add lots of bases without adding a protein-coding gene. Repeats alone do not explain every row. We compared the study's estimate with the rounded human assembly length to show the scale.
 
 === layout: one-panel
 
@@ -132,15 +134,18 @@ Look at that fish. Give students a few seconds to point to the length column. Re
 
 @body
 
-Why can't you rank animals by DNA amount or protein-coding gene count?
+Why do these counts fall short as animal complexity rankings?
 
-Use the lungfish for DNA amount. Use muscle and nerve cells for gene count. Write one reason for each.
+- DNA amount &rarr; use the lungfish.
+- Protein-coding gene count &rarr; use muscle and nerve cells.
+
+Write one reason for each.
 
 => appear
 
-- Repeats can add DNA without adding protein-coding genes.
-- Muscle and nerve cells use different genes from the same set. A count gives no evidence of which genes cells use.
-- To rank complexity, define a trait and measure it. One option is the number of distinct cell types.
+- Repeats add bases without adding protein-coding genes.
+- Same gene set. Different genes in use.
+- Define and measure a trait, such as number of cell types.
 
 @speaker-notes
 
@@ -158,7 +163,7 @@ Use the existing explanation time. Give 20 seconds to write and 10 to compare re
 
 ![Typical chromosome counts are 46 in 23 pairs for humans and 40 in 20 pairs for house mice. The rods show counts only.](assets/lect17b-genome_sizes/17B-slide-18.drawn.svg)
 
-A museum caption claims human cells have 15% more DNA than mouse cells. What does 15% compare? How would you compare DNA amounts?
+Museum claim &mdash; human cells have 15% more DNA than mouse cells. What does 15% compare? How would you compare DNA?
 
 => appear
 
@@ -182,9 +187,9 @@ Give students 25 seconds to write both answers. Hear one reason before the revea
 
 @right
 
-- Typical diploid counts: human 46, chimpanzee 48.
-- Telomere-like repeats point toward one another inside human chromosome 2.
-- One fused chromosome replaces two ancestral chromosomes in each set.
+- Typical diploid counts &mdash; human 46, chimpanzee 48
+- Head-to-head telomere-like repeats inside human chromosome 2
+- Two ancestral chromosomes &rarr; one fused chromosome per set
 
 @citation
 
@@ -206,7 +211,7 @@ Ask where students would normally look for a telomere. The internal, head-to-hea
 
 ![Hypothetical gene set A contains 1, 2, 3, 4 and set B contains 1, 2, 3, 5. The independent alignment compares ACGTAGCT with ACGTATCT.](assets/lect17b-genome_sizes/17B-slide-36.drawn.svg)
 
-*Write two fractions* using genes in set A and positions in the separate alignment.
+*Write two fractions.* Use genes in set A and positions in the separate alignment.
 
 @speaker-notes
 
@@ -223,8 +228,9 @@ Give 20 seconds to write, or pause the recording. In this example, genes with th
 | Genes from set A | Genes 1, 2, and 3 match | All 4 genes in A | 3/4 |
 | Alignment of X and Y | 7 matching positions | All 8 aligned positions | 7/8 |
 
-- If we count every distinct gene ID across both sets, the gene denominator becomes 5.
-- For real genomes, ask which genes were counted and what counts as a match. For a DNA alignment, ask which bases were aligned.
+- Count distinct IDs across both sets &rarr; denominator = 5.
+- Which genes count? What makes a match?
+- Which bases were aligned?
 
 @speaker-notes
 
@@ -240,9 +246,10 @@ What happened to the genes when we changed the denominator to five? Nothing. We 
 
 @right
 
-- The report calls A/G at marker M-01 in a fictional sample.
-- The ancestry estimate changes when we switch reference panels. What stayed the same?
-- A health interpretation needs supporting evidence. Who can see or share the genetic data?
+- Fictional sample &mdash; M-01 calls A/G.
+- New reference panel, new ancestry estimate. What stayed the same?
+- Health interpretation needs supporting evidence.
+- Who can see or share these data?
 
 @speaker-notes
 
@@ -254,8 +261,8 @@ The selected marker calls stayed the same. An ancestry estimate depends on the r
 
 @body
 
-- *More DNA Gives You More Genes.* Our table gives two counterexamples. Name one.
-- *DNA Carries the Trait.* A genome comparison counts DNA. What evidence would show that DNA can carry a trait into another cell?
+- *More DNA Gives You More Genes.* Name one counterexample.
+- *DNA Carries the Trait.* What would show DNA carried a trait into another cell?
 
 @speaker-notes
 
@@ -330,9 +337,9 @@ Use the in-class reports when reviewing _Test the Claim: More DNA, More Genes?_.
 
 @body
 
-- The human cell in the diagram has 15% more chromosomes than the mouse cell (46 vs. 40).
+- Human vs. mouse cell in the diagram &rarr; 15% more chromosomes (46 vs. 40).
 - Genome size counts base pairs in one complete chromosome set.
-- The human reference has more DNA and fewer annotated protein-coding genes than the corn reference.
+- Human vs. corn reference &rarr; more DNA, fewer annotated protein-coding genes.
 - Neither DNA amount nor gene count ranks organismal complexity.
 
 === layout: theend

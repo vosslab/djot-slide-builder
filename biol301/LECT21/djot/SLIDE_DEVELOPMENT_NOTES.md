@@ -20,6 +20,36 @@ Code" and Figure 18.3, supports the frame shift and restoration. The prediction 
 follow Barkley and Major, *Interactive Lecturing* (2018), "Asking Students Questions."
 Students apply the reasoning to a deletion in [Unit 3, page 46](../../practice/UNIT_3_STUDENT.md#21b---follow-the-reading-frame).
 
+Slide 19 replaces the mitochondrial table walkthrough with a lookup card for UGA and UGG.
+After the redundancy question on 14 and the fish and jellyfish prediction on 16–17, students
+write for 30 seconds, check against the two columns for 20, and revise for 15 after the reveal.
+The card shows that UGA has one assignment in each code and needs the code label. UGA and
+UGG both give Trp in the vertebrate mitochondrial code. UGA is an exception to broad agreement.
+The retained NCBI Genetic Code Table 2 gives the assignments. Weaver, *Molecular Biology*, 5th
+ed. (2012), section 18.2, "The (Almost) Universal Code," and Table 18.1 supply the context.
+
+## Objective check 21C
+
+On 11, use 15 seconds to model the two charging reactions with the earlier alanine adaptor.
+On 12, the stalled Tyr transfer replaces reading the equations aloud. Codex drew the original,
+editable BIOL 301 [transfer-block schematic](assets/lect21c-translation_2-trna/tyrosine-transfer-stop.drawn.svg).
+The enzyme outline and tRNA stems are schematic. The figure places ATP and Tyr at the pocket
+alongside a bound tRNA and leaves the cause of the transfer block open. The prompt stipulates
+normal activation. Students have 35 seconds to trace the usual products, 20 to compare or
+check solo, and 15 to revise after the reveal. Both normal equations appear on the same click.
+Activation yields enzyme-bound Tyr-AMP and releases pyrophosphate. The stall leaves the tRNA
+uncharged immediately after activation. In normal transfer, the synthetase puts Tyr onto the
+terminal A of the matching tRNA's 3′ CCA tail and releases AMP. The earlier model supplies the
+mechanism, and the stalled reaction makes students trace which step has occurred. Editing on
+13 and the wrong-cargo comparison on 14–15 keep proofreading and codon pairing distinct.
+Weaver, *Molecular Biology*, 5th ed. (2012), Figure 17.2, supports the two reaction products and
+attachment site. Berg et al., *Biochemistry*, 10th ed. (2023), section 30.1 and Figure 30.3 show
+the paired tRNA stems and opposing ends. Section 30.2 under "Amino acids are first activated by
+adenylation" gives the order and intermediate. The local source is
+`LOCAL_ONLY/MARKDOWN_BOOKS/biochemistry/Biochemistry_Berg_et_al-2023.md`. Barkley and Major,
+*Interactive Lecturing* (2018), "Asking Students Questions," supports the individual response
+and comparison used in both new checks.
+
 ## Practice pointer 21C
 
 Physical slide 23 describes [Unit 3, page 47](../../practice/UNIT_3_STUDENT.md#21c---diagnose-a-translation-error)
@@ -173,7 +203,7 @@ applies to the course art or PDB coordinates.
 
 OpenStax *Biology 2e* section 15.5, "Ribosomes and Protein Synthesis," supports tRNA adaptor function, charging, and the ATP-dependent amino-acid activation followed by transfer to tRNA. Section 15.1 supplies genetic-code context. The book's senior contributing authors are Mary Ann Clark, Jung Choi, and Matthew Douglas; the original publication year is 2018 (2026 PDF, pp. 3-4). These sections do not supply the deck's legacy figures.
 
-"Commit: Pairing Is Not Charging" takes 4 minutes: 2 individual and 2 partner comparison, followed by feedback. Students distinguish codon-anticodon matching from amino-acid attachment. It adapts the translation-accuracy statement bank at `problems/multiple_choice_statements/molecular_biology/translation_accuracy.yml` in the Biology Problems project and visibly credits Neil R. Voss, Biology Problems (CC BY 4.0). The transfer case and key are [21C - Diagnose a translation error](../../practice/UNIT_3_STUDENT.md#21c---diagnose-a-translation-error) and [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md#21c---diagnose-a-translation-error).
+"Which Check Failed?" takes 4 minutes of response time, with 2 individual and 2 for partner or solo comparison, followed by feedback. Students distinguish codon-anticodon matching from amino-acid attachment. It adapts the translation-accuracy statement bank at `problems/multiple_choice_statements/molecular_biology/translation_accuracy.yml` in the Biology Problems project and visibly credits Neil R. Voss, Biology Problems (CC BY 4.0). The transfer case and key are [21C - Diagnose a translation error](../../practice/UNIT_3_STUDENT.md#21c---diagnose-a-translation-error) and [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md#21c---diagnose-a-translation-error).
 
 Repairs: on original PDF p. 4, the imported A, C, C labels were detached from the cloverleaf. The slide now explains the single RNA strand, how it folds, and its 3' CCA tail in sequence order. On p. 6, figure labels had become orphan bullets; the answer slide now repeats the preceding cloverleaf image and locates both termini at the top of the acceptor stem (5' G at upper right; unpaired 3' CCA tail at upper left, ending in the amino-acid attachment site A). It also identifies paired stems, loops, and the anticodon opposite the acceptor stem. The repeated image keeps the question linked to its answer; no new figure was recovered. On the charging stages slide, stage numbers were removed because they made tRNA recognition look like a universal step in the same temporal sequence as the two chemical reactions. Synthetase recognition is now described as a specificity feature. The two chemical events remain ordered: ATP activation forms aminoacyl-AMP and pyrophosphate; transfer to the terminal A of the 3' CCA tail releases AMP and forms charged tRNA. The tyrosyl-tRNA example is specific to a synthetase that recognizes several features, including the anticodon. The wobble graphic remains, with an explanation that 3'-GCI-5' can pair with CGA, CGU, or CGC through inosine pairing to A, U, or C at the codon's third base. The codon-table slide gives a left/top/right reading cue in 5' to 3' order. On the proofreading slide, the synthetase removes the wrong amino acid by hydrolyzing the amino-acid-to-tRNA bond; the tRNA stays intact. Active 21C course diagrams are grouped at slides 4-10, 12, 14, 17-19, 24, and 28-33. They are
 original course figures created by Neil Voss. The annotated cloverleaf has its own CC BY 4.0 notice; no additional license is asserted for the other diagrams.

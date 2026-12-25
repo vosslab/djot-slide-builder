@@ -18,10 +18,10 @@ color-theme: genetics
 
 @body
 
-- Use strand polarity and transcription direction to identify the template and coding strands.
+- Use strand polarity and transcription direction to identify template and coding strands.
 - Given a DNA template, write its RNA transcript 5&prime; to 3&prime;.
 - Compare initiation, elongation, and termination in bacteria and eukaryotes.
-- Match the eukaryotic nuclear RNA polymerases to the main RNAs they make.
+- Match eukaryotic nuclear RNA polymerases to their main RNA products.
 
 @citation
 
@@ -33,10 +33,10 @@ OpenStax, _Biology 2e_, sections 15.2 and 15.3.
 
 @body
 
-- The two DNA strands run in opposite directions.
-- RNA polymerase reads the DNA template 3&prime; to 5&prime;.
-- New RNA grows at its 3&prime; end.
-- DNA A pairs with RNA U. DNA T pairs with RNA A. G pairs with C.
+- DNA strands run in opposite directions.
+- Read template DNA 3&prime; &#8594; 5&prime;.
+- Extend RNA at its 3&prime; end.
+- DNA pairs with RNA&nbsp;&nbsp; A&#8211;U, T&#8211;A, G&#8211;C, C&#8211;G
 
 @speaker-notes
 
@@ -48,13 +48,13 @@ Point your hands in opposite directions, or trace two arrows on the slide. Remem
 
 @body
 
-DNA strands (promoter at left; RNA polymerase moves right):
+Promoter at left. RNA polymerase moves right &#8594;
 
-- Top: 5&prime;-A C T G-3&prime;
-- Bottom: 3&prime;-T G A C-5&prime;
+- Top DNA&nbsp;&nbsp; 5&prime;-A C T G-3&prime;
+- Bottom DNA&nbsp;&nbsp; 3&prime;-T G A C-5&prime;
 
-- Work alone (2 min). Mark the template and the growing 3&prime; end. Write RNA 5&prime; to 3&prime;.
-- Compare (2 min), or check both strands on your own. Revise (1 min). Keep your first answer.
+- Mark the template and growing 3&prime; end.
+- Write the RNA 5&prime; to 3&prime;.
 
 @citation
 
@@ -62,7 +62,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Ask viewers to pause. Have students mark the direction they read the template. Ask them to write the RNA before they talk. Listen for why they chose that strand. After they compare, ask what they revised and why.
+Ask viewers to pause. Give students two minutes to mark the direction they read the template and write the RNA before they talk. Give them two minutes to compare with a partner or check the polarity of both strands alone. Listen for why they chose that strand. Show the key, give one minute to revise beside the first answer, and ask what they revised and why.
 
 === layout: one-panel
 
@@ -70,9 +70,13 @@ Ask viewers to pause. Have students mark the direction they read the template. A
 
 @body
 
-- The bottom strand is the template. It runs 3&prime; to 5&prime; as polymerase moves right.
-- Pair T G A C antiparallel to make RNA 5&prime;-A C U G-3&prime;.
-- The coding strand matches RNA 5&prime; to 3&prime;, except DNA has T where RNA has U.
+- Bottom template&nbsp;&nbsp; 3&prime;-T G A C-5&prime; &#8594;
+- RNA&nbsp;&nbsp; 5&prime;-A C U G-3&prime;
+- Top coding DNA matches RNA with T in place of U.
+
+@speaker-notes
+
+Read the bottom template from left to right. Pair RNA with the template antiparallel. Have students check that the new RNA's growing 3' end is on the right.
 
 === layout: one-panel
 
@@ -80,10 +84,10 @@ Ask viewers to pause. Have students mark the direction they read the template. A
 
 @body
 
-The promoter for a different transcription unit points left. Use the same short stretch of DNA:
+Same DNA. A different promoter points left &#8592;
 
-- Top: 5&prime;-A C T G-3&prime;
-- Bottom: 3&prime;-T G A C-5&prime;
+- Top DNA&nbsp;&nbsp; 5&prime;-A C T G-3&prime;
+- Bottom DNA&nbsp;&nbsp; 3&prime;-T G A C-5&prime;
 
 Mark the template and write the RNA 5&prime; to 3&prime; (1 min).
 
@@ -97,9 +101,10 @@ Take written or typed answers. Pause here in the recording. Students can underli
 
 @body
 
-- From right to left, the top template reads 3&prime;-G T C A-5&prime;.
-- From the first base made to the last, RNA is 5&prime;-C A G U-3&prime;.
-- On the original drawing, the growing 3&prime; end is on the left.
+- Read the top template right to left.
+- Template in reading order&nbsp;&nbsp; 3&prime;-G T C A-5&prime;
+- RNA in synthesis order&nbsp;&nbsp; 5&prime;-C A G U-3&prime;
+- Growing 3&prime; end at the left of the drawing
 
 @speaker-notes
 
@@ -124,11 +129,12 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 @body
 
-- The three stages of transcription\:
-  - Initiation
-  - Elongation
-  - Termination
-- Draw a horizontal DNA segment. Put the promoter on the left. The lower template strand runs 3&prime; (left) to 5&prime; (right). Mark where transcription starts relative to the promoter. Draw an arrow showing where RNA polymerase moves. Record your prediction before advancing.
+Initiation &#8594; elongation &#8594; termination
+
+- Draw horizontal DNA. Put the promoter on the left.
+- Lower template runs 3&prime; (left) to 5&prime; (right).
+- Mark the start relative to the promoter.
+- Draw the polymerase's direction. Record your prediction.
 
 @speaker-notes
 
@@ -142,7 +148,7 @@ Mark the start just to the right of the promoter. Draw the RNA polymerase arrow 
 
 @caption
 
-The promoter sets the start and direction. Polymerase reads the lower DNA strand 3&prime; to 5&prime; toward the right.
+The promoter sets the start and direction. Read the lower template 3&prime; to 5&prime; toward the right.
 
 @citation
 
@@ -206,13 +212,15 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 @right
 
-- An inverted repeat in the RNA forms a hairpin. The U-rich tail pairs weakly with the DNA template.
-- The hairpin and weak pairs help free the RNA as copying stops.
-- Back at the promoter, sigma helps bacterial polymerase start. General transcription factors help animal Pol II start.
+- Inverted repeat &#8594; RNA hairpin
+- U-rich tail &#8594; weak U&#8211;A pairs with template DNA
+- Hairpin and weak pairs help release RNA as copying stops.
+
+*Start helpers* Bacterial sigma. Pol II general transcription factors.
 
 @speaker-notes
 
-Connect the start to the preceding promoter picture. Here we finish with one kind of bacterial terminator. Follow the hairpin and tail into the free RNA. Bacteria also use other termination mechanisms.
+Connect the start to the preceding promoter picture. Sigma helps bacterial polymerase start. General transcription factors help animal Pol II start. Here we finish with one kind of bacterial terminator. Follow the hairpin and tail into the free RNA as copying stops. Bacteria also use other termination mechanisms.
 
 @citation
 
@@ -232,17 +240,21 @@ Mechanism: [You et al., _Nature_ (2023)](https://doi.org/10.1038/s41586-022-0560
 
 @right
 
-Name each promoter helper and the growing RNA end. In each figure, does copying stop at main RNA release or later?
+- Name each promoter helper.
+- Which RNA end grows?
+- For each, does copying stop at main RNA release or later?
 
 => appear
 
-- Sigma helps bacterial polymerase. General transcription factors help Pol II.
-- Both extend RNA at its 3&prime; end.
-- At the intrinsic terminator, RNA comes free as copying stops. Pol II copies farther after cleavage, then stops.
+- Bacteria use sigma. Pol II uses general transcription factors.
+- Both extend the RNA's 3&prime; end.
+- Intrinsic termination releases RNA as copying stops. Pol II keeps copying after cleavage, then stops.
 
 @speaker-notes
 
 Give 25 seconds to write three short answers. For the last answer, compare when copying stops relative to RNA release in both figures. Give 5 seconds to compare with a partner or recheck the figures alone. Click for the key, then give 5 seconds to revise. Point to Pol II on DNA beyond the cut. The downstream RNA remains attached to Pol II in this snapshot. Pol II copies farther before it stops and leaves DNA. In the intrinsic example, the hairpin and weak U-A pairs help free the transcript as copying stops at the terminator.
+
+Before advancing, take 20 seconds to introduce the three animal nuclear RNA polymerases. Pol I works in the nucleolus and makes the shared precursor of 18S, 5.8S, and 28S rRNAs. Pol II makes pre-mRNA for protein-coding genes. Pol III makes tRNAs and 5S rRNA. These last two polymerases transcribe in the nucleoplasm. 5S ends up in the ribosome but is made separately from the larger precursor.
 
 @citation
 
@@ -250,28 +262,41 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 === layout: one-panel
 
-# What Would Stop If Pol II Stopped?
+# Which Polymerase Went Quiet?
 
 @body
 
-- RNA polymerase II makes most nuclear pre-mRNA.
-- Imagine Pol II stops making new RNA.
-- Which falls first: production of pre-mRNA or production of new protein?
-- Explain in one line.
+Each animal cell sample loses a different nuclear RNA polymerase.
+
+{table-style=standard}
+| Sample | Early loss in RNA synthesis |
+| --- | --- |
+| A | 5S rRNA |
+| B | pre-mRNA |
+| C | Shared precursor of 18S, 5.8S, and 28S rRNAs |
+
+- Match each sample to Pol I, II, or III.
+- Which sample also stops making tRNA?
+- Can B still make protein right away? Explain.
 
 @speaker-notes
 
-Ask for a quick written or typed answer. Then advance. In a living cell, some mature mRNAs are still there when transcription stops.
+Give 35 seconds to write or type the matches and both predictions. Give 10 seconds to compare or recheck each match. Then advance for feedback and allow 15 seconds to revise. Use one continuous trace through the promoter, extension and release diagrams earlier in the deck. Spend this time here in place of the old single Pol II question and the longer toxin discussion. The changes are fictional and show immediate effects on new RNA synthesis.
 
 === layout: one-panel
 
-# New Pre-mRNA Stops First
+# The RNA Points to the Polymerase
 
 @body
 
-- New pre-mRNA production falls first because Pol II stops transcribing.
-- Ribosomes can still translate existing mRNA for a time.
-- A death-cap compound, alpha-amanitin, inhibits RNA polymerase II.
+{table-style=standard}
+| Sample | Lost polymerase | Lost RNA production |
+| --- | --- | --- |
+| A | Pol III | 5S rRNA and tRNA |
+| B | Pol II | pre-mRNA |
+| C | Pol I | Shared precursor of 18S, 5.8S, and 28S rRNAs |
+
+*B can still translate existing mRNA for a time.*
 
 @citation
 
@@ -279,7 +304,7 @@ Bushnell, Cramer, and Kornberg (2002). https://doi.org/10.1073/pnas.251664698
 
 @speaker-notes
 
-Ask what alpha-amanitin targets and what stops first. Bacteria and eukaryotes have the same core stages of transcription. They use different machinery to start and stop.
+If students lump 5S with the other rRNAs, have them split it off and pair it with tRNA. If they predict protein synthesis stops at once in B, have them add a pool of existing mRNA. Use alpha-amanitin from the death cap as a one-sentence example of Pol II inhibition. Carry the existing messages into 20C.
 
 === layout: section
 
@@ -357,8 +382,8 @@ Which is an intermediate, rather than a final product, of gene expression?
 
 @left
 
-- Some genes have RNA as their final product. Examples include ribosomal RNA (rRNA) and transfer RNA (tRNA) genes.
-- [Messenger RNA (mRNA) carries]{color=red} genetic information from a gene to the ribosome.
+- Functional RNA products include rRNA and tRNA.
+- [Messenger RNA (mRNA) carries]{color=red} coding information to the ribosome.
 
 @right
 
@@ -381,18 +406,20 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e.
 
-=== layout: one-panel
+=== layout: reference
 
 # RNA Polymerases in the Eukaryotic Nucleus
 
 @body
 
+Mammalian examples
+
 {table-style=standard}
 | Polymerase | Main RNA product | Role |
 | --- | --- | --- |
-| I | pre-rRNA | Makes the major rRNAs found in ribosomes |
-| [*II*]{color=red underline=true} | Protein-coding pre-mRNA | Usually processed into mRNA for protein synthesis |
-| III | tRNA and 5S rRNA | Makes RNAs used in translation |
+| I | pre-rRNA | Precursor to 18S, 5.8S, and 28S rRNAs |
+| [*II*]{color=red underline=true} | Protein-coding pre-mRNA | Usually processed into mature mRNA |
+| III | tRNA and 5S rRNA | RNAs used in translation |
 
 @speaker-notes
 
@@ -403,12 +430,17 @@ In mammals, RNA polymerase I makes the precursor that gives rise to 45S pre-rRNA
 
 @left
 
-- In a bacterial [*operon*]{color=red}, RNA polymerase starts at a shared promoter and transcribes several genes into one RNA. In this example, the RNA is a polycistronic mRNA with multiple open reading frames (ORFs).
-  - One mRNA can encode several proteins. They often work together. For example, they may catalyze successive steps in a pathway.
+- Bacterial [*operon*]{color=red} with one shared promoter
+- One polycistronic mRNA with multiple open reading frames (ORFs)
+- Several proteins, often in the same pathway
 
 @right
 
 ![One bacterial mRNA diagram shows several coding regions and separate protein products](assets/lect19c-rna_transcription/tx19-polycistronic.svg)
+
+@speaker-notes
+
+Trace RNA polymerase from the shared promoter through several genes. Each open reading frame can specify a different protein. For example, the proteins may catalyze successive steps in a pathway.
 
 @citation
 
@@ -439,9 +471,13 @@ Conceptual reading: OpenStax, Biology 2e (CC BY-NC-SA 4.0): https://openstax.org
 
 @right
 
-- The bacterial consensus motifs shown are -35 *TTGACA* and -10 *TATAAT*.
-- Bacterial promoters can differ from these consensus motifs and still be recognized by sigma.
-- A closer match often supports stronger expression. A more distant match tends to support weaker expression.
+- Consensus motifs&nbsp;&nbsp; -35 *TTGACA*, -10 *TATAAT*
+- Sigma can recognize variants.
+- Closer matches often support stronger expression.
+
+@speaker-notes
+
+Point out variants that differ from the consensus. A more distant match tends to support weaker expression, but can still function as a promoter.
 
 @citation
 
@@ -474,13 +510,13 @@ BIOL 301 course render (Goodsell Oxillustrate). [PDB 6CA0 coordinates](https://w
 
 @body
 
-If the next template base is G, which RNA nucleotide is added, and where?
+Next template base is G. Which RNA nucleotide joins, and where?
 
 ![Cutaway of E. coli RNA polymerase. Rose RNA pairs with gold template DNA in a short hybrid. The RNA 3-prime end is next to active-site magnesium. The teal coding DNA is continuous through a stretch missing from the model. A dashed rose guide points toward the older 5-prime region of the RNA.](assets/lect19c-rna_transcription/rna-polymerase-transcription.drawn.svg)
 
 => appear
 
-CTP pairs with template G. C joins the RNA at its 3&prime; end.
+CTP pairs with G. C joins the RNA's 3&prime; end.
 
 @citation
 
@@ -498,9 +534,13 @@ Point to the gold template strand that pairs with RNA in the hybrid. The incomin
 
 @left
 
-- In *E. coli*, RNA polymerase adds about 42 nucleotides per second. A ribosome adds about 14 amino acids per second.
-- DNA replication in *E. coli* proceeds at about 1,000 base pairs per second.
-- Three RNA bases encode one amino acid. How do these rates fit together?
+*E. coli* rates
+
+- Transcription about 42 nucleotides per second
+- Translation about 14 amino acids per second
+- DNA replication about 1,000 base pairs per second
+
+3 RNA bases per codon. How do the rates fit together?
 
 @right
 
@@ -531,8 +571,8 @@ Proshkin et al. report about 42 nucleotides per second for transcription in *E. 
 
 @bottom-right
 
-- Death caps contain alpha-amanitin, a toxic cyclic peptide.
-- These mushrooms can spread along with their host trees.
+- Death cap toxin alpha-amanitin is a cyclic peptide.
+- Death caps can spread with their host trees.
 
 @citation
 
@@ -547,7 +587,7 @@ Connect the mushroom to its toxin. Ask which RNA polymerase alpha-amanitin inhib
 
 @body
 
-## RNA Polymerase II with Alpha-Amanitin Highlighted in Rose
+## RNA Polymerase II with Alpha-Amanitin (Rose)
 
 ![Alpha-amanitin bound in RNA polymerase II](assets/lect19c-rna_transcription/tx19-inhibitor-58.png)
 
@@ -560,7 +600,7 @@ BIOL 301 course render. [PDB 1K83 coordinates](https://www.rcsb.org/structure/1K
 
 @body
 
-## Binding Pocket Close-Up: Alpha-Amanitin in Rose
+## Alpha-Amanitin Binding Pocket (Rose)
 
 ![Alpha-amanitin binding pocket in RNA polymerase II](assets/lect19c-rna_transcription/tx19-inhibitor-59.png)
 
@@ -582,8 +622,7 @@ BIOL 301 course render. [PDB 1K83 coordinates](https://www.rcsb.org/structure/1K
 
 @right
 
-- The antibiotic rifampicin inhibits bacterial RNA polymerase.
-- This is a second example of a molecule affecting a particular polymerase.
+Rifampicin inhibits bacterial RNA polymerase.
 
 @citation
 
@@ -595,9 +634,9 @@ BIOL 301 drawing from [PubChem CID 135398735](https://pubchem.ncbi.nlm.nih.gov/c
 
 @body
 
-- RNA polymerase reads the DNA template 3&prime; to 5&prime; and makes RNA 5&prime; to 3&prime;.
-- The transcript is complementary to the template. In that region, it matches the coding strand with U in place of T.
-- Bacterial and eukaryotic nuclear transcription use different promoters, polymerases, and termination mechanisms.
+- Polymerase reads template DNA 3&prime; to 5&prime;. RNA grows 5&prime; to 3&prime;.
+- The primary transcript complements the template. It matches coding DNA there, with U for T.
+- Bacteria and eukaryotic nuclei differ in promoters, polymerases, and termination mechanisms.
 
 === layout: theend
 

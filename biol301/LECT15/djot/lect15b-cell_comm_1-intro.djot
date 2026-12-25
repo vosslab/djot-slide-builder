@@ -22,9 +22,11 @@ color-theme: genetics
 
 @right
 
-- Some haploid yeast cells mate. The compatible types are _a_ and &alpha; (_alpha_).
-- Before they fuse, both cells grow a projection toward the other cell.
-- What can one cell learn about the other before they touch?
+Haploid partners · _a_ and &alpha; (_alpha_)
+
+Projections toward each other &rarr; fusion
+
+What can they sense before touching?
 
 @citation
 
@@ -41,7 +43,7 @@ Use the SEM to introduce the yeast. The cells in the photo are budding. In the n
 @body
 
 - Classify signaling routes by where and how far the signal travels.
-- A signal can reach many cells. Identify which have a matching receptor and what would show a response.
+- Identify matching receptors and evidence of a response among exposed cells.
 - Trace how yeast cells signal to a partner before they fuse.
 
 @citation
@@ -60,7 +62,8 @@ Original BIOL 301 course illustration.
 
 @caption
 
-The cells exchange signals. The _a_ cell releases _a_-factor. The &alpha; cell releases &alpha;-factor. Each factor binds a receptor on the opposite mating type.
+_a_ cell &rarr; _a_-factor &rarr; receptor on &alpha; cell\
+&alpha; cell &rarr; &alpha;-factor &rarr; receptor on _a_ cell
 
 @speaker-notes
 
@@ -78,11 +81,14 @@ Original BIOL 301 course illustration.
 
 @caption
 
-Each cell grows toward its partner. At contact, there are still two separate cells.
+Both still secrete. _a_ loses receptor. Draw both routes.\
+Label senders and factors. Mark binding. Who forms a projection?
 
 @speaker-notes
 
-The cells respond by changing shape and growing toward each other. Ask students to point to where they touch and trace their separate boundaries. The drawing leaves out where the receptors are.
+Point to the two separate boundaries at contact. The drawing shows the usual pair before fusion. Use this figure time for the receptor-loss prediction. Give 35 seconds to draw both arrows and mark which cell changes shape, then 15 seconds to compare or recheck where each arrow ends. Pause the recording before the key.
+
+Take 20 seconds to give the key and let students fix one arrow or projection. The a cell still releases a-factor, which binds its receptor on the alpha cell. The alpha cell grows toward the a cell. The alpha cell still releases alpha-factor, which reaches the a cell. Mark the missing alpha-factor receptor at the a end. The a cell cannot receive that signal or grow a mating projection in this model. With both receptors present, both haploid cells can grow toward each other before fusion.
 
 === layout: big-image
 
@@ -96,7 +102,8 @@ Original BIOL 301 course illustration.
 
 @caption
 
-Cell fusion joins the cytoplasm. Nuclear fusion brings the two haploid genomes together in one diploid cell.
+Cell fusion &rarr; shared cytoplasm\
+Nuclear fusion &rarr; one diploid nucleus
 
 @speaker-notes
 
@@ -108,14 +115,21 @@ The blended color tracks parentage, and the outlines and sizes are schematic. As
 
 @body
 
-Two haploid yeast cells sit in the same &alpha;-factor solution. Cell A has the &alpha;-factor receptor. Cell B lacks it. No cell shape has been measured yet.
+Two haploid yeast cells in the same &alpha;-factor solution
 
-- Write down where the signal is present, which cell can receive it, and what you would look for as a response.
-- *60 sec alone, 45 sec to compare or check your three claims.*
+{table-style=standard}
+| Cell | &alpha;-factor receptor |
+| --- | --- |
+| A | Present |
+| B | Absent |
+
+Cell shape has yet to be measured.
+
+Where is the factor? Which cell can receive it? What would show a response?
 
 @speaker-notes
 
-Have students write or type before they compare. If they're working alone, have them underline the evidence for each step and circle the missing observation. On the next slide, ask what they predicted and what they would still need to observe.
+Give students 60 seconds to write or type individually, then 45 seconds to compare with a partner or check on their own. If they're working alone, have them underline the evidence for each step and circle the missing observation. On the next slide, ask what they predicted and what they would still need to observe.
 
 === layout: one-panel
 
@@ -123,9 +137,14 @@ Have students write or type before they compare. If they're working alone, have 
 
 @body
 
-- *Exposure:* the factor reaches both cells.
-- *Reception:* only A has the matching receptor.
-- *Response:* look for a change in A, such as a mating projection. This setup gives no response measurement yet.
+{table-style=standard}
+| Step | What can we say? |
+| --- | --- |
+| Exposure | Factor reaches A and B |
+| Reception | Matching receptor on A only |
+| Response | Look for a mating projection in A |
+
+Cell shape has yet to be measured.
 
 @speaker-notes
 
@@ -143,10 +162,10 @@ Ask what could explain an A cell that binds the factor but stays round. Save the
 
 Name each route. Mark a travel clue.
 
-- A. Ions cross a pore joining two cells.
-- B. A wound signal diffuses to neighbors.
-- C. Blood brings a signal to distant bone.
-- D. A skin cell's signal returns to it.
+- A. Ions through a pore between cells
+- B. Wound signal diffuses to neighbors
+- C. Blood carries signal to distant bone
+- D. Skin cell signal returns to sender
 
 => appear
 A *Direct* (pore). B *Paracrine* (local diffusion). C *Endocrine* (blood). D *Autocrine* (sender).
@@ -167,10 +186,10 @@ Give 30 seconds to match the paths and mark the clues. Give 10 seconds to compar
 
 ![An impulse arrow ends inside the axon terminal. Vesicles have stopped releasing transmitter. Matching transmitter dots remain in the cleft between the two cells. Empty receptor pockets face the cleft from the target cell's membrane.](assets/lect15b-cell_comm_1-intro/refresh/synaptic.drawn.svg)
 
-An impulse triggers release. Release stops. Matching transmitter stays in the gap. Receptors work. Point to the binding site, then answer (20 s).
+Impulse triggered release. Release stopped. Matching transmitter remains in the gap. Receptors work. Point to a binding site. Can transmitter still bind? *20 s*
 
 => appear
-*Yes.* Transmitter in the gap can bind cleft-facing receptors. No new release.
+*Yes.* Transmitter already in the cleft &rarr; cleft-facing receptors
 
 @citation
 
@@ -186,15 +205,16 @@ Ask students to point to a receptor pocket facing the cleft. Give them 20 second
 
 @body
 
-- At a chemical synapse, an impulse normally triggers release at the axon terminal. The transmitter diffuses across the cleft.
-- A membrane receptor passes the signal inside by changing its own state or the state of an intracellular relay.
-- Some ligands, such as steroid hormones, diffuse into cells to reach an internal receptor.
-
-Next, we will look for the first change inside the target cell.
+{table-style=standard}
+| Route | What moves or changes? |
+| --- | --- |
+| Chemical synapse | Impulse &rarr; transmitter release &rarr; diffusion across cleft |
+| Surface receptor | Receptor changes state &rarr; signal relays inside |
+| Some steroids | Ligand diffuses in &rarr; internal receptor |
 
 @speaker-notes
 
-Recall the gradient work in Lecture 09C. Draw one arrow for matter moving and a second arrow for an effect. These arrows answer different questions.
+Recall the gradient work in Lecture 09C. Draw one arrow for matter moving and a second arrow for an effect. At the synapse the impulse triggers release at the axon terminal. At the target membrane, point to the receptor and the relay that may change state. Ask what changes first inside the target cell.
 
 === layout: section
 
@@ -306,9 +326,9 @@ Michiel Vos, fruiting body with spores, from "Antisocial Behavior in Cooperative
 
 @body
 
-- Direct signaling uses cell contact or connections. Autocrine signals reach the sender.
-- Paracrine signals diffuse to nearby cells. Synaptic transmitters cross a short gap. Endocrine hormones travel in blood to distant cells.
-- Compatible yeast detect each other's mating factors with matching receptors. Mating projections show growth toward a partner before fusion.
+- Direct &rarr; cell contact or connections. Autocrine &rarr; back to sender.
+- Paracrine &rarr; diffusion to neighbors. Synaptic &rarr; across short gap. Endocrine &rarr; blood to distant cells.
+- Yeast exchange factors &rarr; matching receptors bind them &rarr; projections grow &rarr; cells fuse.
 
 === layout: theend
 

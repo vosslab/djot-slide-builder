@@ -18,10 +18,10 @@ color-theme: genetics
 
 @body
 
-- Classify a DNA change as a substitution, insertion, or deletion.
-- Predict what enters the A site and what happens to the growing chain.
+- Classify DNA changes as substitutions, insertions, or deletions.
+- Predict what enters the A site and what happens to the chain.
 - Use sequences to identify silent, missense, nonsense, and frameshift outcomes.
-- Use assay data to assess protein activity. Choose a measurement for a change in cells.
+- Use assay data to assess protein activity. Choose how to measure a change in cells.
 
 @citation
 
@@ -39,7 +39,7 @@ Use 30 seconds for the title and objectives. Start with what a change does at th
 
 @caption
 
-UGG specifies Trp. UAG signals stop. For each codon, what enters the A site next? What happens to the chain?
+UGG (Trp), UAG (stop). What enters A? What happens to the chain?
 
 @citation
 
@@ -47,7 +47,7 @@ Original BIOL 301 course artwork.
 
 @speaker-notes
 
-Recall the ribosome from 22C. Here both ribosomes hold the same chain at P. The upstream part of the fictional enzyme is outside the diagram. Only the codon in A differs. Give students 25 seconds to write what enters A and what happens to the chain in both cases. Give 15 seconds to compare or point to the lookups and check both cases alone. Advance before they revise.
+Recall 22C. Point to the same chain at P, then the changed base at A. The earlier part of this fictional enzyme is outside the diagram. Give 25 seconds to predict what enters A and what happens to each chain. Give 15 seconds to compare or check alone. Advance before revision.
 
 === layout: big-image
 
@@ -57,7 +57,7 @@ Recall the ribosome from 22C. Here both ribosomes hold the same chain at P. The 
 
 @caption
 
-At UGG, the chain transfers to Trp on the A-site tRNA. At UAG, a release factor helps water break the Ser-tRNA bond.
+Find the attached Trp and the free Ser end.
 
 @citation
 
@@ -65,7 +65,7 @@ Original BIOL 301 course artwork. OpenStax, _Biology 2e_, sections 15.1 and 15.5
 
 @speaker-notes
 
-Use the final 50 seconds for feedback and revision. At UGG, point to the Trp end attached to the A-site tRNA before translocation. At UAG, point to the free Ser end. Trace the gap to the P-site tRNA. Water breaks the ester bond there and the peptide bonds stay intact. UAG adds no amino acids. Have students revise one prediction using what occupies A and where the chain ends. The sequence shows that C is missing Trp. We'll need a measurement to find out how active it is.
+Use 50 seconds for feedback and revision. At UGG, a Trp-tRNA enters A. Trace the transferred chain to Trp before translocation. At UAG, a release factor enters A. Trace the gap from free Ser to the P-site tRNA. The factor helps water break that ester bond. The peptide stays intact, and UAG adds no residue. Have students revise one prediction with the A-site occupant and the chain's fate. C ends at Ser. How active is it?
 
 === layout: two-panels
 
@@ -82,13 +82,13 @@ Use the final 50 seconds for feedback and revision. At UGG, point to the Trp end
 
 @right
 
-Compare each sample with the reference. Mark the changed site and write substitution, insertion, or deletion.
+Mark each change. Substitution, insertion, or deletion?
 
 => appear
 
-- 1 deletes the C in TCT.
-- 2 substitutes A for G in TGG. This is Glowzyme C.
-- 3 inserts A after GGT.
+- 1 deletion (C in TCT)
+- 2 substitution (TGG &rarr; TAG, Glowzyme C)
+- 3 insertion (A after GGT)
 
 @speaker-notes
 
@@ -100,11 +100,12 @@ These are coding-DNA excerpts from the Glowzyme example. Sample 2 gives the UGG-
 
 @body
 
-- A *mutation* is a change in genetic material.
-- A *silent* substitution preserves the amino acid.
-- A *missense* substitution changes the amino acid.
-- A *nonsense* substitution creates an early stop.
-- A *frameshift* changes how the ribosome groups downstream bases into codons.
+*Mutation* = change in genetic material
+
+- *Silent* substitution keeps the amino acid.
+- *Missense* substitution changes the amino acid.
+- *Nonsense* substitution creates an early stop.
+- *Frameshift* regroups downstream bases into codons.
 
 @speaker-notes
 
@@ -127,17 +128,15 @@ Take 30 seconds to connect the names to what the ribosome reads. The first three
 
 @right
 
-Code key: AUG = Met, GGU = Gly, UCU or UCC = Ser, ACU = Thr, UGG = Trp, UAA or UAG = stop.
+AUG = Met, GGU = Gly, UCU/UCC = Ser, ACU = Thr, UGG = Trp, UAA/UAG = stop.
 
-Translate the reference and A-C. Classify A-D. Mark where D's frame shifts.
+On your own, translate the reference and A-C. Classify A-D. Mark where D changes frame.
 
-Which pair would you test for the effect of the amino-acid substitution?
-
-Write (2 min). Compare or check alone (3 min). Revise with the key (1 min).
+Which pair tests the amino acid change? How would you compare activity?
 
 @speaker-notes
 
-The displayed codons give the short practice sequence. In the larger Glowzyme model, they represent a translated tail after earlier residues. Read from the first displayed codon in each row. Give 2 minutes to write or type and 3 minutes to compare or check the edits alone. Have students point to one changed codon or mark where D starts regrouping. Advance to the key before the final minute.
+The displayed codons give the short practice sequence. In the larger Glowzyme model, they represent a translated tail after earlier residues. Read from the first displayed codon in each row. Give 2 minutes to write or type and 3 minutes to compare or check the edits alone. Have students point to one changed codon or mark where D starts regrouping. Advance to the key and give the final minute to revise.
 
 === layout: two-panels
 
@@ -156,12 +155,12 @@ The displayed codons give the short practice sequence. In the larger Glowzyme mo
 
 @right
 
-- A is silent. UCC still gives Ser.
-- B is missense. ACU gives Thr.
-- C is nonsense. UAG signals early release.
+- A is silent (UCC = Ser).
+- B is missense (ACU = Thr).
+- C is nonsense (UAG = early stop).
 - D is a frameshift after Gly.
 
-Compare the activity of equal molar amounts of B and the reference under the same conditions.
+Test equal molar amounts of B and the reference under the same conditions.
 
 Revise or defend one answer.
 
@@ -179,9 +178,10 @@ Give students the final minute here. Have them revise or defend one label with a
 
 @right
 
-- Wild type: template 3'-CTC-5', mRNA 5'-GAG-3', Glu
-- Sickle-cell variant: template 3'-CAC-5', mRNA 5'-GUG-3', Val
-- The substitution replaces Glu with Val. Read the coding DNA strand from 5' to 3'.
+- Template DNA, 3' to 5'
+- Coding DNA and mRNA, 5' to 3'
+
+Find where Glu changes to Val.
 
 @citation
 
@@ -233,12 +233,11 @@ OpenStax Biology 2e, Figure 3.26, Rao, Tag, Ryan, and Fletcher, Texas A&M Univer
 
 @right
 
-- At low oxygen, HbS can form fibers.
-- In sickle cell disease, these fibers can distort red blood cells.
+At low oxygen, HbS can form fibers that distort red blood cells.
 
 @speaker-notes
 
-The cell shapes are schematic. Compare them with the blood-smear micrograph on the next slide. HbS with the usual HbA form is called sickle cell trait and usually causes no symptoms.
+At low oxygen, HbS can form fibers. In sickle cell disease these fibers can distort red blood cells. Compare the shapes in the drawing with the blood-smear micrograph on the next slide. HbS with the usual HbA form is called sickle cell trait and usually causes no symptoms.
 
 === layout: one-panel
 
@@ -276,11 +275,11 @@ Ask students to choose before revealing the answer. Ask for one example of a phe
 
 @caption
 
-These are the same Glowzyme variants we translated. Use equal molar amounts of each version in the same conditions. Measure the dye after 1 min.
+Equal molar amounts. Same assay conditions.
 
 @speaker-notes
 
-Use 40 seconds to set up the comparison. The dots before Met stand for the earlier part of a larger enzyme. Glowzyme and the readings are invented for class. The no-enzyme blank checks background dye production. The reference establishes activity under the assay conditions. Explain what one nmol measures here: amount of product. Ask what each control lets us compare.
+Use 40 seconds to set up the comparison. These are the same Glowzyme variants we translated. The dots before Met stand for the earlier part of the enzyme. Glowzyme and the readings are invented for class. Follow substrate to dye and find the one-minute readout. Each nmol measures an amount of dye product. The no-enzyme blank checks background dye production. The reference establishes activity under these conditions. Ask what each control lets us compare.
 
 === layout: big-image
 
@@ -290,11 +289,11 @@ Use 40 seconds to set up the comparison. The dots before Met stand for the earli
 
 @caption
 
-Predict the dye output for A and B. For each, write lower, same, or higher than the reference. Which part of your answer is a guess?
+Predict A and B. Less, equal, or more dye than the reference?
 
 @speaker-notes
 
-Use 45 seconds here. Give students 15 seconds to commit and 10 seconds to compare with a neighbor or check alone. Ask for the evidence behind one prediction. They can read the peptide change. Hold the dye results for the next slide.
+Use 45 seconds here. Give students 15 seconds to write a prediction for each variant and 10 seconds to compare with a neighbor or check alone. Ask which part of the prediction is a guess and what they can read directly from the sequence. Hold the dye results for the next slide.
 
 === layout: big-image
 
@@ -304,11 +303,11 @@ Use 45 seconds here. Give students 15 seconds to commit and 10 seconds to compar
 
 @caption
 
-A and B each made 8 nmol, matching the reference. B has a different amino acid. Which claim about B comes from the dye measurements?
+What does B's dye bar show?
 
 @speaker-notes
 
-Use 45 seconds to compare the measured dye outputs. Ask students to revise their predictions. B retained activity in this assay despite the substitution. A has the same peptide sequence, but a silent change could still alter how much protein a cell makes. Equal molar amounts in this comparison give no information about protein abundance in cells.
+Use 45 seconds to compare the tails and measured dye outputs. A and B each made 8 nmol, matching the reference. B retained activity in this assay despite replacing Ser with Thr. Ask students to revise their predictions. A has the same peptide sequence, and a silent change can still affect how much protein a cell makes. Equal molar amounts in this assay let us compare activity. Protein abundance in cells takes a separate measurement.
 
 === layout: big-image
 
@@ -318,11 +317,11 @@ Use 45 seconds to compare the measured dye outputs. Ask students to revise their
 
 @caption
 
-C releases the chain at UAG. D has a new reading frame after Gly. Predict which sample, if either, will make more dye than the blank. Record your prediction.
+Predict for C and D. Above the blank?
 
 @speaker-notes
 
-Use 45 seconds here. Give students 15 seconds to predict and 10 seconds to compare or self-check. Could a change near the end leave enough of the enzyme working? Ask students to distinguish the sequence observations from what they are predicting about function. D's first changed codon is AUC. The rest of its tail extends beyond our mRNA excerpt. Hold the dye results until students commit.
+Use 45 seconds here. Recall C's release at UAG and point to D's new frame after Gly. Give students 15 seconds to record whether either, both, or neither will make more dye than the blank. Give 10 seconds to compare or self-check. Could a change near the end leave enough of the enzyme working? Ask students what they can read from the sequence and what they are predicting about function. D's first changed codon is AUC. The rest of its tail extends beyond our mRNA excerpt. Hold the dye results until students commit.
 
 === layout: big-image
 
@@ -332,11 +331,11 @@ Use 45 seconds here. Give students 15 seconds to predict and 10 seconds to compa
 
 @caption
 
-C matched the blank. D still made dye. Which evidence tells us where C stops? Which evidence tells us how much dye C made?
+Where's the evidence for C's stop? For zero dye?
 
 @speaker-notes
 
-Use 65 seconds to interpret the two samples and revise predictions using the controls. The mRNA and A-site model explain why C stops after Ser. The assay shows that C matched the blank under these conditions. D retains some activity in this assay with equal enzyme amounts. Ask whether C might behave differently under other conditions. For function in a cell, students could compare product output, protein abundance, or a downstream cellular trait with an appropriate reference. A sequence change or an assay result alone gives limited information about cellular phenotype.
+Use 65 seconds to interpret both samples and revise predictions using the controls. Point to C and the blank at 0 nmol. Ask whether the zero belongs on the chain sketch or on the dye vial. Recall the mRNA and the free chain ending in Ser on slide 4. The mRNA and A-site model explain the early stop. The assay shows that C matched the blank under these conditions. D made 4 nmol, so it retains some activity with equal enzyme amounts. Ask whether C might behave differently under other conditions. In cells, students could compare product output, protein abundance, or a downstream trait with an appropriate reference. Each tells them something different about the cellular phenotype.
 
 === layout: one-panel
 
@@ -344,18 +343,16 @@ Use 65 seconds to interpret the two samples and revise predictions using the con
 
 @body
 
-We measured enzyme activity with dye. Suppose you want to test whether a change affects growth in a dish of cells.
-
-Which two events would you count over the same interval?
+One dish of cells. One interval. Which two events tell you whether the population grew?
 
 => appear
 
-- Count cells added by division and cells lost through death.
-- The final cell count reports the net result of both.
+- Cells added by division. Cells lost through death.
+- Net change = gains &minus; losses.
 
 @speaker-notes
 
-Take 30 seconds. Give students 10 seconds to write two things to count and 10 seconds to compare or check their reasoning. Reveal the two counts and give them 10 seconds to revise. Jump to Key Takeaways on slide 40. In 22E, test the count idea with a separate case using cells from the colon lining.
+Take 30 seconds. We measured dye to see how the enzyme worked. Now imagine testing growth in a dish. Give students 10 seconds to write two things to count and 10 seconds to compare or check their reasoning. Reveal the two counts and give them 10 seconds to revise. A final count gives the net result of both gains and losses. Jump to Key Takeaways on slide 40. In 22E, test the count idea with a separate case using cells from the colon lining.
 
 === layout: section
 
@@ -363,7 +360,7 @@ Take 30 seconds. Give students 10 seconds to write two things to count and 10 se
 
 ## Practice codon changes, reading frames, and gene expression.
 
-=== layout: one-panel
+=== layout: reference
 
 # *Base-Pair Substitutions*
 
@@ -460,7 +457,7 @@ C. Both codon-anticodon pairing and correct amino-acid attachment matter.
 
 Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
-=== layout: one-panel
+=== layout: reference
 
 # *Insertions and Deletions*
 
@@ -519,7 +516,7 @@ The original A in ACC is base 7. After removing it, the two remaining C bases gr
 
 @body
 
-- Describe how research by Garrod, Beadle, and Tatum helped explain the relationship between genes and enzymes.
+- Describe how Garrod, Beadle, and Tatum helped link genes to enzymes.
 - Briefly explain how information flows from a gene to a protein.
 - Compare transcription and translation in bacteria and eukaryotes.
 - Explain what it means for the genetic code to be redundant and unambiguous.
@@ -541,8 +538,8 @@ The original A in ACC is base 7. After removing it, the two remaining C bases gr
 
 @body
 
-- Describe [transcription]{underline=true} using these terms: mRNA, RNA polymerase, exons, poly-A tail, 5&prime; cap, promoter, terminator, transcription unit, initiation, elongation, termination, and introns.
-- Describe [translation]{underline=true} using these terms: tRNA, ribosomes, initiation, elongation, and termination.
+- Describe [transcription]{underline=true}. Use transcription unit, promoter, and terminator. Cover initiation, elongation, and termination with RNA polymerase and mRNA. Include exons, introns, 5&prime; cap, and poly-A tail.
+- Describe [translation]{underline=true}. Include tRNA and ribosomes. Cover initiation, elongation, and termination.
 
 === layout: two-panels
 
@@ -609,7 +606,7 @@ During elongation, the A site receives a charged tRNA. The P site holds the tRNA
 
 @question
 
-Which characteristic of the genetic code lowers the likelihood of mutation leading to a change of enzyme function?
+Which genetic code property makes a mutation less likely to change enzyme function?
 
 - A)	universality
 - B)	redundancy
@@ -639,7 +636,7 @@ Which change defines a frameshift mutation?
 
 @question
 
-A point mutation that changes a codon specifying an amino acid into a stop codon is called a
+A point mutation turns an amino acid codon into a stop codon. What is it called?
 
 - A)	missense mutation.
 - B)	nonsense mutation.
@@ -656,8 +653,8 @@ A point mutation that changes a codon specifying an amino acid into a stop codon
 
 @body
 
-- The ribosome adds the amino acid carried by the tRNA at A. At a stop, a release factor promotes hydrolysis. Water frees the chain from the P-site tRNA.
-- Compare sequences to find the effect on the peptide. A one-base insertion or deletion in coding DNA shifts the downstream frame.
+- A-site tRNA brings the next amino acid. At a stop, a release factor helps water free the chain from P-site tRNA.
+- Compare sequences to predict peptide changes. One base added or deleted in coding DNA shifts the frame downstream.
 - Use controlled assays to measure activity. Measure cell behavior to test for a change in phenotype.
 
 @speaker-notes

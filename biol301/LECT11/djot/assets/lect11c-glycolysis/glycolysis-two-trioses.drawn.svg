@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="792" height="346" viewBox="0 2 792 346" role="img" aria-labelledby="glycolysis-title glycolysis-description">
+  <title id="glycolysis-title">Glycolysis carbon paths from one glucose</title>
+  <desc id="glycolysis-description">Reactions 1 through 3 convert glucose to G6P, F6P and F1,6BP in order. Reaction 4 splits F1,6BP into GAP on path A and DHAP on path B. Only DHAP takes reaction 5, which makes the GAP on path B. Each GAP goes through reactions 6, 7, 8, 9 and 10 to become 1,3-BPG, 3-PG, 2-PG, PEP and pyruvate in order. Each path ends in its own three-carbon pyruvate.</desc>
+  <metadata>Original BIOL 301 course illustration. Pathway checked against the local copy of OpenStax Biology 2e, Section 7.2, and the BIOL 301 LECT11C reaction slides.</metadata>
+  <defs>
+    <marker id="arrow-neutral" viewBox="0 0 8 9" refX="6" refY="4.5" markerWidth="8" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4.5 L0 9 Z" fill="#333333"/>
+    </marker>
+    <marker id="arrow-a" viewBox="0 0 8 9" refX="6" refY="4.5" markerWidth="8" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4.5 L0 9 Z" fill="#003366"/>
+    </marker>
+    <marker id="arrow-b" viewBox="0 0 8 9" refX="6" refY="4.5" markerWidth="8" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4.5 L0 9 Z" fill="#662500"/>
+    </marker>
+    <g id="six-carbon-glyph">
+      <path d="M-26 0 H26" fill="none" stroke="#666666" stroke-width="2"/>
+      <g fill="#333333">
+        <circle cx="-26" cy="0" r="4"/>
+        <circle cx="-15.6" cy="0" r="4"/>
+        <circle cx="-5.2" cy="0" r="4"/>
+        <circle cx="5.2" cy="0" r="4"/>
+        <circle cx="15.6" cy="0" r="4"/>
+        <circle cx="26" cy="0" r="4"/>
+      </g>
+    </g>
+    <g id="three-carbon-glyph">
+      <path d="M-12 0 H12" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="-12" cy="0" r="4.5" fill="currentColor"/>
+      <circle cx="0" cy="0" r="4.5" fill="currentColor"/>
+      <circle cx="12" cy="0" r="4.5" fill="currentColor"/>
+    </g>
+  </defs>
+  <g id="path-backgrounds">
+    <rect id="six-carbon-panel" x="10" y="12" width="106" height="326" rx="20" fill="#EEEEEE"/>
+    <rect id="a-lane" x="198" y="78" width="584" height="83" rx="20" fill="#CCE6FF" fill-opacity=".56"/>
+    <rect id="b-lane" x="184" y="243" width="598" height="83" rx="20" fill="#FFDFCC" fill-opacity=".63"/>
+  </g>
+  <g id="pathway" font-family="Atkinson Hyperlegible Next, sans-serif" font-weight="700" text-anchor="middle" font-size="18" fill="#333333">
+    <g id="six-carbon-path">
+      <text id="six-carbon-label" x="63" y="41">6 carbons</text>
+      <g id="molecule-glucose" transform="translate(63 69)">
+        <use xlink:href="#six-carbon-glyph"/>
+        <text x="0" y="24">Glucose</text>
+      </g>
+      <g id="reaction-1">
+        <path d="M63 100 V124" fill="none" stroke="#333333" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow-neutral)"/>
+        <text x="81" y="116" font-size="17">1</text>
+      </g>
+      <g id="molecule-g6p" transform="translate(63 137)">
+        <use xlink:href="#six-carbon-glyph"/>
+        <text x="0" y="24">G6P</text>
+      </g>
+      <g id="reaction-2">
+        <path d="M63 168 V192" fill="none" stroke="#333333" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow-neutral)"/>
+        <text x="81" y="184" font-size="17">2</text>
+      </g>
+      <g id="molecule-f6p" transform="translate(63 205)">
+        <use xlink:href="#six-carbon-glyph"/>
+        <text x="0" y="24">F6P</text>
+      </g>
+      <g id="reaction-3">
+        <path d="M63 236 V260" fill="none" stroke="#333333" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow-neutral)"/>
+        <text x="81" y="252" font-size="17">3</text>
+      </g>
+      <g id="molecule-f16bp" transform="translate(63 273)">
+        <use xlink:href="#six-carbon-glyph"/>
+        <text x="0" y="24">F1,6BP</text>
+      </g>
+    </g>
+    <g id="reaction-4-split">
+      <path d="M100 273 H159" fill="none" stroke="#333333" stroke-width="2.7" stroke-linecap="round"/>
+      <path id="reaction-4-to-a" d="M159 273 C177 273 183 256 183 239 V138 Q183 108 213 108 H284" fill="none" stroke="#003366" stroke-width="2.7" stroke-linecap="round" marker-end="url(#arrow-a)"/>
+      <path id="reaction-4-to-b" d="M159 273 H205" fill="none" stroke="#662500" stroke-width="2.7" stroke-linecap="round" marker-end="url(#arrow-b)"/>
+      <text x="132" y="255" font-size="18">4</text>
+    </g>
+    <g id="path-a" fill="#003366" color="#003366">
+      <g id="path-a-label">
+        <circle cx="212" cy="61" r="12.5" fill="#003366"/>
+        <text x="212" y="67" fill="#FFFFFF" font-size="17">A</text>
+        <text x="233" y="67" text-anchor="start" font-size="17">3 carbons</text>
+      </g>
+      <g id="molecule-a-gap" transform="translate(312 108)">
+        <use xlink:href="#three-carbon-glyph"/>
+        <text x="0" y="29">GAP (A)</text>
+      </g>
+      <g id="reaction-a-6">
+        <path d="M334 108 H368" fill="none" stroke="#003366" stroke-width="2.7" stroke-linecap="round" marker-end="url(#arrow-a)"/>
+        <text x="352" y="93" font-size="17">6</text>
+      </g>
+      <g id="molecule-a-bpg" transform="translate(396 108)">
+        <use xlink:href="#three-carbon-glyph"/>
+        <text x="0" y="29">1,3-BPG</text>
+      </g>
+      <g id="reaction-a-7">
+        <path d="M418 108 H452" fill="none" stroke="#003366" stroke-width="2.7" stroke-linecap="round" marker-end="url(#arrow-a)"/>
+        <text x="436" y="93" font-size="17">7</text>
+      </g>
+      <g id="molecule-a-3pg" transform="translate(480 108)">
+        <use xlink:href="#three-carbon-glyph"/>
+        <text x="0" y="29">3-PG</text>
+      </g>
+      <g id="reaction-a-8">
+        <path d="M502 108 H536" fill="none" stroke="#003366" stroke-width="2.7" stroke-linecap="round" marker-end="url(#arrow-a)"/>
+        <text x="520" y="93" font-size="17">8</text>
+      </g>
+      <g id="molecule-a-2pg" transform="translate(564 108)">
+        <use xlink:href="#three-carbon-glyph"/>
+        <text x="0" y="29">2-PG</text>
+      </g>
+      <g id="reaction-a-9">
+        <path d="M586 108 H620" fill="none" stroke="#003366" stroke-width="2.7" stroke-linecap="round" marker-end="url(#arrow-a)"/>
+        <text x="604" y="93" font-size="17">9</text>
+      </g>
+      <g id="molecule-a-pep" transform="translate(648 108)">
+        <use xlink:href="#three-carbon-glyph"/>
+        <text x="0" y="29">PEP</text>
+      </g>
+      <g id="reaction-a-10">
+        <path d="M669 108 H682" fill="none" stroke="#003366" stroke-width="2.7" stroke-linecap="round" marker-end="url(#arrow-a)"/>
+        <text x="676" y="93" font-size="17">10</text>
+      </g>
+      <g id="molecule-a-pyruvate" transform="translate(732 108)">
+        <rect x="-43" y="-18" width="86" height="61" rx="13" fill="#FFFFFF" stroke="#003366" stroke-width="1.7"/>
+        <use xlink:href="#three-carbon-glyph" x="-8"/>
+        <circle cx="27" cy="0" r="9" fill="#003366"/>
+        <text x="27" y="4.5" font-size="13" fill="#FFFFFF">A</text>
+        <text x="0" y="29">Pyruvate</text>
+      </g>
+    </g>
+    <g id="path-b" fill="#662500" color="#662500">
+      <g id="path-b-label">
+        <circle cx="212" cy="226" r="12.5" fill="#662500"/>
+        <text x="212" y="232" fill="#FFFFFF" font-size="17">B</text>
+        <text x="233" y="232" text-anchor="start" font-size="17">3 carbons</text>
+      </g>
+      <g id="molecule-b-dhap" transform="translate(231 273)">
+        <use xlink:href="#three-carbon-glyph"/>
+        <text x="0" y="29">DHAP (B)</text>
+      </g>
+      <g id="reaction-b-5">
+        <path d="M253 273 H284" fill="none" stroke="#662500" stroke-width="2.7" stroke-linecap="round" marker-end="url(#arrow-b)"/>
+        <text x="269" y="258" font-size="17">5</text>
+      </g>
+      <g id="molecule-b-gap" transform="translate(312 273)">
+        <use xlink:href="#three-carbon-glyph"/>
+        <text x="0" y="29">GAP (B)</text>
+      </g>
+      <g id="reaction-b-6">
+        <path d="M334 273 H368" fill="none" stroke="#662500" stroke-width="2.7" stroke-linecap="round" marker-end="url(#arrow-b)"/>
+        <text x="352" y="258" font-size="17">6</text>
+      </g>
+      <g id="molecule-b-bpg" transform="translate(396 273)">
+        <use xlink:href="#three-carbon-glyph"/>
+        <text x="0" y="29">1,3-BPG</text>
+      </g>
+      <g id="reaction-b-7">
+        <path d="M418 273 H452" fill="none" stroke="#662500" stroke-width="2.7" stroke-linecap="round" marker-end="url(#arrow-b)"/>
+        <text x="436" y="258" font-size="17">7</text>
+      </g>
+      <g id="molecule-b-3pg" transform="translate(480 273)">
+        <use xlink:href="#three-carbon-glyph"/>
+        <text x="0" y="29">3-PG</text>
+      </g>
+      <g id="reaction-b-8">
+        <path d="M502 273 H536" fill="none" stroke="#662500" stroke-width="2.7" stroke-linecap="round" marker-end="url(#arrow-b)"/>
+        <text x="520" y="258" font-size="17">8</text>
+      </g>
+      <g id="molecule-b-2pg" transform="translate(564 273)">
+        <use xlink:href="#three-carbon-glyph"/>
+        <text x="0" y="29">2-PG</text>
+      </g>
+      <g id="reaction-b-9">
+        <path d="M586 273 H620" fill="none" stroke="#662500" stroke-width="2.7" stroke-linecap="round" marker-end="url(#arrow-b)"/>
+        <text x="604" y="258" font-size="17">9</text>
+      </g>
+      <g id="molecule-b-pep" transform="translate(648 273)">
+        <use xlink:href="#three-carbon-glyph"/>
+        <text x="0" y="29">PEP</text>
+      </g>
+      <g id="reaction-b-10">
+        <path d="M669 273 H682" fill="none" stroke="#662500" stroke-width="2.7" stroke-linecap="round" marker-end="url(#arrow-b)"/>
+        <text x="676" y="258" font-size="17">10</text>
+      </g>
+      <g id="molecule-b-pyruvate" transform="translate(732 273)">
+        <rect x="-43" y="-18" width="86" height="61" rx="13" fill="#FFFFFF" stroke="#662500" stroke-width="1.7"/>
+        <use xlink:href="#three-carbon-glyph" x="-8"/>
+        <circle cx="27" cy="0" r="9" fill="#662500"/>
+        <text x="27" y="4.5" font-size="13" fill="#FFFFFF">B</text>
+        <text x="0" y="29">Pyruvate</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -4,6 +4,14 @@
 
 ## [lect11b-enzymes.djot](lect11b-enzymes.djot)
 
+- Two 90-second checks replace walkthroughs on 11B33 and 41. At 33, equal amounts of bound
+  sucrose isolate the modeled effect of catalytic alignment. Students point to the active site
+  and explain how an aligned catalytic group lowers the barrier. At 41, use the two illustrative
+  pH curves to identify pepsin and chymotrypsin after a buffer swap, then predict each response
+  for fresh samples in the reverse swap. OpenStax *Biology 2e*, section 6.5, under “Enzyme Active
+  Site and Substrate Specificity” and “Induced Fit and Enzyme Function,” supports the model and
+  the effect of pH on the active site. The curve evidence comes from the two course-drawn
+  peaks at approximately pH 2 and pH 8. The temperature work at 48–49 and 51 follows separately.
 - Cupincin graph exercise. After the temperature and denaturation setup, \"Did They Measure
   Cupincin's Activity at the Curve's Peak?\" and \"The 60 °C Dot Is Highest\" come immediately
   before \"Effects on Enzymes.\" At pH 4, the highest measured activity in Fig. 5B is the dot at
@@ -122,9 +130,10 @@
   first-half accounting before the on-click reveal, then check that steps 1 and 3 spend 2 ATP,
   all six carbons are in two GAP, and no payoff ATP has yet been made. The slide's ledger is
   deliberately simplified to carbon and ATP/ADP accounting; it does not balance protons.
-- Study route - 11C29 and 30 send the live class to "Key Takeaways" on 105. During independent
-  study, students draw and label all 11 molecules on 95, compare the pathway order and branch
-  with 96, and try the structure matches on 97–99 before checking their drawings on 100–102.
+- Study route. The quiz cue on 11C29 assigns the detailed reaction figures and independent
+  structure work. Slide 95 asks students to draw and label all 11 structures for study.
+  They check the order with 96 and try the structure matches on 97–99 before checking the
+  drawings on 100–102. The in-class sequence goes from 29 to 95 and 96, then to 105.
 - Figures and decisions - the local 2024 PDF supports the original sequence and question/reveal order. Recovered legacy figures remain only where named below; replaced Pearson figures are not the provenance of current art. The molecule-order key retains the DHAP-to-GAP branch. PFK, not enolase, is named as the main rate-limiting control point. The cover maps to OpenStax Chapter 7.
 - Step 9 figure. 11C86 uses `enolase_highlights.drawn.svg`, an original course Ferrum illustration
   of 2-phosphoglycerate dehydration. The 2024 lecture PDF, p. 72, documents the sequence and
@@ -189,6 +198,19 @@
 
 ## Objective check 11C
 
+- On physical slide 95, students number reactions 1–10 from a scrambled bank of 11 molecule
+  types after tracing both phases on 18 and 21. They tag the two products of step 4, follow each
+  set of carbons to pyruvate, and repeat the numbers for reactions shared by both paths. Codex
+  drew the original, editable BIOL 301 [answer diagram](assets/lect11c-glycolysis/glycolysis-two-trioses.drawn.svg)
+  on 96. It shows direct GAP and DHAP at the split, conversion of DHAP in step 5, and both
+  copies taking steps 6–10. Dots show carbon counts and A/B tags carry each branch through its
+  own pyruvate. The caption distinguishes reaction numbers from the molecule numbers in the
+  structure keys on 100–102. OpenStax *Biology 2e*, section 7.2, Figures 7.8 and 7.9, supplies the
+  reaction order and stoichiometry in the local `biol301/old/OpenStax/biology-2e/7-2-glycolysis.docx`.
+  Use 90 seconds to trace, 60 to compare, and 90 for feedback and revision.
+  Compress the respiration preview, redox review, and importance overview to give the trace
+  four minutes within the 45-minute plan. The 8-minute three-glucose exercise and 2-minute
+  debrief keep their full time.
 - Physical slide 19 asks students to predict which cell has higher PFK activity. The ATP-rich
   cell has excess ATP. The high-demand cell has less ATP and more ADP. Both can supply catalytic
   ATP, and other conditions are held equal. Give 20 seconds to write, 15 to compare or check
@@ -214,12 +236,18 @@
   12B follows those electrons into respiration.
 - Physical slide 27 keeps the three-glucose ledger and gives the net calculation in one line.
   The speaker notes explain that the 6 ATP are subtracted because the cell already spent them.
-  The full ten-step trace remains on the study route.
 
 
 ## Lecture 11 Course Pass, 2026-12-23
 
-- Live route: in 11B, teach through "Feedback Inhibition In A Pathway" and the next isoleucine figure, then jump to "Key Takeaways." The intervening "Study Route: Enzyme Extensions" contains chemical-reaction review, cooperativity and caspase extensions, and additional summary figures. In 11C, teach through the quiz-preparation cue, then jump over "Study Route: Redox and Glycolysis Steps" to "Summary." That block retains redox review, all ten individual reaction-step figures and the molecule-matching activity for independent study. The live sequence retains the first-half ledger, PFK, GAPDH, the three-glucose exercise and its feedback, and the missing-branch transfer. The initial first-half prediction precedes the payoff figure. These routes are planning estimates, not observed delivery times; the study block is still visible in distributed slides.
+- Live route in 11B. Teach through "Feedback Inhibition In A Pathway" and the next isoleucine
+  figure, then jump to "Key Takeaways." The intervening "Study Route: Enzyme Extensions" contains
+  chemical-reaction review, cooperativity and caspase extensions, and additional summary figures.
+- Live route in 11C. Teach the first-half ledger, PFK, GAPDH, the three-glucose exercise and its
+  feedback, and the missing-branch transfer. The first-half prediction precedes the payoff figure.
+  From the quiz cue on 29, jump to the ten-reaction trace and key at 95–96, then go to 105.
+  Redox review, the individual reaction figures, and structure matching remain visible for study.
+  The route timings are planning estimates.
 - 11B course art: the four `cycle-owned-stage-{1,2,3,4}.drawn.svg` files are original course schematics. The prior figure was inspected for the sequence; the enzyme and substrate shapes are schematic, not molecular structures. `chemical-reaction.drawn.svg`, `isobutane.drawn.svg`, and `n-butane.drawn.svg` are course drawings based on the reaction concept and known connectivity; restored butane images were inspected for identity, not traced. `energy-lettered.drawn.svg` adapts the course `energy-paired` curve with axis titles and barrier/change arrows, without numeric values.
 - The following December 23 inventory records SVGs created for the course or recovered from local
   course drafts. First-half files were normalized and the footer was removed from `maltase-cycle`

@@ -133,8 +133,8 @@ OpenStax *Biology 2e* 14.1 and Campbell *Biology* 12e, Concept 16.1, provide gen
 context. The sequence separates the heritable observation from the identity inference in each
 study. Students reconstruct the significance of recovery of living S from Griffith's controls,
 then explain the role of intact DNA using the complete-material comparison, then predict and
-read T2 tracer distributions. The last counterfactual makes entry and transmission different
-inferences. Methods are represented through the reported observations and what each label tracked.
+read T2 tracer distributions. Methods are represented through the reported observations and
+what each label tracked.
 
 [Griffith (1928)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2167760/) supports a change of type.
 [Avery, MacLeod, and McCarty (1944)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2135445/) describes
@@ -147,6 +147,22 @@ progeny with very little parental sulfur. Prefer distribution language over abso
 The phage protein coat still participates in infection. The three studies address their own
 systems. [NHGRI's timeline](https://www.genome.gov/25520232/online-education-kit-1869-dna-first-isolated)
 supports the Miescher date and terminology.
+
+### T2 progeny check
+
+Physical slide 23 replaces the walk through the results with a claim for each sample. Give
+30 seconds to write, 25 to compare or underline the supporting observations, and 15 to revise
+after the reveal. Most DNA tracer with cells and most protein tracer outside support DNA entry.
+Recovering appreciable parental DNA tracer and very little parental protein tracer in the
+progeny provides the link to inheritance.
+The tracer follows labeled material. Use slides 24-25 to ask what progeny signal would favor
+protein in the counterfactual. Appreciable parental sulfur-35 and very little phosphorus-32
+would strengthen the protein model in that hypothetical.
+
+Benjamin Lewin, *Genes IX* (2008), chapter 1, “DNA Is the Genetic Material of Viruses,”
+describes the separate cell-associated and progeny measurements and compares the parental
+tracers in each. Elizabeth F. Barkley and Claire Howell Major, *Interactive Lecturing* (2018),
+ALT 19, informs the individual commitment and comparison before feedback.
 
 ### Figure sources and roles
 

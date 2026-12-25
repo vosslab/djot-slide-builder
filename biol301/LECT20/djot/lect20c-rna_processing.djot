@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-This *CALCA* pre-mRNA model has exons 1 through 6 in order. A *junction* is where retained exons meet.
+*CALCA* pre-mRNA has exons 1-2-3-4-5-6. Retained exons meet at junctions.
 
 {table-style=standard}
 | Cells | Reported junctions in a major message |
@@ -26,8 +26,8 @@ This *CALCA* pre-mRNA model has exons 1 through 6 in order. A *junction* is wher
 | Thyroid C cells | 1-2, 2-3, 3-4 |
 | Neurons | 1-2, 2-3, 3-5, 5-6 |
 
-- Draw or type both messages 5&prime; to 3&prime; (2 min).
-- Mark the junction that shows an exon was skipped (1 min to compare or revise alone).
+- Draw both messages 5&prime; to 3&prime;.
+- Which junction shows a skipped exon?
 
 @citation
 
@@ -35,7 +35,7 @@ This *CALCA* pre-mRNA model has exons 1 through 6 in order. A *junction* is wher
 
 @speaker-notes
 
-At 11:00, bring back the question from 20B. Can a cell make a different product from the same DNA? Pause before the reveal. Read both numbers in a junction aloud, as in "one joins two". Students can draw boxes or type the numbers in a line. Compare both messages with the same numbered pre-mRNA.
+At 11:00, bring back the question from 20B. Can a cell make a different product from the same DNA? Pause before the reveal. Read both numbers in a junction aloud, as in "one joins two". Give students 2 minutes to draw boxes or type both messages in order. Mark the skipped-exon junction, then give 1 minute to compare both messages with the numbered pre-mRNA in pairs or revise alone.
 
 === layout: one-panel
 
@@ -45,8 +45,8 @@ At 11:00, bring back the question from 20B. Can a cell make a different product 
 
 ![The six-exon CALCA pre-mRNA yields two messages. From 5′ to 3′, thyroid C cells join exons 1-2-3-4 and add a poly(A) tail. Neurons join exons 1-2-3-5-6 and add a poly(A) tail.](assets/lect20c-rna_processing/calca-exon-junctions.drawn.svg)
 
-- The 3-5 junction shows that neurons skipped exon 4 during splicing.
-- The thyroid message ends at exon 4. The neuronal message ends at exon 6.
+- *Neurons* &#8594; 3 joins 5, skipping exon 4
+- *Last exon* &#8594; 4 in thyroid C cells, 6 in neurons
 
 @citation
 
@@ -79,7 +79,7 @@ OpenStax, _Biology 2e_, section 15.4.
 
 ![In the bacterium, translation starts during transcription. In the eukaryotic cell, RNA processing is in the nucleus and translation is in the cytoplasm.](assets/lect20c-rna_processing/proc20-11-compartments.svg)
 
-- Eukaryotic pre-mRNA is processed in the nucleus before export.
+- Eukaryotic pre-mRNA processing &#8594; nucleus, before export
 
 @citation
 
@@ -95,14 +95,18 @@ Diagram: Neil R. Voss, CC BY 4.0.
 
 @right
 
-- *Top: pre-mRNA before end modifications*
-- *Bottom: mRNA after end modifications*
-- The 5' end (left) has a cap. The 3' end (right) has a poly-A tail.
-- The yellow marks are schematic. The next model shows exon joining.
+- *Top* &#8594; pre-mRNA before end changes
+- *Bottom* &#8594; mRNA after end changes
+- *5&prime; (left)* &#8594; cap
+- *3&prime; (right)* &#8594; poly(A) tail
 
 @citation
 
 Diagram: Neil R. Voss, CC BY 4.0.
+
+@speaker-notes
+
+The yellow marks are schematic. The next model shows exon joining.
 
 === layout: one-panel
 
@@ -110,10 +114,13 @@ Diagram: Neil R. Voss, CC BY 4.0.
 
 @body
 
-- The 5&prime; cap helps protect the RNA and helps start translation.
-- The 3&prime; poly(A) tail helps protect the RNA and supports translation.
-- The cap forms early. Splicing and 3&prime; end processing can overlap.
-- Cleavage creates a new 3&prime; end. Then the cell adds adenine nucleotides to it.
+{table-style=comparison}
+| End | When added | What it helps do |
+| --- | --- | --- |
+| 5&prime; cap | Early | Protect RNA, start translation |
+| 3&prime; poly(A) tail | After cleavage makes a new 3&prime; end | Protect RNA, support translation |
+
+Splicing and 3&prime; end processing can overlap.
 
 @speaker-notes
 
@@ -127,14 +134,14 @@ The cell adds the poly(A) tail after cleavage. The tail's adenines aren't copied
 
 ![Capped pre-mRNA from 5&prime; to 3&prime;. Exon 1 contains the 5&prime; UTR and a coding segment. An intron connects exon 1 to exon 2. Exon 2 contains a coding segment and the 3&prime; UTR. The cut site follows the 3&prime; UTR, with more RNA beyond it. A blank line runs from 5&prime; to 3&prime; for your sketch.](assets/lect20c-rna_processing/precursor-to-message.drawn.svg)
 
-The pre-mRNA already has its cap. UTR means untranslated region.
+Cap already in place. UTR = untranslated region.
 
-Draw or type the mature RNA (30 sec). Show 5&prime; to 3&prime; and the exon join. Label what stays and what comes off. Mark the early and post-cleavage end changes.
+*Draw the mature RNA 5&prime; to 3&prime;.* Show the exon join. What stays or comes off? Label the early and post-cleavage end changes.
 
 => appear
-- Keep the early 5&prime; cap and join exons 1 and 2, including both UTRs.
-- Splicing removes the intron. Cleavage separates the downstream RNA.
-- The cell adds a poly(A) tail at the cut without copying DNA.
+- *Keep* the early 5&prime; cap and both UTRs. Join exons 1 and 2.
+- *Remove* the intron (splicing) and downstream RNA (cleavage).
+- *Add* the 3&prime; poly(A) tail at the cut without copying DNA.
 
 @citation
 
@@ -142,7 +149,7 @@ Original diagram by OpenAI Codex. Weaver, _Molecular Biology_, 5th ed., chapters
 
 @speaker-notes
 
-Give slides 6 and 7 one brief pass on the two ends to make room for this prediction. In this snapshot the intron is still present, and transcription has gone past the cut site. Pause for the sketch. Give students 15 seconds to compare with a partner or check their own reason for one boundary or end label. Reveal the key. Use 15 seconds to trace the joined exons, point to where the tail starts, and have students revise one feature. The 5&prime; cap was added early and stays. The 3&prime; tail is added after cleavage. Splicing and 3&prime; end processing can overlap. Advance to the mature mRNA regions for the 30-second UTR check.
+Give slides 6 and 7 one brief pass on the two ends to make room for this prediction. In this snapshot the intron is still present, and transcription has gone past the cut site. Give 30 seconds to draw or type the mature RNA. Give students 15 seconds to compare with a partner or check their own reason for one boundary or end label. Reveal the key. Use 15 seconds to trace the joined exons, point to where the tail starts, and have students revise one feature. The 5&prime; cap was added early and stays. After cleavage, the cell adds adenine nucleotides to form a 3&prime; tail without copying DNA. Splicing and 3&prime; end processing can overlap. Advance to the mature mRNA regions for the 30-second UTR check.
 
 === layout: one-panel
 
@@ -153,10 +160,9 @@ Give slides 6 and 7 one brief pass on the two ends to make room for this predict
 
 ![Mature mRNA regions from the 5&prime; cap and UTR through the coding sequence and 3&prime; UTR to the poly(A) tail.](assets/lect20c-rna_processing/proc20-19-mrna-regions.svg)
 
-- A UTR is an untranslated region retained in the message.
-- UTRs can affect mRNA stability and translation.
-- A start codon marks where translation begins. A stop codon marks its end.
-- Mark one untranslated region that was already part of the pre-mRNA (30 sec).
+- *Start and stop codons* mark the translation boundaries.
+- *UTRs* stay in the message and can affect stability and translation.
+- Mark one untranslated region already present in pre-mRNA.
 
 @citation
 
@@ -164,7 +170,7 @@ Diagram: Neil R. Voss, CC BY 4.0.
 
 @speaker-notes
 
-Accept either UTR. The coding region is bounded by start and stop. The stop adds no amino acid. The cap and tail are also outside the coding region and are added during RNA processing.
+Give students 30 seconds to mark a region. Accept either UTR. The coding region is bounded by start and stop. The stop adds no amino acid. The cap and tail are also outside the coding region and are added during RNA processing.
 
 === layout: one-panel
 
@@ -175,8 +181,8 @@ Accept either UTR. The coding region is bounded by start and stop. The stop adds
 
 ![In this pre-mRNA segment, Exon 1, the intron, and Exon 2 form one continuous 5′ to 3′ path. The intron has a splice site at each end and a branch A near its 3′ end. An snRNP contains snRNA and protein.](assets/lect20c-rna_processing/spliceosome-sites.drawn.svg)
 
-- *Pre-mRNA, 5' to 3': Exon 1 - Intron - Exon 2.*
-- *snRNA* and proteins form an *snRNP*. Other proteins also join the spliceosome.
+- *5&prime;* Exon 1 &#8594; intron &#8594; Exon 2 *3&prime;*
+- *snRNP* = snRNA + proteins. Other proteins join the spliceosome.
 
 @citation
 
@@ -195,8 +201,8 @@ Trace the pre-mRNA segment left to right through both splice sites. The branch A
 
 ![Exon 1 has a free 3′–OH after the first cut. The intron 5′ end joins branch A, creating a loop whose tail remains attached to Exon 2 at the 3′ splice site.](assets/lect20c-rna_processing/spliceosome-first-reaction.drawn.svg)
 
-- The spliceosome positions branch A near the 5&prime; splice site.
-- When Exon 1 separates, the intron’s 5&prime; end bonds to branch A and forms a lariat.
+- The spliceosome brings branch A to the 5&prime; splice site.
+- Exon 1 separates. The intron's 5&prime; end bonds to branch A, forming a lariat.
 
 @citation
 
@@ -204,7 +210,7 @@ Original BIOL 301 model by OpenAI Codex.
 
 @speaker-notes
 
-Trace from the marked intron 5′ end around the loop back to branch A. The 2′–OH of branch A forms the new bond. Then follow the intron tail to its attachment at Exon 2. Point to the free 3′–OH of Exon 1 and ask students to follow it into the next reaction.
+The spliceosome positions branch A near the 5&prime; splice site. Trace from the marked intron 5′ end around the loop back to branch A. The 2′–OH of branch A forms the new bond. Then follow the intron tail to its attachment at Exon 2. Point to the free 3′–OH of Exon 1 and ask students to follow it into the next reaction.
 
 === layout: one-panel
 
@@ -215,8 +221,8 @@ Trace from the marked intron 5′ end around the loop back to branch A. The 2′
 
 ![Exon 1 and Exon 2 touch at the 1–2 junction in the spliced RNA. The excised intron retains its loop at branch A and has a free 3′ tail.](assets/lect20c-rna_processing/spliceosome-products.drawn.svg)
 
-- Exon 1 joins Exon 2 at the 3&prime; splice site.
-- The intron lariat is released. Spliceosome components can be reused.
+- *3&prime; splice site* &#8594; Exon 1 joins Exon 2
+- *Intron lariat* &#8594; released. The cell can reuse spliceosome components.
 
 @citation
 
@@ -244,9 +250,9 @@ Haselbach et al. (2018), PDB 6FF7; structure data CC0; rendered view by Neil R. 
 
 @left
 
-- Different cell types in one animal can splice the same pre-mRNA in different ways.
-  - Cells can choose different splice sites in one gene. Each splice junction must be precise.
-- One DNA sequence can produce proteins with distinct, overlapping functions.
+- Same pre-mRNA, different splice choices across cell types
+- Precise joins at each splice junction
+- One gene can produce proteins with distinct or overlapping functions.
 
 @right
 
@@ -262,12 +268,17 @@ Diagram: Neil R. Voss, CC BY 4.0.
 
 @body
 
-- In this model, the two terminal exons stay and contain the UTRs. The internal exons are 1-2-3. Each may be skipped.
-- Options show retained internal exons: A. 1 - 2 - 3; B. 1 - 3; C. 2 - 3; D. 2 - 1 - 3.
-- Choose the impossible order and draw or type one allowed product (2 min).
-- Record your first choice.
-- Compare with a partner or check each order on your own (2 min).
-- Revise or defend (1 min).
+*Both terminal exons stay* and contain the UTRs. Internal exons 1-2-3 can each be skipped.
+
+{table-style=standard}
+| Option | Retained internal exons |
+| --- | --- |
+| A | 1 - 2 - 3 |
+| B | 1 - 3 |
+| C | 2 - 3 |
+| D | 2 - 1 - 3 |
+
+*Choose the impossible order. Draw one allowed mRNA.*
 
 @citation
 
@@ -275,7 +286,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Ask viewers to pause. Collect each student's first choice before pairs talk. Keep the answer hidden. Ask partners which rule they used. Have them mark a revision in a different color or add a short second note.
+Ask viewers to pause. Give 2 minutes to record a first choice and draw or type one allowed product. Collect each student's first choice before pairs talk. Keep the answer hidden. Give 2 minutes to compare with a partner or check all four orders alone. Ask which rule they used. Give 1 minute to revise or defend. Have students mark a revision in a different color or add a short second note.
 
 === layout: one-panel
 
@@ -283,14 +294,15 @@ Ask viewers to pause. Collect each student's first choice before pairs talk. Kee
 
 @body
 
-- *D is impossible:* Exon 2 cannot come before Exon 1 in this transcript.
-- *A, B, and C fit this model.* They keep the retained internal exons in order. B and C each omit one exon. Both terminal exons stay in every product.
-- The order rule allows these patterns in the model. Protein function takes separate evidence.
-- Name the impossible order and state the rule (1 min).
+- *D is impossible.* Exon 2 cannot precede exon 1.
+- *A, B, C fit.* Retained exons stay in order. B and C each skip one.
+- Both terminal exons stay in every product.
+- Protein function takes separate evidence.
+- Name the impossible order and explain the rule.
 
 @speaker-notes
 
-Reveal the answer after students have chosen, compared, and revised. Emphasize that skipping an exon does not rearrange the remaining exons.
+Reveal the answer after students have chosen, compared, and revised. Give 1 minute to name the impossible order and state the rule. Emphasize that skipping an exon leaves the remaining exons in their original order.
 
 === layout: big-image
 
@@ -300,9 +312,7 @@ Reveal the answer after students have chosen, compared, and revised. Emphasize t
 
 @caption
 
-*Which Splice Site?*
-
-Cell type and protein levels affect which splice sites the cell uses. One gene can yield many proteins.
+*Which Splice Site?* Cell type and protein levels affect the choice. Alternative splicing lets one gene yield many proteins.
 
 @citation
 
@@ -318,9 +328,15 @@ Alternative splicing can give an organism several proteins from one gene. Cells 
 
 @body
 
-- In spinal muscular atrophy, most mRNAs from *SMN2* lack exon 7. They code for a shorter, unstable SMN&Delta;7 protein.
-- Some *SMN2* mRNAs retain exon 7 and produce full-length SMN protein.
-- The splice pattern changes the message. Protein measurements show that the shortened product is unstable.
+*SMN2* in spinal muscular atrophy
+
+{table-style=comparison}
+| mRNA measurement | Protein product |
+| --- | --- |
+| Most lack exon 7 | Shorter SMN&Delta;7, unstable |
+| Some keep exon 7 | Full-length SMN |
+
+Which measurement tests stability?
 
 @citation
 
@@ -337,9 +353,13 @@ Ask what we learn from each measurement. The RNA shows whether exon 7 was includ
 
 @body
 
-- *CALCA* pre-mRNA has a shared beginning in thyroid C cells and neurons.
-- Different splice and 3&prime; end choices give calcitonin or CGRP mRNA.
-- This RNA comparison identifies the messages. Their protein amounts would be a separate measurement.
+{table-style=comparison}
+| *CALCA* mRNA | Shared start | Splice and 3&prime; end choices |
+| --- | --- | --- |
+| Calcitonin (thyroid C cells) | Exons 1-2-3 | 3 joins 4, end at 4 |
+| CGRP (neurons) | Exons 1-2-3 | 3 joins 5, end at 6 |
+
+What would you measure to compare protein amounts?
 
 @citation
 
@@ -357,14 +377,18 @@ Have students mark a shared feature, a splice choice, and a 3&prime; end choice 
 
 ![One pre-mRNA has exons 1-2-3-4-5. From 5′ to 3′, the left mRNA contains exons 1-2-4-5 and the right mRNA contains exons 1-3-4-5.](assets/lect20c-rna_processing/compare-internal-exons.drawn.svg)
 
-- For each message, name the skipped exon. What stays the same? Write or type your answer before advancing (1 min).
+Which exon did each message skip? What stays the same?
 
 => appear
-- On the left, 2 joins 4, skipping exon 3. On the right, 1 joins 3, skipping exon 2. In both messages, retained exons stay in transcript order.
+- *Left* &#8594; 2 joins 4, skipping exon 3. *Right* &#8594; 1 joins 3, skipping exon 2. Retained exons stay in order.
 
 @citation
 
 Course diagram created with ChatGPT (OpenAI).
+
+@speaker-notes
+
+Give students 1 minute to write or type an answer before revealing the two joins.
 
 === layout: section
 
@@ -521,7 +545,7 @@ This diagram simplifies the link between exons and protein domains. Some exons i
 
 In this counting exercise all exons are optional. Contrast that with the separate Biology Problems exercise where both terminal exons are fixed.
 
-=== layout: one-panel
+=== layout: reference
 
 # RNA Processing in One Pass
 
@@ -539,7 +563,7 @@ In this counting exercise all exons are optional. Contrast that with the separat
 
 - Eukaryotic pre-mRNA is processed in the nucleus before export.
 - Splicing removes introns and joins retained exons.
-- Alternative splicing can keep different exons. The retained exons stay in their original 5' to 3' order.
+- Alternative splicing can keep different exons in their original 5&prime; to 3&prime; order.
 - The 5' cap and 3' poly-A tail help protect mRNA and support translation.
 
 === layout: theend

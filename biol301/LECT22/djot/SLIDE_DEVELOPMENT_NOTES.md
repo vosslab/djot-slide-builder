@@ -226,6 +226,18 @@ small subunit's mRNA-binding role.
 
 ## Objective check 22B
 
+On 9–11, teach the repeating crystal, measured diffraction pattern, and calculated density.
+On 12, give students the fitted atom positions in B. They choose and justify one of two equally
+good fits to the mesh, trace measurement to fitted positions, and name the extra input for the map.
+Spend 40 seconds writing, 25 comparing or checking solo, and 25 on the oral key and revision.
+The better-supported model respects known bond lengths as well as the density. Measured diffraction
+intensities and phase estimates give the electron-density map that constrains the fitted positions.
+The question replaces the spoken panel comparison within the six-minute structure block.
+On 21, locate the subunits and bound RNAs in the 70S reconstruction. Weaver, *Molecular Biology*,
+5th ed. (2012), Box 9.1 and
+Figure B9.1, supports the measurement-to-map-to-model sequence. Stephen Neidle, *Principles of
+Nucleic Acid Structure* (2008), section 1.2.1, explains the phase and resolution limits.
+
 On slide 31, students match two cell descriptions to bacteria or eukaryotes and to 70S or
 80S, then explain the difference in timing. Take 20 seconds to write, 15 to compare or trace
 the RNA route independently, and 10 to check the reveals and revise. A bacterial 70S
@@ -487,6 +499,19 @@ distinguish net growth from stronger evidence of malignancy.
 Concept check: Raymond W. Ruddon, _Cancer Biology_, 4th ed. (2007), chapter 1, "What Is Cancer?"
 The retained National Cancer Institute citation on the slide provides the leukemia and solid
 tumor context.
+
+Slides 8–9 replace the signal walkthrough and short guesses with 90 seconds of mechanism
+checks. On 8, use 25 seconds to write, 15 to compare or check solo, and 15 to revise after the
+oral key. X can still relay division signaling after the cue ends because its Ras remains
+active at equal Ras amounts. On 9, use 15 seconds to write, 10 to compare or check solo, and
+10 to revise after the oral key. A failed p53-dependent pause can let a damaged cell divide
+before repair and pass damage or resulting changes to its descendants. These examples isolate
+two ways cell-cycle control can weaken. The A and B dish observations that follow leave the
+molecular cause open. Alberts et al., *Molecular Biology of the Cell*, 5th ed. (2008), chapter
+17, "Abnormal Proliferation Signals Cause Cell-Cycle Arrest or Apoptosis, Except in Cancer
+Cells" and Figure 17-63, supports persistent Ras signaling and damage-linked arrest. The oral
+keys prompt targeted revision as described by Lovett et al., *How Learning Works*, 2nd ed.
+(2023), chapter 6.
 
 On slide 3, use the fictional Glowzyme assay as a handoff. Dye output measured enzyme activity.
 The separate colon-lining case measures additions by division and losses by apoptosis.

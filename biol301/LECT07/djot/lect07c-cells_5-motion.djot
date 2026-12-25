@@ -22,7 +22,9 @@ color-theme: genetics
 
 @bottom
 
-The cells stay in place. Fluid travels across their exposed edge. What moves the fluid?
+Cells stay in place. Fluid moves along the exposed edge.
+
+What moves the fluid?
 
 @speaker-notes
 
@@ -49,10 +51,11 @@ OpenStax, _Biology 2e_, section 4.5.
 
 @body
 
-- Some cells move with cilia or flagella.
-- Eukaryotic cilia and flagella contain microtubules.
-- Typical motile cilia and eukaryotic flagella have a 9 + 2 array. Nine outer microtubule doublets surround a central pair.
-- Cilia and flagella beat in different patterns.
+*Eukaryotic cilia and flagella*
+
+- Typical motile forms have a 9 + 2 array.
+- 9 outer microtubule doublets around a central pair.
+- Both can move cells. Their beat patterns differ.
 
 @citation
 
@@ -61,6 +64,8 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org. Secti
 @speaker-notes
 
 In 07B, microtubules were tracks for motor proteins and helped support the cell. Here, look at how motors and microtubules make cilia move. In 07D, ask how cells connect to each other.
+
+The 9 + 2 array is typical of motile cilia and eukaryotic flagella. Point out that cilia and flagella can beat differently even with the same basic microtubule arrangement. Their beating can move a cell or move fluid past a stationary cell.
 
 === layout: two-panels
 
@@ -72,13 +77,18 @@ In 07B, microtubules were tracks for motor proteins and helped support the cell.
 
 @right
 
-- In the picture, the two doublets are free to slide.
-- Now imagine an anchor holds their base. Compare intact links with severed links. Sketch or describe what changes (45 s).
-- Compare or self-check (45 s). Keep your first answer and revise one arrow if needed.
+*Base anchored.* Sketch or describe each motion.
+
+- *A.* Links intact. Dynein works.
+- *B.* Links cut. Dynein works.
+- *C.* Links intact. Dynein can't hydrolyze ATP.
+
+*A.* Explain motion using ATP, dynein, doublets, and constraints.\
+*C.* What fails first? Why?
 
 @speaker-notes
 
-Give students 45 seconds to make a prediction and 45 seconds to compare and revise. Pause the recording. Look for one doublet sliding past the other or for a coordinated bend. The anchor still limits sliding at the base. Ask what cutting the cross-links changes in this model. The details of a full ciliary beat are beyond this prediction.
+Point to the free doublets, dynein arm, and ATP label. With the base held fixed, give 45 seconds to predict all three motions, annotate A with how ATP powers dynein to move the doublets and how the links and anchor affect that motion, and mark the first failed step and its cause in C. Give 45 seconds to compare or check all three predictions and both explanations. Keep the first arrows until the next slide. In A and B, dynein can hydrolyze ATP. Only the links change in B. The links and anchor stay in place in C.
 
 === layout: one-panel
 
@@ -86,14 +96,15 @@ Give students 45 seconds to make a prediction and 45 seconds to compare and revi
 
 @body
 
-- Dynein arms use ATP to alternately grab, move, and release an adjacent microtubule doublet.
-- The doublets are the tracks. ATP powers the dynein motor.
-- Cross-links limit sliding, and anchorage at the base helps convert sliding into bending.
-- Intact links limit sliding between doublets and help the cilium bend. If the links break, the doublets can slide farther past each other away from the anchored base.
+ATP hydrolysis → dynein steps along the neighboring doublet → sliding
+
+- *A.* Links and anchor limit sliding → cilium bends.
+- *B.* Doublets slide farther → weaker bend.
+- *C.* Dynein loses sliding force → active bending stops.
 
 @speaker-notes
 
-Ask students to correct the arrow that changes when the links break. With intact links and an anchored base, the same motor action bends the cilium. Return to the fluid at the exposed edge. A series of bends can produce strokes that push the fluid.
+Use 20 seconds for the key. Dynein uses ATP hydrolysis to step along its neighboring doublet. In A, links and anchorage limit the sliding, so the force bends the cilium. In B, the doublets slide farther past each other. In C, dynein loses its sliding force and active bending stops. Give 10 seconds to correct a motion arrow and its explanation. Ask anyone who erased just the bend in C to erase the sliding force arrow first.
 
 === layout: big-image
 
@@ -103,7 +114,8 @@ Ask students to correct the arrow that changes when the links break. With intact
 
 @caption
 
-Cross-links and the anchor at the base limit the sliding driven by dynein. That makes the axoneme bend. Coordinated bends form a wave.
+Cross-links and base anchor limit dynein-driven sliding → axoneme bends.\
+Coordinated bends form a wave.
 
 @speaker-notes
 
@@ -122,10 +134,12 @@ cover: 0 77.6 100 22.4
 
 @bottom
 
-How does each appendage move? Point to a clue in the drawing.
+Trace each motion. Point to a clue.
 
 => appear
-The round arrows show rotation. The long wave shows flagellar bending. The row of cilia beats in coordinated strokes.
+*Round arrows* · bacterial rotation\
+*Long wave* · eukaryotic flagellar bend\
+*Row of cilia* · coordinated strokes
 
 @speaker-notes
 
@@ -139,19 +153,21 @@ Give students 10 seconds to trace each motion in the air or sketch it. Take 10 s
 
 ![Plant wall cutaway shows cellulose microfibrils running through the primary wall](assets/lect07c-cells_5-motion/wall-cross-section.drawn.svg)
 
-*Plant cell.* Water enters the cell. Point to the structure that limits expansion.
+*Plant cell.* Water enters. Point to what limits expansion.
 
 => appear
-The cellulose-reinforced wall resists expansion.
+*Cellulose-reinforced wall* resists expansion.
 
 @right
 
 ![Outside the animal cell, collagen binds fibronectin, which binds integrin. Two integrin subunits span the plasma membrane. Inside the cell, an adaptor connects integrin to an actin filament.](assets/lect07c-cells_5-motion/ecm-linkage.drawn.svg)
 
-*Animal cell.* Trace the intact link. One link breaks. A tug on collagen moves integrin but actin stays still. Where is the break?
+*Animal cell.* Trace the intact path. One link breaks.
+A collagen tug moves integrin. Actin stays still. Where is the break?
 
 => appear
-Collagen &#8594; fibronectin &#8594; integrin &#8594; adaptor &#8594; actin. The break is *inside*, between integrin and actin.
+Collagen &#8594; fibronectin &#8594; integrin &#8594; adaptor &#8594; actin.
+Break *inside*, between integrin and actin.
 
 @speaker-notes
 
@@ -205,7 +221,7 @@ The long flagellum rotates to propel the cell; the shorter pili do not act as ro
 
 @caption
 
-*Eukaryotic Flagellum.* A eukaryotic flagellum bends along its length to propel the cell through surrounding fluid. Schematic; not to scale.
+*Eukaryotic Flagellum.* It bends along its length and propels the cell through fluid. Schematic (not to scale).
 
 === layout: big-image
 
@@ -324,7 +340,7 @@ Researchers tried to recreate how cells move vesicles.
 
 @caption
 
-*Plasmodesmata Connect Plant Cells.* Channels cross the shared wall and connect the cytoplasm of adjacent cells. Schematic; not to scale.
+*Plasmodesmata Connect Plant Cells.* Channels through the shared wall link neighboring cytoplasms. Schematic (not to scale).
 
 @speaker-notes
 
@@ -426,10 +442,10 @@ Bacterial flagella rotate. Eukaryotic flagella bend. Dynein uses ATP on microtub
 @body
 
 - Bacterial flagella rotate. Eukaryotic flagella often bend in waves. Motile cilia beat in strokes.
-- Dynein uses ATP to slide neighboring microtubule doublets past one another.
-- Cross-links and anchorage at the base limit sliding, so the cilium bends.
+- ATP powers dynein to slide neighboring microtubule doublets.
+- Cross-links and basal anchorage limit sliding. The cilium bends.
 - Cellulose fibers reinforce plant cell walls.
-- The animal extracellular matrix helps cells attach and move. Integrins link it to the cytoskeleton.
+- Animal extracellular matrix helps cells attach and move. Integrins link it to the cytoskeleton.
 
 @speaker-notes
 

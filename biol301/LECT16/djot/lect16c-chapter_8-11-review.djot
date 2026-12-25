@@ -16,10 +16,10 @@
 
 @body
 
-- Use free-energy changes to explain how ATP hydrolysis can drive cell work.
-- Trace energy from glucose. Explain how fermentation sustains glycolysis without oxygen.
-- Locate the light reactions and Calvin cycle. Trace the energy carriers between them.
-- Trace a signal from reception to response. Distinguish apoptosis from other forms of cell death.
+- Use &#916;_G_ to explain how ATP hydrolysis can drive cell work.
+- Trace energy from glucose. Explain how fermentation sustains glycolysis without O~2~.
+- Locate light reactions and the Calvin cycle. Trace their energy carriers.
+- Trace reception to response. Distinguish apoptosis from other forms of cell death.
 - Check claims about enzymes, energy transfer, and signaling against case evidence.
 
 @citation
@@ -32,15 +32,15 @@ OpenStax, _Biology 2e_, selected topics from chapters 6-9.
 
 @body
 
-Which claims need repair? Explain each. Use clues in A, B and D. Name both messengers in D. *Write for 4 min. Compare or check for 3 min.*
+Which claims need repair? Explain each. Cite clues in A, B and D. Name both messengers in D.
 
-{table-style=standard}
-| Item | Case and claim |
-| --- | --- |
-| A | The reaction reaches the same equilibrium sooner with an enzyme. The enzyme must make &#916;_G_ more negative. |
-| B | Leaky mitochondria still consume O~2~, so ATP output must still be high. |
-| C | Light reactions make ATP and NADPH. The Calvin cycle uses them to reduce fixed carbon to G3P. |
-| D | Epinephrine binds a GPCR, then cAMP rises inside. Even if PKA stays inactive, the usual PKA-dependent response must happen. |
+{table-style=comparison column-widths="1,5,5" padding="2pt 8pt"}
+| Item | Given | Claim |
+| --- | --- | --- |
+| A | Same equilibrium sooner with enzyme | The enzyme makes &#916;_G_ more negative |
+| B | Leaky mitochondria still use O~2~ | ATP output must stay high |
+| C | Light reactions make ATP and NADPH | Calvin cycle uses both to reduce fixed carbon to G3P |
+| D | Epinephrine binds GPCR. cAMP rises inside. PKA stays inactive. | The PKA-dependent response still happens |
 
 @citation
 
@@ -48,7 +48,7 @@ Messengers in D adapted from [Neil R. Voss, Biology Problems](https://biologypro
 
 @speaker-notes
 
-After 4 minutes of writing and 3 minutes of comparing or checking alone, tally answers to A, B, and D by hands, chat, or paper. Ask students to point to the words in the case that support each reason. Spend the most time sketching the mechanism students missed most often. For C, check that students can explain how the light reactions supply the Calvin cycle. Pause here in the recording.
+After 4 minutes of writing and 3 minutes of comparing or checking alone, tally answers to A, B, and D by hands, chat, or paper. Ask students to point to the words in the case that support each reason. Pause here in the recording. Use minutes 7–11 for the tally, feedback and pump check.
 
 === layout: two-panels
 
@@ -56,61 +56,90 @@ After 4 minutes of writing and 3 minutes of comparing or checking alone, tally a
 
 @left
 
-- *A.* Same equilibrium, same &#916;_G_ at a given composition. A lower barrier explains the faster rate.
-- *B.* O~2~ use tracks electron transfer. A proton leak can weaken the gradient and lower ATP output.
-- *C.* Accurate. ATP and NADPH from the light reactions help produce G3P from fixed carbon.
-- *D.* Epinephrine is first. cAMP is second. The PKA-dependent response fails if PKA stays inactive.
+- *A.* Lower barrier &rarr; faster rate. Same &#916;_G_ at the same composition.
+- *B.* O~2~ use tracks electron flow. A proton leak can weaken the gradient and lower ATP output.
+- *C.* Correct. ATP + NADPH support reduction to G3P.
+- *D.* Epinephrine first, cAMP second. Inactive PKA &rarr; its response fails.
 
 @right
 
 ![Two states of the same pump. ATP's terminal phosphate moves onto the pump and ADP departs. The new shape opens to the side with more ions and releases the tracked ion.](assets/lect16c-chapter_8-11-review/pump-coupling-work.drawn.svg)
 
-ATP hydrolysis &#8722;7.3. Uphill work +5.0.\
-kcal/mol of cycles (one ATP per cycle)
+ATP hydrolysis *&#8722;7.3* &nbsp; Uphill work *+5.0*\
+kcal/mol of cycles, one ATP per cycle
 
-Find net &#916;_G_. Is pumping favored? Point to the link.
+Net &#916;_G_? Is pumping favored? Point to the link.
 
 => appear
-*&#8722;2.3.* The coupled cycle is favorable. Phosphate reshapes the pump. A separate ATPase leaves uphill work at +5.0.
+*&#8722;2.3*, favorable\
+Phosphate transfer &rarr; pump changes shape\
+Separate ATPase &rarr; pumping still +5.0
 
 @speaker-notes
 
 Check the four diagnostic claims. For A, ask which clue tells you about rate and which tells you about equilibrium. Compare the same starting conditions. The enzyme lowers the activation barrier and the equilibrium composition stays the same. In B, the proton gradient can weaken and ATP output can fall while the respiratory chain still transfers electrons. The exact change in oxygen use is open. In D, focus on the response that needs PKA. cAMP can also act on other targets.
 
-Use the pump as a short application during this debrief. Give 20 seconds to add the signed changes, decide whether pumping is favorable, and point to the shared step. Give 10 seconds to compare with a neighbor or check the sketch on their own. Ask whether a separate ATPase nearby could drive this pump. Click to reveal and let students revise their line. Follow the diamond from ATP onto the pump. The pump changes shape and moves the ions, then releases phosphate and resets later. This is the one-ATP model from Lecture 10B. A single marked ion stands for the transport work, and both values apply to the same conditions. An ATPase elsewhere gives the pump no drive for that uphill work. For the diagnostic item students missed most, ask for a cause, effect, and an observation that would test the link during the existing study-figure review.
+Use the pump as a short application during this debrief. Give 20 seconds to add the signed changes, decide whether pumping is favorable, and point to the shared step. Give 10 seconds to compare with a neighbor or check the sketch on their own. Ask whether a separate ATPase nearby could drive this pump. Click to reveal and let students revise their line. Follow the diamond from ATP onto the pump. The pump changes shape and moves the ions, then releases phosphate and resets later. This is the one-ATP model from Lecture 10B. A single marked ion stands for the transport work, and both values apply to the same conditions. An ATPase elsewhere gives the pump no drive for that uphill work. Advance at minute 11.
 
-=== layout: one-panel
+=== layout: four-panels
 
-# Choose One Study Move
+# Where Does Each Path Stall?
 
-@body
+@top-left
 
-You have 2 min. Revise one explanation, then use the remaining time to start one drawing.
+*B. No O~2~*\
+Only lactate fermentation restores NAD^+^ here.\
+Trace glucose energy &rarr; ATP\
+Trace glucose electrons &rarr; lactate\
+Block lactate formation. Why less ATP?
 
-- A. Label &#916;_G_ and the activation barrier on an energy profile.
-- B. Draw two paths for H^+^ across the inner mitochondrial membrane.
-- C. Draw the thylakoid and stroma. Track ATP and NADPH between them.
-- D. Trace epinephrine to PKA. Mark where ATP is used to make cAMP and where a kinase uses ATP.
+@top-right
+
+*C. Photosynthesis*\
+Sketch a thylakoid.\
+Place light reactions and Calvin cycle.\
+Trace ATP and NADPH from source to use.\
+ATP remains. No NADPH. What stalls?
+
+@bottom-left
+
+*D. Epinephrine*\
+PKA activity rises.\
+Glycogen breakdown stays flat.\
+Trace epinephrine &rarr; glycogen breakdown.\
+What would you test after PKA?
+
+@bottom-right
+
+*Separate samples*
+
+![Three separate cell samples. Left, a cell shrinks into several pieces, each bounded by a continuous membrane. Middle, a swollen cell has a break in its outer membrane. Right, the lysosome in a surviving cell recycles cargo.](assets/lect16c-chapter_8-11-review/separate-cell-samples.drawn.svg)
+
+Name each process. Which cells leak?
 
 @speaker-notes
 
-Ask students to keep their revised explanation and drawing for the practice packet. Use the remaining diagnostic time to work through the explanation the fewest students got right at first. Start with that section's first live review slide.
+From 11:00 to 14:00 elapsed, have everyone use arrows or short phrases to answer all three cases. Suggest 45 seconds each for B and C and 90 seconds for D including the sample figure. In B, the cell relies on lactate fermentation. Offer the same pause in the recording. From 14:00 to 15:30, have partners find one missing link in each other's routes and compare which features in the separate samples support leakage or containment. Solo students can circle their least certain link and recheck which clue supports their death classification. Ask pairs to be ready to name a measurement they would try after seeing active PKA and no breakdown. Advance to the key at 15:30.
 
 === layout: one-panel
 
-# Trace What a Cell Can Measure
+# Check Your Routes
 
 @body
 
-- A catalyst can change the reaction *rate*. The starting and ending free energies stay the same.
-- A membrane can keep a gradient or let it dissipate.
-- A response can stop when a relay fails, even if the receptor receives a signal.
-
-Which observation would help you tell the explanations apart?
+{table-style=comparison column-widths="1.4,9.6" padding="1pt 6pt"}
+| Case | Route or evidence |
+| --- | --- |
+| B. Lactate | Glycolysis &rarr; phosphate to ADP &rarr; ATP. Glucose e^−^ &rarr; NADH &rarr; pyruvate &rarr; lactate. Block lactate formation &rarr; less NAD^+^ &rarr; less glycolytic ATP. |
+| C. Photosynthesis | Light reactions at thylakoid membrane &rarr; ATP + NADPH on stroma side &rarr; Calvin cycle in stroma. No NADPH &rarr; reduction to G3P stalls. |
+| D. Signaling | Epinephrine &rarr; GPCR &rarr; Gs &rarr; adenylyl cyclase &rarr; cAMP &rarr; PKA &rarr; phosphorylase kinase &rarr; glycogen phosphorylase &rarr; glycogen breakdown. Test glycogen phosphorylase activity. |
+| Samples | Sealed fragments &rarr; apoptosis, contents held. Swelling and rupture &rarr; necrosis, contents leak. Lysosomal recycling in survivors &rarr; autophagy. |
 
 @speaker-notes
 
-Use this 20-second slide to move from the diagnostic into the study figures or to close class. Wait until students have answered and seen the feedback before showing these statements.
+Give about one minute per case and 90 seconds at the end for students to revise all three. For B, point to substrate-level phosphorylation in glycolysis. Pyruvate reduction consumes NADH and restores NAD+ without adding ATP. Block lactate formation here and NAD+ runs low. Glycolysis slows, so ATP output drops. Ask students who drew no return loop to send NAD+ back to glycolysis. For C, sketch the thylakoid lumen and the stroma side. Have students correct carrier arrows that go through the membrane. ATP transfers phosphate during activation of 3-PGA. NADPH donates electrons on the way to G3P.
+
+For D, follow ligand binding, Gs activation and cAMP production before the kinase relay. Adenylyl cyclase makes cAMP from ATP. PKA and phosphorylase kinase transfer phosphate from ATP to their targets. In claim D on slide 3, inactive PKA explains the failure. Here PKA is active, so check the phosphorylation or activity of phosphorylase kinase or glycogen phosphorylase. Have a student explain what their measurement would locate. In the three other samples, ask what the membrane observations say about leakage. Apoptotic fragments retain contents at the observed stage. Rupture during swelling supports necrosis. Cargo recycling in the surviving cells supports autophagy. Finish at 20:00. Point students to the study bank for figures and to the practice packet for full problems.
 
 === layout: section
 
@@ -155,13 +184,13 @@ Original BIOL 301 course illustration.
 
 @body
 
-Compare the net free-energy change for each reaction:
+Compare net free-energy changes under the stated conditions.
 
 {table-style=standard}
 | Reaction | Free-energy change | Direction and spontaneity |
 | --- | --- | --- |
-| [*Exergonic*]{color=red underline=true} | &#916;_G_ < 0 | Releases free energy; spontaneous under those conditions. |
-| [*Endergonic*]{color=blue underline=true} | &#916;_G_ > 0 | Takes in free energy; nonspontaneous under those conditions. |
+| [*Exergonic*]{color=red underline=true} | &#916;_G_ < 0 | Releases free energy. Spontaneous. |
+| [*Endergonic*]{color=blue underline=true} | &#916;_G_ > 0 | Requires free-energy input. Nonspontaneous. |
 
 @speaker-notes
 
@@ -322,15 +351,18 @@ Original BIOL 301 course illustration.
 
 @body
 
-- Protons pumped per NADH oxidized\:
-  - Complex I    4
-  - Complex III   4
-  - Complex IV   2
-  - Total\:        10 protons per NADH
-- Protons per ATP synthesized\:  4\*
-- 10/4 = [2.5]{color=red} (NADH)   6/4 = [1.5]{color=red} (FADH~2~)
-- \* 3&#160;protons per ATP is needed to turn ATP synthase
-- and 1&#160;proton is required for the inward transport of phosphate
+{table-style=standard}
+| Per NADH oxidized | Complex I | Complex III | Complex IV | Total |
+| --- | --- | --- | --- | --- |
+| Protons pumped | 4 | 4 | 2 | 10 |
+
+Proton cost per ATP &asymp; 4 (3 for ATP synthase + 1 for phosphate import)
+
+10/4 = [2.5]{color=red} ATP per NADH &nbsp; · &nbsp; 6/4 = [1.5]{color=red} ATP per FADH~2~
+
+@speaker-notes
+
+These are approximate ATP yields for the proton budget used here. Electrons entering through complex II bypass complex I, so use six pumped protons for the FADH2 estimate.
 
 === layout: one-panel
 
@@ -399,7 +431,7 @@ OpenStax, _Biology 2e_, Fig. 8.6 ([CC BY-NC-SA 4.0](https://creativecommons.org/
 
 @body
 
-![Marked oxygen atoms in two water molecules lead through the light reactions at the thylakoid membrane to the two marked atoms in O₂. Light enters from above. A separate row traces three marked carbons from three CO₂ through the Calvin cycle in the stroma to the carbon skeleton of one net G3P. ATP and NADPH arrows point down to the Calvin cycle. ADP plus inorganic phosphate and NADP+ arrows point up to the light reactions.](repo:biol301/LECT14/djot/assets/lect14d-photo6-dark_reactions/photosynthesis-atom-routes.drawn.svg)
+![Marked oxygen atoms in two water molecules lead through the light reactions at the thylakoid membrane to the two marked atoms in O₂. Light enters from above. A separate row compares the three carbons that enter as CO₂ with the three carbons that leave in one net G3P over three turns of the Calvin cycle in the stroma. ATP and NADPH arrows point down to the Calvin cycle. ADP plus inorganic phosphate and NADP+ arrows point up to the light reactions.](repo:biol301/LECT14/djot/assets/lect14d-photo6-dark_reactions/photosynthesis-atom-routes.drawn.svg)
 
 @citation
 
@@ -418,7 +450,7 @@ Return to claim C. Have students point to the two carrier arrows into the cycle.
 
 ![Water splitting supplies electrons to photosystem II. Light-driven electron flow helps build a proton gradient for ATP synthesis and supplies electrons to make NADPH.](assets/lect16c-chapter_8-11-review/re16-slide073-proton-electron-flow.svg)
 
-Schematic; not to scale.
+Schematic (not to scale)
 
 
 @citation
@@ -503,7 +535,7 @@ Original BIOL 301 course illustration.
 
 ![Carbon moves from mesophyll cells to bundle sheath cells before the Calvin cycle produces sugar](assets/lect16c-chapter_8-11-review/re16-slide097-refresh.svg)
 
-C4 plants move carbon between cells. This concentrates CO2 near the Calvin cycle.
+Carbon moves between cells &rarr; more CO~2~ near the Calvin cycle.
 
 
 @citation
@@ -664,9 +696,9 @@ Original BIOL 301 course illustration.
 
 @left
 
-- [Autophagy]{color=red underline=true} recycles cell contents, including organelles, in the [cytoplasm]{color=red}. It often helps cells survive.
-- Vacuoles alone do not show ongoing autophagy or prove that autophagy caused cell death.
-- Call it _autophagy-dependent cell death_ only when evidence shows that the autophagy machinery is necessary for cell death.
+- [Autophagy]{color=red underline=true} recycles [cytoplasmic cargo]{color=red}, including organelles. Cells often survive.
+- Vacuoles alone leave flux and the cause of death open.
+- _Autophagy-dependent cell death_ requires evidence that death depends on the autophagy machinery.
 
 @right
 
@@ -686,8 +718,8 @@ Original BIOL 301 course illustration.
 
 @right
 
-- Necrotic cells often swell and rupture. This pattern can follow accidental injury or regulated cell death.
-- Rupture releases cell contents and can cause inflammation nearby.
+- Swelling and rupture can follow accidental injury or regulated death.
+- Rupture &rarr; released contents &rarr; possible local inflammation
 
 @citation
 
@@ -703,9 +735,9 @@ Original BIOL 301 course illustration.
 
 @right
 
-- [*Apoptosis*]{color=purple underline=true} is a regulated cell-death process.
-- The cell is [chopped into membrane-bound fragments]{color=purple} that scavenger cells digest.
-- Apoptosis [*keeps cell contents from leaking out*]{color=purple underline=true} and [*damaging neighboring cells*]{color=purple underline=true}.
+- [*Apoptosis*]{color=purple underline=true} is regulated cell death.
+- [Membrane-bound fragments]{color=purple} &rarr; digestion by scavenger cells
+- Fragment membranes [*limit leakage*]{color=purple underline=true} and [*protect neighbors*]{color=purple underline=true}.
 
 
 @citation
@@ -719,10 +751,10 @@ Original BIOL 301 course illustration.
 @body
 
 - Enzymes lower activation energy. &#916;_G_ stays the same.
-- With a proton leak, mitochondria can still use O~2~ while making less ATP.
+- A proton leak can lower ATP output while O~2~ use continues.
 - Fermentation restores the NAD^+^ glycolysis needs.
-- The Calvin cycle uses ATP and NADPH from light reactions to make G3P.
-- Extra cAMP cannot replace active PKA in a PKA-dependent response.
+- Light reactions &rarr; ATP and NADPH &rarr; Calvin cycle &rarr; G3P.
+- A PKA-dependent response needs active PKA, even with extra cAMP.
 - Apoptotic cells form membrane-bound fragments. Necrotic cells often swell and rupture.
 
 === layout: theend

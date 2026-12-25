@@ -18,69 +18,90 @@ color-theme: genetics
 
 @body
 
-- Use cell counts and stop-signal responses to distinguish normal growth from uncontrolled growth.
-- Explain how fewer deaths or continued division can make a cell population grow.
-- Match each clue to metabolic rewiring, immune evasion, or plasticity. Suggest how one behavior might arise.
+- Use counts and stop-signal responses to distinguish normal from uncontrolled growth.
+- Explain how fewer deaths or continued division can increase cell counts.
+- Match clues to metabolic rewiring, immune evasion, or plasticity. Suggest a mechanism for one.
 
 @speaker-notes
 
 Recall OpenStax sections 10.4 and 16.7 from 22E. Use the case to retrieve them without a repeated reading assignment.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # Two-Minute Definition Check
 
-@body
+@left
 
-Recall two records from the fictional colon-lining case.
+{table-style=standard table-group=colon-count-check}
+| Record | Dish A | Dish B |
+| --- | --- | --- |
+| Starting cells | 100 | 100 |
+| Added by division | 8 | 8 |
+| Lost to apoptosis | 8 | 2 |
+| Later damage stop signal | Paused | Kept dividing |
 
-- *First count.* Each dish started with 100 cells and added 8 by division. A lost 8 to apoptosis. B lost 2.
-- *Later damage test.* After the stop signal, A paused and B kept dividing.
+@right
 
-Why did B's count rise in the first interval? With equal cell losses during A's pause, predict which dish would have the larger net change. Use both records in one claim about B's growth control. Name the response that failed. What evidence would show invasion?
+Fictional colon-lining case
 
-Write (1 min). Compare with a partner or check your claim (1 min).
+- At the end of the first interval, why did only B gain cells?
+- Equal losses during A's pause. Which dish has the larger net change?
+- Which response failed? Use both records to explain B's growth control.
+- What evidence would show invasion?
 
 @speaker-notes
 
-Accept writing or typing. Have students jot their first-count explanation and later prediction before writing their claim. During comparison, ask which record supports each part of the claim. Advance for feedback after both minutes.
+Give 1 minute to write or type. Have students jot their first-count explanation and later prediction before writing their claim. Give 1 minute to compare or check solo. Ask which record supports each part of the claim. Advance for feedback after both minutes.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # Definition Check: Feedback
 
-@body
+@left
 
-- *First count.* B gained 6 cells (100 to 106) because fewer cells died. A stayed at 100.
-- *Later damage test.* B kept dividing after damage while A paused. With equal losses during A's pause, B would have a higher net change.
-- *Claim.* B grew in the first interval and showed a weaker stop response in the later test.
-- *Still needed.* Evidence of cells from the solid growth crossing into nearby tissue.
+{table-style=standard table-group=colon-count-check}
+| Record | Dish A | Dish B |
+| --- | --- | --- |
+| Starting cells | 100 | 100 |
+| End of first interval | 100 | 106 |
+| Net change | 0 | +6 |
+| Later damage stop signal | Paused | Kept dividing |
 
-Revise your claim to make clear what happened in each record.
+@right
+
+- *First interval* — Fewer deaths explain B's gain.
+- *Later test* — B failed to pause. At equal losses, B has the higher net change.
+- *Invasion evidence* — Cells from the solid growth cross into nearby tissue.
 
 @speaker-notes
 
 Give students a moment to revise. Listen for fewer deaths in the first record and a failed pause in the later test. Ask what would show sustained growth or local invasion. Some cancers, including many leukemias, do not form a solid tumor.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # One Lineage, Three New Clues
 
-@body
+@left
 
-Fictional teaching case, observation 1 continued. Here are three follow-up observations of the same lineage.
+![Three records from the same colon cell lineage. 1. At the same cell count, the case cells put a larger share of glucose carbon into new cell material. 2. A T cell recognizes a marker on a case cell. Another signal weakens the T cell&#8217;s response. 3. Some tracked cells have specialized surface features at first. The same ring-marked cells lose those features and then regain them.](assets/lect23b-cancer_1_defined_review/rv23-three-clue-records.drawn.svg)
 
-1. For the same number of cells, a larger share of glucose carbon goes into new cell material.
-2. A T cell recognizes a marker, but another signal weakens its response.
-3. Some tracked cells lose specialized features and later regain them.
+@right
 
-Match each to *metabolic rewiring*, *immune evasion*, or *plasticity*. For clue 3, propose a change in gene expression that could explain the switch. Predict one finding in those same cells that would support your idea.
+*Fictional colon case 1 continues*
 
-Write for 45 s. Compare with a partner or check your reasoning for 45 s. Revise after feedback (30 s).
+Match each record to a behavior.
+
+*Plasticity*\
+*Metabolic rewiring*\
+*Immune evasion*
+
+In record 3, what expression change could explain the switch?
+
+What finding in those same cells would support your idea?
 
 @speaker-notes
 
-Ask students to underline the behavior in each clue. During comparison, have them explain what their predicted finding would add to the record of changes in the same cells. Advance for feedback before the 30-second revision.
+Give 45 seconds to write and 45 seconds to compare or check solo. Ask students to point to the evidence in each record. The bars show only which share is larger. In the filmstrip, the rings identify the same cells across observations. During comparison, have students explain what their predicted finding would add to the record of changes in those cells. Advance for feedback before the 30-second revision.
 
 === layout: one-panel
 
@@ -88,11 +109,13 @@ Ask students to underline the behavior in each clue. During comparison, have the
 
 @body
 
-1. *Metabolic rewiring:* Glucose carbon is used differently.
-2. *Immune evasion:* The T cell's response is weakened after recognition.
-3. *Plasticity:* The same cells switch state. They might make less of a protein that helps maintain a specialized feature, then more. Its mRNA could drop as the feature disappears and rise as it returns.
+1. *Metabolic rewiring* — Different use of glucose carbon
+2. *Immune evasion* — Weaker T-cell response after recognition
+3. *Plasticity* — The same cells switch state
 
-Now we know what these cells can do. Where did their descendants go?
+*One prediction.* A protein helps maintain the feature. Its mRNA falls when the feature disappears. It rises when the feature returns.
+
+Where did their descendants go?
 
 @citation
 
@@ -100,7 +123,7 @@ Now we know what these cells can do. Where did their descendants go?
 
 @speaker-notes
 
-The tracked state change establishes plasticity. The predicted mRNA pattern would support altered expression, and whether the expression change caused the switch would remain open. Give students 30 seconds to revise their prediction to name a measure, its pattern, and the tracked cells. Genome instability can give a lineage more variants. We'd need more evidence to tell whether DNA changed when the cells switched states.
+The tracked state change establishes plasticity. The cells might make less of a protein that maintains the specialized feature, then more. The predicted mRNA pattern would support altered expression, and whether the expression change caused the switch would remain open. Give students 30 seconds to revise their prediction to name a measure, its pattern, and the tracked cells. Genome instability can give a lineage more variants. We'd need more evidence to tell whether DNA changed when the cells switched states.
 
 === layout: bookend
 
@@ -108,9 +131,9 @@ The tracked state change establishes plasticity. The predicted mRNA pattern woul
 
 @body
 
-- Counts before and after show whether a group grew. After the stop signal, division paused in one group and continued in the other.
-- The clues show altered glucose use, a weakened T-cell response after recognition, and cells switching states. More evidence can help explain how those changes arose.
-- Finding descendants in nearby tissue beyond the original boundary is evidence of local invasion.
+- *First interval* A stayed at 100 cells. Fewer deaths explain B's gain of 6. *Stop signal* A paused division. B kept dividing.
+- More of the glucose carbon goes into cell material. Weaker T-cell response after recognition. Reversible state changes in tracked cells. Test how each arose.
+- Descendants beyond the original boundary in nearby tissue show local invasion.
 
 === layout: one-panel
 
@@ -178,8 +201,8 @@ Concept context: [OpenStax, _Biology 2e_, §16.7](https://openstax.org/books/bio
 @left
 
 - [Telomeres]{underline=true} are DNA at chromosome ends.
-- In many dividing cells, telomeres shorten over time and limit division.
-- Some cancer cells maintain telomeres with [telomerase]{underline=true} or other mechanisms. That helps the cells keep dividing.
+- In many cells, telomeres shorten with division. This limits further divisions.
+- Some cancer cells maintain telomeres through [telomerase]{underline=true} or other mechanisms. They can keep dividing.
 
 @top-right
 

@@ -2,10 +2,9 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
-These notes describe the current Djot and practice files. The 2024 source PDFs and ODPs inform
-historical figure and sequence provenance; they are not current scientific sources. Active figure
-credits for Lectures 26B-26E are reconciled below. Prior artwork not placed in the current Djot is
-not covered by these records.
+These notes describe the current Djot and practice files and track earlier artwork. The 2024
+source PDFs and ODPs document historical figure and sequence provenance. The current slide
+citations and the December 23 course pass document the figures in use.
 
 ## December 24, 2026 course artwork
 
@@ -48,7 +47,35 @@ David Clark, _Molecular Biology: Understanding the Genetic Revolution_ (2005), c
 "The Great Diversity of Viruses," pp. 462-463, confirms that genome composition and particle
 structure describe different properties. The size examples use the sources in the chart record above.
 
+Slides 11-13 compare the four particle forms and give feedback on capsid, envelope, and host cues.
+Slide 14 supplies the example of particles at a bacterial surface. Slide 15 replaces the prior
+image-and-label discussion with a hypothetical catalog card for a particle with the same shell
+shape as adenovirus. Students write four entries, cite each clue, and name the one entry supported
+by the shared shape. Give 40 seconds to write, 15 seconds to compare or check solo, and 20 seconds
+to correct a label or clue after the reveal. The records support RNA, icosahedral, enveloped,
+and animal host. Clark chapter 3, Figure 3.03, verifies ribose as the sugar in RNA. OpenStax
+_Biology 2e_, §21.1, "Viral Morphology," Table 21.2, and §21.2, "Different Hosts and Their Viruses," support
+keeping capsid, envelope, genome and host evidence distinct.
+
 ## Objective check 26C
+
+Slides 4-6 teach the original icosahedron and the subdivided models. At slide 7, the class audits an
+exhibit label that counts each original edge and corner once per face. The original course diagram
+`t4-shell-count.drawn.svg` marks a shared edge and vertex and lays one face flat so students can
+count its small triangles and protein subunits. Keep 2 minutes solo and 2
+minutes to compare or check solo. Slide 8 replaces 30 seconds of the figure walkthrough with a
+calculation revision. Each of the 20 original faces has three edges and three corners. With two
+faces per edge and five per vertex, the shell has 30 original edges and 12 original vertices. Four
+small triangles per original face and three subunits per small triangle yield 80 triangles and 240
+subunits in the model. The local geometry report at `_temp/recording/icosahedra/report.md`
+records the T=1 and T=4 meshes and cites the PDB-101 description of icosahedral quasisymmetry.
+
+Slides 9-10 replace the multiple-choice prompt with a caption correction. Keep 45 seconds to write,
+60 seconds to compare or check solo, and 30 seconds to revise with the key. Four small triangles
+per original face support the T=4 geometry. An independent genome record would need to identify RNA
+as the genetic material. A host record would need to document infection in identified animal cells.
+OpenStax _Biology 2e_, §§21.1-21.2 and Clark chapter 17, "The Great Diversity of Viruses," distinguish
+genome, morphology, and host information.
 
 Physical slide 19 asks students to draw and label two copying arrows and identify which form is
 the template for new viral RNA. Give 25 seconds to draw or type, 15 seconds to compare reasons or
@@ -91,12 +118,11 @@ cellular structure or life. The filter prompt is explicitly historical, not an e
 procedure. The deck's wider virus survey also includes claims and examples beyond these passages;
 the citation is not a claim that those sections validate every slide.
 
-Slides 48-52 distinguish capsid geometry (helical, icosahedral, or complex) from an envelope layer
-and from the host-group label "bacteriophage." The icosahedral definition specifies 20 triangular
-faces; T4 is keyed as a complex head-and-tail particle. Slide 49 prompts a short sort of the four
-examples shown on slide 51, and slide 52 provides the key with notes for instructor feedback.
+The former slides 48-52 covered geometry, envelope, and the host-group label "bacteriophage."
+Current slides 11-13 carry that comparison, including the 20 faces of an icosahedron and the
+complex shape of T4. Slide 12 gives students the four examples, and slide 13 keys the comparison.
 
-Slides 27-30 now distinguish independent reproduction from reproduction that depends on
+The former slides 27-30 distinguished independent reproduction from reproduction that depends on
 living-cell machinery: virus particles do not reproduce independently or metabolize, while
 viral genomes can be copied and new particles assembled in living cells. The former title
 "Properties of All Viruses" is now limited to a typical particle. Host range is described as
@@ -106,14 +132,10 @@ choice with a feature, with example feedback in speaker notes. This clarificatio
 cell, metabolism, and reproduction concepts in the existing OpenStax 21.1-21.2 context and
 adds no infection, entry, or experimental procedure detail.
 
-Slide 27 uses the original course particle-forms schematic; slide 30 uses a current course schematic. The earlier textbook composites are no longer active placements.
+Slide 8 uses the original course particle-forms schematic. The earlier textbook composites are no longer active placements.
 
-Two offline paper-or-typed-note tasks are followed immediately by feedback. "What Does the Evidence
-Establish?" takes 2 minutes individually, 2 minutes with a partner, and 1 minute to revise or defend
-the claim that filtered material was smaller than retained bacteria, while leaving structure and
-life unresolved. "Classify The Evidence" uses the same 2+2+1 minute sequence for two hypothetical
-virus records; students cite reported genome, capsid, envelope, and host details and identify one
-unknown. Feedback says not to infer a named virus or disease. The standalone practice item in
+Slides 5-6 now compare what is visible in the micrographs with genome and host information that
+comes from other sources. Slide 15 checks four labels from clues. The separate practice item in
 [UNIT_3_STUDENT.md](../../practice/UNIT_3_STUDENT.md) has its worked response and targeted
 feedback in [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md).
 
@@ -125,8 +147,8 @@ unrelated, credited earlier items.
 The current 26B source replaces the legacy TMV filter/procedure image and other unverified
 figures with course schematics, editable tables, and the credited OpenStax images listed in the
 active image-credit map below. The inherited "Discoveries in Plant Biology, 1998" text is a
-historical bibliographic credit, not an image credit. Slides 63 and 67 use OpenStax *Biology 2e*,
-Section 21.2, Figure 21.9, "Virus Attachment to a Host Cell": the same unmodified grayscale
+historical bibliographic credit, not an image credit. Slide 14 uses OpenStax *Biology 2e*,
+Section 21.2, Figure 21.9, "Virus Attachment to a Host Cell," an unmodified grayscale
 transmission electron micrograph, extracted from `word/media/rId50.so` in the local OpenStax
 `21-2-virus-infections-and-hosts.docx`. The source caption credits Dr. Graham Beards and Matt
 Russell for scale-bar data. The [original photograph](https://commons.wikimedia.org/wiki/File:Phage.jpg)
@@ -142,23 +164,18 @@ Infections," is cited for vaccine/treatment context; this lecture does not exten
 medical advice. These passages do not validate the deck's historical examples or independently
 establish the HIV, influenza, or plant-virus claims and images.
 
-The current adenovirus panel on slide 6 uses the unchanged OpenStax Figure 21.6 image; its
+The former adenovirus panel on slide 6 used the unchanged OpenStax Figure 21.6 image. Its
 figure caption gives a 90-100 nm diameter and credits Dr. Richard Feldmann/NCI and Dr. G. William
 Gary, Jr./CDC, with scale-bar data by Matt Russell. The model image and its paired micrograph
 retain their distinct meanings: the 50 nm bar is a micrograph scale reference, not the stated
-particle diameter. The former Pearson adenovirus and influenza panels are retired and are not
-image sources for the active slides. The deck's capsid geometry sequence uses newly authored
-mathematical diagrams; see the active image-credit map below. Slide 9's 31,815 particle images and
-3.6 &#197; resolution come from Liu et al. (2010); the adjacent adenovirus capsid illustration remains
-separate artwork by David S. Goodsell, credited on the slide.
+particle diameter. The former Pearson adenovirus and influenza panels are retired. Current slides
+4-6 and 8-9 use newly authored mathematical diagrams. The former slide 9 figure statistics, 31,815
+particle images and 3.6 &#197; resolution, came from Liu et al. (2010). The adjacent adenovirus
+capsid illustration was separate artwork by David S. Goodsell.
 
-"What Does This Capsid Tell Us?" asks for a paper response: 45 seconds to commit, 60 seconds for
-partner discussion, and 30 seconds to revise or defend. Adjacent feedback limits the inference to
-morphology; capsid geometry alone does not establish genome type or host. The standalone 26C
-activity in [UNIT_3_STUDENT.md](../../practice/UNIT_3_STUDENT.md) takes 3 minutes individually,
-2 minutes in pairs, and 2 minutes to revise, then requests a 2-minute debrief.
-[UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md) distinguishes receptor-linked specificity, envelope fusion,
-assembly, and budding, and includes likely-error feedback.
+The standalone 26C activity in [UNIT_3_STUDENT.md](../../practice/UNIT_3_STUDENT.md) also counts
+original edges and vertices. [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md) explains why that geometry
+alone leaves the number of protein subunits open.
 
 The T=4 model used by the morphology prompt and feedback is the current original geometry diagram, `particle26-capsid-T4.drawn.svg`, also used in the preceding T=4 explanation. It is a mathematical schematic informed by RCSB PDB-101's capsid geometry discussion.
 
@@ -166,12 +183,10 @@ No close LECT26 virus/pathogen match appears in the reviewed BPQ map. No Biology
 project source path was used, so no BPQ credit applies.
 
 The earlier PDF/ODP HIV surface-glycoprotein figure, undated prevalence maps, Pearson figures,
-and plant-virus montage are not active image placements. The active 26C image-credit map below
-identifies the surviving Our World in Data/IHME 2019 prevalence map (CC BY 4.0), the unchanged
-CC BY research figures, the credited OpenStax figures, and original course diagrams. UNAIDS's
-2009 update supports the dated historical estimates in the original chart-reading sequence; it
-does not verify legacy chart authorship. The active OWID map specifies ages 15-49 and 2019, and
-its slide prompts distinguish prevalence from counts and avoid time-series or causal inferences.
+and plant-virus montage are not active image placements. The earlier image-credit map below
+records the Our World in Data/IHME prevalence map for ages 15-49 in 2019 (CC BY 4.0), CC BY
+research figures, OpenStax figures, and original course diagrams. UNAIDS's 2009 update supports the
+dated estimates in the original chart-reading sequence.
 
 ## [lect26d-pathogens.djot](lect26d-pathogens.djot)
 
@@ -220,15 +235,13 @@ the disease COVID-19. The earlier naming slide dated both announcements to Febru
 credited WHO for COVID-19 and the Coronavirus Study Group for SARS-CoV-2. The current comparison
 cites WHO's March 11, 2020 pandemic statement.
 
-The slide separates the fictional MEV-1 origin story from the question of SARS-CoV-2's origin. Its
-origin statement cites the WHO SAGO assessment published in 2025; keep the claim tied to that dated
-source and do not present the assessment as establishing a direct bat-to-human route.
+Slide 5 gives students the March 11, 2020 pandemic statement and the 2025 WHO SAGO assessment
+before they evaluate a film label at slide 13. Both claims use their historical dates.
 
 The in-class source comparison is documented under [Objective check 26E](#objective-check-26e).
-The standalone 26E activity in
-[UNIT_3_STUDENT.md](../../practice/UNIT_3_STUDENT.md) uses the same 3+2+2 minute sequence;
-[UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md) identifies each card's supported claim and what it
-cannot establish.
+The standalone 26E activity in [UNIT_3_STUDENT.md](../../practice/UNIT_3_STUDENT.md) uses the same
+3+2+2 minute sequence with the film's ending as its fictional example. Save it for after slide 13.
+[UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md) identifies each card's supported claim and open questions.
 
 ### COVID-19 age-group graph activity
 
@@ -276,29 +289,37 @@ generation model, with model-output and arithmetic caveats.
 ## Objective check 26E
 
 Physical slide 6 gives four records for students to classify from their identifying
-details. Write a type, a claim and a limit for each. Mark deaths as the outcome for
-both sets of counts. The denominators are more than 28,600 reported Ebola cases and
+details. The film card describes MEV-1 spreading across borders. Slide 7 keys this as a
+claim about the story and leaves the real-world comparison for slide 13, where the film's
+ending enters the discussion. Write a type, a claim and a limit for each card. Mark deaths as
+the outcome for both sets of counts. The denominators are more than 28,600 reported Ebola cases and
 44,672 confirmed COVID-19 cases. Use 3 minutes for solo work and 2 minutes to compare
 or explain a reason independently. Reveal the table on slide 7, then give students 2
 minutes to revise one claim. The types are fictional scene, dated report, scientific
 publication and opinion. Both slides use native text, and the source links remain on
 slide 6.
 
-The comparison revisits WHO's March 11, 2020 pandemic statement and its 2025 SAGO
-origins assessment on slide 5. Spread across borders is the documented parallel.
-MEV-1's bat-to-pig-to-person route is a plot event. The 2025 assessment leaves the
-exact SARS-CoV-2 origin pathway unresolved. Slides 8-9 transfer the denominator check
-to a claim about all infections. The age-group chart on slides 11-12 gives another
-opportunity to check which cases a percentage represents.
+Slides 8-9 transfer the denominator check to a claim about all infections. The 3.5-minute
+age-group chart on slides 11-12 gives another opportunity to check which cases a percentage
+represents. Slide 13 takes the WHO comparison out of the four-record sort and uses it in place
+of the broad closing discussion. Have students revise the streaming service's two-scene label.
+Give 40 seconds to write, 20 seconds to compare or check solo, then reveal both lines and give
+30 seconds to revise. WHO's March 11, 2020 pandemic characterization supports cross-border
+spread as a real parallel to the plot. The 2011 film creates a specific origin for MEV-1.
+WHO's 2025 SAGO assessment leaves the exact SARS-CoV-2 origin pathway unresolved. An open
+question cannot confirm the film's route or rule out a route by itself.
 
 Colleen Belk and Virginia Borden, *Biology: Science for Life*, first edition (2003),
 section 1.2, "Evaluating Scientific Information," figure 1.11, traces scientific
 claims to their research publications. The exercise applies that source check to
 four kinds of evidence within the 25-minute 26E block.
 
-## Active image credits
+## Image credits and earlier placements
 
-This map follows the present Djot placements. OpenStax CC BY-NC-SA 4.0 includes the NonCommercial condition; adaptations must follow ShareAlike. A concept citation for an original schematic does not license or identify external artwork.
+The 26B-26D slide numbers in this inventory refer to earlier decks. For current placements, see
+the slide citations and the December 23 course pass below. The 26E graph credits use current slide
+numbers. OpenStax CC BY-NC-SA 4.0 includes the NonCommercial condition. Adaptations must follow
+ShareAlike. Concept citations credit the ideas in original schematics.
 
 ### Lecture 26B
 
@@ -362,7 +383,12 @@ The historical projection values are attributed to the named reporting/source re
 
 ## Geometry replacement evidence (2026-12-23)
 
-Slides 13-17 use four original mathematical SVGs created by OpenAI/Codex for BIOL 301; the recipe is `illustrations/biol301/icosahedra.py` in the `svg-creative-tools` repository. Geometry references: [RCSB PDB-101](https://pdb101.rcsb.org/motm/200) and [Virusworld](https://static-bcrf.biochem.wisc.edu/virusworld-images/triangulation/). They supply mathematical context, not image pixels. T=1, T=3 and T=4 have respectively 20, 60 and 80 elementary triangles and 60, 180 and 240 protein subunits. See `_temp/recording/icosahedra/report.md` for mesh checks and render inspection.
+Former slides 13-17 and current 26C slides 4-6 and 8-9 use four original mathematical SVGs
+created by OpenAI/Codex for BIOL 301. The recipe is `illustrations/biol301/icosahedra.py` in the
+`svg-creative-tools` repository. T=1, T=3 and T=4 have respectively 20, 60 and 80 elementary
+triangles and 60, 180 and 240 protein subunits. See `_temp/recording/icosahedra/report.md` for
+mesh checks and render inspection. [RCSB PDB-101](https://pdb101.rcsb.org/motm/200),
+[Virusworld](https://static-bcrf.biochem.wisc.edu/virusworld-images/triangulation/).
 
 The OpenStax prion micrograph matches [CDC PHIL 5435](https://wwwn.cdc.gov/phil/Details.aspx?pid=5435), visually compared 2026-12-23. OpenStax cropped the original photo and added a credited scale bar; its accompanying diagram is separate OpenStax art.
 # December 23 course pass: LECT26

@@ -18,10 +18,14 @@ color-theme: genetics
 
 @body
 
-I have two ice cubes of the same size. One is ordinary H~2~O ice. The other is D~2~O ice, made with a heavier form of hydrogen. Both go into the same glass of ordinary liquid water.
+I have two ice cubes of the same size.
 
-- Do both float, both sink, or does one float and one sink?
-- Write or type a prediction for each cube and one reason. Keep your first answer.
+- H~2~O ice
+- D~2~O ice, made with heavier hydrogen
+
+Both go into one glass of ordinary liquid water.
+
+Predict float or sink for each cube. Give one reason. Keep your first answer.
 
 @speaker-notes
 
@@ -35,7 +39,7 @@ Give students 35 seconds to write or type their own predictions. Give them 45 se
 
 - Distinguish elements, atoms, isotopes, ions, and compounds.
 - Count protons, neutrons, and electrons to find the element, mass number, and charge.
-- Predict an atom's usual number of bonds from its valence electrons.
+- Predict usual bond counts from valence electrons.
 - Predict molecular polarity from bond polarity and shape.
 - Compare covalent bonds, ionic bonds, hydrogen bonds, and van der Waals interactions.
 - Track bond changes and count atoms before and after a reaction.
@@ -54,9 +58,11 @@ OpenStax, _Biology 2e_, section 2.1.
 
 @body
 
-- An *element* consists of atoms with the same number of protons.
-- A *compound* contains elements in a fixed proportion. Water has two hydrogen atoms per oxygen atom.
-- Can hydrogen stay hydrogen and still be heavier? Keep that question in mind as we count.
+- *Element*  Same proton count in every atom
+- *Compound*  Elements chemically combined in a fixed ratio
+- *Water*  Two H atoms per O atom
+
+Can hydrogen stay hydrogen and still be heavier?
 
 === layout: two-panels
 
@@ -68,10 +74,14 @@ OpenStax, _Biology 2e_, section 2.1.
 
 @right
 
-- The large number at top is the *atomic number* (2 for helium).
-- *He* is the symbol for helium.
-- *4.003* is helium's average atomic mass.
-- A leading superscript gives an isotope's mass number, such as helium-5: ^5^He.
+- *2* Atomic number (protons)
+- *He* Element symbol
+- *4.003* Average atomic mass
+- *^5^He* Superscript 5 gives mass number
+
+@speaker-notes
+
+Point to the large number at the top of the tile. The tile reports an average atomic mass for helium. Compare it with the mass number of one isotope, helium-5, on the right of the drawing.
 
 === layout: one-panel
 
@@ -80,17 +90,19 @@ OpenStax, _Biology 2e_, section 2.1.
 @body
 
 {table-style=standard}
-| Question | Count | Why |
-| --- | --- | --- |
-| Which element? | Protons | Hydrogen always has one. |
-| Which isotope? | Neutrons | Hydrogen isotopes have zero, one, or two. |
-| What net charge? | Protons minus electrons | A neutral atom has equal counts. |
+| Question | Count |
+| --- | --- |
+| Which element? | Protons (H 1, He 2) |
+| What mass number? | Protons plus neutrons |
+| What net charge? | Protons minus electrons |
 
-The *mass number* is protons plus neutrons. The periodic table reports an average atomic mass.
+*Lab log* "Heavy hydrogen" (2 protons, 1 neutron, 1 electron)
+
+Correct the element, mass number, and charge. Show your counts.
 
 @speaker-notes
 
-Ask why counting neutrons cannot tell you an atom's charge. A neutral deuterium atom has one electron. The image shows only the nuclei. The nuclei all have the same charge, but they differ in mass. One is radioactive.
+Use the helium tile and the table as references. Give students 25 seconds to write the entry, then 15 seconds to compare or check the three counts on their own. Use 20 seconds to read the correction and let students fix a value or its calculation. Two protons make it helium. Two protons plus one neutron give mass number 3. Two protons minus one electron give charge +1. A neutron changes the mass number. Switch to the electron count when checking charge.
 
 === layout: two-panels
 
@@ -102,9 +114,11 @@ Ask why counting neutrons cannot tell you an atom's charge. A neutral deuterium 
 
 @right
 
-- ^1^H has no neutron. ^2^H has one. ^3^H has two.
-- Deuterium (D or ^2^H) is stable. Tritium (^3^H) is radioactive.
-- These are *nuclei*. All three neutral atoms have one electron.
+- Same proton count
+- Different neutron counts
+- Deuterium (D or ^2^H) is stable
+- Tritium (^3^H) is radioactive
+- One electron per neutral atom
 
 @speaker-notes
 
@@ -120,13 +134,18 @@ Ask students which count stays the same and which changes. The drawings show onl
 
 @right
 
-- Replace both ordinary hydrogen atoms with deuterium and the molecule gains two neutrons.
-- Both molecules are neutral. The drawings show only the protons and neutrons in the nuclei.
-- Look back at your prediction. What does the extra mass tell you about two cubes of equal volume?
+Fix the bottle label "D~2~O, a new element."
+
+- Name both elements. Point to one atom's nucleus.
+- Compare proton and neutron counts in H and D.
+- Why is D~2~O a compound?
+- Why is a separate D^+^ an ion?
 
 @speaker-notes
 
-D stands for deuterium. The drawings show water molecules with either two protium atoms or two deuterium atoms. HDO also exists. Ordinary water is an isotopic mixture, mostly H2O with two protium atoms. Compare the mass of the equal-sized cubes. Then ask how dense each cube is compared with the liquid.
+Give students 35 seconds to make their own label and write the clues, then 20 seconds to compare or check solo. Allow 25 seconds for feedback and revision. Hydrogen and oxygen are the elements. Each labeled nucleus marks one atom. H here is protium and D is deuterium. They are isotopes of hydrogen because they both have one proton and D has one extra neutron. D2O is a compound with two deuterium atoms bonded to each oxygen atom. A separate D+ has one proton and has lost its electron, so it is an ion. If you called D a new element, circle the identical proton counts. If you labeled a whole molecule an atom, circle a single nucleus instead.
+
+Both molecules shown are neutral, and the drawing omits electrons. D2O here has two more neutrons per molecule. Return to the first predictions. The heavier cube has more mass for the same volume. Compare each cube with the liquid on the next slide.
 
 === layout: two-panels
 
@@ -140,12 +159,14 @@ D stands for deuterium. The drawings show water molecules with either two protiu
 
 *Original Raytraced Model*
 
-- Top: ordinary H~2~O ice
-- Liquid: ordinary H~2~O water
-- Bottom: deuterated D~2~O ice
+Liquid in the glass is ordinary H~2~O.
 
+- *Top*  H~2~O ice floats. Less dense than the liquid.
+- *Bottom*  D~2~O ice sinks. Denser than the liquid.
 
-Density is mass divided by volume. Ordinary ice floats because it is less dense than the liquid. The deuterated cube has more mass for the same volume. It sinks because it is denser than the liquid.
+*Density = mass / volume*
+
+Same volume, more mass in the D~2~O cube.
 
 @citation
 
@@ -161,9 +182,11 @@ Ask students to add a reason to each prediction. Have them compare each cube's d
 
 @body
 
-- A living tree incorporates carbon, including radioactive ^14^C.
-- The tree stops taking up ^14^C when it dies. The ^14^C already in the wood decays.
-- The half-life is about 5,730 years. Compare the remaining ^14^C with stable carbon to estimate when the tree died.
+- Living tree takes up carbon, including radioactive ^14^C.
+- After death, uptake stops and ^14^C keeps decaying.
+- ^14^C half-life is about 5,730 years.
+
+Compare remaining ^14^C with stable carbon to estimate when the tree died.
 
 @citation
 
@@ -183,9 +206,11 @@ Imagine the sample has stopped exchanging carbon. Ask how much carbon-14 remains
 
 @right
 
-- This PET/CT scan shows the distribution of a tracer carrying radioactive fluorine-18.
-- A PET scanner detects signals produced when positrons meet electrons. This scan comes from a healthy research participant.
-- Some MRI scans use a gadolinium-based contrast agent. It changes the magnetic resonance signal.
+*PET/CT*  Fluorine-18 tracer in a healthy research participant
+
+PET detects photons from positrons meeting electrons.
+
+*MRI*  Some scans use gadolinium contrast to change the magnetic resonance signal.
 
 @citation
 
@@ -209,13 +234,17 @@ The tracer is [18F]FDG, a glucose analogue. A PET system detects paired photons 
 
 @right
 
-*Valence electrons* occupy the outer shell. H has 1, O has 6, N has 5, and C has 4.
+{table-style=standard column-widths="4,1,1,1,1" padding="2pt 5pt"}
+| Neutral atom | H | O | N | C |
+| --- | --- | --- | --- | --- |
+| Valence electrons (outer shell) | 1 | 6 | 5 | 4 |
+| Full outer shell | 2 | 8 | 8 | 8 |
 
-In this model, each shared pair lets an atom count one extra electron. Use full shells of 2 for H and 8 for O, N, and C. Predict each neutral atom's usual bond count. Explain one.
+Count one extra electron per shared pair. Predict usual bond counts. Explain one.
 
 => appear
 
-*H 1, O 2, N 3, C 4.* Each bond line is one shared pair. O counts its six valence electrons plus one from each H in water.
+*H 1, O 2, N 3, C 4.* Each bond line is one shared pair. In water, O counts 6 + 1 + 1 = 8.
 
 @speaker-notes
 
@@ -231,7 +260,10 @@ Point to the first and second shells in carbon. Give students 20 seconds to writ
 
 @right
 
-Hydrogen commonly forms one covalent bond. Follow the solid O-H bond in our water molecule when we return to this atom.
+- 1 valence electron
+- Usually 1 covalent bond
+
+Follow one O-H bond in water.
 
 === layout: two-panels
 
@@ -243,7 +275,10 @@ Hydrogen commonly forms one covalent bond. Follow the solid O-H bond in our wate
 
 @right
 
-Oxygen commonly forms two covalent bonds. Water has two O-H bonds. Oxygen also participates in cellular respiration and photosynthesis.
+- 6 valence electrons
+- Usually 2 covalent bonds
+- Two O-H bonds in water
+- In cellular respiration and photosynthesis
 
 === layout: two-panels
 
@@ -255,7 +290,9 @@ Oxygen commonly forms two covalent bonds. Water has two O-H bonds. Oxygen also p
 
 @right
 
-Nitrogen commonly forms three covalent bonds. Look for it in amino acids and in the bases of DNA and RNA.
+- 5 valence electrons
+- Usually 3 covalent bonds
+- In amino acids and DNA and RNA bases
 
 === layout: two-panels
 
@@ -267,7 +304,13 @@ Nitrogen commonly forms three covalent bonds. Look for it in amino acids and in 
 
 @right
 
-Carbon commonly forms four covalent bonds. It can connect to other carbons to make chains and rings. We will follow that idea in OpenStax 2.3.
+- 4 valence electrons
+- Usually 4 covalent bonds
+- Carbon chains and rings (OpenStax 2.3)
+
+@speaker-notes
+
+One carbon can bond to other carbons. We will follow that idea in OpenStax 2.3.
 
 === layout: two-panels
 
@@ -275,9 +318,14 @@ Carbon commonly forms four covalent bonds. It can connect to other carbons to ma
 
 @left
 
-- A molecule consists of two or more atoms held together by covalent bonds
-- A *single covalent bond*, or *single bond*, is the sharing of one pair of valence electrons
-- A *double covalent bond*, or *double bond*, is the sharing of two pairs of valence electrons
+A molecule has two or more covalently bonded atoms.
+
+{table-style=standard}
+| Bond | Shared valence electron pairs |
+| --- | --- |
+| Single | 1 |
+| Double | 2 |
+| Triple | 3 |
 
 @right
 
@@ -289,13 +337,17 @@ Carbon commonly forms four covalent bonds. It can connect to other carbons to ma
 
 @left
 
-- Atoms in a molecule attract electrons to varying degrees
-- *Electronegativity* is an atom's attraction for the electrons in a covalent bond
-- The more electronegative an atom, the more strongly it pulls shared electrons toward itself
+*Electronegativity* measures an atom's pull on shared electrons.
+
+Which atom in the diagram pulls harder?
 
 @right
 
 ![The schematic shows electronegativity rising from francium to fluorine. It has no numerical scale.](assets/lect02b-ch02-elements/refresh-electronegativity.drawn.svg)
+
+@speaker-notes
+
+Electronegativity refers to the electrons in a covalent bond. Point to the low and high ends of the figure. A more electronegative atom pulls harder on the shared electrons.
 
 === layout: two-panels
 
@@ -307,9 +359,14 @@ Carbon commonly forms four covalent bonds. It can connect to other carbons to ma
 
 @right
 
-- In a *non-polar covalent bond*, the atoms share electrons equally.
-- In a [*polar covalent bond*]{color=green}, the more electronegative atom pulls harder. The atoms do NOT share electrons equally.
-  - The atom that pulls harder is partially negative. The other atom is partially positive.
+- *Non-polar covalent*  Equal sharing
+- [*Polar covalent*]{color=green}  Unequal sharing
+  - Stronger pull gives partial negative charge.
+  - Weaker pull gives partial positive charge.
+
+@speaker-notes
+
+Compare the equal sharing in H-H with H-Cl. Cl is more electronegative. The electron density is higher toward Cl and lower toward H.
 
 === layout: two-panels
 
@@ -332,7 +389,7 @@ Carbon commonly forms four covalent bonds. It can connect to other carbons to ma
 
 ![Original answer diagram compares nonpolar chlorine, polar hydrogen chloride, ionic sodium chloride, and polar bonds in linear carbon dioxide](assets/lect02b-ch02-elements/bond-classification-answer.drawn.svg)
 
-*B, D, F, and H.* In CO~2~, the bond dipoles cancel because the molecule is linear.
+*B, D, F, and H.* Linear CO~2~ has two bond dipoles that cancel.
 
 @speaker-notes
 
@@ -348,9 +405,9 @@ Answers: B, D, F, and H. The C&#8211;H bonds in methane are effectively nonpolar
 
 @right
 
-- Sodium loses one electron and becomes Na^+^, a positively charged *cation*.
-- Chlorine gains that electron and becomes Cl^-^, a negatively charged *anion*.
-- An *ionic bond* is the attraction between ions with opposite charges.
+- Na loses one electron. Na^+^ is a *cation*.
+- Cl gains one electron. Cl^-^ is an *anion*.
+- *Ionic bond*  Oppositely charged ions attract
 
 === layout: two-panels
 
@@ -368,8 +425,11 @@ Answers: B, D, F, and H. The C&#8211;H bonds in methane are effectively nonpolar
 
 @right
 
-- Sodium chloride crystals contain a repeating arrangement of Na^+^ and Cl^-^ ions.
-- The crystal is an ionic lattice, not a set of separate NaCl molecules.
+Na^+^ and Cl^-^ repeat in a 3D ionic lattice.
+
+@speaker-notes
+
+Follow the alternating ions in the lattice. The NaCl formula gives the ion ratio in the solid. The ion network extends throughout the crystal.
 
 === layout: two-panels
 
@@ -381,13 +441,13 @@ Answers: B, D, F, and H. The C&#8211;H bonds in methane are effectively nonpolar
 
 @right
 
-- The solid O-H line links O to H within one molecule.
-- The dotted O-H...O connection crosses between molecules.
-- H in an O-H or N-H bond can form a weaker hydrogen bond with another electronegative atom.
+- Solid O-H line  Covalent bond within one water molecule
+- Dotted O-H...O line  Weaker hydrogen bond between waters
+- H in O-H or N-H can attract another electronegative atom.
 
 @speaker-notes
 
-Point to the atoms at each end of each line. The O-H group on the left is the hydrogen-bond donor. The oxygen on the right is the acceptor. This hydrogen bond joins two water molecules. A hydrogen bond can also form within a large molecule.
+Point to the atoms at each end of each line. The O-H group on the left is the hydrogen-bond donor. The oxygen on the right is the acceptor. H in an O-H or N-H bond can form a weaker hydrogen bond with another electronegative atom. This hydrogen bond joins two water molecules. A hydrogen bond can also form within a large molecule.
 
 === layout: two-panels
 
@@ -399,8 +459,10 @@ Point to the atoms at each end of each line. The O-H group on the left is the hy
 
 @right
 
-- Electrons move. A temporary shift in one particle's electrons can make charge uneven in a nearby particle.
-- Those short-range van der Waals attractions add up across many tiny contacts under a gecko's toes.
+- Brief electron shifts induce a charge imbalance nearby.
+- Van der Waals attraction acts at very short range.
+
+How much of the pad touches glass?
 
 @citation
 
@@ -408,7 +470,7 @@ Point to the atoms at each end of each line. The O-H group on the left is the hy
 
 @speaker-notes
 
-Ask whether the gecko needs to make new covalent bonds to the glass. In the next BPQ, ask students to point to the particles involved in each attraction. The close-up shows where the toe pads touch the glass. It does not directly measure the forces.
+Give students the short-range attraction model, then point out the contact area in the photo. The close-up shows where the pad touches the glass. Save the toe-pad prediction and its explanation for the BPQ and feedback.
 
 === layout: one-panel
 
@@ -420,8 +482,9 @@ Ask whether the gecko needs to make new covalent bonds to the glass. In the next
 - B. C-C within ethane (C~2~H~6~)
 - C. Na^+^ attracted to Cl^-^ in a salt crystal
 - D. O-H...O between two water molecules
+- E. Gecko toe pad touching dry glass
 
-Name each attraction and mark the atom or ion at each end (90 s). Compare (60 s), then revise or defend one answer (30 s).
+Name each interaction. Mark the partners. Predict grip as the pad peels.
 
 @citation
 
@@ -429,22 +492,28 @@ Adapted from [Neil R. Voss, Biology Problems](https://biologyproblems.org/) ([CC
 
 @speaker-notes
 
-Write or type the four labels before discussion. If working solo, test each answer against a second plausible label. Show the next slide only after the revision. Then ask whether the gecko-glass interaction had the same clue as any of these. If a student calls D covalent, identify which O is already covalently bonded to the H and which is on the neighboring molecule.
+Give students 90 seconds to write or type all five labels and the grip prediction. Give 60 seconds to compare what interacts in E with the shared pairs, ions and partially charged endpoints in A-D. Solo students can test E against one of the other labels. Give 30 seconds to revise or defend one answer before showing the key on the next slide.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Feedback: Identify The Particles First
 
-@left
+@body
 
-- Within water, O-H is *polar covalent*: electrons are shared unequally.
-- Within ethane, C-C is *nonpolar covalent*: electrons are shared nearly equally.
+{table-style=standard column-widths="2,2,3" padding="2pt 9pt"}
+| Partners | Interaction | Mechanism |
+| --- | --- | --- |
+| A. O-H in water | Polar covalent | Unequal sharing |
+| B. C-C in ethane | Nonpolar covalent | Nearly equal sharing |
+| C. Na^+^ and Cl^-^ in salt | Ionic | Opposite charges attract |
+| D. O-H...O between waters | Hydrogen bond | Partial charges attract |
+| E. Toe pad and dry glass | Van der Waals | Brief electron shifts induce attraction |
 
-@right
+Peeling leaves fewer close contacts. Grip weakens.
 
-- Na^+^ and Cl^-^ attract ionically in a salt crystal.
-- O-H &middot;&middot;&middot;&middot; O between waters is a *hydrogen bond*, not a covalent bond.
-- Van der Waals interactions arise from temporary or induced charge differences.
+@speaker-notes
+
+Use the time for the original answer discussion. Ask students to check the dotted line first. One end is H already bonded to O in one water and the other end is O on the neighboring water. Then compare E with A and B, where electrons are shared, C, where preexisting ions attract, and D, where water's partially charged H and O attract. Point back to the close contacts in the photo. As the pad lifts away, fewer surface particles are close enough for the attractions to add up. Give students 10 seconds to change one label or add the contact-area reason to E.
 
 === layout: two-panels
 
@@ -456,13 +525,15 @@ Write or type the four labels before discussion. If working solo, test each answ
 
 @right
 
-Sketch bent H~2~O and an imagined straight H-O-H. Draw each bond dipole arrow toward O.
+Sketch bent H~2~O and imaginary straight H-O-H.
+
+Draw the same O-H dipoles in both. Point arrows toward O.
 
 Which sketch has a net dipole? Explain using the arrows.
 
 => appear
 
-Equal, opposite arrows cancel in the straight model, as in CO~2~. In bent H~2~O, both arrows point partly toward the oxygen side. Those components add, so water is *polar*.
+Equal, opposite dipoles cancel in straight H-O-H, as in CO~2~. In bent H~2~O, dipole components toward O add. Water is *polar*.
 
 @speaker-notes
 
@@ -478,9 +549,13 @@ Point to the angle in the water model. Keep the O-H bond dipoles the same in bot
 
 @right
 
-- The arrows point to nitrogen atoms in both molecules.
-- The molecules have different overall structures, yet both can bind opioid receptors.
-- A shared feature can matter even when two molecules are not identical.
+- Both arrows point to nitrogen.
+- Both molecules can bind opioid receptors.
+- Compare their overall structures.
+
+@speaker-notes
+
+Point to the marked nitrogen in each structure. A shared feature can matter for binding in molecules with different overall structures.
 
 === layout: section
 
@@ -492,18 +567,18 @@ Point to the angle in the water model. Keep the O-H bond dipoles the same in bot
 
 @body
 
-Reactants: 2 H~2~ + O~2~ -> products: 2 H~2~O.
+2 H~2~ + O~2~ &#8594; 2 H~2~O
 
 ![Atom counts in the reaction forming water](assets/lect02b-ch02-elements/water-count.drawn.svg)
 
-Count the H and O atoms on each side.
+Mark or list each bond lost or formed and its bond order. Tally H and O on each side.
 
 => appear
-Each side has four H atoms and two O atoms. The bonds change and the atom counts stay the same.
+Lost 2 H-H single bonds and 1 O=O double bond. Formed 4 O-H single bonds. Each side has 4 H and 2 O atoms.
 
 @speaker-notes
 
-Give students 20 seconds to count the labeled H and O atoms on each side before revealing the counts. Then explain that the atoms are conserved as bonds break and form.
+Give students 30 seconds to trace each line on the two sides and list where an old bond disappears or a new one forms. Also have them count the labeled H and O atoms. Give them 15 seconds to compare or count independently a second way, then reveal the key and allow 10 seconds to repair a missing bond or mismatched tally. Use the former atom-count and reaction-explanation time. Trace the two lines between the same O atoms together as one double bond. Check that each product gets two O-H bonds and that the H and O counts each match. This is a net bond comparison of reactants and products across the reaction arrow.
 
 === layout: one-panel
 
@@ -511,7 +586,13 @@ Give students 20 seconds to count the labeled H and O atoms on each side before 
 
 @body
 
-Our two cubes differed in mass for the same volume. In 02C, we will use water's structure to explain why ordinary ice floats and why sweat cools. We will also see which way water faces around a dissolved ion.
+Our cubes had the same volume and different masses.
+
+We'll use water's structure to answer these in 02C.
+
+- Why does ordinary ice float?
+- Why does sweat cool us?
+- Which way does water face around an ion?
 
 @speaker-notes
 
@@ -521,15 +602,16 @@ Jump to Key Takeaways near the end of this deck if time allows. The study route 
 
 # Study Route: Atoms, Bonds, And Tracers
 
-=== layout: one-panel
+=== layout: reference
 
 # How To Use The Study Route
 
 @body
 
-- Review element identity and mass with the atom and table slides. Try the silicon question before its reveal.
-- Follow the shared pair from separate hydrogen atoms to H~2~. Work the iron, polarity, and elemental composition checks before showing their answers.
-- OpenStax 2.1 gives the assigned reading. Practice page 1 gives a fresh four-attraction example.
+- Review element identity and mass with the atom and table slides.
+- Follow the shared pair from separate hydrogen atoms to H~2~.
+- Try the silicon, iron, polarity, and elemental composition checks before showing the answers.
+- Read OpenStax 2.1. Try the four-attraction example on practice page 1.
 
 === layout: four-panels
 
@@ -548,7 +630,10 @@ Jump to Key Takeaways near the end of this deck if time allows. The study route 
 
 @bottom-right
 
-Top row: sodium (Na), chlorine (Cl); lower left: sodium chloride (NaCl). The elements and compound have different properties.
+- Top row  Sodium (Na) and chlorine (Cl)
+- Lower left  Sodium chloride (NaCl)
+
+The compound has different properties from its elements.
 
 @citation
 
@@ -594,14 +679,15 @@ Top row: sodium (Na), chlorine (Cl); lower left: sodium chloride (NaCl). The ele
 
 @left
 
-- Each element consists of unique atoms
-- An atom is the smallest unit of matter that still retains the properties of an element
+- All atoms of one element have the same proton count.
+- An atom is the smallest unit that retains an element's properties.
 
 @right
 
 ![Labeled helium atom schematic with two protons and two neutrons in the nucleus and two electrons in the first Bohr shell](assets/lect02b-ch02-elements/openstax-2-2.jpg)
 
-- Helium's two protons and two electrons balance charge; its two neutrons also add mass.
+- Two protons and two electrons balance charge.
+- Two neutrons also add mass.
 
 @citation
 
@@ -613,10 +699,11 @@ Top row: sodium (Na), chlorine (Cl); lower left: sodium chloride (NaCl). The ele
 
 @left
 
-- The atom idea dates to about 400 BCE; Dalton developed modern atomic theory in 1804.
-- Goldstein observed positive canal rays in 1886; Rutherford identified the proton in 1917.
-- J. J. Thomson discovered the electron in 1897.
-- Chadwick discovered the neutron in 1932, resolving the atomic-mass discrepancy.
+- About 400 BCE  Idea of the atom. 1804  Dalton's theory.
+- 1886  Goldstein observes positive canal rays.
+- 1897  J. J. Thomson discovers the electron
+- 1917  Rutherford identifies the proton
+- 1932  Chadwick discovers the neutron
 - And the chemists were happy...
 
 @right
@@ -627,7 +714,7 @@ Top row: sodium (Na), chlorine (Cl); lower left: sodium chloride (NaCl). The ele
 
 *James Chadwick identifies a neutral particle in the atom.*
 
-The discovery helps explain why atomic nuclei have more mass than their protons alone account for.
+Neutrons account for the extra mass in atomic nuclei.
 
 *An editable, classroom-made newspaper-style reconstruction of the historical event.*
 
@@ -641,9 +728,10 @@ The discovery helps explain why atomic nuclei have more mass than their protons 
 
 @right
 
-- Both drawings represent a helium atom with two protons and two neutrons in the *nucleus*.
-- The two electrons carry negative charge; together they balance the protons' positive charge in a neutral atom.
-- (a) shows a diffuse electron cloud; (b) shows electrons in a shell.
+- *Nucleus*  Two protons and two neutrons
+- *Neutral atom*  Two electrons balance two protons
+- *(a)* Diffuse electron cloud
+- *(b)* Electron shell model
 
 === layout: two-panels
 
@@ -651,10 +739,10 @@ The discovery helps explain why atomic nuclei have more mass than their protons 
 
 @left
 
-- Neutrons and protons form the atomic *nucleus*
-  - Electrons form a cloud around the nucleus
-- Neutron mass and proton mass _are almost identical_ and are measured in *daltons*
-- An electron has about *1/2000* the mass of a neutron or proton. It has about 1/1836 the mass of a proton.
+- Protons and neutrons form the *nucleus*.
+- Electrons form a cloud around it.
+- A proton and a neutron each have a mass near 1 dalton.
+- Electron mass is about *1/2000* as much (1/1836 of a proton).
 
 @right
 
@@ -708,10 +796,13 @@ The discovery helps explain why atomic nuclei have more mass than their protons 
 
 @left
 
-- For 3.4 x 10^24^ electrons: 3.4 x 10^24^ x 9.11 x 10^-25^ mg/electron = 3.1 mg.
-- _(About the mass of a small grain of sand.)_
-- The car does not gain 3.1 mg. Electrons enter one terminal and leave the other. Ions move inside the battery.
-- Electron mass is negligible for atoms, but electrons drive chemical reactions.
+3.4 x 10^24^ electrons x 9.11 x 10^-25^ mg/electron = *3.1 mg*
+
+_(About the mass of a small grain of sand.)_
+
+- Electrons enter one terminal and leave the other in equal numbers.
+- Ions move inside the battery.
+- Electrons add little to atomic mass. They drive chemical reactions.
 
 @right
 
@@ -750,10 +841,9 @@ Carbon and silicon each have four outer electrons. Carbon's four are in its seco
 
 @left
 
-- All atoms of an element have the same number of protons but may differ in number of neutrons
-- *Isotopes* are two atoms of an element that differ in number of neutrons
-- *Radioactive isotopes* decay spontaneously, giving off particles and energy
-  - many isotopes are NOT radioactive, they are called stable isotopes
+- *Isotopes*  Same proton count, different neutron counts
+- *Radioactive isotopes*  Decay spontaneously and release radiation
+- *Stable isotopes*  NOT radioactive
 
 @right
 
@@ -768,8 +858,9 @@ Carbon and silicon each have four outer electrons. Carbon's four are in its seco
 
 @right
 
-- The Segre&#768; chart shows stable isotopes as a function of proton number, Z, and neutron number, N.
-- As nuclei get heavier, stable nuclei have a higher neutron-to-proton ratio; diagonal guides show mass number A.
+- The Segre&#768; chart plots neutron number N against proton number Z.
+- Diagonal guides show mass number A.
+- Heavier stable nuclei tend to have higher neutron-to-proton ratios.
 
 === layout: subsection
 
@@ -785,7 +876,9 @@ Carbon and silicon each have four outer electrons. Carbon's four are in its seco
 
 @right
 
-Some MRI exams use a gadolinium-based contrast agent to change how tissue appears in a magnetic resonance image.
+Some MRI exams use a gadolinium-based contrast agent.
+
+It changes how tissue appears on the scan.
 
 @citation
 
@@ -798,7 +891,11 @@ Some MRI exams use a gadolinium-based contrast agent to change how tissue appear
 
 ![Tracer signal model comparing two samples of newly made DNA. Radiation from the labeled DNA adds to the background count. The unlabeled reference shows the background count alone.](assets/lect02b-ch02-elements/tracer-label-readout.drawn.svg)
 
-Prediction: If newly made DNA carries a radioactive label, what could that label tell us about DNA synthesis?
+Suppose newly made DNA carries a radioactive label. What could it tell us about DNA synthesis?
+
+@speaker-notes
+
+Have students make a prediction. Point to the unlabeled reference and ask what the extra counts in the labeled sample track.
 
 === layout: two-panels
 
@@ -814,7 +911,12 @@ Prediction: If newly made DNA carries a radioactive label, what could that label
 
 @right
 
-- A scintillation counter detects radiation from labeled material in a sample and reports a count signal.
+- Scintillation counter
+- Radiation count from the labeled sample
+
+@speaker-notes
+
+The counter detects radiation from labeled material in a sample. Compare the count with the background from the unlabeled reference.
 
 === layout: two-panels
 
@@ -846,9 +948,11 @@ The model signal stays low, rises to a peak at 35&#176;C, then falls. These are 
 
 @right
 
-- Groups are columns; periods are rows and match occupied shell count in these examples.
-- Most elements in one group share a valence count: carbon and silicon have four. Oxygen and sulfur each have six, though neither is pictured.
-- Helium's first shell is full at two; neon and argon have full outer shells at eight.
+- *Period (row)*  Occupied shell count in these examples
+- *Group (column)*  Usually the same valence count
+  - Carbon and silicon each have 4.
+  - Oxygen and sulfur each have 6 (off diagram).
+- *Full shells*  He 2, Ne 8, Ar 8 in the outer shell
 
 @citation
 
@@ -1019,9 +1123,9 @@ Rao, Fletcher, Ryan, Tag, Hawkins (Texas A&M). [OpenStax, Biology 2e](https://op
 
 @right
 
-- Hydrogen bonds are weak but vital to biology
-- The slight positive charge of the hydrogen atom can form weak attractive bonds with adjacent slightly negative atoms in other compounds
-- Hydrogen bonds join the two strands of DNA and help shape proteins
+- Individual hydrogen bonds are weak.
+- A partly positive H attracts a nearby partly negative atom.
+- Hydrogen bonds hold DNA strands together and help shape proteins.
 
 === layout: two-panels
 
@@ -1084,16 +1188,20 @@ The upper left is a schematic endorphin peptide, not an exact residue-level stru
 
 *Where Is The Nonheme Iron?*
 
-A historical iron-deficiency example: which is a plant source of nonheme iron?
+Which listed iron source supplies plant-derived nonheme iron?
 
-- A) Historical distractor: mix fine iron filings into cereal.
-- B) Historical distractor: suck on rusty nails.
-- C) Cast-iron cookware and spinach, a plant source of nonheme iron.
-- D) Red meat, a source of heme iron.
+- A) Iron filings (cereal example)
+- B) Rusty nails
+- C) Spinach cooked in a cast-iron pan
+- D) Red meat
 
 @answer
 
-[C: spinach is a plant source of nonheme iron.]{color=red}
+[C. Spinach is a plant source of nonheme iron.]{color=red}
+
+@speaker-notes
+
+This check classifies iron sources. Point to the spinach itself as the plant source. Red meat supplies heme iron. The old lecture used filings and nails as distractors.
 
 === layout: one-panel
 
@@ -1108,7 +1216,11 @@ A historical iron-deficiency example: which is a plant source of nonheme iron?
 
 => appear
 - [Answer\: B]{color=red}
-- Water's O-H bonds are polar covalent. Its bent shape keeps their dipoles from canceling, so the molecule is polar.
+- Polar covalent O-H bonds + bent shape = polar water
+
+@speaker-notes
+
+After the reveal, point out that water's bent shape keeps the O-H bond dipoles from canceling.
 
 === layout: one-panel
 
@@ -1131,9 +1243,9 @@ A historical iron-deficiency example: which is a plant source of nonheme iron?
 @body
 
 - Proton count identifies the element. Isotopes differ in neutron count.
-- Atoms gain or lose electrons to form ions. Valence electrons help predict bonds.
+- Gaining or losing electrons makes ions. Valence electrons help predict bonds.
 - Atoms share electrons in covalent bonds. Ionic bonds hold oppositely charged ions together.
-- Water molecules form hydrogen bonds. Temporary charge shifts can cause van der Waals attractions.
+- Water molecules form hydrogen bonds. Brief charge shifts can drive van der Waals attractions.
 - Reactions break and form bonds. Atom counts stay the same.
 
 === layout: theend

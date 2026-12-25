@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Compare where protons build up and where ATP forms in mitochondria and chloroplasts.
+- Compare H^+^ buildup and ATP production sites in mitochondria and chloroplasts.
 - Trace how light-driven electron flow builds the thylakoid proton gradient.
 - Explain how proton flow through ATP synthase drives ATP production.
 
@@ -34,7 +34,7 @@ OpenStax, _Biology 2e_, section 8.2.
 
 ![Proposed routes in words. In the mitochondrion, the arrow goes up through ATP synthase from the matrix (lower H+) to the intermembrane space (higher H+), where the sketch places ATP. In the chloroplast, the arrow goes down through ATP synthase from the stroma (lower H+) to the thylakoid lumen (higher H+), where the sketch places ATP. The H+ symbols are schematic.](assets/lect14c-photo5-chemiosmosis/proton-route-challenge.drawn.svg)
 
-Correct both proton arrows and mark where ATP forms in each organelle.
+Correct both H^+^ arrows. Mark where ATP forms in each organelle.
 
 @citation
 
@@ -52,7 +52,7 @@ Give students 45 seconds to mark both routes and ATP locations. Give them 60 sec
 
 ![In the mitochondrion, protons go down through ATP synthase from the higher-H+ intermembrane space to the lower-H+ matrix. ATP forms in the matrix below. In the chloroplast, protons go up through ATP synthase from the higher-H+ thylakoid lumen to the lower-H+ stroma. ATP forms in the stroma above.](assets/lect14c-photo5-chemiosmosis/proton-route-correction.drawn.svg)
 
-As H^+^ flows down its electrochemical gradient through ATP synthase, it drives ADP and P~i~ to form ATP in the matrix or stroma.
+H^+^ flows down its electrochemical gradient through ATP synthase. ADP + P~i~ &#8594; ATP in the matrix or stroma.
 
 @citation
 
@@ -70,10 +70,10 @@ The challenge and correction use the same orientation: the mitochondrial interme
 
 ![The higher-H+ intermembrane space and thylakoid lumen are above their membranes. Protons move down through ATP synthase into the lower-H+ mitochondrial matrix and chloroplast stroma. ATP forms in those lower compartments.](assets/lect14c-photo5-chemiosmosis/refresh/chemiosmosis-organelles.drawn.svg)
 
-What is the H^+^ concentration ratio, lumen (pH 6) to stroma (pH 8)? (20 s)
+H^+^ concentration ratio? Lumen (pH 6) to stroma (pH 8). (20 s)
 
 => appear
-100 to 1. Each unit drop in pH raises H^+^ concentration tenfold.
+*100 to 1.* Each pH unit down means 10 times the H^+^ concentration.
 
 @citation
 
@@ -91,12 +91,12 @@ The mitochondrion keeps the 12B orientation. Compared with slides 3-4, the chlor
 
 ![Thylakoid cross section with the lumen above the lower membrane and stroma below. Path A rises from the lumen-facing side of PSII into the lumen. Path B rises from the stroma past PQ and cytochrome b6f into the lumen. A solid arrow returns protons through ATP synthase, with ATP on the stroma side. A dashed arrow crosses a separate leak from lumen to stroma.](assets/lect14c-photo5-chemiosmosis/thylakoid-proton-routes.drawn.svg)
 
-Trace A and B. Name both H^+^ sources. How do light-driven electrons enable B?
+Trace H^+^ routes A and B. Name both sources. How do electrons drive B?
 
-Light and electron flow continue. Enough of the gradient remains to drive ATP synthesis. Predict and explain the change in ATP output. (30 seconds)
+Light and electron flow continue. The gradient still drives ATP synthesis. Predict the leak's effect on ATP output. Why?
 
 => appear
-*A.* PSII releases H^+^ from water. *B.* As PQ gains electrons, it takes up stromal H^+^ and releases it in the lumen at b~6~f. *Less ATP.* The leak bypasses ATP synthase and weakens the gradient.
+*A.* PSII releases H^+^ from water. *B.* PQ gains electrons and stromal H^+^, then releases H^+^ into the lumen at b~6~f. *Less ATP.* Leak bypasses ATP synthase &#8594; weaker gradient.
 
 @citation
 
@@ -138,12 +138,12 @@ Match the lumen and stroma to the comparison slide. Have students find both rout
 
 @left
 
-In this view the lumen lies below PSII and PSI.
+Here the lumen lies below PSII and PSI.
 
-- *PSII* splits water. That supplies electrons and releases O~2~ and H^+^.
-- *Electron transport* moves H^+^ from stroma into lumen.
-- Light raises electron energy at *PSI*. Those electrons go on to help make NADPH.
-- H^+^ returns to the stroma through *ATP synthase*. The enzyme makes ATP.
+- *PSII* Water supplies electrons and releases O~2~ and H^+^.
+- *Electron transport* H^+^ moves from stroma to lumen.
+- *PSI* Light boosts electron energy. The electrons help make NADPH.
+- *ATP synthase* H^+^ returns to the stroma, driving ATP synthesis.
 
 @right
 
@@ -169,7 +169,7 @@ Point to the enclosed space between the two membrane walls. The previous schemat
 
 ![Thylakoid cross-section showing photosystems and electron carriers in the membrane and ATP synthase spanning it](assets/lect14c-photo5-chemiosmosis/thylakoid-membrane-detail.drawn.svg)
 
-This view shows carriers in the membrane. ATP synthase spans the membrane. Protons return to the stroma through it.
+Carriers sit in the membrane. H^+^ returns to the stroma through ATP synthase.
 
 @citation
 
@@ -189,9 +189,10 @@ Protein shapes and positions in this cross-section are schematic.
 
 @right
 
-- *Grana* are stacked regions. Unstacked *stroma lamellae* connect them.
-- Photosystem II is enriched in grana. Photosystem I and ATP synthase are enriched in unstacked regions and margins.
-- Cytochrome b~6~f occurs in both regions. Positions are schematic.
+- *Grana* Thylakoid stacks. Unstacked stroma lamellae connect them.
+- *PSII* Enriched in grana.
+- *PSI and ATP synthase* Enriched in unstacked regions and margins.
+- *Cytochrome b~6~f* Both regions. Positions are schematic.
 
 @speaker-notes
 
@@ -219,8 +220,8 @@ What are the final products of linear photophosphorylation?
 
 @body
 
-- ATP synthase makes ATP on the low-H^+^ side as protons flow through it.
-- In mitochondria, H^+^ flows from the intermembrane space to the matrix. In chloroplasts, it flows from the thylakoid lumen to the stroma.
+- H^+^ flows through ATP synthase. The enzyme makes ATP on the low-H^+^ side.
+- H^+^ return paths in mitochondria (intermembrane space &#8594; matrix) and chloroplasts (thylakoid lumen &#8594; stroma).
 - Light-driven electron flow helps build the thylakoid H^+^ gradient.
 
 === layout: theend

@@ -45,7 +45,7 @@ sequence.
 - Activity. "Structural Failure Diagnosis," 30 seconds to commit to a structure and reason,
   45 seconds to compare with a partner, then revise. Barkley and Major (2018), Chapter 2,
   "Integrating Lectures and Active Learning," subsection "Asking Students Questions," informs
-  this sequence. "Nuclear Anchor Failure" is a separate transfer case.
+  this sequence. "The Nucleus Drifts" is a separate transfer case.
 - Source slides 6-7 keep the prompt-then-key sequence; the 2024 PDF pages 4-5 confirm it. Slide 30
   keeps the microvillus surface-area claim tied to the side-view micrograph. Students trace the
   folded edge and explain how its projections expose more membrane than a flat edge. Speaker
@@ -71,15 +71,21 @@ sequence.
   for cilia, flagella, and the 9 + 2 arrangement. This section does not source every historical
   example. The BPQ match index assigns the bacterial structure/function item to LECT08B, not
   LECT07C, so no BPQ adaptation credit is used here.
-- Slide 5 qualifies the 9 + 2 statement to typical motile cilia and eukaryotic flagella. Instructor
+- Current slide 4 qualifies the 9 + 2 statement to typical motile cilia and eukaryotic flagella. Instructor
   note: primary sensory cilia usually lack the central pair and have a 9 + 0 arrangement; see
   https://pmc.ncbi.nlm.nih.gov/articles/PMC4576980/.
-- Activity. "Predict: Sliding or Bending?" Students sketch and state a prediction for 45 seconds,
-  compare with a partner for 45 seconds, and revise before feedback. The course-created dynein
-  schematic is intentionally repeated beside the prompt so the evidence stays onscreen while
-  students predict. Barkley and Major (2018), Table 1.2,
-  "Examples of Active Learning Methods," provides the think-pair-share / snapshot rationale. One
-  hidden source slide (20) remains hidden. The PDF has no physical page for it.
+- Activity. "Predict: Sliding or Bending?" At 07C5 students keep the base anchored and sketch
+  motion in three cases. They annotate A to connect ATP-powered dynein to doublet sliding and
+  constrained sliding to bending, then explain which motion fails first in C when dynein ATP
+  hydrolysis is blocked. Give 45 seconds for the sketches and explanations and 45 seconds to
+  compare or check alone. The free-sliding diagram remains visible. The key on 07C6 takes 20
+  seconds in the former motor-and-links lecture slot, followed by 10 seconds to correct an arrow
+  and its cause. Dynein uses ATP hydrolysis to step along the adjacent doublet and drive relative
+  sliding. The links and anchor limit sliding so motor force bends the axoneme. When hydrolysis
+  stops, the motor-driven sliding force and active bend disappear. See Alberts et al., *Molecular
+  Biology of the Cell*, 4th ed. (2002), chapter 16, Figures 16-78 and 16-79, and Cooper and Hausman,
+  *The Cell*, 4th ed. (2007), chapter 12, Figure 12.56. Barkley and Major (2018), Chapter 2,
+  "Asking Students Questions," informs the prediction and correction sequence.
 - The retained bacterial illustration is OpenStax Figure 22.10. Its legacy filename
   `openstax-4-5.jpg` serves as a local identifier.
 - Course-created diagrams by source slide: 8 `bacterial-flagellum.drawn.svg`; 10
@@ -125,8 +131,8 @@ sequence.
   Students trace a channel through the cell wall, identify the animal junction that also links
   cytoplasms, and distinguish the imaged structure from movement the TEM does not show. The
   200 nm scale bars remain. One line credits the question adaptation to Neil R. Voss, Biology
-  Problems, and the image to Leijon et al. (2018), both CC BY 4.0. The 25-second response
-  pause includes individual tracing, a quick comparison, and revision before feedback.
+  Problems, and the image to Leijon et al. (2018), both CC BY 4.0. Give 15 seconds to trace
+  and commit and 10 seconds to compare or check before revealing the feedback.
 - Activity. "Diagnose The Junction From The Evidence" asks students to distinguish leakage, cell
   separation, and lost communication, then compare and revise before adjacent feedback.
   Barkley and Major (2018), Active Learning Technique 19, "Think-Pair-Share," informs this format.
@@ -198,6 +204,19 @@ Slide numbers above refer to the earlier source order. Use slide headings for th
 
 ## Objective check 07B
 
+Physical slide 5 uses the three-filament schematic. The cover initially leaves the names
+and drawings visible, and the alternate text describes those names and shapes. Read them and
+the three jobs aloud before students match and sketch or describe a shape for a pulled edge,
+a squeezed interior, and a drifting nucleus. Give 30 seconds to commit, 15 seconds to compare
+or self-check, and 10 seconds to uncover and say the matches aloud while students revise.
+The notes give the diagram's full key. This replaces the filament figure walkthrough in the 11-minute
+lesson. The model pairs two intertwined actin strands with tension, hollow tubulin tubes with
+compression, and rope-like intermediate filaments with nuclear anchorage. Cooper and Hausman's
+*The Cell*, 4th ed. (2007), chapter 12, Figures 12.2, 12.37, and 12.42, supports the anatomy.
+Stamenović's "Models of Cytoskeletal Mechanics Based on Tensegrity" (2006), chapter 6 of
+*Cytoskeletal Mechanics*, discusses filament tension, nuclear links and microtubule compression.
+The model uses one support per job. Multiple networks can share forces in a living cell.
+
 Physical slide 6 pairs the existing vesicle track question with an anaphase prediction.
 Students choose which left chromatid loses direct poleward pull and name the gap at its
 kinetochore. Use 15 seconds to write, 10 seconds to compare or check alone, and 5 seconds
@@ -216,16 +235,21 @@ College Faculty* (2018), chapter 2, "Asking Students Questions."
 
 ## Objective check 07D
 
-Physical slide 10 puts both linked credits on one line. Slide 11 returns to the tissue
-failures after the junction instruction on slides 5-10. Give students 30 seconds to
-choose three junctions, explain one structure and identify the path outside the cells.
-During the figure discussion, have them compare a reason or explain it to themselves.
-Reveal the key and have students revise a name or reason. A gap junction passes ions
-between attached heart cells, a tight junction seals the bladder lining's seam, and a
-desmosome helps tissue resist pulling through its intermediate-filament attachments.
-Point to these on `epithelial-junctions.drawn.svg`, the existing BIOL 301 course
-schematic on slide 5. At 09B2, students compare the seam with a tracer path across a
-single plasma membrane. The 20-minute 07D block includes the comparison.
+The Biology Problems comparison and credit on physical slide 10 are retained. Teach the
+mechanisms on slides 5–9, then use the course team's `junction-observations.drawn.svg` on slide
+11. The four drawings show the evidence for each mechanism. Separate tracer dots in B let
+students draw the seam route, and D shows a tracer passing between cytoplasms. Give students
+60 seconds to name four junctions, sketch or describe how each
+structure works, and mark the route outside the cells. Reveal the sheet-of-channels comparison
+and give 20 seconds to commit. Allow 20 seconds to compare both tasks or check alone, 45
+seconds for the oral key, and 10 seconds to revise. Paired connexons connect cytoplasms for
+ion passage, tight junction strands seal the bladder lining's seam, and desmosomal cadherins
+bind across the seam and attach through plaques to intermediate filaments to share the load.
+A membrane-lined plasmodesma provides a channel through the plant wall. The gap junction
+shares that direct cytoplasm-to-cytoplasm route. A sheet with only channels loses the tight
+junction seal and the desmosome anchor. Use the figure-introduction time on slides 6–9 for
+the checks within the 20-minute lesson. At 09B2, students compare the seam with a tracer path
+across a single plasma membrane.
 
 Geoffrey M. Cooper and Robert E. Hausman, *The Cell: A Molecular Approach*, fourth
 edition (2007), chapter 14, "Cell-Cell Interactions," figures 14.23-14.28, distinguishes

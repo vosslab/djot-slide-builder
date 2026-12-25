@@ -18,36 +18,26 @@ color-theme: genetics
 
 @body
 
-- Compare the energy of photons at different wavelengths.
+- Compare photon energy across wavelengths.
 - Use absorption, reflection, and transmission to explain a leaf's color.
 - Use an action spectrum to compare photosynthetic yield at different wavelengths.
-- Use Engelmann's results to infer which wavelengths drove more oxygen production.
+- Use Engelmann's results to infer which wavelengths drove more O~2~ production.
 
 @citation
 
 OpenStax, _Biology 2e_, sections 8.1-8.2.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # Which Peaks Line Up?
 
-@left
+@body
 
-*Reported peak locations*
+![Two rows share a 400&#8211;700 nm wavelength scale. PS II reaction-center chlorophyll a absorption peaks at 437 and 672 nm. Leaf action peaks near 450 nm and is highest from 600 to 625 nm. The leaf needed about 12 absorbed photons per CO2 fixed at 450 nm and about 10 in the 600&#8211;625 nm band.](assets/lect13c-photo2-light/absorption-action-peaks.drawn.svg)
 
-- PSII reaction-center chlorophyll *a* absorption: 437 and 672 nm
-- Leaf action: blue peak near 450 nm. Highest response at 600-625 nm.
+Find the blue peak gap. Measure from 672 nm to the band. Which is smaller?
 
-*Photons absorbed per CO~2~ fixed*
-
-- About 12 at 450 nm
-- About 10 at 600-625 nm
-
-@right
-
-- Compare the two blue peaks. Compare the red absorption peak with the leaf's highest-response band. Which gap is smaller?
-- Which range fixed more CO~2~ per absorbed photon?
-- Write both claims (90 seconds). Compare with a partner or check your calculation (45 seconds).
+Where did the leaf fix more CO~2~ per absorbed photon?
 
 @citation
 
@@ -55,7 +45,7 @@ OpenStax, _Biology 2e_, sections 8.1-8.2.
 
 @speaker-notes
 
-The PSII absorption and leaf action measurements come from different experiments. Chlorophyll absorption peaks depend on how we prepare the sample and which proteins surround the pigment. Ask students to revise or defend their claims. Can we tell how much photosynthesis occurs at 550 nm from these peaks alone?
+Give students 90 seconds to write both claims, then 45 seconds to compare with a partner or check both claims on their own. The PSII absorption and leaf action measurements come from different experiments. Chlorophyll absorption peaks depend on how we prepare the sample and which proteins surround the pigment. Ask students to revise or defend their claims. Can we tell how much photosynthesis occurs at 550 nm from these peaks alone?
 
 === layout: one-panel
 
@@ -63,10 +53,15 @@ The PSII absorption and leaf action measurements come from different experiments
 
 @body
 
-- The blue PSII absorption peak is at 437 nm. The blue leaf action peak is near 450 nm. They're about 13 nm apart. The red absorption peak at 672 nm is at least 47 nm from the 600-625 nm leaf action band.
-- The leaf fixed more CO~2~ per absorbed photon at 600-625 nm. It took about 10 photons per CO~2~ there and about 12 at 450 nm.
-- Absorption measures light captured. This action spectrum measures photosynthetic yield per absorbed photon.
-- How much photosynthesis occurs at 550 nm? Can we tell from the peaks?
+{table-style=standard}
+| PS II reaction-center chlorophyll *a* absorption peak | Leaf action (yield) | Peak gap | Absorbed photons per CO~2~ fixed |
+| --- | --- | --- | --- |
+| Blue (437 nm) | Near 450 nm | *About 13 nm* | About 12 |
+| Red end (672 nm) | 600-625 nm (highest) | At least 47 nm | *About 10* |
+
+More CO~2~ fixed per absorbed photon at 600-625 nm.
+
+Can we tell the photosynthetic yield at 550 nm?
 
 @citation
 
@@ -74,7 +69,7 @@ The PSII absorption and leaf action measurements come from different experiments
 
 @speaker-notes
 
-This summary gives no response value at 550 nm. Ask how to measure it. For example, control the photon input and measure oxygen production or carbon assimilation. Antenna pigments can pass on the energy or dissipate it. Peak positions and leaf color alone can't tell us how well the plant will grow.
+Absorption measures light captured. This action spectrum measures photosynthetic yield per absorbed photon. The gap is smaller at the blue end. Fewer absorbed photons per CO~2~ fixed means higher yield at 600-625 nm. This summary gives no response value at 550 nm. Ask how to measure it. For example, control the photon input and measure oxygen production or carbon assimilation. Antenna pigments can pass on the energy or dissipate it. Peak positions and leaf color alone can't tell us how well the plant will grow.
 
 === layout: one-panel
 
@@ -95,7 +90,9 @@ This summary gives no response value at 550 nm. Ask how to measure it. For examp
 
 @left
 
-Wavelength is the distance between wave crests. The figure shows how wavelength and energy per photon change across visible colors.
+Wavelength = distance between wave crests
+
+Follow wavelength and photon energy across the spectrum.
 
 @right
 
@@ -111,9 +108,11 @@ Original BIOL 301 diagram; wavelength and energy relationship: [OpenStax Biology
 
 @left
 
-- Compare one 450 nm photon with one 675 nm photon.
-- Which has more energy? About how many times as much?
-- Use E = hc / wavelength. Write a prediction and calculation (45 seconds). Compare with a partner or check your units (30 seconds).
+One photon at 450 nm. One at 675 nm.
+
+Which has more energy? About how many times as much?
+
+E = hc / wavelength
 
 @right
 
@@ -123,15 +122,19 @@ Original BIOL 301 diagram; wavelength and energy relationship: [OpenStax Biology
 
 Original BIOL 301 diagram; [OpenStax Biology 2e, section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis).
 
+@speaker-notes
+
+Give students 45 seconds to predict and calculate. Give 30 seconds to compare with a partner or check the units on their own.
+
 === layout: one-panel
 
 # Compare The Photon Energies
 
 @body
 
-- The 450 nm photon has more energy. Shorter wavelength means more energy per photon.
-- E~450~ / E~675~ = 675 / 450 = *1.5*. One 450 nm photon carries 1.5 times as much energy as one 675 nm photon.
-- To compare the total energy of two beams, we'd also need their photon counts.
+- Shorter wavelength &#8594; more energy per photon.
+- E~450~ / E~675~ = 675 / 450 = *1.5*.
+- To compare total beam energy, count photons too.
 
 @citation
 
@@ -141,7 +144,7 @@ Original BIOL 301 diagram; [OpenStax Biology 2e, section 8.2](https://openstax.o
 
 # Red Or Green?
 
-## Equal numbers of red and green photons reach this green leaf. Which color is likely to be absorbed more?
+## Equal photon counts at this green leaf. Which color is likely absorbed more?
 
 @speaker-notes
 
@@ -161,7 +164,7 @@ Give students 30 seconds to choose a color and write a reason. Allow 45 seconds 
 
 @bottom
 
-Both examples start with the same number of photons. The leaf absorbs more red light on the left. On the right, some green light reaches deeper and can drive photosynthesis there.
+Same photon count in both. The leaf absorbs more red. Some green reaches deeper and can drive photosynthesis there.
 
 @speaker-notes
 
@@ -173,7 +176,11 @@ In this model, expect red under weak light. Keep three measures separate. How mu
 
 @body
 
-Less light gets through when the pigment absorbs more. That holds for a clear solution that reflects or scatters very little light. In a leaf, measure reflected light too.
+*Clear solution, little reflection or scattering*
+
+More absorption &#8594; less light gets through.
+
+For a leaf, measure reflected light too.
 
 ![Prism-separated wavelengths pass through pigment solution to a photodetector](assets/lect13c-photo2-light/transmittance-method.drawn.svg)
 
@@ -187,7 +194,7 @@ Less light gets through when the pigment absorbs more. That holds for a clear so
 
 @right
 
-Where do the bacteria cluster along the algal filament? What might the alga release where they gather?
+Where do bacteria cluster along the filament? What might the alga release there?
 
 @speaker-notes
 
@@ -219,7 +226,11 @@ C. More oxygen was produced there.
 
 Shorter visible wavelengths have higher frequency and photon energy.
 
-A plant with unusual pigments has reddish-yellow leaves. Which pair would these pigments most likely absorb strongly? Use the model. Choose and explain (30 sec). Then compare or check the wavelengths (45 sec).
+A plant with unusual pigments has reddish-yellow leaves.
+
+Which colors would these pigments most likely absorb strongly? Use the model.
+
+Explain your choice.
 
 - A. Red and yellow
 - B. Blue (460 nm) and violet (410 nm)
@@ -237,7 +248,7 @@ Adapted from Neil R. Voss, [Biology Problems: Optimal Wavelengths for Pigment Ab
 
 @speaker-notes
 
-Reveal after partner discussion. Ask students to distinguish colors reaching the observer from wavelengths absorbed by the pigment.
+Give students 30 seconds to choose and explain, then 45 seconds to compare with a partner or check the wavelengths on their own. Reveal the answer. Ask students to distinguish colors reaching the observer from wavelengths absorbed by the pigment.
 
 === layout: one-panel
 
@@ -245,8 +256,9 @@ Reveal after partner discussion. Ask students to distinguish colors reaching the
 
 @body
 
-- Reddish-yellow leaves reflect or transmit longer wavelengths.
-- Blue-violet is the best choice in this model (approximately 400-475 nm). Measuring reflection and transmission would test the prediction.
+- Longer wavelengths reach your eye by reflection or transmission.
+- Best absorption choice in this model: blue-violet (about 400-475 nm).
+- Test it by measuring reflection and transmission.
 
 @speaker-notes
 
@@ -266,17 +278,20 @@ For the live block, advance from the leaf-color feedback to Key Takeaways, then 
 
 @body
 
-A snapshot shows how the wave varies in space. Use it to measure wavelength. A signal at one point over time shows period and frequency.
+- Snapshot in space &#8594; wavelength
+- Signal over time at one point &#8594; period and frequency
 
 ![Position and time views distinguish wavelength, amplitude, period, and frequency](assets/lect13c-photo2-light/wave-properties.drawn.svg)
 
-=== layout: one-panel
+=== layout: reference
 
 # *Seven Types of Light*
 
 @body
 
-From lower to higher frequency: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, and gamma rays.
+Lower to higher frequency
+
+Radio waves &#8594; microwaves &#8594; infrared &#8594; visible light &#8594; ultraviolet &#8594; X-rays &#8594; gamma rays
 
 === layout: multiple-choice
 
@@ -354,9 +369,12 @@ The curves use the same mass-specific scale. The pigments were measured in solut
 
 @left
 
-A leaf action spectrum has a blue peak near 450 nm and its highest response at 600-625 nm.
+Leaf action spectrum
 
-Which choice falls in that highest-response band? Choose and explain (30 seconds), then compare or check (45 seconds).
+- Blue peak near 450 nm
+- Highest response at 600-625 nm
+
+Which choice falls in the highest-response band? Explain.
 
 @right
 
@@ -370,15 +388,20 @@ Which choice falls in that highest-response band? Choose and explain (30 seconds
 
 [Plants in Action 2e, section 1.2.2](https://asps.org.au/publications/plants-in-action/edition2/content/122-chlorophyll-absorption-and-photosynthetic-action-spectra.html).
 
+@speaker-notes
+
+Give students 30 seconds to choose and explain, then 45 seconds to compare with a partner or check their choice against the band on their own.
+
 === layout: one-panel
 
 # The Highest-Response Band
 
 @body
 
-- *D. 625 nm* lies in the reported 600-625 nm band.
-- The blue peak is near 450 nm. The source does not give a full curve here.
-- Leaf quantum yield measures photosynthesis per absorbed photon. We'd need growth data to compare grow lights across conditions.
+- *D. 625 nm* lies in the 600-625 nm band.
+- Blue peak near 450 nm. Only peak locations and the band are given here.
+- Leaf quantum yield = photosynthesis per absorbed photon.
+- Compare grow lights across conditions with growth data.
 
 @citation
 
@@ -391,8 +414,8 @@ Which choice falls in that highest-response band? Choose and explain (30 seconds
 @body
 
 - Shorter wavelength means higher photon energy.
-- Pigments absorb some wavelengths. We see the light they reflect or transmit.
-- An action spectrum shows how photosynthesis changes with wavelength. Engelmann used aerobic bacteria to infer where the alga released more O~2~.
+- Pigments absorb some wavelengths. We see reflected or transmitted light.
+- Action spectrum shows photosynthesis by wavelength. Engelmann used aerobic bacteria to infer where the alga released more O~2~.
 
 === layout: bookend
 
@@ -402,9 +425,9 @@ Which choice falls in that highest-response band? Choose and explain (30 seconds
 
 Light supplies energy. CO~2~ supplies carbon.
 
-In the equation, H~2~O and CO~2~ both contain oxygen. Which one supplies the atoms in released O~2~?
+H~2~O and CO~2~ both contain oxygen. Which supplies the atoms in released O~2~?
 
-Keep your prediction for the first question in 13D.
+Save your prediction for 13D.
 
 @speaker-notes
 

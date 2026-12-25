@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-Choose the first function you would check in each tissue. Use each function once.
+Which function would you check first? Use each once.
 
-*Seal. Anchor. Pass a signal.*
+*Seal · Anchor · Pass a signal*
 
 {table-style=standard}
 | Evidence | Function |
@@ -29,11 +29,11 @@ Choose the first function you would check in each tissue. Use each function once
 | Stretched cell sheet separates | ? |
 | Cardiac signal stops between attached cells | ? |
 
-Take 90 seconds to record your choice and the clue for each row. Take 2 minutes to compare or check your work on your own. Revise one answer if needed.
+Give one clue for each choice.
 
 @speaker-notes
 
-Start with the reports. Ask what stopped working in each tissue before naming the junctions. Ask students watching the recording to pause before the answers appear. The reports come from three different tissues. The next junction diagram shows where each kind sits in one cell sheet.
+Start with the reports. Ask what stopped working in each tissue before naming the junctions. Give 90 seconds to record a function and clue for each row. Then give 2 minutes to compare or self-check and revise one answer if needed. Ask students watching the recording to pause before the answers appear. The reports come from three different tissues. The next junction diagram shows where each kind sits in one cell sheet.
 
 === layout: one-panel
 
@@ -48,7 +48,7 @@ Start with the reports. Ask what stopped working in each tissue before naming th
 | Stretched cell sheet separates | Anchor | Desmosome |
 | Cardiac signal stops between attached cells | Pass a signal | Gap junction |
 
-Each report points to a lost function. Identifying a protein mutation would take more evidence.
+Identifying a protein mutation takes more evidence.
 
 @speaker-notes
 
@@ -61,8 +61,8 @@ Ask students to revise their three answers in a different color. Which clue poin
 @body
 
 - Compare plasmodesmata with tight junctions, desmosomes, and gap junctions.
-- Use leakage, cell separation, or lost communication to decide which junction to check.
-- Explain how each junction's structure supports its role in a tissue.
+- Use leakage, cell separation, or lost signals to identify which junction to check.
+- Explain how each junction's structure supports its tissue role.
 
 @citation
 
@@ -78,10 +78,10 @@ OpenStax Biology 2e, section 4.6. CC BY-NC-SA 4.0.
 
 @right
 
-- *Tight junction:* limits movement between cells near the exposed edge.
-- *Desmosome:* links cells through intermediate filaments and resists shearing.
-- *Gap junction:* passes ions and small molecules between cells.
-- Extracellular matrix supports the basal side of this cell sheet.
+- *Tight junction* limits leakage near the exposed edge.
+- *Desmosome* anchors cells through intermediate filaments to resist shearing.
+- *Gap junction* passes ions and small molecules.
+- *Basal side* rests on extracellular matrix.
 
 @speaker-notes
 
@@ -97,13 +97,16 @@ Start at the apical surface and work down. Point to the seal, the anchor, and th
 
 @right
 
-- Proteins seal the space between adjacent animal cells.
-- The seal limits leakage between cells.
-- Tight junctions commonly occur in epithelia that line organs and cavities.
+- Protein strands seal the seam and limit leakage.
+- Common in epithelia lining organs and cavities.
 
 @citation
 
 [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/4-6-connections-between-cells-and-cellular-activities), modified from Mariana Ruiz Villareal, CC BY-NC-SA 4.0. Access for free at openstax.org.
+
+@speaker-notes
+
+Point to the sealing strands where the two membranes meet. Trace the seam from the exposed edge to the seal. This route stays outside both cells.
 
 === layout: two-panels
 
@@ -115,9 +118,10 @@ Start at the apical surface and work down. Point to the seal, the anchor, and th
 
 @right
 
-- Desmosomes act like strong spot welds between adjacent animal cells.
-- Cadherins bind across the space between cells. A plaque inside each cell connects the cadherins to intermediate filaments.
-- This anchoring holds cell sheets together when tissues stretch. Examples include skin, heart, and muscle.
+- Spot welds between neighboring cells.
+- Cadherins bind across the seam.
+- Inside each cell, plaques link cadherins to intermediate filaments.
+- Holds stretched tissues together. Skin, heart, and muscle.
 
 @citation
 
@@ -137,9 +141,9 @@ Trace the connection from one cell's intermediate filaments through the plaque a
 
 @right
 
-- Gap junctions form channels between adjacent animal cells.
-- Connexins assemble into a connexon in each plasma membrane. Aligned connexons make a continuous channel.
-- Ions and small molecules pass between the cells.
+- Connexins form a connexon in each membrane.
+- Two connexons dock to make one channel.
+- Ions and small molecules pass between cytoplasms.
 
 @citation
 
@@ -159,8 +163,8 @@ Point to the membrane proteins that make up the channel. They connect one cell's
 
 @right
 
-- A *plasmodesma* is a channel through the walls of adjacent plant cells.
-- The channel connects the cells' cytoplasm. Water, small solutes, some proteins, and RNA can pass through it.
+- *Plasmodesma* connects neighboring cytoplasms through the cell wall.
+- Water, small solutes, some proteins, and RNA can pass.
 
 @citation
 
@@ -168,7 +172,7 @@ Point to the membrane proteins that make up the channel. They connect one cell's
 
 @speaker-notes
 
-The wall still surrounds each plant cell where the channels cross it. Vascular tissues carry most of the water and nutrients that move long distances through the plant.
+Trace the membrane lining of a channel through the wall. Start in one cytoplasm and end in the next. The wall still surrounds the cells. Vascular tissues carry most of the water and nutrients that move long distances through the plant.
 
 === layout: two-panels
 
@@ -180,10 +184,15 @@ The wall still surrounds each plant cell where the channels cross it. Vascular t
 
 @right
 
-Each panel has a 200 nm scale bar. Trace a channel across the plant cell wall. Which animal junction also connects adjacent cytoplasms? Can this still image show material moving through the channel?
+*Scale bars* · 200 nm\
+Trace a channel through the plant cell wall.\
+Which animal junction also connects cytoplasms?\
+Can this image show material moving through the channel?
 
 => appear
-In the right panel, trace the channel across the dark diagonal wall near the center. A *gap junction* also connects adjacent cytoplasms in animals. The still image cannot show movement.
+*Right panel* · Channel crosses the dark diagonal wall near center.\
+*Gap junction* · Connects animal cytoplasms.\
+A still image can't show movement.
 
 @citation
 
@@ -193,26 +202,29 @@ Question adapted from Neil R. Voss, [Biology Problems](https://biologyproblems.o
 
 Pause for 15 seconds while students trace the channel and choose an animal junction. Use the final 10 seconds to compare and revise (or self-check and revise). Reveal only after students have committed. The 200 nm bars show the scale of the channels and wall. The image records structure; it does not show material moving through a plasmodesma.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # Mark the Route Between Cells
 
-@body
+@left
 
-- A. Heart muscle cells stay attached, but an electrical signal stops spreading between them.
-- B. Tracer leaks along the seam between cells of a bladder lining.
-- C. Cells pull apart when a sheet of tissue stretches.
+Name the junction to check in A–C and the working junction in D.
 
-Name the first junction to check in each report. Explain one choice using its structure. Which route stays outside both cells?
+Sketch or describe how each works. Mark the route outside both cells.
 
 => appear
-- A. *Gap junction.* Its channel passes ions between cytoplasms.
-- B. *Tight junction.* It seals the seam, a route outside both cells.
-- C. *Desmosome.* It links the cells through intermediate filaments to resist pulling.
+Which animal junction does D's job? Why?\
+With only channels, which two jobs and junctions would an animal cell sheet lose?
+
+@right
+
+![A. Heart muscle cells stay attached when an electrical signal stops between them. B. Purple dots show where a tracer was placed at the top of the seam between two bladder lining cells and where it appeared below the lining. C. Cells pull apart when a tissue sheet is stretched. D. A small tracer moves across the wall from one plant cell’s cytoplasm to the next.](assets/lect07d-cells_6-junctions/junction-observations.drawn.svg)
 
 @speaker-notes
 
-Give students 30 seconds alone to name the three junctions, think of a structural reason and mark the route outside the cells. Before revealing, have them compare one reason or explain it to themselves. Point to the routes on the epithelium figure as students revise a name or reason. Each clue tells us what to check first. Save transport across a single plasma membrane for 09B. End live instruction after the takeaways.
+Give students 60 seconds alone to name the four junctions, sketch or describe how each works, and mark the route outside both cells. Ask for a label and an arrow or short phrase per case. In A, the cells are still attached when the signal stops. In B, the dots mark where the tracer started and where it appeared. Have students draw the path between the dots. In D, follow the tracer from one cytoplasm to the next. Then uncover the comparison. Give 20 seconds alone to connect the plant case to its animal counterpart and name the two junctions and jobs a sheet of channels would lose. Give 20 seconds to compare the sketches and the comparison or check both alone.
+
+Use 45 seconds to give the key. In A, paired connexons form a gap junction channel. Ions pass directly between cytoplasms. In B, tight junction strands seal the seam outside both cells. In C, desmosomal cadherins bind across the seam. Plaques link them to intermediate filaments, so cells share the load. In D, a membrane-lined plasmodesma crosses the wall and connects cytoplasms. D and A both connect cell interiors. A sheet with only channels loses B's seal and C's anchor. Give students 10 seconds to revise one route or missing connection and one job if needed. Save the outside seam for 09B. End live instruction after the takeaways.
 
 === layout: reference
 
@@ -302,8 +314,9 @@ Use the bladder example to show what the seal does. Ask which route it controls.
 
 @right
 
-- Desmosomes keep cells from being pulled apart by shearing forces.
-- If the anchors fail, cells can separate even when their seal and communication channels still work.
+- Desmosomes hold cells together under shear.
+- If the anchors fail, cells can separate.
+- Seals and communication channels may still work.
 
 === layout: two-panels
 
@@ -371,7 +384,7 @@ Use the bladder example to show what the seal does. Ask which route it controls.
 
 @question
 
-Plasmodesmata in plant cells are most similar in function to which of the following structures in animal cells?
+Which animal cell structure works most like plant plasmodesmata?
 
 - A) desmosomes
 - B) gap junctions
@@ -457,10 +470,10 @@ Leakage, separation, and lost signal transfer indicate different failures.
 
 @body
 
-- Plasmodesmata connect the cytoplasm of neighboring plant cells through their walls.
-- Tight junctions seal the space between animal cells and limit leakage.
-- Desmosomes anchor cells to each other through intermediate filaments, helping tissues resist shearing.
-- Gap junctions pass ions and small molecules between cells. In heart muscle, they help coordinate contractions.
+- Plasmodesmata connect neighboring plant cytoplasms through the wall.
+- Tight junctions seal the seam between animal cells and limit leakage.
+- Desmosomes anchor neighboring cells through intermediate filaments. This helps tissues resist shearing.
+- Gap junctions pass ions and small molecules. In heart muscle, they help coordinate contractions.
 
 === layout: theend
 

@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Explain why linear chromosome ends can shorten during replication and how telomerase helps.
-- Compare DNA packaging in a circular bacterial chromosome and a linear eukaryotic chromosome.
-- Order the levels in the classic eukaryotic packing model. Explain how compaction changes access to the same DNA.
+- Explain end shortening during linear DNA replication and how telomerase helps.
+- Compare packing in circular bacterial and linear eukaryotic chromosomes.
+- Order the classic packing levels. Explain how packing can change access to the same DNA.
 
 @citation
 
@@ -48,11 +48,11 @@ OpenStax, _Biology 2e_, sections 14.2, 14.3, and 14.5.
 
 @right
 
-Imagine the terminal RNA primer is gone.
+*Remove the last RNA primer.*
 
-1. Mark the gap it leaves.
-2. Look for a neighboring 3&prime; end that DNA polymerase can extend.
-3. Compare the terminal gap with a gap between two fragments.
+1. Mark the gap.
+2. Look for a 3&prime; end polymerase can extend.
+3. Compare with a gap between fragments.
 
 @speaker-notes
 
@@ -68,11 +68,14 @@ Give 45 seconds to mark the gap and 30 seconds to compare or trace the ends solo
 
 @right
 
-The gap is at the new strand's 5' end. An internal gap has an upstream 3' OH. The terminal gap has none, so DNA polymerase cannot fill it. Repeated rounds can leave chromosome ends shorter.
+- *Internal gap* &rarr; extendable 3&prime; OH
+- *Terminal gap* &rarr; at the new 5&prime; end
+- No neighboring 3&prime; OH &rarr; gap stays
+- Repeated rounds can shorten the end.
 
 @speaker-notes
 
-Before the reveal, have students point to the 5' and 3' ends. Ask which end DNA polymerase cannot extend after the primer is removed. After the reveal, point out where an internal gap would have the 3' OH that the terminal gap lacks.
+On the prompt, have students point to the 5' and 3' ends. Here, point out the upstream 3' OH that polymerase can extend at an internal gap. The terminal gap lacks that starting end. Trace the missing DNA to the tip.
 
 === layout: two-panels
 
@@ -80,10 +83,11 @@ Before the reveal, have students point to the 5' and 3' ends. Ask which end DNA 
 
 @left
 
-- Telomeres are DNA repeats at the ends of linear chromosomes.
-- They buffer nearby genes against loss.
-- Without replenishment, the repeats can shorten as cells divide. Very short ends can lose protection.
-- Telomere length alone cannot tell us a person's age.
+- *Telomeres* = DNA repeats at linear chromosome ends
+- Buffer nearby genes against loss
+- Can shorten without replenishment
+- Very short ends can lose protection.
+- Length alone can't tell us age.
 
 @right
 
@@ -101,8 +105,7 @@ Point to the terminal repeat regions and nearby gene. Ask how the repeats buffer
 
 @caption
 
-*Where Are the Telomere Signals?* Point to the bright signals on the blue chromosomes. Describe where they cluster.
-
+*Where Are the Telomere Signals?* Point to the bright spots. Where do they cluster?
 
 @speaker-notes
 
@@ -118,14 +121,15 @@ Image: Hesed Padilla-Nash and Thomas Ried, NCI. [NIGMS Image Gallery](https://ww
 
 @left
 
-Draw DNA growth arrows in B and C. Mark where the primer pairs and which end grows.
+Draw growth arrows in B and C. Mark primer pairing and each growing end.
 
-Telomerase is often active in germ cells and embryos.
+*Telomerase often active in germ cells and embryos*
 
 => appear
 
-- *B.* Telomerase uses its RNA to extend the G-rich 3&prime; end rightward.
-- *C.* The primer pairs with added repeats. DNA polymerase extends its 3&prime; end leftward. A 3&prime; overhang remains.
+- *B.* Telomerase's RNA guides G-rich 3&prime; extension &rarr;
+- *C.* Primer pairs with new repeats. Polymerase extends the primer's 3&prime; end &larr;
+- 3&prime; overhang remains.
 
 @right
 
@@ -145,13 +149,18 @@ Give students 20 seconds to sketch two arrows or describe them in words. Ask the
 
 @left
 
-- Critically short telomeres can lose protection or trigger cell-cycle arrest.
-- Many cancers maintain their telomeres, often using telomerase. That helps the cells keep dividing.
-- Would maintaining chromosome ends let a lineage divide longer? Which cell-cycle checks still matter?
+- Critically short ends can lose protection or trigger cell-cycle arrest.
+- *Many cancers* &rarr; telomere maintenance, often by telomerase
+
+Could telomere maintenance let cells divide longer? Which cell-cycle checks still matter?
 
 @right
 
 ![A qualitative plot contrasts telomere shortening in many somatic cells with possible telomere maintenance in cancer cells.](assets/lect18d-telomeres_packaging/chrom18-telomeres-cancer.drawn.svg)
+
+@speaker-notes
+
+Follow both lines on the schematic. Keeping telomeres can help a cancer lineage keep dividing. Ask students what other controls on division still matter.
 
 === layout: big-image
 
@@ -161,7 +170,7 @@ Give students 20 seconds to sketch two arrows or describe them in words. Ask the
 
 @caption
 
-*Does an Older Parrot Always Have Shorter Telomeres?* Filled dots show birds housed alone. *Sketch or describe two filled dots* that test "always" (1 min).
+*Does an Older Parrot Always Have Shorter Telomeres?* Filled dots = housed alone. Sketch or describe two that test "always" (1 min).
 
 @citation
 
@@ -185,7 +194,7 @@ outline: 39.5 29.3 4.2 5.3
 
 @caption
 
-*An Older Bird Can Have Longer Telomeres.* The dot near age 17 sits higher than the dot near age 10. Both curves slope down across birds.
+*Longer telomeres in this older bird.* ~17 years (RTL 1.0), ~10 years (RTL 0.5). Both fits slope down across birds.
 
 @citation
 
@@ -209,12 +218,12 @@ Use the final minute to compare the boxed dots and have students revise. The dot
 
 @bottom
 
-Trace each double helix. What does it coil around? Label A and B with _supercoiling_ and _nucleosomes_.
+Trace each double helix. What does it coil around? Match A and B to _supercoiling_ and _nucleosomes_.
 
 => appear
 
-*A.* DNA coils around itself (supercoiling).\
-*B.* DNA wraps around histone cores to form nucleosomes.
+*A. Supercoiling* &rarr; DNA coils around itself.\
+*B. Nucleosomes* &rarr; DNA wraps around histone cores.
 
 @citation
 
@@ -230,10 +239,10 @@ Recall the circular and linear chromosome drawing on slide 4. Each dark line her
 
 @left
 
-- [*Chromatin*]{color=red} is the DNA and the proteins it is packaged with in a eukaryotic nucleus.
-- A [*nucleosome*]{color=red} has one DNA double helix wrapped around eight [*histones*]{color=red}.
-- Nucleosomes help chromatin fold into fibers.
-- About how many turns does DNA make around the histone core?
+- [*Chromatin*]{color=red} = DNA + associated proteins in a eukaryotic nucleus
+- [*Nucleosome*]{color=red} = DNA wrapped around eight [*histones*]{color=red}
+- Nucleosomes help chromatin fold.
+- Trace the DNA. About how many turns?
 
 => appear
 
@@ -249,7 +258,7 @@ Voss Lab, Protein Structure Animator ([CC BY 4.0](https://creativecommons.org/li
 
 @speaker-notes
 
-Pause for students to trace the gold and orange strands. Both arcs belong to the same DNA double helix. It makes about 1.65 turns around the histone core. The camera tips around the fixed structure.
+Pause for students to trace the gold and orange strands. Both arcs belong to the same DNA double helix. It makes about 1.65 turns around the histone core. The camera tips around the fixed structure. Linker DNA joins the nucleosomes in a chain that can fold further.
 
 === layout: stacked-panels
 
@@ -279,20 +288,23 @@ Point from G1 to G2. The single DNA double helix is copied in S phase. Each sist
 
 @body
 
-*Order these by scale in the classic model.* Start with the smallest.
+*Classic model* &middot; order from smallest to largest.
 
 Nucleosome, condensed chromatid, double helix, looped domain, chromatin fiber, metaphase sister pair.
 
-*Predict what changes after S phase.* The same two sister chromatids condense. Does the DNA amount change? How easily can a protein reach the marked site if it packs more tightly? Explain both predictions.
+*G2 &rarr; metaphase* &middot; same two sisters, tighter packing.
+
+Does DNA amount change? Predict protein access at the marked site. Explain both.
 
 => appear
 
-- Double helix &#8594; nucleosome &#8594; fiber &#8594; looped domain &#8594; chromatid &#8594; sister pair. The classic model proposes a regular fiber. Real chromatin can pack in other ways.
-- DNA amount stays the same. The site may be harder to reach if nearby DNA or proteins block it.
+- Double helix &rarr; nucleosome &rarr; fiber &rarr; loop &rarr; chromatid &rarr; sister pair
+- The classic model proposes a regular fiber. Actual packing varies.
+- Same DNA amount. Tighter packing may block access to the site.
 
 @speaker-notes
 
-Point to the same locus in G2 and at metaphase on the previous drawing. Give 90 seconds to order the terms and write both predictions with reasons. In the next 90 seconds, take 60 to compare or check your reasoning alone, then reveal. Use 30 seconds to check the answer and revise. Ask students who swap the fiber and loops what the loops are made of in this model. Have students who infer more DNA count the chromatids in the two views. The locus mark tracks the same site. It does not show whether a protein can reach it.
+Point to the same locus in G2 and at metaphase on the previous drawing. Give 90 seconds to order the terms and write both predictions with reasons. In the next 90 seconds, take 60 to compare or check your reasoning alone, then reveal. Use 30 seconds to check the answer and revise. Ask students who swap the fiber and loops what the loops are made of in this model. Have students who infer more DNA count the chromatids in the two views. The locus mark tracks the same site. Nearby DNA or proteins may block access. Ask what we'd have to observe to tell whether a protein could reach the site.
 
 === layout: one-panel
 
@@ -300,9 +312,9 @@ Point to the same locus in G2 and at metaphase on the previous drawing. Give 90 
 
 @body
 
-- The chromosome was already copied. DNA amount stayed the same because no DNA synthesis took place between observations.
-- The classic model packs the same DNA into nucleosomes, fibers, and looped domains.
-- Compaction can change DNA access. It does not add DNA.
+- *G2 &rarr; metaphase* &middot; no DNA synthesis, same DNA amount
+- *Classic model* &middot; nucleosomes &rarr; fibers &rarr; loops
+- *Tighter packing* &middot; access can change
 
 @speaker-notes
 
@@ -314,15 +326,13 @@ Ask students to use the timing to revise their reason. DNA amount can double ear
 
 @body
 
-A cell can copy DNA during S phase. The amount of DNA increases.
-
-After replication, chromosomes can condense for mitosis. The DNA amount stays the same if the cell makes no more DNA.
-
-Packing can change which stretches of DNA proteins can reach. Track DNA access separately from DNA amount and chromosome thickness.
+- *S phase* &rarr; more DNA
+- *Condensation for mitosis* &rarr; thicker chromosomes, same DNA amount
+- *Local packing* &rarr; access to DNA can change
 
 @speaker-notes
 
-Which stage tells us when the amount of DNA increased? Use the same chromosome comparison to preview 24C. Packing can change access to one region even when DNA amount stays fixed.
+Which stage tells us when the amount of DNA increased? Use the same chromosome comparison to preview 24C. Track three things separately as the chromosome condenses: DNA amount, chromosome thickness, and access at the marked site. Packing can change access to one region while DNA amount stays fixed.
 
 === layout: subsection
 
@@ -394,7 +404,7 @@ Follow the marked DNA from one chromatid down to the double helix. The classic p
 => appear
 [Answer\: E, D, F, A, C, B]{color=red}
 
-=== layout: one-panel
+=== layout: reference
 
 # Study Check: DNA Ends and Packaging
 
@@ -410,9 +420,9 @@ Follow the marked DNA from one chromatid down to the double helix. The classic p
 
 @body
 
-- Telomere repeats buffer genes near linear chromosome ends. Telomerase uses an RNA template to extend the 3&prime; end.
+- Telomere repeats buffer genes at linear ends. Telomerase extends the 3&prime; end using an RNA template.
 - Telomerase is often active in germ cells and can be active in cancer cells.
-- DNA wraps around histones to form nucleosomes. Further packing varies and can change access to DNA.
+- DNA wraps around histones to form nucleosomes. Further packing varies and can change access.
 
 === layout: theend
 

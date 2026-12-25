@@ -18,10 +18,10 @@ color-theme: genetics
 
 @body
 
-- Explain how bread mold experiments linked inherited defects to steps in metabolism.
-- Use growth with different supplements to locate a block in arginine synthesis.
+- Explain how bread mold experiments linked inherited defects to metabolic steps.
+- Use supplement growth patterns to locate a block in arginine synthesis.
 - Explain why the one gene-one enzyme hypothesis changed to one gene-one polypeptide.
-- Trace genetic information from DNA through RNA to protein. Compare where transcription and translation happen in bacteria and eukaryotes.
+- Trace information from DNA to RNA to protein. Compare where transcription and translation happen in bacteria and eukaryotes.
 
 @citation
 
@@ -37,10 +37,10 @@ OpenStax, _Biology 2e_, sections 14.3-14.5 and 15.1-15.5.
 
 @body
 
-- The mold needs arginine to grow.
-- On minimal medium alone, all three mutant classes fail to grow.
-- A supplement *rescues* a mutant if growth returns.
-- Assume a single linear pathway and one blocked region in each class.
+- Growth needs arginine.
+- Minimal medium alone &#8594; all three mutant classes fail to grow.
+- *Rescue* means growth returns with a supplement.
+- Assume one linear pathway and one blocked interval per class.
 
 @speaker-notes
 
@@ -60,9 +60,8 @@ The same mutant may grow with one supplement and fail with another. What does re
 | Ornithine | Grows | Grows | No growth | No growth |
 | Arginine | Grows | Grows | Grows | Grows |
 
-- Put ornithine and citrulline in order before arginine.
+- Order ornithine and citrulline before arginine.
 - Mark the Class II block. Which two rows locate it?
-- Write or type (2 min). Compare or revise alone (1 min).
 
 @citation
 
@@ -70,7 +69,7 @@ Simplified growth patterns from Srb and Horowitz (1944). https://authors.library
 
 @speaker-notes
 
-The table lists the supplements out of pathway order. Pause before the reveal. Ask which rows show that citrulline rescues Class II and ornithine fails to rescue it. Class I's pattern alone leaves the order open. The arginine row alone does too. Give students one minute to compare. Have them mark any revision next to their first answer.
+Give students two minutes to write or type the pathway order and mark the Class II block. Give them one minute to compare or recheck the rows alone, and have them mark any revision next to their first answer. The table lists the supplements out of pathway order. Pause before the reveal. Ask which rows show that citrulline rescues Class II and ornithine fails to rescue it. Class I's pattern alone leaves the order open. The arginine row alone does too.
 
 === layout: one-panel
 
@@ -79,14 +78,14 @@ The table lists the supplements out of pathway order. Pause before the reveal. A
 @body
 
 - Precursor &#8594; ornithine &#8594; citrulline &#8594; arginine
-- Class I is blocked before ornithine.
-- Class II is blocked between ornithine and citrulline.
-- Class III is blocked after citrulline and before arginine.
-- Rescue lets the mold make or obtain arginine. The mutation remains.
+- Class I block before ornithine
+- Class II block between ornithine and citrulline
+- Class III block between citrulline and arginine
+- Growth returns. The mutation remains.
 
 @speaker-notes
 
-Trace Class II from ornithine. Stop at the blocked arrow. Start again at citrulline and follow the arrow to arginine. Each arrow spans an interval between molecules we tested. There may be several steps in one interval. Growth tells us where the pathway stops in this model. We'd need other evidence to identify the gene or its product.
+Trace Class II from ornithine. Stop at the blocked arrow. Start again at citrulline and follow the arrow to arginine. Rescue lets the mold make arginine or obtain it directly from the medium. Each arrow spans an interval between molecules we tested. There may be several steps in one interval. Growth tells us where the pathway stops in this model. We'd need other evidence to identify the gene or its product.
 
 === layout: big-image
 
@@ -96,12 +95,12 @@ Trace Class II from ornithine. Stop at the blocked arrow. Start again at citrull
 
 @caption
 
-Class III is blocked between citrulline and arginine. The figure shows one enzyme per arrow. Each interval may contain several steps.
+Class III block between citrulline and arginine. One arrow may span several steps.
 
 
 @speaker-notes
 
-Use wild type for comparison. Class I is blocked before ornithine. Class II is blocked between ornithine and citrulline. Class III is blocked between citrulline and arginine.
+Use wild type for comparison. Class I is blocked before ornithine. Class II is blocked between ornithine and citrulline. Class III is blocked between citrulline and arginine. The drawing shows one enzyme per arrow. Rescue only locates an interval, which may contain several steps.
 
 === layout: one-panel
 
@@ -109,15 +108,15 @@ Use wild type for comparison. Class I is blocked before ornithine. Class II is b
 
 @body
 
-- A &#8594; B &#8594; C. The cell needs C to grow.
+A &#8594; B &#8594; C. Growth needs C.
 
 {table-style=standard}
 | Supplement | None | A | B | C |
 | --- | --- | --- | --- | --- |
 | Mutant X grows | No | No | Yes | Yes |
 
-- Individual (2 min): identify the blocked conversion. Explain why B and C rescue, but A does not.
-- Compare or revise on your own (2 min): explain how a supplement bypasses the block. Keep your first arrow.
+- Mark the blocked arrow. Explain each supplement result.
+- Show how a supplement bypasses the block.
 
 @citation
 
@@ -125,7 +124,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Have viewers pause. Ask students to circle the first molecule that rescues growth and draw the blocked arrow. Ask partners why growth with B tells us more than growth with C alone. If someone places the block at B -> C, ask how the mutant could grow with B.
+Have viewers pause. Give students two minutes on their own to mark the block and explain the results. Take two more minutes to compare or recheck alone. Ask students to circle the first molecule that rescues growth and show the bypass. Keep the first arrow and mark any revision beside it. Ask why growth with B tells us more than growth with C alone. If someone places the block at B -> C, ask how the mutant could grow with B.
 
 === layout: one-panel
 
@@ -133,20 +132,26 @@ Have viewers pause. Ask students to circle the first molecule that rescues growt
 
 @body
 
-- Mutant X is blocked at A -> B. B and C bypass the block. A cannot.
-- Rescue with B shows conversion B -> C still works.
-- Growth locates the functional block. We need other evidence to identify the gene and what it encodes.
+- Mutant X block at A &#8594; B
+- B and C bypass the block. A still needs the blocked step.
+- Rescue with B shows B &#8594; C works.
+- Growth locates the block. Identifying the gene or product takes other evidence.
 
 === layout: two-panels
 
-# From Inherited Traits to Pathway Steps
+# Did the Block Run in the Family?
 
 @left
 
-- Mendel used pea crosses to infer heritable factors.
-- Garrod connected inherited alkaptonuria with metabolism.
-- Beadle and Tatum linked inherited defects in bread mold to metabolism.
-- Srb and Horowitz used arginine rescue to order pathway landmarks.
+*Mold model* Class II &times; wild type. The pea cross is diploid.
+
+8 haploid offspring per set, same conditions. 4 grow without supplements. 4 grow with citrulline and fail with ornithine.
+
+What supports inheritance? Where is the block? Give evidence for both.
+
+=> appear
+
+The 4&#8211;4 split supports inheritance. Citrulline rescues and ornithine fails. The block lies between them.
 
 @right
 
@@ -154,7 +159,7 @@ Have viewers pause. Ask students to circle the first molecule that rescues growt
 
 @speaker-notes
 
-Give each example one sentence. In alkaptonuria, the breakdown of homogentisic acid is impaired. That lets it build up. Connect the historical experiments. Remind students that each arrow may cover more than one enzyme step.
+Before students write, point to the pea diagram and say it shows a diploid cross. The mold example uses haploid offspring. Give 30 seconds to write or type two claims with their observations, then 15 seconds to compare or check which observation each claim uses. Click for the key and give 15 seconds to revise. If someone uses rescue to argue that the defect is inherited, have them point to the split among offspring in the same environment. Each group of eight consists of the haploid products of one meiosis and a subsequent mitosis. Use one sentence to connect Mendel's crosses, Garrod's inherited metabolic disorder, Beadle and Tatum's bread mold genetics, and the arginine rescue work of Srb and Horowitz. The mold cross is a teaching model.
 
 === layout: two-panels
 
@@ -166,13 +171,15 @@ Give each example one sentence. In alkaptonuria, the breakdown of homogentisic a
 
 @right
 
-Why did *one gene&#8211;one enzyme* change to *one gene&#8211;one polypeptide*? Use both examples.
+*One gene&#8211;one enzyme* &#8594; *one gene&#8211;one polypeptide*
+
+What did each example change?
 
 => appear
 
-- The oxygen carrier is a protein with a job other than catalysis.
-- Two genes specify two chains of one enzyme. Each gene specifies a polypeptide.
-- Some genes make functional RNA as their product.
+- The oxygen carrier has a noncatalytic job.
+- Two genes &#8594; two chains &#8594; one enzyme
+- Some genes yield functional RNA.
 
 @speaker-notes
 
@@ -187,9 +194,9 @@ Give 25 seconds to write what each example changes. Give 5 seconds to compare wi
 Which example shows that one gene can yield more than one polypeptide?
 
 - A) A mutation in a single gene can result in a defective protein.
-- B) Alkaptonuria results when individuals lack a single enzyme involved in the catalysis of homogentisic acid.
+- B) A missing enzyme for homogentisic acid breakdown causes alkaptonuria.
 - C) Sickle cell anemia involves a hemoglobin variant.
-- D) Different mRNAs from one antibody heavy-chain gene can specify different forms of its polypeptide.
+- D) One antibody heavy-chain gene yields distinct mRNAs for different chain forms.
 
 === layout: one-panel
 
@@ -197,7 +204,13 @@ Which example shows that one gene can yield more than one polypeptide?
 
 @body
 
-*Answer: D.* Alternative splicing can give one antibody heavy-chain gene different mRNAs. Those mRNAs specify different forms of the heavy chain. A, B, and C each describe a defect or variant. We need an example of one gene yielding multiple polypeptides.
+*D. Alternative splicing*
+
+One antibody heavy-chain gene &#8594; different mRNAs &#8594; different heavy-chain forms
+
+@speaker-notes
+
+A, B, and C describe defects or variants. D shows how one gene can yield multiple polypeptides through alternative splicing.
 
 === layout: one-panel
 
@@ -233,11 +246,9 @@ Adjacent genes can be transcribed in opposite directions. Compare their exon-int
 
 @left
 
-- RNA is the intermediate between genes and the proteins for which they code
-- Transcription is the synthesis of RNA under the direction of DNA
-- Transcription produces messenger RNA (mRNA)
-- Translation is the synthesis of a polypeptide, which occurs under the direction of mRNA
-- Ribosomes are the sites of translation
+- Transcription copies DNA information into RNA.
+- Messenger RNA (mRNA) carries the message.
+- Ribosomes translate mRNA into a polypeptide.
 
 @right
 
@@ -249,10 +260,10 @@ Adjacent genes can be transcribed in opposite directions. Compare their exon-int
 
 @body
 
-- *Transcription:* RNA polymerase makes RNA using DNA as a template.
-- *Translation:* a ribosome uses mRNA to make a polypeptide.
-- A ribosome uses rRNA. A tRNA brings an amino acid.
-- Both rRNA and tRNA function as RNA.
+- RNA polymerase transcribes DNA into RNA.
+- A ribosome translates mRNA into a polypeptide.
+- rRNA works in a ribosome.
+- tRNA brings an amino acid.
 
 @speaker-notes
 
@@ -260,18 +271,21 @@ Trace an enzyme in the pathway back to its RNA and DNA. Where would we stop if t
 
 === layout: one-panel
 
-# Can a Ribosome Start Before RNA Is Finished?
+# Ribosomes on an Unfinished Message
 
 @body
 
-- A bacterial ribosome and a new mRNA can meet in the cytoplasm.
-- A eukaryotic nuclear gene is transcribed inside the nucleus.
-- Where can a ribosome begin translating a transcript still attached to its DNA template?
-- Give the place and the reason (30 sec).
+Ribosomes translate an mRNA while RNA polymerase makes it.
+
+A bacterial gene, a eukaryotic nuclear gene, or both?
+
+- Sketch or type both routes from DNA to polypeptide.
+- Label each process, machine, product, and location.
+- Use one location difference to explain your choice.
 
 @speaker-notes
 
-Take a quick private answer on paper or typed. Then show the cell comparison. If students say eukaryotes are slower, ask where the new RNA is. Compare a typical bacterium with a gene in a eukaryotic nucleus.
+Give 40 seconds to sketch or type both routes and choose a cell. Give 10 seconds to compare or check that each arrow names a process and a place. Advance to Where the RNA Goes and give 25 seconds for the explanation and a correction. Use one quick terminology pass over Transcription and Translation and The RNA Can Be the Product to make room. If someone bases the prediction on speed, ask what separates the RNA being transcribed from the translating ribosomes.
 
 === layout: one-panel
 
@@ -282,12 +296,12 @@ Take a quick private answer on paper or typed. Then show the cell comparison. If
 
 ![Comparison of coupled prokaryotic expression and compartmentalized eukaryotic expression](assets/lect19b-genes/gene19-prok-euk-compare.drawn.svg)
 
-- In many bacteria, translation can begin while transcription continues.
-- For a eukaryotic nuclear gene, mRNA processing and export come before cytoplasmic translation.
+- Many bacteria can translate mRNA as it forms.
+- Nuclear pre-mRNA &#8594; processing &#8594; export &#8594; cytoplasmic translation
 
 @speaker-notes
 
-Eukaryotes export processed mRNA from the nucleus before translation.
+Read the two paths. In the bacterial cytoplasm, RNA polymerase transcribes DNA into mRNA and a ribosome translates mRNA into a polypeptide. The ribosome can start on the part already made. For a eukaryotic nuclear gene, RNA polymerase transcribes DNA into pre-mRNA in the nucleus. The cell processes and exports the mRNA, then a ribosome translates it into a polypeptide in the cytoplasm. Have students add a missing process or machine, move a label into the right compartment, or add an export arrow.
 
 === layout: section
 
@@ -330,7 +344,7 @@ Wild type grows with or without supplements. Class I grows with ornithine, citru
 
 ![Molecules A, B, and C connected by enzyme A and enzyme B](assets/lect19b-genes/gene19-two-step-question.drawn.svg)
 
-According to Beadle and Tatum's hypothesis, how many genes are needed for the pathway shown above?
+Use Beadle and Tatum's model. How many genes does this pathway need?
 
 - A) 1
 - B) 2
@@ -349,7 +363,7 @@ According to Beadle and Tatum's hypothesis, how many genes are needed for the pa
 
 Molecule C is the only molecule required for growth.
 
-- Strains mutant for the [gene that encodes enzyme A]{color=red} would grow on medium supplemented with \_\_\_\_\_.
+- A mutation disables the [gene for enzyme A]{color=red}. Add \_\_\_\_\_ to restore growth.
   - A) nutrient A only
   - B) nutrient B only
   - C) nutrient C only
@@ -368,7 +382,7 @@ Molecule C is the only molecule required for growth.
 
 Molecule C is the only molecule required for growth.
 
-- Strains mutant for the [gene that encodes enzyme B]{color=blue} would grow on medium supplemented with \_\_\_\_\_.
+- A mutation disables the [gene for enzyme B]{color=blue}. Add \_\_\_\_\_ to restore growth.
   - A) nutrient A only
   - B) nutrient B only
   - C) nutrient C only
@@ -414,17 +428,19 @@ What is the approximate mean length of the protein-coding region per human prote
 => appear
 - [Answer\: C]{color=red}
 
-=== layout: one-panel
+=== layout: reference
 
 # *Estimate coding-region size*
 
 @body
 
-- Human genome: about 3,000,000,000 bp
-- About 1.2% is protein-coding sequence (roughly 1.1&#8211;1.4%).
+The human genome has about 3,000,000,000 bp. Roughly 1.1&#8211;1.4% is protein-coding sequence.
+
 - 3,000,000,000 bp &#215; 1.2% = 36,000,000 protein-coding bp
-- Divide by about 20,000 protein-coding genes.
-- [&#8594; about 1,800 protein-coding bp per gene]{color=red} (rough mean coding-region estimate; introns are excluded)
+- 36,000,000 protein-coding bp / about 20,000 protein-coding genes
+- [&#8594; about 1,800 protein-coding bp per gene]{color=red}
+
+This estimates mean coding-region length. Leave introns out.
 
 @speaker-notes
 
@@ -436,9 +452,9 @@ About 1.2% of the human genome is protein-coding sequence. Divide the number of 
 
 @left
 
-- Gene span counts every base from the first to the last annotated base, including any introns.
-- The dystrophin gene spans about 2.2 million bp. Most of its span is intronic.
-- The plot shows three examples from the human reference genome. Each tick marks a tenfold increase.
+- Gene span runs from first to last annotated base, including introns.
+- Dystrophin spans about 2.2 million bp, mostly introns.
+- Three human reference genes. Each tick marks a tenfold increase.
 
 @right
 
@@ -496,10 +512,10 @@ After processing, mRNA leaves the nucleus. A ribosome translates it into a polyp
 
 @body
 
-- A supplement downstream of a block can restore growth. Class II mold can make arginine when citrulline bypasses its block.
-- Rescue patterns link mutations to blocked intervals in a linear pathway. Identifying the gene or its product takes other evidence.
-- Genes can specify functional RNAs or polypeptides. Some proteins contain several polypeptides.
-- DNA -> RNA -> protein shows the usual flow of genetic information.
+- A downstream supplement can restore growth. Citrulline bypasses the Class II block so the mold can make arginine.
+- Rescue links mutations to blocked intervals in a linear pathway. Identifying the gene or product takes other evidence.
+- Genes can specify functional RNAs or polypeptides. Some proteins contain several chains.
+- DNA &#8594; RNA &#8594; protein is the usual flow of genetic information.
 
 === layout: theend
 

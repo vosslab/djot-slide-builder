@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Name the cell or tissue of origin for each major cancer class.
+- Name the cell or tissue each major cancer class starts in.
 - Classify examples as carcinomas, sarcomas, lymphomas, or leukemias.
 - Distinguish an incidence rate per 100,000 people from a case count. Explain why the rate alone cannot give the total.
 
@@ -28,16 +28,16 @@ color-theme: genetics
 
 @body
 
-Fictional teaching case, observation 3.
+Fictional case, observation 3
 
-- Current site: the lineage is growing in the liver.
-- Origin record: its ancestors were cells from the colon's epithelial lining.
+- *Current site* — Growing in liver
+- *Origin* — Colon epithelial lining
 
-Which clue tells you what kind of cancer it is? Write *current site* or *origin* and circle the deciding words (30 s).
+Which clue tells you the cancer type? Write your choice. Circle the deciding words.
 
 @speaker-notes
 
-Pause before advancing. A student might choose 'liver' because the growth is there now. Ask them to point to the evidence that describes the first cells in the lineage.
+Give students 30 seconds to write before advancing. A student might choose 'liver' because the growth is there now. Ask them to point to the evidence that describes the first cells in the lineage.
 
 === layout: one-panel
 
@@ -48,14 +48,14 @@ Pause before advancing. A student might choose 'liver' because the growth is the
 {table-style=standard}
 | Class | Begins in |
 | --- | --- |
-| Carcinoma | Epithelial cells: linings and glands |
-| Sarcoma | Connective or supporting tissue: bone and muscle |
+| Carcinoma | Epithelial cells (linings, glands) |
+| Sarcoma | Connective or supporting tissue (bone, muscle) |
 | Leukemia | Blood-forming tissue |
 | Lymphoma | Lymphocytes, often in lymphatic tissue |
 
-A cancer's *site* tells us where we find it. Its *cell or tissue of origin* tells us its class.
+*Site* — Where we find it. *Origin* — What cells it started in.
 
-For example, a lung tumor can have different origins. The organ name alone does not classify it.
+Tumors found in the lung can have different origins.
 
 @citation
 
@@ -67,20 +67,22 @@ For example, a lung tumor can have different origins. The organ name alone does 
 
 @left
 
-- A. Malignant cells line a breast duct.
-- B. Tumor cells formed bone matrix in bone.
-- C. Abnormal blood-forming cells multiply in marrow.
-- D. A clone of B lymphocytes grows in a lymph node.
+- A. Malignant cells arise in a breast duct lining
+- B. Tumor cells make bone matrix in bone
+- C. Abnormal blood-forming cells multiply in marrow
+- D. B lymphocyte clone grows in a lymph node
 
 @right
 
-- E. Tumor cells form glands in colon lining.
-- F. Malignant cells arise in a bronchial epithelial lining.
-- G. A malignant tumor begins in fibrous connective tissue.
+- E. Tumor cells form glands in colon lining
+- F. Malignant cells arise in bronchial epithelium
+- G. Malignant tumor starts in fibrous connective tissue
 
-Choose a class for each on your own (2 min). Compare with a partner or reread the clues (2 min). Revise one answer and give a reason (1 min).
+Classify A–G. Which words give the origin? Which give only a site?
 
-Which words identify cell or tissue origin? Which only name a place?
+@speaker-notes
+
+Give 2 minutes to classify alone, 2 minutes to compare with a partner or reread the clues, and 1 minute to revise one answer and give a reason.
 
 === layout: one-panel
 
@@ -88,11 +90,15 @@ Which words identify cell or tissue origin? Which only name a place?
 
 @body
 
-- A, E, F: *Carcinoma* (duct, colon gland, or bronchial epithelium).
-- B, G: *Sarcoma* (bone-forming or fibrous connective tissue).
-- C: *Leukemia* (blood-forming cells).
-- D: *Lymphoma* (B lymphocytes).
-- *Case note 3:* The liver growth is a metastatic carcinoma from colon epithelium.
+{table-style=standard}
+| Records | Class | Origin clue |
+| --- | --- | --- |
+| A, E, F | Carcinoma | Duct, colon gland, bronchial epithelium |
+| B, G | Sarcoma | Bone-forming or fibrous connective tissue |
+| C | Leukemia | Blood-forming cells |
+| D | Lymphoma | B lymphocytes |
+
+*Case note 3.* Carcinoma from colon epithelium has spread to the liver.
 
 @speaker-notes
 
@@ -113,7 +119,7 @@ Have students add the last line to their case notes after checking the seven ans
 
 U.S. rates per 100,000, 2013-2017. Projected invasive cases, 2021.
 
-Mark the groups, years, and rate unit. Why can't the breast cancer rate give the 2021 total? Use the group, years, and age mix.
+Mark the groups, years, and rate unit. Why can't the breast rate give the 2021 total? Use the group, years, and age mix.
 
 @citation
 
@@ -129,9 +135,10 @@ Have students write a reason during the table comparison. Ask them to point to t
 
 @body
 
-- The female breast rate is 126.0 per 100,000 females in 2013-2017. The lung and bronchus rate uses both sexes.
-- The age-adjusted rate uses a standard age mix. The projected count estimates the 2021 total.
-- To estimate that total from rates, use the 2021 rates and population sizes for each age group of U.S. females.
+- *Breast rate* — 126.0 per 100,000 females, 2013–2017
+- *Lung and bronchus rate* — Both sexes
+- *Age adjustment* — Standard age mix
+- *2021 projection* — Estimated total. Use 2021 rates and population sizes by age for U.S. females.
 
 @speaker-notes
 
@@ -143,8 +150,8 @@ Ask students to revise their explanation. Check for U.S. females, 2013-2017 for 
 
 @body
 
-- The cell or tissue of origin identifies the cancer class, even after the cancer spreads.
-- Incidence measures new diagnoses. A case count gives a total for a group and time period. An age-adjusted rate per 100,000 people helps compare groups with different age distributions.
+- Class comes from the cells or tissue of origin, even after spread.
+- Incidence measures new diagnoses. Counts give totals by group and period. Age-adjusted rates per 100,000 help compare groups with different age mixes.
 
 === layout: one-panel
 
@@ -158,7 +165,7 @@ Use the historical incidence and mortality tables to compare dates, groups, and 
 
 In class, close on Key Takeaways. These next pages are for independent reading and review.
 
-=== layout: one-panel
+=== layout: reference
 
 # Counts and Rates Answer Different Questions
 
@@ -170,7 +177,7 @@ In class, close on Key Takeaways. These next pages are for independent reading a
 
 *Incidence* measures new diagnoses. *Mortality* measures deaths.
 
-The next two tables compare historical U.S. rates with projected 2021 case and death counts. They use different years and units; each table gives its dates and denominator.
+The incidence and mortality tables compare historical U.S. rates with projected 2021 counts. Check each table for the dates and denominator.
 
 === layout: one-panel
 
@@ -207,11 +214,13 @@ The article appeared in the January 2021 print issue. The age-adjusted death rat
 
 @right
 
-Localized cancer is found only where it began. At the distant stage, cancer has spread to a distant part of the body.
+*Localized* — Found only where it began
 
-Evidence check: How does the distant-stage estimate compare with the localized estimate? Give one reason the all-stage value falls between them.
+*Distant* — Spread to a distant part of the body
 
-*Reasoning:* The all-stage estimate combines people diagnosed at different stages. An individual prediction would require more information.
+Compare the two estimates. Why does the all-stage value fall between them?
+
+The all-stage estimate combines diagnoses at different stages. Individual predictions need more information.
 
 @citation
 
@@ -221,7 +230,7 @@ Siegel et al., _CA Cancer J Clin._ 2021;71:7-33. doi:10.3322/caac.21654.
 
 Relative survival compares observed survival with expected survival in a similar general population.
 
-=== layout: one-panel
+=== layout: reference
 
 # When Does the Clock Start?
 
@@ -241,10 +250,11 @@ Relative survival compares observed survival with expected survival in a similar
 
 @body
 
-- Inherited variants can alter the starting conditions in a cell. Some inherited variants in *BRCA1* or *BRCA2* are examples.
-- DNA damage from some exposures can add variation over time.
-- Some infections change cell regulation or promote long-lasting inflammation.
-- These influences can affect risk across populations. A risk factor by itself cannot identify why an individual tumor developed.
+- **Inherited variants** &nbsp; Some variants in *BRCA1* or *BRCA2*
+- **Exposures** &nbsp; DNA damage can add variation over time
+- **Some infections** &nbsp; Changes in cell regulation or lasting inflammation
+
+A risk factor can change population risk. Identifying the cause of one tumor takes more evidence.
 
 @citation
 
@@ -252,7 +262,7 @@ Relative survival compares observed survival with expected survival in a similar
 
 @speaker-notes
 
-Connect DNA damage from exposures to the mutation unit. Inherited variants are already present before a tumor lineage starts. Our case began in the colon epithelium and spread to the liver. We've also seen what its cells did in the dishes. The cause is still unknown. Ask what evidence would help us identify it.
+Connect DNA damage from exposures to the mutation unit. Inherited variants are already present before a tumor lineage starts and can change the cell's starting conditions. Our case began in the colon epithelium and spread to the liver. We've also seen what its cells did in the dishes. The cause is still unknown. Ask what evidence would help us identify it.
 
 === layout: two-panels
 
@@ -260,10 +270,13 @@ Connect DNA damage from exposures to the mutation unit. Inherited variants are a
 
 @left
 
-- Some APC variants can increase colorectal cancer risk.
-- Each bar shows the % of sampled people with that cancer type who had at least one rare germline protein-truncating variant in one of 114 cancer susceptibility genes.
-- Which cancer groups have the highest and lowest percentages?
-- Does a percentage give one person's cancer risk?
+Some APC variants can increase colorectal cancer risk.
+
+*Each bar* &nbsp; % of sampled cases of that cancer type with at least one qualifying variant
+
+*Qualifying variant* &nbsp; Rare, germline, protein-truncating, in one of 114 cancer susceptibility genes
+
+Which groups rank highest and lowest? Can a bar tell you one person's cancer risk?
 
 @right
 
@@ -322,13 +335,17 @@ Compare when the two curves peak. Cigarette consumption and cancer deaths use di
 
 @body
 
-In 1911, Peyton Rous found that material from a chicken sarcoma could still cause tumors after intact cells were removed.
-
-The result supported a transmissible agent. Later work identified a virus. The experiment changed the kinds of explanations scientists considered for some cancers.
+- 1911. Peyton Rous removed intact cells from chicken sarcoma material.
+- The cell-free material still caused tumors.
+- Evidence for a transmissible agent. Later work identified a virus.
 
 @citation
 
 [Peyton Rous, A Sarcoma of the Fowl, 1911](https://doi.org/10.1084/jem.13.4.397).
+
+@speaker-notes
+
+The experiment changed the kinds of explanations scientists considered for some cancers.
 
 === layout: two-panels
 
@@ -361,9 +378,10 @@ The result supported a transmissible agent. Later work identified a virus. The e
 
 @right
 
-- Top: breast tissue with ducts and lobules. Bottom: basal-like breast cancer.
-- Find a boundary around an organized cluster of cells in the top image. How does the pattern change in the bottom image?
-- These views come from different specimens. A time series would answer how one lineage changed.
+- *Top* — Breast ducts and lobules
+- *Bottom* — Basal-like breast cancer
+- Trace a boundary around a cluster at the top. How does the pattern differ below?
+- Different specimens. A time series could track changes in one lineage.
 
 @citation
 
@@ -375,9 +393,9 @@ The result supported a transmissible agent. Later work identified a virus. The e
 
 @left
 
-- In 1951, cells from Henrietta Lacks' cervical cancer became the HeLa cell line.
-- HeLa cells can keep dividing for many generations in culture. Researchers began using them widely.
-- Fluorescent labels show DNA (cyan), microtubules (green), and the Golgi (orange).
+- 1951 — HeLa line from Henrietta Lacks' cervical cancer
+- Many generations of division in culture. Widely used in research.
+- DNA (cyan), microtubules (green), Golgi (orange)
 
 @right
 
@@ -393,7 +411,7 @@ The result supported a transmissible agent. Later work identified a virus. The e
 
 @left
 
-In 1951, cells from Henrietta Lacks' cervical cancer were taken for research without her knowledge or consent. The HeLa cell line later became widely used in research.
+In 1951, researchers took cells from Henrietta Lacks' cervical cancer. She did not know or consent. HeLa cells became widely used in research.
 
 What information should be shared with people whose cells are used in research? What could affect their families?
 

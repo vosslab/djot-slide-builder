@@ -27,7 +27,7 @@ Teach the case and follow the live route. Leave the extra examples for study.
 - Distinguish Bacteria and Archaea. Identify common bacterial shapes and habitats.
 - Use cell-wall structure to predict a Gram stain result.
 - Match capsules, fimbriae, sex pili, and flagella to their functions.
-- Classify bacteria by energy and carbon sources. Describe how bacteria organize their DNA.
+- Classify bacteria by energy and carbon sources. Describe bacterial DNA organization.
 
 @citation
 
@@ -49,15 +49,14 @@ OpenStax, _Biology 2e_, sections 22.1-22.3 and 22.5.
 
 @right
 
-A bacterium moves through water. Its cell has the structure shown here.
+Bacterium moving through water
 
-Which part could move the cell? Can this image tell us where the cell gets its carbon?
-
-Write or type a claim and one limit (1 min). Compare or reconsider (1 min).
+- Which part could move it?
+- Does the drawing reveal its carbon source?
 
 @speaker-notes
 
-The drawing shows what a flagellum looks like. We are told that this cell moves. The motor turns the filament, which could explain that movement. The drawing gives us no evidence about the cell's carbon source. Save that question until after the break. The names and matching task come later.
+Give students 1 min to write or type a claim and one limit. Give 1 min to compare with a partner or recheck on their own. Point from the motor through the hook to the filament. The motor turns the filament, which could explain how this cell moves. Ask students to point to any carbon clue in the drawing. Save the carbon question until after the break. The names and matching task come later.
 
 
 
@@ -80,10 +79,17 @@ The drawing shows what a flagellum looks like. We are told that this cell moves.
 
 @body
 
-- Bacteria and archaea live in many habitats, including places too acidic, salty, cold, or hot for many other organisms
-- Prokaryotic cells are usually microscopic, but they are abundant across Earth's habitats
-- Prokaryotes are diverse. Many species still haven't been described.
-- Prokaryotes belong to two domains\: Bacteria and Archaea.
+{table-style=comparison}
+| Prokaryotic domain | Cell-wall clue |
+| --- | --- |
+| Bacteria | Peptidoglycan in most walls |
+| Archaea | Pseudomurein in some walls |
+
+Both domains span ordinary and extreme habitats.
+
+@speaker-notes
+
+The wall clue is useful even when we know little about a cell's shape or habitat. Prokaryotes are usually microscopic, abundant, and diverse. Many species are still undescribed. Both domains include organisms that tolerate conditions too acidic, salty, cold, or hot for many other organisms.
 
 
 
@@ -93,11 +99,11 @@ The drawing shows what a flagellum looks like. We are told that this cell moves.
 
 @left
 
-- Bacteria are extremely diverse, and we do not know how many species there are
-- They live in soil, water, and air, and inside animals
-  - smaller than eukaryotic cells
-  - no membrane-bound nucleus. Their DNA lies in a nucleoid region.
-- Their genetic diversity is vast
+- Soil, water, air, and animal hosts
+- Usually smaller than eukaryotic cells
+- DNA in a nucleoid
+- No membrane-bound nucleus
+- Wide genetic diversity
 
 @right
 
@@ -107,15 +113,26 @@ The drawing shows what a flagellum looks like. We are told that this cell moves.
 
 [OpenStax, _Microbiology_, Fig. 1.13](https://openstax.org/books/microbiology/pages/1-3-types-of-microorganisms) (CC BY-NC-SA 4.0). Free at openstax.org.
 
+@speaker-notes
+
+Point across the shape diagrams and their micrographs. These are examples of visible diversity. We still don't know how many bacterial species there are. Point out the word nucleoid. The DNA occupies a region of the cell.
 
 
 === layout: one-panel
 
 @body
 
-- Most prokaryotes are single cells, though some form colonies
-- Most prokaryotic cells are 0.5&#8211;5 &#181;m across. Many eukaryotic cells are 10&#8211;100 &#181;m across.
-- Prokaryotic cells come in many shapes
+{table-style=comparison}
+| Cells | Size across |
+| --- | --- |
+| Most prokaryotic cells | 0.5&#8211;5 &#181;m |
+| Many eukaryotic cells | 10&#8211;100 &#181;m |
+
+Most prokaryotes are single cells. Some form colonies.
+
+@speaker-notes
+
+Use the two ranges to compare sizes. Remind students that prokaryotic cells can have many shapes, even within the same size range.
 
 
 
@@ -127,7 +144,7 @@ The drawing shows what a flagellum looks like. We are told that this cell moves.
 
 @caption
 
-The two steps from 100 nm to 10 &micro;m look the same on this scale. By what factor does size change at each step?
+100 nm &#8594; 1 &micro;m &#8594; 10 &micro;m. What is the factor per step?
 
 @citation
 
@@ -145,13 +162,12 @@ Ask students to explain their answer. The first step is 100 nm to 1 micrometer. 
 
 @left
 
-- Scientists classify bacteria by
-  - shape
-  - environment
-  - staining
-  - cellular structure
-  - energy sources
-  - genetics
+- Shape
+- Habitat
+- Stain
+- Cell structures
+- Energy source
+- DNA
 
 @right
 
@@ -193,7 +209,7 @@ David Gregory and Debbie Marshall, Wellcome Collection (CC BY 4.0).
 
 @right
 
-The two cutaways show different shapes and shared internal structures. The drawings are not to scale.
+Different shapes. Shared internal structures. Schematic, not to scale.
 
 @citation
 
@@ -207,18 +223,17 @@ Original teaching illustration.
 
 @left
 
-- Three common bacterial shapes
-  - *spherical* (cocci)
-  - *rod-shaped* (bacilli)
-    - Rod-shaped cells can be oval, tapered, or curved.
-  - *spiral*
-    - Spirochetes are long, flexible spiral cells that twist as they move. Some cause Lyme disease.
+- *Cocci* (spheres)
+- *Bacilli* (rods)
+- *Spiral* forms
 
 @right
 
 ![Paired cocci, a bacillus, and curved or spiral forms](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/teaching-bacterial-shapes-native.svg)
 
-These drawings show examples. Shape and grouping vary among species.
+@speaker-notes
+
+Point to one example of each shape. Rods can be oval, tapered, or curved. Spirochetes are long, flexible spirals that twist as they move. Some cause Lyme disease. Shape and grouping vary among species.
 
 
 
@@ -246,7 +261,7 @@ These drawings show examples. Shape and grouping vary among species.
 
 @right
 
-Compare the spheres, straight rods, curved rods, and spirals.
+Compare spheres, straight rods, curved rods, and spirals.
 
 @citation
 
@@ -263,7 +278,12 @@ Original teaching illustration.
 
 @right
 
-Cells with similar basic shapes can appear singly, in pairs, chains, or clusters.
+Same basic shape, different arrangements
+
+- Single cells
+- Pairs
+- Chains
+- Clusters
 
 @citation
 
@@ -297,11 +317,18 @@ Original teaching illustration.
 
 @body
 
-- Some prokaryotes live in extreme environments
-  - Halophiles thrive in high salt concentrations that dehydrate many other cells.
-  - Thermophiles thrive at high temperatures.
-- _Deinococcus radiodurans_ is known for its resistance to radiation.
-- Some enzymes from extremophiles stay active under conditions that damage many other enzymes. That makes them useful in biochemistry.
+{table-style=comparison}
+| Group or example | Response |
+| --- | --- |
+| Halophiles | Thrive in high salt |
+| Thermophiles | Thrive at high temperatures |
+| _Deinococcus radiodurans_ | Tolerates high radiation |
+
+Some extremophile enzymes stay active under extreme conditions.
+
+@speaker-notes
+
+Halophiles thrive at salt concentrations that dehydrate many other cells. Thermophiles thrive at high temperatures. Treat radiation resistance as a different kind of stress tolerance. Enzymes that stay active when many others are damaged are useful in biochemistry.
 
 
 
@@ -311,8 +338,12 @@ Original teaching illustration.
 
 @left
 
-- Historical mean salinity was about 25% in Gunnison Bay to the north and 12% in Gilbert Bay to the south.
-- Pigments from halophiles and algae can make the water look pink.
+Historical mean salinity
+
+- Gunnison Bay (north) about 25%
+- Gilbert Bay (south) about 12%
+
+Possible pink pigments from halophiles and algae
 
 @right
 
@@ -346,15 +377,16 @@ NASA, ISS040-E-043230, via USGS (public domain).
 
 @body
 
-Great Salt Lake's north basin is salty and can appear pink. Pigments from salt-tolerant microbes and algae can contribute to its color.
+Great Salt Lake's north basin
 
-What does the color suggest about the community? What can it *not* tell us about which species are present?
+- High salt, pink water
+- Possible pigments from salt-tolerant microbes and algae
 
-Write or type one claim and one limit (1 min). Compare or reconsider (1 min), then revise.
+What does the pink color suggest about the community? Can it identify species?
 
 @speaker-notes
 
-Pigments in the community could explain the pink color. The photo can't tell us which species are there or how much color each contributes. Treat the examples of pigment sources as background. Ask students to revise their claim.
+Give students 1 minute to write or type a claim and a limit. Give them another minute to compare or reconsider. Pigments in the community could explain the pink color. The photo can't tell us which species are there or how much color each contributes. Treat the examples of pigment sources as background. Ask students to revise their claim.
 
 === layout: big-image
 
@@ -364,7 +396,7 @@ Pigments in the community could explain the pink color. The photo can't tell us 
 
 @caption
 
-*Do Bacteria and Archaea Peak at the Same Depth?* In (a), trace the longest upper and lower bars to the depth axis. Write each depth (75 s).
+*Do Bacteria and Archaea Peak at the Same Depth?* In (a), find the depths of the longest upper and lower bars.
 
 @citation
 
@@ -374,7 +406,7 @@ Tassi et al. (2018), [PLOS ONE, Fig. 4](https://doi.org/10.1371/journal.pone.019
 
 Switch from the Great Salt Lake photo to Lake Averno in Italy, where researchers counted bacteria and archaea at different depths. Use the left plot, panel (a). Read the depth axis aloud from top to bottom, starting at the surface. Each sample has an upper teal bar for bacteria and a lower orange bar for archaea. The length shows millions of cells per mL. Trace a pair from the shared edge of its bars back to the depth axis. Read the text description if needed.
 
-Give students 75 seconds to answer privately. Give them 75 seconds to compare with a partner or recheck solo, then revise. Have them point to the two bars they chose.
+Give students 75 seconds to trace the longest upper and lower bars to the depth axis and write both depths privately. Give them 75 seconds to compare with a partner or recheck solo, then revise. Have them point to the two bars they chose.
 
 === layout: big-image
 
@@ -387,7 +419,7 @@ arrow: 42 72 48.2 85.1
 
 @caption
 
-*Both Groups Peak at the Bottom Sample.* In Lake Averno, both longest bars are at 34 m. The longer upper bar shows more bacteria per mL there.
+*Both Groups Peak at the Bottom Sample.* Both longest bars at 34 m. More bacteria per mL there.
 
 @citation
 
@@ -434,7 +466,7 @@ Full credits: Jordan River map adapted from UN cartography (public domain); terr
 
 @caption
 
-Thermophiles may live in geothermal habitats like this Yellowstone hot spring.
+Yellowstone hot spring. Possible habitat for thermophiles.
 
 @citation
 
@@ -466,9 +498,8 @@ Photo: Jim Peaco / National Park Service (public domain).
 
 @left
 
-_Thermus thermophilus_ has been found at a deep-sea vent in the Guaymas Basin.
-
-This photo shows a vent on the East Pacific Rise. Identifying microbes at this site requires separate evidence.
+- Guaymas Basin vent sample &#8594; _Thermus thermophilus_
+- East Pacific Rise vent &#8594; photo only
 
 @right
 
@@ -480,7 +511,7 @@ Photo: W. R. Normark and Dudley Foster / USGS (public domain).
 
 @speaker-notes
 
-[Marteinsson et al. (1999)](https://doi.org/10.1007/s007920050123) identified a strain of _Thermus thermophilus_ from a Guaymas Basin vent sample. [Black smoker at 21 degrees north, East Pacific Rise](https://commons.wikimedia.org/wiki/File:BlackSmoker.jpg), W. R. Normark and Dudley Foster, USGS, 1981, U.S. public domain. The classroom image is a 1280 px rendition. The Commons history records an enhanced version. The exact downloaded version is unconfirmed.
+[Marteinsson et al. (1999)](https://doi.org/10.1007/s007920050123) identified a strain of _Thermus thermophilus_ from a Guaymas Basin vent sample. Point to the different site in the photo. Identifying microbes at that site would take another sample. [Black smoker at 21 degrees north, East Pacific Rise](https://commons.wikimedia.org/wiki/File:BlackSmoker.jpg), W. R. Normark and Dudley Foster, USGS, 1981, U.S. public domain. The classroom image is a 1280 px rendition. The Commons history records an enhanced version. The exact downloaded version is unconfirmed.
 
 === layout: two-panels
 
@@ -490,13 +521,13 @@ Photo: W. R. Normark and Dudley Foster / USGS (public domain).
 
 ![NASA satellite view of the Chernobyl plant complex and cooling pond](assets/lect08b-chap_27-microbiol/field-chernobyl.jpg)
 
-Chernobyl in 2009. The micrograph at right comes from a separate study.
+Chernobyl, 2009
 
 @right
 
 ![Fluorescence image of rounded Deinococcus radiodurans cells with orange-stained membranes](assets/lect08b-chap_27-microbiol/deinococcus-floch-fig1a.jpg)
 
-_D. radiodurans_ tolerates high ionizing radiation and repairs severe DNA damage. Scale bar: 2 µm.
+_D. radiodurans_ (separate study, 2 &#181;m bar). Tolerates high ionizing radiation and repairs DNA.
 
 @citation
 
@@ -504,7 +535,7 @@ _D. radiodurans_ tolerates high ionizing radiation and repairs severe DNA damage
 
 @speaker-notes
 
-NASA captured the image on April 28, 2009, and published it on August 5, 2009. Identifying microbes at the site would require separate evidence. The radiation resistance example follows [OpenStax, _Biology 2e_ §22.1](https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity) (CC BY-NC-SA 4.0). Floc'h et al. show live cells with membranes stained with Nile Red; asterisks mark paired cells at different stages of division. Phase numbers overlaid in the published figure are omitted from the extracted image.
+NASA captured the image on April 28, 2009, and published it on August 5, 2009. Identifying microbes at the site would require separate evidence. _D. radiodurans_ can repair severe DNA damage. The radiation resistance example follows [OpenStax, _Biology 2e_ §22.1](https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity) (CC BY-NC-SA 4.0). Floc'h et al. show live cells with membranes stained with Nile Red; asterisks mark paired cells at different stages of division. Phase numbers overlaid in the published figure are omitted from the extracted image.
 
 === layout: two-panels
 
@@ -514,11 +545,21 @@ NASA captured the image on April 28, 2009, and published it on August 5, 2009. I
 
 @right
 
-Different prokaryotes tolerate different stresses. These are three examples.
+Prokaryotes from three new sites. Name each shape and any supported domain.
+
+- Salt water &#8594; spheres, peptidoglycan walls
+- Hot sediment &#8594; rods, pseudomurein walls
+- Freshwater creek &#8594; corkscrews, wall chemistry unknown
+
+Underline the domain clues. Name another ordinary habitat to sample for bacteria.
 
 @citation
 
 Original teaching illustration.
+
+@speaker-notes
+
+Point out that the picture shows examples. The imagined field notes describe separate samples from other sites. Give 35 seconds to record shapes, domains, and another ordinary habitat for bacteria. Give 20 seconds to compare an underlined clue with a partner or recheck solo. Take 15 seconds to debrief and revise. The salt-water cells are cocci in Bacteria (peptidoglycan). The hot-sediment cells are bacilli in Archaea (pseudomurein). The creek cells are spiral and their domain stays open. Accept garden soil or an animal gut as another place to sample. If a student underlined habitat or shape for a domain, have them substitute a wall clue or mark the clue as missing. Bacteria and archaea occur in ordinary and extreme habitats and can share shapes.
 
 
 === layout: section
@@ -531,13 +572,13 @@ Original teaching illustration.
 
 @body
 
-Another bacterium has a thin peptidoglycan layer between an inner and an outer membrane.
+Outer membrane &#8594; thin peptidoglycan &#8594; inner membrane
 
-Is its envelope Gram-positive or Gram-negative? Mark the clue in the description. Write or type your answer (1 min). Compare or reconsider (1 min), then revise.
+Gram-positive or Gram-negative? Mark your clue.
 
 @speaker-notes
 
-Save the answer until after the peptidoglycan and Gram stain slides. The envelope helps us classify the bacterium. It gives no species identification or evidence about the cell's carbon source.
+Give students 1 minute to write or type their answer and 1 minute to compare or reconsider. Then ask them to revise. Save the answer until after the peptidoglycan and Gram stain slides. The envelope helps us classify the bacterium. It gives no species identification or evidence about the cell's carbon source.
 
 
 
@@ -547,9 +588,15 @@ Save the answer until after the peptidoglycan and Gram stain slides. The envelop
 
 @body
 
-- Nearly all prokaryotic cells have a cell wall.
-  - The wall helps maintain cell shape, protects the cell, and prevents it from bursting in a hypotonic environment.
-  - Plant cell walls contain cellulose; fungal cell walls contain chitin.
+Cell walls in nearly all prokaryotes
+
+- Shape and protection
+- Resist bursting in hypotonic surroundings
+
+Other walls
+
+- Plants &#8594; cellulose
+- Fungi &#8594; chitin
 
 
 
@@ -559,9 +606,10 @@ Save the answer until after the peptidoglycan and Gram stain slides. The envelop
 
 @left
 
-- Most *bacterial* cell walls contain *peptidoglycan*, a mesh of sugar strands joined by short peptides.
-- Many antibiotics weaken bacterial walls by interfering with peptidoglycan assembly.
-- *Archaea* lack peptidoglycan. Their cell walls can contain proteins or other polysaccharides.
+- Most bacterial walls &#8594; *peptidoglycan*
+- Sugar strands + short peptide links
+- Many antibiotics block mesh assembly
+- Archaeal walls &#8594; proteins or other polysaccharides
 
 @right
 
@@ -569,7 +617,7 @@ Save the answer until after the peptidoglycan and Gram stain slides. The envelop
 
 @speaker-notes
 
-Trace the alternating sugars along one strand and then trace a peptide cross-link between strands. Lysozyme cuts a sugar bond between NAM and NAG. The schematic simplifies the short peptides and their cross-links.
+Trace the alternating sugars along one strand and then a peptide cross-link between strands. Lysozyme cuts a sugar bond between NAM and NAG. The schematic simplifies the short peptides and their cross-links. Many antibiotics prevent the mesh from forming, which weakens the wall. Archaea lack peptidoglycan.
 
 
 
@@ -579,10 +627,15 @@ Trace the alternating sugars along one strand and then trace a peptide cross-lin
 
 @body
 
-- The *Gram stain* separates bacteria by differences in cell-wall structure.
-- *Gram-positive* bacteria have a thick peptidoglycan layer.
-- *Gram-negative* bacteria have a thinner peptidoglycan layer and an outer membrane.
-  - The outer membrane can contain toxic molecules. It can also make some antibiotics less effective.
+{table-style=comparison}
+| Gram class | Peptidoglycan | Outer membrane |
+| --- | --- | --- |
+| Positive | Thick | Absent |
+| Negative | Thin | Present |
+
+@speaker-notes
+
+Use wall thickness and the outer membrane as the two features for the next diagrams. The outer membrane can contain toxic molecules and reduce the effectiveness of some antibiotics.
 
 
 
@@ -601,10 +654,11 @@ Trace the alternating sugars along one strand and then trace a peptide cross-lin
 
 @left
 
-- [Gram-positive bacteria]{color=#9933FF} retain the purple stain.
-  - [Staphylococcus aureus]{color=#9900FF} (staph infections) and [Streptococcus pneumoniae]{color=#9900FF} (some cases of pneumonia) are Gram-positive.
-- [Gram-negative bacteria]{color=#FF3333} take up the red counterstain, safranin.
-  - [E. coli]{color=#FF3333} is Gram-negative.
+- [Gram-positive &#8594; retains purple]{color=#9933FF}
+  - [_Staphylococcus aureus_]{color=#9900FF}
+  - [_Streptococcus pneumoniae_]{color=#9900FF}
+- [Gram-negative &#8594; takes up safranin]{color=#FF3333}
+  - [_E. coli_]{color=#FF3333}
 
 @right
 
@@ -614,6 +668,9 @@ Trace the alternating sugars along one strand and then trace a peptide cross-lin
 
 Richard Facklam / OpenStax _Microbiology_ (CC BY 4.0).
 
+@speaker-notes
+
+Point out the purple cocci in the _S. aureus_ micrograph. _S. aureus_ can cause staph infections. _S. pneumoniae_ causes some cases of pneumonia. Safranin is the red counterstain.
 
 
 === layout: two-panels
@@ -628,8 +685,9 @@ Dr. W. A. Clark / [CDC PHIL 18441](https://wwwn.cdc.gov/phil/Details.aspx?pid=18
 
 @right
 
-- Purple-stained bacteria are *Gram-positive*. Pink-stained bacteria are *Gram-negative*.
-- This image has no scale bar. We can't tell the cells' size from the display.
+- Purple &#8594; *Gram-positive*
+- Pink &#8594; *Gram-negative*
+- No scale bar &#8594; cell size unknown
 
 
 
@@ -641,7 +699,7 @@ Dr. W. A. Clark / [CDC PHIL 18441](https://wwwn.cdc.gov/phil/Details.aspx?pid=18
 
 ![Cross-sections compare the Gram-positive and Gram-negative cell-envelope layers](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/refresh-wall-comparison-native.svg)
 
-Cross-sections of the cell envelopes. The layers are not to scale.
+Envelope cross-sections (not to scale)
 
 === layout: one-panel
 
@@ -649,11 +707,13 @@ Cross-sections of the cell envelopes. The layers are not to scale.
 
 @body
 
-Thin peptidoglycan lies between two membranes. Predict the Gram class and the final stain color.
+Thin peptidoglycan between two membranes
+
+Predict the Gram class and final stain color.
 
 => appear
 
-*Gram-negative, pink or red.* The thin wall and outer membrane fit a Gram-negative envelope.
+Thin wall + outer membrane &#8594; *Gram-negative, pink or red*
 
 @speaker-notes
 
@@ -671,8 +731,8 @@ Thick peptidoglycan, teichoic acids, and cytoplasmic membrane.
 
 @top-left
 
-- _Actinomycetes_ decompose organic matter in soil.
-- _Mycoplasmas_ lack a cell wall, so Gram staining does not classify them.
+- _Actinomycetes_ &#8594; soil decomposers
+- _Mycoplasmas_ &#8594; no wall, Gram class undetermined by stain
 
 @top-right
 
@@ -680,9 +740,9 @@ Thick peptidoglycan, teichoic acids, and cytoplasmic membrane.
 
 @bottom
 
-- Some _Staphylococcus_ and _Streptococcus_, which can be pathogenic
-- _Bacillus anthracis_, the cause of anthrax
-- _Clostridium botulinum_, the cause of botulism
+- Some _Staphylococcus_ and _Streptococcus_ &#8594; can cause disease
+- _Bacillus anthracis_ &#8594; anthrax
+- _Clostridium botulinum_ &#8594; botulism
 
 
 
@@ -705,10 +765,12 @@ Thick peptidoglycan, teichoic acids, and cytoplasmic membrane.
 
 @right
 
-- _Bartonella henselae_ may cause cat-scratch disease; _Campylobacter_ may cause bloody diarrhea.
-- _Enterobacter_ may cause pneumonia or UTIs; _E. coli_ may cause UTIs, traveler's diarrhea, or neonatal meningitis.
-- _Helicobacter_ may cause gastritis and peptic ulcers; _Salmonella_ may cause typhoid fever or enterocolitis.
-- _Shigella_ may cause dysentery; _Vibrio_ may cause watery diarrhea.
+Possible diseases
+
+- _Bartonella henselae_ (cat-scratch disease), _Campylobacter_ (bloody diarrhea)
+- _Enterobacter_ (pneumonia or UTIs), _E. coli_ (UTIs, traveler's diarrhea, or neonatal meningitis)
+- _Helicobacter_ (gastritis, peptic ulcers), _Salmonella_ (typhoid fever or enterocolitis)
+- _Shigella_ (dysentery), _Vibrio_ (watery diarrhea)
 
 @citation
 
@@ -731,9 +793,16 @@ The schematic shows forms in the examples. Cell shape alone does not establish p
 
 @body
 
-- Many prokaryotes have a *capsule*, a covering made of polysaccharides or proteins.
-- Some prokaryotes have *fimbriae*, short structures that help them attach to surfaces or other cells in a colony.
-- Some *sex pili* connect cells during DNA transfer. Other pili have different functions.
+{table-style=comparison}
+| Structure | Function |
+| --- | --- |
+| Hydrated capsule | Can slow drying |
+| Short fimbriae | Attach to surfaces or cells |
+| Sex pilus | Connects cells during DNA transfer |
+
+@speaker-notes
+
+Start at the surface and work outward. Many prokaryotes have a capsule of polysaccharides or proteins. When hydrated, it can protect the cell against drying. Fimbriae can also attach cells to one another in a colony. Some pili connect cells during DNA transfer. Other pili have other jobs.
 
 
 
@@ -745,7 +814,7 @@ The schematic shows forms in the examples. Cell shape alone does not establish p
 
 @caption
 
-These short filaments help _Porphyromonas gingivalis_ attach. The original scale bar is *200 nm*.
+_Porphyromonas gingivalis_ fimbriae &#8594; attachment (*200 nm* bar)
 
 @citation
 
@@ -765,7 +834,7 @@ The arrows point to thin filaments on a mutant that overexpresses PGN_1808. The 
 
 @caption
 
-The reference bar in this drawing is *1 &#181;m*. How many nanometers is that? Compare it with the *200 nm* bar in the previous micrograph. Can you tell an object's real size from its width on screen alone?
+Drawing bar *1 &#181;m*, previous bar *200 nm*. Convert and compare. Is screen width enough to estimate real size?
 
 @speaker-notes
 
@@ -781,7 +850,7 @@ The reference bar in this drawing is *1 &#181;m*. How many nanometers is that? C
 
 @right
 
-- *Lactococcus lactis* pili; source scale bar: *500 nm*.
+_Lactococcus lactis_ pili (*500 nm* bar)
 
 @citation
 
@@ -796,8 +865,12 @@ This strain overexpresses the pil operon. The original scale bar is 500 nm.
 
 @body
 
-- Many motile bacteria move using flagella. Bacterial flagella differ in structure and function from eukaryotic flagella.
-- Many bacteria show *taxis*: movement toward or away from a stimulus.
+- Flagella &#8594; movement in many motile bacteria
+- *Taxis* &#8594; movement toward or away from a stimulus
+
+@speaker-notes
+
+Point back to the cell moving in water. Taxis is a direction of motion relative to a stimulus. Bacterial flagella differ from eukaryotic flagella in structure and function.
 
 
 
@@ -809,7 +882,7 @@ This strain overexpresses the pil operon. The original scale bar is 500 nm.
 
 @caption
 
-The hook connects the filament to the motor that spans the cell envelope.
+Filament &#8594; hook &#8594; motor spanning the cell envelope
 
 
 
@@ -819,14 +892,14 @@ The hook connects the filament to the motor that spans the cell envelope.
 
 @body
 
-- Match each structure (A-C) to a function (1-3). Write each pair on paper.
+Match A-C to 1-3. Give a clue for each match.
+
 - A. Short bristles (*fimbriae*)
 - B. A pilus connecting two cells (*sex pilus*)
 - C. A flagellum
 - 1. Movement
 - 2. Surface attachment
 - 3. DNA transfer to a neighboring cell
-- Work alone for 60 seconds, then compare with a partner for 90 seconds. Revise one match and give your evidence.
 
 @citation
 
@@ -834,7 +907,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Give students 60 seconds to write on their own, then 90 seconds to compare with a partner. Ask them to revise one match and point to the evidence for each choice. Save the answer for the next slide. The structures give clues for classification. A bacterium may lack one or more of them.
+Give students 60 seconds to write their pairs on paper, then 90 seconds to compare with a partner. Ask them to revise one match and point to the evidence for each choice. Save the answer for the next slide. The structures give clues for classification. A bacterium may lack one or more of them.
 
 
 
@@ -844,14 +917,22 @@ Give students 60 seconds to write on their own, then 90 seconds to compare with 
 
 @body
 
-- *Fimbriae* help cells attach to surfaces or other cells.
-- A *sex pilus* connects cells and helps them exchange DNA.
-- A *flagellum* helps a bacterium move.
-- A cell may lack one or more of these structures. Do not assume every bacterium has all three.
+- *Fimbriae* &#8594; surface or cell attachment
+- *Sex pilus* &#8594; cell connection during DNA transfer
+- *Flagellum* &#8594; movement
+
+Drying puddle. Same walls in both groups.
+
+Cells with a tight gel coat outside the wall survive longer.
+Name the coat. How could it help?
+
+=> appear
+
+*Capsule* &#8594; holds water around the cell &#8594; can slow drying. Revise your reason.
 
 @speaker-notes
 
-Ask students to revise their matches in a different color or add a brief correction. Return to this structure-and-function reasoning in the classification activity later in the lecture.
+Ask students to revise their three matches in a different color or add a brief correction. A bacterium may lack any of these structures. Use the drying puddle in place of further review of the three matches. Give 20 seconds to write the fourth structure and a reason. Give 10 seconds to compare or recheck before the click. Allow 15 seconds to revise against the key. If someone names the wall, point to the coat outside the unchanged wall. Ask students to name the property of the capsule that could account for protection. This observation is consistent with water retention.
 
 
 
@@ -861,11 +942,15 @@ Ask students to revise their matches in a different color or add a brief correct
 
 @body
 
-- Prokaryotic cells generally have fewer internal compartments than eukaryotic cells.
-- They lack a membrane-bound nucleus. Their DNA lies in a region called the nucleoid.
-- Some prokaryotes have specialized internal membranes for metabolic processes.
-  - Respiratory membranes support energy-yielding electron transport.
-  - Photosynthetic membranes capture light energy.
+- Usually fewer compartments than eukaryotic cells
+- *Nucleoid* &#8594; DNA region without a membrane
+- Specialized membranes in some prokaryotes
+  - Respiratory &#8594; energy-yielding electron transport
+  - Photosynthetic &#8594; light capture
+
+@speaker-notes
+
+Point back to DNA in the cell cutaway. The nucleoid has no surrounding membrane. Some prokaryotes fold membranes inside the cell for metabolism. What would we have to observe to learn which carbon source our motile bacterium uses? Stop here before the break.
 
 
 
@@ -878,7 +963,9 @@ Ask students to revise their matches in a different color or add a brief correct
 
 @right
 
-- *(a) Nitrosomonas mobilis:* layered cytoplasmic membranes. The original scale bar is *0.5 &#181;m*. The image shows the layers without identifying where respiration occurs.
+_(a) Nitrosomonas mobilis_ (*0.5 &#181;m* bar)
+
+Layered membranes. Site of respiration unknown from image.
 
 @citation
 
@@ -903,7 +990,9 @@ OpenStax, _Concepts of Biology_, Fig. 5.17 (CC BY-NC-SA 4.0; NonCommercial).
 
 @right
 
-- *(b) Photosynthetic prokaryote:* thylakoid membranes; OpenStax source scale bar is *200 nm*.
+*(b) Photosynthetic prokaryote* (*200 nm* bar)
+
+Thylakoid membranes
 
 
 
@@ -917,13 +1006,16 @@ OpenStax, _Concepts of Biology_, Fig. 5.17 (CC BY-NC-SA 4.0; NonCommercial).
 
 @body
 
-The motile bacterium uses light for energy and organic compounds as its carbon source.
+The motile bacterium from this morning
+
+- Energy &#8594; light
+- Carbon &#8594; organic compounds
 
 Use both clues to classify it on the next slide.
 
 @speaker-notes
 
-Recall the flagellum from the morning. It helped explain how the bacterium moves. The energy and carbon sources are given separately in this case. Advance to the definitions before starting the timer.
+Recall the flagellum. We used it to explain movement, and we left carbon open. Point to the two new clues. Which one tells us where the carbon in the cell comes from? Advance to the definitions before starting the timer.
 
 
 
@@ -933,20 +1025,23 @@ Recall the flagellum from the morning. It helped explain how the bacterium moves
 
 @body
 
-- *Energy source.* [*Phototrophs*]{color=red} use light. [*Chemotrophs*]{color=red} use chemical compounds.
-- *Carbon source.* [*Autotrophs*]{color=red} use CO~2~. [*Heterotrophs*]{color=red} use organic compounds.
+{table-style=comparison column-widths="1,2,2"}
+| Source | One option | Other option |
+| --- | --- | --- |
+| Energy | Light &#8594; [*phototroph*]{color=red} | Chemicals &#8594; [*chemotroph*]{color=red} |
+| Carbon | CO~2~ &#8594; [*autotroph*]{color=red} | Organic compounds &#8594; [*heterotroph*]{color=red} |
 
-Our bacterium uses light for energy and organic compounds for carbon.
+Case clues &#8594; *light* for energy + *organic compounds* for carbon
 
-Join the prefix for energy to the term for carbon. Write or type the combined class and explain both parts (1 min). Compare with a partner or reconsider on your own (1 min).
+Name the class. Explain both parts.
 
 => appear
 
-*Photoheterotroph*. Light supplies energy (*photo-*). Organic compounds supply carbon (*heterotroph*). Check both parts and revise.
+*Photoheterotroph* = *photo-* (light energy) + *heterotroph* (organic carbon).
 
 @speaker-notes
 
-Give 1 min to write and 1 min to compare or reconsider. Click to reveal, then have students revise. If a student writes photoautotroph, ask them to check the carbon clue separately. Keep the light-based prefix and change the carbon term.
+Ask for two matches, one in each row, before anyone combines the terms. Give 1 min to write or type the class and explain both choices. Give 1 min to compare or reconsider. Click to reveal, then have students trace each part of the name back to its clue and revise. If a student writes photoautotroph, keep their light-based prefix and ask which carbon clue fits.
 
 === layout: one-panel
 
@@ -954,13 +1049,14 @@ Give 1 min to write and 1 min to compare or reconsider. Click to reveal, then ha
 
 @body
 
-- Decomposers break down organic matter and return nutrients to ecosystems.
-- Some prokaryotes transform nitrogen into forms other organisms can use.
-- People use bacteria in foods such as yogurt; some bacteria also cause disease.
+- Decomposition &#8594; nutrients return to ecosystems
+- Nitrogen transformations &#8594; forms other organisms can use
+- Bacteria in food &#8594; yogurt
+- Some bacteria &#8594; disease
 
 @speaker-notes
 
-The microbial world is not simply harmful or helpful: roles depend on organism and context. Link organic carbon use to decomposition without claiming that all heterotrophs decompose. Return to the pink lake: visible color alone does not reveal the community's metabolism.
+Pick one example for the live route. Decomposers break down organic matter and return nutrients to ecosystems, though organic carbon use also occurs outside decomposition. Some prokaryotes transform nitrogen into forms other organisms can use. The pink lake looked distinctive. What else would we need to know to describe its community's metabolism?
 
 
 
@@ -970,14 +1066,18 @@ The microbial world is not simply harmful or helpful: roles depend on organism a
 
 @left
 
-- An *autotroph* ("self-feeding"; a _producer_) uses carbon dioxide as its carbon source to make organic compounds.
-- A *heterotroph* ("other-feeding"; a _consumer_) uses organic compounds as its carbon source.
+- *Autotroph* (producer) &#8594; CO~2~ as carbon source
+- *Heterotroph* (consumer) &#8594; organic carbon source
 
 @right
 
 ![Carbon exchange between a photosynthetic autotroph and a heterotroph](repo:biol301/LECT08/djot/assets/lect08b-chap_27-microbiol/teaching-carbon-exchange-native.svg)
 
-Energy flows through the system. Carbon cycles between forms.
+Energy flows. Carbon cycles.
+
+@speaker-notes
+
+Trace carbon dioxide into the autotroph and organic compounds to the heterotroph. Have students follow the return path for carbon. The producer makes organic compounds with carbon from CO~2~. The labels mean self-feeding and other-feeding, respectively.
 
 
 
@@ -987,8 +1087,10 @@ Energy flows through the system. Carbon cycles between forms.
 
 @body
 
-- A *chemotroph* gets energy by oxidizing chemical compounds.
-- A *phototroph* gets energy from light. Some phototrophs do not fix carbon.
+- *Chemotroph* &#8594; chemical oxidation
+- *Phototroph* &#8594; light
+
+Some phototrophs use organic carbon.
 
 
 
@@ -998,8 +1100,10 @@ Energy flows through the system. Carbon cycles between forms.
 
 @body
 
-- A *lithotroph* uses an [inorganic]{color=#D99116} electron donor.
-- An *organotroph* uses an [organic]{color=red} electron donor, such as a sugar, protein, or fat.
+Electron donors
+
+- *Lithotroph* &#8594; [inorganic]{color=#D99116}
+- *Organotroph* &#8594; [organic]{color=red} (sugars, proteins, and fats)
 
 
 
@@ -1028,7 +1132,11 @@ OpenStax, [_Biology 2e_ §22.3](https://openstax.org/books/biology-2e/pages/22-3
 
 @left
 
-Energy source, electron donor, and carbon source are separate traits.
+Three separate clues
+
+- Energy source
+- Electron donor
+- Carbon source
 
 @right
 
@@ -1041,8 +1149,13 @@ Energy source, electron donor, and carbon source are separate traits.
 
 @body
 
-- In oxygen-producing photosynthesis, a *cyanobacterium* gets energy from light, electrons from water, and carbon from CO~2~.
-- *_E. coli_* growing on glucose gets energy, electrons, and carbon from that sugar.
+{table-style=comparison}
+| Bacterium and condition | Energy | Electrons | Carbon |
+| --- | --- | --- | --- |
+| Cyanobacterium, oxygen-producing photosynthesis | Light | Water | CO~2~ |
+| _E. coli_ growing on glucose | Glucose | Glucose | Glucose |
+
+Name each nutritional mode. Underline the energy and carbon clues.
 
 @citation
 
@@ -1088,12 +1201,15 @@ Where do heterotrophs obtain carbon?
 
 @right
 
-Cell B shows the model after one DNA molecule was lost. Name what was lost. Where is the chromosome packed in both views?
+Cell B has lost one DNA molecule.
+
+- Which molecule is missing?
+- Where is the chromosome packed in both cells?
 
 => appear
 
-- The missing small ring is a *plasmid*.
-- The large circular chromosome stays packed in the *nucleoid*. No membrane surrounds this region.
+- Missing small ring &#8594; *plasmid*
+- Large circular chromosome &#8594; *nucleoid* (no surrounding membrane)
 
 @speaker-notes
 
@@ -1109,11 +1225,14 @@ Most prokaryotes have less DNA than eukaryotes. For scale, _E. coli_ K-12 MG1655
 
 @body
 
-- *Tobacco mosaic virus* has about 6,400 nucleotides in one RNA molecule.
-- *Cucumber mosaic virus* (FNY isolate) has about 8,600 nucleotides across three RNA segments.
-- *Bacteriophage T4* has about 169,000 base pairs in one double-stranded DNA molecule.
+{table-style=comparison}
+| Virus | Genome | Approximate total length |
+| --- | --- | --- |
+| Tobacco mosaic virus | 1 RNA molecule | 6,400 nucleotides |
+| Cucumber mosaic virus (FNY) | 3 RNA segments | 8,600 nucleotides |
+| Bacteriophage T4 | 1 double-stranded DNA molecule | 169,000 base pairs |
 
-A segmented viral genome comes in separate pieces. Add their lengths to get the total genome length.
+Total length = sum of segment lengths.
 
 @citation
 
@@ -1130,10 +1249,14 @@ Have students point to the two RNA examples and identify which has its genome sp
 
 @body
 
-- The *_E. coli_* K-12 MG1655 reference chromosome has about 4.6 million base pairs and 4,600 annotated genes.
-- The *human mitochondrial* reference genome has 16,569 base pairs and 37 annotated genes.
+{table-style=comparison}
+| Reference sequence | Base pairs | Annotated genes |
+| --- | --- | --- |
+| _E. coli_ K-12 MG1655 chromosome | About 4.6 million | About 4,600 |
+| Human mitochondrial genome | 16,569 | 37 |
 
-Gene counts depend on the reference and how its genes were identified. Mitochondria and chloroplasts are organelles with DNA of their own.
+Mitochondria and chloroplasts have their own DNA.
+Gene counts depend on the reference and annotation.
 
 @citation
 
@@ -1162,7 +1285,7 @@ The figures describe one bacterial strain's reference chromosome and one human m
 
 @caption
 
-The drawing shows a bacterial chromosome and smaller plasmids.
+Large bacterial chromosome and smaller plasmids
 
 @citation
 
@@ -1173,10 +1296,13 @@ Original teaching schematic.
 
 @left
 
-- Compare an _E. coli_ cell with the length of its circular genome.
-  - A cell is about 1-2 micrometers long.
-  - The genome has about 4.6 million base pairs. Its contour length is about 1.6 mm, roughly 1,000 times the cell's length.
-- The DNA is folded inside the cell. The drawing compares modeled lengths.
+_E. coli_
+
+- Cell length about 1-2 &#181;m
+- DNA contour length about 1.6 mm (4.6 million bp)
+- DNA roughly 1,000 times longer than cell
+
+DNA folds to fit inside the cell.
 
 @right
 
@@ -1186,6 +1312,9 @@ Original teaching schematic.
 
 Original teaching schematic.
 
+@speaker-notes
+
+Compare the cell length with the contour length of its circular chromosome. The drawing shows modeled lengths. Point to the folds and ask students where the DNA fits in the cell.
 
 
 === layout: two-panels
@@ -1198,7 +1327,9 @@ Original teaching schematic.
 
 @right
 
-A single habitat can contain many kinds of prokaryotes. The symbols represent different kinds of organisms in this model.
+One habitat, many kinds of prokaryotes
+
+Each symbol type represents a kind of organism.
 
 @citation
 
@@ -1219,7 +1350,9 @@ Use the diversity in the scene to introduce the question of how biologists recog
 
 @right
 
-What could shared patterns suggest about two communities? What additional evidence would you need to identify an organism?
+What do the shared patterns suggest?
+
+What else would identify an organism?
 
 @citation
 
@@ -1240,7 +1373,10 @@ Use the colored marks to compare patterns across the two communities. They are i
 
 @right
 
-The 16S rRNA gene is broadly shared among bacteria and archaea. Use conserved regions to make comparisons. Variable regions help distinguish related organisms.
+16S rRNA marker shared across Bacteria and Archaea
+
+- Conserved regions &#8594; comparison
+- Variable regions &#8594; differences among related organisms
 
 @citation
 
@@ -1261,7 +1397,7 @@ The bar shows conserved and variable regions in a model. It gives no sequence, a
 
 @right
 
-A grouping summarizes similarity among the observations. It does not prove that members are identical or name a species.
+Group by similarity. Species identity is still open.
 
 @citation
 
@@ -1282,7 +1418,9 @@ Ask students to identify which observations were grouped and which remained sepa
 
 @right
 
-Compare the shares of A, B, and C in each community. Which group has the largest share in X? In Y?
+Compare A, B, and C.
+
+Largest share in X? In Y?
 
 @citation
 
@@ -1301,7 +1439,9 @@ The bars show made-up shares for class. A has the largest share in X. B has the 
 
 @right
 
-A discovery can begin with an unexpected observation. What everyday sample might contain an unrecognized microbe or virus? What evidence would you need before calling it new?
+What might you discover in an everyday sample?
+
+What evidence would show the microbe or virus is new?
 
 
 === layout: section
@@ -1334,11 +1474,14 @@ A discovery can begin with an unexpected observation. What everyday sample might
 
 @left
 
-Compare shape, cell and genome size, habitat, Gram stain, cell structures, pathogenicity, oxygen use, energy source, and carbon source.
+- Shape, cell size, genome size
+- Habitat, Gram stain, cell structures
+- Pathogenicity and oxygen use
+- Energy source and carbon source
 
 @right
 
-Feedback: *Necrotising fasciitis* is a disease, not an organism.
+*Necrotising fasciitis* names a disease.
 
 @speaker-notes
 
@@ -1354,10 +1497,12 @@ Keep this feedback next to the list prompt. Use the same comparison criteria in 
 {table-style=comparison}
 | Source | Evidence |
 | --- | --- |
-| A: OpenStax | Bacteria are used to make yogurt. |
-| B: Review | Two named species work together to turn milk lactose into lactic acid. |
+| A (OpenStax) | Yogurt production uses bacteria. |
+| B (review) | Two named species together convert milk lactose to lactic acid. |
 
-Which source tells us what named bacteria do with lactose? Write your choice and say what the other source leaves out (2 min). Compare for 2 min, then revise if needed. Post to the class wall or keep your work on paper.
+Which source explains what named bacteria do with lactose?
+
+What does the other source leave out?
 
 @citation
 
@@ -1365,7 +1510,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0); Sfakianakis and Tzia (2014).
 
 @speaker-notes
 
-Source B names both bacteria and says they turn lactose into lactic acid together. It doesn't show either species does this alone. Source A only says that yogurt production uses bacteria. It names no species and gives no metabolic details. If the class wall is unavailable, use paper. No online search is needed. Full reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0), available at openstax.org; Sfakianakis and Tzia (2014), https://pmc.ncbi.nlm.nih.gov/articles/PMC5302305/.
+Give students 2 minutes on their own and 2 minutes to compare. Use 3 minutes to debrief and revise with the worked check. Source B names both bacteria and supports the conversion of lactose to lactic acid by the pair. Source A only says that yogurt production uses bacteria. Ask students to point to the missing names and metabolic details in A, then check what we can say about either species alone from B. Students can post their response to the class wall or keep it on paper. No online search is needed. Full reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0), available at openstax.org; Sfakianakis and Tzia (2014), https://pmc.ncbi.nlm.nih.gov/articles/PMC5302305/.
 
 
 
@@ -1378,8 +1523,8 @@ Source B names both bacteria and says they turn lactose into lactic acid togethe
 {table-style=comparison}
 | Source | Supports | Limit |
 | --- | --- | --- |
-| OpenStax | Bacteria are used to make yogurt. | Names no species or metabolism. |
-| Review | *S. thermophilus* and *L. delbrueckii* subsp. *bulgaricus* convert lactose to lactic acid as a pair. | Does not show either species acts alone. |
+| OpenStax | Yogurt production uses bacteria. | Species and metabolism unspecified |
+| Review | *S. thermophilus* + *L. delbrueckii* subsp. *bulgaricus* convert lactose to lactic acid. | Effect of either species alone unresolved |
 
 @citation
 
@@ -1397,14 +1542,19 @@ Match each claim's scope to its source. OpenStax supports a general food-product
 
 @body
 
-A report finds bacterium X more often in stool samples from people with a condition than in samples from people without it.
+Report on stool samples
 
-- Does this show that X causes the condition? Write a claim the report supports.
-- Compare or self-check, then revise. What evidence would strengthen a causal claim?
+- People with the condition &#8594; X detected more often
+- People without the condition &#8594; X detected less often
+
+Does this show that X causes the condition?
+Write a claim the report supports.
+
+What evidence would strengthen a causal claim?
 
 @speaker-notes
 
-The report supports an association in the sampled groups, not causation. A controlled study that tests whether changing exposure to X changes the outcome could strengthen a causal claim. Allow 30 seconds to write, then compare and revise before debriefing. Students can work on paper.
+The report supports an association in the sampled groups, not causation. A controlled study that tests whether changing exposure to X changes the outcome could strengthen a causal claim. Give students 30 seconds to write. Have them compare with a partner or self-check. Ask what evidence could strengthen the causal claim, then give them time to revise before the debrief. Students can work on paper.
 
 
 === layout: section
@@ -1419,7 +1569,7 @@ The report supports an association in the sampled groups, not causation. A contr
 
 @body
 
-Choose one feature and classify an example from the lecture, aloud or in writing. State the feature and your evidence.
+Classify an example from lecture. Give the feature and evidence, aloud or in writing.
 
 - Gram-positive or Gram-negative cell wall
 - Capsule, fimbria, sex pilus, nucleoid, or plasmid
@@ -1447,10 +1597,10 @@ Name the example and the feature used to classify it. Ask what observation or fu
 
 @body
 
-- Bacteria and Archaea are distinct domains with diverse shapes and habitats.
-- Gram-positive bacteria stain purple (thick peptidoglycan). Gram-negative bacteria stain pink (thin peptidoglycan plus an outer membrane).
-- Capsules can protect cells. Fimbriae aid attachment, sex pili aid DNA transfer, and flagella move cells.
-- Photoheterotrophs get energy from light and carbon from organic compounds.
+- Bacteria and Archaea are distinct domains with many shapes and habitats.
+- Gram-positive &#8594; thick peptidoglycan, purple. Gram-negative &#8594; thin peptidoglycan, outer membrane, pink.
+- Capsules can protect cells. Fimbriae &#8594; attachment. Sex pili &#8594; DNA transfer. Flagella &#8594; movement.
+- Photoheterotrophs use light for energy and organic compounds for carbon.
 - Many bacteria have one circular chromosome. Some carry plasmids too.
 
 

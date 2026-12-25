@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Use a product's history to distinguish selective breeding from genetic engineering.
-- Test a claim about a genetically modified product against what the study measured.
-- Defend a seed purchase decision. Explain who benefits, who bears losses, and who controls access.
+- Use product history to distinguish selective breeding from genetic engineering.
+- Test a GMO claim against what the study measured.
+- Defend a seed purchase decision. Explain who gains, who bears losses, and who controls access.
 - Revise a conclusion when the evidence is mixed or limited.
 
 @citation
@@ -33,9 +33,9 @@ OpenStax, _Biology 2e_, sections 17.1 and 17.4.
 
 @left
 
-- GMO stands for genetically modified organism.
-- In this lesson, *genetic engineering* means directly changing genetic material using biotechnology.
-- *Selective breeding* changes which inherited variants are passed on over generations.
+- *GMO* = genetically modified organism
+- *Genetic engineering* changes genetic material directly with biotechnology.
+- *Selective breeding* favors inherited variants over generations.
 
 @right
 
@@ -47,20 +47,21 @@ OpenStax, _Biology 2e_, sections 17.1 and 17.4.
 
 @body
 
-A company claims: "This seed reduces pest damage on small farms."
+*Company claim* &#8594; "This seed reduces pest damage on small farms."
 
 {table-style=standard}
 | Study | Farms and time | Pest-damaged leaves | Compared with |
 | --- | --- | --- | --- |
 | A | 6 farms, 1 region, 1 season | Fewer leaves damaged on 5 farms | The prior year |
-| B | 24 farms, 3 regions, 2 seasons | Varied; no consistent difference reported | No comparison named |
+| B | 24 farms, 3 regions, 2 seasons | Varied, no consistent difference | No comparison named |
 
-- Write or type your strongest conclusion and one limit (2 min).
-- Compare with a partner or check each row yourself (2 min). Keep your first answer.
+What is the strongest conclusion? Give one limit.
+
+Keep your first answer.
 
 @speaker-notes
 
-The claim and both studies are fictional. Ask viewers to pause. Have students point to the row that supports their conclusion. In Study A, other things may have changed from the prior year. Study B looked at more farms and regions over more seasons. We still need to know what the researchers compared.
+The claim and both studies are fictional. Ask viewers to pause. Give students 2 minutes to write or type a conclusion and 2 minutes to compare with a partner or recheck each row on their own. Have students point to the row that supports their conclusion. In Study A, other things may have changed from the prior year. Study B looked at more farms and regions over more seasons. We still need to know what the researchers compared.
 
 === layout: one-panel
 
@@ -68,10 +69,13 @@ The claim and both studies are fictional. Ask viewers to pause. Have students po
 
 @body
 
-- Study A reported that 5 of 6 farms in one region had fewer pest-damaged leaves than the prior year.
-- B: 24 farms across 3 regions and 2 seasons. Results varied. The study reports no consistent difference and names no comparison group or condition.
-- The studies measured leaf damage. We still don't know whether the seed reduces damage across small farms or improves the harvest.
-- Other year-to-year changes could explain the difference in Study A.
+{table-style=comparison}
+| Study | Pest-damaged leaves | Main limit |
+| --- | --- | --- |
+| A | Fewer damaged leaves on 5 of 6 farms in one region | Prior-year comparison. What else changed? |
+| B | Varied across 24 farms, 3 regions, 2 seasons | No consistent difference or named comparator |
+
+*Still open* &#8594; seed effect across small farms and harvest yield
 
 @speaker-notes
 
@@ -83,10 +87,10 @@ Accept other answers that fit the evidence. Ask students to point to a row that 
 
 @left
 
-- Bt crops produce a toxin from *Bacillus thuringiensis*.
-- The trait targets susceptible insect pests.
-- It may reduce insecticide use, depending on the crop and pest pressure.
-- Insecticides are one kind of pesticide. We need other data to tell what happens to overall pesticide use.
+- Toxin from *Bacillus thuringiensis*
+- Targets susceptible insect pests
+- May reduce insecticide use, depending on crop and pest pressure.
+- Insecticide use is only one part of total pesticide use.
 
 @right
 
@@ -100,7 +104,7 @@ Accept other answers that fit the evidence. Ask students to point to a row that 
 
 @caption
 
-Compare Bt and non-Bt corn in each year. Why use the same year? What changed over time in both groups? What else might explain the differences?
+Compare Bt and non-Bt within each year, then across years. Why match years? What else could explain the gaps?
 
 @citation
 
@@ -116,10 +120,10 @@ Give students time to describe both comparisons before asking why. USDA reports 
 
 @body
 
-- Within each year, reported insecticide use was lower for Bt corn.
-- Reported use declined from 2001 to 2005 in both groups.
-- Comparing within a year helps account for shared year-to-year conditions.
-- Pest pressure and farming practices may differ between groups and over time.
+- *Within each year* &#8594; lower reported use on Bt corn
+- *2001 to 2005* &#8594; lower reported use in both groups
+- Match years to compare under shared conditions.
+- What can still differ? Pest pressure and farm practices.
 
 @speaker-notes
 
@@ -133,7 +137,7 @@ Ask students to use pounds per planted acre. Comparing within a year helps accou
 
 @caption
 
-*Did the Damage Gap Shrink?* In A, trace the black lines for Bt corn (circles) and non-Bt corn (squares). *Write which trend changed more* (90 s).
+*Did the Damage Gap Shrink?* Trace the black fits in A. Bt = circles, non-Bt = squares. *Write which changed more.*
 
 @citation
 
@@ -151,7 +155,7 @@ The researchers paired Bt and closely matched non-Bt sweet corn at Maryland rese
 
 @caption
 
-*The Damage Gap Narrowed.* Earworm damage became more common in Bt ears. The non-Bt trend barely changed. The Bt line was still lower in 2016.
+*The Damage Gap Narrowed.* Bt earworm damage rose. Non-Bt barely changed. Bt remained lower in 2016.
 
 @citation
 
@@ -171,10 +175,9 @@ Take 60 s to reveal, check, and revise. Point to the wide space between the blac
 
 @right
 
-- Pesticide use varies by GMO and setting.
-- Bt crops can reduce insecticide use against target pests (Shelton et al., 2002).
-- Herbicide use also varies; repeated use can select for resistant weeds.
-- Insecticides and herbicides are different measures.
+- Pesticide use depends on the trait and setting.
+- *Insecticide* use can drop for Bt target pests (Shelton et al., 2002).
+- *Herbicide* use varies. Repeated use can select for resistant weeds.
 
 @citation
 
@@ -189,10 +192,10 @@ Course diagram, generated with assistance from ChatGPT (OpenAI).
 {table-style=comparison}
 | Evidence | Finding |
 | --- | --- |
-| Grower panel, 2002-08 | Estimated 24% higher cotton yield per acre with Bt. |
-| 20 years of national and state data | Bt adoption alone tracked yield trends poorly. |
+| Grower panel, 2002-08 | Estimated 24% higher cotton yield per acre with Bt |
+| National and state data, 20 years | Bt adoption alone tracked yield poorly |
 
-Do these results conflict? Can either tell us how much the seed company earned?
+Do the results conflict? Can either tell us what the seed company earned?
 
 @citation
 
@@ -208,10 +211,13 @@ The former photo illustrated a different crop. It shows no results from either s
 
 @body
 
-- The grower panel compared growers over a shorter period and estimated a yield difference.
-- The longer series tracked regional and national trends with many changes at once.
-- Different settings and comparisons can yield different conclusions.
-- Neither yield result gives the seed seller's revenue or profit.
+{table-style=comparison}
+| Study | What it compared |
+| --- | --- |
+| Grower panel | Estimated yield difference among sampled growers |
+| Longer series | State and national yield trends as several factors changed |
+
+Seller revenue and profit need financial data.
 
 @speaker-notes
 
@@ -223,7 +229,7 @@ Ask which comparison they're making. One study estimates a yield difference from
 
 @body
 
-Three broiler lines ate the same type of diet. Compare the 2005 and 1957 lines at 56 days. How many times as heavy was the 2005 line?
+Same type of diet for all three lines.
 
 {table-style=comparison}
 | Breeding line | Mean mass at 56 days (both sexes) |
@@ -231,6 +237,8 @@ Three broiler lines ate the same type of diet. Compare the 2005 and 1957 lines a
 | 1957 | 905 g |
 | 1978 | 1,808 g |
 | 2005 | 4,202 g |
+
+How many times as heavy was the 2005 line as the 1957 line?
 
 @citation
 
@@ -246,10 +254,9 @@ Give students one minute to estimate the ratio. Researchers maintained the 1957 
 
 @body
 
-- Same age: 56 days.
-- Ratio of mean masses: 4,202 g / 905 g &#8776; 4.6.
-- The study compares lines with different breeding histories.
-- The weights tell us how the lines differed. Their breeding records tell us how those lines arose.
+- *Mean mass at 56 days* &#8594; 4,202 g / 905 g &#8776; 4.6
+- *Weights* show how the lines differed.
+- *Breeding records* show how the lines arose.
 
 @speaker-notes
 
@@ -282,7 +289,8 @@ Accept an estimate of four to five times as heavy. Ask if these data can identif
 | Broiler line | Breeders chose which birds reproduced. |
 | Human insulin medicine | Microbes carrying a human insulin gene make it. |
 
-- Classify each example as spontaneous variation, selective breeding, or genetic engineering. Which product comes from an engineered organism?
+- Classify each origin (spontaneous variation, selective breeding, or genetic engineering).
+- Which product comes from an engineered organism?
 
 @citation
 
@@ -298,10 +306,14 @@ Give students one minute to write or type an answer and one minute to compare. P
 
 @body
 
-- Ruby Red grapefruit: spontaneous variation.
-- Broilers: selective breeding across generations.
-- Recombinant human insulin: made by a genetically engineered organism.
-- Appearance and size tell us about traits. A record of origin tells us about method.
+{table-style=comparison}
+| Example | How it arose |
+| --- | --- |
+| Ruby Red grapefruit | Spontaneous variation |
+| Broilers | Selective breeding across generations |
+| Recombinant human insulin | Made by a genetically engineered microbe |
+
+Use the origin record to identify the method.
 
 @speaker-notes
 
@@ -313,7 +325,7 @@ Breeders can select a spontaneous variant later. Classify the part of the histor
 
 @body
 
-The flesh is visibly pink. The cultivar and the history of the pictured fruit are unknown.
+Pink flesh. Cultivar and origin unknown.
 
 ![Whole and split pink grapefruit showing red-pink flesh.](assets/lect20b-gmo/crop20d-grapefruit.jpg)
 
@@ -327,7 +339,7 @@ The flesh is visibly pink. The cultivar and the history of the pictured fruit ar
 
 @left
 
-Human insulin is a protein product. Microbes produce it by expressing the human insulin gene.
+Microbes express the human insulin gene &#8594; insulin protein
 
 ![A schematic fermentation vessel sits beside an illustrated bacterium.](assets/lect20b-gmo/crop20a-insulin-production.svg)
 
@@ -348,9 +360,8 @@ Structure data: Timofeev & Chuprov-Netochin (2010), RCSB PDB 3I40; coordinates C
 
 @right
 
-- Resistance can protect a crop from a particular disease.
-- Effects on yield and food security depend on the crop and disease.
-- Example: Rainbow Papaya and ringspot virus
+- *Rainbow papaya* &#8594; resistance to papaya ringspot virus
+- Yield and food security effects depend on crop and disease.
 
 === layout: two-panels
 
@@ -358,8 +369,8 @@ Structure data: Timofeev & Chuprov-Netochin (2010), RCSB PDB 3I40; coordinates C
 
 @left
 
-- GE status alone does not predict allergenicity.
-- Soy can still trigger allergies; assess the specific protein and product.
+- Assess allergenicity for the specific protein and product.
+- Soy can still trigger allergies.
 - Safety review includes allergenicity assessment.
 
 @right
@@ -376,9 +387,9 @@ Course diagram, generated with assistance from ChatGPT (OpenAI).
 
 @left
 
-- Golden Rice contains beta-carotene, which the body can convert to vitamin A.
-- Measure the grain to find out how much beta-carotene it contains.
-- To test whether vitamin A nutrition improves, we need evidence from the population eating the rice.
+- Beta-carotene &#8594; vitamin A in the body
+- *Grain* &#8594; how much beta-carotene?
+- *People eating the rice* &#8594; better vitamin A nutrition?
 
 @right
 
@@ -387,23 +398,35 @@ Course diagram, generated with assistance from ChatGPT (OpenAI).
 @citation
 Photo: IRRI, CC BY 2.0; resized.
 
-=== layout: two-panels
+=== layout: one-plus-two-panels
 
-# Who Carries the Risk?
+# Buy a Trial or Wait?
 
 @left
 
-- Return to the fictional company and its small-farm seed claim.
-- The supplier offers to replace the seed if it fails to germinate. The offer covers no losses from pest damage.
-- The farm association must decide this week.
+*One trial plot. Order this week.*
 
-@right
+{table-style=comparison}
+| Study | Pest-damaged leaves |
+| --- | --- |
+| A (6 farms, 1 region, 1 season) | Fewer on 5 farms vs. prior year |
+| B (24 farms, 3 regions, 2 seasons) | Mixed, no comparator named |
 
-Write a decision the association could defend. Include:
+Revisit your first claim. *Defend your vote* with one finding and one limit.
 
-- one biological finding,
-- one question about the offer,
-- one group that carries the uncertainty.
+@top-right
+
+*This season only*
+
+- Growers buy pest-protection seed.
+- Failed germination &#8594; supplier replaces seed
+- Pest damage &#8594; no coverage
+
+@bottom-right
+
+- Who could gain? Who pays for each loss?
+- Who controls next season's seed?
+- Ask one seed-access question that could change your vote.
 
 @citation
 
@@ -411,22 +434,33 @@ Fictional terms for discussion.
 
 @speaker-notes
 
-Give students 2 minutes to write or type their decision. Give them 2 minutes to compare or reconsider on their own, then 1 minute to revise. Ask viewers to pause. Accept a delay, negotiation, or conditional purchase if students explain their reasoning. Use the fictional study data. Ask who pays if the seed fails to sprout and who pays if pests damage the crop. Return to Commit to a Conclusion if students need the data again.
+Ask students to revisit their first conclusion. Give 2 minutes to write or type a vote and address the evidence, gains, losses, and access. Then give 2 minutes to compare with someone or build the other case alone. Look for one unanswered access question that matters to both sides. Advance for feedback and give 1 minute to revise. Read A and B together here in place of returning to the earlier conclusion slide or giving a separate guarantee talk.
 
-=== layout: one-panel
+=== layout: two-panels
 
-# Evidence and Contract Terms Answer Different Questions
+# Two Votes, One Missing Term
 
-@body
+@left
 
-- Five of six Study A farms saw fewer damaged leaves than the prior year.
-- Study B leaves the comparison unclear.
-- The supplier bears the cost of replacement seed if germination fails.
-- Farmers bear the pest-damage losses. The association could ask for clearer evidence before accepting that risk.
+{table-style=comparison}
+| Vote | Evidence and limit |
+| --- | --- |
+| Buy | Less leaf damage in A gives a reason to test one plot. |
+| Wait | A compares years. B names no comparator. |
+
+*Could growers save viable seed or buy elsewhere next year?* Revise your reasoning.
+
+@right
+
+{table-style=comparison}
+| Who | Potential gain | Loss they cover |
+| --- | --- | --- |
+| Growers | Less leaf damage | Pest losses, even if seed sprouts |
+| Supplier | Seed sale | Replacement seed if seed fails to sprout |
 
 @speaker-notes
 
-Ask for a decision and the reason. Accept a decision to buy if students say who takes the risk and when they'd accept it. Have them explain who pays and how the leaf-damage evidence shaped their decision. Connect the fictional case to the author's concerns about purchasing power, seed access, and farmer independence.
+Have two students read different votes or read both examples aloud. The buy case risks one plot to learn whether leaf damage falls locally. The wait case holds off because neither comparison isolates the seed's effect. Both need terms for next year. If growers can save viable seed or buy it elsewhere, they have more options. If continued access is through this supplier alone, it controls that supply. The agreement gives neither answer. Ask students to replace any assumed permission or restriction with a specific access question, and qualify any claim of a guaranteed harvest or lower pest damage. The supplier covers replacement seed only. Growers cover pest damage and other losses, such as time or harvest losses after a germination failure.
 
 === layout: two-panels
 
@@ -435,8 +469,7 @@ Ask for a decision and the reason. Accept a decision to buy if students say who 
 @left
 
 - Patents can protect genetically engineered products.
-- Farmers and corporations have been involved in legal disputes.
-- These disputes raise questions about intellectual property.
+- Farmers and companies have disputed these rights.
 
 @right
 
@@ -476,8 +509,9 @@ Question: "Do you support or oppose the following government policies?"
 
 @right
 
-- In a Jan. 2015 survey, 82% supported mandatory labels for foods produced with genetic engineering.
-- 80% supported labels for foods containing DNA.
+- *Jan. 2015* &#8594; support for mandatory food labels
+- *82%* for foods produced with genetic engineering
+- *80%* for foods containing DNA
 - What did the survey measure? What can it tell us about respondents' biology knowledge?
 
 @citation
@@ -623,7 +657,7 @@ Washington State 2013 I-522 certified result: 857,511 Yes, 895,557 No; 48.91% / 
 
 @left
 
-The photo documents an agricultural setting. It gives no information about the crop's breeding history or whether a seed claim is true.
+A crop field. Breeding history and seed claims need other evidence.
 
 @right
 
@@ -638,9 +672,9 @@ Photo: Rivadavia.vila, CC0 1.0; resized.
 
 @body
 
-- Broilers: breeding history changed a population over generations.
-- Seed studies: leaf damage was the outcome reported.
-- Next: if two cells carry the same gene, can they produce different messages?
+- *Broilers* &#8594; selection changes populations over generations
+- *Seed studies* &#8594; pest-damaged leaves
+- *Same gene in two cells.* Can they make different messages?
 
 @speaker-notes
 
@@ -652,9 +686,9 @@ Stop here at the end of the 70-minute first block. Resume at 11:00 on the 20C ti
 
 @body
 
-- Selective breeding favors inherited variants over generations. Genetic engineering changes DNA directly. Benefits and risks need separate evidence.
-- In fictional Study A, five of six farms in one region had fewer pest-damaged leaves than last year. Other changes could explain the difference. Harvest and insecticide use need their own measurements.
-- The fictional supplier replaces seed that fails to sprout. Farmers bear pest losses. Seed access can affect their dependence on the supplier.
+- *Selective breeding* Favors inherited variants over generations. *Genetic engineering* Changes DNA directly. Test benefits and risks separately.
+- *Fictional Study A* One region. On 5 of 6 farms, fewer pest-damaged leaves than last year. Other changes could explain the drop. Measure harvest and insecticide use separately.
+- *Fictional seed terms* The supplier replaces seed that fails to sprout. Growers bear pest losses. Next season's seed access can affect how much growers depend on the supplier.
 
 === layout: theend
 

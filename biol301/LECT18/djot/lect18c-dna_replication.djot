@@ -18,10 +18,10 @@ color-theme: genetics
 
 @body
 
-- Compare the bands Meselson and Stahl saw with predictions from three replication models.
-- Explain how each parental strand serves as a template for a complementary new strand.
-- Mark the growing 3&prime; ends on a fork diagram and trace both new strands.
-- Predict which step fails when a fork protein is missing. Distinguish proofreading, mismatch repair, and nucleotide excision repair.
+- Compare Meselson and Stahl's bands with three models' predictions.
+- Explain how each parental strand guides complementary copying.
+- Mark growing 3&prime; ends at a fork. Trace both new strands.
+- Predict the failed step when a fork protein is missing. Distinguish proofreading, mismatch repair, and nucleotide excision repair.
 
 @citation
 
@@ -37,9 +37,13 @@ OpenStax, _Biology 2e_, sections 14.3-14.6.
 
 @left
 
-Write the complementary base opposite any three bases. Each strand can supply the information for the other one.
+Write the partners for any three bases.
 
-What happens to the old DNA during copying? Do the old strands stay together or separate? Could old and new DNA be mixed within each strand?
+*What happens to the old DNA?*
+
+- Both old strands stay together?
+- Old strands separate?
+- Old and new mix within each strand?
 
 @right
 
@@ -57,7 +61,7 @@ The two strands carry complementary sequences. One strand's sequence lets you wo
 
 @caption
 
-*Three Ways to Inherit the Old DNA.* Compare where the old DNA ends up after one round and after two rounds.
+*Three Ways to Inherit the Old DNA.* Track old DNA after rounds 1 and 2.
 
 @citation
 
@@ -69,9 +73,15 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 @body
 
-Meselson and Stahl followed old DNA in *E. coli*. The old DNA was labeled with heavy nitrogen. New DNA used light nitrogen.
+*Meselson and Stahl* &middot; _E. coli_
 
-Heavy-heavy DNA and light-light DNA form bands at different positions. A duplex with one heavy and one light strand forms a band in between.
+Heavy nitrogen labels old DNA. Switch to light nitrogen for copying.
+
+| DNA strands | Band position |
+| --- | --- |
+| Heavy + heavy | Heavy |
+| Heavy + light | Intermediate |
+| Light + light | Light |
 
 @citation
 
@@ -79,7 +89,7 @@ Heavy-heavy DNA and light-light DNA form bands at different positions. A duplex 
 
 @speaker-notes
 
-The band position tells us the DNA's density. Focus on the switch from heavy to light nitrogen and where each band ends up.
+Meselson and Stahl grew bacteria with heavy nitrogen, then moved them to light nitrogen. In a density gradient, DNA bands at the position that matches its density. Point to the range from heavy to light and ask where a hybrid duplex bands.
 
 === layout: big-image
 
@@ -89,7 +99,7 @@ The band position tells us the DNA's density. Focus on the switch from heavy to 
 
 @caption
 
-*Read the Three Predictions.* How many bands does each model predict after each round? Where should the bands appear?
+*Read the Three Predictions.* Count and locate each model's bands after rounds 1 and 2.
 
 @citation
 
@@ -103,11 +113,11 @@ Original course schematic. See [OpenStax, _Biology 2e_, section 14.3](https://op
 
 *Observed DNA density bands*
 
-- Before copying: heavy only.
-- Round 1: one intermediate band.
-- Round 2: light and intermediate bands.
+- *Before copying* &middot; heavy only
+- *Round 1* &middot; one intermediate band
+- *Round 2* &middot; light and intermediate bands
 
-Which model does each round first rule out? Compare the bands it predicts with the bands shown here.
+Which model does each round first rule out? Compare predicted and observed bands.
 
 @right
 
@@ -127,9 +137,12 @@ Give 90 seconds alone, 60 seconds to compare and 30 seconds to revise. Solo: wri
 
 @left
 
-- *Round 1:* Conservative predicts heavy and light bands. We see one intermediate band.
-- *Round 2:* Dispersive predicts one band closer to light. We see two bands, light and intermediate.
-- *Semiconservative fits both rounds.* Each daughter duplex inherits one strand from its parent.
+- *Round 1* &middot; intermediate only. Conservative expects heavy + light.
+- *Round 2* &middot; light + intermediate. Dispersive expects one band.
+
+*Draw* old A G paired with old T C, then both first copies.\
+*Label* each strand old or new.\
+*Explain* how the templates guide pairing.
 
 @right
 
@@ -141,7 +154,9 @@ Give 90 seconds alone, 60 seconds to compare and 30 seconds to revise. Solo: wri
 
 @speaker-notes
 
-The bands summarize measurements near rounds one and two. Point out that the intermediate band stays in the same position. Under the semiconservative model, each drawing shows a molecule from one of the round-two bands. Trace the heavy strand into the hybrid. One strand of the all-light duplex was already there before round two.
+Finish the slide 8 band check. The intermediate band stays in the same position. Dispersive copying predicts one band shifted toward light. Semiconservative copying fits both rounds. The art shows round-two examples, including a hybrid with one heavy strand and a light duplex with one strand from round one.
+
+Give 30 seconds to draw, 15 to compare or trace each old strand into one product, and 15 to show the key and revise. Use this drawing in place of walking through strand inheritance. Put both answers side by side on the board. Old A G pairs with new T C. Old T C pairs with new A G. A pairs with T and G with C. Each old strand's bases specify the complementary bases added to its new partner. If both old strands ended up in one duplex, split them and draw a new complement on each. If a new strand matches its own template, check each pair across the strands.
 
 === layout: subsection
 
@@ -175,7 +190,7 @@ Compare one origin on a typical bacterial chromosome with several origins on a e
 
 @caption
 
-*How Does Replication Start in E. coli?* Initiators open a short stretch. Loaders help helicases surround opposite strands. The two forks move apart.
+*How Does Replication Start in E. coli?* Bubble opens &rarr; helicases load on opposite strands &rarr; forks move apart.
 
 @citation
 
@@ -193,7 +208,7 @@ Check the sketches. The ring opens to admit one strand. The DNA backbone stays i
 
 @caption
 
-*A Primer Gives Polymerase a 3&prime; End.* Primase makes an RNA primer. DNA polymerase extends the primer's 3-prime end.
+*A Primer Gives Polymerase a 3&prime; End.* Primase makes an RNA primer. Polymerase extends it.
 
 @citation
 
@@ -207,7 +222,7 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-*Which Nucleotide Is This?* Use the figure to identify the nucleotide and write its abbreviation.
+*Which Nucleotide Is This?* Name it. Write its abbreviation.
 
 @citation
 
@@ -221,7 +236,7 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-*Check: The Incoming Nucleotide Is dTTP.* The nucleotide shown is dTTP, deoxythymidine triphosphate.
+*Check: The Incoming Nucleotide Is dTTP.* Deoxythymidine triphosphate.
 
 @citation
 
@@ -235,7 +250,7 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-*The Growing Strand Ends in a New 3&prime; OH.* DNA polymerase adds the nucleotide to the free 3-prime end and releases pyrophosphate.
+*The Growing Strand Ends in a New 3&prime; OH.* Polymerase adds one nucleotide. Pyrophosphate leaves.
 
 @citation
 
@@ -247,8 +262,12 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 @body
 
-- The two DNA strands run in opposite directions. This antiparallel structure affects replication.
-- DNA polymerases add nucleotides [*only to the free 3&prime;-end of a growing strand*]{underline=true}. So a new strand grows only 5&prime; to 3&prime;.
+- *Antiparallel templates* &middot; opposite directions
+- *DNA polymerase* adds nucleotides [*only at a free 3&prime; end*]{underline=true}.
+
+@speaker-notes
+
+Trace each template from 3' to 5'. Both polymerases extend the new strands at the free 3' OH, so new DNA always grows 5' to 3'.
 
 === layout: two-panels
 
@@ -256,10 +275,12 @@ Source: OpenStax Biology 2e, sections 14.3-14.5 (CC BY-NC-SA 4.0), openstax.org.
 
 @left
 
-- Draw both new strands at this rightward fork. Mark the growing 3&prime; ends first. Add synthesis arrows and label leading and lagging.
-- Work alone for 2 minutes and keep your first answer. Compare and revise for 2 minutes.
-- Working solo? Trace each arrow from 5&prime; to 3&prime;.
-- Save your drawing for after the break.
+*Draw both new strands at the rightward fork.*
+
+1. Mark growing 3&prime; ends.
+2. Add synthesis arrows. Label leading and lagging.
+
+Keep your first sketch and revisions for after the break.
 
 @right
 
@@ -271,7 +292,7 @@ Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
 
 @speaker-notes
 
-Stop here for the Thursday break. Save the answer and the leftward fork for after the break. The new strand grows only at its 3' end. Give students the full two minutes alone and two minutes to compare and mark edits.
+Give students two minutes to draw their own fork and two more to compare and mark any changes. Working alone? Trace each synthesis arrow 5' to 3'. Each new strand grows only at its 3' end. Have students keep their first sketch and any revisions. Stop here for the Thursday break and save the answer and the leftward fork for the return.
 
 === layout: two-panels
 
@@ -279,12 +300,12 @@ Stop here for the Thursday break. Save the answer and the leftward fork for afte
 
 @left
 
-Look at the drawing you saved before the break. Circle the two growing 3&prime; ends.
+Find your drawing. Circle both growing 3&prime; ends.
 
-- The upper new strand grows right, toward this fork. It is continuous.
-- The lower new strand grows left in fragments, away from this fork.
+- *Upper* &rarr; right, toward fork, continuous
+- *Lower* &larr; left, away from fork, fragments
 
-If both of your arrows point right, redraw the lower one.
+Both arrows right? Redraw the lower one.
 
 @right
 
@@ -304,9 +325,12 @@ After the break, give students 30 seconds to find their drawings before pointing
 
 @body
 
-Keep the upper template *3&prime; to 5&prime; from left to right*. Keep the lower template *5&prime; to 3&prime; from left to right*.
+*Same templates, left to right*
 
-Move the fork to the left edge. Draw the synthesis arrow on each template. Which one can now grow with the fork?
+- Upper template &middot; 3&prime; to 5&prime;
+- Lower template &middot; 5&prime; to 3&prime;
+
+Move the fork to the left edge. Draw both synthesis arrows. Which strand leads?
 
 @speaker-notes
 
@@ -320,7 +344,7 @@ Give 45 seconds to redraw. With template labels unchanged, synthesis arrows stay
 
 @caption
 
-*Check Both Forks.* The lower new strand leads at left and the upper at right. If the DNA ends cannot turn, what happens to the twist ahead of an opening fork?
+*Check Both Forks.* Lower leads at left. Upper leads at right. With DNA ends fixed, what happens to twist ahead?
 
 @citation
 
@@ -338,7 +362,7 @@ Confirm the flipped-fork answer first. For the twist prediction, give students 3
 
 @caption
 
-*One Fork, Different Jobs.* In motion, a bracket marks one turn. When is it narrowest?
+*One Fork, Different Jobs.* Bracket = one turn. Compare 8.3 s and 11 s. When is it narrowest?
 
 @citation
 
@@ -356,11 +380,15 @@ Return to the right-hand fork. Helicase is already loaded when it enters the pic
 
 @caption
 
-*Open the Fork and Protect the Templates.* Helicase opens DNA. Extra twist builds ahead. Topoisomerase relieves it. Single-strand binding proteins hold strands apart. Primase makes RNA primers.
+*Open the Fork and Protect the Templates.* Helicase opens DNA. Topoisomerase relieves twist ahead.
 
 @citation
 
 Original course diagram by Neil Voss. Concept from OpenStax, _Biology 2e_, sections 14.3-14.5.
+
+@speaker-notes
+
+Link the bracket to the diagram. As helicase opens DNA, extra twist builds ahead. Point to topoisomerase where it relieves the added twist. Follow the exposed templates to the single-strand binding proteins (SSB) holding them apart. Point to primase making an RNA primer.
 
 === layout: big-image
 
@@ -370,7 +398,7 @@ Original course diagram by Neil Voss. Concept from OpenStax, _Biology 2e_, secti
 
 @caption
 
-*Grow a Fragment Away From the Fork.* DNA polymerase extends the primer's 3-prime end away from the advancing fork.
+*Grow a Fragment Away From the Fork.* Polymerase extends the primer's 3&prime; end.
 
 @citation
 
@@ -384,7 +412,7 @@ Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-*Replace an Internal Primer With DNA.* DNA polymerase I extends the neighboring fragment's 3-prime end. It replaces the RNA primer with DNA.
+*Replace an Internal Primer With DNA.* Polymerase I extends the neighboring 3&prime; end. A nick remains.
 
 @citation
 
@@ -398,7 +426,7 @@ Concept: OpenStax Biology 2e, sec. 14.4 (CC BY-NC-SA 4.0), openstax.org.
 
 @caption
 
-*Seal the Nick.* DNA ligase seals the remaining nick between adjacent DNA fragments.
+*Seal the Nick.* DNA ligase joins the two DNA fragments.
 
 @citation
 
@@ -417,7 +445,9 @@ In a bacterial cell, match each observation to one failed job.
 - C. The exposed strands lack RNA primers.
 - D. DNA replaced the primers, but nicks remain.
 
-Your options are primase, DNA ligase, helicase, and single-strand binding proteins. Use each option once. Write four matches and give a reason for one.
+Choose from primase, DNA ligase, helicase, and single-strand binding proteins.
+
+Use each once. Write four matches. Give a reason for one.
 
 @citation
 
@@ -440,11 +470,15 @@ Give 60 seconds alone and 45 seconds to compare. Working alone? Use those 45 sec
 | No RNA Primers | Primase | Supplies starting 3&prime; ends |
 | Nicks Remain | Ligase | Seals the DNA backbone |
 
-Topoisomerase relieves strain ahead of the fork. In *E. coli*, DNA polymerase III is the main copier. DNA polymerase I replaces primers.
+*E. coli* &middot; DNA polymerase III copies DNA. DNA polymerase I replaces primers.
 
 @citation
 
 Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
+
+@speaker-notes
+
+Review the four failed steps. Point back to topoisomerase relieving twist ahead of the fork. In _E. coli_, DNA polymerase III does most of the copying. DNA polymerase I replaces the RNA primers.
 
 === layout: section
 
@@ -460,15 +494,19 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @right
 
-A recently added base does not pair correctly.
+*Proofreading*
 
-Many DNA polymerases can remove that nucleotide from the 3&prime; end. The polymerase then resumes copying from the corrected end.
+3&prime; mismatch &rarr; remove mispaired nucleotide &rarr; resume copying
 
-Point to where the enzyme stops extending and starts removing.
+Where does the polymerase switch to removal?
 
 @citation
 
 OpenStax, _Biology 2e_, [section 14.6](https://openstax.org/books/biology-2e/pages/14-6-dna-repair).
+
+@speaker-notes
+
+Point to the newly added base at the growing end. Many DNA polymerases can remove that nucleotide with 3' to 5' exonuclease activity. Trace 5' to 3' synthesis from the corrected end.
 
 === layout: two-panels
 
@@ -476,11 +514,11 @@ OpenStax, _Biology 2e_, [section 14.6](https://openstax.org/books/biology-2e/pag
 
 @left
 
-A mismatched base remains inside a newly copied strand.
+*Mismatch repair*
 
-- Proteins recognize the mismatch and identify the new strand.
-- A segment of that strand is removed.
-- DNA polymerase fills the gap using the old strand. Ligase seals the nick.
+- Find the mismatch and the new strand.
+- Remove a segment of the new strand.
+- Copy from the old strand. Seal the nick.
 
 @right
 
@@ -500,10 +538,11 @@ In _E. coli_, MutS recognizes and binds the mismatch. MutL coordinates repair pr
 
 @left
 
-- Radiation and chemicals can damage DNA. Examples include UV light, X-rays, and chemicals in cigarette smoke.
-- Recognition and removal: in nucleotide excision repair, enzymes detect damage that distorts DNA. A nuclease cuts out the damaged segment.
-- Resynthesis: DNA polymerase fills the gap.
-- Ligation: DNA ligase seals the nick.
+*Nucleotide excision repair*
+
+- Detect a distortion.
+- Cut out the damaged segment.
+- Polymerase fills the gap. Ligase seals the nick.
 
 @right
 
@@ -512,6 +551,10 @@ In _E. coli_, MutS recognizes and binds the mismatch. MutL coordinates repair pr
 @citation
 
 Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
+
+@speaker-notes
+
+Radiation and chemicals can damage DNA. Examples include UV light, X-rays, and chemicals in cigarette smoke. Here we are following a distortion in the duplex. A nuclease cuts out the affected stretch. Follow the intact template as polymerase fills the gap. Ligase seals the final nick.
 
 === layout: two-panels
 
@@ -523,17 +566,19 @@ Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
 
 @right
 
-Match A-C to mismatch repair, nucleotide excision repair, or proofreading. Mark each clue.
+Match A-C. Mark each clue.
+
+Mismatch repair &middot; nucleotide excision repair &middot; proofreading
 
 => appear
 
-- *A. Proofreading.* Mismatch at the tip.
-- *B. Mismatch repair.* Mismatch inside new DNA.
-- *C. Nucleotide excision repair.* UV-linked bases on one strand.
+- *A. Proofreading* &middot; mismatch at the tip
+- *B. Mismatch repair* &middot; mismatch inside new DNA
+- *C. Nucleotide excision repair* &middot; UV-linked bases on one strand
 
 => appear
 
-What can a linear DNA end lack? A template or an extendable 3&prime; end?
+Linear DNA end &middot; missing template or extendable 3&prime; end?
 
 @citation
 
@@ -547,7 +592,7 @@ Use the repair comparison time. Give 30 seconds to write three matches and mark 
 
 # Study the Fork and Repair
 
-=== layout: one-panel
+=== layout: reference
 
 # Practice and Reading
 
@@ -630,10 +675,10 @@ Concept: OpenStax Biology 2e, sec. 14.6 (CC BY-NC-SA 4.0), openstax.org.
 
 @body
 
-- Semiconservative replication gives each daughter molecule one parental and one new strand.
-- Both new strands grow 5&prime; to 3&prime;. The leading strand grows continuously toward the fork. The lagging strand grows away in fragments.
-- Primase makes primers. DNA polymerase extends them, and ligase joins fragments.
-- Proofreading fixes a mismatch at the growing end. Mismatch repair fixes mismatches left after copying. Nucleotide excision repair removes damaged DNA.
+- Semiconservative copying &middot; one parental and one new strand per duplex
+- Both grow 5&prime; to 3&prime; &middot; leading grows continuously toward the fork, lagging away in fragments
+- Primase makes RNA primers. DNA polymerase extends. Ligase joins fragments.
+- Proofreading &middot; growing-end mismatch. Mismatch repair &middot; internal mismatch. Nucleotide excision repair &middot; damaged DNA.
 
 === layout: theend
 

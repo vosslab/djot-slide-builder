@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="451" height="390" viewBox="9 16 451 390" role="img" aria-labelledby="tyr-stop-title tyr-stop-description">
+  <title id="tyr-stop-title">Tyrosine transfer blocked in tyrosyl-tRNA synthetase</title>
+  <desc id="tyr-stop-description">ATP and tyrosine approach the pocket of tyrosyl-tRNA synthetase. The bound tRNA has its 3′ CCA tail in the pocket and its anticodon at the opposite tip. The enzyme pocket is labeled Transfer blocked.</desc>
+  <metadata>Original BIOL 301 schematic. Concept reference: Berg et al., Biochemistry, 10th ed., sections 30.1 and 30.2.</metadata>
+
+  <g id="tyrosyl-trna-synthetase" stroke-linejoin="round">
+    <path id="enzyme-boundary" d="M180 211 C191 198 205 197 213 182              C222 166 223 151 242 144 C255 139 272 142 276 155              C281 169 263 185 270 203 C278 225 309 233 337 230              C365 227 390 213 396 193 C401 175 388 161 398 148              C409 133 431 141 441 157 C454 177 449 199 452 219              C456 243 448 257 438 270 C426 286 435 309 425 325              C414 344 391 346 371 345 C350 343 333 356 311 360              C284 364 270 349 247 348 C225 347 207 353 186 345              C162 338 149 316 151 293 C153 273 143 261 149 243              C154 228 168 223 180 211Z" fill="#CEEBFD" stroke="#043E62" stroke-width="3"/>
+    <path id="enzyme-lobe" d="M154 251 C164 246 178 249 200 243              C221 237 238 234 246 218 C250 212 258 210 264 217              C277 232 299 238 324 241 C356 244 379 231 397 221              C418 209 426 190 428 150 C440 157 450 177 447 200              C445 225 456 241 439 264 C424 285 433 309 421 324              C405 343 387 340 369 340 C349 339 333 351 310 355              C288 360 269 345 248 344 C220 343 204 350 187 341              C164 332 154 313 155 291 C156 273 149 262 154 251Z" fill="#C0D5E2"/>
+    <path id="enzyme-pocket-rim" fill="none" stroke="#076DAD" stroke-width="2.5" stroke-linecap="round" d="M220 225 C241 223 250 210 248 193              C245 181 250 168 259 161              M272 223 C294 240 326 244 357 235              C393 225 412 199 408 177"/>
+  </g>
+
+  <g id="bound-tyrosine-trna" stroke-linecap="round" stroke-linejoin="round">
+    <path id="trna-shape" d="M57 219 C48 204 49 183 59 166 C66 152 81 145 97 147              C113 148 127 157 143 159 C176 163 211 153 237 155              C249 156 260 158 265 168 C270 180 261 193 251 198              C238 204 218 198 197 200 C173 200 147 199 130 205              C119 209 118 230 119 250 L123 309              C125 332 113 352 94 355 C75 359 56 346 53 328              C50 313 57 300 59 286 C62 263 66 240 57 219Z" fill="#BFE3DC" stroke="#004D3E" stroke-width="3.25"/>
+    <path id="trna-elbow" d="M61 211 C57 196 64 173 79 163 C95 153 110 159 126 168              C112 166 101 175 93 190 C86 203 81 221 77 235              C75 228 67 221 61 211Z" fill="#CCFFF5"/>
+    <g id="acceptor-stem" fill="none">
+      <path d="M135 170 C172 179 220 161 246 167 L261 170                M139 192 C170 182 214 188 248 185" stroke="#00775F" stroke-width="3.3"/>
+      <path d="M154 173 L155 188 M171 173 L171 186 M188 172 L187 186                M205 169 L205 186 M222 166 L222 186 M239 166 L238 186" stroke="#00775F" stroke-width="2.3"/>
+    </g>
+    <g id="anticodon-stem" fill="none">
+      <path d="M80 214 C78 236 79 269 71 303 C68 316 71 325 80 330                M104 222 C102 245 104 269 107 307 C108 317 106 326 99 330" stroke="#00775F" stroke-width="3.3"/>
+      <path d="M79 234 L103 236 M79 251 L103 252 M77 268 L104 269                M75 285 L106 286 M72 301 L107 301" stroke="#00775F" stroke-width="2.3"/>
+      <path d="M74 331 L78 337 M89 335 V342 M104 331 L100 338" stroke="#660044" stroke-width="5.4"/>
+    </g>
+  </g>
+
+  <g id="tyr-stop-labels" font-family="Atkinson Hyperlegible Next, Arial, sans-serif" font-size="22" fill="#333333" font-weight="700">
+    <g id="trna-label" fill="#004D3E">
+      <path d="M26 121 H60 L76 144" fill="none" stroke="#004D3E" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="18" y="109">Bound tRNA</text>
+    </g>
+    <g id="tail-cca" text-anchor="middle" fill="#603C00">
+      <path d="M260 170 C275 173 295 175 318 172 C329 171 344 166 354 166" fill="none" stroke="#935D00" stroke-width="3.3" stroke-linecap="round"/>
+      <g fill="#FFECCC" stroke="#935D00" stroke-width="2.5">
+        <circle cx="274" cy="172" r="12"/>
+        <circle cx="302" cy="173" r="12"/>
+        <circle cx="330" cy="169" r="12"/>
+      </g>
+      <g font-size="18">
+        <text x="274" y="179">C</text>
+        <text x="302" y="180">C</text>
+        <text x="330" y="176">A</text>
+      </g>
+      <text x="368" y="173">3′</text>
+    </g>
+    <g id="blocked-transfer" fill="#660000">
+      <circle cx="207" cy="262" r="12" fill="#FFCCCC" stroke="#660000" stroke-width="2.5"/>
+      <path d="M203 258 L211 266 M211 258 L203 266" stroke="#660000" stroke-width="3" stroke-linecap="round"/>
+      <text x="227" y="270">Transfer blocked</text>
+    </g>
+    <g id="charging-inputs" text-anchor="middle">
+      <g fill="none" stroke="#666666" stroke-width="2.5" stroke-linecap="round">
+        <path d="M258 70 C264 90 277 106 283 129 M368 70 C367 92 354 103 352 125" stroke-dasharray="0.5 7"/>
+        <path d="M278 127 L285 134 L288 124 M348 121 L351 130 L358 123"/>
+      </g>
+      <rect x="221" y="28" width="67" height="36" rx="16" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.5"/>
+      <text x="254.5" y="53" fill="#460A5C">ATP</text>
+      <path d="M336 44 C337 34 346 29 361 29 H375                C386 29 398 36 398 47 C398 56 389 62 378 64                C365 66 345 64 339 57 C336 53 335 48 336 44Z" fill="#FFDFCC" stroke="#662500" stroke-width="2.5"/>
+      <text x="367" y="53" fill="#662500">Tyr</text>
+    </g>
+    <g id="enzyme-label" text-anchor="middle" fill="#043E62" font-size="25">
+      <text x="296" y="312">Tyrosyl-tRNA</text>
+      <text x="296" y="339">synthetase</text>
+    </g>
+    <g id="anticodon-label" fill="#660044">
+      <path d="M89 352 V370" fill="none" stroke="#660044" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="89" y="395" text-anchor="middle">Anticodon</text>
+    </g>
+  </g>
+</svg>

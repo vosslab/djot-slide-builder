@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Use Griffith's controls to explain why recovering live S bacteria supports transformation.
+- Use Griffith's controls to explain how live S recovery supports transformation.
 - Use Avery, MacLeod, and McCarty's treatments to identify the transforming substance.
 - Explain how Hershey and Chase's tracer results link DNA to T2 inheritance.
 
@@ -32,7 +32,10 @@ OpenStax, _Biology 2e_, section 14.1.
 
 @body
 
-The only live bacteria a mouse received had no capsule. The mouse died, and researchers found living bacteria with a capsule. Where did the trait come from?
+- Only live bacteria given &rarr; no capsule
+- Mouse died &rarr; live bacteria with capsules recovered
+
+Where did the trait come from?
 
 @speaker-notes
 
@@ -48,8 +51,8 @@ I want one idea about where the capsule trait came from. Write a few words. We'l
 
 @body
 
-- Smooth (S): the colonies look smooth. These bacteria make a capsule and can cause disease.
-- Rough (R): the colonies look rough. These bacteria lack a capsule. They caused no disease in this comparison.
+- Smooth (S): smooth colonies, capsule, can cause disease.
+- Rough (R): rough colonies, no capsule, no disease in this comparison.
 
 @speaker-notes
 
@@ -63,7 +66,7 @@ The organism is the pneumococcus, _Streptococcus pneumoniae_. Point to the colon
 
 @caption
 
-*Live S.* The mouse died. Use this result as the disease control.
+*Live S &rarr; death.* Disease control.
 
 @citation
 
@@ -77,7 +80,7 @@ Redrawn from Rao, Ryan and Tag, [OpenStax, Biology 2e, Fig. 14.3](https://openst
 
 @caption
 
-*Live R.* The mouse stayed healthy. What can live R do on its own?
+*Live R &rarr; healthy mouse.* What can R do alone?
 
 @citation
 
@@ -91,7 +94,7 @@ Redrawn from Rao, Ryan and Tag, [OpenStax, Biology 2e, Fig. 14.3](https://openst
 
 @caption
 
-*Dead S.* The mouse stayed healthy. Which groups tested the two parts of the mixture separately?
+*Heat-killed S &rarr; healthy mouse.* Which groups test each ingredient alone?
 
 @citation
 
@@ -109,7 +112,7 @@ The live R and dead S groups tell us what each part does on its own. The live S 
 
 @caption
 
-*Dead S Plus Live R.* The mouse died. What would you want to know about the bacteria?
+*Heat-killed S + live R &rarr; death.* What would you check in the bacteria?
 
 @citation
 
@@ -127,7 +130,7 @@ Give students 20 seconds to jot down one observation that would help. For the re
 
 @caption
 
-*Living S Recovered.* The mouse in the mixture group had live, capsule-producing bacteria.
+*Recovered from the mixture group &rarr; live S with capsules.*
 
 @citation
 
@@ -140,15 +143,15 @@ Redrawn from Rao, Ryan and Tag, [OpenStax, Biology 2e, Fig. 14.3](https://openst
 @body
 
 {table-style=standard}
-| Group in Griffith's comparison | Observation |
+| Group | Observation |
 | --- | --- |
 | Live S | Mouse died |
 | Live R | Mouse stayed healthy |
-| Dead S | Mouse stayed healthy |
-| Dead S plus live R | Mouse died. Live S recovered. |
+| Heat-killed S | Mouse stayed healthy |
+| Heat-killed S + live R | Mouse died. Live S recovered. |
 
-- What observation supports transfer of the trait?
-- What observation would distinguish inherited capsule production from a temporary coat?
+- Which result supports trait transfer?
+- Inherited capsule or temporary coat? What would you check?
 
 @speaker-notes
 
@@ -160,9 +163,9 @@ Redrawn from Rao, Ryan and Tag, [OpenStax, Biology 2e, Fig. 14.3](https://openst
 
 @body
 
-- Live bacteria from the mixture made the S-type capsule.
-- Descendants could keep the trait. That is evidence of a heritable change.
-- Griffith's results pointed to a transforming substance from S cells. Its chemical identity was still unknown.
+- Recovered bacteria made the S capsule.
+- Descendants could keep making it &rarr; heritable change.
+- Transforming substance from S cells &rarr; identity unknown.
 
 @speaker-notes
 
@@ -178,9 +181,9 @@ I can make something look different for a minute. Here we care what its descenda
 
 @body
 
-- Friedrich Miescher identified a nuclear substance he called nuclein in 1869. Its function was unknown.
-- Once genes were linked to chromosomes, both DNA and protein were candidates.
-- Proteins looked more varied. Could DNA's four bases carry enough information?
+- Miescher, 1869 &rarr; nuclein, function unknown
+- Genes on chromosomes &rarr; DNA and protein
+- Protein looked more varied. Would four DNA bases be enough?
 
 @speaker-notes
 
@@ -200,7 +203,7 @@ Bring back the students' first claim from 17B. Imagine choosing before the resul
 | RNA destroyed | Yes |
 | DNA destroyed | No |
 
-*Which candidate was the transforming principle?* Mark which candidate each result counts against. Then write the comparison that supports your choice.
+*Which molecule carried the trait?* Mark the evidence against alternatives. Use two rows to defend your choice.
 
 @speaker-notes
 
@@ -220,9 +223,9 @@ Give 45 seconds to write and 45 seconds to compare and revise. Paper or typed no
 | RNA destroyed | Yes |
 | DNA destroyed | No |
 
-- The complete material shows transfer was possible in this comparison.
-- Transfer continued without intact protein or RNA. Only loss of intact DNA stopped it.
-- The active material was largely DNA, and the new trait passed to descendants.
+- Complete material &rarr; transfer possible.
+- Only DNA breakdown stopped transfer.
+- Active material mostly DNA &rarr; descendants made capsules.
 
 @citation
 
@@ -246,9 +249,9 @@ The table groups results from several tests, including tests of enzyme activity.
 
 @right
 
-- A phage is a virus that infects bacteria.
-- In T2, DNA sits inside a protein coat.
-- An infected bacterium makes new phages. Which part of T2 carries the instructions to make them?
+- Phage &rarr; virus that infects bacteria
+- T2 &rarr; DNA inside a protein coat
+- Infected bacteria make new phages. Which part carries the instructions?
 
 @citation
 
@@ -266,7 +269,7 @@ Let the image make the scale real. Trace the head and tail with a pointer. If so
 
 @caption
 
-*Two Tracers.* Sulfur-35 follows T2's protein. Phosphorus-32 follows its DNA.
+*T2 tracers.* Sulfur-35 follows coat protein. Phosphorus-32 follows DNA.
 
 @citation
 
@@ -287,8 +290,10 @@ A tracer shows us where each component of T2 ends up. Both DNA and protein conta
 | Sulfur-35 | Protein |
 | Phosphorus-32 | DNA |
 
-- Suppose DNA carries the inherited instructions. Which label should end up with the cells that make new phages?
-- Where would you expect most of the other label?
+Suppose DNA carries the inherited instructions.
+
+- Which label follows the cells making new phages?
+- Where would most of the other label go?
 
 @speaker-notes
 
@@ -302,7 +307,7 @@ Have students write a prediction or mark the predicted column. Give 30 seconds a
 
 @caption
 
-*Two Locations.* Most of the DNA tracer followed bacterial cells. Most of the protein tracer stayed with phage material outside.
+*Most DNA tracer &rarr; cells. Most protein tracer &rarr; coats outside.*
 
 @citation
 
@@ -316,7 +321,7 @@ Redrawn from [OpenStax, Biology 2e, 14.1](https://openstax.org/books/biology-2e/
 
 @caption
 
-*Two Readouts.* Locate the DNA tracer and the protein tracer. Which location fits your prediction?
+Find both tracers. Which location fits your prediction?
 
 @citation
 
@@ -328,9 +333,17 @@ Redrawn from [OpenStax, Biology 2e, 14.1](https://openstax.org/books/biology-2e/
 
 @body
 
-- Observation: most DNA tracer was with the cells. Most protein tracer stayed outside.
-- Observation: new phages carried an appreciable phosphorus signal from their parents. They carried very little parental sulfur signal.
-- Inference: DNA carried the information for T2 reproduction. The coat still had a role in infection.
+{table-style=standard}
+| Sample | Phosphorus-32 (DNA) | Sulfur-35 (Protein) |
+| --- | --- | --- |
+| Cells and coats | Most with cells | Most outside |
+| New phages | Appreciable parental tracer | Very little parental tracer |
+
+Write one claim per row. Use both tracers. What does the second row add?
+
+=> appear
+
+*Cells &rarr; evidence for DNA entry. New phages &rarr; evidence for DNA in T2 inheritance.*
 
 @citation
 
@@ -338,7 +351,7 @@ Redrawn from [OpenStax, Biology 2e, 14.1](https://openstax.org/books/biology-2e/
 
 @speaker-notes
 
-What happened to the tracers when cells made new phages? Finding the DNA tracer with the cells supports entry. Finding it in new phages links DNA to inheritance. The sulfur label leaves open the role of unlabeled components. Keep the conclusion to T2.
+Give 30 seconds to write and 25 to compare. Working alone? Underline the two observations that support your claims. Ask which support would be lost if the study ended at the cell sample. Click to show the key and give 15 seconds to fix the link in each sentence. New phages carried an appreciable share of the parental DNA tracer and very little of the parental protein tracer. If someone says the whole parent DNA molecule went into each descendant, point out that the tracer tracks labeled material. The coat still helps with infection. Keep the conclusion to T2. Use this work in place of walking through the two results and stating their implications.
 
 === layout: one-panel
 
@@ -346,15 +359,17 @@ What happened to the tracers when cells made new phages? Finding the DNA tracer 
 
 @body
 
-Imagine most sulfur-35 (protein) was inside cells and most phosphorus-32 (DNA) stayed outside. The infected cells still made new phages.
+- Imagine most sulfur-35 (protein) inside cells.
+- Most phosphorus-32 (DNA) outside.
+- Infected cells still make new phages.
 
-*Work alone for 30 seconds.* Write which candidate the new result favors and name the observation you used.
+Which molecule does this favor? Cite one observation.
 
-*Compare for 30 seconds.* Would that result alone establish what passed to the next generation?
+Is that evidence enough to establish inheritance?
 
 @speaker-notes
 
-We changed where the labels go. The cells still make new phages. Working alone? Underline the observation in your answer. Then add one thing that observation leaves open. Pause the recording before showing the answer.
+We changed where the labels go. The cells still make new phages. Give students 30 seconds to choose a molecule and cite an observation. Give them 30 seconds to compare and ask whether the evidence establishes inheritance. Working alone? Underline the observation in your answer and add one thing that it leaves open. Pause the recording before showing the answer.
 
 === layout: one-panel
 
@@ -362,16 +377,16 @@ We changed where the labels go. The cells still make new phages. Working alone? 
 
 @body
 
-| Evidence in this comparison | Candidate supported |
-| --- | --- |
-| Hypothetical: most protein tracer inside, most DNA tracer outside | Protein |
-| Observed: most DNA tracer with cells, most protein tracer with coats | DNA |
+| Result | Where Most Tracer Went | Candidate |
+| --- | --- | --- |
+| Hypothetical | Protein inside, DNA outside | Protein |
+| Observed | DNA with cells, protein with coats | DNA |
 
-Where the label ends up points to a candidate. If the label also shows up in new phages, that's stronger evidence for inheritance.
+*Stronger evidence for inheritance &rarr; label in new phages.*
 
 @speaker-notes
 
-If someone says proteins can enter cells without carrying a heritable trait, that's exactly the distinction. Ask what observation in the real study connected the DNA-associated tracer to phage descendants. Revisit both the outcome and the limits.
+If someone says proteins can enter cells without carrying a heritable trait, that's exactly the distinction. Ask which progeny result would strengthen the protein model in this hypothetical. Appreciable parental sulfur-35 with very little phosphorus-32 would favor it. That is the reverse of the historical progeny pattern.
 
 === layout: subsection
 
@@ -386,11 +401,11 @@ If someone says proteins can enter cells without carrying a heritable trait, tha
 {table-style=standard}
 | Study | Observation | Inference |
 | --- | --- | --- |
-| Griffith (1928) | Live S recovered from the mixture group | A trait could transfer |
-| Avery, MacLeod, and McCarty (1944) | Transfer stopped when DNA lost its activity | DNA carried the transforming activity |
+| Griffith (1928) | Live S recovered from mixture group | Transferable trait |
+| Avery, MacLeod, and McCarty (1944) | DNA breakdown stopped transfer | DNA carried transforming activity |
 | Hershey and Chase (1952) | DNA label with cells and in new phages | DNA carried T2's inherited information |
 
-Pick one row. Cover its inference and rebuild it from the observation.
+Cover one inference. Rebuild it from the observation.
 
 @speaker-notes
 
@@ -426,9 +441,9 @@ On practice page 38, compare the three candidate rows with the complete material
 
 @body
 
-- Griffith recovered live S bacteria after a mouse received heat-killed S and live R. Their descendants still made capsules.
+- Griffith &mdash; heat-killed S + live R. Recovered live S with capsule-making descendants.
 - In Avery, MacLeod, and McCarty's tests, only DNA breakdown stopped transformation.
-- Hershey and Chase found most DNA tracer with infected bacteria. They detected it in new phages, linking DNA to T2 inheritance. Most protein tracer stayed outside.
+- Hershey and Chase &mdash; most DNA tracer with cells, most protein tracer outside. DNA tracer in new phages links DNA to T2 inheritance.
 
 === layout: theend
 

@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Explain how a tRNA's attachment site and anticodon make it an adaptor.
+- Explain how the attachment site and anticodon make tRNA an adaptor.
 - Explain how aminoacyl-tRNA synthetases attach amino acids to tRNAs.
-- Check whether a tRNA matches its codon and carries the expected amino acid.
+- Check a tRNA's codon match and attached amino acid.
 
 @citation
 
@@ -32,9 +32,13 @@ OpenStax, _Biology 2e_, sections 15.1 and 15.5.
 
 @body
 
-In the 21B case, the mRNA reads *AUG | CUA | UAA*. The code predicts *Met-Leu*, yet the measured peptide was *Met-Phe*.
+*21B mRNA* &nbsp; AUG | CUA | UAA
 
-At CUA, the ribosome meets a tRNA. Look for two parts of that molecule that matter to our result.
+| Code predicts | Measured peptide |
+| --- | --- |
+| Met-Leu | Met-Phe |
+
+Which two parts of the tRNA at CUA matter?
 
 @speaker-notes
 
@@ -48,7 +52,7 @@ Use the same reading frame as in 21B. The measured peptide is part of our fictio
 
 ![Charged tRNAs pair with mRNA codons and deliver amino acids to a growing polypeptide.](assets/lect21c-translation_2-trna/tr21-translation-overview.drawn.svg)
 
-Charged tRNAs pair with codons. Their amino acids link to form a polypeptide.
+*Charged tRNA* &rarr; pairs with codon &rarr; supplies amino acid to the polypeptide
 
 @citation
 Course diagram.
@@ -67,10 +71,10 @@ Course diagram.
 
 @right
 
-Trace the solid backbone from 5&prime; to 3&prime;. Dots link paired bases.
+Trace the solid backbone 5&prime; &rarr; 3&prime;. Dots show base pairs.
 
-1. Read the unpaired tail toward 3&prime;. Which nucleotide ends the strand and takes the amino acid?
-2. Find the three bases in the opposite loop. What could they pair with during translation?
+1. Read the unpaired tail. Which last base takes the amino acid?
+2. Find the opposite loop's three bases. What can they pair with?
 
 Write both answers, then compare.
 
@@ -91,10 +95,10 @@ Give students 45 seconds to jot down both answers. Give them 30 seconds to compa
 
 @right
 
-1. *Attachment site.* The unpaired tail reads CCA as you approach 3&prime;. The amino acid attaches at the final A.
-2. *Anticodon loop.* Read 3&prime;-CGG-5&prime; across the bottom loop. These three bases can pair with an mRNA codon.
+1. *Unpaired 3&prime; CCA tail* &nbsp; amino acid on the final A
+2. *Bottom loop* &nbsp; 3&prime;-CGG-5&prime; pairs with an mRNA codon
 
-In the stems, bases along the same folded strand pair with one another.
+*Stems* &nbsp; base pairs within one folded strand
 
 @citation
 BIOL 301 course diagram.
@@ -109,15 +113,14 @@ Trace from the upper-right 5-prime end around the loops to the upper-left 3-prim
 
 @left
 
-This 3D model shows yeast phenylalanine tRNA. The cloverleaf example uses alanine tRNA.
+*3D model* &nbsp; yeast phenylalanine tRNA\
+*Cloverleaf example* &nbsp; alanine tRNA
 
-Find the pink anticodon and gold CCA attachment end. Where are they in the L?
-
-The camera moves around the fixed RNA structure.
+Find the pink anticodon and gold CCA end. Where are they on the L?
 
 => appear
 
-They sit at opposite tips.
+*Opposite tips*
 
 @right
 
@@ -137,8 +140,10 @@ Have students locate both colors. Then check that the anticodon and CCA end are 
 
 @left
 
-- Alanine attaches to the final A of the same *3&prime; CCA tail*.
-- The same *anticodon*, 3&prime;-CGG-5&prime;, pairs with mRNA 5&prime;-GCC-3&prime;.
+*3&prime; CCA tail* &nbsp; alanine on the final A
+
+*tRNA anticodon* &nbsp; 3&prime;-CGG-5&prime;\
+*mRNA codon* &nbsp; 5&prime;-GCC-3&prime;
 
 @right
 
@@ -161,33 +166,42 @@ Return to the two sites students found. Point to the new alanine on the terminal
 
 @body
 
-*Tyrosyl-tRNA synthetase* recognizes tyrosine and its matching tRNA. The enzyme recognizes several features of this tRNA, including its anticodon.
+*Tyrosyl-tRNA synthetase*
 
-The enzyme attaches tyrosine to the matching tRNA. That tRNA can then carry tyrosine to the ribosome.
+- Recognizes tyrosine and its matching tRNA
+- Reads several tRNA features, including the anticodon
+- Attaches tyrosine &rarr; charged tRNA &rarr; ribosome
 
 @speaker-notes
 
 As an example, a tyrosine tRNA can have the anticodon 3'-AUA-5'. It pairs antiparallel with the mRNA codon 5'-UAU-3', which specifies tyrosine (Tyr) in the course codon chart. This tyrosyl-tRNA synthetase recognizes several tRNA features, including the anticodon. Other synthetases may recognize tRNAs without using the anticodon. Tyr-tRNA is the charged product: tyrosine attached to tRNA.
 
-=== layout: one-panel
+Recall the alanine adaptor from slide 9. In 15 seconds, talk through a normal charge in two steps. The synthetase uses ATP to link the amino acid to AMP and releases pyrophosphate. It moves the amino acid to the final A of the matching tRNA's 3-prime CCA tail and releases AMP. Use the stalled Tyr reaction next to see which step students can trace.
 
-# ATP Powers Attachment
+=== layout: two-panels
 
-@body
+# Where Did Charging Stall?
 
-*Activate the amino acid*
+@left
 
-amino acid + ATP &rarr; aminoacyl-AMP + PP~i~
+![ATP and tyrosine approach the pocket of tyrosyl-tRNA synthetase. The bound tRNA has its 3′ CCA tail in the pocket and its anticodon at the opposite tip. The enzyme pocket is labeled Transfer blocked.](assets/lect21c-translation_2-trna/tyrosine-transfer-stop.drawn.svg)
 
-*Transfer the amino acid to tRNA*
+@right
 
-aminoacyl-AMP + tRNA &rarr; aminoacyl-tRNA + AMP
+*Tyr + ATP* &nbsp; activation works. Matching tRNA bound. Transfer blocked.
 
-PP~i~ is pyrophosphate. Aminoacyl-tRNA is the charged tRNA.
+After activation, what stays on the enzyme? Sketch both normal steps. Show Tyr's attachment site and what leaves each step.
+
+=> appear
+
+Tyr-AMP stays bound.\
+Tyr + ATP &rarr; Tyr-AMP + PP~i~\
+Tyr-AMP + tRNA &rarr; Tyr-tRNA + AMP\
+Tyr &rarr; final A of 3&prime; CCA
 
 @speaker-notes
 
-The aminoacyl-tRNA synthetase catalyzes both reactions. First, it uses ATP to form the activated intermediate aminoacyl-AMP. This step releases pyrophosphate. Next, the enzyme transfers the amino acid from aminoacyl-AMP to the last A of the tRNA's 3-prime CCA tail. This step releases AMP. Read each plus sign and name both products. Hydrolysis of pyrophosphate helps drive charging forward. We'll count the energy cost in Lecture 22.
+Point out the inputs, the bound matching tRNA, and the blocked transfer. Activation proceeds normally. Give 35 seconds to sketch the usual two reactions. Allow 20 seconds to compare with a partner or check the order solo. Reveal both equations together for 15 seconds of revision. The same synthetase catalyzes both reactions. Tyr-AMP is the immediate enzyme-bound intermediate after activation, and PPi is the pyrophosphate released in that step. With transfer blocked, the tRNA remains uncharged at this point. If someone put AMP in the first step, have them trace it while attached to Tyr and move the free AMP label to transfer. Have students correct the destination to the terminal A. Hydrolysis of released pyrophosphate helps drive charging forward. The next slide shows editing of some mischarged tRNAs. We'll count the energy cost in Lecture 22.
 
 === layout: one-panel
 
@@ -197,7 +211,7 @@ The aminoacyl-tRNA synthetase catalyzes both reactions. First, it uses ATP to fo
 
 ![A synthetase editing site removes a misattached amino acid by hydrolysis and leaves tRNA intact.](assets/lect21c-translation_2-trna/tr21-editing-cycle.drawn.svg)
 
-Some synthetases can break the bond to the wrong amino acid by hydrolysis. The tRNA remains intact.
+*Editing by some synthetases* &nbsp; hydrolysis releases the wrong amino acid. The tRNA stays intact.
 
 @citation
 Course diagram.
@@ -208,7 +222,7 @@ Course diagram.
 
 @body
 
-In the 21B case, the ribosome accepts the tRNA shown below.
+*21B case* &nbsp; Ribosome accepts this tRNA.
 
 {table-style=standard}
 | Item | Observation |
@@ -217,9 +231,9 @@ In the 21B case, the ribosome accepts the tRNA shown below.
 | tRNA Anticodon | 3&prime;-GAU-5&prime; |
 | Attached Amino Acid | Phenylalanine |
 
-Write the base pairs. Which check worked? Which amino acid enters the peptide?
+Write the base pairs on your own. Which check worked? Which amino acid enters the peptide?
 
-Work alone for 2 minutes. Compare for 2 minutes and revise or defend your answer. Working solo? Justify both decisions separately.
+Justify both answers separately.
 
 @citation
 
@@ -227,7 +241,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Save the pairing result and failed check for the next slide. Ask what the aligned bases show. Then ask what the attached amino acid shows. Pause here in the recording.
+Give students 2 minutes alone to write the base pairs and justify both answers. Use the next 2 minutes to compare with a partner or check both justifications alone and revise or defend. Save the pairing result and failed check for the next slide. Ask what the aligned bases show. Then ask what the attached amino acid shows. Pause here in the recording.
 
 === layout: one-panel
 
@@ -235,9 +249,12 @@ Save the pairing result and failed check for the next slide. Ask what the aligne
 
 @body
 
-- *Pairing works.* 5&prime;-CUA-3&prime; pairs with 3&prime;-GAU-5&prime;.
-- *Charging was incorrect.* The attached amino acid is phenylalanine. CUA specifies leucine in the standard code.
-- The accepted tRNA supplies its attached phenylalanine. This accounts for *Met-Phe*.
+| Check | Result |
+| --- | --- |
+| Pairing works | 5&prime;-CUA-3&prime; pairs with 3&prime;-GAU-5&prime;. |
+| Incorrect cargo | CUA calls for Leu. The accepted tRNA carries Phe. |
+
+*Peptide* &nbsp; Met-Phe
 
 @citation
 
@@ -257,9 +274,10 @@ Ask what the data show. The amino acid on the tRNA differs from the one CUA spec
 
 @body
 
-The codon and anticodon run in opposite directions.
+*Codon* &nbsp; 5&prime; &rarr; 3&prime; (*third base*)\
+*Anticodon* &nbsp; 3&prime; &larr; 5&prime; (*first base*)
 
-The *first anticodon base* (its 5&prime; end) pairs with the *third codon base* (its 3&prime; end). This is the wobble pair.
+*Wobble pair* &nbsp; codon base 3 with anticodon base 1
 
 @speaker-notes
 
@@ -275,9 +293,12 @@ Return to CGG and GCC in the alanine example. Point to the 5-prime end of the an
 
 @right
 
-Anticodon *3&prime;-GCI-5&prime;*. Inosine (I) can pair with A, U, or C here.
+*Anticodon* &nbsp; 3&prime;-GCI-5&prime;\
+*Inosine (I)* &nbsp; pairs with A, U, or C here
 
-Keep the first two base pairs. Write all three mRNA codons 5&prime; to 3&prime;. Which base of the codon varies?
+Keep the first two pairs. Write all three mRNA codons 5&prime; to 3&prime;.
+
+Which codon base varies?
 
 @citation
 
@@ -297,9 +318,10 @@ Give students 45 seconds to write. They may call the rightmost anticodon base th
 
 @right
 
-The same tRNA can read *CGA, CGU, or CGC*. All three specify arginine in the standard code.
+*CGA, CGU, CGC* &rarr; arginine in the standard code
 
-Its 5&prime; inosine faces the codon's third base. The first two codon bases still pair with G and C at the other anticodon positions.
+*Codon bases 1 and 2* &nbsp; pair with anticodon G and C\
+*Codon base 3* &nbsp; pairs with 5&prime; inosine
 
 @citation
 
@@ -317,7 +339,7 @@ Original BIOL 301 diagram.
 
 ![Teal tRNA binds Class I ValRS. Its gold 3-prime tip sits in the editing site, apart from the purple Val-AMP analog in the charging site. The anticodon sits at the opposite tip.](assets/lect21c-translation_2-trna/valrs-editing-charging.drawn.svg)
 
-Class I ValRS. If only editing fails, what could reach the ribosome?
+*Class I ValRS* &nbsp; If only editing fails, what could reach the ribosome?
 
 => appear
 
@@ -327,7 +349,7 @@ A tRNA carrying the wrong amino acid.
 
 ![PDB 1ASY: class II aspartyl-tRNA synthetase bound to tRNA(Asp).](assets/lect21c-translation_2-trna/tr21-pdb-class-ii.webp)
 
-Class II example. This is one complex, not a universal binding pose.
+*Class II AspRS* &nbsp; One observed binding pose
 
 @citation
 
@@ -360,7 +382,8 @@ If editing fails, a tRNA with threonine attached by mistake could reach the ribo
 
 @body
 
-*Unit 3, page 47.* Two tRNAs share an anticodon. Only one carries glutamine. Explain what the comparison shows about charging and what it leaves open about the synthetase.
+*Unit 3, page 47* &nbsp; Same anticodon, only one tRNA carries glutamine.\
+What does this show about charging? What remains open about the synthetase?
 
 *OpenStax 15.1 and 15.5.* The genetic code and the roles of tRNA and the ribosome.
 
@@ -372,8 +395,8 @@ If editing fails, a tRNA with threonine attached by mistake could reach the ribo
 
 @body
 
-- A synthetase attaches an amino acid to the tRNA's 3&prime; end. The anticodon can pair with one or more mRNA codons.
-- A tRNA can pair with the right codon and still carry the wrong amino acid.
+- Synthetase charges the 3&prime; CCA end. Anticodon pairs with one or more codons.
+- Correct codon pairing can occur with the wrong amino acid attached.
 
 === layout: theend
 

@@ -65,6 +65,16 @@ Biology of the Cell*, 5th ed. (2008), chapter 1, supports DNA inheritance and sh
 blocks. BIOL 301 groups the claims into five. James M. Lang, *Small Teaching*, 2nd ed. (2021),
 chapter 2, informs the recall before feedback.
 
+### Across-cell measurement at 06B16
+
+The size table now asks students to check a drawing with an across-cell ratio.
+Students use 8 µm for red-cell diameter and 3.5 µm for sperm-head width. They explain
+why 55 µm describes the head-to-tail axis. Use 20 seconds to write, 15 to compare, and
+10 to revise after the reveal. This replaces the table walkthrough in the 18-minute block.
+The measurements use the existing OpenStax section 4.2 and ICRP Publication 89, paragraph
+358, references above. Barkley and Major (2018), chapter 2, "Asking Students Questions,"
+informs the individual response and peer explanation before feedback.
+
 ### Objective check 06B21
 
 On physical slide 21, give 60 seconds to divide each surface area by its volume, record the units,
@@ -239,6 +249,28 @@ Use this check in the existing super-resolution time within the 52-minute block.
 3.5-minute Thursday graph activity on slides 21-22. Unit 1 practice revisits the comparison
 with a 150 nm separation and a 200 nm resolving limit.
 
+### Three live image checks at 06C35, 52, and 55
+
+- At 35, students choose how to test beating when tufts look unchanged and identify both
+  views from their visible clues. Reserve the separate surface and section specimens for
+  study and use their comparison time for the puzzle. The treatment is hypothetical.
+  Teves et al. (2014), Figs. 4C and 3C, supply the wild-type TEM and SEM evidence. Campbell
+  *Biology*, 12th ed., concept 6.1, "Exploring Microscopy," supports the live light, surface
+  SEM, and thin-section TEM comparison.
+- At 52, students check a DNA stain claim with an inventory for an animal cell and a
+  bacterium. Use the shared-features list on 44 and nucleoid model on 48 before the
+  response. The oral key uses both outlines in the animal model and prompts a revision
+  of a boundary or feature label. This replaces the trace-only boundary
+  comparison. Campbell *Biology*, 12th ed., concept 6.2, "Comparing Prokaryotic and
+  Eukaryotic Cells," supports the four shared features and the nuclear-envelope distinction.
+- At 55, the original bilayer figure supplies heads, tails, and a spanning protein. Say
+  before students sketch that the open channel is the only Na⁺ path in the model. Students
+  sketch both routes, then explain why closing the channel leaves oxygen diffusion intact.
+  Use the time normally spent narrating the yeast surface image. Alberts et al., *Molecular Biology of the Cell*,
+  5th ed. (2008), chapters 10 and 11, "The Lipid Bilayer" and "Principles of Membrane
+  Transport," especially Fig. 11-2, support the phospholipid orientation, the hydrophobic
+  barrier and selective ion movement.
+
 ## [lect06d-cells_3-organelles.djot](lect06d-cells_3-organelles.djot)
 
 - Reading. OpenStax Biology 2e, Clark, Choi, and Douglas (2018), sections 4.2, "Prokaryotic
@@ -344,10 +376,40 @@ Artwork. [golgi-cargo-routes.drawn.svg](assets/lect06d-cells_3-organelles/golgi-
 is an original BIOL 301 course schematic. Circles and diamonds repeat inside membrane profiles.
 A small square identifies the tagged cargo from sorting at the Golgi exit through delivery.
 
+### Live organelle diagnoses and identification
+
+- At 80, students sketch all three envelope structures, match their metabolic jobs, and
+  use slow peroxide clearance to choose a first suspect. Slides 63–64 and 79 supply the
+  jobs and membrane context. The 85-second check replaces narration of the plant-cell
+  comparison. Campbell *Biology*, 12th ed., concept 6.5, "Mitochondria and Chloroplasts"
+  and "Peroxisomes: Oxidation," supports the envelope counts and jobs.
+- At 91, every student matches nine animal structures and two leaf-cell compartments to their
+  cues and writes each name and one job in order (165 s). Use the orientation on 9, the brief
+  ER and Golgi examples, and the vacuole and metabolic figures to teach the clues and jobs
+  first. Compare pairs for 30 s, then take 25 s to record and check the destination prediction
+  if the Golgi stops recognizing the tag and secretion continues. Show the animal and sorting
+  key at 92 (50 s) and the leaf key at 93 (20 s), then give 20 s to revise. The 5 min 10 s
+  uses time from ER and Golgi examples and the organelle recap. Campbell *Biology*, 12th ed.,
+  concepts 6.2–6.5, supports the structures and functions. The original course model supplies local shape
+  and position clues for the lysosome and peroxisome. Those clues identify this depiction.
+- At 96, replace the compartment recap with a 75-second digestion diagnosis. Both model
+  cells receive cargo and hydrolases in the sac below the Golgi. Students explain the
+  lysosome's loss of activity at pH 7 after a proton leak. Use 55 to teach why the lysosomal
+  interior is acidic and distinguish this case from the sorting example on 5. The existing
+  picture still supports comparison to the folded mitochondrial membrane during feedback.
+  Alberts et al., *Molecular Biology of the Cell*, 5th ed. (2008), chapter 13, Fig. 13-36,
+  supports confinement of acid hydrolases and proton pumping.
+
 ## December 24, 2026 course artwork
 
 ### [lect06c-cells_2-microscopy.djot](lect06c-cells_2-microscopy.djot)
 
+- **06C:8.1.** The original BIOL 301 schematic
+  [`microscopy-resolution.drawn.svg`](assets/lect06c-cells_2-microscopy/microscopy-resolution.drawn.svg)
+  uses the particle and resolution values from 06C7. B doubles the displayed size of A with
+  the features still blended. C matches B's displayed scale and separates the two features
+  in a comparable fixed specimen. Show the three records after students commit to their
+  choices at 06C7. The notes cue the live-frame and contrast explanations.
 - **06C:35.1.** The BIOL 301 course team composed `tracheal-cilia-comparison.image.svg`
   from two micrographs of wild-type mouse tracheal epithelium by Maria E. Teves et al. (2014),
   *PLOS ONE* 9:e107271. The authors used separate preparations of the same tissue type.
@@ -367,10 +429,9 @@ A small square identifies the tagged cargo from sorting at the Golgi exit throug
 - **06C:52.1.** The BIOL 301 course team's `animal-cell-boundaries.drawn.svg` adapts the
   plasma membrane outline and folded mitochondrion from `animal-cell-section-guide.drawn.svg`
   at 06D:9.1 and 92.1. Its redrawn nuclear envelope has two traces around chromosomal DNA,
-  with the gap widened for clarity. After slide 51 introduces eukaryotic features, students
-  have 15 seconds to trace both boundaries and name what each separates. The plasma membrane
-  separates the cell interior from its environment. The nuclear envelope separates the
-  nucleus from the cytosol. Slide 53 turns to plasma membrane structure.
+  with the gap widened for clarity. Students label four shared features in both cell types
+  and check the DNA stain claim by tracing the plasma membrane and nuclear envelope during
+  the key. Slide 53 turns to plasma membrane structure.
   [OpenStax *Biology 2e* anatomy reference](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells).
 - The former `eukaryotic-cell-model.drawn.svg` remains as BIOL 301 course history. Page 46
   of the 2024 lecture shows the earlier multi-organelle animal cutaway. The course section guide
@@ -388,11 +449,10 @@ A small square identifies the tagged cargo from sorting at the Golgi exit throug
   tonoplast, and adjacent compartments. `plant-cell-section-metabolism.drawn.svg` locates
   the chloroplast, peroxisome, and mitochondrion in the same qualitative plant-cell model.
 - **06D:91.1 and 96.1.** `animal-cell-section-recall.drawn.svg` uses the guide's anatomy in
-  an unlabeled section. At 91 students find the Golgi and predict a sorting effect, then
-  check its position on 92. At 96 students use the visible membrane profiles and interiors
-  to locate and compare the mitochondrion and lysosome. The alternative describes the
-  two small rounded profiles by their shapes and marks. After predictions, the speaking
-  cue locates the lysosome below the Golgi.
+  an unlabeled section. At 91 students compare structures and jobs, including a prediction
+  about Golgi sorting, before checking both maps on 92–93. At 96 they use the visible
+  profiles to locate the sac where digestion slowed. The key locates the lysosome below
+  the Golgi and compares the membranes of a lysosome and a mitochondrion.
 - These five original BIOL 301 sections use illustrative positions and spacing. The former
   `animal-cell-compartments.drawn.svg` and `plant-cell-compartments.drawn.svg` remain as
   course history. The archived 2024 lecture shows Pearson's angled or sectional cell maps

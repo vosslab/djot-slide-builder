@@ -18,8 +18,8 @@ color-theme: genetics
 
 @body
 
-- Explain how chromatin packing affects access to DNA for transcription.
-- Describe how activators at enhancers help recruit RNA polymerase II.
+- Explain how chromatin packing changes DNA access for transcription.
+- Describe how enhancer-bound activators help recruit RNA polymerase II.
 - Compare gene expression in cell types with the same genome.
 - Predict which genes turn on in the enhancer matching puzzle.
 
@@ -37,15 +37,14 @@ OpenStax, _Biology 2e_, sections 16.1 and 16.3-16.5.
 
 @body
 
-Cell types in one person generally share the same genome.
+Most cell types in one person share the same genome.
 
-- Next: compare the most abundant mRNAs in samples of these cells.
-- What differs? Does the comparison show that a gene was lost?
-- Write an initial claim (30 sec); compare or check alone (30 sec).
+- Will the most abundant mRNAs be the same?
+- Would a difference show a gene was lost?
 
 @speaker-notes
 
-Ask for a claim before showing the table. Cell types can differ in RNA abundance without losing the corresponding genes. The samples and measurements are not proof of a particular regulatory mechanism.
+Before showing the table, give 30 seconds to write a prediction and 30 seconds to compare with a partner or recheck solo. Ask for a claim. Cell types can differ in RNA abundance without losing the corresponding genes. The samples and measurements are not proof of a particular regulatory mechanism.
 
 === layout: one-panel
 
@@ -53,7 +52,7 @@ Ask for a claim before showing the table. Cell types can differ in RNA abundance
 
 @body
 
-Top mRNAs (% of sample mRNA) are labeled by the proteins they encode. Columns come from separate studies.
+Most abundant mRNAs (% of sample mRNA). Protein names label the transcripts. Separate studies.
 
 | Rank | Pancreas | Liver | Embryonic stem cells |
 | --- | --- | --- | --- |
@@ -77,7 +76,7 @@ The pancreas and liver columns come from tissue samples. The third column comes 
 
 @caption
 
-*Which Gene Shows Higher Expression?* Compare DXS1 (left bar) and DXS2 (middle bar) in leaves and trichomes (stem hairs). *Write which is taller in each* (60 s).
+*Which Gene Shows Higher Expression?* Compare DXS1 (left) and DXS2 (middle). *Which bar is taller in leaves? In stem hairs (trichomes)?* (60 s)
 
 @citation
 
@@ -95,7 +94,7 @@ Take 30 s to orient. Locate leaves on the far left and trichomes on the far righ
 
 @caption
 
-*Same Genes, Different Expression.* DXS1 has the taller bar in leaves. DXS2 has the taller bar in trichomes.
+*Same Genes, Different Expression.* Taller bar in leaves = DXS1. Taller bar in trichomes = DXS2.
 
 @citation
 
@@ -111,11 +110,10 @@ Use 60 s for feedback and revision (3 min 30 s total). Point to the two bar tops
 
 @body
 
-- Prediction: A liver cell and a skeletal-muscle cell share nearly all their DNA. Name one protein each may express differently.
-- Almost all cells in an organism have the same genome.
-- Through [*differential gene expression*]{underline=true}, cell types express different genes.
-- Gene-expression errors can contribute to diseases, including cancer.
-- Cells regulate gene expression at many stages.
+- Liver and skeletal muscle share nearly all their DNA. Name a protein each may express differently.
+- [*Differential gene expression*]{underline=true} means different cells express different genes.
+- Many stages of regulation
+- Errors can contribute to disease, including cancer.
 
 @speaker-notes
 
@@ -127,9 +125,9 @@ For example, liver cells may express albumin while skeletal-muscle cells may exp
 
 @body
 
-- Most cells share DNA, but active genes differ by cell type.
-- Transcription depends on a gene's control elements and proteins available in that cell.
-- Compare two cell types: which activators match each gene's control elements?
+- Same DNA in most cells. Different active genes.
+- Transcription depends on control elements and available proteins.
+- Which activators match in each cell type?
 
 @citation
 
@@ -158,7 +156,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-A simplified model compares the same gene in two cells:
+Model of the same gene in two cells
 
 {table-style=standard}
 | Cell | Gene present | Local DNA access | Relative pre-mRNA |
@@ -166,12 +164,12 @@ A simplified model compares the same gene in two cells:
 | Liver | Yes | More accessible | High |
 | Muscle | Yes | Less accessible | Low |
 
-- Which observation differs? Does either cell lack the gene?
-- Write one explanation (1 min). Compare or check alone (1 min).
+- Which measurements differ? Does either cell lack the gene?
+- Give one explanation for the pre-mRNA difference.
 
 @speaker-notes
 
-The conditions are hypothetical. Both cells have the same gene. Easier DNA access could help explain the higher pre-mRNA level. This comparison leaves the cause of the RNA difference open. Regulatory proteins can also differ.
+Give one minute to write and one minute to compare with a partner or recheck solo. The conditions are hypothetical. Both cells have the same gene. Easier DNA access could help explain the higher pre-mRNA level. This comparison leaves the cause of the RNA difference open. Regulatory proteins can also differ.
 
 === layout: one-panel
 
@@ -179,9 +177,9 @@ The conditions are hypothetical. Both cells have the same gene. Easier DNA acces
 
 @body
 
-- Both cells have the gene; their access and pre-mRNA differ.
-- Greater access can help transcription machinery reach DNA.
-- The comparison does not establish cause or exclude other regulators.
+- Same gene. Different access and pre-mRNA levels.
+- Open chromatin helps transcription machinery reach DNA.
+- Other regulators could explain the difference.
 
 === layout: section
 
@@ -193,7 +191,7 @@ The conditions are hypothetical. Both cells have the same gene. Easier DNA acces
 
 @top-left
 
-- Heritable changes in gene expression that are not caused by changes to the DNA sequence.
+- Heritable changes in gene expression with the same DNA sequence.
 
 @bottom-left
 
@@ -201,9 +199,9 @@ The conditions are hypothetical. Both cells have the same gene. Easier DNA acces
 
 @right
 
-- Changes in the way that DNA is packaged and expressed.
-- Some chemical modifications to DNA or histone protein can be passed on to offspring.
-- Promoter methylation is often associated with reduced transcription, depending on context.
+- DNA packaging and expression can change.
+- Offspring can inherit some DNA or histone marks.
+- Promoter methylation often accompanies lower transcription. Context matters.
 
 @citation
 
@@ -219,9 +217,9 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @left
 
-- Histone octamer (8 subunits) plus DNA = nucleosome.
-- Nucleosomes are composed of histone proteins around which DNA is wrapped.
-- They act as barriers to the transcriptional machinery that reads DNA and produces RNA.
+- DNA wraps around 8 histone subunits.
+- Histone octamer + wrapped DNA = nucleosome.
+- Wrapping can block transcription machinery.
 
 @right
 
@@ -237,8 +235,8 @@ David S. Goodsell, RCSB PDB, [Nucleosome](https://pdb101.rcsb.org/motm/7), [CC B
 
 @left
 
-- [Heterochromatin]{color=#00A933} is densely packed chromatin; genes in these regions are generally less accessible for transcription.
-- [Euchromatin]{color=blue} is less condensed and more accessible to transcription machinery.
+- [Heterochromatin]{color=#00A933} packs tightly. Generally less accessible for transcription.
+- [Euchromatin]{color=blue} packs loosely. Easier for transcription machinery to reach.
 
 @right
 
@@ -254,14 +252,14 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @left
 
-Histone acetylation adds acetyl groups to positively charged lysine side chains in histone tails. This can loosen chromatin and promote transcription initiation.
+Acetyl groups attach to lysines on histone tails.
 
 @right
 
 ![Histone tails before and after acetylation, with acetyl groups on the lower array](assets/lect24c-euk_gene_expression_1/chrom24-stacked.drawn.svg)
 
 
-Lysine acetylation can reduce positive charge and loosen local DNA-histone interaction.
+Less positive charge can loosen DNA-histone contact and aid transcription initiation.
 
 @citation
 
@@ -276,12 +274,12 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 ![Cytosines in DNA with methyl groups](assets/lect24c-euk_gene_expression_1/chrom24-dnamethyl.svg)
 
 
-Promoter methylation is often associated with reduced transcription, depending on context.
+Methyl groups (-CH&#x2083;) on cytosines
 
 @right
 
-- Methylation (-CH&#x2083;) of DNA occurs on cytosine nucleotides.
-- Promoter DNA methylation is often associated with reduced transcription; effects depend on genomic context.
+- Promoter methylation often accompanies lower transcription.
+- Effects depend on genomic context.
 
 @citation
 
@@ -331,8 +329,9 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-- Most eukaryotic genes have [*control elements*]{color=red}: segments of [noncoding DNA]{color=red} that regulate transcription by binding proteins.
-- The control elements and their bound proteins help regulate gene expression in different cell types.
+- [*Control elements*]{color=red} are [noncoding DNA]{color=red} segments that bind regulatory proteins.
+- Most eukaryotic genes have them.
+- Bound proteins help control transcription in each cell type.
 
 === layout: one-panel
 
@@ -340,9 +339,9 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-- Eukaryotic RNA polymerase needs [proteins]{color=purple} called [*transcription factors*]{color=purple underline=true} to help initiate transcription.
-- Transcription factors are required to transcribe protein-coding genes.
-- They bind control elements and help regulate gene transcription.
+- [*Transcription factors*]{color=purple underline=true} are [proteins]{color=purple}.
+- General factors help Pol II start transcription of protein-coding genes.
+- Regulatory factors bind control elements and affect transcription.
 
 === layout: one-panel
 
@@ -350,9 +349,9 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-- An enhancer is a DNA region with control elements.
-- An activator is a protein that binds an element and helps increase transcription.
-- DNA bending and mediator proteins can connect activators to promoter machinery.
+- *Enhancer* = DNA region with control elements
+- *Activator* = protein that binds an element to help increase transcription
+- DNA bending and Mediator link activators to promoter machinery.
 
 === layout: big-image
 
@@ -397,8 +396,9 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @left
 
-- Enhancer-bound activators interact with mediator proteins as DNA bends toward the promoter.
-- General transcription factors and RNA polymerase II assemble near the promoter; RNA synthesis begins.
+- DNA bends. Enhancer-bound activators contact Mediator.
+- General transcription factors and Pol II assemble near the promoter.
+- RNA synthesis begins.
 
 @right
 
@@ -412,7 +412,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @question
 
-The primary difference between enhancers and promoter-proximal elements is that enhancers \_\_\_\_\_.
+How do enhancers differ from promoter-proximal elements? Enhancers \_\_\_\_\_.
 
 - A) are protein transcription factors; promoter-proximal elements are DNA sequences
 - B) enhance transcription; promoter-proximal elements inhibit transcription
@@ -429,11 +429,15 @@ The primary difference between enhancers and promoter-proximal elements is that 
 
 @body
 
-- Activator proteins bind enhancer sequences.
-- Mediator proteins bind the activators.
-- DNA bends, bringing the enhancers close to the proximal promoter.
-- Transcription factors associate with mediator proteins and the promoter.
-- RNA polymerase II then binds and begins transcription.
+- Activators bind the enhancer.
+- Mediator contacts the activators.
+- DNA folds to bring enhancer and promoter together.
+- General transcription factors join at the promoter.
+- RNA polymerase II binds and starts transcription.
+
+@speaker-notes
+
+Trace the contacts in the preceding figure. This is a simplified assembly path. DNA bending brings the enhancer near the promoter, where Mediator can help the activators recruit the machinery. The steps can overlap.
 
 === layout: section
 
@@ -466,7 +470,7 @@ Nerve and pancreatic cells in one person generally share their genes and promote
 
 @caption
 
-*Same DNA in Both Cells.* A liver cell and a lens cell in this model both have the albumin and crystallin loci.
+*Same DNA in Both Cells.* Albumin and crystallin loci are present in both liver and lens cells.
 
 @citation
 
@@ -484,7 +488,7 @@ Recall S from the earlier figure. Ask students to name something that can differ
 
 @caption
 
-*Predict Transcription in Liver and Lens.* In this model, high transcription requires all three activators to match. Which gene will each cell transcribe more?
+*Predict Transcription in Liver and Lens.* High transcription needs all three matches in this model. Which gene is transcribed more in each cell?
 
 @citation
 
@@ -502,7 +506,7 @@ Point to the filled protein shapes on the left and the outlined DNA elements on 
 
 @caption
 
-*Different Activators, Different Transcription.* Follow S. Which other activators complete a match in each cell?
+*Different Activators, Different Transcription.* Find S. Which other activators complete each match?
 
 @citation
 
@@ -520,7 +524,7 @@ Ask students to check their predictions and revise one explanation. Both cells h
 
 @caption
 
-Compare the five rows. Which parts of the drawing stay the same? Which enhancer control elements change?
+Compare the five rows. What stays the same? Which enhancer elements change?
 
 @citation
 
@@ -536,9 +540,10 @@ The promoter and gene region look the same in every row. Genes 1 and 4 share ora
 
 @body
 
-- Each colored block in a gene's enhancer represents a distal control element. That control element can bind a matching activator.
-- In this puzzle, a gene turns on when the cell has a matching activator for every colored control element.
-- Ignore chromatin state, repressors, and other regulatory steps. Compare what happens when the available activators change.
+- Each colored block is an enhancer control element, distal to the promoter.
+- Match each block to an available activator.
+- Gene on = every block matched.
+- Ignore chromatin state, repressors, and other steps. Compare different activator sets.
 
 @citation
 
@@ -558,10 +563,10 @@ OpenStax section 16.4 explains how enhancers, activators, and promoters interact
 
 @right
 
-- K black, O orange, B blue, G green, R red, P purple.
-- Available: KOBG. Match every enhancer control element. Ignore other regulation.
-- Genes 1-5: OBGK, KBG, RKPB, OBG, PBR.
-- List genes on and one off. Solo/pair/revise: 90/60/30 s.
+- K black, O orange, B blue, G green, R red, P purple
+- KOBG available. Match every element. Ignore other regulation.
+- Genes 1-5 = OBGK, KBG, RKPB, OBG, PBR
+- List genes on and one off. Solo/pair/revise (90/60/30 s).
 
 => appear
 
@@ -586,10 +591,10 @@ Genes top-to-bottom: 1 orange, blue, green, black; 2 black, blue, green; 3 red, 
 
 @right
 
-- K black, O orange, B blue, G green, R red, P purple.
-- Available: KRBP. Match every enhancer control element. Ignore other regulation.
-- Genes 1-5: OBGK, KBG, RKPB, OBG, PBR.
-- List genes on. Solo/pair/revise: 60/60/30 s.
+- K black, O orange, B blue, G green, R red, P purple
+- KRBP available. Match every element. Ignore other regulation.
+- Genes 1-5 = OBGK, KBG, RKPB, OBG, PBR
+- List genes on. Solo/pair/revise (60/60/30 s).
 
 => appear
 
@@ -612,13 +617,13 @@ Genes top-to-bottom: 1 orange, blue, green, black; 2 black, blue, green; 3 red, 
 
 ![Both DNA loops bring an accessible enhancer near an accessible promoter. The same activator sits on both enhancers. In A a short line joins it to Mediator. In B a gap separates the proteins.](assets/lect24c-euk_gene_expression_1/bound-activator-contact.drawn.svg)
 
-The enhancer and promoter are accessible in both cases. For this gene, Mediator is the only bridge from the activator to the promoter machinery.
+Enhancer and promoter open in both. Only Mediator links the activator to promoter machinery in this model.
 
-Compare B with A. Predict more, less, or the same for activator binding, Pol II recruitment, and new RNA.
+Compare B with A. More, less, or the same for activator binding, Pol II recruitment, and new RNA?
 
 => appear
 
-Binding stays the same. The gap breaks the link to the promoter machinery, so less Pol II is recruited and less RNA is made.
+Same activator binding. Lost Mediator contact → less Pol II recruitment → less new RNA.
 
 @citation
 
@@ -640,7 +645,7 @@ Ask what students could conclude if they observed only a decrease in new RNA. It
 
 @caption
 
-Trace the three nuclear stages. What changes to the RNA in the highlighted stage?
+Trace the three nuclear stages. How does the highlighted stage change the RNA?
 @citation
 
 Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
@@ -657,7 +662,7 @@ Chromatin modifications can change DNA accessibility and affect transcription. T
 
 ![DNA and pre-mRNA have exons 1, 2, and 3 in order. mRNA A joins 1–2–3. mRNA B skips exon 2, so exons 1 and 3 meet. Both messages have a 5′ cap and poly(A) tail.](assets/lect24c-euk_gene_expression_1/rna-exon-inclusion.drawn.svg)
 
-Compare which exons meet immediately after exon 1.
+Which exon joins exon 1 in each mRNA?
 
 @citation
 
@@ -671,7 +676,7 @@ Original BIOL 301 model by OpenAI Codex. Concept from OpenStax _Biology 2e_ (CC 
 
 @question
 
-A gene count does not predict how many protein products a eukaryotic species can make, largely because of widespread \_\_\_\_\_.
+Which RNA-processing mechanism can give one eukaryotic gene several protein products?
 
 - A) chromatin condensation control
 - B) transcriptional control
@@ -681,6 +686,10 @@ A gene count does not predict how many protein products a eukaryotic species can
 @answer
 
 [Answer\: C]{color=red}
+
+@speaker-notes
+
+Alternative splicing can yield distinct mRNAs and protein products from one gene. A gene count alone misses that diversity.
 
 === layout: multiple-choice
 
@@ -705,7 +714,7 @@ One way to detect alternative splicing from one gene is to \_\_\_\_\_.
 
 @caption
 
-*Alternative Splicing: Exon Skipping and Intron Retention*. Compare each aligned pair. Which transcript skips an exon? Which retains an intron?
+Which mRNA skips an exon? Which retains an intron?
 
 @citation
 
@@ -713,13 +722,13 @@ Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 @speaker-notes
 
-Connect this to Lecture 20C: splicing commonly removes introns and joins retained exons. In the bottom pair, the mRNA retains the pink intron. In the top pair, the upper mRNA skips the red exon present in the lower mRNA. Keep the activity to these two comparisons; students do not need to memorize all five illustrated modes or infer protein products.
+Connect this to Lecture 20C. Splicing commonly removes introns and joins retained exons. In Pair 1, the lower mRNA skips E2. In Pair 2, the upper mRNA retains the segment marked I. Keep the activity on those two comparisons.
 
 === layout: multiple-choice
 
 @question
 
-Which method is utilized by eukaryotes to control their gene expression that is also used in bacteria?
+What controls transcription initiation in both the *lac* operon and the eukaryotic enhancer model?
 
 - A) control of chromatin remodeling
 - B) control of mRNA splicing
@@ -728,7 +737,11 @@ Which method is utilized by eukaryotes to control their gene expression that is 
 
 @answer
 
-[Answer\: D]{color=red}
+[Answer\: D]{color=red}. LacI and enhancer-bound activators regulate transcription initiation.
+
+@speaker-notes
+
+LacI represses initiation at the lac operon. CAP-cAMP can help recruit RNA polymerase. In the enhancer model, activators help recruit RNA polymerase II through Mediator. Bacterial polyadenylation can affect mRNA stability. That step acts on RNA already made.
 
 === layout: big-image
 
@@ -738,7 +751,7 @@ Which method is utilized by eukaryotes to control their gene expression that is 
 
 @caption
 
-*Possible Fates of a Processed mRNA*. After RNA processing, which paths can a cytoplasmic mRNA take? Possible outcomes can overlap in time.
+*Possible Fates of a Processed mRNA.* Trace the paths in the cytoplasm. They can overlap in time.
 @citation
 
 Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
@@ -755,7 +768,7 @@ A processed mRNA can be degraded without translation. Or it can be translated be
 
 @caption
 
-Two cells can share the same DNA yet make different proteins. Which stage of gene expression could differ, and how?
+Same DNA, different proteins. Which stage could differ? How?
 @citation
 
 Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
@@ -774,15 +787,17 @@ One example is chromatin accessibility. A gene can be more or less accessible to
 
 @body
 
-- Pancreas sample: procarboxypeptidase A1 mRNA, 7.6%.
-- Liver sample: albumin mRNA, 3.5%.
-- These are different transcripts in different samples, not protein amounts.
-- Give one way cells sharing DNA can make different RNA patterns.
-- Write (30 sec), compare or check alone (30 sec).
+{table-style=standard}
+| Sample | Transcript | Share of sample mRNA |
+| --- | --- | --- |
+| Pancreas | Procarboxypeptidase A1 | 7.6% |
+| Liver | Albumin | 3.5% |
+
+Same DNA, different RNA patterns. Give one mechanism.
 
 @speaker-notes
 
-Each percentage gives one transcript's share of its own sample's mRNA. The numbers are for different transcripts. Different transcription regulators or differences in DNA access could contribute. RNA processing can also change which mature RNAs are present. Neither value establishes a mechanism or tells us how much protein the cell made. Return to the opening table if useful.
+Give 30 seconds to write one mechanism and 30 seconds to compare with a partner or recheck solo. Each percentage gives one transcript's share of its own sample's mRNA. The numbers are for different transcripts. Different transcription regulators or differences in DNA access could contribute. RNA processing can also change which mature RNAs are present. Neither value establishes a mechanism or tells us how much protein the cell made. Return to the opening table if useful.
 
 === layout: one-panel
 
@@ -790,10 +805,9 @@ Each percentage gives one transcript's share of its own sample's mRNA. The numbe
 
 @body
 
-- Cells can differ in accessible DNA and available regulatory proteins.
-- Those differences can change transcription of genes they share.
-- RNA processing can also change which mature RNAs are present.
-- The opening samples do not by themselves identify the cause.
+- Different DNA access or regulators → different transcription from the same genes
+- Different processing → different mature RNAs
+- The samples show RNA abundance. The mechanism remains open.
 
 === layout: section
 
@@ -818,15 +832,17 @@ These pathways can overlap in time.
 
 OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-=== layout: one-panel
+=== layout: reference
 
 # Gene-Expression Regulation at Multiple Stages
 
 @body
 
-- Before transcription: chromatin access and transcription factors can regulate transcription.
-- After transcription: processing, export, translation, and protein turnover can also regulate output.
-- Ask: which stages can change the amount or form of protein produced?
+Chromatin access and transcription factors can regulate transcription.
+
+After transcription, processing, export, translation, and protein turnover can also regulate output.
+
+Which stages could change the amount or form of the protein produced?
 
 @citation
 
@@ -866,7 +882,7 @@ Lysine acetylation can reduce positive charge and loosen local DNA-histone inter
 
 OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-=== layout: one-panel
+=== layout: reference
 
 # *Two types of factors*
 
@@ -957,17 +973,15 @@ Original BIOL 301 model by OpenAI Codex. Concept from OpenStax _Biology 2e_ (CC 
 
 The cap forms early, so the pre-mRNA is already capped here. Follow the three exons from DNA into the pre-mRNA and then into the compact mature message. Cleavage creates a 3′ end where the poly(A) tail is added. The downstream RNA fragment separates. Splicing and 3′-end processing can overlap.
 
-=== layout: one-panel
+=== layout: reference
 
 # *Post-Transcriptional Regulation*
 
 @body
 
-- Transcription alone does not account for all gene expression
-- Regulatory mechanisms can operate at various stages after transcription
-- Such mechanisms allow a cell to fine-tune gene expression rapidly in response to environmental changes
+Cells can also regulate gene expression after transcription. Changes in RNA processing, RNA stability, or translation let cells adjust their output quickly when conditions change.
 
-=== layout: one-panel
+=== layout: reference
 
 # *Levels of Gene Regulation*
 
@@ -1183,10 +1197,10 @@ Genes 1 and 4 share orange, blue, and green in that order. Gene 1 also has black
 
 @body
 
-- Cells with the same genome can express different genes when chromatin access and regulatory proteins differ.
-- Enhancer-bound activators can interact through mediator and other proteins with promoter machinery.
-- Regulation can continue after transcription, during RNA processing, translation, and protein turnover.
-- The enhancer puzzle predicts expression from activator sets; real regulation is more complex.
+- Same genome, different DNA access or regulators → different expression
+- Enhancer-bound activators can contact promoter machinery through Mediator and other proteins.
+- Regulation continues through RNA processing, translation, and protein turnover.
+- The puzzle uses activator matches. Real genes can have other controls.
 
 === layout: bookend
 
@@ -1194,10 +1208,10 @@ Genes 1 and 4 share orange, blue, and green in that order. Gene 1 also has black
 
 @body
 
-- When chromatin is less tightly packed, transcription machinery can reach DNA more easily.
-- DNA can bend so an enhancer-bound activator can help recruit RNA polymerase II to a distant promoter.
-- Cells with the same DNA can express different genes when they have different regulatory proteins.
-- In the puzzle, every enhancer element needs a matching activator to turn the gene on. The puzzle leaves out chromatin state and repressors.
+- Looser chromatin makes DNA easier for transcription machinery to reach.
+- DNA can bend. Enhancer-bound activators help recruit Pol II to a distant promoter.
+- Different regulators can change which genes cells with the same DNA express.
+- In the puzzle, every enhancer element needs a match. Chromatin state and repressors are outside the model.
 
 === layout: theend
 

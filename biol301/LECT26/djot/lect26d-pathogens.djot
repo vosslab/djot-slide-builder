@@ -18,8 +18,8 @@ color-theme: genetics
 
 @body
 
-- Use features like cytoplasm and ribosomes to classify an agent as cellular or acellular.
-- Explain what the word "parasite" tells you about an agent's relationship with its host.
+- Use cytoplasm, ribosomes, and other clues to classify agents as cellular or acellular.
+- Explain the relationship between a parasite and its host.
 - Compare what viruses, viroids, and prions contain.
 
 @citation
@@ -32,7 +32,7 @@ OpenStax, *Biology 2e*, Sections 21.1, 21.4, 22.4, 23.2-23.4, 24.1, and 24.4 (CC
 
 @body
 
-A shape suggested a description, not a genome or host. Now use the information in four records to decide what kind of entity each describes.
+Four records. Which clues tell you what each agent is?
 
 === layout: one-panel
 
@@ -40,21 +40,23 @@ A shape suggested a description, not a genome or host. Now use the information i
 
 @body
 
-- Compare the basic structures:
-
 {table-style=standard}
 | Agent | Basic structure |
 | --- | --- |
-| Cell | Membrane, cytoplasm, and cellular machinery such as ribosomes |
-| Virus | DNA or RNA inside a protein coat; not a cell |
+| Cell | Membrane, cytoplasm, and ribosomes |
+| Virus | DNA or RNA in a protein coat |
 | Viroid | RNA without a protein coat |
-| Prion | Infectious protein; no DNA or RNA |
+| Prion | Infectious protein without DNA or RNA |
 
-- Classify by structure, not by whether an agent seems "alive" or "nonliving."
+Which structures tell you it's a cell?
 
 @citation
 
 OpenStax, *Biology 2e*, Sections 21.1 and 21.4 (CC BY-NC-SA 4.0).
+
+@speaker-notes
+
+Bring back the discussion of what counts as life. Here we are identifying cellular structure. A virus lacks cellular structure even when it contains genetic material.
 
 === layout: one-panel
 
@@ -62,17 +64,17 @@ OpenStax, *Biology 2e*, Sections 21.1 and 21.4 (CC BY-NC-SA 4.0).
 
 @body
 
-Classify each agent as *cellular* or *acellular*. Mark the structural evidence.
+*Cellular or acellular?* Mark a structural clue for each card.
 
-{table-style=standard}
+{table-style=standard table-group=agent-cards}
 | Card | Evidence | Class |
 | --- | --- | --- |
-| A | Genetic material in a protein coat; no cytoplasm or ribosomes | ? |
+| A | Genetic material in protein coat, no cytoplasm or ribosomes | ? |
 | B | Membrane, cytoplasm, DNA, and ribosomes | ? |
-| C | Circular RNA; no cell or protein coat | ? |
-| D | Infectious protein; no DNA or RNA | ? |
+| C | Circular RNA, no cell or protein coat | ? |
+| D | Infectious protein, no DNA or RNA | ? |
 
-Work alone for 2 minutes. Record four choices before comparing.
+Record four choices on your own (2 min).
 
 @speaker-notes
 
@@ -84,8 +86,9 @@ Give two quiet minutes. Ask students to write one structural clue per card, not 
 
 @body
 
-Compare one choice with a partner for 2 minutes. Name its structural clue.
-Revise an unsupported answer, or explain why you kept it.
+Compare one choice with a partner (2 min). Name your clue.
+
+Revise your answer or explain why you kept it.
 
 @speaker-notes
 
@@ -97,13 +100,17 @@ Give partners two minutes to compare. Ask them to name the structural clue, not 
 
 @body
 
-- A, C, and D are *acellular*: a coat, RNA, or protein is not a cell.
-- B is *cellular*: it has a membrane, cytoplasm, and ribosomes.
-- Disease names and host relationships do not establish cellular structure.
+{table-style=standard table-group=agent-cards}
+| Card | Evidence | Class |
+| --- | --- | --- |
+| A | Protein coat, no cytoplasm or ribosomes | *Acellular* |
+| B | Membrane + cytoplasm + ribosomes | *Cellular* |
+| C | Circular RNA without a protein coat | *Acellular* |
+| D | Infectious protein without DNA or RNA | *Acellular* |
 
 @speaker-notes
 
-Take one disagreement before summarizing the key distinction. Ask which feature counts as evidence of a cell. The prompt supplies all needed evidence; do not turn this into a diagnosis or infection scenario.
+Take one disagreement before summarizing the key distinction. Ask which clue identifies a cell, a virus particle, a viroid, or a prion. Disease names and host relationships leave cellular structure open. Mark any unreported feature as unknown. The prompt supplies all needed evidence; do not turn this into a diagnosis or infection scenario.
 
 === layout: two-panels
 
@@ -117,7 +124,7 @@ Take one disagreement before summarizing the key distinction. Ask which feature 
 
 @right
 
-What could the word *parasite* mean here? Write a quick guess before the reveal.
+What could *parasite* mean here? Write a quick guess.
 
 @citation
 
@@ -129,12 +136,17 @@ Original figure created for BIOL301, 2026.
 
 @left
 
-The wordplay is "Paris site" / "parasite."
+*Paris site* / *Parasite*
 
-Nutrients move from host to tapeworm. Mark who gains (+) and who bears a cost (-). What would show whether the tapeworm is cellular?
+*Nutrients* &emsp; Host &rarr; Tapeworm
+
+Who gains (+)? Who pays (-)?
+
+What would show the tapeworm is cellular?
 
 => appear
-The tapeworm gains nutrients. The host loses them. Look for cells with membranes, cytoplasm, and ribosomes.
+*Host (-)* Loses nutrients &emsp; *Tapeworm (+)* Gains nutrients\
+*Cell clues* Membranes, cytoplasm, ribosomes
 
 @right
 
@@ -154,9 +166,10 @@ Original figure created for BIOL301, 2026.
 
 @left
 
-- Viroids are small, single-stranded, circular RNA pathogens that infect plants.
-- They have no capsid or envelope and do not make proteins.
-- No human disease caused by viroids has been identified.
+- Small, single-stranded circular RNA
+- Plant pathogens
+- No capsid, envelope, or protein production
+- No known human disease from viroids
 
 ![Unlabelled original cellular/acellular organization diagram.](assets/class26-refresh/class26-classification.svg)
 
@@ -178,7 +191,7 @@ Adapted from OpenStax, *Biology 2e*, Section 21.4 (CC BY-NC-SA 4.0).
 
 *Prions*
 
-What change in protein form does the model show? What does the tissue image show?
+What changes in the model? What do you see in the brain tissue?
 
 @citation
 
@@ -194,9 +207,11 @@ Prions are infectious, misfolded proteins. They can convert normal proteins into
 
 @body
 
-A virus has a nucleic acid genome and a protein coat. A viroid is RNA without a coat. A prion is an infectious protein.
+- *Virus* Nucleic acid genome + protein coat
+- *Viroid* Uncoated RNA
+- *Prion* Infectious protein
 
-The word *parasite* describes a relationship, not a structural category.
+*Parasite* A relationship with a host
 
 @speaker-notes
 
@@ -208,10 +223,10 @@ Return to protein shape from earlier in the course: a change in conformation can
 
 @body
 
-- A membrane, cytoplasm, and ribosomes together support a cellular classification.
-- Viruses have genomes in protein coats. Viroids are uncoated RNA. Prions are infectious proteins.
+- Membrane + cytoplasm + ribosomes &rarr; Cellular
+- Virus: genome in a protein coat. Viroid: uncoated RNA. Prion: infectious protein.
 - A parasite lives in or on a host and benefits at the host's expense.
-- Structure helps classify an agent. A diagnosis needs separate evidence.
+- Structure helps classify. Diagnosis needs its own evidence.
 
 === layout: theend
 

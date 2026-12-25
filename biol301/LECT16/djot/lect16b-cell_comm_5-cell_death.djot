@@ -20,7 +20,7 @@ color-theme: genetics
 
 @caption
 
-Mouse embryo foot micrograph (500 &micro;m scale bar) beside an original BIOL 301 model of webbing loss.
+Mouse embryo foot micrograph (500 &micro;m scale bar) · original BIOL 301 model of webbing loss
 
 @citation
 
@@ -34,7 +34,8 @@ OpenStax _Biology 2e_, Fig. 9.15 (from Michal Ma&ntilde;as). Resized with marker
 
 @caption
 
-*Write (2 min).* What do you see, what does the model propose, and how could you test whether cells died? *Compare (3 min).* Point to the evidence and revise one claim.
+Photo observation? Model prediction? Test for cell death?\
+Point to evidence. Revise one claim.
 
 @citation
 
@@ -42,7 +43,7 @@ OpenStax _Biology 2e_, Fig. 9.15 (from Michal Ma&ntilde;as). Resized with marker
 
 @speaker-notes
 
-Read the evidence for developmental cell death. Ask students to describe one observed feature, state the model's outcome, and propose a way to test whether cells in the marked webbing died. After two minutes, ask pairs to point to the panel that supports the observation, identify the evidence they still need, and revise one claim. Students can check and revise on their own. Ask how they would tell whether the cells died or moved away.
+Read the evidence for developmental cell death. Give students two minutes to write one observation, the model's outcome and a test for death in the marked webbing. Give pairs three minutes to point to the panel that supports the observation, identify the evidence they still need, and revise one claim. Students can check and revise on their own. Ask how they would tell whether the cells died or moved away.
 
 === layout: one-panel
 
@@ -50,10 +51,13 @@ Read the evidence for developmental cell death. Ask students to describe one obs
 
 @body
 
-- The micrograph shows a tissue bridge below the notch between two toes at one stage.
-- The model proposes that cells die within the bridge and are cleared, opening a deeper gap.
-- Follow individual cells in that bridge over time. Shrinking, blebbing and fragmenting in place would support apoptosis.
-- The images leave the initiating signal open.
+{table-style=comparison column-widths="1,4"}
+| Evidence | Interpretation |
+| --- | --- |
+| Photo | One stage. Tissue bridge below the notch between two toes. |
+| Model | Cells die in the bridge. Clearance opens a deeper gap. |
+| Test | Follow individual bridge cells. Shrinking, blebs and fragments in place support apoptosis. |
+| Open question | What signal started cell death? |
 
 @speaker-notes
 
@@ -65,8 +69,8 @@ Ask how students could tell whether the cells died or moved away. Look for chang
 
 @body
 
-- Compare apoptosis and necrosis with autophagy, which can support survival by recycling cell contents.
-- Trace what starts apoptosis and how the dying cell limits leakage.
+- Compare apoptosis and necrosis with autophagy, which can recycle cargo and support survival.
+- Trace what starts apoptosis and how fragments limit leakage.
 - Use the toe images to explain how cell death might shape a foot. Propose a test.
 
 @citation
@@ -83,9 +87,13 @@ Ask how students could tell whether the cells died or moved away. Look for chang
 
 @right
 
-- Apoptosis dismantles a cell in an organized way.
-- Membrane-bound fragments contain much of the cell's material.
-- Nearby cells or phagocytes can clear the fragments. This limits leakage and damage.
+- Organized cell dismantling
+- Membrane-bound fragments contain cell material.
+- Clearance by nearby cells or phagocytes limits leakage and damage.
+
+@speaker-notes
+
+Point to the fragments in the diagram. A cell can respond to stress inside or pick up a signal at its surface. Two ways to relay such cues are to release proteins from mitochondria and to recruit proteins to a surface death receptor. Caspases are enzymes that cut proteins. DNA damage can also lead to a pause in division while the cell attempts repair.
 
 === layout: one-panel
 
@@ -93,16 +101,22 @@ Ask how students could tell whether the cells died or moved away. Look for chang
 
 @body
 
-Severe DNA damage starts apoptosis in this cell. Trace what happens next. Use *caspases* (enzymes that cut proteins) and *membrane-bound fragments*. Mark the step that limits leakage.
+Draw a possible route from each cue to active caspases.
+
+- Severe DNA damage
+- Outside ligand binds a death receptor
+
+What do caspases cut? What limits leakage?
 
 => appear
 
-- The intrinsic pathway activates caspases. They cut target proteins and help dismantle the cell. Membranes enclose the fragments and limit leakage.
-- An outside ligand can bind a death receptor and start the extrinsic pathway. This route can also activate caspases.
+- Severe DNA damage &rarr; mitochondria release proteins &rarr; active caspases
+- Bound death receptor &rarr; relay proteins recruited &rarr; active caspases
+- Both routes &rarr; caspases cut target proteins. Fragment membranes limit leakage.
 
 @speaker-notes
 
-Refer back to the stages on the previous slide. Use the trigger explanation time for the trace. Give students 15 seconds to write a short arrow trace on their own, then 5 seconds to compare or check the marked step. Reveal the answer and ask students to add a missing step. Severe DNA damage can signal through mitochondria to activate caspases. The caspases cut target proteins, which helps dismantle the cell. Membrane packaging contains much of the cell's material until neighboring cells or phagocytes clear it. Contrast the two starting cues during the feedback.
+Use one minute of the trigger explanation for the trace. Give students 30 seconds to start two arrow lines and join them where the paths converge. Give 10 seconds to compare or check both starting links and circle the step that limits leakage. Click for the key and give 20 seconds to add or repair a link. Name the mitochondrial route intrinsic and the death receptor route extrinsic. Membrane packaging contains much of the cell's material until neighboring cells or phagocytes clear it.
 
 === layout: one-panel
 
@@ -110,9 +124,9 @@ Refer back to the stages on the previous slide. Use the trigger explanation time
 
 @body
 
-- Apoptosis can remove damaged cells before they divide again.
-- Cancer cells can accumulate when damaged cells survive and continue dividing.
-- To interpret a cell count, ask how many cells were made and how many were lost.
+- Apoptosis can remove damaged cells before division.
+- Damaged cells survive and divide &rarr; cancer cells can accumulate.
+- Cell count &rarr; how many added? How many lost?
 
 @citation
 
@@ -124,17 +138,17 @@ Refer back to the stages on the previous slide. Use the trigger explanation time
 
 @body
 
-Match each observation to apoptosis, autophagy, or necrosis. Which cell is most likely to leak right away? Name the clue.
+Match each to apoptosis, autophagy or necrosis. Which is most likely to leak right away? Name the clue.
 
-- A. Vesicles deliver cell material to lysosomes.
-- B. The cell swells and its membrane ruptures.
-- C. The cell shrinks and forms membrane-bound fragments.
+- A. Vesicles deliver cargo to lysosomes.
+- B. Cell swells. Membrane ruptures.
+- C. Cell shrinks into membrane-bound fragments.
 
 => appear
 
-- A. *Autophagy.* The cell recycles cargo and may survive.
+- A. *Autophagy.* Cargo recycling can support survival.
 - B. *Necrosis.* Rupture releases cell contents.
-- C. *Apoptosis.* Fragment membranes contain cell material for clearance.
+- C. *Apoptosis.* Membranes hold contents until clearance.
 
 @speaker-notes
 
@@ -152,8 +166,9 @@ Give students 10 seconds to match the three cases and underline the leakage clue
 
 A stressed cell has many autophagic vacuoles.
 
-- Autophagy moves cell contents to lysosomes for recycling. Vacuoles can build up for more than one reason.
-- Compare death with and without working autophagy machinery. See whether restoring the machinery restores the effect.
+- Autophagy recycles cargo in lysosomes.
+- Vacuoles can build up for several reasons.
+- Compare cell death before disruption, after disruption and after restoration of autophagy.
 
 Practice p. 35 gives you the comparisons to interpret.
 
@@ -187,7 +202,7 @@ Autophagosomes deliver cytoplasmic cargo to lysosomes for breakdown and recyclin
 
 @caption
 
-Measure autophagy flux and cell death. Then disrupt and restore autophagy to see whether cell death depends on it.
+Measure flux and cell death. Disrupt and restore autophagy. Does death depend on it?
 
 @citation
 
@@ -207,9 +222,9 @@ Seeing vacuoles alone leaves open whether cargo is still being broken down in ly
 
 @right
 
-- Necrosis describes how dying cells look. Cells often swell and their membranes rupture.
+- Necrotic appearance &rarr; swelling and membrane rupture
 - Released contents can trigger local inflammation.
-- This appearance can follow accidental injury or regulated death.
+- Possible causes include accidental injury and regulated death.
 
 @citation
 
@@ -263,9 +278,9 @@ TEM, 5,600x, 1 &micro;m scale bar. The blue arrow marks condensed chromatin.
 
 @body
 
-In the soil worm _C. elegans_, certain cells regularly die during development. Studying those cells helped researchers see how a signal can lift the block on cell death.
+Specific cells in _C. elegans_ die during development.
 
-On the next two drawings, follow CED-9, CED-4 and the caspase CED-3.
+How does the signal lift the block on cell death? Follow CED-9, CED-4 and the caspase CED-3.
 
 @speaker-notes
 
@@ -279,7 +294,7 @@ Use the two drawings to show how removing an inhibitor can let a pathway run. If
 
 @caption
 
-Without a death signal, active Ced-9 inhibits Ced-4. Ced-4 and Ced-3 stay inactive.
+No death signal. Active Ced-9 inhibits Ced-4. Ced-3 stays inactive.
 
 === layout: big-image
 
@@ -289,7 +304,7 @@ Without a death signal, active Ced-9 inhibits Ced-4. Ced-4 and Ced-3 stay inacti
 
 @caption
 
-A death signal activates the Ced pathway and its downstream proteases and nucleases.
+Death signal &rarr; Ced pathway &rarr; downstream proteases and nucleases
 
 === layout: multiple-choice
 
@@ -331,7 +346,7 @@ Which description best fits a signal transduction pathway?
 - A. binding of a signal molecule to a cell protein
 - B. catalysis mediated by an enzyme
 - C. sequence of changes in a series of molecules resulting in a response
-- D. binding of a ligand on one side of a membrane that results in a change on the other side
+- D. ligand binding that changes the receptor's shape across the membrane
 - E. the cell&#8217;s detection of a chemical or mechanical stimulus
 
 @answer
@@ -417,11 +432,11 @@ Hormones travel through the bloodstream to distant target cells. What type of si
 
 @body
 
-- Apoptosis can remove damaged or unneeded cells. Outside signals or internal stress can start it.
-- Caspases help dismantle the cell. Membrane-bound fragments limit leakage.
-- Necrotic cells often swell and rupture. Injury or regulated death can produce this pattern.
-- Autophagy recycles cell contents. Disrupt and restore it to test whether death depends on it.
-- The photo shows a tissue bridge. Did those cells die or move away? Track them.
+- Outside signals or internal stress can start apoptosis to remove damaged or unneeded cells.
+- Caspases dismantle the cell. Fragment membranes limit leakage.
+- Necrotic cells often swell and rupture after injury or regulated death.
+- Autophagy recycles cargo. Disrupt and restore it to test whether death depends on it.
+- Track cells in the tissue bridge. Did they die or move away?
 
 === layout: theend
 

@@ -115,9 +115,9 @@ asset is `assets/lect15b-cell_comm_1-intro/openstax-9-1-forms-of-signaling.jpg`,
 Section 9.1 supports ligand specificity, intracellular receptors, transcription effects, and
 GPCR, RTK, and LGIC activation. The hormone material frames hormones as signals carried to
 distant target cells; in vertebrates, endocrine glands release them into the blood. A target's
-receptors determine whether it responds. "Predict The Receptor's First Move" asks for a paper
-match and measurable prediction (90 seconds individual, 60 seconds pair comparison and
-revision). Adjacent feedback addresses the first activation event.
+receptors determine whether it responds. "Predict the Receptor's First Move" asks students to
+match all three cases and predict one early measurable change for each (90 seconds individual,
+60 seconds to compare or check and revise). Slide 24 keys the three changes after the break.
 
 The adapted receptor-clue material is from
 `problems/matching_sets/cell_biology/cell_receptors.yml` in the Biology Problems
@@ -226,10 +226,12 @@ partner, or check their own written evidence. The question sequence follows Bark
   CID 66359. Production recipes and review evidence are in `_temp/recording/chemistry/` and
   `_temp/recording/structures/`. [KEGG pathway reference](https://www.kegg.jp/pathway/map00140).
 - **15C, Predict the Receptor's First Move through What Changed First?** Preserve the 90-second
-  individual response and 60-second check. Take the Thursday break between the two slides. Read
-  out the GPCR GTP, RTK tyrosine phosphate and LGIC ion-flux observations early in the return
-  block. In the typical mammalian smell example, a second messenger gates an ion channel after
-  the first GPCR event.
+  individual response and 60-second check. Use these for three receptor matches and an early
+  readout prediction for each so every student checks all three mechanisms from OpenStax section
+  9.1. Take the Thursday break between the two slides. At 11:00, use slide 24 to check GTP-bound
+  G protein, RTK tyrosine phosphorylation and ion flux through the ligand-gated pore. In the
+  typical mammalian smell example, a second messenger gates an ion channel after the first GPCR
+  event.
 - **15C, Does the Receptor Matter? and Cells with 1A1 Respond.**
   The Thursday graph exercise follows the olfactory cascade and precedes *Order These GPCR Steps*.
   Students trace the 1A1 and mock lines in the top-middle plot and write one clue to the receptor's
@@ -270,6 +272,15 @@ Can Act Locally or at a Distance," Figure 15-2, supports distinguishing routes b
 destination. The gap-junction case follows the unchanged credited OpenStax *Biology 2e* Figure 9.2
 already on this slide. The four cases are new course prompts.
 
+On physical slide 5, replace the contact-picture narration with a receptor-loss prediction.
+Give 35 seconds to draw and label both factor routes, 15 to compare, and 20 to key and revise.
+The a cell still produces a-factor, which the α cell receives. The α cell grows toward the
+a cell. The α cell still sends α-factor, and the a cell lacks the receptor it needs to bind it
+and grow a projection. Slide 4 supplies the usual reciprocal exchange. The contact drawing shows
+the usual pair with two boundaries before fusion. The secretion and receptor assignments follow
+the local slide 4 annotation and the production, binding and reception studies cited in the
+[spring course notes](#spring-2027-course-pass).
+
 ## Objective check 15D
 
 On physical slide 7, students sketch the complete route introduced on slides 5 and 6. Give 35
@@ -284,4 +295,14 @@ blocked step on slides 17 and 18.
 Bruce Alberts et al., *Molecular Biology of the Cell*, 5th ed. (2008), chapter 3, Figure 3-64,
 explains phosphate transfer and removal and shows that the effect on activity depends on the
 protein and modified site. Slide 7 reuses the original BIOL 301 `kinase-response.drawn.svg`.
+
+On physical slide 19, use the response-figure narration time to compare two cells with the same
+cAMP and DAG and different calcium pulses. Give 25 seconds to trace both branches, 15 to compare,
+and 20 for the oral key and revision. cAMP activates PKA in both cells. DAG stays in the membrane.
+The cell missing the calcium pulse has lower phosphorylation by the conventional PKC in this
+model. Have students add the calcium input to the PKC they traced from DAG. The drawing's
+calmodulin route gives a second example of what raised cytosolic calcium can do. Slides 10–12
+establish cAMP production and action. Slides 14–18 and the local OpenStax Figure 9.13 supply the
+PLC, IP₃, DAG and ER channel sequence. The slide 18 speaker key specifies the dual dependence
+for conventional PKC. The new cases use that dependence as a given.
 

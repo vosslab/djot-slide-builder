@@ -2,6 +2,33 @@
 
 ### Additions and New Features
 
+- Give BIOL 301 live slides shorter labels and questions, with walkthroughs, response times, and
+  feedback cues in speaker notes. Preserve the scheduled teaching and all 235 objective
+  opportunities across 63 academic decks. Use the native reference layout on 90 study slides,
+  up from 31. Add the instructor skim at `output/biol301_lecture_visuals.html` with selected
+  projection slides, figures, and earlier slide text.
+- Add nine BIOL 301 evidence diagrams on 04E22, 06C8, 07D11, 13C3, 16C5, 23B5, 23C3, 25C4, and
+  26C7. Bring the artwork gallery to 194 figures in 220 placements. The offline instructor reader
+  now has 31 figures, and the student handout has 25 figures for its 78 questions. Across both
+  updates, ten original illustrations support the new checks.
+  [Course artwork](active_plans/workstreams/biol301_open_lecture_content.md#course-artwork)
+- Give students a planned response and diagnostic feedback for all 235 BIOL 301 objectives. Add
+  78 checks in 48 decks for the 77 objectives previously rated Partial and the 11C glycolysis
+  objective previously assigned for study. Revise 139 existing slides in 51 academic masters,
+  including updates to 15C, 16B5, and the 14E image description. Add debriefs to the teaching
+  guide and the **New check delivery** filter to `output/biol301_lecture_alignment.html`. See
+  [OBJECTIVE_REVIEW.md](../biol301/OBJECTIVE_REVIEW.md) for source coverage.
+- Add the offline `output/biol301_lecture_questions.html` with 78 questions grouped by lecture day,
+  21 figures, and learner-controlled feedback. Add 12 independent Thursday figure handouts with
+  selected observations and source links in `output/biol301_thursday_figures.html` and
+  `output/pdf/biol301_thursday_figures.pdf`. Keep the editable
+  [lecture questions](../biol301/practice/lecture_questions.html.in) and
+  [Thursday figures](../biol301/practice/thursday_figures.html.in) with the course.
+- Add five drawings for the new checks on xylem, RNA, bilayer packing, glycolysis carbon tracking,
+  and Tyr-tRNA charging. Bring the gallery to 185 figures in 211 placements and reconcile 1,405
+  image placements across the academic and writing masters. Compare equal K+ crossings through
+  the open channel with ATP-driven inward transport on 09C:22. See the
+  [artwork plan](active_plans/workstreams/biol301_open_lecture_content.md#course-artwork).
 - Add 92 BIOL 301 visual checks, with 91 drawn from 57 academic decks and one standalone cAMP
   exercise. Open the self-contained student packet at `output/biol301_visual_checks/index.html`
   and find 57 editable SVGs in `output/biol301_visual_checks/editable-figures.zip`. Correct the

@@ -25,6 +25,15 @@ The adjacent glutamine coupling drawing `atp_coupling.drawn.svg` remains in use 
 
 ### December 2026 fresh course pass
 
+- Live checks on 10B10–11 use the existing bear and pathway illustrations. On 10B10 students
+  apply both laws to one muscle cell in a two-minute energy and entropy balance. The 12 and 4
+  energy units are model values. OpenStax *Biology 2e*, section 6.3, under “The First Law of
+  Thermodynamics” and “The Second Law of Thermodynamics,” supplies the system and surroundings
+  reasoning. On 10B11 students classify elastic potential energy and kinetic energy in a pod
+  and seed, then classify oil breakdown and cellulose assembly. The 90-second check uses
+  molecular change as evidence. OpenStax sections 6.1 and 6.2, under “Anabolic and Catabolic
+  Pathways” and “Energy Types,” support the labels. The checks take the place
+  of the bear energy and pathway example walkthroughs.
 - The live sequence starts with matching endpoints and different activation barriers.
   The new course-original, directly authored SVG `assets/lect10b-energy/same-endpoints.drawn.svg`
   uses qualitative profiles. Chief evidence for the yeast example is [Wolfenden and Yuan

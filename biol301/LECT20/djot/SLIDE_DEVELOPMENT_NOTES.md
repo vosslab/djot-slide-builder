@@ -45,7 +45,24 @@ Slides 18 and 20, and 22-27, frame crop benefits as potential and dependent on c
 
 Slides 6-7 present possible goals and examples, not guaranteed outcomes: Golden Rice grain contains beta-carotene, a vitamin A precursor. Slides 52-55 keep insecticide and herbicide outcomes separate. Bt can reduce insecticide use against target pests, while herbicide-use trends vary. Slide 55 compares a sampled-grower model with national and state trends: the 2002-2008 panel estimated 24% higher cotton yield per acre with Bt, while longer-term trends tracked Bt adoption alone poorly. The national trends include other inputs and changes over time, so they cannot isolate Bt's effect on their own. Yield measures do not establish seed-company returns. The former photo was removed from the slide because it showed a different crop and documented neither study; the image file remains in the asset folder. See [Kathage and Qaim (2012), grower panel](https://pmc.ncbi.nlm.nih.gov/articles/PMC3406847/) and this [historical perspective on Bt cotton in India](https://pubmed.ncbi.nlm.nih.gov/32170289/). For crop biodiversity and pollinators, distinguish the outcome measured and its setting; effects vary and multiple pressures act together. See the [National Academies report, chapter 6](https://www.nationalacademies.org/read/23395/chapter/7). Slide 105 reports stated preferences from Oklahoma State University's January 2015 Food Demand Survey: 82% supported mandatory labels for foods produced with genetic engineering and 80% for foods containing DNA. These responses measure stated labeling preferences, not respondents' biology knowledge; see the [researcher's survey summary](https://jaysonlusk.com/blog/2015/1/15/food-demand-survey-foods-january-2015).
 
-"What Does This Evidence Support?" uses explicitly fictional study data, identified as fictional before the slide 96 table. Slide 97 repeats the essential evidence in two bullets because slide 96's table is not visible there: Study A covers six farms in one region and one season, with five reporting fewer pest-damaged leaves than the year before; Study B covers 24 farms in three regions over two seasons, with variable results and no consistent difference. The 2-minute individual conclusion and limitation response precedes a 2-minute pair comparison and revision; slide 98 feedback states the evidence scope and notes that Study B does not name its comparator, limiting interpretation. There is no close BPQ match for LECT20B in the spring match map, and no BPQ content is claimed for this activity. The matching transfer and answer guidance are [20B - A seed proposal under review](../../practice/UNIT_3_STUDENT.md#20b---a-seed-proposal-under-review) and [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md#20b---a-seed-proposal-under-review).
+"Commit to a Conclusion" at physical slide 4 uses fictional data. Study A covers six farms in one region and one season. Five report fewer pest-damaged leaves than the year before. Study B covers 24 farms in three regions over two seasons. Results vary and show no consistent difference. The 2-minute individual response precedes a 2-minute comparison. Slide 5 checks the scope of the leaf-damage evidence and identifies Study B's missing comparator. The matching transfer and answer guidance are [20B - A seed proposal under review](../../practice/UNIT_3_STUDENT.md#20b---a-seed-proposal-under-review) and [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md#20b---a-seed-proposal-under-review).
+
+**20B24–25, Buy a Trial or Wait?** Students revisit that conclusion and vote on one trial plot.
+Give 2 minutes to write the vote with an observation, gains, losses, and an access question.
+Give 2 minutes to compare opposite votes or build the other case alone. Use the last minute to
+read the key and revise. This takes the place of the prior purchase prompt and separate guarantee
+discussion. The small trial and wait positions give different weights to weak evidence and
+growers' pest losses. Both need a term about who can supply seed next year or whether growers
+can save viable seed. The fictional offer pays for replacement seed after germination failure.
+The supplier benefits from the sale and growers could benefit from less leaf damage.
+
+The separate business and biological questions build on the cotton analyses at 20B12–13 and the
+trait versus population outcome at 20B23. The contrasting votes with a shared open question adapt
+Ritchhart, Church, and Morrison's “Claim-Support-Question” routine in *Making Thinking Visible*
+(2011). The historical soybean entry in K. Lee Lerner and Brenda Wilmoth Lerner, eds.,
+*Biotechnology: Changing Life Through Science* (2007), “Soybeans, Genetically Engineered,”
+describes a seed reuse term as a distinct constraint on access. The class reads only the fictional
+terms for this decision.
 
 Original course schematic artwork occupied slides 4-6, 8-9, 14-15,
 18, 20-22, 25, 27-28, 31-32, 37, 39-43, 45-46, 47-58, 63-64, 66, 70-73, 78, 86, and 90. Slides

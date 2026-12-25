@@ -21,6 +21,27 @@ The local 2024 PDF and old views support the sequence and historical source-slid
 
 ## Objective check 09B
 
+- **7. Fluid mosaic.** Replace the oral marker-mixing explanation with a repair of a rigid,
+  single-protein model. Students use the two label patterns to write or draw a bilayer model with
+  lateral movement and mixed proteins (20/15/15 seconds, write, compare or recheck, then revise
+  after the oral key). The protein labels supply evidence about protein motion. The bilayer model
+  accounts for lipid motion and protein diversity. Slides 4–6 retain the selective permeability
+  teaching, oxygen/sodium prediction, and key. OpenStax *Biology 2e* (2018), section 5.1, and Bruce
+  Alberts et al., *Molecular Biology of the Cell*, 4th ed. (2002), ch. 10, "Membrane Proteins Can
+  Move Laterally in the Membrane," support the model and marker inference.
+- **8–9. Lipid motion and packing.** Slide 8 uses `bilayer-head-paths.drawn.svg`, an original
+  editable BIOL 301 schematic with water on both faces, a hydrophobic core, and a dotted head in
+  each patch. Give 25 seconds to predict how cooling changes both patches and trace the path
+  from a dotted head during lateral motion and during a flip. Give 20 seconds to compare or
+  recheck and 20 for the oral key and revision. The patch with kinked tails stays more fluid
+  at the same temperature because the tails pack less tightly. During lateral motion the head
+  faces water. A flip carries it through the core. Use the cholesterol panels on 9 for the
+  effects of temperature on packing and motion. Alberts et al. (2002), ch. 10, "The Lipid
+  Bilayer Is a Two-dimensional Fluid" and "The Fluidity of a Lipid Bilayer Depends on Its
+  Composition," supports the comparisons. OpenStax *Biology 2e*, §5.1, in the local
+  `biol301/old/OpenStax/biology-2e/5-1-components-and-structure.docx`, is the assigned background.
+  Barkley and Major (2018), *Interactive Lecturing*, Chapter 2, "Asking Students Questions,"
+  informs both response sequences.
 - Physical slide 10, "Membrane Proteins At The Cell Surface." Students classify two contacts
   from a description, with 15 seconds solo and 10 seconds to compare or self-check. A stays
   at the cytoplasmic surface and is peripheral. B reaches the tails in one leaflet and is
@@ -64,6 +85,19 @@ Import record: `assets/lect09c-membranes_2/import_report.json`.
 - Reading. OpenStax Biology 2e, Mary Ann Clark, Jung Choi, and Matthew Douglas (2018), sections 5.2, "Passive Transport," 5.3, "Active Transport," and 5.4, "Bulk Transport." These support diffusion/osmosis, active and secondary transport, and vesicular movement. The BPQ match map and source identify transporter type in `problems/biochemistry-problems/membranes/identify_transporter_type.pgml` and driving force in `problems/biochemistry-problems/membranes/driving_force_from_gradient.pgml`. The more advanced `coupled_transport_perturbation.pgml` was not used.
 - Osmolarity activity. Students calculate osmolarity in osmoles per liter from molarity and particles per formula unit. Speaker notes distinguish osmolarity (per liter of solution) from osmolality (per kilogram of solvent); the NaCl calculation assumes complete dissociation and is an ideal estimate.
 - The pH prediction on 09C:49 asks which side has lower pH. The 09C:50 explanation relates lower extracellular pH to higher extracellular H+ concentration. The cotransport-gradient exercise on 09C:19 gives 45 seconds for an individual response, 60 seconds to compare or self-check, and 15 seconds to revise or defend. The proton-pump diagram and sucrose feedback follow on 09C:20–21. The standalone "A Root Cell's Nitrate Cotransport" task uses 3 minutes individual, 3 minutes partner comparison, and 1 minute revision. Its evidence distinguishes H+ moving down its gradient from nitrate moving against its gradient. The H+ gradient is the immediate driving force. Barkley and Major (2018), Part 3, Chapter 13, "Asking and Answering Questions," section "Peer Instruction," informs the response sequence. [Practice task](../../practice/UNIT_1_STUDENT.md#09c---a-root-cells-nitrate-cotransport).
+- **22. Three transport paths.** Replace the bulk-transport explanation with a dye access
+  prediction and a transfer case after the unequal K+ concentrations on 11. With equal K+
+  concentrations at 0 mV, the open channel initially has equal crossing rates and zero net flow.
+  The cycling pump still uses ATP to bring K+ in. Give 30 seconds to mark initial net movement
+  and predict dye access, 20 to compare or recheck the cargo and name the mechanisms, and 20
+  for the oral key and revision. Have students who repeat the outward channel arrow mark equal
+  crossings and zero net flow. Endocytosis encloses the particle in a vesicle lumen, with the
+  membrane separating it from cytosolic dye. The lower drawing shows fusion and release.
+  OpenStax *Biology 2e* (2018), sections 5.2–5.4, gives the three mechanisms. Alberts et al.,
+  *Molecular Biology of the Cell*, 4th ed. (2002), ch. 11, Panel 11-2, relates ion flow to
+  concentration and voltage. Chapter 13, "Transport into the Cell from the Plasma Membrane:
+  Endocytosis," explains how an invagination encloses extracellular material. Barkley and Major
+  (2018), *Interactive Lecturing*, ch. 2, "Asking Students Questions," informs the response sequence.
 - Summary bridge. The one-minute choice links 07D's tracer-leak evidence to 09B's bilayer permeability and 09C's protein-mediated transport while distinguishing transmembrane from paracellular routes. Instructor inspiration: Lodish et al., _Molecular Cell Biology_, 9th ed. (2021), section 20.2, "Tight Junctions Seal Off Body Cavities and Restrict Diffusion of Membrane Components" (local copy: `../../old/cell_biology/Molecular_Cell_Biology-2021.md`).
 
 ### Active figure provenance by source slide
@@ -113,8 +147,8 @@ The unsupported historical images on slides 23-24 were removed because no reusab
 - **09B:7.1.** The BIOL 301 course team's `membrane-marker-mixing.drawn.svg` puts
   mouse and human markers on one fused membrane shown at two times. Slash marks identify
   the adjoining ends of the unrolled perimeter. The counts and positions are illustrative.
-  Students predict the distribution if labels stayed fixed, then use markers in both halves
-  to infer lateral motion. The experiment is credited separately to L. D. Frye and M. Edidin
+  Students use markers in both halves to repair a rigid, single-protein membrane model and
+  explain lateral motion. The experiment is credited separately to L. D. Frye and M. Edidin
   (1970), *Journal of Cell Science* 7:319-335. The earlier `course_marker_mixing.svg`
   remains as course history. Page 7 of the 2024 lecture records the teaching context.
 - **09B:26.1 and 32.1.** The BIOL 301 course team's `five-pass-polypeptide.drawn.svg` shows

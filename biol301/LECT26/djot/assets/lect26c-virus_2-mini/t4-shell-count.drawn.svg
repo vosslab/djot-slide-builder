@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="584" height="328" viewBox="0 0 584 328" role="img"
+     aria-labelledby="shell-title shell-description">
+  <title id="shell-title">Icosahedron and enlarged face</title>
+  <desc id="shell-description">A ring marks the front vertex of the icosahedron and a heavy line marks one edge. The highlighted face is shown flat beside the shell, divided into small triangles with matching protein subunit symbols.</desc>
+  <defs>
+    <path id="protein-subunit" fill="#174B57"
+          d="M -7 -14 C 1 -18 10 -11 11 -3 C 12 5 7 13 1 15
+             C -4 17 -10 13 -10 8 C -11 3 -6 0 -7 -4 C -8 -8 -10 -11 -7 -14 Z"/>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, DejaVu Sans, sans-serif" fill="#1C3547">
+    <g font-size="23" font-weight="bold" text-anchor="middle">
+      <text x="133" y="26">Icosahedron</text>
+      <text x="436" y="26">One original face</text>
+    </g>
+    <g id="projected-shell" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Orthographic view along a vertex axis of the regular icosahedron.
+           The silhouette alternates between the upper and lower vertex rings. -->
+      <g id="shell-faces">
+        <polygon points="133,47 198.832,68.390 239.518,124.390" fill="#ADCCDE"/>
+        <polygon points="239.518,124.390 239.518,193.610 198.832,249.610" fill="#88AEC6"/>
+        <polygon points="198.832,249.610 133,271 67.168,249.610" fill="#78A1BC"/>
+        <polygon points="67.168,249.610 26.482,193.610 26.482,124.390" fill="#88AEC6"/>
+        <polygon points="26.482,124.390 67.168,68.390 133,47" fill="#ADCCDE"/>
+        <polygon points="133,159 133,47 239.518,124.390" fill="#E9F3F9"/>
+        <polygon points="133,159 239.518,124.390 198.832,249.610" fill="#D5F0E8"/>
+        <polygon points="133,159 198.832,249.610 67.168,249.610" fill="#BED9E9"/>
+        <polygon points="133,159 67.168,249.610 26.482,124.390" fill="#CFE5F1"/>
+        <polygon points="133,159 26.482,124.390 133,47" fill="#DDEDF6"/>
+      </g>
+      <g id="shell-edges" fill="none" stroke="#2F5066" stroke-width="2.7">
+        <polygon points="133,47 198.832,68.390 239.518,124.390 239.518,193.610 198.832,249.610 133,271 67.168,249.610 26.482,193.610 26.482,124.390 67.168,68.390"/>
+        <polygon points="133,47 239.518,124.390 198.832,249.610 67.168,249.610 26.482,124.390"/>
+        <path d="M 133 47 V 159 L 239.518 124.390 M 198.832 249.610 L 133 159 L 67.168 249.610 M 133 159 L 26.482 124.390"/>
+      </g>
+      <polygon id="highlighted-face" points="133,159 239.518,124.390 198.832,249.610"
+               fill="none" stroke="#126753" stroke-width="4.5"/>
+      <line id="highlighted-edge" x1="133" y1="47" x2="133" y2="159"
+            stroke="#9B4218" stroke-width="6.5"/>
+      <circle id="highlighted-vertex" cx="133" cy="159" r="8.5" fill="#FFF7EC"
+              stroke="#9B4218" stroke-width="4.5"/>
+    </g>
+    <path id="enlargement-arrow" d="M 257 159 H 301 M 292 150 L 301 159 L 292 168"
+          fill="none" stroke="#126753" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="flat-face" stroke-linejoin="round">
+      <!-- Side length 248. The three internal segments join the exact side midpoints,
+           rounded to three decimal places for the editable projection. -->
+      <polygon points="436,54 560,268.774 312,268.774" fill="#D5F0E8"/>
+      <polygon points="374,161.387 498,161.387 436,268.774" fill="#BCE5D9"
+               stroke="#347B70" stroke-width="2.8"/>
+      <polygon points="436,54 560,268.774 312,268.774" fill="none"
+               stroke="#126753" stroke-width="4.5"/>
+      <g id="top-triangle-subunits" transform="translate(436 125.591)">
+        <use xlink:href="#protein-subunit" transform="translate(0 -26)"/>
+        <use xlink:href="#protein-subunit" transform="rotate(120) translate(0 -26)"/>
+        <use xlink:href="#protein-subunit" transform="rotate(240) translate(0 -26)"/>
+      </g>
+      <g id="left-triangle-subunits" transform="translate(374 232.978)">
+        <use xlink:href="#protein-subunit" transform="translate(0 -26)"/>
+        <use xlink:href="#protein-subunit" transform="rotate(120) translate(0 -26)"/>
+        <use xlink:href="#protein-subunit" transform="rotate(240) translate(0 -26)"/>
+      </g>
+      <g id="middle-triangle-subunits" transform="translate(436 197.183) rotate(180)">
+        <use xlink:href="#protein-subunit" transform="translate(0 -26)"/>
+        <use xlink:href="#protein-subunit" transform="rotate(120) translate(0 -26)"/>
+        <use xlink:href="#protein-subunit" transform="rotate(240) translate(0 -26)"/>
+      </g>
+      <g id="right-triangle-subunits" transform="translate(498 232.978)">
+        <use xlink:href="#protein-subunit" transform="translate(0 -26)"/>
+        <use xlink:href="#protein-subunit" transform="rotate(120) translate(0 -26)"/>
+        <use xlink:href="#protein-subunit" transform="rotate(240) translate(0 -26)"/>
+      </g>
+    </g>
+    <g id="figure-keys" font-size="21">
+      <line x1="54" y1="287" x2="78" y2="287" stroke="#9B4218" stroke-width="5.5" stroke-linecap="round"/>
+      <text x="91" y="294">Original edge</text>
+      <circle cx="66" cy="314" r="6.5" fill="#FFF7EC" stroke="#9B4218" stroke-width="3.5"/>
+      <text x="91" y="321">Original vertex</text>
+      <use xlink:href="#protein-subunit" transform="translate(354 301) scale(.74)"/>
+      <text x="372" y="308">Protein subunit</text>
+    </g>
+  </g>
+</svg>

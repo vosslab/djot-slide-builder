@@ -14,6 +14,8 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   [Paper snapshot](https://vosslab.github.io/research-paper-analyzer/). I'll run it too
   (December 23, 2026).
 - Use my preference for short sentences (December 23, 2026).
+- Give the visuals room and use short cues. I never read from slides. I add the context aloud.
+  Use the reference layout for longer diagram explanations students can study (December 24, 2026).
 - I'd love to do more to promote graphical literacy (graphicacy) in my courses. Start with BIOL 301.
   On each teaching Thursday, have students interpret a real graph from a paper that connects to
   that day's lecture (December 23, 2026).

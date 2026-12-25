@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Explain how antenna pigments transfer energy to excite reaction-center chlorophyll.
+- Explain how antenna energy transfer excites reaction-center chlorophyll.
 - Trace an electron from the PS II reaction center to its primary acceptor.
 - Use isotope evidence to identify where released O~2~ comes from.
 
@@ -32,15 +32,18 @@ OpenStax, _Biology 2e_, section 8.2.
 
 @body
 
-Suppose water supplies the oxygen atoms in O~2~. Which group should show enrichment? What if CO~2~ supplies them? Check both predictions against the tracer results.
+Which group should show ^18^O enrichment in O~2~?
+
+- If the oxygen atoms come from H~2~O?
+- If they come from CO~2~?
 
 {table-style=standard}
-| Group | Water | Carbon dioxide | Oxygen-18 enrichment in released O~2~? |
+| Group | Water | CO~2~ | Released O~2~ enriched in ^18^O? |
 | --- | --- | --- | --- |
 | A | H~2~^18^O | Ordinary | Yes |
 | B | Ordinary | C^18^O~2~ | No |
 
-Write a claim and cite a row (2 min). Compare or check both predictions, then revise (2 min).
+Check both predictions. Name the source and cite a row.
 
 @citation
 
@@ -48,7 +51,7 @@ Teaching summary of tracer outcomes. [Ruben, Randall, Kamen, and Hyde (1941)](ht
 
 @speaker-notes
 
-Ask each student to name the source molecule and point to the evidence. Have partners check that the claim distinguishes oxygen gas from carbon dioxide. Enrichment means more oxygen-18 than the natural abundance. The rows summarize the tracer results.
+Give 2 minutes to make both predictions, check them against the table, and cite a row for the claim. Give another 2 minutes to compare with a partner or check both predictions solo, then revise. Have students check that the claim distinguishes oxygen gas from carbon dioxide. Enrichment means more oxygen-18 than the natural abundance. The rows summarize the tracer results.
 
 === layout: one-panel
 
@@ -56,9 +59,11 @@ Ask each student to name the source molecule and point to the evidence. Have par
 
 @body
 
-- Released O~2~ showed oxygen-18 enrichment when the water was labeled. Water supplies the oxygen atoms in the released gas.
-- The label traces oxygen atoms. The photosystem model also traces replacement electrons from water to PS II.
-- 2 H~2~O -> O~2~ + 4 H^+^ + 4 e^-^ balances atoms and charge. It sums up the steps of water oxidation.
+- Group A only &rarr; ^18^O-enriched O~2~
+- Water supplies the O atoms in released O~2~.
+- In the PS II model, water also supplies replacement electrons.
+
+*Water oxidation* &nbsp; 2 H~2~O &#8594; O~2~ + 4 H^+^ + 4 e^-^
 
 @speaker-notes
 
@@ -68,13 +73,19 @@ If students choose carbon dioxide, ask which treatment put the label into the ga
 
 @question
 
-Chlorophyll *a* is the main photosynthetic pigment. Chlorophyll *b* and carotenoids help capture more wavelengths. Carotenoids can absorb excess light and help protect chlorophyll from damage.
+Chlorophyll *a* is the main photosynthetic pigment. Chlorophyll *b* and carotenoids broaden capture. Carotenoids help protect against excess light.
 
-What reaches the reaction center from antenna pigments?
+One antenna pigment absorbs the photon. Its neighbor lies between it and P680.
+
+What reaches P680?
 
 - A. A photon
 - B. Energy
 - C. An electron
+
+Label both arrows (antenna &#8594; P680 &#8594; acceptor).
+
+What happens to an electron in each pigment? How can P680 still lose one?
 
 @answer
 
@@ -82,7 +93,7 @@ What reaches the reaction center from antenna pigments?
 
 @speaker-notes
 
-Return to the color observation after the isotope reveal. Ask students to choose before you show the answer. After revealing B, give students 20 seconds to draw two arrows among antenna pigments, P680, and the primary electron acceptor. Ask them to label the arrow that transfers excitation energy and the arrow that transfers an electron. Give 10 seconds to compare or explain what each arrow carries. Advance to the diagram on slide 6 for feedback and give 10 seconds to revise the arrows.
+Return to the color observation after the isotope reveal. Recall that absorbing a photon excites an electron in the pigment that absorbed it. Ask for the antenna vote. Before showing B, give 25 seconds to draw an arrow from antenna to P680 and one from P680 to the primary acceptor. Have students label what moves and explain how the second antenna pigment and then P680 become excited. Give 10 seconds to compare or explain. Reveal B and advance to the diagram for the key. The sketch and explanation replace the narrated walkthrough on slide 6.
 
 === layout: big-image
 
@@ -92,7 +103,7 @@ Return to the color observation after the isotope reveal. Ask students to choose
 
 @caption
 
-Answer B. Energy reaches P680 from the antenna. One excited electron moves from P680 to the primary acceptor.
+Dashed arrows show excitation transfer. The next pigment's own electron is excited. The solid arrow follows P680's electron to the acceptor.
 
 @citation
 
@@ -100,7 +111,7 @@ Original BIOL 301 artwork.
 
 @speaker-notes
 
-Point to where the photon is absorbed. Follow the dashed arrows to P680. The antenna pigments keep their electrons. When P680 is excited, follow the solid arrow to the acceptor.
+Point to the pigment that absorbs the photon. One of its own electrons is excited. It relaxes as excitation energy passes to a neighboring pigment and excites that pigment's own electron. The dashed path repeats the handoff until P680's own electron is excited. The solid arrow traces that electron from P680 to the primary acceptor. Give 10 seconds to revise. If students drew an electron leaving the antenna, ask them to relabel the dashed path and mark the first actual electron transfer.
 
 === layout: two-over-one-panels
 
@@ -116,7 +127,7 @@ Point to where the photon is absorbed. Follow the dashed arrows to P680. The ant
 
 @bottom
 
-Many pigment molecules increase the chance of capturing incoming light energy. Arecibo Observatory's 305 m radio telescope before its 2020 collapse.
+More antenna pigments &rarr; greater chance of capturing light. Arecibo's 305 m radio telescope before its 2020 collapse.
 
 @citation
 
@@ -134,7 +145,7 @@ Use the dish to show how a larger area collects more of the incoming signal. The
 
 @caption
 
-The antenna still delivers energy to PS II. If water oxidation stalls, can PS II keep transferring electrons?
+Excitation continues. Water oxidation stalls. Can PS II keep transferring electrons?
 
 @citation
 
@@ -154,10 +165,17 @@ Simpler schematics show electron transfer heading toward the stroma. Use this cu
 
 @body
 
-- Scientists identified [*photosystem I (PS I)*]{underline=true} before [*photosystem II (PS II)*]{underline=true}.
-- Linear flow moves electrons from PS II through the cytochrome complex to PS I.
-- Reaction-center chlorophyll absorbs most strongly near 680 nm in PS II (P680) and 700 nm in PS I (P700).
-- Light-harvesting pigments transfer energy to each reaction center.
+Scientists identified [*photosystem I (PS I)*]{underline=true} before [*photosystem II (PS II)*]{underline=true}.
+
+Electron flow &nbsp; PS II &#8594; cytochrome complex &#8594; PS I
+
+{table-style=comparison}
+| Photosystem | Reaction center | Strongest absorption near |
+| --- | --- | --- |
+| PS II | P680 | 680 nm |
+| PS I | P700 | 700 nm |
+
+Antenna pigments transfer energy to each reaction center.
 
 @speaker-notes
 
@@ -198,14 +216,14 @@ Trace electrons and protons separately. Electrons move toward NADP+ reductase. W
 {table-style=comparison}
 | Follow | Where it goes |
 | --- | --- |
-| Energy from light | Antenna pigments pass excitation energy to a reaction center. Light raises electron energy in PS II and PS I. |
-| Electrons from water | PS II &#8594; carriers &#8594; PS I &#8594; NADP^+^ to form NADPH. |
-| Protons | Build up in the lumen and flow back through ATP synthase. |
+| Excitation energy | Antenna &#8594; reaction center. Electron energy rises at PS II and PS I. |
+| Electrons from water | PS II &#8594; carriers &#8594; PS I &#8594; NADP^+^ (forms NADPH) |
+| Protons | Build up in lumen &#8594; return through ATP synthase |
 
-What would happen to the electron route if PS I received no light?
+What happens to the electron route with no light at PS I?
 
 => appear
-Without light at PS I, linear flow cannot keep supplying electrons to NADP^+^ to make NADPH.
+Without light at PS I, sustained linear flow to NADP^+^ stops. NADPH production from this route stops.
 
 @speaker-notes
 
@@ -215,7 +233,7 @@ Ask students to mark both light inputs and use a different arrow for electrons. 
 
 @question
 
-A crop receives sunlight over a growing season. About what percentage of that energy ends up stored in crop biomass?
+What percentage of a crop's seasonal sunlight energy ends up in its biomass?
 
 - A. 50%
 - B. 35%
@@ -230,7 +248,12 @@ A crop receives sunlight over a growing season. About what percentage of that en
 
 @body
 
-D (1%) is the closest choice. To estimate photosynthetic energy conversion efficiency, compare the energy stored in crop biomass with the sunlight energy reaching the crop. Over a growing season, values are often a few percent or less. They vary with crop, location, and conditions. Leaf photon absorption measures the share of arriving photons the leaf captures. Too little light limits photosynthesis. Too much light can slow photosynthesis and damage photosynthetic machinery.
+*D. 1% is closest.*
+
+- Seasonal efficiency = biomass energy / sunlight energy reaching the crop.
+- Often a few percent or less. Varies with crop, location, and conditions.
+- Leaf photon absorption = fraction of incoming photons the leaf absorbs.
+- Low light limits photosynthesis. Excess light can slow it and cause damage.
 
 @speaker-notes
 
@@ -248,7 +271,7 @@ The drop in photosynthesis under excess light is photoinhibition. Damage from re
 
 @caption
 
-*When Does More Light Help Most?* Trace the filled circles. Where does net CO~2~ uptake rise fastest? Sketch or describe the change (90 s).
+*When Does More Light Help Most?* Sketch or describe net CO~2~ uptake gains over 500-unit steps (filled circles).
 
 @citation
 
@@ -256,7 +279,7 @@ Osei-Kwarteng et al. (2022), [PLOS ONE, Fig. 2](https://doi.org/10.1371/journal.
 
 @speaker-notes
 
-Point to PPFD on the horizontal axis. It measures how much light reaches the leaf. P~N~ on the vertical axis marks net CO~2~ uptake. At zero light, find the lowest symbol. The black circle peeks out below the open triangle. Near 500 and farther right, find the black rounded tops above the open triangles. Give 90 seconds to sketch the shape or describe the two regions in words. Give 60 seconds to compare or recheck solo and revise before the reveal. Have students point to the marks that support their reading.
+Point to PPFD on the horizontal axis. It measures how much light reaches the leaf. P~N~ on the vertical axis marks net CO~2~ uptake. At zero light, find the lowest symbol. The black circle peeks out below the open triangle. Near 500 and farther right, find the black rounded tops above the open triangles. Have students compare the vertical gain over each equal 500-unit span. Give 90 seconds to sketch the shape or describe the two regions in words. Give 60 seconds to compare or recheck solo and revise before the reveal. Have students point to the marks that support their reading.
 
 For students working without the plot, read four filled-circle points at equal light intervals. At 0, 500, 1000, and 1500 micromoles of photons per square meter per second, mean net uptake is about minus 2, 19, 24, and 27 micromoles of CO~2~ per square meter per second, respectively. Ask where the same increase in light gives the most extra uptake.
 
@@ -268,7 +291,7 @@ For students working without the plot, read four filled-circle points at equal l
 
 @caption
 
-*More Light Helps Most at Low Light.* The filled circles climb steeply on the left and rise more gently on the right. Added light gives an already well-lit leaf a smaller boost in net CO~2~ uptake.
+*More Light Helps Most at Low Light.* Three equal light steps. Net uptake rises by about 21, 5, then 3 &micro;mol CO~2~ m^-2^ s^-1^.
 
 @citation
 
@@ -276,7 +299,7 @@ Osei-Kwarteng et al. (2022), [PLOS ONE, Fig. 2](https://doi.org/10.1371/journal.
 
 @speaker-notes
 
-Use 60 seconds for feedback, revision, and transfer. If students point to the highest dot, trace how the steep rise on the left bends into a gentler rise. The circles still climb at the bright end. Below zero in darkness means the leaf releases CO~2~ overall, consistent with respiration. These are leaf measurements in a chamber. Explaining what makes the rise slow would take more evidence. Ask students to revise their sketch or wording to show the change. Then trace the open circles for _A. dubius_. Ask where that species gains the most from added light.
+Use 60 seconds for feedback, revision, and transfer. Calculate the approximate gains from the rounded filled-circle readings. They rise from -2 to 19, then to 24, then to 27. Each advance on the horizontal scale adds 500 micromoles of photons per square meter per second. If students point to the highest dot, trace how the steep rise on the left bends into a gentler rise. The circles still climb at the bright end. Below zero in darkness means the leaf releases CO~2~ overall, consistent with respiration. These are leaf measurements in a chamber. Explaining what makes the rise slow would take more evidence. Ask students to revise their sketch or wording to show the change. Then trace the open circles for _A. dubius_. Ask where that species gains the most from added light.
 
 === layout: section
 
@@ -296,8 +319,12 @@ Use the following models to study examples of excitation, fluorescence, and the 
 
 @right
 
-- The porphyrin ring absorbs light. It has a magnesium atom at its center. The hydrocarbon tail interacts with hydrophobic proteins in thylakoid membranes. The drawing omits hydrogen atoms.
-- This is chlorophyll *a*. Chlorophyll *b* has CHO where *a* has the boxed CH~3~. What does the ring's "head" resemble in animals?
+- Porphyrin ring absorbs light. Mg sits at its center.
+- Hydrocarbon tail interacts with hydrophobic protein regions in thylakoid membranes.
+- H atoms omitted.
+- Boxed group &nbsp; CH~3~ in chlorophyll *a*. CHO in *b*.
+
+What does the "head" resemble in animals?
 
 @citation
 
@@ -334,9 +361,9 @@ Full figure credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at
 
 @right
 
-- (a) An isolated chlorophyll molecule absorbs a photon. An electron moves from the ground state to an excited state. Some energy leaves as heat.
-- (b) The electron returns to the ground state. Chlorophyll emits a lower-energy photon. This is fluorescence.
-- The vertical axis shows the energy of an electron in chlorophyll.
+- (a) Isolated chlorophyll absorbs a photon. An electron is excited. Some energy leaves as heat.
+- (b) Electron returns to ground state. Lower-energy photon leaves (fluorescence).
+- Vertical axis &nbsp; electron energy in chlorophyll
 
 === layout: one-panel
 
@@ -346,7 +373,7 @@ Full figure credit: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at
 
 ![Original schematic shows blue light exciting a pigment and lower-energy green fluorescence leaving it](assets/lect13d-photo3-light_reactions/blue-green-fluorescence.drawn.svg)
 
-The colors illustrate the energy change. The wavelengths vary among pigments.
+Lower-energy light comes out. Wavelengths vary by pigment.
 
 === layout: one-panel
 
@@ -396,9 +423,9 @@ Point out the FAD bound to complex II. Trace electrons from succinate through FA
 
 @right
 
-- Water supplies replacement electrons to P680 through the water oxidation complex and intermediate donors.
+- Water oxidation complex &#8594; intermediate donors &#8594; replacement electrons at P680.
 - Water oxidation releases O~2~ and H^+^ into the thylakoid lumen.
-- Releasing one O~2~ molecule takes four rounds of light-driven electron transfer.
+- Four rounds of light-driven electron transfer release one O~2~.
 
 @citation
 
@@ -418,9 +445,9 @@ First trace the electron from excited P680 to the primary acceptor. Then follow 
 
 @right
 
-- The dashed arrows show excitation energy moving from the antenna to P680.
+- Dashed arrows carry excitation energy from antenna to P680.
 - P680 is the reaction center's chlorophyll *a* pair.
-- One excited electron moves from P680 to the primary electron acceptor on the stromal side.
+- Solid arrow carries one electron to the primary acceptor on the stromal side.
 
 @citation
 
@@ -438,7 +465,7 @@ Point to P680 and the primary electron acceptor. Ask students to trace the one e
 
 ![Energy moves among antenna pigments toward P680, then an electron leaves for an acceptor](assets/lect13d-photo3-light_reactions/antenna-energy-transfer.drawn.svg)
 
-Excitation energy moves downhill among pigments. Electrons stay with the antenna pigments. At the reaction center, an excited electron moves to the acceptor.
+Excitation energy moves downhill across antenna pigments. Electrons stay in the antenna. The reaction center sends one electron to the acceptor.
 
 === layout: bookend
 
@@ -446,9 +473,9 @@ Excitation energy moves downhill among pigments. Electrons stay with the antenna
 
 @body
 
-- Water supplies the oxygen atoms in released O~2~. It also supplies replacement electrons to PS II.
-- Light raises electron energy at PS II and PS I. Linear flow carries electrons from water to NADP^+^ to make NADPH.
-- Electron transport helps build a proton gradient. Proton flow through ATP synthase drives ATP production.
+- Water supplies the O atoms in released O~2~ and replacement electrons to PS II.
+- Light raises electron energy at PS II and PS I. Linear flow carries electrons from water to NADP^+^, forming NADPH.
+- Electron transport helps build the H^+^ gradient. H^+^ return through ATP synthase drives ATP production.
 
 === layout: theend
 

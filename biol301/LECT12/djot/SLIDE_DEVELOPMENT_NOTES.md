@@ -45,6 +45,23 @@ starts with a yield per glucose and then asks for a yield per single cycle turn.
 
 ## [lect12b-respiration.djot](lect12b-respiration.djot)
 
+### Live carbon and yield checks
+
+- Physical slide 6 keeps the two-pyruvate tally. On 12B7, students follow one pyruvate into
+  citrate, mark the CO2 releases, and predict which reaction fails without regenerated
+  oxaloacetate. They draw before the oral key and revise the return arrow. This replaces the
+  enzyme-complex aside and the spoken cycle walk-through. The first turn releases carbons from
+  the starting oxaloacetate. The incoming acetyl carbons stay in the regenerated acceptor.
+- Physical slide 8 supplies yields per glucose, per pyruvate, and per turn. Students work out
+  which rows double and calculate four totals before advancing. The calculation replaces reading
+  a completed ledger. The feedback identifies direct ATP or GTP yield before the carrier electrons
+  enter the chain. The chain route and proton-leak BPQ still follow the ledger.
+- Clark, Choi, and Douglas, *Biology 2e*, sections 7.2 and 7.3, support the glycolysis payoff,
+  pyruvate oxidation, and cycle stoichiometry. See Figures 7.9-7.11. Berg, Tymoczko, and Stryer,
+  *Biochemistry*, 5th ed. (2002), section 17.1.9, presents the label evidence about carbon origin.
+  Individual work before comparison follows Barkley and Major, *Interactive Lecturing* (2018),
+  Activity 19, "Think-Pair-Share," Description and Purpose and Procedures.
+
 ### December 2026 fresh course pass
 
 - The course drawings `electron-transport.drawn.svg` and `redox-route.drawn.svg`
@@ -169,7 +186,7 @@ continues to apply where the figures are used in the new sequence.
   The diagram develops the course's electron transport and gradient schematics.
   All marks are original vectors and editable SVG text. The figure was inspected
   at 760 and 1180 pixels wide with librsvg. The course credit covers this drawing.
-- Current Djot source slides 9-15, 17-22, 24-26, and 28-30 use course diagrams including
+- Current physical slides 6-7, 22-28, and 30 use course diagrams including
   `assets/lect12b-respiration/tca_refresh/pyruvate-oxidation.drawn.svg`,
   `cycle-overview.drawn.svg`, `carbon-fate.drawn.svg`, `step-1.drawn.svg` through
   `step-6.drawn.svg`, and `step-8.drawn.svg`. The December 23, 2026 cycle refresh composed the
@@ -178,8 +195,8 @@ continues to apply where the figures are used in the new sequence.
   The course drew the artwork independently of the OpenStax figures and the archived Pearson
   crops. No external artwork byline or license is asserted for the replacement diagrams.
   See [TCA annotation fit](#tca-annotation-fit-december-23-2026) for the revised step cards.
-- Other current course diagrams appear at source slides 38-39, 43, 47-49, and 52-53; the 11
-  glycolysis cards at slides 2-4 use course SMILES and Ferrum-generated coordinates. OpenStax
+- Other current course diagrams appear at physical slides 10, 13, 31-33, 37-38, and 40-41. The 11
+  glycolysis cards on hidden slide 21 use course SMILES and Ferrum-generated coordinates. OpenStax
   section 7.4 is a scientific reference. See [Protein structure studies](#protein-structure-studies)
   for the active ATP synthase artwork credit.
 
@@ -190,6 +207,25 @@ continues to apply where the figures are used in the new sequence.
 
 ## [lect12c-fermentation.djot](lect12c-fermentation.djot)
 
+### Live carrier and carbon checks
+
+- Physical slides 8-9 keep the three one-minute phases for the lactate and ATP question.
+  Students use slide 9's initial table for revision. They then choose an addition for GAP
+  oxidation after pyruvate reduction stops and predict what happens to glycolytic ATP without
+  it. This replaces reading the carrier-shortage explanation. The reveal links NAD+ depletion
+  to the glycolytic payoff.
+- Physical slide 10 replaces the alcohol pathway narration with a one-turnover NADH donation
+  block. Students trace both normal carbon paths from pyruvate, then predict what still forms.
+  Give 30 seconds to draw and predict, 10 to compare, 20 for the oral key and 10 to revise.
+  They mark pyruvate and acetaldehyde as the blocked acceptors. Both reductions and NAD+
+  recycling stop, while pyruvate can still release CO2 and form acetaldehyde in the alcohol
+  branch. The pathway drawing supplies the normal sequence for this prediction.
+- Clark, Choi, and Douglas, *Biology 2e*, section 7.2, step 6, supports the need for NAD+ to oxidize
+  GAP and the effect of running out. Section 7.5, Figures 7.16-7.17 and their reaction descriptions,
+  supports the two branches. The temporary addition of NAD+ is a thought experiment with no
+  other recycling reaction. The commitment, comparison, and revision sequence uses Barkley and
+  Major's "Think-Pair-Share" procedure with timings chosen for this route.
+
 ### December 2026 fresh course pass
 
 - The opening compares dough rise with gas release from sparkling water, then
@@ -199,8 +235,8 @@ continues to apply where the figures are used in the new sequence.
   describes ethanol and carbon dioxide production and the controls for intact
   yeast. The slide does not reproduce the lecture's artwork or wording.
 - The lactate model retains 1 minute each for commitment, comparison and revision.
-  The illustrative model and course figure in "Where Do The Bubbles Come From?"
-  mark carbon separately from NADH donation. “Lactate During Muscle Work” uses
+  The course figure in "What Can Form Without NADH Donation?" shows carbon separately from
+  NADH donation. “Lactate During Muscle Work” uses
   [an original BIOL 301 diagram](assets/lect12c-fermentation/lactate-carrier-cycle.drawn.svg)
   drawn from the “Check the Balance” table. Its carbon counts match the 11C feedback diagram.
   A separate pair of arrows shows where NADH delivers electrons and where regenerated
@@ -250,18 +286,25 @@ Older slide numbers below refer to the pre-redesign source.
 - Slide 9 replaces an inherited scheme that grouped vinegar's oxygen-dependent acetic-acid step
   with anaerobic fermentation and omitted the historical industrial context for solvent products.
   Its editable comparison uses independent examples drawn from [OpenStax, _Microbiology_ 8.4](https://openstax.org/books/microbiology/pages/8-4-fermentation) and distinguishes vinegar's oxygen requirement using [Harvard's vinegar overview](https://nutritionsource.hsph.harvard.edu/food-features/vinegar/).
-- Figures and decisions - The Spring 2024 PDF was consulted for inherited teaching order and
-  examples. Its recovered Pearson figures are not named in the active artwork inventory below;
-  the current Djot instead references the listed course diagrams, two unchanged Wikimedia
-  photographs, and OpenStax Figure 7.16. The earlier PDF page/crop descriptions do not describe
-  current artwork. Running examples remain qualified as observations rather than proof of a
-  group-wide genetic advantage.
+- Figures and decisions - The Spring 2024 PDF records the inherited teaching order and examples.
+  The inventory below documents pre-redesign artwork. The current Djot deck uses course diagrams.
+
 ### Pre-redesign artwork credits
 
-- Course-original fermentation and metabolism diagrams appear at current Djot slides 5-6, 27, 30-31, 34, 37, and 43-46. The current Djot references `metabolism-overview.svg`, `yeast-fermentation.svg`, `pyruvate-pathway-branches.svg`, `alcohol-reaction-scheme.svg`, `alcohol-fermentation-balance.svg`, `lactate-reaction-scheme.svg`, `hypothetical-bus-fermentation.svg`, `central-metabolism-map.svg`, `nutrient-entry-points.svg`, `pathway-network-overview.svg`, and `respiration-pathway-zoom.svg`; these are course artwork, with no personal byline asserted. Their diagrams replace the former course schematics and do not copy KEGG pathway artwork.
-- Current Djot slide 16: Eliud Kipchoge photograph by Desitlicheresguruweil, used unchanged, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Eliud_Kipchoge_in_Berlin_(cropped).jpg), CC BY-SA 4.0.
-- Current Djot slide 21: Mamdouh Elssbiay ("Big Ramy") photograph by Hany Pink, used unchanged, [Wikimedia file](https://commons.wikimedia.org/wiki/File:Big_Ramy2.png), CC BY 3.0; the source video is linked in the slide.
-- Current Djot slide 35: OpenStax *Biology 2e* Figure 7.16, Rao, Ryan, Tag, and Fletcher (Texas A&M University), CC BY-NC-SA 4.0 including NonCommercial. It is the unchanged chapter image; direct source: [OpenStax section 7.5](https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen).
+- Course-original fermentation and metabolism diagrams appeared at pre-redesign slides 5-6, 27,
+  30-31, 34, 37, and 43-46. The pre-redesign inventory includes `metabolism-overview.svg`,
+  `yeast-fermentation.svg`, `pyruvate-pathway-branches.svg`, `alcohol-reaction-scheme.svg`,
+  `alcohol-fermentation-balance.svg`, `lactate-reaction-scheme.svg`,
+  `hypothetical-bus-fermentation.svg`, `central-metabolism-map.svg`, `nutrient-entry-points.svg`,
+  `pathway-network-overview.svg`, and `respiration-pathway-zoom.svg`. The course diagrams have no
+  personal byline. `alcohol-reaction-scheme.svg`, `metabolism-overview.svg`, and
+  `central-metabolism-map.svg` remain active on physical slides 10, 16, and 17, respectively.
+- Pre-redesign slide 16 used the Eliud Kipchoge photograph by Desitlicheresguruweil, CC BY-SA 4.0.
+  [Wikimedia file](https://commons.wikimedia.org/wiki/File:Eliud_Kipchoge_in_Berlin_(cropped).jpg)
+- Pre-redesign slide 21 used the Mamdouh Elssbiay ("Big Ramy") photograph by Hany Pink, CC BY 3.0.
+  [Wikimedia file](https://commons.wikimedia.org/wiki/File:Big_Ramy2.png)
+- Pre-redesign slide 35 used OpenStax *Biology 2e* Figure 7.16, Rao, Ryan, Tag, and Fletcher
+  (Texas A&M University), CC BY-NC-SA 4.0. [OpenStax section 7.5](https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen)
 
 - Transfer - "12C - What fails when fermentation is blocked?" and its worked answer are in
   [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md) and

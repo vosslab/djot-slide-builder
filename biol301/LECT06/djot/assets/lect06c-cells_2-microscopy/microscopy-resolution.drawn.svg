@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1080" height="330" viewBox="0 0 1080 330" role="img"
+     aria-labelledby="microscopy-title microscopy-description">
+  <title id="microscopy-title">Magnification and resolution in an idealized particle</title>
+  <desc id="microscopy-description">The particle is 300 nm wide with features 100 nm apart.
+    A, a live light image with a 200 nm resolution limit, shows one blended spot.
+    B enlarges A by a factor of two. The spot stays blended and the 100 nm bar doubles in length.
+    C, an electron image of a comparable fixed specimen with a 10 nm resolution limit,
+    separates the pair at the same displayed scale as B.</desc>
+  <defs>
+    <radialGradient id="microscopy-light-particle">
+      <stop offset="0" stop-color="#80C0FF"/>
+      <stop offset="0.57" stop-color="#80C0FF" stop-opacity="0.84"/>
+      <stop offset="0.79" stop-color="#80C0FF" stop-opacity="0.65"/>
+      <stop offset="0.90" stop-color="#80C0FF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#80C0FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="microscopy-blended-features">
+      <stop offset="0" stop-color="#003366"/>
+      <stop offset="0.25" stop-color="#003366" stop-opacity="0.83"/>
+      <stop offset="0.52" stop-color="#0067CC" stop-opacity="0.55"/>
+      <stop offset="0.76" stop-color="#0067CC" stop-opacity="0.19"/>
+      <stop offset="1" stop-color="#0067CC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="microscopy-electron-particle">
+      <stop offset="0" stop-color="#80C0FF" stop-opacity="0.43"/>
+      <stop offset="0.82" stop-color="#80C0FF" stop-opacity="0.63"/>
+      <stop offset="0.91" stop-color="#80C0FF" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#80C0FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="microscopy-resolved-feature">
+      <stop offset="0" stop-color="#003366"/>
+      <stop offset="0.69" stop-color="#003366"/>
+      <stop offset="1" stop-color="#003366" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- At A's scale, 100 nm spans 30 units. The particle's nominal radius is 45. -->
+    <g id="microscopy-light-image">
+      <circle r="50" fill="url(#microscopy-light-particle)"/>
+      <ellipse rx="44" ry="34" fill="url(#microscopy-blended-features)"/>
+    </g>
+    <rect id="microscopy-scale-bar" x="-15" y="-2" width="30" height="4" fill="#333333"/>
+  </defs>
+
+  <g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" text-anchor="middle" fill="#333333">
+    <text x="540" y="21" font-size="22">Idealized comparison</text>
+
+    <g id="microscopy-record-a">
+      <text x="171" y="54" font-size="31" font-weight="700" fill="#003366">A · Light image</text>
+      <text x="171" y="80" font-size="24">Live cell · 200 nm limit</text>
+      <use xlink:href="#microscopy-light-image" transform="translate(171 180)"/>
+      <use xlink:href="#microscopy-scale-bar" transform="translate(171 287)"/>
+      <text x="171" y="318" font-size="24">100 nm</text>
+    </g>
+
+    <path d="M282 180 H381 M367 167 L381 180 L367 193" fill="none" stroke="#003366"
+          stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g id="microscopy-record-b">
+      <text x="540" y="54" font-size="31" font-weight="700" fill="#003366">B · 2× zoom on A</text>
+      <text x="540" y="80" font-size="24">Same 200 nm limit</text>
+      <use xlink:href="#microscopy-light-image" transform="translate(540 180) scale(2)"/>
+      <use xlink:href="#microscopy-scale-bar" transform="translate(540 287) scale(2 1)"/>
+      <text x="540" y="318" font-size="24">100 nm</text>
+    </g>
+
+    <g id="microscopy-record-c">
+      <text x="909" y="54" font-size="31" font-weight="700" fill="#003366">C · Electron image</text>
+      <text x="909" y="80" font-size="24">Fixed specimen · 10 nm limit</text>
+      <!-- Same screen scale as B. The central spots are 100 nm apart. -->
+      <circle cx="909" cy="180" r="94" fill="url(#microscopy-electron-particle)"/>
+      <circle cx="879" cy="180" r="12" fill="url(#microscopy-resolved-feature)"/>
+      <circle cx="939" cy="180" r="12" fill="url(#microscopy-resolved-feature)"/>
+      <use xlink:href="#microscopy-scale-bar" transform="translate(909 287) scale(2 1)"/>
+      <text x="909" y="318" font-size="24">100 nm</text>
+    </g>
+  </g>
+</svg>

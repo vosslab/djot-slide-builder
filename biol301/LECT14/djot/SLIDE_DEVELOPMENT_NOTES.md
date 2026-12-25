@@ -30,7 +30,8 @@ design rationale. It does not evaluate these activities.
   connectivity model by Codex. Each row represents six molecules across three turns. At C1,
   the single bond to oxygen in the carboxylate is a single bond to hydrogen in the aldehyde.
   C2 keeps its hydroxyl, C3 keeps its phosphate ester, and the eighteen carbons remain.
-  The first use connects the bond change to ATP and NADPH. The second asks students to
+  The first use connects the bond change to ATP and NADPH and supports the live carbon
+  tracer question. The second asks students to
   locate the change and explain what stays constant. OpenStax section 8.3 and the Lecture 11
   course chemistry informed the composition.
   [OpenStax, *Biology 2e*, section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).
@@ -44,9 +45,11 @@ design rationale. It does not evaluate these activities.
   [Lecture 06 provenance](../../LECT06/djot/SLIDE_DEVELOPMENT_NOTES.md#december-24-2026-course-artwork).
 - **14D:18.1, 14E:14.1 and 16C:30.1** share `photosynthesis-atom-routes.drawn.svg`, an original
   BIOL 301 model by Codex. It traces two marked water oxygens into one released O2 and
-  separately traces the net balance of three CO2 carbons to one net G3P across three cycle
+  separately counts the net balance of three CO2 carbons to one net G3P across three cycle
   turns. ATP and NADPH reach the cycle from the light reactions. ADP and inorganic phosphate
-  and NADP+ return on separate arrows. In 14D, students check both origins before the answer.
+  and NADP+ return on separate arrows. In the optional 14D check, students trace both
+  sources before the reveal. The clicked feedback pairs the net carbon count with the
+  possibility that a newly fixed carbon stays and enters regenerated RuBP, as on slide 7.
   In 14E, connect the carbon route to the leaf and its sucrose and starch. In 16C, use the
   carrier paths to predict the effect of losing NADPH delivery.
   [OpenStax, *Biology 2e*, section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis).
@@ -74,14 +77,19 @@ sequence and slide numbers. Use the headings here to locate the current placemen
   primary acceptor, plastoquinone, the cytochrome complex, plastocyanin, PS I, its primary
   acceptor, ferredoxin, and NADP+ reductase to NADP+. Mark the light inputs that excite
   reaction-center electrons at PS II and PS I. This replaces the narrated trace.
-- **14B, Feedback: B) ATP only (slide 6).** Keep slide 5's 45/60/30-second BPQ and show
-  the original course `electron-cyclic.drawn.svg` with slide 6's feedback. Reveal
+- **14B, Which outputs can this route sustain? and Feedback: B) ATP only (slides 5–6).**
+  Use the 45/60/30-second BPQ block to choose cyclic products and compare both routes through
+  cytochrome b6f. Show `electron-cyclic.drawn.svg` with slide 6's route and product feedback
+  before revision. Linear flow starts with water and ends at NADP+. The cyclic path returns
+  electrons to PS I. Both help build the gradient for ATP. Linear flow also yields NADPH
+  through NADP+ reduction and O2 through water oxidation. Then reveal
   the PS II-absent case. Give 20 seconds to mark the surviving path and predict the
   products, 10 to compare or explain, and 10 to revise after the key. Light still drives
   PS I, and electrons return from ferredoxin through plastoquinone, the cytochrome complex,
   and plastocyanin. The gradient supports ATP synthesis. Water oxidation and O2 output
   cease, and the model has no net electron supply for sustained NADPH production.
-  Use the previous route-comparison time. 14C follows the gradient through ATP synthase.
+  This uses the previous BPQ discussion and PS II prediction time. 14C follows the gradient
+  through ATP synthase.
   Both drawings remain in 14B's study section, and 14D retains the linear drawing.
   Lodish et al., *Molecular Cell Biology*, 9th ed. (2021), section 12.9, Figures 12-34 and
   12-39, supports both routes.
@@ -106,11 +114,20 @@ sequence and slide numbers. Use the headings here to locate the current placemen
   textbook shows both membrane walls, with the lumen below its photosystems. The prior
   `thylakoid-transport.drawn.svg` remains as a historical course sketch. See the [shared
   diagram's authorship and scientific notes](../../LECT13/djot/SLIDE_DEVELOPMENT_NOTES.md#december-23-2026-course-revision).
-- **14D, Carbon-Balance Check through The Score.** The preexisting course-authored blank and
-  completed cycle drawings remain a matched pair. Native fill-in lines distinguish G3P that
-  leaves from G3P that stays. Native feedback gives 18 C total, 3 C exported, and 15 C retained
-  to regenerate 3 RuBP. Show the detailed partition diagrams after the timed response.
+- **14D, Carbon-Balance Check (slides 5–6).** In the existing 60-second response, 45-second
+  comparison, and 30-second revision, students label the stroma and the net CO2 input alongside
+  the G3P partition. Reveal the completed model and check 18 C total, 3 C leaving in one G3P,
+  and 15 C retained in five G3P to regenerate 3 RuBP. The new labels connect the loop to
+  the thylakoid and stroma model and distinguish incoming CO2 from recycled RuBP.
   [OpenStax, section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).
+- **14D, Reduction Uses ATP And NADPH (slide 7).** Replace the narrated bond walkthrough with
+  a CO2 tracer question. Allow 25 seconds to map the path, 10 to compare, and 10 to revise against
+  the oral key. Students trace the label from RuBP carboxylation through 3-PGA and G3P. They
+  check whether the next net G3P to leave must carry it, then follow the label in G3P that
+  stays to regenerate RuBP. Point to the C1 bond change
+  after students commit, while following the same three-carbon skeleton across reduction.
+  Lodish et al., *Molecular Cell Biology*, 9th ed. (2021), section 12.10, Figure 12-40,
+  supplies the stage sequence and the branch to regenerated RuBP.
 - **14D, The Score (slide 8).** In place of the narrated tally, give 20 seconds to compute the
   totals from the editable table, 10 to compare or check each factor, and 10 to revise after the
   reveal. Follow the carbon counts on slides 4-6 and the reduction model on slide 7. Three RuBP
@@ -206,10 +223,9 @@ Section 8.2, "The Light-Dependent Reactions of Photosynthesis," supports PS II w
 PS I, and carrier flow. It does not cover this deck's cyclic-flow product comparison in full.
 The BPQ match list has no close ready-to-use photosynthesis item. None was used.
 
-"Commit to a prediction" takes 45 seconds individually, 60 seconds in pairs, and 30 seconds to
-revise or defend. Its PS I electron-loop scenario asks which products the route can sustain.
-Adjacent feedback identifies ATP only because cyclic flow supports a proton gradient but bypasses
-water splitting and NADP+ reduction. This differs from the retained oxygen-source question.
+The earlier "Commit to a prediction" asked which products a PS I electron loop can sustain.
+The current version adds a comparison of both routes in the same time. Adjacent feedback keys
+ATP for the loop and connects O2 and NADPH to the start and end of the linear route.
 "14B - What route fits these products?" and its worked answer are in
 [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md) and
 [UNIT_2_KEY.md](../../practice/UNIT_2_KEY.md). Its individual, comparison, and revision stages
@@ -293,7 +309,8 @@ traced the outgoing and returning carriers. The
 
 The optional 25-second check asks students to repair a student's claim about the origins
 of carbon in G3P and of released oxygen. Give students time to trace both paths before
-revealing the answer, then have them point to the two starting molecules. Lodish et al.,
+revealing the answer, then have them point to the two starting molecules. The carbon row tracks
+the net amount of carbon entering and leaving across three turns. Lodish et al.,
 *Molecular Cell Biology*, 9th ed. (2021), Chapter 12, “Cellular Energetics,”
 “Review the Concepts,” questions 16 and 17, supplied the learning targets. Question 16
 addresses oxygen as a by-product of oxygenic photosynthesis. Question 17 addresses
@@ -304,11 +321,9 @@ artwork are original.
 Current slide 19, formerly slide 26, reuses
 `assets/lect14b-photo4-electron_flow/electron-linear.drawn.svg`, retaining the
 four numbered electron-flow facts. Current slides 5 and 6, formerly 27 and 28, use matched
-course vector loop diagrams. Slide 5 asks
-students to draw the loop and label 3 RuBP (5 C each), 3 CO2, and 6 G3P (3 C each) after fixation
-and reduction, with one G3P exported and five retained. Allow 60 seconds to write, 45 to compare,
-and 30 to revise. On slide 6, one G3P (3 C) leaves and five G3P (15 C) rebuild three
-RuBP (15 C), using 3 ATP. Slide 20, formerly slide 29, uses the current reduction bond model
+course vector loop diagrams. Slide 5 asks students to place the cycle and label the net carbon
+input alongside the carbon partition. See the current lesson sequence above for timing and feedback.
+Slide 20, formerly slide 29, uses the current reduction bond model
 for a written comparison. Its speaker notes retain the 18-carbon accounting before branching.
 The historical `calvin_cycle_carbon_balance.svg` and textbook crop remain in the assets.
 

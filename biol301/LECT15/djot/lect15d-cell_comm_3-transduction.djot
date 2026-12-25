@@ -19,7 +19,7 @@ color-theme: genetics
 @body
 
 - Trace a signal through a kinase cascade from receptor to response.
-- Explain how adding or removing phosphate can change a protein's activity.
+- Explain how phosphate addition or removal changes protein activity.
 - Identify the first messenger, receptor, relay protein, and second messenger in a pathway.
 - Trace how cAMP, Ca^2+^, IP~3~, and DAG relay signals.
 - Predict which steps still work when a relay is blocked.
@@ -36,7 +36,8 @@ color-theme: genetics
 
 @caption
 
-*A Phosphate Changes Protein Activity.* A kinase couples phosphate transfer to the conversion of ATP to ADP. Compare the effect on each target.
+ATP &rarr; ADP as phosphate moves to a target.\
+Compare the two targets. Which speeds up? Which slows down?
 
 @citation
 
@@ -54,7 +55,8 @@ Ask what happens to enzyme activity when a kinase adds phosphate in each example
 
 @caption
 
-*Kinases and Phosphatases.* A kinase transfers ATP's terminal phosphate to a protein. A phosphatase uses water to release inorganic phosphate.
+Kinase &rarr; transfers ATP's terminal phosphate to protein\
+Phosphatase uses water &rarr; releases inorganic phosphate from protein
 
 @citation
 
@@ -72,7 +74,7 @@ Trace the two reactions. On the kinase arrow, point to ATP entering, ADP leaving
 
 @caption
 
-The outside ligand acts at the receptor. An intracellular relay activates kinase 1.
+Outside ligand &rarr; receptor &rarr; intracellular relay &rarr; kinase 1
 
 @speaker-notes
 
@@ -86,7 +88,8 @@ Trace the arrows from the bound ligand to the receptor, the activated relay, and
 
 @caption
 
-*Amplification:* active kinases 1 and 2 pass the signal along by phosphorylation. Kinase 2 can activate several kinase 3 molecules.
+Kinases 1 and 2 relay the signal by phosphorylation.\
+One active kinase 2 can activate several kinase 3 molecules
 
 @speaker-notes
 
@@ -100,10 +103,10 @@ Point to ATP becoming ADP and to the phosphate marks beside the active kinases. 
 
 ![Active kinase 3 phosphorylates a target protein, leading to a cellular response](assets/lect15d-cell_comm_3-transduction/kinase-response.drawn.svg)
 
-Sketch from receptor to response. Mark kinase targets. Phosphate activates the final target. Predict the response if a phosphatase keeps it dephosphorylated.
+Sketch receptor to response. Mark kinase targets. Phosphate activates the final target. Predict the response if a phosphatase keeps it dephosphorylated.
 
 => appear
-Receptor &rarr; relay &rarr; kinase 1 &rarr; kinase 2 &rarr; kinase 3 &rarr; target &rarr; response. Each kinase phosphorylates its target. Removing the final phosphate lowers target activity and weakens the response.
+Receptor &rarr; relay &rarr; kinase 1 &rarr; kinase 2 &rarr; kinase 3 &rarr; target &rarr; response. Each kinase phosphorylates its target. Remove final phosphate &rarr; lower target activity &rarr; weaker response.
 
 @speaker-notes
 
@@ -115,9 +118,13 @@ Give 35 seconds to sketch the relay from the bound receptor and predict the effe
 
 @body
 
-- A *first messenger* binds the receptor from outside the target cell.
-- A *second messenger* is a small molecule or ion that relays information inside.
-- Here, cAMP, Ca^2+^, IP~3~ and DAG have this role.
+{table-style=standard}
+| Messenger | Job |
+| --- | --- |
+| First | Binds receptor from outside the cell |
+| Second | Small molecule or ion that relays inside |
+
+Second messengers here · cAMP, Ca^2+^, IP~3~, DAG
 
 @speaker-notes
 
@@ -129,18 +136,20 @@ Keep examples such as epinephrine as a first messenger and cAMP as a second mess
 
 @left
 
-Assign each role: *first messenger*, *receptor*, *activated relay* or *second messenger*.
+Match each item to a role.
 
 - cAMP
 - G protein with GTP bound
 - Epinephrine
 - Beta-adrenergic receptor
 
-The activated G protein switches on the enzyme that makes cAMP. Use this clue to connect receptor activation to cAMP.
+Connect receptor activation to cAMP.
+
+Clue · activated G protein turns on the cAMP-making enzyme.
 
 @right
 
-Work alone for 60 seconds. Compare with a partner or trace the steps alone for 60 seconds. Revise one answer.
+*First messenger · receptor · activated relay · second messenger*
 
 @citation
 
@@ -148,7 +157,7 @@ Adapted from [Neil R. Voss, Biology Problems](https://biologyproblems.org/) ([CC
 
 @speaker-notes
 
-Give students 1 minute to record all four roles and write one sentence linking receptor activation to cAMP production. Give pairs 1 minute to compare and revise in another color. Ask how they told epinephrine and cAMP apart, then reveal the feedback. The BPQ item identifies cAMP as a second messenger and epinephrine as a first messenger.
+Give students 1 minute to record all four roles and link receptor activation to cAMP production in one sentence. Give them 1 minute to compare with a partner or trace the pathway again alone and revise one answer in another color. Ask how they told epinephrine and cAMP apart, then reveal the feedback. The BPQ item identifies cAMP as a second messenger and epinephrine as a first messenger.
 
 === layout: two-panels
 
@@ -166,9 +175,13 @@ Give students 1 minute to record all four roles and write one sentence linking r
 
 @right
 
-Epinephrine -> beta-adrenergic receptor -> activated G protein -> adenylyl cyclase -> cAMP -> PKA -> target phosphorylation
+Epinephrine &rarr; receptor &rarr; GTP-bound G protein
 
-Adenylyl cyclase makes cAMP. cAMP activates protein kinase A (PKA), which phosphorylates target proteins.
+GTP-bound G protein &rarr; activates adenylyl cyclase
+
+Adenylyl cyclase &rarr; makes cAMP
+
+cAMP &rarr; activates protein kinase A (PKA) &rarr; target phosphorylation
 
 === layout: big-image
 
@@ -178,7 +191,7 @@ Adenylyl cyclase makes cAMP. cAMP activates protein kinase A (PKA), which phosph
 
 @caption
 
-In this GPCR pathway, cAMP is the second messenger that activates PKA.
+cAMP &rarr; PKA &rarr; target phosphorylation
 
 @speaker-notes
 
@@ -194,9 +207,9 @@ Trace the first messenger to its G protein-coupled receptor. The GTP-bound G pro
 
 @right
 
-- Adenylyl cyclase makes cAMP from ATP and releases pyrophosphate.
-- Phosphodiesterase uses water to convert cAMP to AMP.
-- Breaking down cAMP helps terminate this signal.
+- *Adenylyl cyclase* · ATP &rarr; cAMP + pyrophosphate
+- *Phosphodiesterase* · cAMP + water &rarr; AMP
+- Breaking down cAMP helps end the signal.
 
 === layout: one-panel
 
@@ -204,9 +217,9 @@ Trace the first messenger to its G protein-coupled receptor. The GTP-bound G pro
 
 @body
 
-- Pumps help keep resting cytosolic Ca^2+^ low. Cells store Ca^2+^ in compartments such as the endoplasmic reticulum.
-- A signal can open calcium channels, raising cytosolic Ca^2+^.
-- A rise in Ca^2+^ can help pancreatic beta cells release insulin or muscle cells contract.
+- Rest · pumps keep cytosolic Ca^2+^ low · Ca^2+^ stored in ER and elsewhere
+- Signal &rarr; channels open &rarr; cytosolic Ca^2+^ rises
+- Responses can include insulin release (pancreatic beta cells) or muscle contraction.
 
 === layout: big-image
 
@@ -216,7 +229,7 @@ Trace the first messenger to its G protein-coupled receptor. The GTP-bound G pro
 
 @caption
 
-Phospholipase C (PLC) cleaves membrane PIP~2~. DAG stays in the membrane. IP~3~ diffuses through the cytosol.
+Phospholipase C (PLC) cleaves membrane PIP~2~ &rarr; DAG (stays) + IP~3~ (diffuses through cytosol)
 
 @citation
 
@@ -230,7 +243,7 @@ OpenStax, _Biology 2e_, Fig. 9.13 ([CC BY-NC-SA 4.0](https://creativecommons.org
 
 @caption
 
-Follow the two products. DAG stays near the surface. IP~3~ reaches a Ca^2+^ channel on the ER.
+DAG stays in membrane. IP~3~ diffuses to ER Ca^2+^ channel.
 
 === layout: big-image
 
@@ -240,7 +253,7 @@ Follow the two products. DAG stays near the surface. IP~3~ reaches a Ca^2+^ chan
 
 @caption
 
-IP~3~ opens the ER channel. Ca^2+^ moves down its gradient from the ER lumen into the cytosol.
+IP~3~ opens ER channel &rarr; Ca^2+^ moves down gradient from ER lumen to cytosol
 
 === layout: one-panel
 
@@ -248,16 +261,16 @@ IP~3~ opens the ER channel. Ca^2+^ moves down its gradient from the ER lumen int
 
 @body
 
-A ligand activates its receptor. PLC still makes IP~3~ and DAG. In this model, the ER channel cannot bind IP~3~. It is the only source of the signal-induced Ca^2+^ rise.
+Ligand activates receptor. PLC still makes IP~3~ and DAG.
 
-- Draw or list the route. Mark one step that still works and one event that fails.
-- Predict the Ca^2+^ rise. Does losing this channel tell you that the DAG branch has stopped?
+Only this ER channel can raise Ca^2+^ in the model. It can't bind IP~3~.
 
-*60 sec alone. Compare predictions or trace the branches for 45 sec.*
+- Draw or list the route. Mark one working step and one failure.
+- Does Ca^2+^ rise? Can you tell if the DAG branch stops?
 
 @speaker-notes
 
-Keep the previous figure available so students can trace IP3. Before advancing, ask whether the model still makes IP3 and whether cytosolic calcium still rises. The interruption in this paper model is given in the question.
+Keep the previous figure available so students can trace IP3. Give them 60 seconds to draw or list the route and mark working and failed steps. Give 45 seconds to compare with a partner or trace both branches on their own. Before advancing, ask whether the model still makes IP3 and whether cytosolic calcium still rises. The interruption in this paper model is given in the question.
 
 === layout: one-panel
 
@@ -265,9 +278,13 @@ Keep the previous figure available so students can trace IP3. Before advancing, 
 
 @body
 
-- Receptor activation and PLC cleavage still occur. IP~3~ and DAG still form.
-- The ER channel stays closed in this model. The expected cytosolic Ca^2+^ rise and its dependent response fail.
-- DAG remains in the membrane. We need a separate measurement to find out how a DAG-dependent response changes.
+Receptor activates PLC &rarr; both products form.
+
+{table-style=standard}
+| Branch | Result |
+| --- | --- |
+| IP~3~ | ER channel stays shut. Ca^2+^ rise and its response fail. |
+| DAG | DAG remains in membrane. Measure its response separately. |
 
 @speaker-notes
 
@@ -281,7 +298,14 @@ Some targets, such as conventional PKC isoforms, use both DAG and calcium. Accep
 
 @caption
 
-A calcium rise can activate response proteins. The membrane product DAG can also influence downstream targets.
+A and B · same cAMP and DAG rise · Ca^2+^ pulse only in A\
+This PKC needs DAG + pulse. Trace both kinases. Which output drops in B?
+
+@speaker-notes
+
+Use the usual figure explanation time. Give 25 seconds to trace each route to its target and predict which kinase output changes. Give 15 seconds to compare or check both routes. Pause the recording before giving the oral key.
+
+Take 20 seconds to give feedback and let students revise a link. cAMP activates PKA in both cells. PKA uses ATP to phosphorylate its targets. DAG stays in the membrane in both cells. In this model, DAG and the Ca2+ pulse activate the conventional PKC in A. PKC target phosphorylation is lower in B. Ask students who followed the DAG arrow straight to a response to add the calcium input at PKC. The upper arrow in the drawing shows another calcium route through calmodulin. Recall that IP3 from PLC opens the ER channel in the preceding case. The DAG arrow represents one input to PKC.
 
 === layout: big-image
 
@@ -291,7 +315,8 @@ A calcium rise can activate response proteins. The membrane product DAG can also
 
 @caption
 
-ATP-powered pumps export Ca^2+^ or return it to the ER. The inner membrane potential drives Ca^2+^ uptake by mitochondria. Keeping cytosolic Ca^2+^ low lets a rise serve as a signal.
+ATP-powered pumps &rarr; Ca^2+^ out of cell or into ER\
+Inner membrane potential &rarr; Ca^2+^ into mitochondria
 
 @citation
 
@@ -307,15 +332,16 @@ Ask which routes use ATP directly. Pumps at the plasma membrane and ER do. The i
 
 @body
 
-- Phosphatases remove phosphate from protein targets.
-- Phosphodiesterases break down cAMP.
-- Pumps move Ca^2+^ out of the cytosol or back into stores.
-
-Next time we will ask where a response stays on after a signal ends.
+{table-style=standard}
+| Signal or mark | Reset |
+| --- | --- |
+| Target phosphate | Phosphatases remove it |
+| cAMP | Phosphodiesterases break it down |
+| Cytosolic Ca^2+^ | Pumps move it out or return it to stores |
 
 @speaker-notes
 
-Point to the ATP use in the calcium reset drawing. Ligand release or receptor inactivation may stop incoming information before a cell has cleared the messengers it already made.
+Point to the ATP use in the calcium reset drawing. Ligand release or receptor inactivation may stop incoming information before a cell has cleared the messengers it already made. Next time we will ask where a response stays on after a signal ends.
 
 === layout: section
 
@@ -337,10 +363,11 @@ Point to the ATP use in the calcium reset drawing. Ligand release or receptor in
 
 @left
 
-- *Adenylyl cyclase*, a membrane enzyme, converts ATP to cAMP after an extracellular signal activates the pathway.
+- Extracellular signal activates the pathway.
+- Membrane *adenylyl cyclase* converts ATP to cAMP.
 - cAMP binds and activates protein kinase A (PKA).
-- Different cell types have different PKA targets, so cAMP can lead to different responses.
-- The chemical structure at right identifies cAMP as a cyclic nucleotide.
+- Different PKA targets can give different responses across cell types.
+- cAMP is a cyclic nucleotide.
 
 @right
 
@@ -364,12 +391,13 @@ Point to the ATP use in the calcium reset drawing. Ligand release or receptor in
 
 ![Original schematic of beta-2 adrenergic receptor and Gs activation of adenylyl cyclase](assets/lect15d-cell_comm_3-transduction/beta2-receptor-signaling.image.svg)
 
-=== layout: one-panel
+=== layout: reference
 
 # Which Signals Use cAMP?
 
 @body
 
+{table-style=standard}
 | Signal | Receptor route | cAMP change | Example downstream target |
 | --- | --- | --- | --- |
 | Epinephrine | beta-adrenergic receptor | rises | PKA |
@@ -382,7 +410,7 @@ The same ligand can use different routes. The receptor subtype and cell help det
 
 This slide uses common teaching examples and does not present the old table as a universal list. The source table also listed ACTH, CRH, dopamine, FSH, histamine, LH, MSH, parathyroid hormone, prostaglandins, serotonin, somatostatin, tastants, and TSH. These are historical examples, not claims that every receptor for each ligand raises cAMP. Receptor subtypes can use different routes, as the original table's footnote cautioned. The source table's odorant entry was broad; here, the cAMP claim applies to a typical olfactory pathway. Olfaction reference: https://www.ncbi.nlm.nih.gov/books/NBK11039/.
 
-=== layout: one-panel
+=== layout: reference
 
 # Compare Second-Messenger Routes
 
@@ -409,10 +437,10 @@ Ask students to compare the two vasopressin routes. V2 signals through Gs and ra
 
 @body
 
-- Kinases use ATP to phosphorylate proteins. Phosphatases remove phosphate. Phosphorylation can raise or lower activity.
-- Adenylyl cyclase makes cAMP from ATP. cAMP activates PKA.
+- Kinases add phosphate from ATP. Phosphatases remove it. Activity can rise or fall.
+- Adenylyl cyclase converts ATP to cAMP &rarr; PKA activation.
 - PLC makes IP~3~ and DAG. IP~3~ opens an ER Ca^2+^ channel.
-- Blocking the model's ER channel prevents the Ca^2+^ rise. DAG still forms in the membrane. Measure a DAG-dependent response separately.
+- Block the model's ER channel &rarr; no Ca^2+^ rise. Membrane DAG still forms. Measure the DAG-dependent response separately.
 
 === layout: theend
 

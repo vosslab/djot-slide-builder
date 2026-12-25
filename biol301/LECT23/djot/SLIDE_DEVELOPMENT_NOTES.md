@@ -4,8 +4,14 @@
 
 ## December 24, 2026 course artwork
 
+- **23B:5.1** uses `rv23-three-clue-records.drawn.svg`, an original BIOL 301 teaching
+  schematic based on the fictional observations in Lecture 23B. The unscaled bars show a
+  larger share at the same cell count. The signal diagram shows a weaker T-cell response after
+  recognition, and the filmstrip follows the same cells as their features disappear and return.
+  The matching and expression prompts use native slide text. Feedback follows on 23B6.
+
 The BIOL 301 course team drew three explanatory colon sections that share the orientation
-of the colon-wall model at 23C:3.1. The sections follow the fictional lineage used in the class
+of the earlier colon-wall model at 23C:3.1. The sections follow the fictional lineage used in the class
 discussion. NCI supplies the general invasion and metastasis concepts.
 [NCI, What Is Cancer?](https://www.cancer.gov/about-cancer/understanding/what-is-cancer).
 
@@ -46,8 +52,12 @@ separately. Teach through Key Takeaways. The same decks then provide the named S
   45/45/30-second cycle. Students match metabolism, immune evasion, and plasticity, then predict
   one finding that would support altered expression in the same cells. Growth Control study
   pages show Ras signaling, the damage response, and telomere maintenance.
-- **23C, 12 minutes.** Use about one minute to trace the new branch and predict its share at
-  One Lineage, Different Descendants. Read the Route preserves C -> A -> B, with 60 seconds to
+- **23C, 12 minutes.** The 45-second boundary comparison at Where Did the Descendants Go?
+  uses the original course schematic `spread23-colon-growth-evidence.drawn.svg`. Students
+  compare marked cells in two matched sections and decide from their positions relative to the
+  basement membrane. The case establishes independently that growth A is benign. Use about
+  one minute to trace the new branch and
+  predict its share at One Lineage, Different Descendants. Read the Route preserves C -> A -> B, with 60 seconds to
   order and justify and 60 seconds to compare or revise individually. Angiogenesis and clonal
   variation remain distinct from successful establishment of distant growth. Read the scale
   question before advancing to the feedback. The final live visual separates immune recognition
@@ -57,11 +67,12 @@ separately. Teach through Key Takeaways. The same decks then provide the named S
   populations, and time windows remain visible. The study pages retain the corresponding
   mortality and stage comparisons, inherited or environmental evidence, Rous's chicken sarcoma
   observation, breast histology, HPV, HeLa, and the Henrietta Lacks discussion.
-- **23E, 15 minutes.** The new matched-count example shows 70 and 20 fewer cells, with no
+- **23E, 15 minutes.** The matched-count example shows 70 and 20 fewer cells, with no
   observed change in matched untreated groups. Those totals cannot distinguish lower division
-  from greater loss. Use one minute of that feedback stop to retrieve growth signaling and the
-  DNA-damage checkpoint. Distinguish local from systemic reach and recognition from immune
-  inhibition. Keep the 30/30/30-second recognition exercise optional. Keep the full five-minute
+  from greater loss. Use one minute of the feedback stop to contrast two explanations for
+  the same net gain in a separate case. The 45-second check on slide 6 distinguishes reach
+  from cellular change. The 45-second check on slide 8 distinguishes target recognition
+  from immune inhibition. Slides 9-10 retain the optional recognition exercise. Keep the full five-minute
   dividing/non-dividing transfer using the original 8/10 vs 1/10 infected and 6/10 vs 0/10 lysed.
   The independent pages summarize treatment mechanisms, earlier detection, and reproducibility.
 
@@ -162,6 +173,15 @@ sections.
 
 ## Objective check 23C
 
+Physical slide 3 replaces the location-only walkthrough with a 45-second contrast. Students
+mark or name the sites of a larger benign growth and a smaller invasive growth (20 seconds).
+They compare or recheck (10 seconds), then use the oral key (10 seconds) to revise a reason
+(5 seconds). The larger growth stays above the basement membrane. Colon epithelial descendants
+from the smaller patch cross it into deeper tissue. Size is easy to notice, so the two cases
+give students a reason to identify the deciding evidence themselves. See Raymond W. Ruddon,
+*Cancer Biology*, 4th ed. (2007), chapter 4, "Invasion and Metastasis: The Hallmarks of Malignant
+Neoplasia," for crossing nearby tissue barriers. Slide 15 revisits the comparison in study.
+
 Physical slide 4 gives students 25 seconds to locate mutation 2 and predict the share of cells
 with both changes. They take 15 seconds to compare reasons or revise solo before the click
 reveal. The dashed arrow follows one descendant as it acquires mutation 2. Its daughters
@@ -228,10 +248,10 @@ Slides 29 and 30 use original course diagrams. Slide 29 compares cigarette consu
 ## [lect23e-cancer_4_treatment.djot](lect23e-cancer_4_treatment.djot)
 
 OpenStax sections 10.4 and 16.7 give cell-cycle, tumor-suppressor, and altered-gene-expression
-context; they do not comprehensively cover treatment modalities, selectivity, or clinical
-outcomes. Slides 25-27 distinguish target recognition, a separate PD-1 inhibitory contact, and
-CAR-mediated surface-target recognition. Treat the labels as optional; focus on what changes.
-Keep possible effects on healthy cells with the same marker in view. Slides 43-44 use fictional
+context for the cell-cycle examples. Slides 8-10 distinguish target recognition, a separate PD-1
+inhibitory contact, and CAR-mediated surface-target recognition. Treat the labels as optional and
+focus on what changes. Keep possible effects on healthy cells with the same marker in view.
+Slides 12-13 use fictional
 infection and lysis counts; students write one supported and one unsupported conclusion in 2
 minutes, compare for 2 minutes, and revise for 1 minute. These observations do
 not establish a mechanism or real treatment behavior. No BPQ material was used. The standalone
@@ -239,7 +259,7 @@ transfer is 23E, "Compare treatment selectivity," in the linked Unit 3 practice;
 fictional affected-cell fractions across tumor/healthy populations and dividing/resting states,
 then asks students to distinguish checkpoint blockade from CAR recognition.
 
-The active diagrams on slides 6-9, 12, 14-15, 19-22, 24-27, 30-42, and 45-48, plus slide 51, are original course artwork. External links support factual claims and do not identify the diagram artist or set a license. The current record does not establish personal attribution or a license grant for these diagrams. The lymphoma cartoon is a joke, not a clinical case report; adjacent text qualifies treatment effects as variable.
+The diagrams on then-slides 6-9, 12, 14-15, 19-22, 24-27, 30-42, and 45-48, plus then-slide 51, are original course artwork. External links support factual claims and do not identify the diagram artist or set a license. The current record does not establish personal attribution or a license grant for these diagrams. The lymphoma cartoon is a joke, not a clinical case report; adjacent text qualifies treatment effects as variable.
 Treatment notes distinguish local action (surgery and external-beam radiation), systemic action
 (some therapies that travel through blood), and the distinct restoration role of blood stem cell
 transplantation. NCI distinguishes local surgery and
@@ -284,7 +304,7 @@ expression. Whether the expression change caused the switch remains open.
 
 Concept source: Bruce Alberts et al., *Molecular Biology of the Cell*, 5th ed. (2008), chapter 7,
 "An Overview of Gene Control," Figures 7-1 to 7-3. Cells with the same genome can express different
-RNAs and proteins. The case and the proposed measurement use native slide text.
+RNAs and proteins.
 
 On slides 3-4, students retrieve findings from two time-separated records before making one
 claim about growth control. B ended at 106 because it lost fewer cells. Each dish added eight
@@ -301,20 +321,32 @@ _Principles of Cancer Genetics_ (2008), chapter 1, "Cancers are Invasive Tumors.
 
 ## Objective check 23E
 
-Slide 4 gives the matched count feedback first. In one minute at the same stop, students use
-35 seconds to write two short predictions, 10 to compare or check solo, 10 for the key, and 5
-to revise. They predict a result for each of two comparisons. An overactive relay can stay
-active after cue removal. Cells with a failed DNA-damage checkpoint can keep cycling after
-damage that makes comparison cells pause.
-The molecular mechanism and Treatment X's target remain open. The counts still call for separate
-measurements of division and loss. The feedback uses native slide text.
+Slide 4 gives the matched-count feedback first, including oral feedback on how to measure
+division and death separately. The one-minute growth-control check now gives two other
+lineages the same net gain. Students have 30 seconds to name an observation from each test
+and explain how the behavior could add descendants, 10 to compare or check solo, 15 for the
+reveal and key, and 5 to revise. Persistent relay activity after cue removal supports
+cue-independent signaling that can keep promoting division. Cycling with unrepaired DNA
+when comparable cells pause supports a failed damage checkpoint and can add descendants
+that inherit DNA changes. The equal net gains fit both explanations. The tracked colon
+lineage's mechanism and Treatment X's target remain open.
 
-Slide 8 uses 30 seconds of the existing explanation. Give 15 seconds to predict the response,
-5 to point to the change in the diagram, and 10 to check and revise. The T cell still recognizes
-the same target. The dashed line shows weaker inhibition after antibody binding. T-cell activity
-may increase. The diagram is the existing BIOL 301 `immun23-checkpoint.drawn.svg`. The optional
-exercise on slides 9-10 applies the same distinction to a new receptor. The five-minute
-selectivity comparison on slide 12 uses its existing timing.
+Slides 5-6 use both treatment models. Keep the quick circulation orientation on 5. On 6 use
+the existing 45 seconds to write, compare, check, and revise a healthy tissue and a measurable
+change for each treatment (20/10/10/5 seconds). Reach and cell response are separate parts of
+each answer. The example key measures changes in division or death where a drug can reach the
+gut lining, and DNA damage in healthy liver tissue in the radiation field. See Fred Bunz,
+*Principles of Cancer Genetics* (2008), chapter 7, "The Majority of Current Anticancer
+Therapies Inhibit Cell Growth," for division, cell death, and damage from ionizing radiation. The circulation
+and field models supply the spatial comparisons.
+
+Slide 8 converts 45 seconds of explanation to a student check (20/10/10/5 seconds). Students
+explain the original weak response and use both contacts to predict the effect of weakening
+inhibition. Tumor-marker recognition persists. The separate PD-L1/PD-1 contact restrains
+the first response, and the dashed line marks weaker inhibition in the second panel. T-cell
+activity may increase. The diagram is the existing BIOL 301 `immun23-checkpoint.drawn.svg`.
+The optional exercise on slides 9-10 applies the same distinction to a new receptor. The
+five-minute selectivity comparison on slide 12 uses its existing timing and slide 13 feedback.
 
 Concept source: Fred Bunz, *Principles of Cancer Genetics* (2008), chapter 5, Figure 5.14 and
 "Many Cancer Cells are Cell Cycle Checkpoint-Deficient." Review the Ras relay and damage stop

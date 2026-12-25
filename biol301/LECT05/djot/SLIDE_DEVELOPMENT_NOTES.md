@@ -23,7 +23,7 @@ Douglas (2018), Chapter 3 Sections 3.1-3.5, supplies context for synthesis, hydr
 four macromolecule groups. Elizabeth F. Barkley and Claire Howell Major (2018), *Interactive
 Lecturing: A Handbook for College Faculty*, Chapter 2, "Integrating Lectures and Active Learning,"
 section "Asking Students Questions," describes individual response, peer discussion, and another
-response. The two in-class tasks use that sequence as a teaching design choice. Their timings and
+response. The in-class tasks use that sequence as a teaching design choice. Their timings and
 prompts are local decisions.
 
 ## December 24, 2026 course artwork
@@ -37,9 +37,9 @@ The BIOL 301 course team drew three structural models for 05C.
   pentose drawings on 05C:15-17 extend the comparison to deoxyribose.
   [OpenStax, *Biology 2e*, section 3.5](https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids).
 - **05C:24.1** uses `rna-phosphodiester-trace.drawn.svg`, a Ferrum bond drawing of two RNA
-  residues in the same sugar orientation. Students trace C3'-O-P-O-C5', compare the free
-  2'-OH branches, and identify the terminal 5' phosphate and 3'-OH. The base labels summarize
-  the attachments at C1'. The Spring 2024 05C diagram on p. 21 gives the strand polarity context.
+  residues in the same sugar orientation. Students trace the base bond at C1', the terminal
+  C5'-O-P path, and the C3'-O-P-O-C5' bridge. The free 2'-OH branches and terminal 3'-OH
+  remain visible. The Spring 2024 05C diagram on p. 21 gives the strand polarity context.
 - **05C:31.1** uses `dna-duplex-and-trna-backbone.drawn.svg`. The flattened course drawing
   uses four contiguous DNA pairs from Drew et al. and 76 ordered yeast phenylalanine tRNA
   residues from Shi and Moore, both CC0 PDB datasets. Students follow one continuous backbone
@@ -75,9 +75,9 @@ Pages 4-6 support restored step titles, arrows, molecules, and outcomes in the g
 overview. Pages 13, 16, and 18-19 support component and terminology labels. Pages 24-28 support
 chain direction and antiparallel strands. Page 29 supports the DNA/tRNA comparison. On source
 page 21, the original chain diagram labels the strand ends, 1'/3'/5' sugar positions, and
-nucleoside, base, sugar, and phosphate. The following caption makes those distinctions explicit
-and explains that an incoming nucleotide's 5' phosphate joins the growing chain's 3' hydroxyl
-with two phosphates released as pyrophosphate.
+nucleoside, base, sugar, and phosphate. The caption at 05C22 identifies the attachment
+positions. The notes explain that an incoming nucleotide's 5' phosphate joins the growing
+chain's 3' hydroxyl with two phosphates released as pyrophosphate.
 
 ### December 23, 2026 nucleotide and pentose artwork
 
@@ -118,12 +118,12 @@ slides.
 
 The gene-expression overview uses `central-dogma.drawn.svg`, `transcription-nucleus.drawn.svg`,
 `mrna-export.drawn.svg` and `translation-ribosome.drawn.svg`, conceptually based on archived
-course PDF pages 4-6. The strand-direction prompt uses
-`strand-direction-connected.drawn.svg` (repaired from `strand-direction-prompt.drawn.svg`), and
+course PDF pages 4-6. The earlier strand-direction prompt used
+`strand-direction-connected.drawn.svg` (repaired from `strand-direction-prompt.drawn.svg`).
 `Antiparallel Means Opposite Directions` uses `antiparallel-dna-attachments.drawn.svg`. The
 course PDF pages 21 and 24-28 provide chain-direction, base-pairing, and antiparallel-strand
 concept references. Page 29 provides the historical DNA/tRNA comparison reference. The current
-strand trace and pairing diagrams are credited in the
+two-sugar bridge trace and DNA/tRNA diagrams are credited in the
 [December 24 artwork record](#december-24-2026-course-artwork).
 
 The December 23, 2026 BIOL 301 redraw `antiparallel-dna-attachments.drawn.svg` extends the
@@ -195,7 +195,30 @@ simple-carbohydrate formula and lipid element statements to avoid overgeneralizi
 
 ## Objective check 05C
 
-Physical slide 33 is the live route. Students name the process, template, and product of each
+Slides 16–17, 21, and 24 follow the same model A–G–C strand. The letters are shared by DNA
+and RNA, so the sugar evidence determines the label. Slides 16–17 extend the oxygen comparison
+to both full base sets. Slide 21 uses three idealized removals to link each component to its
+name. Freeing the first A unit with its terminal phosphate puts the 3′ hydroxyl back on that
+sugar. Removing the phosphate leaves adenosine, and removing the sugar leaves adenine. On slide
+24 the two-sugar model ends at G and lets students trace the base and phosphate attachments
+and the first bridge. Slide 25 then shows contacts between paired bases.
+
+Slide 21 uses `rna-three-unit-trace.drawn.svg`, an original editable BIOL 301 drawing. Its
+three connected rings use the orientation from slide 10 and the A–G–C sequence from the
+previous strand schematic. The explicit ester oxygens and CH₂ branches follow the slide 24
+model. P circles abbreviate phosphates. Follow the terminal phosphate through O to A’s C5′
+CH₂. On C, lower-left HO marks C3′ and lower-right OH marks C2′. Students use these
+connections to place the strand-end labels. The rings schematize connectivity.
+
+The three checks take 80, 80, and 70 seconds within the 28-minute block. They extend the oxygen,
+strand-end, and bridge checks and use time from the nomenclature table walkthrough and repeated
+component and backbone explanations on slides 18 and 21–23. OpenStax, *Biology 2e*, §3.5,
+"DNA and RNA" and Fig. 3.31 in the local
+`biol301/old/OpenStax/biology-2e/3-5-nucleic-acids.docx`, supports the component names,
+standard base sets, 2′ comparison, and 1′/3′/5′ connectivity. Archived 05C PDF pp. 13, 16, and
+18–21 supplies course vocabulary and the strand model context.
+
+Physical slide 33 remains the live gene-expression map. Students name the process, template, and product of each
 synthesis step and identify what crosses the nuclear envelope. Give 25 seconds to write, 10 to
 explain or compare, 15 to reveal and trace the route, and 10 to revise. Use those 60 seconds for
 the existing one-map segment. Reveal the original course `central-dogma.drawn.svg` after the written route and

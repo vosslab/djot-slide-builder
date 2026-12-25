@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="375"
+     viewBox="0 0 1080 375" role="img" aria-labelledby="peaks-title peaks-description">
+  <title id="peaks-title">Chlorophyll absorption peaks and leaf action spectrum</title>
+  <desc id="peaks-description">Two rows share a linear wavelength scale from 400 to 700 nanometers. Photosystem II reaction-center chlorophyll a has absorption peaks at 437 and 672 nanometers. The leaf action spectrum has a peak near 450 nanometers and its highest response from 600 to 625 nanometers. About 12 absorbed photons were needed per carbon dioxide molecule fixed at 450 nanometers and about 10 in the 600 to 625 nanometer band.</desc>
+  <metadata>Original BIOL 301 course diagram. Reported values from Plants in Action 2e, section 1.2.2, as cited in lecture 13C, slide 3.</metadata>
+
+  <!-- Both data rows use x = 326 + 2.4 × (wavelength in nm − 400). -->
+  <g id="peaks-wavelength-guides" fill="none" stroke="#CCCCCC"
+     stroke-width="2" stroke-dasharray="5 5">
+    <path d="M326 74V108 M326 148V200 M326 251V282
+             M446 74V108 M446 148V200 M446 251V282
+             M566 74V108 M566 148V200 M566 251V282
+             M686 74V108 M686 148V200 M686 251V282
+             M806 74V108 M806 148V200 M806 251V282
+             M926 74V108 M926 148V200 M926 251V282
+             M1046 74V108 M1046 148V200 M1046 251V282"/>
+  </g>
+
+  <g font-family="Arial, Liberation Sans, sans-serif" fill="#333333" font-size="26">
+    <g id="peaks-absorption">
+      <text x="20" y="39" font-weight="700">PS II reaction center</text>
+      <text x="20" y="71">Chlorophyll <tspan font-style="italic">a</tspan> absorption</text>
+
+      <g id="peaks-absorption-blue" fill="#003366" text-anchor="middle">
+        <circle cx="414.8" cy="69" r="9"/>
+        <text x="414.8" y="44" font-weight="700">437 nm</text>
+      </g>
+      <g id="peaks-absorption-red" fill="#660000" text-anchor="middle">
+        <circle cx="978.8" cy="69" r="9"/>
+        <text x="978.8" y="44" font-weight="700">672 nm</text>
+      </g>
+    </g>
+
+    <g id="peaks-leaf-action">
+      <text x="20" y="165" font-weight="700">Leaf action spectrum</text>
+      <g id="peaks-action-blue" fill="#003366" text-anchor="middle">
+        <text x="446" y="141" font-weight="700">Near 450 nm</text>
+        <circle cx="446" cy="176" r="9" fill="#FFFFFF" stroke="#003366" stroke-width="4"/>
+      </g>
+      <g id="peaks-action-band" fill="#662500" text-anchor="middle">
+        <text x="836" y="111" font-size="24">Highest response</text>
+        <text x="836" y="141" font-weight="700">600–625 nm</text>
+        <rect x="806" y="166" width="60" height="20" fill="#FFDFCC"
+              stroke="#662500" stroke-width="3"/>
+      </g>
+      <g id="peaks-photon-count">
+        <text x="20" y="217" font-size="24">Absorbed photons</text>
+        <text x="20" y="245" font-size="24">per CO₂ fixed</text>
+        <text x="446" y="237" text-anchor="middle" font-weight="700">≈12</text>
+        <text x="836" y="237" text-anchor="middle" font-weight="700">≈10</text>
+      </g>
+    </g>
+
+    <g id="peaks-wavelength-axis" text-anchor="middle">
+      <path d="M326 282H1046 M326 282V293 M446 282V293 M566 282V293
+               M686 282V293 M806 282V293 M926 282V293 M1046 282V293"
+            fill="none" stroke="#333333" stroke-width="3"/>
+      <g font-size="24">
+        <text x="326" y="323">400</text>
+        <text x="446" y="323">450</text>
+        <text x="566" y="323">500</text>
+        <text x="686" y="323">550</text>
+        <text x="806" y="323">600</text>
+        <text x="926" y="323">650</text>
+        <text x="1046" y="323">700</text>
+      </g>
+      <text x="686" y="361" font-weight="700">Wavelength (nm)</text>
+    </g>
+  </g>
+</svg>

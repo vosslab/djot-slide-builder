@@ -83,12 +83,29 @@
 
 ## Objective check 08B
 
+- **31. Field notes.** Keep the habitat illustration and replace its caption-like comparison
+  with three imagined observations. Slide 6 introduces the wall clues. Students name the three
+  shapes, use peptidoglycan for Bacteria and pseudomurein for Archaea, and leave the third domain
+  unresolved. They also give another ordinary bacterial habitat. The illustration gives examples
+  from separate sites, and the corkscrews come from a freshwater creek. Students have wall evidence
+  for two samples and use shape alone to describe the third. Give 35 seconds to write, 20 to compare
+  or recheck, and 15 to revise after the oral key. Stuart Hogg, *Essential Microbiology* (2005),
+  chapters 2 and 7 and Fig. 7.2, gives the shape vocabulary and distinguishes archaeal pseudomurein
+  from bacterial peptidoglycan. Section 22.1 of *OpenStax Biology 2e* covers habitat breadth.
 - **41. Envelope clue.** Use the existing feedback pause for 10 seconds of prediction, 5 to
   compare or explain the clue alone, and 5 to revise after the reveal. Thin peptidoglycan
   between two membranes supports a Gram-negative classification and a pink or red result.
   The Unit 1 practice asks students to classify two cell envelopes from layer and stain evidence.
   Mary Ann Clark, Jung Choi, and Matthew Douglas, *OpenStax Biology 2e* (2018), section 22.2,
   "Structure of Prokaryotes: Bacteria and Archaea," supports the envelope and color comparison.
+- **46 and 53. Capsule.** Teach the coat's protection against water loss on 46. Keep the three
+  BPQ matches on 52 and their feedback on 53. Scramble the functions in the standalone practice so
+  students must make each match. Use the drying-puddle case in place of extended match review.
+  Holding the wall fixed directs students to the added water-retaining layer. Give 20
+  seconds to write, 10 to compare or recheck, and 15 to revise after the reveal. Simon P. Hardy,
+  *Human Microbiology* (2002), section 1.2.7, "Capsule," describes an extracellular coat that can
+  protect against desiccation by serving as a reservoir for water. Barkley and Major (2018),
+  *Interactive Lecturing*, Chapter 2, "Asking Students Questions," informs both response sequences.
 - **58-59. Nutrition check.** Return to the motile bacterium and its two new clues. On 59, give
   1 minute to use the definitions to write the combined class and explain both parts. Give
   1 minute to compare or reconsider. Reveal *photoheterotroph* and have students revise. If they

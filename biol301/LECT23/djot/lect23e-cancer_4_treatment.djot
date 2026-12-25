@@ -20,28 +20,33 @@ color-theme: genetics
 
 - Explain how stronger growth signals or failed checkpoints can contribute to cancer.
 - Compare treatments by where they act and what they change.
-- Explain how a T cell can recognize a tumor cell and still respond weakly.
-- Compare tumor and healthy cell counts with and without treatment. Explain what they show about selectivity and what else you would measure.
+- Explain how a T cell can recognize a tumor cell and respond weakly.
+- Compare tumor and healthy counts with and without treatment. Explain selectivity and propose a follow-up measurement.
 
 @citation
 
 Cell-cycle and cancer background: OpenStax, Biology 2e, section 10.4 (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
-=== layout: one-panel
+=== layout: two-panels
 
 # Which Cells Changed?
 
-@body
+@left
 
-Fictional teaching case, observation 4. All four groups started at 100. Final counts after the same interval:
-
-{table-style=standard}
+{table-style=standard table-group=treatment-counts}
 | Model cells | Untreated | Treatment X |
 | --- | --- | --- |
-| From the tracked tumor lineage | 100 | 30 |
+| Tracked tumor lineage | 100 | 30 |
 | Healthy colon lining | 100 | 80 |
 
-Write each treated group's change and what it shows about selectivity. Add measurements that could distinguish slower division from more deaths (30 s). Compare or check your answers against the controls (30 s).
+Final counts. Same interval. All groups started at 100.
+
+@right
+
+Fictional case, observation 4
+
+- How much did each treated count change? What does that show about selectivity?
+- What could you measure to distinguish slower division from more deaths?
 
 @speaker-notes
 
@@ -53,22 +58,27 @@ Recall that the colon lineage is now growing in the liver. Treatment X is a plac
 
 @body
 
-- Tumor group: 70 fewer cells. Healthy group: 20 fewer.
-- The untreated groups stayed at 100 over the same interval.
-- This is a larger effect on the tumor group in this model. The healthy group also changed.
+{table-style=standard table-group=treatment-counts}
+| Count change | Untreated | Treatment X |
+| --- | --- | --- |
+| Tracked tumor lineage | 0 | -70 |
+| Healthy colon lining | 0 | -20 |
 
-Keep one line in your case notes: *4. The counts show a difference in selectivity.* What would distinguish slower division from increased death?
+*Case note 4.* Tumor count fell more. Both controls stayed at 100.
 
-Write one result that would support each model. *Overactive growth relay:* Measure relay activity after cue removal. *Failed DNA-damage checkpoint:* Check whether cells pause after comparable damage.
+- Two other lineages gain 4 cells each. Same interval.
+- *A.* Remove growth cue. What shows a cue-independent relay?
+- *B.* Damage DNA. Similar cells pause. What shows checkpoint failure?
+- How could each add descendants? Can counts tell them apart?
 
 => appear
-*Growth relay:* Signal stays on after cue removal. *Checkpoint:* Cells keep cycling despite comparable DNA damage.
+*A.* The relay stays active and promotes division. *B.* Cells cycle before repair. Descendants may inherit DNA changes. Either fits the same gain.
 
 @speaker-notes
 
-Have students revise 'only tumor cells were affected'. Give the oral key for the measurement question. Track cell divisions and cell deaths separately over the same interval in the treated and untreated groups for each cell type. Have students add any missing measurement to their answer. Use one minute of this feedback stop to retrieve the two growth-control models from 22E. Give 35 seconds to write two short predictions. Give 10 seconds to compare or check on your own, 10 seconds to show and discuss the key, and 5 seconds to correct a line.
+Have students revise 'only tumor cells were affected'. The count changed more in the tumor group and also fell in the healthy group. Give the oral measurement key. Track cell divisions and cell deaths separately over the same interval in the treated and untreated groups for each cell type. Have students add any missing measurement to their answer. Then replace the one-minute prediction-only retrieval on this slide with the two-lineage case. Give 30 seconds to name what they would observe in each test and explain how that behavior could add descendants. Give 10 seconds to compare or check solo, 15 seconds to show and discuss the key, and 5 seconds to revise one line.
 
-Compare with cells whose growth relay turns off when the cue is removed and cells that pause at the checkpoint with comparable damage. For example, hyperactive Ras can sustain the signal, and a failed p53 response can let cells cycle before repair. Either or both may occur. The final counts leave the lineage's molecular changes and Treatment X's target open.
+In A, look for relay activity after cue removal, when the relay in comparable cells shuts off. A relay that stays active can keep promoting division. In B, look for continued cycling with unrepaired DNA when comparable cells pause after similar damage. A defective checkpoint response, for example through p53, can let B add descendants that may inherit DNA changes. The shared net gain fits both mechanisms. Have students revise any answer based on the count alone to name what they would observe in each test. These two lineages are a separate classroom comparison. The earlier final counts leave the tracked lineage's molecular changes and Treatment X's target open.
 
 === layout: two-panels
 
@@ -76,7 +86,9 @@ Compare with cells whose growth relay turns off when the cue is removed and cell
 
 @left
 
-*Systemic* treatment can travel in blood and reach multiple tissues. Some chemotherapy can also affect actively dividing healthy cells.
+*Systemic* treatment can travel in blood to multiple tissues.
+
+Some chemotherapy slows division or kills actively dividing cells.
 
 Find two healthy tissues in the diagram that a circulating drug can reach.
 
@@ -90,7 +102,7 @@ Find two healthy tissues in the diagram that a circulating drug can reach.
 
 @speaker-notes
 
-Ask for gut lining, hair follicles, or blood-forming cells. Local treatment acts in one region. Ask which tissues a drug reaches and how their cells respond. Both can vary by tissue.
+Ask for gut lining, hair follicles, or blood-forming cells. Retain this quick orientation to the circulation diagram. Tissues a drug reaches can respond differently. Use the next diagram to compare one site and one cellular change for each treatment.
 
 === layout: two-panels
 
@@ -98,9 +110,9 @@ Ask for gut lining, hair follicles, or blood-forming cells. Local treatment acts
 
 @left
 
-External-beam radiation can damage DNA in a defined area. Cells in the field, including nearby healthy cells, can be affected.
+External-beam radiation can damage DNA in its field. Here the field includes the liver growth.
 
-Compare this with the circulation diagram. Where would you look for a change in healthy cells in each model?
+For each treatment, name one healthy tissue in reach. What cell change would you check there?
 
 @right
 
@@ -112,7 +124,7 @@ Compare this with the circulation diagram. Where would you look for a change in 
 
 @speaker-notes
 
-Give students 45 seconds. Have them point to nearby healthy cells inside the radiation field. A circulating drug can reach healthy cells in several tissues.
+Use the 45-second diagram comparison for a written response. For 20 seconds, write a site and a cell change for each model. Give 10 seconds to compare with a partner or recheck solo against the diagrams, 10 seconds for the key, and 5 seconds to revise. The drug can reach the gut lining, where we could measure slower division or more cell deaths. Accept hair follicles or blood-forming cells with either prediction. With radiation, check DNA damage in healthy liver tissue within the field. If a response names a tissue alone, have students add what they would measure there. These are predictions from the models. Exposure alone leaves the actual cell response open.
 
 === layout: section
 
@@ -126,7 +138,7 @@ Give students 45 seconds. Have them point to nearby healthy cells inside the rad
 
 ![In both panels, the T cell recognizes the same tumor target. A separate line shows the signal from PD-L1 binding PD-1. In the second panel, an antibody binds PD-1 and the signal line is dashed to indicate weaker inhibition.](assets/lect23e-cancer_4_treatment/immun23-checkpoint.drawn.svg)
 
-The T cell still recognizes the same target. Predict how it may respond when the restraining signal weakens. Point to the clue.
+Trace both contacts. Why is the first response weak? What changes in panel 2? Predict the response.
 
 @citation
 
@@ -134,9 +146,9 @@ The T cell still recognizes the same target. Predict how it may respond when the
 
 @speaker-notes
 
-Recall the weak response from observation 1. Use 30 seconds within this explanation. Give 15 seconds to write a short prediction, 5 to locate the changed signal, and 10 to check and revise. The solid recognition contact stays the same. The dashed line marks the weaker restraining signal. T-cell activity may increase because the antibody reduces that restraint. Removing a normal restraint can also inflame healthy tissue.
+Recall the weak response from observation 1 and name the target-recognition contact and the separate PD-1 and PD-L1 contact. Use 45 seconds by replacing part of the narrated explanation. Give 20 seconds to write why the first response is weak and predict what happens in the second. Give 10 seconds to compare both contacts with a partner or trace them solo. Use 10 seconds to trace the answer and give 5 seconds to revise a line.
 
-Optional reference. PD-1 is a receptor on the T cell. PD-L1 is its binding partner here on the tumor cell. Their interaction can send an inhibitory signal. This checkpoint normally limits immune activity and helps limit harm to healthy tissues.
+One contact recognizes the tumor marker in both panels. In the first panel, PD-L1 on the tumor binds PD-1 on the T cell. This separate inhibitory signal weakens the T-cell response. In the second panel, the antibody reduces that signal, marked by the dashed line, so T-cell activity may increase while recognition persists. Have students add the missing contact if they described only recognition. This checkpoint normally helps limit immune activity and protect healthy tissue.
 
 If students ask about a tumor cell that stops displaying the fragment, ask whether blocking PD-1 brings the fragment back. The T cell still needs that target to recognize the tumor cell in this model.
 
@@ -146,16 +158,18 @@ If students ask about a tumor cell that stops displaying the fragment, ask wheth
 
 @body
 
-90 seconds: write 30, compare or check the figure for 30, revise 30.
+- *A.* The T cell recognizes its target. An antibody blocks a separate restraining signal.
+- *B.* A new receptor recognizes a marker on tumor and healthy cells.
 
-- *A.* A T cell already recognizes its target. An antibody blocks the separate signal that restrains it.
-- *B.* A new receptor lets a T cell recognize a marker shared by tumor and healthy cells.
-
-For each, say what changes. In B, predict an effect on healthy cells. What remains uncertain?
+What changes in each model? In B, predict an effect on healthy cells. What remains uncertain?
 
 @citation
 
 [NCI, Immune Checkpoint Inhibitors](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors) · [NCI, CAR T Cells](https://www.cancer.gov/about-cancer/treatment/research/car-t-cells)
+
+@speaker-notes
+
+Give 30 seconds to write, 30 seconds to compare or check the figure, and 30 seconds to revise.
 
 === layout: one-panel
 
@@ -163,9 +177,9 @@ For each, say what changes. In B, predict an effect on healthy cells. What remai
 
 @body
 
-- *A:* The antibody blocks a restraining signal. The T cell still recognizes the same target.
-- *B:* The new receptor lets the T cell recognize a surface marker.
-- Healthy cells with that marker may also be attacked. Neither approach guarantees a response.
+- *A — Inhibition.* The antibody blocks a restraining signal. Target recognition stays the same.
+- *B — Recognition.* The new receptor recognizes a surface marker. Healthy cells with that marker may be attacked.
+- Responses vary with both approaches.
 
 @citation
 
@@ -181,9 +195,9 @@ In A, the restraining signal weakens. The T cell keeps recognizing the same targ
 
 @body
 
-*Transfer problem.* In a separate classroom model, infection and cell lysis are two different outcomes. *Lysis* means a cell breaks apart.
+Separate classroom model. Record infection and lysis separately. *Lysis* means a cell breaks apart.
 
-One comparison sorts cells by the state they are in. How could that help you read the result?
+How could sorting cells by state help us read the results?
 
 @speaker-notes
 
@@ -205,10 +219,8 @@ Fictional counts after the same exposure. Lysis means a cell breaks apart.
 
 @right
 
-- Write one supported conclusion and one the observations do not support.
-- Work alone for 2 minutes. Keep your first answer visible.
-- Compare with a partner or check both counts for 2 minutes.
-- Revise or defend your answer for 1 minute.
+- Give one supported conclusion and one the counts leave open.
+- Keep your first answer. Revise or defend it after comparing.
 
 @citation
 
@@ -216,7 +228,7 @@ Fictional classroom data created for reasoning practice.
 
 @speaker-notes
 
-Give students 2 minutes to write before they speak with a partner. Have them compare the infection counts and the lysis counts separately. Both groups had 10 cells and the same test exposure. These invented counts let us practice interpreting two observations from the same model. We'd need real data to say how an actual virus or treatment would behave.
+Give students 2 minutes to write alone. Save the first response. Give 2 minutes to compare with a partner or check both counts solo and 1 minute to revise or defend. Have them compare the infection counts and the lysis counts separately. Both groups had 10 cells and the same test exposure. These invented counts let us practice interpreting two observations from the same model. We'd need real data to say how an actual virus or treatment would behave.
 
 === layout: one-panel
 
@@ -224,9 +236,15 @@ Give students 2 minutes to write before they speak with a partner. Have them com
 
 @body
 
-- Supported: In this fictional sample, more dividing cells were infected (8 vs. 1) and lysed (6 vs. 0).
-- Still open: Why infection and lysis differed, and how a real treatment would behave.
-- Infection and lysis are separate observations.
+*Supported in this sample* — Both outcomes were more common in dividing cells.
+
+{table-style=standard}
+| Outcome | Dividing (out of 10) | Non-dividing (out of 10) |
+| --- | --- | --- |
+| Infected | 8 | 1 |
+| Lysed | 6 | 0 |
+
+*Still open* — Why each outcome differed. What a real treatment would do.
 
 @citation
 
@@ -242,9 +260,9 @@ Invite a pair to read its first conclusion and its revision. Ask what happened t
 
 @body
 
-- Checkpoint blockade can weaken a signal that restrains T cells. A new receptor can help a T cell recognize another target.
-- In the model, treated counts fell by 70 for tumor cells and 20 for healthy cells. Both untreated counts stayed at 100.
-- The counts show a net loss of cells. Measure division and death separately to tell which changed.
+- Checkpoint blockade can weaken T-cell inhibition. A new receptor can change target recognition.
+- Treated counts fell by 70 in tumor cells and 20 in healthy cells. Both controls stayed at 100.
+- Counts show net loss. Measure division and death separately to tell which changed.
 
 @speaker-notes
 
@@ -256,7 +274,8 @@ Ask students to look at their four notes. Each note should name one observation 
 
 @body
 
-Compare local and systemic action. Look at what happens to a measurement when you change the start date or the people you count.
+- Compare local and systemic treatment.
+- Change the start date or who gets counted. What happens to the measurement?
 
 @speaker-notes
 
@@ -291,8 +310,8 @@ Other approaches include anti-angiogenic drugs, gene therapy, magnetic methods, 
 
 @left
 
-- A T cell can be given a new receptor that recognizes a marker on a cell's surface.
-- The new receptor can help the T cell respond to cells with that marker.
+- A new receptor recognizes a marker on another cell's surface.
+- The receptor can help the T cell respond to cells with that marker.
 - The T cell may also attack healthy cells with the same marker. Responses vary.
 
 @right
@@ -331,10 +350,14 @@ CAR means chimeric antigen receptor. The new receptor sits on the T-cell surface
 
 @body
 
-- *Growth signal:* Some targeted therapies inhibit a protein that helps a tumor cell grow.
-- *Vessel supply:* Some treatments reduce signals that drive new vessel formation.
-- *Cell survival:* Some oncolytic approaches involve viruses that infect and kill tumor cells. Effects vary among models.
-- *Healthy tissue:* Each approach has a different pattern of exposure and cellular response.
+{table-style=standard}
+| Target | What some treatments do |
+| --- | --- |
+| Growth signal | Inhibit a protein that helps tumor cells grow |
+| Vessel supply | Reduce signals for new vessel formation |
+| Tumor cell survival | Oncolytic viruses infect and kill tumor cells. Effects vary by model. |
+
+Exposure and cell responses in healthy tissue vary by approach.
 
 @citation
 
@@ -342,7 +365,7 @@ CAR means chimeric antigen receptor. The new receptor sits on the T-cell surface
 
 @speaker-notes
 
-Use the examples to compare what happens to cells. In the fictional exercise, we counted infection and lysis separately. Ask what we can learn from each count.
+Use the examples to compare what happens to cells. Some oncolytic approaches use viruses that infect and kill tumor cells. Effects vary among models. In the fictional exercise, we counted infection and lysis separately. Ask what we can learn from each count.
 
 === layout: two-panels
 
@@ -361,7 +384,7 @@ Use the examples to compare what happens to cells. In the fictional exercise, we
 
 [NCI: stem cell transplant](https://www.cancer.gov/about-cancer/treatment/types/stem-cell-transplant)
 
-=== layout: one-panel
+=== layout: reference
 
 # Does Detecting Cancer Earlier Save Lives?
 
@@ -375,7 +398,7 @@ Use the examples to compare what happens to cells. In the fictional exercise, we
 
 [NCI, What Cancer Screening Statistics Really Tell Us](https://www.cancer.gov/about-cancer/screening/research/what-screening-statistics-mean).
 
-=== layout: one-panel
+=== layout: reference
 
 # Can Another Group Get the Same Result?
 

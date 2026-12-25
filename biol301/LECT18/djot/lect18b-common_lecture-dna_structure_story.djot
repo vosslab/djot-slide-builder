@@ -19,9 +19,9 @@ color-theme: genetics
 @body
 
 - Describe the evidence that DNA is the genetic material.
-- Use Chargaff's base measurements to compare two models of base pairing.
-- Explain how X-ray diffraction gives evidence for a helix and its dimensions.
-- Identify complementary base pairs. Explain how they keep the helix an even width.
+- Use Chargaff's base counts to compare two pairing models.
+- Explain what X-ray diffraction tells us about helix shape and dimensions.
+- Identify complementary pairs. Explain how they keep the helix an even width.
 
 @citation
 
@@ -33,14 +33,14 @@ OpenStax, _Biology 2e_, sections 14.1 and 14.2.
 
 @left
 
-From 17C, write one result linking DNA to inherited capsule production.
+Which 17C result links DNA to inherited capsule production? Write one.
 
 => appear
 
-Only loss of intact DNA stopped descendants from making capsules.
+Only DNA breakdown stopped descendants from making capsules.
 
-- *Model A:* A pairs with A, T with T, G with G, and C with C.
-- *Model B:* A pairs with T, and G with C.
+- *Model A* &mdash; A-A, T-T, G-G, C-C
+- *Model B* &mdash; A-T, G-C
 
 Write one base-count prediction for each model.
 
@@ -62,7 +62,7 @@ Use the opening recap time. Give 10 seconds to jot the result and 5 to compare w
 
 @body
 
-Percent of total bases in three double-stranded DNA samples.
+Percent of all bases in each double-stranded DNA sample
 
 {table-style=standard}
 | DNA Source | A | G | C | T |
@@ -71,7 +71,10 @@ Percent of total bases in three double-stranded DNA samples.
 | Maize | 26.8 | 22.8 | 23.2 | 27.2 |
 | Octopus | 33.2 | 17.6 | 17.6 | 31.6 |
 
-Which base percentages change across samples? Which pairs have close percentages within each sample? Write both observations.
+- Across samples, which percentages change?
+- Within each sample, which pairs nearly match?
+
+Write both observations.
 
 @citation
 
@@ -87,20 +90,20 @@ Give 45 seconds alone and 30 seconds to compare. Ask one pair to point to the la
 
 @body
 
-- Within each sample, A is close to T and G is close to C.
-- Sources can have different overall base composition.
-- Model B predicts both equalities. Every A pairs with one T, and every G pairs with one C.
-- Model A can fit those counts by chance. It gives no reason for both equalities.
+- Measured &mdash; A &asymp; T and G &asymp; C within each sample
+- Overall composition varies across samples.
+- Model B predicts A = T and G = C.
+- Model A could match by chance.
 
 @speaker-notes
 
-Some students will say all bases should be 25%. Ask them to compare the two pairs in the octopus row. Then compare the octopus and maize rows. In a complete duplex with standard pairing, the counts match exactly. Real measurements can differ a little.
+Some students will say all bases should be 25%. Ask them to compare the two pairs in the octopus row. Then compare the octopus and maize rows. In Model B, every A pairs with one T and every G pairs with one C, so the counts match exactly in a complete duplex. Real measurements can differ a little. Model A gives no reason for both equalities.
 
 === layout: multiple-choice
 
 @question
 
-A double-stranded DNA sample is 32% adenine (A). What percentages of T, G, and C follow Chargaff's rules? Choose one answer. Show your arithmetic on paper. Then compare your reasoning with a partner.
+Double-stranded DNA has 32% adenine (A). What percentages of T, G, and C fit Chargaff's rules? Choose one answer. Show your arithmetic on paper. Compare your reasoning with a partner.
 
 - A. T = 32%, G = 18%, C = 18%
 - B. T = 18%, G = 32%, C = 18%
@@ -129,11 +132,11 @@ The handout shows the calculation here. A and T match each other. G and C match 
 
 @body
 
-- *Given:* A = 32%.
-- *Pair A with T:* T = 32%, so A + T = 64%.
-- *Find the remainder:* 100% - 64% = 36%.
-- *Pair G with C:* G = C = 36% / 2 = 18% each.
-- Check: 32% + 32% + 18% + 18% = 100%.
+- *Given* &rarr; A = 32%
+- *Pair A with T* &rarr; T = 32%, so A + T = 64%
+- *Remainder* &rarr; 100% - 64% = 36%
+- *Pair G with C* &rarr; G = C = 36% / 2 = 18%
+- *Check* &rarr; 32% + 32% + 18% + 18% = 100%
 
 === layout: section
 
@@ -147,7 +150,9 @@ The handout shows the calculation here. A and T match each other. G and C match 
 
 *Rosalind Franklin and Raymond Gosling*
 
-They changed the humidity around DNA fibers. The X-ray diffraction pattern changed with it. That linked water content to DNA structure.
+Change humidity around DNA fibers &rarr; different diffraction pattern.
+
+DNA structure depends on water content.
 
 @right
 
@@ -165,9 +170,13 @@ Franklin and Gosling, [Acta Crystallographica (1953)](https://doi.org/10.1107/S0
 
 @left
 
-Rosalind Franklin and Raymond Gosling held the DNA fibers in the moist B form. Their 62-hour exposure produced Photo 51.
+Sketch the X. What DNA shape does it support?
 
-What pattern do you see? Sketch the feature that stands out before we look at the explanation.
+=> appear
+
+Mark a vertical gap between spot rows. Closer rows mean longer fiber repeats.\
+*Simulation.* Both models give an X. At one scale, model 1 gives 4 mm and model 2 gives 8 mm.\
+Gap is 4 mm. Which fits? What does it tell you about the repeat?
 
 @right
 
@@ -179,7 +188,7 @@ Photo 51, Franklin and Gosling (May 1952), King's College London Archives / [Wel
 
 @speaker-notes
 
-After 30 seconds, have students compare sketches with a neighbor, then invite observations before advancing to feedback. The camera was set up May 2, 1952, and the image developed May 6. Wilkins and colleagues also studied DNA fibers at King's. Distinguish the two teams' work.
+Give 15 seconds to sketch and commit to a shape before revealing the model data. After the click, give 20 seconds to mark a gap and choose a model with a reason. Give 20 seconds to compare both claims with a neighbor or check the evidence for each claim alone. Advance for the key. This replaces the open sketch discussion. The simulation numbers are classroom values. Franklin and Gosling's 62-hour exposure captured the moist B form. The camera was set up May 2, 1952, and the image developed May 6. Wilkins and colleagues also studied DNA fibers at King's. Distinguish the two teams' work.
 
 === layout: two-panels
 
@@ -187,11 +196,10 @@ After 30 seconds, have students compare sketches with a neighbor, then invite ob
 
 @left
 
-Aligned DNA fibers scatter X-rays. The X-shaped pattern of spots is evidence for a helix.
-
-The diffraction measurements tell us about the helix's size. Use a width of about 2 nm for our next test.
-
-How many strands? Which way do they run? Those questions need more evidence.
+- DNA fibers scatter X-rays. The X supports a helix.
+- Simulated 4 mm gap fits Model 1.
+- Closer rows &rarr; longer repeat than Model 2.
+- Diffraction also gives a helix width of about 2 nm.
 
 @right
 
@@ -203,7 +211,7 @@ Franklin and Gosling, [Nature (1953)](https://doi.org/10.1038/171740a0). Origina
 
 @speaker-notes
 
-Point to the repeated shape and the gaps between spots. Use the drawing to show how the pattern forms. Photo 51 records diffraction. A helix explains the X. We need other evidence to identify the base pairs and tell which way the backbones run.
+Give 15 seconds to check and revise both parts. Check that the X supports a helix, then check that 4 mm matches model 1 and that its closer rows mean a longer repeat. If someone measured along an arm of the X, ask them to mark the vertical distance between successive rows near the center and compare both predictions again. The rows run across the fiber direction. Measure the gaps parallel to the fiber direction on the plate. That spacing is inversely related to the repeat in the molecule. Photo 51 records scattered X-rays. Its spacings require calibration to give real lengths. Point to the drawing to distinguish the fiber from the diffraction record. The helical repeat is about 3.4 nm in B-form DNA. Diffraction across the fiber axis also constrains helix width. The X shape by itself leaves strand count, polarity, and base pairing open.
 
 === layout: section
 
@@ -215,12 +223,14 @@ Point to the repeated shape and the gaps between spots. Use the drawing to show 
 
 @body
 
-A and G are wide (two rings). C and T are narrow (one ring).
+*Two rings, wider* &rarr; A and G. *One ring, narrower* &rarr; C and T.
 
 - *Model A:* A-A, T-T, G-G, C-C
 - *Model B:* A-T, G-C
 
-Draw the rings for each pair. Cross out the model with pairs of different widths. Name two pairs that show the difference.
+- Draw the rings for each pair.
+- Cross out the model with unequal pair widths.
+- Name two pairs that show the difference.
 
 @speaker-notes
 
@@ -234,7 +244,7 @@ Give 45 seconds to draw and 45 seconds to compare. Working alone? Compare the wi
 
 ![Three model pairs share the same left sugar position. On the right, the T–T diamond falls short of the A–T guide and the A–A diamond goes beyond it. Each diamond marks carbon 1-prime of a sugar.](assets/lect18b-common_lecture-dna_structure_story/dna-base-pair-width-test.drawn.svg)
 
-With the left sugar fixed, compare the right diamonds. Only the pair with mixed ring sizes reaches the guide.
+Left sugar fixed. Compare right diamonds. Only A-T reaches the guide.
 
 @citation
 
@@ -252,11 +262,11 @@ Check the drawings from the previous slide. T–T is short in this pairing orien
 
 ![Adenine faces thymine and guanine faces cytosine. Solid lines show covalent bonds. Dotted lines link donor hydrogens to acceptor nitrogen or oxygen atoms. The sugars attach at the labeled C1-prime atoms.](assets/lect18b-common_lecture-dna_structure_story/dna-watson-crick-contact-atoms.drawn.svg)
 
-Count the dotted hydrogen bonds. For each one, which base supplies the H?
+Count the dotted hydrogen bonds. Which base supplies each H?
 
 => appear
 
-*A–T:* one H from each base. *G–C:* two H from G and one from C.
+*A-T* &rarr; 1 H from A + 1 from T. *G-C* &rarr; 2 H from G + 1 from C.
 
 @citation
 
@@ -272,10 +282,14 @@ Give students 20 seconds to count contacts and trace each H back to the N covale
 
 @body
 
-- An early Watson-Crick model put phosphates inside and bases outside.
-- Pauling and Corey proposed three strands, also with phosphates inside.
-- Crowding negatively charged phosphates together is chemically unfavorable. Franklin's measurements of water in DNA also favored phosphates on the outside.
-- The 1953 Watson-Crick model put two sugar-phosphate backbones outside and paired bases inside.
+{table-style=standard}
+| Model | Phosphates | Other Features |
+| --- | --- | --- |
+| Early Watson-Crick | Inside | Bases outside |
+| Pauling-Corey | Inside | Three strands |
+| Watson-Crick, 1953 | Outside | Two backbones, paired bases inside |
+
+*Why outside?* Negative phosphates repel. Franklin's water measurements also favor outside phosphates.
 
 @citation
 
@@ -315,11 +329,11 @@ Watson: [NCI/NIH](https://commons.wikimedia.org/wiki/File:James_Dewey_Watson.jpg
 
 @speaker-notes
 
-How was the structure of DNA determined?
+How was the structure of DNA determined? Point to the paired bases and then to the two sugar-phosphate backbones. The model fits independent evidence from base-pair chemistry and dimensions inferred from X-ray diffraction.
 
 @body
 
-Base pairs sit between two sugar-phosphate backbones. The model fits independent evidence from base-pair chemistry and dimensions inferred from X-ray diffraction. The sketch is not to scale.
+Paired bases inside. Two sugar-phosphate backbones outside. Scale omitted.
 
 ![Original double-helix schematic showing how composition, chemistry, and X-ray dimensions constrain a model](assets/lect18b-common_lecture-dna_structure_story/strand18-s44-b-dna-model.svg)
 
@@ -333,9 +347,9 @@ Watson and Crick (1953).
 
 @left
 
-- In 2004, Watson donated a double-helix model to Chicago's Museum of Science and Industry. He visited the museum growing up.
-- This animation shows the 12-bp B-DNA structure PDB 1BNA. It is separate from the museum model and the 1953 model.
-- Trace one strand. Find the wide and narrow grooves.
+- PDB 1BNA &mdash; 12 base pairs of B-DNA
+- Trace one strand.
+- Find the wide and narrow grooves.
 
 @right
 
@@ -345,16 +359,20 @@ Watson and Crick (1953).
 
 BIOL 301 rendering with Goodsell Oxillustrate. [PDB 1BNA](https://www.rcsb.org/structure/1BNA), CC0 1.0 coordinate data; Drew et al. (1981).
 
+@speaker-notes
+
+Watson visited Chicago's Museum of Science and Industry growing up and donated a double-helix model there in 2004. Here we're looking at a rendering of the 1981 crystal structure. Distinguish all three models by date.
+
 === layout: two-panels
 
 # Who Produced the Evidence?
 
 @left
 
-- Chargaff and colleagues measured base composition.
-- Franklin and Gosling made Photo 51. Wilkins showed it to Watson before publication.
-- Franklin's measurements in an MRC report also reached Cambridge through Max Perutz.
-- The 1962 Nobel Prize went to Watson, Crick, and Wilkins. Franklin died in 1958.
+- Chargaff and colleagues &rarr; base composition
+- Franklin and Gosling &rarr; Photo 51
+- Before publication &mdash; Wilkins showed Watson Photo 51. Franklin's MRC data reached Cambridge via Perutz.
+- 1962 Nobel &mdash; Watson, Crick, Wilkins. Franklin died in 1958.
 
 @right
 
@@ -370,7 +388,7 @@ Three papers in Nature, April 25, 1953:
 
 @speaker-notes
 
-Watson and Crick acknowledged that unpublished results helped them. They did not name Photo 51. These exchanges show how evidence reached Cambridge. Leave the question of permission open. For after-class reading, use the three 1953 papers and the historical analysis.
+Franklin's measurements reached Cambridge through an MRC report shared by Max Perutz. Watson and Crick acknowledged that unpublished results helped them. They did not name Photo 51. These exchanges show how evidence reached Cambridge. Leave the question of permission open. For after-class reading, use the three 1953 papers and the historical analysis.
 
 === layout: section
 
@@ -443,19 +461,19 @@ The DNA strands run in opposite directions. Which sequence, written 5&prime; to 
 
 @body
 
-Choose one pair of complementary strands from the last problem. Draw them lined up. Label all four ends. Add a 5&prime; to 3&prime; arrow to each strand.
-
-We will use those opposite arrows when we ask how a cell copies DNA.
+- Choose a complementary pair from the last problem.
+- Line up the strands. Label all four ends.
+- Draw a 5&prime; to 3&prime; arrow on each strand.
 
 @speaker-notes
 
-Ask students to keep this drawing through the break. If both arrows point the same way, have the student point to 5' and then trace toward 3' on each strand. For practice use Unit 3, page 39.
+Ask students to keep this drawing through the break. We'll use those opposite arrows when we ask how a cell copies DNA. If both arrows point the same way, have the student point to 5' and then trace toward 3' on each strand. For practice use Unit 3, page 39.
 
 === layout: subsection
 
 # Historical Reading
 
-=== layout: one-panel
+=== layout: reference
 
 # Read the Original Claims
 
@@ -493,13 +511,13 @@ hidden: true
 
 @body
 
-What does each observation tell us about DNA's structure?
+What does each observation tell us about DNA?
 
-- Near equality of A with T and G with C in each sample.
-- The X-shaped diffraction pattern from B-form DNA.
-- A width of about 2 nm and bases of two sizes.
+- A &asymp; T and G &asymp; C within each sample
+- X-shaped diffraction pattern from B-DNA
+- Width about 2 nm, bases of two sizes
 
-Use a separate reason for each. Practice on Unit 3, page 39.
+Give one reason for each. Practice on Unit 3, page 39.
 
 @speaker-notes
 
@@ -511,9 +529,9 @@ Check the reasoning. Base counts support complementary pairs. The X supports a h
 
 @body
 
-- Base composition varies by species. Chargaff measured near matches for A and T and for G and C. The paired model gives exact matches.
-- The X in Franklin and Gosling's Photo 51 supported a helix. Pairing a purine with a pyrimidine keeps its width even. The strands run in opposite directions.
-- Watson, Crick, and Wilkins received the 1962 Nobel Prize. Franklin died in 1958.
+- Base composition varies across species. Chargaff found A &asymp; T and G &asymp; C. Pairing predicts exact equality.
+- The X in Franklin and Gosling's Photo 51 supports a helix. Purine-pyrimidine pairs keep an even width. The strands run in opposite directions.
+- 1962 Nobel Prize &mdash; Watson, Crick, and Wilkins. Franklin died in 1958.
 
 === layout: theend
 

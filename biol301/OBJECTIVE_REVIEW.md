@@ -1,122 +1,107 @@
 # BIOL 301 learning objective review
 
-BIOL 301 is ambitious at the level of a third general biology course. Students use molecular models
-to predict changes, compare plausible mechanisms against data, and explain which observations
-support a claim. All 63 academic slide decks ask for work at that level and plan at least one
-full live check. The planned routes give students a chance to demonstrate every part of each
-objective and receive feedback in 15 of the 63 decks. Across all decks, that opportunity covers
-157 of 235 printed objectives. Checks cover only part of another 77 or leave the feedback unclear,
-and one objective is assigned for study.
+BIOL 301 asks for the kind of reasoning that makes a third general biology course ambitious.
+Students predict what a change will do, trace the mechanism that explains it, and decide which
+observations support the claim. All 63 academic decks include work at that level. Across the
+25 lecture meetings, the Spring 2027 routes give students a scheduled opportunity to demonstrate
+every clause of all 235 printed objectives and receive feedback.
 
 ## What the review covers
 
-The review follows 63 academic masters across 25 lecture days. The baseline had 234 objective
-bullets and 2,547 physical slides, including 22 hidden slides. The current count is 235 bullets.
-22D adds a separate A-site prediction. In 11C, the full glycolysis sequence is marked for study
-while the ATP and NADH ledger, electron transfer, and PFK regulation are checked live.
+The archived baseline counted 234 objective bullets and 2,547 physical slides, including 22 hidden
+slides. The first alignment added one printed objective in 22D for the A-site prediction. This
+pass schedules live checks for the 77 previously Partial objectives and the 11C glycolysis
+objective previously assigned for study.
 
-Each objective gets one rating. The unit reviews give the teaching, response, and feedback slide
-numbers where available and identify the part of a multi-part bullet still to be demonstrated.
-Slide numbers are physical ordinals, including hidden slides. Use the planned live route to
-interpret those numbers, especially where the guide calls for a jump or oral feedback.
-[Spring 2027 teaching guide](SPRING_2027_TEACHING_GUIDE.md)
+| Rating | Evidence | Archived baseline | First alignment | Spring 2027 route |
+| --- | --- | ---: | ---: | ---: |
+| Checked | Students respond in class to every clause of the taught objective before receiving feedback. | 83 | 157 | 235 |
+| Partial | A check covers some clauses, or the feedback is unclear or missing. | 113 | 77 | 0 |
+| Explained | The material is taught in class without an aligned student response. | 32 | 0 | 0 |
+| Study | Evidence comes from study or practice, with insufficient live instruction for the full objective. | 5 | 1 | 0 |
+| Gap | The deck provides insufficient teaching for the objective. | 1 | 0 | 0 |
+| Total | Printed objective bullets | 234 | 235 | 235 |
 
-The unit reviews include 77 optional instructor questions with short keys beside the Partial
-ratings. Select **Partial** under **Status** in `output/biol301_lecture_alignment.html` to
-find lectures with these questions. The ratings describe the scheduled route.
+**On target** means the depth of a deck's tasks fits the course. The baseline rated 46 decks On
+target, 13 Stretch, and 4 Focus. The current review rates all 63 On target. One demanding problem
+can establish a deck's level. To rate a whole objective Checked, the review traces each clause
+from instruction to a student response and feedback.
 
-| Rating | Evidence | Baseline | Current |
-| --- | --- | ---: | ---: |
-| Checked | Students respond in class to every clause of the taught objective before receiving feedback. | 83 | 157 |
-| Partial | A check covers some clauses, or the feedback is unclear or missing. | 113 | 77 |
-| Explained | The material is taught in class without an aligned student response. | 32 | 0 |
-| Study | Evidence comes from study or practice, with insufficient live instruction for the full objective. | 5 | 1 |
-| Gap | The deck provides insufficient teaching for the objective. | 1 | 0 |
-| Total | Printed objective bullets | 234 | 235 |
+| Unit | Decks | Objectives checked live | Newly checked | Lecture index and evidence |
+| --- | ---: | ---: | ---: | --- |
+| 1. Chemistry, cells, and membranes | 18 | 74 | 34 | [Unit 1](objective_review/UNIT_1.md#unit-lecture-index) |
+| 2. Energetics, metabolism, and signaling | 18 | 69 | 20 | [Unit 2](objective_review/UNIT_2.md#unit-lecture-index) |
+| 3. Molecular genetics and applications | 27 | 92 | 24 | [Unit 3](objective_review/UNIT_3.md#unit-lecture-index) |
 
-Deck-level ratings describe the work students are asked to do. **On target** means the task depth
-fits the course. **Stretch** means the deck could ask students for more. **Focus** means the material
-needs tighter scope or more scaffolding. The baseline had 46 On target, 13 Stretch, and 4 Focus. The
-current review rates all 63 On target. A single live task can meet the course level while leaving
-other parts of the same objective open.
+The 78 new opportunities span 48 decks. Feedback is spoken for 34, appears on a click for 24
+(including clicks that lift a cover), and follows on a later slide for 20. Some checks reuse
+existing prompts or slides. The totals count objective opportunities, and the schedule budgets
+shared activity time once. The unit reviews locate instruction, student response, and feedback by
+physical slide number, counting hidden slides. The timed guide shows when to jump and where
+students respond before the key. [Spring 2027 teaching guide](SPRING_2027_TEACHING_GUIDE.md)
 
-| Unit | Decks | Checked | Partial | Study | Lecture index and evidence |
-| --- | ---: | ---: | ---: | ---: | --- |
-| 1. Chemistry, cells, and membranes | 18 | 40 | 34 | 0 | [Unit 1](objective_review/UNIT_1.md#unit-lecture-index) |
-| 2. Energetics, metabolism, and signaling | 18 | 49 | 19 | 1 | [Unit 2](objective_review/UNIT_2.md#unit-lecture-index) |
-| 3. Molecular genetics and applications | 27 | 68 | 24 | 0 | [Unit 3](objective_review/UNIT_3.md#unit-lecture-index) |
+Students see short labels, figures, and questions. The speaker notes carry the walkthrough,
+response time, and debrief cues. All live teaching stays on its planned route. The native
+reference layout marks 90 study slides, up from 31.
 
 ## What to listen for
 
-- **06C, microscopy.** The live cilia comparison at slides 33&ndash;35 distinguishes surface views
-  from internal sections. The three-way light, SEM, and TEM comparison is in practice p. 11.
-  Listen for students to name the information each instrument supplies and its limit. A live
-  specimen points toward light microscopy, a surface view toward SEM, and an internal section
-  toward TEM. [06C objective evidence](objective_review/UNIT_1.md#lecture-06c)
-- **12B, respiration.** Slide 6 checks what leaves pyruvate oxidation, and slide 7 shows citrate
-  formation and acceptor regeneration. The live response stops short of connecting the steps.
-  Listen for students to trace the two-carbon acetyl group into citrate by joining a four-carbon
-  acceptor and to explain that the acceptor is regenerated so the cycle can turn again.
-  [12B objective evidence](objective_review/UNIT_2.md#lecture-12b)
-- **26C, particle evidence.** Slides 9&ndash;10 check that the capsid model supports a claim about
-  architecture. Listen for students to name what would support the two separate claims left open
-  by the image, such as genome identification data for genome type and documented infection
-  evidence for a host. [26C objective evidence](objective_review/UNIT_3.md#lecture-26c)
+- **02C7, water in xylem.** Look for a trace that stops at the air gap in B and labels adhesion at
+  the wet walls. If students think stickier walls could carry the leaf's pull across the gap,
+  ask which change restores the pull, making the walls stickier or filling the gap with water.
+  Have them stop their trace at the gap and mark where adhesion still helps. The handout jumps
+  to this question at `#check-02c-2`. [02C objective evidence](objective_review/UNIT_1.md#lecture-02c)
+- **11C95&ndash;96, glycolysis.** Students use all 11 molecule names to trace the ten reactions
+  live in the final five minutes of the 45-minute block. If their diagrams send both branches
+  through step 5, circle the GAP made directly at step 4. Have students erase that extra step 5
+  arrow and follow both three-carbon tags through steps 6&ndash;10 to two pyruvates. The earlier
+  PFK, redox, and ATP ledger checks stay in the route. The handout jumps to Rebuild Glycolysis
+  at `#check-11c-1`. Detailed structures remain for study.
+  [11C objective evidence](objective_review/UNIT_2.md#lecture-11c) |
+  [Draw the Glycolysis Pathway](practice/visual_checks.html.in#practice-11c-29)
+- **22D18, Glowzyme activity.** If a student reads C's zero dye as evidence that no chain was
+  made, ask which record can carry the zero, the chain sketch or the assay table. Point to the
+  released chain ending in Ser on 22D4 and to C and the blank at 0 nmol on 22D18. Have students
+  revise the claim to match the assay. If that distinction is clear, ask what comparing the
+  intact masses of C and the reference could establish.
+  [22D objective evidence](objective_review/UNIT_3.md#lecture-22d)
 
-**11C is the sole Study bullet.** Slides 18 and 21 show both phases of glycolysis. The live
-responses trace selected steps, predict PFK activity with a two-site model, identify GAP as the
-electron donor and NAD&#8314; as the acceptor, and balance an ATP and NADH ledger. For the full
-sequence, slide 29 assigns the study route. Draw and label all 11 molecules independently on
-slide 95, showing their order and the DHAP-to-GAP branch. Check the order and branch on slide 96,
-match the structures on slides 97&ndash;99, then check the drawings against the keys on slides
-100&ndash;102. [11C objective evidence](objective_review/UNIT_2.md#lecture-11c) |
-[Draw the Glycolysis Pathway](practice/visual_checks.html.in#practice-11c-29)
-
-The evidence comes from slide sources, notes, and planned routes. Establishing actual delivery
-time and student mastery requires classroom evidence. In a shortened class, the guide preserves
-the response and feedback together and drops a supporting example. A study or practice task can
-give students another opportunity to demonstrate a clause. A closing slide can reinforce an
-explanation.
-[Spring 2027 teaching guide](SPRING_2027_TEACHING_GUIDE.md)
+The review documents planned opportunities from the slide sources, notes, and timed routes.
+Classroom delivery, timing, and student mastery require classroom evidence.
 
 ## Translation to cell counts
 
-1. **22C, set up the A-site decision.** At slides 46&ndash;49, students predict what stays attached
-   if cleavage fails. The UAA example shows that a release factor recognizes the stop in A and
-   that water breaks the link to the P-site tRNA. After the break, use the 5-minute calculation
-   at slides 56&ndash;57, then jump to slide 70 and carry the A-site choice into 22D.
+The 45-minute route after the break goes from **22C to 22D to 22E**.
+
+1. **22C, 5 minutes after the break.** Before the break, slides 46&ndash;49 show the release
+   factor reading UAA in A and water breaking the link to the P-site tRNA. After the calculation
+   at slides 56&ndash;57, jump to slide 70 and carry the A-site choice into 22D.
    [22C objective evidence](objective_review/UNIT_3.md#lecture-22c)
-2. **22D, follow the same change through the dye assay.** The prediction on slide 3 and the
-   illustrated answer on slide 4 keep the ribosome in the same position. Students can track Ser
-   in both chains and see where Trp is added. In the Glowzyme reference, UGG recruits Trp-tRNA
-   and the chain transfers to Trp. In variant C, UAG recruits a release factor and water frees
-   the chain ending in Ser. Keep that UGG-to-UAG change visible through the coding-DNA
-   alignment and peptide comparison at slides 5&ndash;8 and the dye prediction and reveal at
-   slides 17&ndash;18. The A-site model identifies where the chain ends. With equal molar amounts
-   under the same conditions, C and the blank each yield 0 nmol of dye at one minute, while the
-   reference yields 8 nmol. That comparison supplies evidence for C's blank-level activity under
-   the tested conditions. On slide 19, ask what to count in a cell population, then jump from 19
-   to 40 for the close. The after-break 22D route takes an estimated 17 minutes. Slides
-   20&ndash;39, including the BPQ at 26, are for study.
+2. **22D, 17 minutes.** At slides 3&ndash;4, UGG recruits Trp-tRNA in the reference and UAG
+   recruits a release factor in C, releasing the chain ending in Ser. Follow that change through
+   the coding DNA and peptide comparison at slides 5&ndash;8. At slides 17&ndash;18, equal molar
+   amounts of C and the reference yield 0 and 8 nmol of dye in one minute, respectively. C's
+   activity matches the blank under these conditions. Ask what events to count in a cell
+   population on slide 19, then jump to slide 40. Slides 20&ndash;39, including the BPQ at 26,
+   stay available for study.
    [22D objective evidence](objective_review/UNIT_3.md#lecture-22d) |
    [What Enters the A Site?](practice/visual_checks.html.in#practice-22d-3)
-3. **22E, apply the measurement distinction.** In the independent epithelial-cell case on
-   slides 3&ndash;4, both dishes add eight cells by division. Dish A loses eight and ends at 100.
-   Dish B loses two and ends at 106. Ask students to name the measurement that explains the
-   difference. Use the same distinction between additions and losses when interpreting the
-   cell-count graph later in the deck. [22E objective evidence](objective_review/UNIT_3.md#lecture-22e)
+3. **22E, 23 minutes.** Both dishes in the separate epithelial-cell case add eight cells by
+   division. A loses eight and ends at 100. B loses two and ends at 106. Ask which measurement
+   explains the difference and use the same reasoning when reading the later cell-count graph.
+   [22E objective evidence](objective_review/UNIT_3.md#lecture-22e)
 
-The after-break route budgets 5 minutes for 22C, 17 for 22D, and 23 for 22E, which fills the
-planned 45 minutes. If 2 minutes behind after 22D8, go 8 &rarr; 10 &rarr; 14 and leave 9 and
-11&ndash;13 for study. Spend 1 minute revisiting the 04E23 HbS contact, including the 15/15/5-second
-question on how Glu-to-Val changes the contact. Keep the full peptide task, assays, and the close
-on 19 and 40. [Spring 2027 teaching guide](SPRING_2027_TEACHING_GUIDE.md)
+If two minutes behind at 22D8, go 8 &rarr; 10 &rarr; 14. On 22D10, spend one minute revisiting
+the 04E23 HbS contact, including 15/15/5 seconds to write, compare, and revise how Glu-to-Val
+changes the contact. Keep the full peptide task, assays, and slides 19 and 40.
+[Spring 2027 teaching guide](SPRING_2027_TEACHING_GUIDE.md)
 
 ## General biology level
 
-Campbell Biology, 12th edition, and OpenStax Biology 2e provide reference points for the level of
-reasoning. The comparisons match tasks by the judgment students make. The chapter crosswalk and
-the course reading map give the chapter relationships and assigned sections.
+The BIOL 301 syllabus sets the scope and order. Campbell Biology, 12th edition, and OpenStax
+Biology 2e benchmark the level of reasoning. The comparisons below match tasks by the judgment
+students make. The chapter crosswalk relates the books, and the reading map gives the assigned
+OpenStax sections.
 [Chapter crosswalk](GENERAL_BIOLOGY_CHAPTER_MAPPING.md) |
 [Spring 2027 reading map](practice/SPRING_2027_READING_MAP.md)
 
@@ -138,7 +123,8 @@ the course reading map give the chapter relationships and assigned sections.
 | [24B](objective_review/UNIT_3.md#lecture-24b) / [24C](objective_review/UNIT_3.md#lecture-24c) | Predict operon output from nutrient cues. In a separate model, predict transcription from enhancer access and activator requirements. | Campbell Concept Check 18.1, p. 370, and the reporter-data exercise, p. 376. OpenStax &sect;&sect;16.1&ndash;16.4, Ch. 16 Q25&ndash;26 and Q30&ndash;32. |
 | [26B](objective_review/UNIT_3.md#lecture-26b) / [26C](objective_review/UNIT_3.md#lecture-26c) | Classify structural features from particle evidence and identify which claims about genomes or hosts remain open. | Campbell Figs. 19.2&ndash;19.3 and Concept Check 19.1, pp. 399&ndash;401. OpenStax &sect;&sect;21.1&ndash;21.2, Ch. 21 Q22 and Q24. |
 
-Four local textbook collections also supplied specific ideas used in the decks.
+Four textbook collections, linked locally under `biol301/old/`, also supplied specific ideas
+used in the decks.
 
 - **General biology.** George B. Johnson, *The Living World*, 3rd ed. (2002), &sect;4.1,
   Fig. 4.2. Surface area grows more slowly than volume as a cell increases in size. 06B uses
@@ -159,10 +145,25 @@ Four local textbook collections also supplied specific ideas used in the decks.
 
 ## Local teaching materials
 
-- Instructor review and lecture navigation in `output/biol301_lecture_alignment.html`.
-- Instructor walkthrough of the mutation sequence in `output/biol301_22d.html`.
-- The student visual checks include 92 exercises, with 91 drawn from 57 academic decks and one
-  standalone cAMP exercise. Open `output/biol301_visual_checks/index.html` to use the packet
-  offline. Find 57 editable SVGs in `output/biol301_visual_checks/editable-figures.zip`.
-  [Editable student packet source](practice/visual_checks.html.in)
+- **Instructor review.** Open `output/biol301_lecture_alignment.html` offline and choose a
+  method under **New check delivery** to find prompts, keys, timing, and slide evidence. The
+  reader includes 31 figures. Use the instructor skim at `output/biol301_lecture_visuals.html`
+  to see selected projected slides, figures, and earlier slide text.
+  The [Standalone visual comparison](objective_review/lecture_visuals.html.in) is a snapshot of
+  17 examples, including eight before/after comparisons. The mutation walkthrough is in
+  `output/biol301_22d.html`.
+- **Student lecture questions.** Open `output/biol301_lecture_questions.html` offline for all
+  78 new questions and revealable answers with revision cues. The handout includes 25 figures.
+  Ten original illustrations for the new checks appear across the live-check and projection
+  updates.
+  [Editable lecture questions](practice/lecture_questions.html.in)
+- **Other student practice.** The reading map points to 63 separate practice cases, one per deck.
+  The visual-check packet has 92 exercises, with 91 from 57 decks and one standalone cAMP
+  exercise. Open it offline at `output/biol301_visual_checks/index.html` and find 57 editable SVGs in
+  `output/biol301_visual_checks/editable-figures.zip`.
+  [Reading map](practice/SPRING_2027_READING_MAP.md) |
+  [Editable visual-check packet source](practice/visual_checks.html.in)
+- **Thursday figures.** Open `output/biol301_thursday_figures.html` offline or print the
+  question-only packet at `output/pdf/biol301_thursday_figures.pdf`.
+  [Editable Thursday figure questions](practice/thursday_figures.html.in)
 - Course artwork and figure provenance in `output/biol301_artwork/index.html`.

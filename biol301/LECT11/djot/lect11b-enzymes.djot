@@ -18,11 +18,11 @@ color-theme: genetics
 
 @body
 
-- Compare the activation barrier and &#916;G for the same reaction with and without an enzyme.
-- Identify where a substrate binds. Explain how the active site helps catalyze the reaction.
+- Compare the activation barrier and &#916;G for one reaction with and without an enzyme.
+- Identify the active site where the substrate binds. Explain how it helps catalysis.
 - Predict how changes in temperature and pH affect enzyme activity.
-- Explain how allosteric regulators can increase or decrease enzyme activity.
-- Use enzyme rate data to identify an inhibition pattern. What evidence would locate the inhibitor's binding site?
+- Explain how allosteric regulators raise or lower activity.
+- Use rate data to identify an inhibition pattern. Propose binding-site evidence.
 
 @citation
 
@@ -36,12 +36,13 @@ OpenStax, _Biology 2e_, section 6.5.
 
 ![A pale Siamese cat has a dark face, ears, forelimb, and tail](assets/lect11b-enzymes/siames-gata-anuprieto-original.jpg)
 
-Cooler body regions develop darker coat color.
+Cooler regions grow darker fur.
 
 @right
 
-- Why are the cooler regions darker? Write a possible enzyme explanation.
-- Think for 1 minute. Compare or revise solo for 1 minute.
+Why are the cooler regions darker?
+
+Write one possible enzyme explanation.
 
 @citation
 
@@ -49,7 +50,7 @@ AnuPrieto, "Siamés gata," Wikimedia Commons, CC BY-SA 4.0. https://commons.wiki
 
 @speaker-notes
 
-Take a prediction first. Ask what evidence would link temperature, enzyme activity, and pigment. The photo alone cannot establish that link.
+Give 1 minute to think and write and 1 minute to compare or revise solo. Take a prediction first. Ask what evidence would link temperature, enzyme activity, and pigment. The photo alone cannot establish that link.
 
 === layout: one-panel
 hidden: true
@@ -83,7 +84,9 @@ Part 2: Enzymes
 
 @right
 
-Model assay (µmol product/min). Same enzyme, pH, and temperature. One dose of X.
+Model initial rates (µmol product/min)
+
+Fictional assay. Same enzyme, pH, and temperature. One dose of X.
 
 {table-style=standard}
 | Substrate concentration | No X | With X |
@@ -91,8 +94,7 @@ Model assay (µmol product/min). Same enzyme, pH, and temperature. One dose of X
 | 1 mM | 60 | 30 |
 | 10 mM | 90 | 78 |
 
-- Write a claim (1 min). Compare or revise solo (1 min).
-- Compare X's effect at 1 and 10 mM.
+What inhibition pattern fits? Support it with both rows.
 
 @citation
 
@@ -100,7 +102,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Take a written claim before discussion. Ask students to compare the decrease relative to the no-X rate in each row.
+Give 1 minute to write a claim and 1 minute to compare or revise solo. Take a written claim before discussion. Ask students to compare the decrease relative to the no-X rate in each row.
 
 === layout: big-image
 
@@ -110,7 +112,7 @@ Take a written claim before discussion. Ask students to compare the decrease rel
 
 @caption
 
-*Feedback:* X lowers the rate by half at 1 mM and about 13% at 10 mM. Weaker inhibition at higher substrate fits competition. Locating X requires binding evidence.
+X cuts the rate by 50% at 1 mM substrate and about 13% at 10 mM. The smaller drop fits competition. Locating X takes binding evidence.
 
 @speaker-notes
 
@@ -122,8 +124,9 @@ Ask students to revise their claim. At 10 mM, compare the 12-unit drop with the 
 
 @body
 
-- Can these rates tell you where X binds?
-- Name a separate binding experiment that could test the active-site model.
+Do the rates locate X?
+
+Propose a binding experiment to test the active-site model.
 
 @speaker-notes
 
@@ -143,9 +146,11 @@ The table does not locate X. A binding or structural assay could test whether X 
 
 @body
 
-- [Substrate]{underline=true} &#8211; a molecule ([reactant]{color=red}) acted on by an [*enzyme*]{color=purple}
+[Substrate]{underline=true} &#8211; [reactant]{color=red} acted on by an [*enzyme*]{color=purple}
 
-Maltase breaks maltose into glucose. Which molecule is the substrate?
+Maltose &#8594; glucose (maltase)
+
+Which molecule is the substrate?
 
 @speaker-notes
 
@@ -165,7 +170,7 @@ Maltose is the substrate, maltase is the enzyme, and glucose is the product.
 | Term | Meaning |
 | --- | --- |
 | Substrate | Reactant acted on by an enzyme |
-| Enzyme | Usually a protein that catalyzes a chemical reaction |
+| Enzyme | Biological catalyst, usually a protein |
 | Ribozyme | Catalytic RNA |
 
 === layout: section
@@ -178,9 +183,9 @@ Maltose is the substrate, maltase is the enzyme, and glucose is the product.
 
 @body
 
-The active site is the part of an enzyme where a substrate binds and reacts.
+*Active site* &#8211; where substrate binds and reacts
 
-Sketch maltase with maltose bound. Predict what is released.
+Sketch maltose bound to maltase. What is released?
 
 @speaker-notes
 
@@ -194,7 +199,7 @@ Maltose is the substrate. It binds at maltase's active site. Maltase hydrolyzes 
 
 @caption
 
-Where does maltose bind? What products leave? What can the enzyme do next?
+Where does maltose bind? What leaves? What comes next?
 
 @speaker-notes
 
@@ -245,7 +250,9 @@ Binding alone does not mean a reaction occurs. Cofactors can be inorganic ions o
 
 @caption
 
-Sucrase hydrolyzes sucrose to glucose and fructose. The cycle shows sucrase ready to act again after the products leave.
+Sucrose + water &#8594; glucose + fructose (sucrase)
+
+Products leave. Sucrase can act again.
 
 
 === layout: section
@@ -258,10 +265,10 @@ Sucrase hydrolyzes sucrose to glucose and fructose. The cycle shows sucrase read
 
 Which of the following is true of enzymes?
 
-- A) Enzyme function is increased if the 3D structure or conformation of an enzyme is altered.
-- B) Enzyme function is independent of physical and chemical environmental factors such as pH and temperature.
-- C) Enzymes increase the rate of chemical reaction by lowering activation energy barriers.
-- D) Enzymes increase the rate of chemical reaction by providing activation energy to the substrate.
+- A) Any change in an enzyme's shape increases its activity.
+- B) Enzyme activity is independent of pH, temperature, and other environmental factors.
+- C) Enzymes speed reactions by lowering the activation energy.
+- D) Enzymes speed reactions by supplying activation energy to the substrate.
 
 @answer
 
@@ -281,7 +288,7 @@ Complete glucose oxidation has standard &#8710;G&#176;&#8242; = -686 kcal/mol gl
 
 @answer
 
-[Answer\: A.]{color=red} Negative &#8710;G can coexist with a high barrier.
+[Answer\: A.]{color=red} Negative &#8710;G, high barrier.
 
 @speaker-notes
 
@@ -293,9 +300,15 @@ The negative &#8710;G means glucose oxidation releases free energy. It still has
 
 @body
 
-- Activation barrier: the free-energy rise from reactants to the transition state. The transition state is the pathway's highest point.
-- Net free-energy change (&#8710;G): the difference between product and reactant free energies.
-- The barrier describes the peak above the reactants. &#8710;G describes the difference between the endpoints. An enzyme lowers the barrier, not the net change.
+{table-style=standard}
+| Quantity | Read from the profile |
+| --- | --- |
+| Activation barrier | Reactants to highest point (transition state) |
+| Net change (&#8710;G) | Product free energy minus reactant free energy |
+
+@speaker-notes
+
+Compare the vertical distance from the reactants to the transition state with the signed difference between endpoints. An enzyme lowers the barrier. The starting and ending free energies stay fixed.
 
 === layout: one-panel
 
@@ -312,7 +325,10 @@ The negative &#8710;G means glucose oxidation releases free energy. It still has
 
 @body
 
-- *Enzymes lower the activation-energy barrier (E~A~) without changing the overall free-energy difference (&#8710;G).*
+With an enzyme
+
+- Lower activation barrier (E~A~)
+- Same net free-energy change (&#8710;G)
 
 === layout: one-panel
 
@@ -354,11 +370,13 @@ Reaction: Delta G = -20 kcal/mol. If enzyme amount doubles, what is Delta G?
 
 @right
 
-In the energy diagram, which lettered change is the same for both the [enzyme-catalyzed]{color=orange} and [uncatalyzed]{color=blue} reactions?
+Which letter shows the same change on both paths?
+
+[Enzyme-catalyzed]{color=orange} and [uncatalyzed]{color=blue}
 
 => appear
 
-- [Answer\: C]{color=red}. Both reactions have the same starting and ending free energies. Their free-energy change is the same. The enzyme lowers the activation barrier.
+- [Answer\: C]{color=red}. Same endpoints and &#8710;G. Lower catalyzed peak.
 
 === layout: one-panel
 
@@ -368,7 +386,7 @@ In the energy diagram, which lettered change is the same for both the [enzyme-ca
 
 ![Product accumulates rapidly with enzyme and slowly without it, reaching a similar plateau](assets/lect11b-enzymes/product-formation.drawn.svg)
 
-In this model, the enzyme speeds product formation. Both curves approach a similar plateau.
+With enzyme. Steeper rise, similar plateau in this model.
 
 === layout: two-over-one-panels
 
@@ -384,8 +402,12 @@ In this model, the enzyme speeds product formation. Both curves approach a simil
 
 @bottom
 
-- An enzyme *does not change equilibrium*. Equilibrium depends on the difference in free energy between reactants and products.
-- Enzymes help reactants reach the transition state. Enzymes catalyze nearly every cellular reaction.
+- Lower barrier &#8594; faster approach to equilibrium
+- Same &#8710;G and equilibrium
+
+@speaker-notes
+
+Use the paired plots to connect the easier path to the transition state with faster product formation. Nearly all cellular reactions are enzyme-catalyzed. At the same conditions the equilibrium ratio stays fixed. It depends on the standard free-energy difference.
 
 === layout: big-image
 
@@ -395,11 +417,11 @@ In this model, the enzyme speeds product formation. Both curves approach a simil
 
 @caption
 
-*Substrate binding:* A substrate binds at the active site to form an enzyme-substrate complex. The right panel shows the bound substrate.
+Substrate binds at the active site &#8594; enzyme–substrate complex (right)
 
 === layout: two-panels
 
-# *Catalysis in the Active Site*
+# *Two Sucrases, One Substrate*
 
 @left
 
@@ -407,12 +429,20 @@ In this model, the enzyme speeds product formation. Both curves approach a simil
 
 @right
 
-- In an enzymatic reaction, the substrate binds to the active site of the enzyme
-- The active site can lower an E~A~ barrier by
-  - Orienting substrates correctly
-  - Straining substrate bonds
-  - Providing a favorable microenvironment
-  - Covalently bonding to the substrate
+- A. Catalytic group near the marked bond
+- B. Same group farther away
+
+Equal bound sucrose. All else equal.
+
+Point to and name the binding site.
+
+Which makes product faster? Explain using the activation barrier.
+
+@speaker-notes
+
+Read the drawing aloud for sucrase A. Describe the cleft with sucrose seated in it and point out the marked bond. Give 25 seconds to locate and name the binding pocket and write a prediction with a reason, then 20 seconds to compare or check solo.
+
+Use 30 seconds to debrief. Sucrose binds in the active site. In A, the catalytic group can assist hydrolysis at the target bond, so the bound substrate reaches the transition state over a lower barrier. A makes product faster from the same amount of bound sucrose. Give 15 seconds to revise the explanation linking position and rate. As the cycle advances, name other possible catalytic contributions, including bond strain, the local chemical environment, and transient covalent intermediates.
 
 === layout: one-panel
 @body
@@ -449,7 +479,7 @@ In this model, the enzyme speeds product formation. Both curves approach a simil
 
 @right
 
-- Both temperature and pH affect the reaction rate of an enzyme
+Compare the rate peaks.
 
 
 === layout: one-panel
@@ -458,17 +488,31 @@ In this model, the enzyme speeds product formation. Both curves approach a simil
 
 @body
 
-- pH changes can affect enzyme activity and stability.
-- Each enzyme works best at its optimum pH.
-- pH changes can alter the ionization state of amino acid residues. This can affect the active site and binding.
+pH can shift charges at the active site.
+
+- Substrate binding can change.
+- Activity and stability can change.
+- Peak rate at the optimum pH
+
+@speaker-notes
+
+Explain how pH changes the ionization state of amino acid residues. The changed charges can affect substrate binding and catalysis. At some pH values the protein itself may be less stable. Compare the enzymes on the next graph to show why optima differ.
 
 === layout: one-panel
 
-# *What about Pepsin?*
+# *Which Tube Holds Pepsin?*
 
 @body
 
 ![Pepsin activity peaks near pH 2, while chymotrypsin peaks near pH 8](assets/lect11b-enzymes/pepsin-chymotrypsin-ph.drawn.svg)
+
+Only pH changes. At pH 8 &#8594; 2, X speeds up and Y slows. Name both enzymes. Predict both rate changes for fresh tubes at 2 &#8594; 8. Use the peaks.
+
+@speaker-notes
+
+Read the axes and the pH values at the two peaks. The tubes contain separate enzymes, and only pH changes in each assay. Give 25 seconds to identify X and Y and write both predictions for the reverse swap. Give 20 seconds to compare or check solo.
+
+Use 30 seconds to trace both curves aloud. From 8 to 2, pepsin moves toward its peak and speeds up, so X is pepsin. Chymotrypsin moves away from its peak and slows, so Y is chymotrypsin. With fresh samples from 2 to 8, X slows and Y speeds up. Give 15 seconds to mark the start and finish on each curve and revise a prediction. At the next figure, connect the pH effect to the titratable groups from the setup.
 
 === layout: big-image
 
@@ -478,7 +522,13 @@ In this model, the enzyme speeds product formation. Both curves approach a simil
 
 @caption
 
-*pH:* Each enzyme has an optimum. Many work best at pH 6-8. Pepsin peaks near pH 2. Some intestinal enzymes peak near pH 8.
+*Optimum pH* at the activity peak
+
+Pepsin near 2. Some intestinal enzymes near 8.
+
+@speaker-notes
+
+Many enzymes work best around pH 6–8. Compare that range with pepsin's acidic optimum and the higher optimum of some intestinal enzymes. Connect these different peaks to the charges and stability of each protein.
 
 === layout: one-panel
 
@@ -486,11 +536,13 @@ In this model, the enzyme speeds product formation. Both curves approach a simil
 
 @body
 
-- Temperature changes reaction rate and can damage enzymes.
-- Warming may speed catalysis while the enzyme remains intact.
-- High heat can denature the enzyme and reduce activity.
-- The measured optimum depends on the enzyme and assay.
-- Organisms in hot and cold habitats have enzymes adapted to their conditions.
+- Warming can speed an intact enzyme.
+- High heat can unfold it and lower activity.
+- Measured optimum depends on enzyme and assay.
+
+@speaker-notes
+
+Organisms in hot and cold habitats have enzymes adapted to those conditions. Compare the temperature at a peak with the time the enzyme spent at that temperature. Changing the assay can change the measured optimum.
 
 === layout: big-image
 
@@ -500,7 +552,7 @@ In this model, the enzyme speeds product formation. Both curves approach a simil
 
 @caption
 
-*Temperature effects:* Why the shark-fin shape?
+Why the shark-fin shape?
 
 === layout: two-panels
 
@@ -512,9 +564,13 @@ In this model, the enzyme speeds product formation. Both curves approach a simil
 
 @right
 
-- Warming increases how often substrates collide with active sites.
-- Thermal agitation can denature the protein
-- Each enzyme has an optimal temperature
+- Rising side. Faster catalysis.
+- Peak. Optimum in this assay.
+- Falling side. Thermal denaturation.
+
+@speaker-notes
+
+Warming increases molecular motion and can increase productive collisions while the protein remains intact. Thermal agitation can disrupt the folded protein at higher temperatures. Point to the rising and falling sides of the curve as students link the shapes to the mechanisms.
 
 === layout: one-panel
 
@@ -530,7 +586,11 @@ In this model, the enzyme speeds product formation. Both curves approach a simil
 
 ![One unfolded protein remains inactive while another can refold and restore its active site](assets/lect11b-enzymes/protein-refolding.drawn.svg)
 
-Heat can unfold proteins. Some proteins refold. Cooked egg albumen stays denatured.
+Cooled protein. Refolded or still unfolded?
+
+@speaker-notes
+
+Heat can unfold proteins. Some proteins refold and recover activity. Cooked egg albumen stays denatured and aggregated as it cools.
 
 === layout: big-image
 
@@ -540,7 +600,7 @@ Heat can unfold proteins. Some proteins refold. Cooked egg albumen stays denatur
 
 @caption
 
-*Did They Measure Cupincin's Activity at the Curve's Peak?* In B, each dot marks a tested temperature. Write or type your answer and one clue (60 s).
+Panel B, pH 4. Dots mark tested temperatures. Did they measure cupincin activity at the curve's peak? Write your answer and one clue.
 
 @citation
 
@@ -563,7 +623,9 @@ arrow: 82.8 28 85.9 14.5
 
 @caption
 
-*The 60 °C Dot Is Highest.* Cupincin was most active at 60 °C among the tested temperatures. The curve peaks to the left of that dot, where there's no measurement.
+Highest measured activity at *60 °C*
+
+Curve peak between 50 and 60 °C, with no dot
 
 @citation
 
@@ -587,16 +649,15 @@ Use 60 seconds for feedback and revision. Follow the arrow to the 60 °C dot and
 
 @top-right
 
-*Example enzyme response*
+*Illustration of enzyme activity*
 
 ![Temperature effect on enzyme activity](assets/lect11b-enzymes/temperature-optimum.drawn.svg)
 
 @bottom
 
-- The curve is an illustration, not measurements on this cat.
-- Point coloration involves a tyrosinase variant in melanin production.
-- This variant has less activity in warmer skin than in cooler skin.
-- Test the mechanism with an enzyme assay at different temperatures.
+- Cooler skin &#8594; more tyrosinase activity &#8594; more melanin
+- Warmer skin &#8594; less tyrosinase activity &#8594; less melanin
+- How would you test the enzyme at different temperatures?
 
 @citation
 
@@ -604,7 +665,7 @@ AnuPrieto, "Siamés gata," Wikimedia Commons, CC BY-SA 4.0. https://commons.wiki
 
 @speaker-notes
 
-Return to the opening predictions. Point coloration is a form of partial albinism. The graph illustrates a generic response, and the coat photo alone cannot establish the mechanism. Ask how an assay could test the effect of temperature on tyrosinase activity.
+Return to the opening predictions. Point coloration is a form of partial albinism involving a temperature-sensitive tyrosinase variant. The graph illustrates a generic response. Neither the illustration nor the coat photo is an assay of this variant. Ask how an assay could test the effect of temperature on tyrosinase activity.
 
 === layout: section
 
@@ -616,11 +677,13 @@ Return to the opening predictions. Point coloration is a form of partial albinis
 
 @body
 
-- A single enzyme molecule can catalyze thousands or more reactions a second.
-- Enzymes are unaffected by the reaction and are reusable.
-- Most metabolic enzymes can catalyze a reaction in both the forward and reverse direction.
-  - The actual direction depends on the relative concentrations of products and reactants.
-  - Enzymes catalyze reactions in the direction of equilibrium.
+- Regenerated each cycle
+- Some enzymes catalyze thousands of reactions per second.
+- Both directions possible. Concentrations determine net direction.
+
+@speaker-notes
+
+Many metabolic enzymes catalyze both directions. Compare the actual reactant and product concentrations with the equilibrium ratio to tell which direction wins. The enzyme changes the rate of approach to equilibrium.
 
 === layout: one-panel
 
@@ -628,10 +691,12 @@ Return to the opening predictions. Point coloration is a form of partial albinis
 
 @body
 
-- *Cofactors* are non-protein enzyme helpers
-- Cofactors may be inorganic (such as a metal in ionic form) or organic
-  - An organic cofactor is called a *coenzyme*
-  - Many vitamins are precursors of coenzymes
+*Cofactors* are nonprotein enzyme helpers.
+
+- Inorganic (e.g., metal ion)
+- Organic (coenzyme)
+
+Many coenzymes come from vitamins.
 
 === layout: one-panel
 
@@ -640,20 +705,20 @@ Return to the opening predictions. Point coloration is a form of partial albinis
 @body
 
 {table-style=standard}
-| Vitamin | Coenzyme(s) and role |
+| Vitamin | Coenzyme and role |
 | --- | --- |
-| B~1~ | TPP, ThTP, AThTP: aldehyde transfer |
-| B~2~ | FAD, FMN: electron transport |
-| B~3~ | NAD, NADP: electron transport |
-| B~5~ | CoA: acyl transfer |
-| B~6~ | PLP, PMP: amine transfer |
-| B~7~ | Biotin: CO~2~ transfer |
-| B~9~ | THF: carbon transfer |
-| B~12~ | MeB~12~, adoB~12~: methyl transfer, cyanide removal |
+| B~1~ | TPP (aldehyde transfer) |
+| B~2~ | FAD, FMN (electron transfer) |
+| B~3~ | NAD, NADP (electron transfer) |
+| B~5~ | CoA (acyl transfer) |
+| B~6~ | PLP, PMP (amino-group transfer) |
+| B~7~ | Biotin (CO~2~ transfer) |
+| B~9~ | THF (one-carbon transfer) |
+| B~12~ | MeB~12~ (methyl transfer), AdoB~12~ (rearrangement) |
 
 @speaker-notes
 
-Coenzyme names for reference. B1: thiamine pyrophosphate (TPP), thiamine triphosphate (ThTP), and adenosine thiamine triphosphate (AThTP). B2: flavin adenine dinucleotide (FAD) and flavin mononucleotide (FMN). B3: nicotinamide adenine dinucleotide (NAD) and nicotinamide adenine dinucleotide phosphate (NADP). B5: coenzyme A (CoA). B6: pyridoxal phosphate (PLP) and pyridoxamine phosphate (PMP). B9: tetrahydrofolate (THF). B12: methyl-, cyano-, and hydroxocobalamin, including methylcobalamin (MeB12) and adenosylcobalamin (adoB12). Use the table to match each vitamin to its role.
+Use the table to match vitamins to coenzymes and their roles. TPP is thiamine pyrophosphate. FAD and FMN are flavin adenine dinucleotide and flavin mononucleotide. NAD and NADP are nicotinamide adenine dinucleotide and its phosphate form. CoA is coenzyme A. PLP and PMP are pyridoxal phosphate and pyridoxamine phosphate. THF is tetrahydrofolate. Methylcobalamin (MeB12) carries a methyl group in methionine synthesis. Adenosylcobalamin (AdoB12) supports rearrangement of methylmalonyl-CoA to succinyl-CoA.
 
 === layout: one-panel
 hidden: true
@@ -685,7 +750,7 @@ The amounts and Daily Values come from the label. Values are per tablet. The con
 
 @top-left
 
-- Enzyme inhibitors interact with enzymes and slow their reaction rates.
+Inhibitor binds &#8594; slower product formation
 
 @top-right
 
@@ -693,7 +758,7 @@ The amounts and Daily Values come from the label. Values are per tablet. The con
 
 @bottom
 
-- Examples of inhibitors include toxins, poisons, pesticides, and antibiotics
+Some toxins, poisons, pesticides, and antibiotics inhibit enzymes.
 
 === layout: one-panel
 
@@ -701,12 +766,15 @@ The amounts and Daily Values come from the label. Values are per tablet. The con
 
 @body
 
-- [*Competitive inhibitors*]{underline=true} compete with the substrate for the active site in this model.
-- The [*non-competitive inhibitor*]{underline=true} in this model binds at a separate site. It changes the enzyme's shape and reduces activity.
+{table-style=standard}
+| Model | Where the inhibitor binds | Result |
+| --- | --- | --- |
+| Competitive | Active site | Competes with substrate |
+| Noncompetitive | Separate site | Shape changes, activity falls |
 
-- The binding site alone cannot establish the kinetic pattern of noncompetitive inhibition.
+Locate the active-site competitor.
 
-Which inhibitor competes with substrate at the active site?
+Kinetic classification requires rate evidence.
 
 === layout: one-panel
 
@@ -715,7 +783,7 @@ Which inhibitor competes with substrate at the active site?
 
 ![A regulatory ligand binds at a separate site from the enzyme active site](assets/lect11b-enzymes/allosteric-site.drawn.svg)
 
-A ligand binds at a regulatory site and changes enzyme function at the separate active site.
+Ligand binds at regulatory site &#8594; activity changes at active site
 
 === layout: big-image
 
@@ -725,7 +793,7 @@ A ligand binds at a regulatory site and changes enzyme function at the separate 
 
 @caption
 
-Panels show (a) normal binding, (b) competitive inhibition at the active site, and (c) a separate-site inhibitor labeled 'noncompetitive'.
+(a) Substrate binding | (b) Active-site competition | (c) Separate-site inhibition (labeled 'noncompetitive')
 
 @speaker-notes
 
@@ -737,8 +805,10 @@ Use the labels for these models. Allostery describes regulation through a separa
 
 @left
 
-- Chemical chaos would result if a cell&#8217;s metabolic pathways were not tightly regulated
-- A cell can switch enzyme genes on or off. It can also change the activity of enzymes it already has.
+Chemical chaos without regulation!
+
+- Switch enzyme genes on or off.
+- Change the activity of existing enzymes.
 
 @right
 
@@ -752,7 +822,7 @@ Use the labels for these models. Allostery describes regulation through a separa
 
 @caption
 
-*Metabolic pathways:* Explore the complete KEGG map at [KEGG](https://www.genome.jp/kegg/pathway/map/map01100.html).
+Full metabolic map at [KEGG](https://www.genome.jp/kegg/pathway/map/map01100.html)
 
 === layout: two-panels
 
@@ -760,8 +830,9 @@ Use the labels for these models. Allostery describes regulation through a separa
 
 @left
 
-- *Allosteric regulation* may inhibit or stimulate an enzyme&#8217;s activity.
-- A regulatory molecule binds at one site on a protein and affects its function at another site.
+Regulator binds at a separate site.
+
+Enzyme activity rises or falls.
 
 @right
 
@@ -773,10 +844,12 @@ Use the labels for these models. Allostery describes regulation through a separa
 
 @body
 
-- Most allosterically regulated enzymes are made from multiple polypeptide subunits
-  - Each enzyme has active and inactive forms
-- The binding of an [*activator*]{underline=true} stabilizes the active form of the enzyme
-- The binding of an [*inhibitor*]{underline=true} stabilizes the inactive form of the enzyme
+- [*Activator*]{underline=true} favors the active form.
+- [*Inhibitor*]{underline=true} favors the inactive form.
+
+@speaker-notes
+
+Many allosteric enzymes have multiple polypeptide subunits. They can occupy different forms with different activities. Binding a regulator stabilizes one of those forms.
 
 === layout: big-image
 
@@ -786,7 +859,9 @@ Use the labels for these models. Allostery describes regulation through a separa
 
 @caption
 
-Which regulator favors the form that binds the substrate more readily? Use the substrate shape and the active-site contours to support your answer.
+Which regulator favors substrate binding?
+
+Compare the substrate shape with both active-site contours.
 
 @speaker-notes
 
@@ -802,8 +877,9 @@ Have students compare the active-site contours with the substrate shape, then po
 
 @body
 
-- In *feedback inhibition*, the end product of a metabolic pathway shuts down the pathway
-- The cell saves chemical resources by making only as much product as it needs.
+End product accumulates &#8594; earlier enzyme slows
+
+The cell saves resources.
 
 === layout: one-panel
 
@@ -813,7 +889,7 @@ Have students compare the active-site contours with the substrate shape, then po
 
 ![A feedback loop connects receptors, a control center, effectors, and a response](assets/lect11b-enzymes/feedback-control.drawn.svg)
 
-Response reduces the original deviation and returns the condition toward its regulated range.
+The response moves the condition back toward its regulated range.
 
 === layout: one-panel
 
@@ -821,33 +897,46 @@ Response reduces the original deviation and returns the condition toward its reg
 
 @body
 
-- A &#8594; B &#8594; C &#8594; D
-- Enzymes 1, 2, and 3 catalyze the steps A &#8594; B, B &#8594; C, and C &#8594; D, respectively.
-- As product D accumulates, it inhibits enzyme 1, which catalyzes A &#8594; B.
-- Predict what happens to production of intermediates B and C as D rises.
+{table-style=standard}
+| Enzyme 1 | Enzyme 2 | Enzyme 3 |
+| --- | --- | --- |
+| A &#8594; B | B &#8594; C | C &#8594; D |
+
+D accumulates and inhibits enzyme 1.
+
+Predict what happens to B and C production.
 
 === layout: one-panel
 
 
 @body
 
-- A &#8594; B &#8594; C &#8594; D
-- Enzymes 1, 2, and 3 catalyze the steps A &#8594; B, B &#8594; C, and C &#8594; D, respectively.
+{table-style=standard}
+| Enzyme 1 | Enzyme 2 | Enzyme 3 |
+| --- | --- | --- |
+| A &#8594; B | B &#8594; C | C &#8594; D |
 
-- Enzyme 1 can bind D. As D accumulates, enzyme 1 becomes inactive.
+D binds and inactivates enzyme 1.
 
-- Inhibiting enzyme 1 reduces production of B. Existing B and C continue through the pathway. As they run low, production of C and D also falls.
+Less new B. Then less new C and D.
+
+@speaker-notes
+
+Existing B and C keep moving through the pathway. Production of C and D falls as the supply of those intermediates runs low.
 
 === layout: one-panel
 
 
 @body
 
-- A &#8594; B &#8594; C &#8594; D
-- D inhibits enzyme 1, which converts A to B. Predict what happens as the cell uses up D.
+A &#8594; B &#8594; C &#8594; D
+
+D inhibits enzyme 1 (A &#8594; B).
+
+What happens as the cell uses up D?
 
 => appear
-- Enzyme 1 becomes active again. Production of B resumes, supplying the later steps that make C and D.
+- Enzyme 1 reactivates. B production resumes, then C and D.
 
 === layout: one-panel
 
@@ -855,10 +944,12 @@ Response reduces the original deviation and returns the condition toward its reg
 
 @body
 
-- A &#8594; B &#8594; C &#8594; D
-- Enzymes 1, 2, and 3 catalyze the steps A &#8594; B, B &#8594; C, and C &#8594; D, respectively.
+{table-style=standard}
+| Enzyme 1 | Enzyme 2 | Enzyme 3 |
+| --- | --- | --- |
+| A &#8594; B | B &#8594; C | C &#8594; D |
 
-- As D accumulates again, it inhibits enzyme 1 and the cycle repeats.
+D builds up again and inhibits enzyme 1.
 
 === layout: one-panel
 
@@ -866,12 +957,14 @@ Response reduces the original deviation and returns the condition toward its reg
 
 @body
 
-Q is abundant, but the cell still needs S. Point to the first enzyme used only to make Q. Why spare the shared step? (25 seconds)
+Q is abundant. The cell still needs S.
+
+Point to the first enzyme specific to Q. Why spare the shared step?
 
 ![E3 converts M to O. From O, the upper branch uses E4 to make P and E5 to make Q. The lower branch uses E6 to make R and E7 to make S.](assets/lect11b-enzymes/branched-feedback.drawn.svg)
 
 => appear
-E4 converts O to P. Slowing E3 would cut the supply of O to both branches, including the one that makes S.
+*E4* converts O to P. E3 supplies O to both branches.
 
 @citation
 
@@ -879,7 +972,7 @@ Original BIOL 301 course illustration. Question adapted from Neil R. Voss, [Biol
 
 @speaker-notes
 
-Give students 25 seconds to point before revealing the answer. If they choose E5, have them trace back to the first step on the Q branch.
+Give students 25 seconds to point before revealing the answer. If they choose E5, have them trace back to the first step on the Q branch. Slowing E3 would cut the supply of O to the S branch too.
 
 Show the next isoleucine figure. Then jump to Key Takeaways. The Study Route has chemical reactions, cooperativity, and extra summary figures for later.
 
@@ -891,7 +984,9 @@ Show the next isoleucine figure. Then jump to Key Takeaways. The Study Route has
 
 @caption
 
-In allosteric feedback, isoleucine binds threonine deaminase and slows its activity. The amount of enzyme stays the same.
+Isoleucine binds threonine deaminase.
+
+Lower activity, same amount of enzyme.
 
 @citation
 
@@ -1036,7 +1131,7 @@ How does the initial reaction rate change as substrate concentration rises? Comp
 
 @caption
 
-In *positive cooperativity*, binding at one active site makes substrate binding more favorable at another active site.
+*Positive cooperativity.* Binding at one site favors substrate binding at another.
 
 @speaker-notes
 
@@ -1124,7 +1219,7 @@ One enzyme catalyzes two reactions. Which is most likely?
 
 *Human metabolic pathways:* Explore the full map at [KEGG](https://www.genome.jp/pathway/hsa01100).
 
-=== layout: one-panel
+=== layout: reference
 
 # *OpenStax Chapter 6 Summary*
 
@@ -1134,7 +1229,7 @@ One enzyme catalyzes two reactions. Which is most likely?
 - Enzymes speed reactions by lowering the activation-energy barrier without changing the overall free-energy difference.
 - Temperature, pH, inhibitors, and regulatory molecules can change enzyme activity.
 
-=== layout: one-panel
+=== layout: reference
 
 # *OpenStax Chapter 6 Summary*
 
@@ -1150,11 +1245,11 @@ One enzyme catalyzes two reactions. Which is most likely?
 
 @body
 
-- Enzymes speed reactions by lowering the activation barrier. &#916;G stays the same.
+- Lower activation barrier &#8594; faster reaction. Same &#916;G.
 - The active site binds and positions substrates.
-- Warming can speed catalysis. High temperatures can unfold enzymes. pH can change active-site charges.
+- Warming can speed catalysis. High heat can unfold enzymes. pH affects active-site charges.
 - Allosteric binding at a separate site can raise or lower activity.
-- More substrate can reduce competitive inhibition. Rates alone can't locate an inhibitor's binding site.
+- More substrate can ease competitive inhibition. Rates alone can't locate the inhibitor's binding site.
 
 === layout: theend
 

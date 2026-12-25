@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Explain how photosynthesis converts light energy into chemical energy stored in carbohydrates.
-- Locate chloroplasts in the leaf mesophyll. Find the thylakoid membrane and stroma.
-- Explain how the Calvin cycle uses ATP and NADPH from the light reactions to make sugar.
+- Explain how photosynthesis stores light energy as chemical energy in carbohydrates.
+- Locate mesophyll chloroplasts, their thylakoid membranes, and their stroma.
+- Explain how light-reaction ATP and NADPH help the Calvin cycle make sugar.
 
 @citation
 
@@ -36,7 +36,9 @@ OpenStax, _Biology 2e_, section 8.1.
 
 - What supplies the carbon in sugar?
 - What supplies the energy?
-- What supplies the oxygen atoms in O~2~? Keep your prediction for after the break.
+- What supplies the oxygen atoms in O~2~?
+
+Save your oxygen prediction for after the break.
 
 @speaker-notes
 
@@ -52,7 +54,10 @@ Give students 45 seconds to write each source before you show the fern. Light su
 
 @right
 
-Which input gives a growing fern carbon atoms? Which input supplies its energy? Write two arrows (30 seconds).
+Draw two arrows (30 s).
+
+- Which input supplies carbon?
+- Which input supplies energy?
 
 @citation
 
@@ -68,7 +73,9 @@ Jon Houseman, [Fern frond](https://commons.wikimedia.org/wiki/File:Fern_frond.JP
 
 @right
 
-Algae also capture light. They're a diverse group. The examples here are microscopic.
+Microscopic algae
+
+Algae are diverse. They also capture light.
 
 @citation
 
@@ -84,7 +91,10 @@ KarlGaff, [Microscopic Algae](https://commons.wikimedia.org/wiki/File:Microscopi
 
 @right
 
-Cyanobacteria capture light energy. They're prokaryotes. They carry out photosynthesis without chloroplasts.
+*Cyanobacteria*
+
+- Prokaryotes
+- Photosynthesis without chloroplasts
 
 @citation
 
@@ -96,14 +106,19 @@ Wiedehopf20, [Oscillatoria filaments](https://commons.wikimedia.org/wiki/File:Os
 
 @body
 
-Deep-sea hydrothermal vents receive no sunlight. Some vent microbes oxidize hydrogen sulfide. They use that energy to build organic molecules from CO~2~.
+*Deep-sea hydrothermal vents* &mdash; no sunlight
 
-- What is the energy source for these microbes? How does it differ from a fern's?
-- Think alone (30 seconds), then compare with a partner (30 seconds).
+Some vent microbes oxidize hydrogen sulfide (H~2~S). They build organic molecules from CO~2~.
+
+What supplies the microbes' energy? What supplies the fern's?
 
 @citation
 
 [NOAA Ocean Exploration, Chemosynthesis Fact Sheet](https://oceanexplorer.noaa.gov/wp-content/uploads/2023/02/chemosynthesis-fact-sheet.pdf).
+
+@speaker-notes
+
+Give students 30 seconds to think, then 30 seconds to compare with a partner or check both answers on their own. Use the next slide to check both energy sources.
 
 === layout: one-panel
 
@@ -111,9 +126,13 @@ Deep-sea hydrothermal vents receive no sunlight. Some vent microbes oxidize hydr
 
 @body
 
-- A fern is a photoautotroph. Light provides the energy for photosynthesis.
-- These vent microbes are chemoautotrophs. They get energy by oxidizing inorganic chemicals such as hydrogen sulfide.
-- The fern and the vent microbes both build organic molecules from CO~2~. Animals at the vent consume organic matter.
+{table-style=comparison}
+| Organism | Energy source | Carbon source |
+| --- | --- | --- |
+| Fern (photoautotroph) | Light | CO~2~ |
+| Vent microbes (chemoautotrophs) | Oxidation of inorganic chemicals, e.g., H~2~S | CO~2~ |
+
+Both build organic molecules. Vent animals eat organic matter.
 
 @citation
 
@@ -125,9 +144,9 @@ Deep-sea hydrothermal vents receive no sunlight. Some vent microbes oxidize hydr
 
 @body
 
-- CO~2~ supplies the carbon for carbohydrates.
-- Light supplies the energy for photosynthesis.
-- Water supplies matter. Which matter? Save the oxygen-atom question for 13D.
+- Carbon for carbohydrates &larr; CO~2~
+- Energy for photosynthesis &larr; light
+- Matter &larr; water. Which atoms? Save the O~2~ question for 13D.
 
 @speaker-notes
 
@@ -141,7 +160,7 @@ Give students 60 seconds to compare their arrows with a partner. Have them label
 
 @caption
 
-Start at a stoma. Trace CO~2~ toward the mesophyll. Where would you look for chloroplasts?
+Trace CO~2~ from stoma to mesophyll. Where are the chloroplasts?
 
 @citation
 
@@ -155,7 +174,7 @@ Original course schematic by Codex.
 
 @caption
 
-Light micrograph of Elodea canadensis leaf cells. Can you spot chloroplasts inside the leaf cells?
+Find chloroplasts in _Elodea canadensis_ leaf cells (light micrograph).
 
 @citation
 
@@ -173,7 +192,7 @@ The chloroplasts are directly visible inside the leaf cells. Source: https://com
 
 @caption
 
-Leaf &#8594; mesophyll cell &#8594; chloroplast. Can you locate the thylakoid membrane and the stroma around it?
+Leaf &#8594; mesophyll cell &#8594; chloroplast. Find the thylakoid membrane and surrounding stroma.
 
 @citation
 
@@ -187,11 +206,13 @@ Original course schematic by Codex.
 
 ![A double envelope surrounds the thylakoid stacks. The zoomed cutaway shows the student's proposed carbon-fixing enzyme label inside the lumen. The thylakoid membrane separates the lumen from the surrounding stroma.](assets/lect13b-photo1-intro/carbon-fixation-label.drawn.svg)
 
-A carbon-fixing enzyme works in the fluid around the thylakoid stacks. Move its label (25 s). Name the region and point to the membrane the label crosses.
+This carbon-fixing enzyme works in the fluid around the stacks.
+
+Move its label (25 s). Name the region. Point to the membrane you cross.
 
 => appear
 
-*Move the label to the stroma.* The thylakoid membrane separates the lumen from the surrounding stroma.
+Lumen &#8594; across the thylakoid membrane &#8594; *stroma*
 
 @citation
 
@@ -199,22 +220,26 @@ Original BIOL 301 schematic by Codex. Activity inspired by Steven Daniel Garber,
 
 === layout: one-panel
 
-# Two Stages Of Photosynthesis
+# Can Light Still Make Both Carriers?
 
 @body
 
-{table-style=standard}
-| Trace | Where | What moves on? |
-| --- | --- | --- |
-| Light energy | Thylakoid membrane | Light reactions make ATP and NADPH. |
-| Electrons | Thylakoid membrane to stroma | NADPH carries reducing power. |
-| Carbon from CO~2~ | Stroma | The Calvin cycle uses ATP and NADPH to make G3P. |
+Light excites electrons in the thylakoid membrane.
 
-Suppose the light reactions stop. How would the chloroplast use up its ATP and NADPH?
+- Electron flow builds up H^+^ in the lumen.
+- Electrons reach NADP^+^.
+
+ATP synthase stops. Electron flow continues briefly.
+
+What can still form &mdash; ATP, NADPH, or both? Trace light to each.
+
+=> appear
+
+*NADPH still forms.* NADP^+^ still gains electrons. ATP needs H^+^ return from lumen to stroma through ATP synthase.
 
 @speaker-notes
 
-Have students find the thylakoid membrane and surrounding stroma in the previous slide's cutaway. The Calvin cycle can use the carriers already there. To keep going, it needs a fresh supply. Save the source of released oxygen for the tracer evidence in 13D.
+Use the membrane cutaway and recall the mitochondrial proton gradient. Give 25 seconds to choose a carrier and sketch both routes, then 10 seconds to compare or explain the choice. Reveal the key and give 10 seconds to revise. This replaces the carrier-table walkthrough. Light raises electron energy. Electron transfer helps build the H^+^ gradient. ATP synthase uses H^+^ return to make ATP in the stroma. At the end of the electron route, NADP^+^ takes two electrons and one H^+^ to form NADPH on the stromal side. Under the stated short-lived condition, NADPH can still form, and new ATP from the light reactions stops. Ask students to fix any arrow that has electrons going through ATP synthase. Use the next slide to connect both carriers to G3P. Save the source of released oxygen for 13D.
 
 === layout: one-panel
 
@@ -223,14 +248,18 @@ Have students find the thylakoid membrane and surrounding stroma in the previous
 
 @body
 
-Recall the chloroplast cutaway. Write three arrows (25 seconds). Trace carbon from CO~2~ to G3P. Trace ATP and NADPH between stages on separate arrows.
+Draw three arrows (25 s).
 
-Label each stage's location and what each carrier supplies.
+- CO~2~ carbon to glyceraldehyde 3-phosphate (G3P)
+- ATP and NADPH between stages (one arrow each)
+
+Label each stage's location and each carrier's role.
 
 => appear
-- Carbon from CO~2~ enters the Calvin cycle in the stroma and becomes part of G3P.
-- At the thylakoid membrane, the light reactions supply ATP for energy and NADPH for electrons.
-- Calvin cycle &#8594; ADP, P~i~, and NADP^+^ &#8594; light reactions.
+- CO~2~ &#8594; Calvin cycle (stroma) &#8594; carbon in G3P
+- Light reactions (thylakoid membrane) &#8594; ATP (energy) &#8594; Calvin cycle\
+  Light reactions &#8594; NADPH (electrons) &#8594; Calvin cycle
+- Calvin cycle &#8594; ADP, P~i~, and NADP^+^ &#8594; light reactions
 
 @speaker-notes
 
@@ -240,7 +269,7 @@ Use the thylakoid membrane and stroma from slide 13. Give 25 seconds to write th
 
 # Leaf And Chloroplast Review After 13D
 
-## Use the full pathway diagrams after interpreting the isotope evidence.
+## Full pathway diagrams after the isotope evidence
 
 @speaker-notes
 
@@ -254,7 +283,13 @@ These diagrams and micrographs go with practice p. 24. In class, go to Key Takea
 
 6 CO~2~ + 12 H~2~O + light energy &#8594; C~6~H~12~O~6~ + 6 O~2~ + 6 H~2~O
 
-Cancel 6 H~2~O from both sides to write the net equation. The equation counts atoms. Use the tracer evidence in 13D to find which atoms end up in O~2~.
+Cancel 6 H~2~O from each side. Write the net equation.
+
+Which atoms end up in O~2~? Check the 13D tracer evidence.
+
+@speaker-notes
+
+The equation counts atoms. Use the tracer evidence to establish which reactant supplies the oxygen atoms in the gas.
 
 === layout: big-image
 
@@ -264,7 +299,7 @@ Cancel 6 H~2~O from both sides to write the net equation. The equation counts at
 
 @caption
 
-Find the chloroplasts, then connect their location to the leaf and chloroplast views.
+Find the chloroplasts. Match their location across the views.
 
 @citation
 
@@ -292,7 +327,7 @@ Original course schematic by Codex.
 
 @caption
 
-Compare the labeled model with the TEM. Can you find a granum and the surrounding stroma? The scale bar is 500 nm.
+Find a granum and its surrounding stroma in both images. TEM scale bar 500 nm.
 
 @citation
 
@@ -370,7 +405,7 @@ Students found the inputs in the previous diagram. Now they can see O~2~ leave a
 
 @caption
 
-Focus-stacked polarized light micrograph of an Elodea canadensis leaf tip at 100x. What structures stand out?
+_Elodea canadensis_ leaf tip, 100x (focus-stacked polarized light). What stands out?
 
 @citation
 
@@ -384,7 +419,7 @@ KarlGaff, _Canadian Pond Weed Leaf Tip_ (CC BY 4.0).
 
 @caption
 
-Where does CO~2~ enter? Which products do the light reactions send to the Calvin cycle?
+Where does CO~2~ enter? Which light-reaction products reach the Calvin cycle?
 
 @speaker-notes
 
@@ -408,9 +443,9 @@ Use after 13D's isotope evidence. Follow NADP+ and ADP + Pi from the Calvin cycl
 
 @body
 
-- Photosynthesis stores energy from light in carbohydrates. The carbon in sugar comes from CO~2~.
-- In plant chloroplasts, the light reactions occur at the thylakoid membrane. The Calvin cycle runs in the stroma.
-- The light reactions supply ATP and NADPH. The Calvin cycle uses both to make G3P from CO~2~.
+- Photosynthesis stores light energy in carbohydrates. CO~2~ supplies the carbon.
+- Light reactions at the thylakoid membrane. Calvin cycle in the stroma.
+- Light reactions supply ATP and NADPH. The Calvin cycle uses both to make G3P from CO~2~.
 
 === layout: theend
 

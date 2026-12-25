@@ -2,6 +2,11 @@
 
 Open the linked OpenStax sections online, or use their section numbers in your copy of Biology 2e. Rows marked context, background, or review point to supporting or previously assigned sections. Each Practice page number points to a page in the 63-page BIOL 301 Spring 2027 Practice packet; find the activity by case ID in the unit's student practice file.
 
+To retry a question from class, find your lecture in the offline handout at
+`output/biol301_lecture_questions.html`. It has 78 questions with 25 figures. Write your answer
+before opening the feedback, then use the revision cue to check your reasoning.
+[Lecture questions source](lecture_questions.html.in)
+
 ## Unit 1
 
 Student practice: [Unit 1 practice](UNIT_1_STUDENT.md).

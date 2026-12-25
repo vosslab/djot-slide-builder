@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="820" height="656" viewBox="0 0 820 656" role="img"
+     aria-labelledby="xylem-title xylem-description">
+  <title id="xylem-title">Water in two xylem vessels</title>
+  <desc id="xylem-description">Two magnified lengthwise views of xylem, with a leaf losing water vapor above each vessel and roots below. In A, blue liquid fills the space between the walls. In B, an air gap spans the full width between the upper and lower liquid. Small clusters represent water molecules in the liquid. This is a schematic and is not to anatomical scale.</desc>
+  <defs>
+    <g id="frame">
+      <rect x="4" y="4" width="396" height="648" rx="22" fill="none"
+            stroke="#BFE3DC" stroke-width="3"/>
+      <path d="M28 70H376" fill="none" stroke="#BFE3DC" stroke-width="2"/>
+    </g>
+
+    <g id="leaf-and-vapor">
+      <path d="M199 201C201 183 196 166 184 151" fill="none"
+            stroke="#004D3E" stroke-width="9" stroke-linecap="round"/>
+      <path d="M201 197C202 183 198 169 190 159" fill="none"
+            stroke="#BFE3DC" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M190 169C161 185 126 171 103 151
+               C125 144 135 129 160 120C201 105 228 123 270 114
+               C249 137 224 171 190 169Z"
+            fill="#BFE3BF" stroke="#004D3E" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M104 151C143 155 162 165 190 169
+               C224 171 249 137 270 114C236 133 212 144 178 148
+               C149 151 119 153 104 151Z" fill="#BFE3DC"/>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M104 151C125 144 135 129 160 120C201 105 228 123 270 114
+                 C249 137 224 171 190 169C161 185 126 171 104 151Z"
+              stroke="#004D3E" stroke-width="3"/>
+        <path d="M106 151C152 157 216 142 267 116" stroke="#004D3E" stroke-width="2.4"/>
+        <path d="M143 153Q151 140 163 132M169 150Q184 165 202 164
+                 M179 148Q189 133 205 129M206 141Q218 148 229 143"
+              stroke="#00775F" stroke-width="2"/>
+      </g>
+      <g fill="#076DAD">
+        <circle cx="145" cy="115" r="3"/>
+        <circle cx="137" cy="103" r="2.6" opacity=".8"/>
+        <circle cx="144" cy="91" r="2.1" opacity=".6"/>
+        <circle cx="173" cy="104" r="3"/>
+        <circle cx="175" cy="91" r="2.5" opacity=".8"/>
+        <circle cx="187" cy="82" r="2.1" opacity=".65"/>
+      </g>
+    </g>
+
+    <g id="branching-roots" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M201 528C197 554 199 567 191 586Q189 599 190 608
+               M198 560C186 564 175 562 156 572Q145 579 134 589
+               M200 566C215 566 233 578 244 589Q254 597 271 597"
+            stroke="#603C00" stroke-width="7"/>
+      <path d="M201 529C198 550 201 568 193 583Q190 591 190 602
+               M199 560C187 565 177 564 159 572Q145 580 137 586
+               M201 566C216 569 230 577 242 589Q252 596 266 596"
+            stroke="#E3D6BF" stroke-width="3"/>
+      <path d="M169 568Q155 563 142 566L129 571M155 573Q150 586 152 597
+               M192 583Q179 583 170 597L162 603M193 587Q204 591 210 602
+               M224 575Q226 587 234 600L239 604M237 583Q253 581 263 588L275 587
+               M139 584Q131 584 123 591M245 590Q244 598 249 607"
+            stroke="#603C00" stroke-width="2.5"/>
+    </g>
+
+    <g id="section-background">
+      <path d="M106 199Q202 182 298 199V532Q202 549 106 532Z" fill="#FFFFFF"/>
+      <path d="M106 199Q202 182 298 199" fill="none" stroke="#935D00" stroke-width="3"/>
+      <path d="M106 532Q202 549 298 532" fill="none" stroke="#935D00" stroke-width="3"/>
+    </g>
+
+    <g id="vessel-walls" stroke-linejoin="round">
+      <path d="M77 207Q87 200 106 199V532Q88 533 77 542Z"
+            fill="#E3D6BF" stroke="#603C00" stroke-width="3.5"/>
+      <path d="M298 199Q317 200 327 207V542Q316 533 298 532Z"
+            fill="#E3D6BF" stroke="#603C00" stroke-width="3.5"/>
+      <path d="M85 219V524M319 219V524" fill="none" stroke="#935D00" stroke-width="2"/>
+      <path d="M98 216V523M306 216V523" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+      <path d="M90 235L96 231M90 266L96 262M90 298L96 294M90 330L96 326
+               M90 362L96 358M90 394L96 390M90 426L96 422M90 458L96 454
+               M90 490L96 486M90 522L96 518
+               M308 231L314 235M308 262L314 266M308 294L314 298M308 326L314 330
+               M308 358L314 362M308 390L314 394M308 422L314 426M308 454L314 458
+               M308 486L314 490M308 518L314 522"
+            fill="none" stroke="#935D00" stroke-width="2.8" stroke-linecap="round"/>
+    </g>
+
+    <g id="water-molecule" stroke="#076DAD" stroke-width="2.5">
+      <circle cx="-12" cy="9" r="8" fill="#FFFFFF"/>
+      <circle cx="12" cy="9" r="8" fill="#FFFFFF"/>
+      <circle cy="-2" r="13" fill="#84CDFA"/>
+      <path d="M-7 -5Q-6 -10 -1 -10" fill="none" stroke="#FFFFFF" stroke-width="2"
+            stroke-linecap="round"/>
+    </g>
+
+    <g id="upper-water-molecules">
+      <use xlink:href="#water-molecule" transform="translate(122 235) rotate(-61)"/>
+      <use xlink:href="#water-molecule" transform="translate(158 250) rotate(50)"/>
+      <use xlink:href="#water-molecule" transform="translate(208 231) rotate(-124)"/>
+      <use xlink:href="#water-molecule" transform="translate(251 241) rotate(-18)"/>
+      <use xlink:href="#water-molecule" transform="translate(280 225) rotate(-90)"/>
+      <use xlink:href="#water-molecule" transform="translate(135 296) rotate(176)"/>
+      <use xlink:href="#water-molecule" transform="translate(190 286) rotate(-57)"/>
+      <use xlink:href="#water-molecule" transform="translate(225 296) rotate(-100)"/>
+      <use xlink:href="#water-molecule" transform="translate(274 284) rotate(-48)"/>
+    </g>
+
+    <g id="middle-water-molecules">
+      <use xlink:href="#water-molecule" transform="translate(122 343) rotate(-122)"/>
+      <use xlink:href="#water-molecule" transform="translate(170 334) rotate(-111)"/>
+      <use xlink:href="#water-molecule" transform="translate(207 351) rotate(-34)"/>
+      <use xlink:href="#water-molecule" transform="translate(255 340) rotate(-30)"/>
+      <use xlink:href="#water-molecule" transform="translate(279 365) rotate(-93)"/>
+      <use xlink:href="#water-molecule" transform="translate(127 387) rotate(-3)"/>
+      <use xlink:href="#water-molecule" transform="translate(173 384) rotate(155)"/>
+      <use xlink:href="#water-molecule" transform="translate(221 402) rotate(-119)"/>
+      <use xlink:href="#water-molecule" transform="translate(143 420) rotate(62)"/>
+      <use xlink:href="#water-molecule" transform="translate(188 424) rotate(-47)"/>
+      <use xlink:href="#water-molecule" transform="translate(276 421) rotate(-2)"/>
+    </g>
+
+    <g id="lower-water-molecules">
+      <use xlink:href="#water-molecule" transform="translate(126 456) rotate(84)"/>
+      <use xlink:href="#water-molecule" transform="translate(167 457) rotate(51)"/>
+      <use xlink:href="#water-molecule" transform="translate(206 459) rotate(-125)"/>
+      <use xlink:href="#water-molecule" transform="translate(242 452) rotate(62)"/>
+      <use xlink:href="#water-molecule" transform="translate(280 455) rotate(18)"/>
+      <use xlink:href="#water-molecule" transform="translate(145 503) rotate(-102)"/>
+      <use xlink:href="#water-molecule" transform="translate(192 493) rotate(-64)"/>
+      <use xlink:href="#water-molecule" transform="translate(228 499) rotate(125)"/>
+      <use xlink:href="#water-molecule" transform="translate(276 499) rotate(24)"/>
+    </g>
+
+    <g id="context-labels" fill="#333333" font-size="25" font-weight="600">
+      <text x="200" y="98">Water vapor</text>
+      <text x="33" y="158">Leaf</text>
+      <text x="17" y="461">Wall</text>
+      <path d="M70 454H84" stroke="#603C00" stroke-width="2"/>
+      <text x="202" y="636" text-anchor="middle">Roots</text>
+    </g>
+  </defs>
+
+  <g font-family="Atkinson Hyperlegible Next, sans-serif">
+    <g id="intact-case">
+      <use xlink:href="#frame"/>
+      <circle cx="42" cy="39" r="21" fill="#004D3E"/>
+      <text x="42" y="49" text-anchor="middle" font-size="29" font-weight="700" fill="#FFFFFF">A</text>
+      <text x="76" y="50" font-size="31" font-weight="700" fill="#004D3E">Intact water column</text>
+      <use xlink:href="#branching-roots"/>
+      <use xlink:href="#leaf-and-vapor"/>
+      <use xlink:href="#section-background"/>
+      <g id="intact-liquid">
+        <path d="M106 199Q202 182 298 199V532Q202 549 106 532Z" fill="#CEEBFD"
+              stroke="#076DAD" stroke-width="3"/>
+        <path d="M106 202L116 200V533L106 532ZM288 200L298 202V532L288 533Z"
+              fill="#84CDFA"/>
+        <use xlink:href="#upper-water-molecules"/>
+        <use xlink:href="#middle-water-molecules"/>
+        <use xlink:href="#lower-water-molecules"/>
+      </g>
+      <use xlink:href="#vessel-walls"/>
+      <use xlink:href="#context-labels"/>
+    </g>
+
+    <g id="air-gap-case" transform="translate(412)">
+      <use xlink:href="#frame"/>
+      <circle cx="42" cy="39" r="21" fill="#004D3E"/>
+      <text x="42" y="49" text-anchor="middle" font-size="29" font-weight="700" fill="#FFFFFF">B</text>
+      <text x="76" y="50" font-size="31" font-weight="700" fill="#004D3E">Column with a gap</text>
+      <use xlink:href="#branching-roots"/>
+      <use xlink:href="#leaf-and-vapor"/>
+      <use xlink:href="#section-background"/>
+      <g id="upper-liquid">
+        <path d="M106 199Q202 182 298 199V338C278 325 247 321 202 321
+                 C157 321 126 325 106 338Z" fill="#CEEBFD" stroke="#076DAD" stroke-width="3"/>
+        <path d="M106 202L116 200V333L106 338ZM288 200L298 202V338L288 333Z"
+              fill="#84CDFA"/>
+        <use xlink:href="#upper-water-molecules"/>
+      </g>
+      <g id="lower-liquid">
+        <path d="M106 416C126 428 157 433 202 433C247 433 278 428 298 416
+                 V532Q202 549 106 532Z" fill="#CEEBFD" stroke="#076DAD" stroke-width="3"/>
+        <path d="M106 416L116 422V533L106 532ZM288 422L298 416V532L288 533Z"
+              fill="#84CDFA"/>
+        <use xlink:href="#lower-water-molecules"/>
+      </g>
+      <use xlink:href="#vessel-walls"/>
+      <text x="202" y="387" text-anchor="middle" font-size="31" font-weight="700"
+            fill="#333333">Air gap</text>
+      <use xlink:href="#context-labels"/>
+    </g>
+  </g>
+</svg>

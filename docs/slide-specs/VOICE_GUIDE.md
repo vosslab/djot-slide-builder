@@ -6,7 +6,7 @@ recorded preferences in [../HUMAN_GUIDANCE.md](../HUMAN_GUIDANCE.md) take preced
 The [AUTHORING_GUIDE.md](AUTHORING_GUIDE.md#authority-and-evidence) explains how
 to distinguish explicit preferences, established conventions, and observed habits.
 
-Wording examples below come from the original instructor-used LECT10 ODP/PDF files, with
+Original wording examples below come from the instructor-used LECT10 ODP/PDF files, with
 source slides, exact quotations, and limitations recorded in
 [VOICE_SOURCE_EVIDENCE.md](VOICE_SOURCE_EVIDENCE.md). Observed patterns illustrate the voice;
 recorded preferences set authoring choices, and editorial recommendations guide new writing.
@@ -15,18 +15,16 @@ recorded preferences set authoring choices, and editorial recommendations guide 
 
 Write direct, concrete scientific teaching in the instructor's recognizable voice. Use familiar
 words when they preserve meaning. Preserve the instructor's existing prose and first-person voice.
-For new live teaching material, use concise statements, phrases, and labels: the instructor does
-the talking. Short complete sentences fit this voice.
-Keep useful technical terms, humor, and deliberate emphasis. Match the amount of text to the task.
+For new or intentionally revised live slides, give the figure room. Use short cues for where to
+look or what to do. Keep useful technical terms, humor, and deliberate emphasis.
 
 - Preserve existing instructor wording during conversion, including useful informal phrasing.
 - Write new material plainly; name the particular mechanism, comparison, prediction, or task.
 - **Recorded instructor preference:** Use a simple English voice. Many international students
   know the biology but find fancy English idioms difficult. Keep biological terms precise;
   use familiar words and short, direct sentences around them.
-- Write concise statements, phrases, and labels when developing new teaching material.
 - Keep complete questions, problem assumptions, and needed study-reference explanations readable.
-- Put newly written spoken elaboration and transitions in `@speaker-notes`.
+- Put spoken context and transitions in `@speaker-notes`.
 - Give students enough visible information to solve the problem and study afterward.
 - Distinguish actual instructor wording from proposed examples and generated prose.
 
@@ -57,7 +55,8 @@ sentences where they work. The conversion rules below protect established instru
 Conversion preserves approximately 98% of the original slide prose, allowing minor grammar and
 clarity corrections. This is an approximate preservation target, not an exact automated test.
 Preserve the examples, questions, explanations, scientific meaning, and relative sequence.
-Color and layout improvements do not authorize a rewrite.
+When the instructor requests a visual rewrite, shorten the named live material and move spoken
+context to `@speaker-notes`. Keep the on-slide evidence and task students need to respond.
 
 Preserve the instructor's stated coverage, teaching sequence, and repeated visual steps as part
 of their voice. Keep originally taught material in the teaching sequence. Use the instructor's
@@ -128,7 +127,7 @@ offspring. These examples support keeping the specific setup and question connec
 | Teaching explanation | Concise statements, phrases, comparisons, and visual relationships for the instructor to explain. |
 | Problem statement | The full setup, relevant assumptions, data, and an explicit task. |
 | Guided worked step | Name what changed or ask students to attempt the next step. |
-| Study reference | Complete sentences or coherent paragraphs explaining reasoning and assumptions. |
+| Study reference | Use the `reference` layout for longer explanations such as diagram walkthroughs. [DJOT_SLIDE_SYNTAX.md](DJOT_SLIDE_SYNTAX.md#layout-catalog) |
 | Today's agenda | The instructor's deck titles or short topic labels, such as "Natural Selection". |
 | Announcement or assignment | Direct instructions with accurate dates, expectations, and course context. |
 | Speaker notes | Natural speaking prompts, transitions, explanations, reminders, and expected answers. |
@@ -230,6 +229,9 @@ useful captions and diagram content, following the recorded conversion guidance.
 
 ## Review the wording
 
+- Can the picture and a short cue direct students' attention while the instructor adds context aloud?
+  22D4 asks "Find the attached Trp and the free Ser end."
+  [lect22d-translation_5-mutations.djot](../../biol301/LECT22/djot/lect22d-translation_5-mutations.djot)
 - Is the original task, scientific meaning, humor, and useful emphasis still present?
 - Does each claimed voice pattern have an original-slide example or a recorded preference?
 - Does new prose sound direct and specific rather than generic or falsely attributed?

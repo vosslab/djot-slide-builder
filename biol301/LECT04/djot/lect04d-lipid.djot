@@ -42,9 +42,10 @@ Start here at 11:00 Thursday, after What Lines Up? in 04C. Leave the cellulose f
 
 @body
 
-- *Saturated fatty acids* have zero C=C double bonds.
-- *Unsaturated fatty acids* have at least one C=C double bond.
-- At a cis double bond, both chain segments extend on the same side. At a trans double bond, they extend on opposite sides.
+- *Saturated* &mdash; zero C=C bonds
+- *Unsaturated* &mdash; one or more C=C bonds
+  - *Cis* &mdash; chain segments on the same side of C=C
+  - *Trans* &mdash; chain segments on opposite sides of C=C
 
 @speaker-notes
 
@@ -58,9 +59,9 @@ Ask what makes a tail unsaturated. Count C=C bonds first. Then look at the shape
 
 ![Three 18-carbon fatty acids. At the top is straight saturated stearic acid. In the middle is a bent cis-unsaturated chain. At the bottom is a straighter trans-unsaturated chain.](assets/lect04d-lipid/openstax-3-16.jpg)
 
-Same tail length and temperature. Which tails pack closer? Which otherwise similar fats tend to be firmer? Give a shape clue.
+*Same tail length and temperature.* Which tails pack closer? Which otherwise similar fats tend to be firmer?
 
-Write or type your groups (45 s). Compare with a partner or check alone (45 s).
+Give a shape clue for your picks.
 
 @citation
 
@@ -68,7 +69,7 @@ OpenStax, Biology 2e, Figure 3.16 (CC BY-NC-SA 4.0). Access for free at openstax
 
 @speaker-notes
 
-Read the shape descriptions aloud or point students to them. Ask students to explain how the tail groups they chose support their firmness prediction. If someone groups cis and trans because both have C=C, ask which chain bends more. Pause here in the recording. Give students about 20 seconds after the next slide to revise their prediction or reason.
+Read the shape descriptions aloud or point students to them. Give 45 seconds to write or type a shape clue, then 45 seconds to compare or check solo. Ask students to explain how the tails they chose support their firmness prediction. If someone groups cis and trans because both have C=C, ask which chain bends more. Pause here in the recording. Give students about 20 seconds after the next slide to revise their prediction or reason.
 
 === layout: one-panel
 
@@ -76,9 +77,15 @@ Read the shape descriptions aloud or point students to them. Ask students to exp
 
 @body
 
-- The cis C=C bends the chain. Neighboring chains have less close contact.
-- Saturated and trans-unsaturated tails are straighter. Both can pack more closely than the cis tail shown.
-- At the same temperature, closer packing tends to make a fat firmer. What is in the mixture affects its melting range.
+{table-style=comparison}
+| Tails shown | Shape | Packing |
+| --- | --- | --- |
+| Cis-unsaturated | Bent at C=C | Less close contact |
+| Saturated and trans-unsaturated | Straighter | Closer contact |
+
+*Same length and temperature* &mdash; closer packing favors firmer fats.
+
+Fat composition affects the melting range.
 
 @speaker-notes
 
@@ -94,8 +101,7 @@ Return to a student who grouped the tails by bond count. Saturated means zero C=
 
 @bottom-left
 
-- Which usually has more saturated tails, butter or vegetable oil?
-- Vote (30 s). Compare and revise (1 min).
+Which usually has more saturated tails, butter or vegetable oil?
 
 @right
 
@@ -105,15 +111,23 @@ Return to a student who grouped the tails by bond count. Saturated means zero C=
 
 Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
+@speaker-notes
+
+Give 30 seconds to vote and 1 minute to compare and revise.
+
 === layout: one-panel
 
 # Butter And Margarine: Compare
 
 @body
 
-- Butter is typically richer in saturated tails than liquid vegetable oil.
-- Many soft vegetable-oil spreads have more cis-unsaturated tails. Their bends limit close packing.
-- Margarines are mixtures. Firmness alone cannot tell you which fatty acids were used.
+- *Butter* &mdash; usually more saturated tails than liquid vegetable oil
+- *Many soft vegetable-oil spreads* &mdash; more cis-unsaturated tails, looser packing
+- *Margarine* &mdash; firmness alone can't identify the fatty-acid mix
+
+@speaker-notes
+
+In many soft spreads, cis bends limit close packing. The specific fatty acids and proportions vary among margarines. Firmness alone cannot identify that mix.
 
 === layout: one-panel
 
@@ -121,9 +135,12 @@ Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 @body
 
-- Most lipids in these examples have large hydrophobic regions. Phospholipids also have hydrophilic heads.
-- Lipids generally lack a chain of repeating monomers.
-- Major types include fats, phospholipids, steroids, and some vitamins. Oils and waxes are also lipids.
+- *Major types* &mdash; fats and oils, phospholipids, steroids, waxes
+- *Common feature* &mdash; large hydrophobic regions in most examples
+- *Phospholipids* &mdash; hydrophilic heads too
+- *Wax example* &mdash; long-chain fatty acid linked to long-chain alcohol
+
+Lipids generally lack repeating monomer chains.
 
 === layout: stacked-panels
 
@@ -131,9 +148,9 @@ Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 @top
 
-- *Fats* are made from glycerol and fatty acids.
-- Glycerol is a three-carbon alcohol with a hydroxyl group on each carbon.
-- A *fatty acid* has a carboxyl group attached to a long hydrocarbon chain.
+- *Fat building blocks* &mdash; glycerol and fatty acids
+- *Glycerol* &mdash; three-carbon alcohol with one OH on each carbon
+- *Fatty acid* &mdash; carboxyl group on a long hydrocarbon chain
 
 @bottom
 
@@ -150,8 +167,8 @@ Trace the three glycerol carbons across the top. Follow the bond down from each 
 
 @top
 
-- Three ester bonds join fatty-acid chains to glycerol in a *triacylglycerol*, or triglyceride.
-- Trace each new O–C bond. In this formal model, one H and one OH account for each water molecule.
+- *Triacylglycerol* (triglyceride) &mdash; three fatty-acid chains, three ester links to glycerol
+- Trace each new O&ndash;C bond. Find H and OH for each water in this model.
 
 @bottom
 
@@ -173,7 +190,7 @@ Start with the first glycerol O–H. Trace that O and the neighboring fatty acid
 
 @caption
 
-Find the polar head and both hydrophobic tails in each view. In phosphatidylcholine, *R* is choline. A *cis* double bond bends one tail.
+Find the polar head and both hydrophobic tails in each view. *R* = choline in phosphatidylcholine. *Cis* C=C bends one tail.
 
 @citation
 
@@ -189,9 +206,12 @@ Start with the formula. R stands for the group attached to phosphate. In phospha
 
 @left
 
-- This *phospholipid* has two fatty-acid tails and a phosphate-containing head joined to glycerol.
-- Its fatty-acid tails are hydrophobic. Its head is hydrophilic.
-- Sketch two layers in water. Which parts face the water on each side? Explain why.
+In this phospholipid, *glycerol* links the head and tails.
+
+- Hydrophilic head with phosphate
+- Two hydrophobic fatty-acid tails
+
+Sketch two layers in water. Which parts face water on each side? Why?
 
 @right
 
@@ -209,7 +229,7 @@ During the sketch pause, have students draw or describe their own arrangement. A
 
 ![Phospholipid bilayer with heads facing water and tails pointing inward.](assets/lect04d-lipid/bilayer-clear.drawn.svg)
 
-The hydrophilic heads interact with water on both sides. The tails point inward, reducing their contact with water.
+*Both surfaces* &mdash; hydrophilic heads face water. *Inside* &mdash; hydrophobic tails point away from water.
 
 @speaker-notes
 
@@ -229,23 +249,38 @@ Have students revise their sketch or reason. Label water on both sides and trace
 
 === layout: one-panel
 
-# Steroids
+# Name the Lipids by Structure
 
 @body
 
-- *Steroids* are lipids with a characteristic carbon skeleton.
-- *Cholesterol* is a steroid in animal cell membranes and a starting material for making other steroids.
+Name each lipid type. Mark a region that interacts poorly with water.
+
+- A. Three fatty-acid tails on glycerol
+- B. Two hydrocarbon tails and a phosphate head
+- C. Four fused carbon rings and a hydrocarbon tail
+- D. Long-chain fatty acid linked to long-chain alcohol
+
+=> appear
+*Nonpolar regions* &mdash; *A* fat or oil (tails), *B* phospholipid (tails), *C* steroid (rings and tail), *D* wax (long hydrocarbon chains).
+
+@speaker-notes
+
+Give 30 seconds to write names and underline, then 15 seconds to compare or check each clue alone. Reveal the four types and point out the nonpolar regions in 10 seconds. The hydrocarbon tails are hydrophobic in A and B. In C, circle the fused carbon rings and tail. In D, underline the long hydrocarbon chains on either side of the ester. Give 10 seconds to correct a name or move an underline away from the phosphate head. Some vitamins are lipids too, such as vitamin A.
 
 === layout: one-panel
 
 
-# Locate the Steroid Rings
+# Map a Steroid
 
 @body
 
 ![RDKit cholesterol structure with four fused rings, hydroxyl group, and branched hydrocarbon tail](assets/lect04d-lipid/steroid-cholesterol.drawn.svg)
 
-- Identify the four fused rings, hydroxyl group, and hydrocarbon tail.
+- Mark four fused rings, OH, and tail. What can H-bond with water?
+
+@speaker-notes
+
+Give 20 seconds to mark the three features and choose a group. Give 10 seconds to show a partner or use the drawing to check alone. Debrief for 15 seconds while the structure is still on screen. Trace the four rings with shared edges. Point to OH at one end and the branched hydrocarbon tail at the other. The hydroxyl oxygen can accept a hydrogen bond and its H can donate one. The carbon rings and tail are hydrophobic. Give 10 seconds to move or add one label. Cholesterol sits in animal cell membranes and is a starting material for other steroids.
 
 === layout: stacked-panels
 
@@ -305,7 +340,7 @@ Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 @speaker-notes
 
-A and C are two views of beta-D-glucose. D shows open-chain D-glucose. Look for the fused rings in B and three ester-linked tails in E. Both F and G have a carboxyl group at the end of a hydrocarbon chain. G is the short-chain fatty acid butyrate. If someone counted oxygens, ask them to use the whole structure to check their answer.
+A and C are two views of beta-D-glucose. D shows open-chain D-glucose. Look for the fused rings in B with the hydroxyl and tail at opposite ends, and three ester-linked tails in E. Both F and G have a carboxyl group at the end of a hydrocarbon chain. G is the short-chain fatty acid butyrate. If someone counted oxygens, ask them to use the whole structure to check their answer.
 
 === layout: section
 
@@ -403,7 +438,7 @@ WHO, [Trans Fat Fact Sheet](https://www.who.int/news-room/fact-sheets/detail/tra
 
 ![Omega carbon and first double bond between carbons 3 and 4 counted from the omega end](assets/lect04d-lipid/omega3-end-clear.drawn.svg)
 
-=== layout: one-panel
+=== layout: reference
 
 # Reading The Omega-3 Label
 
@@ -444,9 +479,15 @@ Point out ALA among the omega-3 examples. We need ALA in our diet. The omega-3 l
 
 @body
 
-Cold makes membrane lipids pack more tightly. In a simple model of a cold-water fish membrane, would more cis-unsaturated tails help the membrane stay fluid?
+Cold makes membrane lipids pack more tightly.
 
-Choose and write a reason (30 s). Compare with a partner or check which tails can make close contact (1 min).
+Picture a simple model of a cold-water fish membrane.
+
+Would more cis-unsaturated tails help it stay fluid?
+
+Choose and write a reason (30 s).
+
+Which tails can pack closely? Compare or check alone (1 min).
 
 === layout: multiple-choice
 
@@ -565,10 +606,10 @@ OpenStax, _Biology 2e_, senior contributing authors Mary Ann Clark, Jung Choi, a
 
 @body
 
-- Fats store energy. Three fatty acids attach to one glycerol.
-- Cis double bonds bend tails. At the same length and temperature, saturated and trans tails can pack closer than cis tails. Tighter packing tends to make fats firmer.
-- Hydrophilic heads face water. Hydrophobic tails face inward. In 09B, we'll use the bilayer to predict what can cross a membrane.
-- Steroids have four fused carbon rings. Cholesterol is one example.
+- Fats store energy. 3 fatty acids attach to 1 glycerol.
+- Cis C=C bends tails. Match tail length and temperature. Saturated and trans tails can pack closer than cis. Tighter packing favors firmer fats.
+- Hydrophilic heads face water. Hydrophobic tails face inward. In 09B, we'll use the bilayer to predict what can cross.
+- Steroids have four fused carbon rings. Cholesterol is an example.
 
 === layout: theend
 

@@ -18,8 +18,8 @@ color-theme: genetics
 
 @body
 
-- Compare how ligands reach intracellular and cell-surface receptors.
-- Predict what changes first when a ligand activates a GPCR, RTK, or ligand-gated ion channel.
+- Compare ligand routes to intracellular and cell-surface receptors.
+- Predict the first changes during GPCR, RTK, or ligand-gated ion channel activation.
 - Trace the steps from odorant binding to ion flow.
 - Use reporter data to compare cells with and without an odorant receptor.
 
@@ -33,11 +33,17 @@ color-theme: genetics
 
 @body
 
-In Lecture 09C, ions moved through an open channel. What crosses during reception?
+In 09C, ions crossed through an open channel. What crosses here?
 
-- Draw a membrane line for each case. In A, place a receptor in the membrane and its ligand outside.
-- In B, place a receptor inside and its membrane-permeable steroid ligand outside.
-- In both, draw a solid arrow for the ligand's route to its receptor. Draw a dashed arrow to show how the signal gets inside. Circle the arrow for any ligand that crosses.
+{table-style=standard}
+| Case | Receptor | Ligand starts outside |
+| --- | --- | --- |
+| A | In membrane | Surface receptor ligand |
+| B | Inside cell | Membrane-permeable steroid |
+
+Draw both membranes. Use a solid arrow for each ligand's route to its receptor.
+
+Use a dashed arrow for how the signal gets inside. Circle any crossing ligand arrow.
 
 @speaker-notes
 
@@ -53,7 +59,11 @@ In A, the solid arrow stops at the outer face of the receptor. The dashed arrow 
 
 @caption
 
-During *reception*, a ligand binds its receptor at the cell surface. During *transduction*, molecules relay the signal inside the cell. The *response* is the change in the target cell.
+*Reception* (bind outside) &rarr; *transduction* (relay inside) &rarr; *response* (cell changes)
+
+@speaker-notes
+
+Trace the solid arrow to the binding site outside and the dashed arrow from there to the intracellular relay. Give students a few seconds to revise their surface-receptor sketch.
 
 === layout: two-panels
 
@@ -61,9 +71,9 @@ During *reception*, a ligand binds its receptor at the cell surface. During *tra
 
 @left
 
-- A steroid can diffuse across the plasma membrane.
-- It binds a matching receptor inside the cell.
-- The bound receptor can change which genes are transcribed.
+- Steroid diffuses across membrane
+- Binds matching receptor inside
+- Bound receptor can change transcription
 
 @right
 
@@ -71,7 +81,7 @@ During *reception*, a ligand binds its receptor at the cell surface. During *tra
 
 @speaker-notes
 
-Trace the steroid across the membrane and the steroid-receptor complex into the nucleus. The next two panels show aldosterone. In other cases, the receptor may already be in the nucleus, and some lipophilic signals act in other ways.
+Trace the steroid across the membrane and the steroid-receptor complex into the nucleus. Both arrows cross with the steroid. Have students circle the solid arrow and revise the steroid sketch. The next two panels show aldosterone. In other cases, the receptor may already be in the nucleus, and some lipophilic signals act in other ways.
 
 === layout: big-image
 
@@ -81,7 +91,7 @@ Trace the steroid across the membrane and the steroid-receptor complex into the 
 
 @caption
 
-*Aldosterone binding:* aldosterone crosses the plasma membrane and binds its intracellular receptor.
+Aldosterone crosses membrane &rarr; binds intracellular receptor
 
 === layout: big-image
 
@@ -91,7 +101,7 @@ Trace the steroid across the membrane and the steroid-receptor complex into the 
 
 @caption
 
-*Intracellular receptor response:* the hormone-receptor complex influences transcription and protein production.
+Hormone-receptor complex &rarr; changes in transcription and protein production
 
 === layout: big-image
 
@@ -101,7 +111,7 @@ Trace the steroid across the membrane and the steroid-receptor complex into the 
 
 @caption
 
-Here the ligand binds outside. Follow it on the drawing, then point to the part of the receptor that faces the cytosol.
+Trace the ligand to its outside binding site. Point to the receptor's cytosolic side.
 
 === layout: big-image
 
@@ -111,7 +121,7 @@ Here the ligand binds outside. Follow it on the drawing, then point to the part 
 
 @caption
 
-The bound ligand stays outside. When the receptor changes state, it can interact differently with a relay inside the cell.
+Ligand stays outside. Receptor changes state &rarr; altered relay interaction inside.
 
 === layout: section
 
@@ -125,7 +135,7 @@ The bound ligand stays outside. When the receptor changes state, it can interact
 
 @caption
 
-*GPCR structure:* the receptor binds a signaling molecule outside the cell and interacts with G proteins inside.
+Seven crossings · ligand outside · G protein inside
 
 @speaker-notes
 
@@ -139,7 +149,7 @@ Trace the continuous chain from the N terminus through crossings 1–7 to the C 
 
 @caption
 
-The receptor has bound an agonist. Where does this receptor-Gs complex fit in the GDP-to-GTP exchange cycle?
+Agonist bound. Where is this receptor-Gs complex in the GDP-to-GTP cycle?
 
 @citation
 
@@ -159,7 +169,8 @@ Point to the agonist pocket toward the extracellular side and the G alpha s heli
 
 @caption
 
-Ligand binding lets the receptor promote GDP release. GTP binds the G protein, which can regulate an effector. GTP hydrolysis ends the active state.
+Ligand binds GPCR &rarr; GDP leaves G protein &rarr; GTP binds &rarr; effector regulation\
+GTP hydrolysis ends the G protein's active state.
 
 @speaker-notes
 
@@ -177,7 +188,7 @@ Follow the arrows across the four panels. The receptor helps the G protein excha
 
 @caption
 
-The ligand binds to the part of the receptor outside the cell.
+Ligand binds outside
 
 === layout: big-image
 
@@ -187,7 +198,7 @@ The ligand binds to the part of the receptor outside the cell.
 
 @caption
 
-In this model, ligand binding brings receptor partners together.
+Ligand-bound receptors pair in this model
 
 === layout: big-image
 
@@ -197,7 +208,7 @@ In this model, ligand binding brings receptor partners together.
 
 @caption
 
-The kinase regions transfer phosphate from ATP to tyrosines on the partner receptor.
+Each kinase uses ATP to phosphorylate its partner's tyrosines
 
 @speaker-notes
 
@@ -211,7 +222,7 @@ Trace each dashed arrow from a kinase to the partner's tail. Each site shown rep
 
 @caption
 
-Phosphorylated tyrosines provide docking sites for relay proteins.
+Phosphorylated tyrosine &rarr; relay docking site
 
 @speaker-notes
 
@@ -229,7 +240,7 @@ Point to the adaptor's SH2 domain and the phosphorylated tyrosine where it docks
 
 @caption
 
-*LGIC closed state:* without ligand binding, the ligand-gated ion channel remains closed.
+Ligand unbound &rarr; gate closed
 
 === layout: big-image
 
@@ -239,7 +250,7 @@ Point to the adaptor's SH2 domain and the phosphorylated tyrosine where it docks
 
 @caption
 
-Ligand binding opens the pore. Selected ions move down their electrochemical gradient.
+Ligand binds &rarr; pore opens &rarr; selected ions move down their electrochemical gradient
 
 === layout: big-image
 
@@ -249,7 +260,7 @@ Ligand binding opens the pore. Selected ions move down their electrochemical gra
 
 @caption
 
-When the opening signal ends, the channel can close again.
+Opening signal ends &rarr; channel can close
 
 === layout: one-panel
 
@@ -259,13 +270,15 @@ When the opening signal ends, the channel can close again.
 
 The ligand binds outside in each case.
 
-- A. A nearby relay protein releases GDP.
-- B. Ligand binding brings two receptors together.
-- C. Ligand binding opens a membrane pore.
+- A. Nearby relay releases GDP.
+- B. Two receptors come together.
+- C. A membrane pore opens.
 
-Match A-C to GPCR, RTK or LGIC. Underline a clue. Predict one readout that would change.
+Match A-C to GPCR, RTK or LGIC. Underline a clue for each.
 
-*90 sec alone. Compare or double-check for 60 sec. Revise one answer.*
+Predict one early measurable change per match.
+
+Keep your first answers for after the break.
 
 @citation
 
@@ -273,7 +286,7 @@ Adapted from [Neil R. Voss, Biology Problems](https://biologyproblems.org/) ([CC
 
 @speaker-notes
 
-Stop here for the Thursday break after students record both their initial and revised answers. Do not give the key. On a recording, wait for the individual write and ask viewers to check the evidence before advancing. Resume on What Changed First?
+Give students 90 seconds to record all three matches and predictions. Give them 60 seconds to compare with a partner or recheck the clues alone and mark one revision beside the original. Stop here for the Thursday break and have students keep their work. On a recording, wait for the individual write and ask viewers to check the evidence before advancing. Resume on What Changed First?
 
 === layout: one-panel
 
@@ -284,13 +297,13 @@ Stop here for the Thursday break after students record both their initial and re
 {table-style=standard}
 | Clue | Receptor | Early readout after ligand binding |
 | --- | --- | --- |
-| A | GPCR | More G protein with GTP bound |
-| B | RTK | More phosphate on receptor tyrosines |
-| C | LGIC | Ion movement through the pore |
+| A | GPCR | More GTP-bound G protein |
+| B | RTK | More phosphorylated receptor tyrosines |
+| C | LGIC | Ion flow through the pore |
 
 @speaker-notes
 
-Resume at 11:00 on this reveal. Re-read the three clues first. Ask whether a voltage change alone would tell us the ligand bound an ion channel. In the next case, a GPCR leads to ion movement later. In this RTK model, students could also look for receptor dimerization.
+Resume at 11:00 on this reveal. Re-read the three clues and have students check each match and revise any readout that comes too late. In this RTK model, students could also look for receptor dimerization. Ask whether a voltage change alone would tell us the ligand bound an ion channel. In the next case, a GPCR leads to ion movement later.
 
 === layout: one-panel
 
@@ -298,9 +311,15 @@ Resume at 11:00 on this reveal. Re-read the three clues first. Ask whether a vol
 
 @body
 
-An odorant binds a GPCR on an olfactory neuron and stays outside. An enzyme inside that neuron makes cAMP. The neuron also has a cAMP-gated ion channel.
+Olfactory neuron
 
-If you measured G-protein activity, cAMP and ion flow, what would change first? Which molecule binds the channel?
+- Outside odorant binds GPCR and stays outside.
+- Intracellular enzyme makes cAMP.
+- Membrane has a cAMP-gated ion channel.
+
+What changes first &mdash; G-protein activity, cAMP, or ion flow?
+
+Which molecule binds the channel?
 
 @speaker-notes
 
@@ -314,7 +333,7 @@ Give students 30 seconds to sketch or list the steps on their own. Give them a m
 
 @caption
 
-Receptors on olfactory neurons in the nasal cavity detect odorants. The neurons send signals toward the brain.
+Nasal cavity &rarr; olfactory neuron detects odorant &rarr; signal toward brain
 
 @citation
 
@@ -332,7 +351,7 @@ Start at the odorant receptor on the cilia and trace the signal toward the olfac
 
 @caption
 
-The G protein changes first. cAMP then rises and binds the channel. Ions enter and help depolarize the neuron.
+GPCR &rarr; G protein &rarr; adenylyl cyclase &rarr; cAMP opens channel &rarr; ion entry helps depolarize neuron
 
 @citation
 
@@ -352,7 +371,8 @@ outline: 46.5 15.7 5.8 4.4
 
 @caption
 
-*Does the Receptor Matter?* Trace both mint odorant lines (top middle) for cells with 1A1 and without it (mock). *Write one clue* (90 s).
+*Does the Receptor Matter?* Top middle · mint odorant · cAMP-responsive light\
+Trace 1A1 and mock (no 1A1) at the same doses. *Write one clue (90 s).*
 
 @citation
 
@@ -372,7 +392,8 @@ outline: 46.5 15.7 5.8 4.4
 
 @caption
 
-*Cells with 1A1 Respond.* Their reporter gives off more light as the odorant dose rises. The mock line stays near its no-odor level.
+*Cells with 1A1 Respond.* Higher dose &rarr; more reporter light\
+Mock stays near its no-odor level
 
 @citation
 
@@ -388,7 +409,7 @@ Use 60 seconds for feedback, revision, and transfer. Start at zero odorant, wher
 
 @body
 
-From ligand binding to signal stop:
+Order from ligand binding to signal stop.
 
 1. GPCR binds G protein
 2. G protein binds secondary enzyme
@@ -422,7 +443,7 @@ From ligand binding to signal stop:
 
 @body
 
-Sequence: *8, 1, 4, 3, 2, 6, 5, 7, 9*
+*8 &rarr; 1 &rarr; 4 &rarr; 3 &rarr; 2 &rarr; 6 &rarr; 5 &rarr; 7 &rarr; 9*
 
 Allow time between enzyme activation and GTP hydrolysis.
 
@@ -467,7 +488,7 @@ Stop the live receptor segment here. Use the four following sections for indepen
 - [proteins and peptides]{color=red} (e.g., insulin and CLE peptides)
 - [gases]{color=red} (e.g., ethylene and nitric oxide)
 
-=== layout: one-panel
+=== layout: reference
 
 # *Eicosanoids*
 
@@ -490,7 +511,7 @@ Eicosanoids are related lipid signals whose structures differ in ring and chain 
 
 Original BIOL 301 rendering from PubChem compound records using RDKit.
 
-=== layout: one-panel
+=== layout: reference
 
 # *Signaling Steroids*
 
@@ -671,7 +692,7 @@ A response may follow after several relays. Track receptor activation and the ta
 
 @caption
 
-*RTK activation:* ligand binding leads to dimerization and tyrosine phosphorylation, which can start multiple cell responses.
+Ligand binding &rarr; RTK dimerization &rarr; tyrosine phosphorylation. Multiple cell responses possible.
 
 === layout: section
 
@@ -685,7 +706,7 @@ A response may follow after several relays. Track receptor activation and the ta
 
 @caption
 
-*Olfactory epithelium:* this tissue at the top of the nasal cavity contains approximately 1 million sensory neurons.
+*Olfactory epithelium* &middot; about 1 million sensory neurons at the top of the nasal cavity
 
 === layout: one-panel
 
@@ -787,11 +808,11 @@ What can a steroid-receptor complex do?
 
 @body
 
-- Steroids can cross membranes to reach intracellular receptors.
-- Activated GPCRs help G proteins swap GDP for GTP.
-- Paired RTKs can phosphorylate each other's tyrosines, creating docking sites.
-- Outside ligands can open channels directly. In the odor model, cAMP opens the channel.
-- Reporter light rose with _l_-carvone dose in cultured cells with 1A1. Mock cells stayed near baseline.
+- Steroid can cross the membrane &rarr; intracellular receptor.
+- Active GPCR helps G protein swap GDP for GTP.
+- Paired RTKs can phosphorylate each other's tyrosines &rarr; docking sites.
+- Channels can open directly via outside ligands or via cAMP in the odor model.
+- In cultured cells, reporter light rose with _l_-carvone dose for 1A1. Mock stayed near baseline.
 
 === layout: theend
 

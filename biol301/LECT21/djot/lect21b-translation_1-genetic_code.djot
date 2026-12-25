@@ -18,10 +18,10 @@ color-theme: genetics
 
 @body
 
-- Identify the amino acid or stop signal specified by an mRNA codon.
-- Translate an mRNA from its start codon in the correct reading frame.
-- Explain what redundant, unambiguous, and nearly universal mean for the genetic code.
-- Predict how a frameshift affects downstream codons and the amino acid sequence.
+- Identify an mRNA codon's amino acid or stop signal.
+- Translate mRNA in frame from the start codon.
+- Explain redundancy, unambiguity, and near universality of the genetic code.
+- Predict downstream codons and amino acids after a frameshift.
 
 @citation
 
@@ -33,11 +33,10 @@ OpenStax, _Biology 2e_, section 15.1.
 
 @body
 
-Mature mRNA: *5&prime;-CCAUGCUAUAA-3&prime;*.
+*Mature mRNA* &nbsp; 5&prime;-CCAUGCUAUAA-3&prime;\
+*Measured peptide* &nbsp; Met-Phe
 
-Measured peptide in this example: *Met-Phe*.
-
-Could that result come from the message as written? Start by checking where the ribosome begins.
+Mark the start. Can this mRNA give Met-Phe?
 
 @speaker-notes
 
@@ -53,9 +52,10 @@ This is a fictional classroom case. Give students 30 seconds to mark where they'
 
 @right
 
-- RNA polymerase reads the DNA template 3&prime; to 5&prime;. It makes RNA 5&prime; to 3&prime;.
-- In eukaryotes, capping, splicing, and adding a tail help make the mature message.
-- The ribosome reads mRNA 5&prime; to 3&prime; in triplets.
+- DNA template &nbsp; 3&prime; &rarr; 5&prime;
+- RNA synthesis &nbsp; 5&prime; &rarr; 3&prime;
+- Eukaryotic mRNA &nbsp; cap, splice, add tail
+- Ribosome &nbsp; 5&prime; &rarr; 3&prime; in triplets
 
 @citation
 
@@ -63,7 +63,7 @@ Original BIOL 301 artwork, [CC BY-SA 4.0](https://creativecommons.org/licenses/b
 
 @speaker-notes
 
-Recall the template arrow in 19C and the exon junctions in 20C. The mRNA on the last slide is already processed. Now follow the sequence from RNA bases to amino acids in a polypeptide.
+Recall the template arrow in 19C and the exon junctions in 20C. Point to the template and RNA arrows as RNA polymerase reads the DNA and makes the RNA. The mRNA on the last slide is already processed. Follow its bases in groups of three to the amino acids in the diagram.
 
 === layout: section
 
@@ -75,9 +75,10 @@ Recall the template arrow in 19C and the exon junctions in 20C. The mRNA on the 
 
 @left
 
-- RNA has four bases. Proteins use 20 standard amino acids.
-- How many distinct words can you make with one, two, or three bases?
-- Which word lengths could cover all 20?
+- 4 RNA bases &nbsp; A, C, G, U
+- 20 standard amino acids
+- How many words with 1, 2, or 3 bases?
+- Which lengths cover all 20?
 
 @right
 
@@ -93,14 +94,15 @@ Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by
 
 @body
 
-- Three RNA bases give 4 × 4 × 4 = 64 codons.
-- In the standard code, 61 specify amino acids and 3 signal stop.
-- After the start, read successive groups of three with no gaps or overlap.
-- In our short messages, start at the first AUG. The first stop in that frame ends translation.
+*Three bases* &nbsp; 4 &times; 4 &times; 4 = 64 codons
+
+*Standard code* &nbsp; 61 amino acid codons, 3 stops
+
+*Our short messages* &nbsp; first AUG &rarr; consecutive triplets &rarr; first in-frame stop
 
 @speaker-notes
 
-One base gives 4 possibilities. Two give 16. Three give 64. For our classroom messages, start at the first AUG. In cells, where translation starts depends on context. Some systems use other starts.
+One base gives 4 possibilities. Two give 16. Three give 64. For our classroom messages, start at the first AUG. Keep the triplets consecutive, without gaps or overlap, and stop at the first stop in this frame. In cells, where translation starts depends on context. Some systems use other starts.
 
 === layout: four-panels
 
@@ -160,11 +162,13 @@ The row label shows bases 1 and 3. The column label shows base 2. Use base 1 to 
 
 @body
 
-Mature mRNA: *5&prime;-CCAUGCUAUAA-3&prime;*.
+*Mature mRNA* &nbsp; 5&prime;-CCAUGCUAUAA-3&prime;
 
-Find the first AUG and divide the message into triplets. Use the standard code on the previous slide. Write the expected peptide and mark its stop.
+Start at the first AUG. Mark triplets and stop. Write your own peptide prediction.
 
-Work alone for 60 seconds. Compare for 60 seconds or check your triplet boundaries solo. Revise or defend your answer for 30 seconds.
+Use the previous slide's standard code.
+
+Keep your prediction for the feedback.
 
 @citation
 
@@ -172,7 +176,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-Wait until everyone has written the sequence and marked the start. Then show the unmarked code chart while they translate. Pause here in the recording before you return to the chart. Save both peptides for the feedback slide.
+Give students 60 seconds to write. Wait until everyone has written the sequence and marked the start. Then show the unmarked code chart while they translate. Pause here in the recording before you return to the chart. Give 60 seconds to compare with a partner or check the triplets alone. Save both peptides for the feedback slide, then give 30 seconds to revise or defend the prediction.
 
 === layout: one-panel
 
@@ -180,10 +184,13 @@ Wait until everyone has written the sequence and marked the start. Then show the
 
 @body
 
-- Set aside the two leading C bases.
-- Read *AUG | CUA | UAA*.
-- The standard code predicts *Met-Leu*. UAA ends translation.
-- The measured peptide was *Met-Phe*. The sequence and frame predict leucine at that position. What else sets the amino acid?
+*Set aside CC* &nbsp; AUG | CUA | UAA (stop)
+
+| Standard code | Measured peptide |
+| --- | --- |
+| Met-Leu | Met-Phe |
+
+What else sets the amino acid at CUA?
 
 @speaker-notes
 
@@ -195,7 +202,7 @@ If someone starts with CCA, ask where AUG sets the frame. Save the Met-Phe case 
 
 @body
 
-One C is inserted just after AUG in this model mRNA.
+*Change* &nbsp; Insert C just after AUG.
 
 {table-style=standard}
 | Segment | mRNA (5&prime; to 3&prime;) |
@@ -203,7 +210,7 @@ One C is inserted just after AUG in this model mRNA.
 | Reference | *AUGGAACCUUGGUAA* |
 | Extra C | *AUGCGAACCUUGGUAA* |
 
-Start at AUG. Mark the triplets and translate both strips. Does each strip show an in-frame stop?
+Start at AUG. Mark triplets and translate both strips. Check each for an in-frame stop.
 
 *Code key*\
 ACC Thr &middot; AUG Met &middot; CCU Pro &middot; CGA Arg &middot; GAA Glu\
@@ -221,8 +228,8 @@ Give students 40 seconds to write or type their answers. Give 15 seconds to comp
 
 ![First four codons of each strip. Reference AUG, GAA, CCU, UGG gives Met, Glu, Pro, Trp. With an extra C, AUG, CGA, ACC, UUG gives Met, Arg, Thr, Leu.](assets/lect21b-translation_1-genetic_code/code21-insertion-frameshift.drawn.svg)
 
-*Reference.* UAA ends translation after Trp.\
-*Extra C.* GUA adds Val after Leu. One A remains. The strip shows no in-frame stop.
+*Reference* &nbsp; UAA stop after Trp\
+*Extra C* &nbsp; GUA adds Val after Leu. One A left, no in-frame stop in this strip.
 
 @citation
 
@@ -270,9 +277,10 @@ What does it mean when we say the genetic code is redundant?
 
 @body
 
-- The standard code is [redundant]{color=#ED1C24} and [unambiguous]{color=#21409A}.
-- [*Redundant*]{color=#21409A underline=true}\: several codons can specify the same amino acid.
-- [*Unambiguous*]{color=#ED1C24 underline=true}\: each codon has one meaning: one amino acid or a stop signal.
+*Standard code*
+
+- [*Redundant*]{color=#21409A underline=true} &nbsp; Several codons can share one amino acid.
+- [*Unambiguous*]{color=#ED1C24 underline=true} &nbsp; Each codon specifies one amino acid or stop.
 
 {table-style=standard}
 | mRNA codon | Meaning |
@@ -287,9 +295,10 @@ What does it mean when we say the genetic code is redundant?
 
 @body
 
-A jellyfish gene codes for green fluorescent protein (GFP). Would a fish ribosome read the same codons the same way?
+*Jellyfish gene* &rarr; green fluorescent protein (GFP)
 
-GFP folds into a barrel. Where is the part that glows, inside or outside?
+- Same codon meanings in fish?
+- Where is the glowing part of the barrel? Inside or outside?
 
 @speaker-notes
 
@@ -305,13 +314,13 @@ Pause for a quick prediction about the shared code and a vote on the site. Check
 
 @right
 
-A fish can make GFP from a jellyfish gene because organisms share much of the genetic code.
+Jellyfish gene &rarr; GFP in fish
 
-Watch the pink segment as the green barrel turns.
+Follow the pink segment.
 
 => appear
 
-The pink segment is inside the barrel.
+Pink segment &nbsp; *inside the barrel*
 
 @citation
 
@@ -332,13 +341,18 @@ Check the predictions from the last slide. The pink residues 65-67 are inside th
 @right
 
 - GloFish are born beautiful!
-- Their fluorescent color comes from an [inherited fluorescent protein gene]{color=red}.
-- Codon meanings are shared widely. The host still has to make the RNA and translate it.
-- Which observation supports the inference that the fish made the fluorescent protein?
+- [Inherited fluorescent protein gene]{color=red} &rarr; RNA &rarr; fluorescent protein
+- Widely shared codon meanings
+
+What evidence shows the fish made the protein?
 
 @citation
 
 Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0.
+
+@speaker-notes
+
+Point to a fluorescent color. Ask what observation supports actual protein production. Shared codon meanings let the fish interpret the message. The fish still has to make the RNA and translate it.
 
 === layout: one-panel
 
@@ -355,9 +369,21 @@ Original BIOL 301 artwork, CC BY-SA 4.0: https://creativecommons.org/licenses/by
 | AUA | Isoleucine (Ile) | Methionine (Met) |
 | AUG | Methionine (Met) | Methionine (Met) |
 
+Make a UGA and UGG lookup card. Which needs a code label?
+Use both codons to explain *redundant*, *unambiguous*, and *nearly universal*.
+
+=> appear
+
+*Label UGA.* One meaning per codon within each code.
+Two mitochondrial Trp codons. Most meanings agree. UGA differs.
+
 @citation
 
 NCBI Genetic Code Table 2: https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi
+
+@speaker-notes
+
+Give 30 seconds to write a card for UGA and UGG. Allow 20 seconds to compare or check each row in both columns. Reveal for 15 seconds of revision. Label UGA as stop in the standard code and Trp in the vertebrate mitochondrial code. UGG means Trp in both. Ask students who called UGA ambiguous to circle its single meaning within one column, then switch columns. Ask them to bracket UGA and UGG in the mitochondrial column to show redundancy. Recall the fish and jellyfish agreement for near universality, then mark UGA as the exception. Replace the mitochondrial table walkthrough with this check.
 
 === layout: subsection
 
@@ -369,14 +395,16 @@ NCBI Genetic Code Table 2: https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.
 
 @body
 
-- Case 1: mRNA 5&prime;-GAG-3&prime; faces tRNA 3&prime;-CUC-5&prime;.
-- Case 2: mRNA 5&prime;-CUC-3&prime; faces tRNA 3&prime;-GAG-5&prime;.
+| Case | mRNA | tRNA |
+| --- | --- | --- |
+| 1 | 5&prime;-GAG-3&prime; | 3&prime;-CUC-5&prime; |
+| 2 | 5&prime;-CUC-3&prime; | 3&prime;-GAG-5&prime; |
 
 In which case does GAG specify glutamate? Which amino acid does the other mRNA codon specify?
 
 => appear
 
-Look up the mRNA codon in each case. In case 1 GAG specifies Glu. In case 2 CUC specifies Leu.
+Use the mRNA codon. *Case 1* &nbsp; GAG &rarr; Glu. *Case 2* &nbsp; CUC &rarr; Leu.
 
 === layout: one-panel
 
@@ -384,9 +412,11 @@ Look up the mRNA codon in each case. In case 1 GAG specifies Glu. In case 2 CUC 
 
 @body
 
-Translate *5&prime;-CCAUGGCUUAA-3&prime;* from the first AUG. Mark the stop and give the peptide.
+*5&prime;-CCAUGGCUUAA-3&prime;*
 
-Use the "Standard Genetic Code" slide as your reference. Then compare a reference and deletion in Unit 3, page 46.
+- Use "Standard Genetic Code." Start at the first AUG.
+- Mark the stop and write the peptide.
+- Unit 3, page 46 &nbsp; compare the reference and deletion.
 
 @citation
 
@@ -402,7 +432,7 @@ Give students time to work alone before showing the feedback. This example uses 
 
 @body
 
-The triplets are *AUG | GCU | UAA*. The peptide is *Met-Ala*. UAA is the stop.
+*AUG | GCU | UAA (stop)* &rarr; Met-Ala
 
 Each codon has a meaning in the chosen code. A shift changes which codons you read.
 
@@ -414,7 +444,7 @@ Each codon has a meaning in the chosen code. A shift changes which codons you re
 
 ![Eukaryotic pre-mRNA is processed to remove introns and join exons; the cap and poly-A tail remain.](assets/lect21b-translation_1-genetic_code/code21-pre-mrna-processing.png)
 
-Look for the 5&prime; end of the mature mRNA and follow it toward the 3&prime; end.
+Trace the mature mRNA 5&prime; &rarr; 3&prime;.
 
 @citation
 
@@ -430,11 +460,11 @@ Figure credit: Rao, Ryan, Fletcher, and Tag, Texas A&M, in OpenStax, Biology 2e.
 
 @body
 
-- A codon is a three-base mRNA word.
-- The start codon sets the frame. The first in-frame stop ends translation.
-- Several codons can specify the same amino acid (redundancy). Each codon has one meaning in a given code (unambiguous).
-- The genetic code is nearly universal. Vertebrate mitochondria use a different code.
-- A frameshift changes downstream codons and can change the amino acid sequence.
+- Codon = three mRNA bases
+- Start sets the frame &rarr; first in-frame stop ends translation
+- Redundant = several codons can share an amino acid. Unambiguous = one meaning per codon within a code.
+- Nearly universal &nbsp; Vertebrate mitochondrial code differs.
+- Frameshift &rarr; different downstream codons, possibly different amino acids
 
 === layout: theend
 

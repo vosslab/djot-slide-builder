@@ -30,9 +30,14 @@ polymer illustration remain as source history. The archived source
 `biol301/old/Current-Unit_1-Spring_2024/lect04b-polymers.pdf`, pages 4-5 and 8-9, provides
 concept and sequence context for dehydration synthesis and hydrolysis.
 
-The wording no longer implies that every carbohydrate is a polymer. The hydrolysis feedback
-tracks water-derived H and OH onto the two exposed ends. The final count conserves all five
-original units.
+On slide 6, "Do Three Tails Make a Polymer?" replaces the narrated definition with a recall
+and bond-tracing check. Students list all four classes and compare glucose-to-glucose
+connections with three fatty acids all attached to one glycerol (25 s write, 15 s compare).
+After the BPQ on 7, slide 8 names the classes and tests the polymer criterion (15 s key,
+10 s revise). The local OpenStax *Biology 2e* section 3.1 ("Dehydration Synthesis")
+describes the repeated covalent links. Section 3.3 ("Fats and Oils," Fig. 3.13) identifies
+the three ester attachments to one glycerol. The hydrolysis feedback still conserves all
+five units and tracks H and OH to the two exposed ends.
 
 ## [lect04c-carbs.djot](lect04c-carbs.djot)
 
@@ -59,6 +64,15 @@ cell-wall microfibrils. The 0.5 micrometre scale-bar statement belongs to the hi
 micrograph, not a cellulose fibril. The sugar-ratio statement is qualified for many simple
 carbohydrates. The alpha/beta and starch-enzyme/cellulose comparisons were corrected from the
 section text and source diagrams.
+
+On slide 18, the branch sketch replaces a read-through of the polymer list. Point to a junction
+in the branched half of the diagram. Lettered residues give the carbon-level model
+for both oxygen bridges. Students sketch and mark the branch cut (35 s), check with a partner
+or alone (15 s), trace the revealed bridges (10 s), and revise (10 s). A(C1)-O-B(C4) stays
+linked and C(C1)-O-B(C6) is the branch bond. OpenStax *Biology 2e* section 3.2
+("Disaccharides" and "Polysaccharides," Figs. 3.8-3.9) supports the backbone and branch
+traces. The explanation and BPQ feedback on 21 tie that tracing to starch, glycogen, and
+cellulose architecture.
 
 ### Reading the potato glucose curves
 
@@ -142,6 +156,16 @@ water. Students revise their sketch or reason and trace the hydrophobic middle. 
 BIOL 301 symbol and bilayer cross-section remain on slides 14 and 15. Slide 16 shows that
 the tails can move within that arrangement. The colder-membrane study question applies tail
 shape to fluidity.
+
+Slide 18 uses a four-sample structure check in place of the summary definition of steroids.
+Students name fats or oils, phospholipids, steroids, and waxes and identify the common nonpolar
+regions (30 s write, 15 s compare, 10 s reveal, 10 s revise). Slide 19 keeps the cholesterol
+drawing and turns a label callout into a written ring and attached-group map with a hydrogen-bond
+prediction (20 s mark, 10 s compare, 15 s oral key, 10 s revise). The debrief points out the
+shared ring edges, the hydroxyl, and the tail. The OH can hydrogen-bond with water. Slide 21
+reuses the map on B and retains the BPQ classifications. The local OpenStax *Biology 2e*
+section 3.3 descriptions and Figs. 3.13 and 3.18-3.21 support the structural clues. The
+cholesterol drawing supplies the visible placement of the hydroxyl and the branched tail.
 
 George Johnson, *The Living World*, 3rd ed. (2002), section 3.9, "Lipids," Figure 3.23 and
 "Other Types of Lipids," describes close packing in hard fats and nonpolar tails inside a
@@ -291,7 +315,8 @@ sections 3.1-3.4 continue as the assigned readings. Campbell Biology, 12th ed., 
   the same coordinate model. The A-C ribbon question retains the three previously approved
   RCSB views plus their IDs and adjacent feedback. The quaternary animation uses 2HHB for
   hemoglobin and 1BKV for a collagen-like peptide. The receptor text is an original
-  teaching model. Its changed observation separates one-chain shape from subunit dissociation.
+  teaching model. It compares changes to a signal contact, the shape of one subunit, and the
+  pocket formed at the subunit interface.
   Peptide bond formation is taught through two matching native static frames, with the current
   OpenStax and course figures in the review sequence. The frames track the net H/OH accounting
   and keep the side-chain fragments in the same columns. They do not depict the ribosome's
@@ -404,6 +429,11 @@ respectively. Browser comparison played both; simultaneous Impress GIF playback 
 
 ### [lect04e-protein.djot](lect04e-protein.djot)
 
+- **04E:22.1.** The original BIOL 301 diagram
+  [`receptor-shared-pocket.drawn.svg`](assets/lect04e-protein/receptor-shared-pocket.drawn.svg)
+  gives the hypothetical subunits, shared pocket, and Lys25 charge contact a visible reference
+  for all three predictions. Signal chemistry and molecular spacing are schematic. The diagram
+  appears with the numbered changes before students see the grouped key.
 - **04E:49.2.** The BIOL 301 course team's `backbone-hydrogen-bonds.drawn.svg` replaces
   `secondary-structure-pair.svg`. It projects backbone heavy atoms from the alpha helix in
   myoglobin chain A, residues 21-31, and antiparallel strands in ubiquitin chain A,
@@ -496,6 +526,19 @@ On physical slide 4, students write two distinct protein jobs and give one examp
 examples. Sucrase speeds sucrose breakdown, and hemoglobin transports oxygen. A second
 click introduces the receptor model and its existing 30 s observation question. The next
 slide shows the sucrase reaction. The HbS case on slide 23 revisits hemoglobin.
+
+On slide 18, students compare a buried and a water-facing position for the same Leu-to-Lys
+change (30 s write, 15 s compare, 15 s oral key, 10 s revise). The buried Lys would lose
+favorable water interactions in the original fold. The comparison replaces the narrated
+core description and makes residue position part of the explanation. `Three Changes to One
+Receptor` (22) expands the earlier receptor shape diagnosis (40 s write, 20 s compare,
+10 s reveal, 15 s revise).
+Students predict how loss of charged Lys25, movement of the residue within a changed fold,
+or separation of two folded subunits affects the shared pocket. The local OpenStax
+*Biology 2e* section 3.4, "Amino Acids" and "Protein Structure" (Figs. 3.23 and 3.29-3.30),
+supports side-chain chemistry, water-facing and buried residues, and multichain structure.
+The receptor and its three independent changes are a teaching model. Slide 23 retains the
+deoxy HbS contact used again on 22D10.
 
 Mary Ann Clark, Jung Choi, and Matthew Douglas, *Biology 2e* (2018), section 3.4,
 "Proteins," describes catalysis and transport under "Types and Functions of Proteins."

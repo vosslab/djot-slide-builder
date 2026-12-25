@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="559" height="500" viewBox="0 0 559 500" role="img"
+     aria-labelledby="title description">
+  <title id="title">Three lineage observations in one hypothetical animal</title>
+  <desc id="description">Time runs downward. One precursor in the early embryo carries a diamond-shaped lineage mark. Later, marked descendants include spindle-shaped myoblasts. In developing skeletal muscle, fused fibers contain multiple nuclei including marked ones, and marked descendants make muscle-specific proteins. Short gold bars indicate the protein readout.</desc>
+  <metadata>Original BIOL 301 teaching diagram by OpenAI Codex. Based on the hypothetical lineage record in LECT25 25C4. Anatomy and protein symbols are schematic.</metadata>
+  <defs>
+    <path id="lineage-mark" d="M0 -9 L9 0 L0 9 L-9 0 Z" fill="#460A5C"/>
+    <path id="protein-readout" d="M-8 -5 v10 M0 -5 v10 M8 -5 v10"
+          fill="none" stroke="#935D00" stroke-width="3.5" stroke-linecap="round"/>
+  </defs>
+
+  <g id="heading" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">
+    <text x="15" y="36" fill="#333333" font-size="26" font-weight="700">One hypothetical animal</text>
+    <path d="M15 54 H544" stroke="#CCCCCC" stroke-width="2"/>
+  </g>
+
+  <g id="time-axis" stroke="#666666" stroke-width="2.5" stroke-linecap="round">
+    <path d="M25 84 V425" fill="none"/>
+    <path d="M18 419 L25 430 L32 419" fill="none" stroke-linejoin="round"/>
+    <circle cx="25" cy="122" r="5.5" fill="#FFFFFF"/>
+    <circle cx="25" cy="243" r="5.5" fill="#FFFFFF"/>
+    <circle cx="25" cy="373" r="5.5" fill="#FFFFFF"/>
+  </g>
+  <path id="row-dividers" d="M53 180 H544 M53 310 H544" fill="none"
+        stroke="#CCCCCC" stroke-width="1.5"/>
+
+  <g id="early-embryo">
+    <g id="neighboring-cells" fill="#EEEEEE" stroke="#999999" stroke-width="2"
+       stroke-linejoin="round">
+      <path d="M85 94 C98 89 112 95 120 106 C124 115 122 129 113 138
+               C104 146 89 146 79 138 C65 126 69 103 85 94 Z"/>
+      <path d="M106 144 C118 134 136 135 146 147 C154 156 153 168 147 173
+               C137 176 117 177 104 171 C96 165 97 153 106 144 Z"/>
+      <path d="M177 97 C188 90 205 92 215 101 C225 111 225 128 217 138
+               C209 146 193 148 181 143 C168 137 165 113 177 97 Z"/>
+      <g fill="#CCCCCC" stroke="none">
+        <ellipse cx="93" cy="119" rx="11" ry="8" transform="rotate(-21 93 119)"/>
+        <ellipse cx="124" cy="160" rx="10" ry="7"/>
+        <ellipse cx="200" cy="120" rx="10" ry="8" transform="rotate(26 200 120)"/>
+      </g>
+    </g>
+    <g id="marked-precursor">
+      <path d="M129 82 C147 77 164 84 173 99 C182 113 179 130 171 142
+               C161 156 141 161 126 153 C112 147 104 134 105 117
+               C105 101 114 87 129 82 Z"
+            fill="#CEEBFD" stroke="#043E62" stroke-width="3"/>
+      <path d="M116 109 C120 97 131 91 143 90" fill="none" stroke="#FFFFFF"
+            stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="144" cy="119" rx="20" ry="17" fill="#EFD1FA" stroke="#460A5C"
+               stroke-width="2" transform="rotate(-14 144 119)"/>
+      <use xlink:href="#lineage-mark" x="144" y="119"/>
+    </g>
+  </g>
+
+  <g id="later-embryo" stroke="#043E62" stroke-width="2.5" stroke-linejoin="round">
+    <g id="unmarked-myoblast">
+      <path d="M96 279 C117 276 135 259 155 253 C176 247 194 252 221 239
+               C206 253 188 270 166 276 C144 282 121 275 96 279 Z" fill="#CEEBFD"/>
+      <ellipse cx="161" cy="265" rx="16" ry="8" fill="#C0D5E2" stroke-width="1.7"
+               transform="rotate(-12 161 265)"/>
+    </g>
+    <g id="marked-myoblast-a">
+      <path d="M67 241 C82 230 94 217 111 213 C130 208 148 212 173 201
+               C160 216 140 227 121 232 C101 237 85 231 67 241 Z" fill="#CEEBFD"/>
+      <ellipse cx="120" cy="221" rx="17" ry="9.5" fill="#EFD1FA" stroke="#460A5C"
+               stroke-width="1.7" transform="rotate(-12 120 221)"/>
+      <use xlink:href="#lineage-mark" x="120" y="221" stroke="none"/>
+    </g>
+    <g id="marked-myoblast-b">
+      <path d="M85 263 C99 251 117 238 137 236 C158 233 177 234 199 221
+               C185 236 167 251 146 256 C125 261 107 254 85 263 Z" fill="#CEEBFD"/>
+      <ellipse cx="143" cy="246" rx="17" ry="9.5" fill="#EFD1FA" stroke="#460A5C"
+               stroke-width="1.7" transform="rotate(-12 143 246)"/>
+      <use xlink:href="#lineage-mark" x="143" y="246" stroke="none"/>
+    </g>
+  </g>
+
+  <g id="developing-skeletal-muscle" transform="rotate(-10 144 374)"
+     stroke-linecap="round" stroke-linejoin="round">
+    <g id="background-fiber">
+      <path d="M80 352 C82 341 94 338 109 338 H209
+               C224 338 228 346 227 355 C226 366 219 372 206 372 H97
+               C85 372 78 365 80 352 Z" fill="#E3BFBF" stroke="#660000" stroke-width="2"/>
+      <path d="M102 342 V359 M120 342 V359 M138 342 V359 M156 342 V359
+               M174 342 V359 M192 342 V359 M210 342 V359"
+            fill="none" stroke="#660000" stroke-opacity=".37" stroke-width="2"/>
+      <ellipse cx="111" cy="348" rx="11" ry="5" fill="#E3BFD1" stroke="#660000" stroke-width="1.5"/>
+      <ellipse cx="177" cy="351" rx="11" ry="5" fill="#E3BFD1" stroke="#660000" stroke-width="1.5"/>
+    </g>
+    <g id="fiber-with-marked-nuclei">
+      <path d="M60 378 C61 363 72 357 90 357 H199
+               C214 357 224 367 224 381 C224 396 214 406 199 406 H89
+               C72 406 59 395 60 378 Z" fill="#FFCCCC" stroke="#660000" stroke-width="3"/>
+      <path d="M74 371 C79 366 85 364 97 364 H197" fill="none" stroke="#FFFFFF"
+            stroke-width="2.5"/>
+      <path d="M82 367 V395 M100 364 V399 M118 364 V399 M136 364 V399
+               M154 364 V399 M172 364 V399 M190 364 V399 M208 367 V394"
+            fill="none" stroke="#660000" stroke-opacity=".36" stroke-width="2"/>
+      <g fill="#EFD1FA" stroke="#460A5C" stroke-width="1.7">
+        <ellipse cx="93" cy="369" rx="15" ry="9"/>
+        <ellipse cx="189" cy="394" rx="15" ry="9"/>
+      </g>
+      <ellipse cx="149" cy="373" rx="14" ry="7" fill="#E3BFD1" stroke="#660000"
+               stroke-width="1.7"/>
+      <use xlink:href="#lineage-mark" x="93" y="369"/>
+      <use xlink:href="#lineage-mark" x="189" y="394"/>
+      <g id="protein-signal-in-fiber">
+        <rect x="113" y="380" width="34" height="21" rx="6" fill="#FFECCC"/>
+        <use xlink:href="#protein-readout" x="130" y="390"/>
+      </g>
+    </g>
+  </g>
+
+  <g id="observation-labels" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">
+    <g font-size="26" font-weight="700" fill="#043E62">
+      <text x="242" y="113">Early embryo</text>
+      <text x="242" y="228">Later embryo</text>
+      <text x="242" y="339">Developing</text>
+      <text x="242" y="367">skeletal muscle</text>
+    </g>
+    <g font-size="25" fill="#333333">
+      <text x="242" y="146">One marked precursor</text>
+      <text x="242" y="259">Marked descendants</text>
+      <text x="242" y="287">include myoblasts</text>
+      <text x="242" y="397">Marked descendants make</text>
+      <text x="242" y="425">muscle-specific proteins</text>
+    </g>
+  </g>
+
+  <g id="legend" font-family="Atkinson Hyperlegible Next, Arial, sans-serif"
+     font-size="23" fill="#333333">
+    <path d="M15 445 H544" stroke="#CCCCCC" stroke-width="2"/>
+    <use xlink:href="#lineage-mark" x="25" y="474"/>
+    <text x="46" y="482">Inherited lineage mark</text>
+    <use xlink:href="#protein-readout" x="317" y="474"/>
+    <text x="337" y="482">Protein readout</text>
+  </g>
+</svg>

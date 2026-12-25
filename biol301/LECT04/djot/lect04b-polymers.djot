@@ -20,7 +20,7 @@ color-theme: genetics
 
 - Name the four major classes of biological macromolecules. Explain why most lipids aren't polymers.
 - Track where water goes in dehydration synthesis and hydrolysis.
-- Predict the fragment sizes and new end groups after hydrolysis cuts a polymer.
+- Predict fragment sizes and new end groups after polymer hydrolysis.
 
 @citation
 
@@ -36,13 +36,13 @@ OpenStax, _Biology 2e_, section 3.1.
 
 @body
 
-*Start with five connected glucose units.*
+*Five linked glucose units*
 
 HO-A-B-C-D-E-H
 
-*A single cut leaves a three-unit fragment and a two-unit fragment.*
+*One cut &rarr; 3 units + 2 units*
 
-One water molecule goes into the reaction. Where do its H and OH go?
+One water molecule goes in. Where do H and OH go?
 
 @speaker-notes
 
@@ -57,12 +57,12 @@ Write the chain and one water molecule on the board. Ask where H and OH might go
 {table-style=comparison}
 | Class | Building blocks or structural clue |
 | --- | --- |
-| Carbohydrates | Sugars; some join into chains |
+| Carbohydrates | Sugars, sometimes linked in chains |
 | Lipids | Fats, oils, and related molecules |
 | Proteins | Amino acids joined into chains |
-| Nucleic acids | Nucleotides joined into chains, as in DNA and RNA |
+| Nucleic acids | Nucleotide chains (DNA and RNA) |
 
-*Macromolecules* are large molecules with many covalently bonded atoms.
+*Macromolecule* = large molecule with many covalently linked atoms
 
 @speaker-notes
 
@@ -70,23 +70,27 @@ Which class does our glucose chain belong to? What does that chain have in commo
 
 === layout: two-panels
 
-# A Polymer Is Built From Monomers
+# Do Three Tails Make a Polymer?
 
 @left
 
-- *Monomer*: a small molecular building block.
-- *Polymer*: a larger molecule made of many similar building blocks joined by covalent bonds.
-- The monomers stay in the chain. How they are arranged helps determine the polymer's properties.
+*Monomer* = small building block
+
+*Polymer* = many similar units, covalently linked
+
+*Fat* = three fatty acids, each bonded to one shared glycerol
+
+List the four classes. Is this fat a polymer? Compare the attachments.
 
 @right
 
 ![Similar monomers link into a polymer chain.](assets/lect04b-polymers/monomers-to-polymer.drawn.svg)
 
-Three separate units beside a chain of linked units.
+Separate monomers and a linked chain
 
 @speaker-notes
 
-Use the circles to count units. Real monomers have more detailed shapes, and units in the same polymer can differ.
+Give 25 seconds to write the four names and a reason, then 15 seconds to compare or check alone. Point out the three separate units beside the linked chain. Use the circles to trace what a new glucose would attach to. In the fat, where do all three tail paths lead? Hold the explanation during the BPQ vote. Use about 15 seconds for the explanation slide, then give 10 seconds to add a missing class or redraw the connections.
 
 === layout: multiple-choice
 
@@ -113,7 +117,19 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @body
 
-Proteins, some carbohydrates, and nucleic acids form chains of repeating monomers. Lipids are generally the exception. A fat, for example, has three fatty acids attached to one glycerol.
+*Carbohydrates, lipids, proteins, nucleic acids*
+
+{table-style=comparison}
+| Glucose polymer | Fat |
+| --- | --- |
+| Glucose links to glucose along the chain | All three fatty acids link to one glycerol |
+| Repeating chain | No repeating chain |
+
+Most lipids lack repeating chains.
+
+@speaker-notes
+
+Check all four names. If someone counted three fatty acids as three repeating links, have them trace tail to glycerol three times, then trace glucose to glucose along the chain. Ask students to revise the reason. Branched starch chains still have repeating sugar units connected to one another.
 
 === layout: section
 
@@ -125,7 +141,9 @@ Proteins, some carbohydrates, and nucleic acids form chains of repeating monomer
 
 @left
 
-A three-unit chain takes on one monomer. The new chain has four units. H and OH leave as water.
+3-unit chain + 1 monomer &rarr; 4-unit chain
+
+H + OH leave as water.
 
 @right
 
@@ -137,7 +155,9 @@ A three-unit chain takes on one monomer. The new chain has four units. H and OH 
 
 @left
 
-A four-unit chain splits into a three-unit piece and a single unit. Water supplies H and OH at the new ends.
+4-unit chain + water &rarr; 3-unit chain + 1 monomer
+
+Water supplies H and OH at the new ends.
 
 @right
 
@@ -149,17 +169,17 @@ A four-unit chain splits into a three-unit piece and a single unit. Water suppli
 
 @body
 
-Salivary amylase cuts this starch model between glucose units C and D:
+*Salivary amylase cuts between glucose units C and D.*
 
 HO-A-B-C | D-E-H + H-OH
 
-1. *45 s.* Box both fragments. Write H and OH at the new ends. A typed answer works too.
-2. *60 s.* Compare with a partner or check on your own. Where do H and OH go?
-3. *30 s.* Count all five units and find H and OH. Mark one change or keep your first answer.
+Box both fragments. Add H and OH to the new ends.
+
+Account for all five glucose units.
 
 @speaker-notes
 
-Hold the answer slide. Each letter stands for one glucose unit in this short piece of starch. Use the model to count glucose units and track H and OH. Have everyone write or type their first answer before comparing. Check whether all five letters are still there and whether H and OH go to different fragments.
+Hold the answer slide. Each letter stands for one glucose unit in this short piece of starch. Give students 45 seconds to write or type their first answer. Give 60 seconds to check H and OH with a partner or solo, then 30 seconds to count all five units and revise if needed. Check that H and OH go to different fragments. Have students mark one change or keep their first answer.
 
 === layout: one-panel
 
@@ -167,13 +187,12 @@ Hold the answer slide. Each letter stands for one glucose unit in this short pie
 
 @body
 
-before: HO-A-B-C | D-E-H + H-OH
+*Before* &emsp; HO-A-B-C | D-E-H + H-OH
 
-after:  HO-A-B-C-H + HO-D-E-H
+*After* &emsp; HO-A-B-C-H + HO-D-E-H
 
-- The cut leaves fragments of three and two glucose units.
-- H caps C. OH caps D. Each part of water goes to an exposed end.
-- Check the total. There are still 3 + 2 = 5 glucose units after the bond breaks.
+- *Count* &emsp; 3 + 2 = 5 glucose units
+- *New ends* &emsp; H from water caps C. OH from water caps D.
 
 @speaker-notes
 
@@ -185,7 +204,9 @@ If the counts are right, ask what water adds to the new ends. If a letter went m
 
 @body
 
-Sketch or describe two glucose units joining. Which bond forms? Which two groups leave together?
+Sketch or describe two glucose units joining.
+
+Which bond forms? Which two groups leave together?
 
 Check your prediction on the maltose slide.
 
@@ -201,8 +222,8 @@ Enzymes can speed up both kinds of reaction. Dehydration synthesis joins these u
 
 ![Maltose forms when C1 of the left glucose bonds to the oxygen on C4 of the right glucose. The left C1 OH and the H from the right C4 OH form water. The right C1 OH stays beta in this drawing.](assets/lect04b-polymers/maltose-formation-atom-map.drawn.svg)
 
-- Find the new C1–O bond. Which two groups form water?
-- Two glucose monomers become one disaccharide.
+- Find the new C1&ndash;O bond. Which groups form water?
+- 2 glucose monomers &rarr; 1 disaccharide
 
 @citation
 
@@ -220,8 +241,8 @@ Return to the predictions from the preceding slide. The OH on the left C1 and th
 
 ![Water supplies OH to C1 of the left glucose and H to the oxygen on C4 of the right glucose. The right C1 OH stays beta in this drawing.](assets/lect04b-polymers/maltose-hydrolysis-atom-map.drawn.svg)
 
-- Find the water-derived H and OH on the glucose products.
-- Look for those same end groups in the five-unit starch model.
+- Find H and OH from water on the two glucose products.
+- Match those ends to the five-unit starch model.
 
 @citation
 
@@ -237,9 +258,13 @@ Point to the broken bond between left C1 and the circled oxygen. Water supplies 
 
 @body
 
-- Cells contain thousands of macromolecules. Their forms vary among cells, individuals, and species.
-- A small set of monomers can form polymers with different sequences, lengths, and patterns.
-- These differences give polymers different properties.
+*Small set of monomers* &rarr; many polymers
+
+*Sequence, length, pattern* &rarr; different properties
+
+@speaker-notes
+
+Cells contain thousands of macromolecules. The polymers they contain can vary among cells, individuals, and species.
 
 === layout: section
 
@@ -259,9 +284,9 @@ OpenStax, _Biology 2e_, senior contributing authors Mary Ann Clark, Jung Choi, a
 
 @body
 
-- Carbohydrates, proteins, and nucleic acids include polymers. Most lipids lack chains of repeating monomers.
-- Dehydration synthesis joins units and releases water. Hydrolysis uses water to break a bond.
-- The cut site determines the fragment sizes. Water supplies H to one new end and OH to the other.
+- Carbohydrates, proteins, and nucleic acids include polymers. Most lipids lack repeating chains.
+- Dehydration synthesis joins units and releases water. Hydrolysis uses water to split a chain.
+- Cut site &rarr; fragment sizes. Water supplies H and OH to opposite new ends.
 - Next, compare two chains made from the same glucose units.
 
 === layout: theend

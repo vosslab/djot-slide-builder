@@ -26,8 +26,8 @@ begins Tue May 4.
 The 63 academic Djot masters contain 2,547 physical slides, including 2,525 visible and 22 hidden.
 The tables count all physical slides, including study slides. Follow the live route in the teaching
 guide. The 26 introductory and announcement decks contain 494 slides for course logistics. Some
-announcements still have placeholders. Use the editable Djot masters for instruction. Check
-current exports because a static PDF can show answers immediately. For the committee's broader
+announcements still have placeholders. Use the editable Djot masters for instruction. Check the
+date of an export and remember that a static PDF can show answers immediately. For the committee's broader
 Campbell-to-OpenStax crosswalk, see the
 [general biology chapter mapping](GENERAL_BIOLOGY_CHAPTER_MAPPING.md).
 
@@ -38,14 +38,30 @@ predict what changes, and judge what observations support. The course connects d
 how cells work to applications in human health. OpenStax Biology 2e and Campbell 12e benchmark
 the level. Assigned reading follows OpenStax.
 
-The December 24 alignment review covers all 63 academic masters and 235 current objective
-bullets, up from 234 before the new A-site objective in 22D. The pass revised teaching in 55
-masters and adjusted the fit of existing figure activities in two others. See
-[OBJECTIVE_REVIEW.md](OBJECTIVE_REVIEW.md) for instructor findings by unit. Use the **Partial**
-filter in `output/biol301_lecture_alignment.html` to find the 77 optional questions with short
-keys from the unit reviews. Open `output/biol301_visual_checks/index.html` for 92 student exercises,
-including one standalone [cAMP decay comparison](practice/READ_SIGNAL_DECAY.md). Find 57 editable
-SVGs in `output/biol301_visual_checks/editable-figures.zip`.
+The December 24 review covers 235 objectives across all 63 academic masters. The first alignment
+found live responses and feedback for 157 objectives. The current teaching routes add responses
+and keys for the 77 previously rated Partial and the glycolysis objective in 11C previously set
+aside for study. The live-check milestone revised 139 existing slides in 51 academic masters
+before the projection review. The source review tracks planned coverage. Classroom evidence
+is needed for timing and student mastery. See [OBJECTIVE_REVIEW.md](OBJECTIVE_REVIEW.md) for the
+slide evidence and use **New check delivery** in `output/biol301_lecture_alignment.html` to
+find the prompts and keys. The instructor reader includes 31 figures.
+The [teaching guide debriefs](SPRING_2027_TEACHING_GUIDE.md#when-two-answers-sound-right) show how
+to respond when students give plausible competing answers.
+
+In class, use the short labels and questions to point students to the evidence. The speaker notes
+carry the detailed explanation, timing, and feedback. The live teaching stays on its existing
+route and 90 slides use the native reference layout for study, up from 31. Open
+`output/biol301_lecture_visuals.html` to skim selected projected slides alongside earlier slide text.
+
+Open `output/biol301_lecture_questions.html` for 78 independent questions grouped by lecture day,
+with 25 figures and feedback students can reveal after answering. The live versions span 48
+decks, with 34 oral debriefs, 24 click reveals, and 20 later feedback slides. The live-check
+and projection updates produced ten original illustrations for these questions. See the
+[editable lecture questions](practice/lecture_questions.html.in). The separate visual companion
+at `output/biol301_visual_checks/index.html` has 92 exercises, including a standalone
+[cAMP decay comparison](practice/READ_SIGNAL_DECAY.md). Find 57 editable SVGs in
+`output/biol301_visual_checks/editable-figures.zip`.
 
 On Apr 15, carry the A-site question from 22C70 into 22D3-4. The prediction and answer pictures
 keep the ribosome fixed as students compare a chain that adds Trp at UGG with one released
@@ -64,29 +80,33 @@ then revise with the graph in view. Eleven figures are licensed CC BY 4.0. One u
 
 See the [teaching guide](SPRING_2027_TEACHING_GUIDE.md) for the dates and cues and
 [Read a research graph](../docs/slide-specs/PEDAGOGY_GUIDE.md#read-a-research-graph) for a worked
-example. Open the 12-page question-only student packet `output/pdf/biol301_thursday_figures.pdf`
-under **Printable companions** in the local instructor calendar. The optional
+example. The 12 independent handouts use the same graphs, with reading notes, selected
+observations, and source links. Open `output/biol301_thursday_figures.html` offline or print the
+12-page packet at `output/pdf/biol301_thursday_figures.pdf`. Use the
+[editable Thursday figures](practice/thursday_figures.html.in) for revisions. The optional
 [rice enzyme practice](practice/READ_A_FIGURE.md) includes an instructor key.
 
 ## Open Lecture Content
 
 One authoritative set of Open Lecture Content spans 63 academic and ten writing masters. The 73
-masters contain 1,403 image placements, including 1,384 visible and 19 hidden. The academic decks
-account for 1,371 placements, including 1,352 visible and 19 hidden. The writing decks add 32
-visible placements. The placements include repeats and use 1,185 distinct asset hashes. The catalog
-has 1,306 evidence components and 101 hashes with multiple components. The 99-source snapshot,
-including the 26 logistics decks, has 3,361 physical slides and 1,533 image placements. The
-placement reconciliation found no missing, unmatched, stale, or unresolved records.
+masters contain 1,413 image placements, including 1,394 visible and 19 hidden. The academic decks
+account for 1,381 placements, including 1,362 visible and 19 hidden. The writing decks add 32
+visible placements. The placements include repeats. The 99-source snapshot has 3,361 physical
+slides and 1,543 image placements, including 130 in the 26 logistics decks. The artwork evidence
+catalog contains 1,195 distinct asset hashes and 1,316 evidence components. Of those hashes, 101
+have multiple components. The projection credit audit matched all 1,413 placements to catalog
+records, verified every catalog hash was in use, and generated credit reports for all 73 masters.
+The earlier live-check credit audit also resolved every placement and catalog record.
 
 Each of the 73 decks has a Learning Objectives slide. All 63 academic decks and seven writing
 decks close with Key Takeaways. W4, W5, and W7 end with their own checklists. The local wording
 review is at `output/biol301_bookends.html`.
 
-The artwork collection includes 21 new lecture SVGs from the alignment pass. It now contains 180
-figure files in 206 placements, including one hidden placement, across 199 distinct slides in 46
-academic decks and 24 lecture days. It includes 176 drawn SVGs, three SVGs with embedded images,
-and one retained transmission electron micrograph as a JPEG. Open `output/biol301_artwork/index.html`
-to see the figures, credits, and slide locations. Download the files from
+The alignment, live-check, and projection updates added 35 lecture SVGs. The collection contains
+194 figure files in 220 placements, including one hidden placement, across 213 distinct slides in
+49 academic decks and 24 lecture days. It includes 190 drawn SVGs, three SVGs with embedded
+images, and one retained transmission electron micrograph as a JPEG. Open
+`output/biol301_artwork/index.html` to see the figures, credits, and slide locations. Download the files from
 `output/biol301_artwork/editable-figures.zip`. The
 [workstream plan](../docs/active_plans/workstreams/biol301_open_lecture_content.md#course-artwork)
 describes the review and teaching purpose. Keep suitable noncommercial (NC) figures. The current
@@ -96,7 +116,8 @@ channel and pump under the same gradient at 0 mV and identify which arrow needs 
 09C:12-17 show six pump steps based on five conformations, with pauses before Steps 3 and 5.
 The six human Goodsell-derived drawings keep the membrane in the same place as the pump changes
 shape. Sites I and II bind Na+ in one shape and K+ in another. Site III binds only Na+ in this
-cycle. The new
+cycle. On 09C:22, students compare equal K+ crossings through an open channel at zero net flux
+with ATP-driven inward K+ transport. The
 09C:18 `pump-binding-sites.drawn.svg` compares modeled ion centers from 3WGU (pig) and 2ZXE
 (shark), so students can infer one net positive charge out per ATP and connect the cycle to the
 electrochemical gradient. The three-page handout puts the binding comparison before the cycle and
@@ -294,11 +315,11 @@ unpublished classroom copies; it does not establish a basis for distribution. A 
 presence does not grant permission to reuse or distribute its contents. Keep source, credit, and
 rights evidence with selected material.
 
-The three linked course libraries are untouched external references. They informed some instructor
-questions but are not assigned reading. `old/cell_biology` has 53 Markdown files,
-`old/molecular_biology` has 71, and `old/molecular_genetics` has 48. Their 172 files are separate
-from the 63 academic decks and 26 announcement decks; their targets are outside this course
-archive.
+Four linked libraries point to folders outside the course archive. They are `old/cell_biology`,
+`old/general_biology`, `old/molecular_biology`, and `old/molecular_genetics`. These folders
+are for instructor reference only. Some instructor questions draw on these references.
+The [objective review](OBJECTIVE_REVIEW.md#what-to-listen-for) gives examples of questions
+and follow-up prompts for the live route.
 
 ## Writing assignment series
 

@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Give examples of what proteins do in cells and tissues.
+- Give examples of protein jobs in cells and tissues.
 - Explain how amino-acid sequence and side-chain interactions shape proteins.
 - Distinguish primary, secondary, tertiary, and quaternary structure.
 - Predict how changes in sequence, shape, or assembly can affect function.
@@ -37,15 +37,15 @@ OpenStax, _Biology 2e_, section 3.4.
 
 @body
 
-Write two different jobs proteins do in cells or tissues. Give one protein example for each.
+Write two different protein jobs in cells or tissues. Name a protein for each.
 
 => appear
-Sucrase speeds sucrose breakdown (*catalysis*). Hemoglobin carries oxygen in blood (*transport*).
+*Catalysis* &mdash; sucrase breaks down sucrose. *Transport* &mdash; hemoglobin carries oxygen in blood.
 
 => appear
-- *Receptor model.* Two protein subunits, A and B, normally assemble and bind a signal.
-- At a different pH, the same amount of protein is present. Both amino-acid sequences are the same. The receptor binds less signal.
-- Did a subunit change shape, or did the two subunits separate? Write or type one observation you would want (30 s).
+- *Usual pH* &mdash; subunits A and B assemble and bind a signal.
+- *Different pH* &mdash; same amount of protein and both sequences, less signal bound.
+- Shape change or separation? Record one observation that could tell (30 s).
 
 @speaker-notes
 
@@ -64,7 +64,7 @@ Take one answer before naming the structure levels. Keep two ideas on the board.
 
 @caption
 
-*Sucrase Uses Water.* This enzyme binds sucrose and splits it into glucose and fructose.
+*Sucrase* splits sucrose into glucose and fructose using water.
 
 === layout: one-panel
 
@@ -75,7 +75,9 @@ Take one answer before naming the structure levels. Keep two ideas on the board.
 ![Three views of bovine trypsin from PDB 3PTB: ribbon, space-filling surface, and wireframe with benzamidine bound at the active site in pink](assets/lect04e-protein/trypsin-models.image.svg)
 
 
-Same trypsin, three views. The ribbon traces the fold. The surface shows the shape of the pocket. The wireframe shows how atoms connect. Benzamidine sits in the active site. Which view helps you trace the backbone?
+*Ribbon* &mdash; fold. *Surface* &mdash; pocket. *Wireframe* &mdash; atomic connections.
+
+Which view lets you trace the backbone? Find benzamidine in the active site.
 
 @citation
 
@@ -98,9 +100,10 @@ The course used [Mol*](https://doi.org/10.1093/nar/gkab314) to render three view
 
 @body
 
-- The standard genetic code specifies *20 standard amino acids*.
-- Amino acids join in an unbranched *polypeptide* chain. A protein contains one or more of these chains.
-- The side chain, or R group, can be nonpolar, polar uncharged, or charged.
+- *20 standard amino acids* in the standard genetic code
+- *Polypeptide* &mdash; one unbranched amino-acid chain
+- *Protein* &mdash; one or more polypeptides
+- *Side chain (R group)* &mdash; nonpolar, polar uncharged, or charged
 
 === layout: big-image
 
@@ -110,11 +113,15 @@ The course used [Mol*](https://doi.org/10.1093/nar/gkab314) to render three view
 
 @caption
 
-Find the alpha carbon. Trace its bonds to H, the amino group, the carboxyl group, and the R group. The R group varies across amino acids.
+Trace the bonds from the &alpha;-carbon to H, amino, carboxyl, and R. Which group varies?
 
 @citation
 
 OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+
+@speaker-notes
+
+The R group varies across amino acids. Use the picture to distinguish it from the groups that form the shared backbone.
 
 === layout: one-panel
 
@@ -127,9 +134,9 @@ OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 | --- | --- | --- | --- |
 | A-C(=O)-OH | Separate | H-NH-B | |
 
-A and B are the rest of each amino acid. Which carbon and nitrogen will join? Which H and OH can form water?
+A and B stand for the rest of each amino acid.
 
-Point to or name the groups before advancing.
+Point to the C and N that join. Which H and OH form water?
 
 @speaker-notes
 
@@ -146,7 +153,7 @@ Give students 20 seconds. Keep A-C(=O) on the left and NH-B on the right as we a
 | --- | --- | --- | --- |
 | A-C(=O) | C-N bond | NH-B | H-OH |
 
-Read the joined pieces as A-C(=O)-NH-B. The new bond joins a carbonyl carbon to an amino nitrogen.
+*A-C(=O)-NH-B.* The carbonyl carbon bonds to the amino nitrogen.
 
 @speaker-notes
 
@@ -160,7 +167,7 @@ Trace OH from the left and H from the right into water. Use the paired slides to
 
 @caption
 
-Peptide bonds join amino acids along the backbone. R groups extend from the alpha carbons.
+Peptide bonds along the backbone. R groups on the &alpha;-carbons.
 
 === layout: section
 
@@ -175,10 +182,10 @@ Peptide bonds join amino acids along the backbone. R groups extend from the alph
 {table-style=comparison}
 | Level | What it describes |
 | --- | --- |
-| [*Primary*]{underline=true} | The amino-acid sequence |
-| [*Secondary*]{underline=true} | Local backbone folds, including alpha helices and beta sheets |
-| [*Tertiary*]{underline=true} | The overall three-dimensional shape of one polypeptide chain |
-| [*Quaternary*]{underline=true} | How two or more polypeptide subunits fit together |
+| [*Primary*]{underline=true} | Amino-acid sequence |
+| [*Secondary*]{underline=true} | Local backbone folds (&alpha; helices, &beta; sheets) |
+| [*Tertiary*]{underline=true} | 3D shape of one polypeptide |
+| [*Quaternary*]{underline=true} | Assembly of two or more polypeptides |
 
 === layout: two-panels
 
@@ -190,9 +197,10 @@ Peptide bonds join amino acids along the backbone. R groups extend from the alph
 
 @right
 
-- Backbone H bonds stabilize alpha helices and beta sheets.
-- The hydrogen bonds connect C=O and N-H groups. R groups face out.
-- Here the strands run antiparallel. Arrows point toward each C-terminus.
+- Backbone H bonds stabilize &alpha; helices and &beta; sheets.
+- Trace one H bond between C=O and N-H.
+- R groups face out.
+- Antiparallel strands. Arrows point toward the C-termini.
 
 @citation
 
@@ -228,14 +236,18 @@ Give students 90 seconds to write or type an answer and 60 seconds to compare wi
 
 @body
 
-- Left has alpha helices. Middle has a beta sheet. Right has both.
-- An alpha helix is one coiled backbone segment. A beta sheet forms from aligned backbone segments.
-- In both, hydrogen bonds connect backbone C=O and N-H groups. Side chains point away from the backbone.
-- These local backbone patterns are *secondary structure*. Side-chain interactions help give a whole chain its *tertiary structure*.
+{table-style=comparison}
+| Model | Secondary structure | Ribbon clue |
+| --- | --- | --- |
+| Left | &alpha; helices | Coils |
+| Middle | &beta; sheet | Side-by-side arrows |
+| Right | Both | Coil and arrows |
+
+In both folds, backbone C=O and N-H groups form H bonds. R groups face out.
 
 @speaker-notes
 
-Point to the coiled ribbons at left. In the middle, arrows side by side make a sheet. The right model has both. Use the previous diagram when you want to trace a hydrogen bond.
+Point to the coiled ribbons at left. In the middle, arrows side by side make a sheet. The right model has both. Use the previous diagram to trace a hydrogen bond. A helix is one coiled backbone segment. A sheet forms from aligned backbone segments. These local patterns are secondary structure. Side-chain interactions help give one whole chain its tertiary structure.
 
 === layout: one-panel
 
@@ -246,7 +258,11 @@ Point to the coiled ribbons at left. In the middle, arrows side by side make a s
 ![A chain folding so hydrophobic regions cluster in a compact core](assets/lect04e-protein/hydrophobic-core-folding.svg)
 
 
-*Hydrophobic core.* Many water-soluble proteins bury nonpolar side chains. Polar or charged groups often face water. Compare the nonpolar tails inside the bilayer in 04D.
+A water-soluble protein has two nonpolar Leu residues, one buried and one facing water. Swap each separately for positively charged Lys. Which swap is more likely to change the fold? Use Lys contact with water to explain.
+
+@speaker-notes
+
+Point to the nonpolar core and the water-facing surface. Compare packing in the core with the nonpolar tails inside the bilayer in 04D. Give 30 seconds to predict and write a reason, then 15 seconds to compare or test the reasoning alone. Use 15 seconds to debrief. The same substitution changes the chemistry at different positions in the sequence. Lys at the buried site typically loses favorable interactions with water. A fold exposing that site could become more favorable, or the protein could lose a stable fold. Lys at the water-facing site can already interact with water. Other nearby side chains can shift these outcomes. Give 10 seconds to add where Lys would meet water in the proposed fold or revise the prediction.
 
 === layout: image-comparison
 
@@ -282,12 +298,17 @@ Both views rotate a fixed structure from assembly 1. Count chains in 2HHB. There
 
 @body
 
-Treat each observation separately. Write or type the structure level and one clue for each (2 min). Compare with a partner or check alone (60 s). Keep your first answers and mark a revision.
+Write the structure level and a clue for each separate observation (2 min).
 
-1. A gene change replaces one amino acid in a receptor subunit.
-2. Backbone hydrogen bonds fail in a local fold.
-3. A disulfide bridge between cysteines fails within one chain.
-4. Two folded receptor subunits no longer assemble.
+{table-style=comparison column-widths="0.6,4.4"}
+| Case | Observation |
+| --- | --- |
+| 1 | Gene change replaces one amino acid in a receptor subunit. |
+| 2 | Backbone hydrogen bonds fail in a local fold. |
+| 3 | A disulfide bridge between cysteines fails within one chain. |
+| 4 | Two folded receptor subunits stop assembling. |
+
+Compare or check alone (60 s). Keep your first answers and mark a revision.
 
 @citation
 
@@ -295,7 +316,7 @@ Adapted from Neil R. Voss, Biology Problems (CC BY 4.0).
 
 @speaker-notes
 
-For each answer, ask what changed. Was it the sequence, a local backbone fold, an interaction between side chains, or how the subunits fit together? A change in sequence can also affect the higher levels.
+Give 2 minutes to write or type a level and clue for each observation. Give 60 seconds to compare with a partner or check alone. Keep first answers visible and mark revisions. For each answer, ask what changed. Was it the sequence, a local backbone fold, an interaction between side chains, or how the subunits fit together? A change in sequence can also affect the higher levels.
 
 === layout: one-panel
 
@@ -303,34 +324,43 @@ For each answer, ask what changed. Was it the sequence, a local backbone fold, a
 
 @body
 
-- 1. *Primary*: the amino-acid sequence changes.
-- 2. *Secondary*: backbone hydrogen bonds support local helices and sheets.
-- 3. *Tertiary*: a disulfide bridge can stabilize one chain's shape.
-- 4. *Quaternary*: separate polypeptides fail to assemble into one protein.
-- Which observations can occur with the same amino-acid sequence?
+{table-style=comparison column-widths="0.6,1.3,3.1"}
+| Case | Structure level | Clue |
+| --- | --- | --- |
+| 1 | *Primary* | Amino-acid sequence changes |
+| 2 | *Secondary* | H bonds support local backbone folds |
+| 3 | *Tertiary* | Disulfide bridge stabilizes one chain |
+| 4 | *Quaternary* | Folded subunits fail to assemble |
+
+Which changes can happen with the same sequence?
 
 => appear
-- *2, 3, and 4.* The sequence can stay the same while a local fold, side-chain interaction, or subunit assembly changes.
+- *2, 3, and 4.* Local fold, side-chain contact, or assembly can change.
 
-=== layout: one-panel
+=== layout: two-panels
 
-# The Shape Changed While the Pair Stayed Together
+# Three Changes to One Receptor
 
-@body
+@left
 
-*Back to the receptor.* A and B stay together. Subunit A changes its overall shape, including near the binding pocket.
+![Subunits A and B meet below a shared pocket that holds the signal. Lys25 extends from subunit A, with its positive tip next to a negative group on the signal.](assets/lect04e-protein/receptor-shared-pocket.drawn.svg)
 
-- Which structure level best describes the change in A?
-- What tells you the two subunits stayed together?
+@right
 
-Write or type one level and one observation (30 s).
+Separate cases. Stronger, weaker, or similar binding? Explain each contact or pocket change.
+
+1. Lys25 becomes nonpolar Ala. Folds and assembly hold.
+2. A reshapes. Lys25 leaves the pocket. B stays attached.
+3. A/B split. Same folds, sequences.
 
 => appear
-*Tertiary.* Subunit A changes shape. A and B remain assembled.
+*Likely weaker in all three.* 1 loses charge attraction. 2 moves Lys25 away. 3 splits the pocket.
 
 @speaker-notes
 
-One chain changed shape while the two chains stayed together. We still need more evidence to tell which contacts affected binding or whether anything else changed. Ask students to revise their first answer if the observation they proposed could fit both ideas. The Unit 1 practice case uses a variant and gives independent measurements.
+Point to the shared pocket and the contact between positive Lys25 on A and the negative group on the signal. Start each case from this model.
+
+Give 40 seconds to write or type a prediction and a reason for each case. Give 20 seconds to compare or check each case alone. Spend 10 seconds on the revealed key. In case 1, Ala replaces the positive charge on Lys25. In case 2, A's tertiary structure changes and moves Lys25 away. B stays attached. In case 3, the individual chains keep their folds and sequences while the interface pocket comes apart. Binding could remain through some contacts, so look for relative loss. Give 15 seconds to revise a mechanism. Ask whether the charge, its location, or the shared pocket changed. Return to the evidence students proposed in the opening. Unit 1 Practice 7 uses a receptor variant and independent measurements. On the next slide, ask what extra association happens when intact hemoglobin tetramers form fibers.
 
 === layout: image-comparison
 
@@ -372,7 +402,7 @@ Left: Figure 3.26 by A. Rao, A. Tag, K. Ryan and S. Fletcher, Department of Biol
 
 @right
 
-*Denaturation* disrupts interactions that maintain the native shape. The chain can remain intact while its activity falls.
+*Denaturation* disrupts the native fold. The chain can stay intact as activity falls.
 
 === layout: multiple-choice
 
@@ -413,10 +443,10 @@ Keep the next slides in the study deck. They cover protein roles, amino-acid gro
 
 @right
 
-- *Enzymes* speed up reactions. Salivary amylase breaks down starch.
-- *Antibodies* recognize foreign targets and help defend against pathogens.
-- *Storage proteins* supply amino acids. Ovalbumin in egg white supplies them to a developing embryo.
-- *Channel proteins* let selected ions or molecules cross a membrane.
+- *Enzyme* &mdash; salivary amylase speeds starch breakdown.
+- *Antibody* &mdash; recognizes foreign targets, helps defend against pathogens.
+- *Storage protein* &mdash; ovalbumin in egg white supplies amino acids to the embryo.
+- *Channel* &mdash; lets selected ions or molecules cross a membrane.
 
 @citation
 
@@ -436,10 +466,10 @@ Recall that proteins make up more than 50% of the dry mass of most cells. Ask wh
 
 @right
 
-- *Protein hormones* such as insulin carry signals and help regulate blood glucose.
-- *Receptors* such as the insulin receptor bind signals and start a cell response.
-- *Motor proteins* move along tracks. Myosin moves along actin filaments.
-- *Structural proteins* such as collagen support cells and tissues.
+- *Hormone* &mdash; insulin carries a signal that helps regulate blood glucose.
+- *Receptor* &mdash; the insulin receptor binds insulin and starts a cell response.
+- *Motor protein* &mdash; myosin moves along actin filaments.
+- *Structural protein* &mdash; collagen supports cells and tissues.
 
 @citation
 
@@ -457,11 +487,15 @@ Ask whether insulin moves a cell or sends it a signal. Insulin carries a signal.
 
 @caption
 
-*A Tour of Protein Structures.* Compare proteins that digest food, carry materials, or defend the body.
+*A Tour of Protein Structures.* Digestion &middot; Transport &middot; Defense
 
 @citation
 
 Crop: David S. Goodsell and RCSB PDB, [Molecular Machinery](https://pdb101.rcsb.org/learn/flyers-posters-and-calendars/poster/molecular-machinery-a-tour-of-the-protein-data-bank), CC BY 3.0.
+
+@speaker-notes
+
+Compare proteins that digest food, carry materials in blood or across membranes, or defend the body.
 
 === layout: big-image
 
@@ -499,11 +533,11 @@ Crop: David S. Goodsell and RCSB PDB, [Molecular Machinery](https://pdb101.rcsb.
 
 ![Two drawings of a kinesin step. One head moves along a microtubule as kinesin carries cargo.](assets/lect04e-protein/motor-walking.svg)
 
-ATP powers each cycle. The motor heads take turns attaching to the microtubule as the cargo moves along it.
+ATP powers the walk. Kinesin's heads take turns attaching to the microtubule.
 
 @speaker-notes
 
-Use the two poses to trace one step. This schematic simplifies the shape and motion of kinesin.
+Use the two poses to trace one step. The heads take turns attaching to the microtubule. The cargo moves with the motor. This schematic simplifies the shape and motion of kinesin.
 
 === layout: big-image
 
@@ -514,7 +548,7 @@ Use the two poses to trace one step. This schematic simplifies the shape and mot
 
 @caption
 
-*Alpha carbon.* Find the central carbon. It bonds to the amino group, carboxyl group, hydrogen, and R group.
+*Alpha carbon* &mdash; bonded to amino, carboxyl, H, and R.
 
 @citation
 
@@ -526,9 +560,9 @@ Original BIOL 301 schematic.
 
 @body
 
-- *Nonpolar*: side chains often cluster away from water.
-- *Polar uncharged*: side chains can interact with water and carry no net charge.
-- *Acidic or basic*: side chains can carry charge, depending on pH.
+- *Nonpolar* &mdash; often cluster away from water.
+- *Polar uncharged* &mdash; can interact with water. Zero net charge.
+- *Acidic or basic* &mdash; charge depends on pH.
 
 === layout: big-image
 
@@ -538,7 +572,7 @@ Original BIOL 301 schematic.
 
 @caption
 
-*Nonpolar amino acids:* these side chains are generally hydrophobic.
+*Nonpolar side chains* &mdash; generally hydrophobic.
 
 @citation
 
@@ -552,7 +586,7 @@ OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @caption
 
-*Polar amino acids:* these side chains are generally hydrophilic.
+*Polar side chains* &mdash; generally hydrophilic.
 
 @citation
 
@@ -566,7 +600,7 @@ OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @caption
 
-*Charged amino acids.* Their side chains are hydrophilic. Aspartate and glutamate are acidic. Lysine, arginine, and histidine are basic.
+*Charged side chains* are hydrophilic. Acidic (aspartate, glutamate) or basic (lysine, arginine, histidine).
 
 @citation
 
@@ -582,16 +616,15 @@ A pirate's favorite amino acid? *Arg-inine.*
 
 Arginine's basic side chain is usually positively charged near neutral pH.
 
-=== layout: one-panel
+=== layout: reference
 
 # *Polypeptides (Amino Acid Polymers)*
 
 @body
 
-- Amino acids are linked by covalent bonds called *peptide bonds*
-- A polypeptide is a polymer of amino acids
-- Polypeptides range in length from a few to more than a thousand monomers
-- Each polypeptide has a specific amino-acid sequence. The chain has a carboxyl end (C-terminus) and an amino end (N-terminus).
+A polypeptide is a chain of amino acids joined by covalent *peptide bonds*. A chain can contain a few residues or more than a thousand.
+
+Each chain has a specific amino-acid sequence. Read it from the amino end (N-terminus) to the carboxyl end (C-terminus).
 
 === layout: big-image
 
@@ -627,7 +660,7 @@ OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @caption
 
-*Twenty amino acids.* Each shape stands for an amino acid with its own side chain.
+*Twenty amino acids.* Each symbol shows a different amino acid.
 
 === layout: big-image
 
@@ -637,7 +670,7 @@ OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @caption
 
-*A polypeptide chain.* Read the residues in order to get its primary structure.
+Read the residues in order to get the *primary structure*.
 
 === layout: big-image
 
@@ -658,7 +691,7 @@ Read the fragment GPSQP from its N-terminus to its C-terminus.
 ![Human transthyretin precursor sequence in one-letter code, with residue positions and the signal peptide marked](assets/lect04e-protein/transthyretin-sequence.svg)
 
 
-Read the 147-residue human transthyretin precursor from N to C. Residues 1-20 are the signal peptide. Mature transthyretin is residues 21-147, for a total of 127 residues.
+Read N to C. The 147-residue precursor includes a signal peptide (1-20). Mature transthyretin has 127 residues (21-147).
 
 @citation
 
@@ -668,11 +701,11 @@ UniProtKB reviewed entry P02766, human transthyretin (CC BY 4.0). https://www.un
 
 @body
 
-- The *primary structure* of a protein is its sequence of amino acids
-- Primary structure is like the order of letters in a long word
-- Small protein fragment\:
-  - GPSQPTYPGDDAPVRRLSFFYILLDLYLDAPGVC
-- Primary structure is determined by inherited genetic information
+The *primary structure* is the amino-acid sequence, like the order of letters in a word. Inherited genetic information determines that order.
+
+Part of a protein sequence
+
+GPSQPTYPGDDAPVRRLSFFYILLDLYLDAPGVC
 
 === layout: section
 
@@ -686,13 +719,13 @@ UniProtKB reviewed entry P02766, human transthyretin (CC BY 4.0). https://www.un
 
 ![A flexible multicolored coil model for a single coiled chain](assets/lect04e-protein/tangle-toy-model.svg)
 
-Use the coil to follow the shape of one chain in a helix. The model leaves out atoms and bonds.
+Trace one chain through the helix. The model leaves out atoms and bonds.
 
 @right
 
 ![In one alpha helix, dashed hydrogen bonds connect backbone carbonyl oxygens to amide hydrogens four residues later. In the beta sheet, dashed bonds link two segments of one ubiquitin chain. From N to C, the upper strand runs right and the lower strand runs left. R labels mark side chains.](assets/lect04e-protein/backbone-hydrogen-bonds.drawn.svg)
 
-In both forms, hydrogen bonds connect backbone C=O and N-H groups. R groups point outward.
+Backbone H bonds connect C=O and N-H. R groups point outward.
 
 @citation
 
@@ -714,8 +747,7 @@ Each dashed line connects a carbonyl O to the H on an amide N. In the helix, the
 
 @body
 
-- One polypeptide chain folds into an overall three-dimensional shape.
-- In transthyretin, interactions among side chains help shape the folded chain.
+*Tertiary structure* is the 3D fold of one chain. Side-chain interactions help shape transthyretin.
 
 === layout: big-image
 
@@ -725,7 +757,7 @@ Each dashed line connects a carbonyl O to the H on an amide N. In the helix, the
 
 @caption
 
-Find the side chains. Their interactions help hold the polypeptide in its folded shape.
+Find the side chains that help stabilize the fold.
 
 @citation
 
@@ -754,7 +786,7 @@ OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @caption
 
-In ubiquitin, nonpolar side chains tend to be less accessible to water than acidic or basic side chains.
+*Ubiquitin.* Nonpolar side chains tend to have less water access than acidic or basic ones.
 
 @citation
 
@@ -776,7 +808,7 @@ Find Ile23 in the interior and Lys63 at the edge of the slice. Find the same sid
 
 @caption
 
-*Four levels of protein structure.* Start with the sequence. Find a local fold, the shape of one whole chain, and then the assembly of chains.
+Find the sequence, a local fold, one folded chain, and the assembled chains.
 
 @citation
 
@@ -790,49 +822,49 @@ Rao, Ryan and Tag (Texas A&M University); OpenStax, Biology 2e (CC BY-NC-SA 4.0)
 
 *Hemoglobin*
 
-- One functional hemoglobin molecule has four subunits, two alpha and two beta.
-- Its four heme groups bind oxygen for transport in blood.
+- Four subunits (two &alpha;, two &beta;)
+- Four hemes bind oxygen for transport in blood.
 
 @right
 
 *Collagen*
 
-- Three polypeptide chains wind like a rope.
-- This fibrous protein supports connective tissues.
+- Three polypeptides wind like a rope.
+- Fibers support connective tissues.
 
 @speaker-notes
 
 Ask what puts both examples at the quaternary level. More than one polypeptide contributes to each protein. HbS also makes a tetramer with two alpha and two beta chains.
 
-=== layout: one-panel
+=== layout: reference
 
 # Sickle-Cell Hemoglobin: From Sequence To Protein
 
 @body
 
-- *Primary:* beta-globin position 6 changes from glutamate to valine.
-- *Secondary:* Glu6Val tells us the sequence changed. We'd need other evidence to know whether local backbone folds or their hydrogen bonds changed.
-- Valine contributes a nonpolar patch on the beta-globin surface. We'd need to compare folded chains to know whether the overall fold changed.
+Hemoglobin has roughly 600 amino acids across four subunits. The HbS change starts at one position in the beta-globin sequence. Valine replaces glutamate at position 6 (Glu6Val).
 
-Hemoglobin has roughly 600 amino acids. The change begins at one position in its beta-globin sequence.
-=== layout: one-panel
+Valine contributes a nonpolar patch on the surface. To check for a change in secondary structure, compare the local backbone folds and hydrogen bonds. To check for a change in tertiary structure, compare the folds of whole beta-globin chains.
+
+=== layout: reference
+
 # Sickle-Cell Hemoglobin: Association And Cell Effects
-@body
-- At low oxygen, deoxygenated HbS tetramers can join into long fibers.
-- The fiber forms between tetramers. Each tetramer has alpha and beta subunits.
-- The fibers distort red blood cells into a sickle shape. Those cells can impair blood flow and oxygen delivery.
-- A change in one residue can end up changing the shape of a cell.
 
-=== layout: one-panel
+@body
+
+At low oxygen, intact HbS tetramers can join into long fibers. Each tetramer contains two alpha and two beta subunits. The fiber forms through contacts between tetramers.
+
+The fibers distort red blood cells into a sickle shape. Those cells can impair blood flow and oxygen delivery. One change in the sequence can change the shape of a cell.
+
+=== layout: reference
 
 # *_What Determines Protein Structure?_*
 
 @body
 
-- Amino-acid sequence and the surrounding conditions both affect how a protein folds.
-- A protein can unravel when its surroundings change. Examples include shifts in pH, salt concentration, or temperature.
-- This loss of a protein&#8217;s native structure is called *denaturation*
-- Denaturation can reduce or eliminate a protein's usual activity while its peptide backbone remains intact.
+Amino-acid sequence and surrounding conditions affect folding. A shift in pH, salt concentration, or temperature can disrupt the native fold.
+
+Loss of a protein's native structure is called *denaturation*. A protein can lose some or all of its usual activity while its peptide backbone stays intact.
 
 === layout: big-image
 
@@ -859,18 +891,17 @@ RCSB PDB: 1MBN (CC0 1.0); model rendered from coordinate data.
 
 @right
 
-Some proteins refold when normal conditions return. Others stay denatured.
+Can the protein refold when normal conditions return? Some do. Others stay denatured.
 
-=== layout: one-panel
+=== layout: reference
 
 # *_Protein Folding In The Cell_*
 
 @body
 
-- It is hard to predict a protein&#8217;s structure from its primary structure
-- Most proteins probably go through several stages on their way to a stable structure
-- *Chaperonins* are protein molecules that assist the proper folding of other proteins
-- Diseases such as Alzheimer&#8217;s, Parkinson&#8217;s, and mad cow disease are associated with misfolded proteins
+Predicting a protein's structure from its sequence can be hard. Many proteins go through several stages on the way to a stable fold. *Chaperonins* help other proteins fold.
+
+Protein misfolding is associated with Alzheimer's disease, Parkinson's disease, and mad cow disease.
 
 === layout: big-image
 
@@ -880,7 +911,7 @@ Some proteins refold when normal conditions return. Others stay denatured.
 
 @caption
 
-Stage 1. The open GroEL ring captures an unfolded chain. Where will both marked ends be once GroES binds?
+*1. Capture.* GroEL binds an unfolded chain. Where will both ends be when GroES binds?
 
 @speaker-notes
 
@@ -894,7 +925,7 @@ Give students time to predict before showing the next frame. The hollow and soli
 
 @caption
 
-Stage 2. GroES closes the ring. The entire chain is now inside a chamber where it can fold.
+*2. Close.* GroES caps the ring. Both chain ends are inside the folding chamber.
 
 @speaker-notes
 
@@ -908,7 +939,7 @@ Point out both marked ends within the same chamber. GroES binding closes the ATP
 
 @caption
 
-Stage 3. GroES detaches. In this cycle, a folded protein leaves through the reopened end.
+*3. Release.* GroES detaches. This time a folded chain leaves the chamber.
 
 @speaker-notes
 
@@ -922,7 +953,7 @@ The chamber is empty and both marked ends are outside. This is a successful fold
 
 @caption
 
-In this 1AON view, the teal GroES cap closes one GroEL ring. No client is visible.
+*1AON.* Teal GroES caps one GroEL ring. This view shows the chaperonin assembly alone.
 
 @citation
 
@@ -932,16 +963,21 @@ BIOL 301 Goodsell Oxillustrate rendering. RCSB PDB 1AON data (CC0 1.0), Xu et al
 
 The course rendering uses RCSB PDB [1AON](https://www.rcsb.org/structure/1AON), assembly 1. Teal identifies the GroES cap. The view shows the protein assembly with water and nucleotide ligands omitted. See [Xu, Horwich and Sigler (1997)](https://doi.org/10.1038/41944) and [Goodsell et al. (2019)](https://doi.org/10.1016/j.str.2019.08.011).
 
-=== layout: one-panel
+=== layout: reference
 
 # *Solving Protein Structures*
 
 @body
 
-- Scientists use *X-ray crystallography* to determine a protein&#8217;s structure
-- *Nuclear magnetic resonance (NMR) spectroscopy* can study a protein without a crystal.
-- *Bioinformatics* can predict protein structure from amino-acid sequence.
-- *Cryo-electron microscopy* uses electron images of frozen samples to work out structures. This is Dr. Voss' research field.
+{table-style=comparison column-widths="1,1.3" padding="4pt 10pt"}
+| Method | Evidence or input |
+| --- | --- |
+| X-ray crystallography | X-ray diffraction from protein crystals |
+| Nuclear magnetic resonance (NMR) spectroscopy | NMR measurements without a crystal |
+| Bioinformatics | Amino-acid sequence for structure prediction |
+| Cryo-electron microscopy | Electron images from frozen samples |
+
+Cryo-EM is my research field.
 
 === layout: big-image
 
@@ -969,7 +1005,7 @@ Give students a moment to inspect the lysozyme image. The detector records where
 
 @caption
 
-*Transmission electron microscopy (TEM)* uses electrons to see fine detail. A light microscope can distinguish features down to about 200 nm apart. An electron microscope can reach about 0.2 nm. That's a roughly 1,000-fold difference in resolution.
+*Transmission electron microscopy (TEM)* can reach ~0.2 nm. Light microscopy ~200 nm (~1,000-fold coarser).
 
 @citation
 
@@ -1007,10 +1043,10 @@ OpenStax, _Biology 2e_, senior contributing authors Mary Ann Clark, Jung Choi, a
 
 @body
 
-- Primary structure is the amino-acid sequence.
-- Backbone hydrogen bonds stabilize helices and sheets (secondary structure).
-- Side-chain interactions help shape one chain (tertiary structure). Quaternary structure is how multiple chains fit together.
-- Sequence changes can affect function. So can changes in folding or assembly, even if the sequence stays the same.
+- *Primary structure* &mdash; amino-acid sequence.
+- *Secondary structure* &mdash; backbone H bonds stabilize helices and sheets.
+- *Tertiary structure* &mdash; side-chain interactions shape one chain. *Quaternary* &mdash; chains fit together.
+- Sequence, fold, or assembly changes can affect function. The last two can occur with the same sequence.
 - At low oxygen, HbS tetramers can form fibers that distort red blood cells.
 
 === layout: theend

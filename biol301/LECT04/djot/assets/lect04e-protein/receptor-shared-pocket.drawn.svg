@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="559" height="490"
+     viewBox="0 0 559 490" role="img" aria-labelledby="receptor-title receptor-description">
+  <title id="receptor-title">Signal in a shared receptor pocket</title>
+  <desc id="receptor-description">The folded subunits A and B meet below a pocket whose left wall belongs to A and whose right wall belongs to B. A signal sits between the two walls. The positive tip of Lys25 extends from A and sits next to a negative group on the signal.</desc>
+  <metadata>Original BIOL 301 course model for lecture 04E, slide 22, Three Changes to One Receptor. The molecular surfaces, viewing angle, and spacing are schematic.</metadata>
+
+  <defs>
+    <linearGradient id="receptor-chain-a-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#CCE6FF"/>
+      <stop offset="1" stop-color="#80C0FF"/>
+    </linearGradient>
+    <linearGradient id="receptor-chain-b-fill" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFECCC"/>
+      <stop offset="1" stop-color="#FFD080"/>
+    </linearGradient>
+  </defs>
+
+  <g id="receptor-subunits" stroke-width="4" stroke-linejoin="round">
+    <path id="receptor-chain-a" fill="url(#receptor-chain-a-fill)" stroke="#003366"
+          d="M283 286
+             C258 289 247 270 226 267 C207 264 194 270 183 254
+             C174 243 180 235 177 222 C174 206 161 193 169 177
+             C178 159 202 156 214 139 C225 122 224 101 211 92
+             C195 80 176 87 159 80 C139 70 113 72 97 85
+             C85 95 82 107 82 121 C82 143 59 148 50 168
+             C40 189 50 201 44 220 C38 237 24 251 27 270
+             C29 289 42 298 47 313 C54 333 43 352 54 369
+             C66 390 89 384 102 398 C115 412 117 430 137 438
+             C156 445 169 432 188 435 C205 438 214 454 237 454
+             C248 454 260 448 268 439
+             C255 423 272 404 281 394 C298 373 273 357 281 337
+             C289 318 301 305 283 286 Z"/>
+    <path id="receptor-chain-b" fill="url(#receptor-chain-b-fill)" stroke="#662500"
+          d="M283 286
+             C303 283 308 268 324 260 C339 252 352 254 353 239
+             C354 226 344 221 350 207 C356 193 370 184 368 168
+             C366 153 354 146 358 132 C363 114 377 104 395 104
+             C415 104 422 120 441 121 C462 123 473 115 488 129
+             C503 142 493 160 505 173 C519 188 530 196 526 218
+             C523 236 519 244 528 261 C539 281 535 302 520 316
+             C509 326 499 337 500 351 C501 371 497 387 477 397
+             C456 406 445 395 430 411 C416 426 412 443 391 446
+             C373 449 364 439 346 442 C329 445 318 461 298 459
+             C286 458 275 449 268 439
+             C255 423 272 404 281 394 C298 373 273 357 281 337
+             C289 318 301 305 283 286 Z"/>
+    <path id="receptor-interface" fill="none" stroke="#333333"
+          d="M283 286 C301 305 289 318 281 337 C273 357 298 373 281 394
+             C272 404 255 423 268 439"/>
+  </g>
+
+  <g id="receptor-surface-contours" fill="none" stroke-linecap="round" stroke-width="3">
+    <path stroke="#0067CC" stroke-opacity=".34"
+          d="M109 103 C113 121 104 148 84 163
+             M61 227 C78 240 77 261 64 278
+             M137 384 C151 400 175 400 191 392 C207 385 222 386 231 400"/>
+    <path stroke="#935D00" stroke-opacity=".34"
+          d="M410 135 C419 146 420 160 414 172
+             M503 193 C484 201 473 215 475 237
+             M477 344 C478 367 456 372 438 376 C422 380 414 393 410 406"/>
+  </g>
+
+  <g id="receptor-lys25" stroke="#003366" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="none" stroke-width="10" d="M157 236 L175 221 L189 226 L206 212 L225 211"/>
+    <circle cx="225" cy="211" r="18" fill="#003366" stroke="none"/>
+    <path stroke="#FFFFFF" stroke-width="3.8" d="M217 211 H233 M225 203 V219"/>
+  </g>
+
+  <g id="receptor-signal" stroke="#460A5C" stroke-linejoin="round">
+    <path fill="#D78DF2" stroke-width="4"
+          d="M277 192 C286 187 282 178 288 170 L301 155 Q311 146 321 155
+             L332 169 Q340 181 335 193 Q331 201 339 209 Q348 218 338 228
+             L325 236 Q317 241 315 250 Q311 260 303 265 Q291 268 284 256
+             L277 241 Q270 230 277 219 Z"/>
+    <path fill="none" stroke="#EFD1FA" stroke-width="5" stroke-linecap="round"
+          d="M305 162 Q311 156 317 163 L325 173"/>
+    <circle cx="276" cy="211" r="17" fill="#460A5C" stroke="none"/>
+    <path stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" d="M268 211 H284"/>
+  </g>
+
+  <path id="receptor-ionic-contact" d="M245 211 H257" fill="none" stroke="#333333"
+        stroke-width="2.7" stroke-dasharray="3 5" stroke-linecap="round"/>
+
+  <g id="receptor-leaders" fill="none" stroke="#333333" stroke-width="2.5"
+     stroke-linecap="round" stroke-linejoin="round">
+    <path d="M259 54 V110"/>
+    <path d="M402 81 H381 L325 150"/>
+    <path d="M116 190 L158 225"/>
+  </g>
+
+  <g id="receptor-labels" font-family="Atkinson Hyperlegible Next, sans-serif"
+     font-size="28" font-weight="700" text-anchor="middle">
+    <text x="259" y="40" fill="#333333">Shared pocket</text>
+    <text x="451" y="85" fill="#460A5C">Signal</text>
+    <text x="112" y="181" fill="#003366">Lys25</text>
+    <text x="148" y="333" fill="#003366" font-size="31">Subunit A</text>
+    <text x="418" y="333" fill="#662500" font-size="31">Subunit B</text>
+  </g>
+</svg>

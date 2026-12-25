@@ -18,8 +18,8 @@ color-theme: genetics
 
 @body
 
-- Describe what's visible in a virus image and identify claims that need more evidence.
-- Use the fold scale to compare genome lengths within one row and particle diameters within the other.
+- Describe visible features and identify claims that need more evidence.
+- Use the fold scale to compare genome lengths and particle diameters within their own rows.
 - Classify viruses by genome type, capsid shape, envelope, and host.
 
 @citation
@@ -32,7 +32,9 @@ OpenStax, _Biology 2e_, sections 21.1 and 21.2.
 
 @body
 
-Two particles can look different. What can an image tell us about their shape, genome, and host?
+What can you tell from the picture?
+
+*Shape? Genome? Host?*
 
 === layout: two-panels
 
@@ -56,15 +58,17 @@ TMV: [T. Moravec](https://commons.wikimedia.org/wiki/File:TMV_virus_under_magnif
 
 @body
 
-The first micrograph showed elongated particles. The second showed rounded particles. From visible form alone, mark each claim *supported* or *not established*:
+*Image 1* Elongated particles &emsp; *Image 2* Rounded particles
+
+On your own, mark each claim *supported* or *not established* by shape alone. Give a reason.
 
 - One image contains elongated particles.
 - The rounded particles have an RNA genome.
 - The rounded particles infect animals.
 
-Write your choices and a reason (2 min). Compare with a partner or revise independently (2 min).
-
 @speaker-notes
+
+Give students 2 minutes to decide and write on their own. Give 2 minutes to compare with a partner or revise alone.
 
 The image labels identify examples, but visible forms alone do not reveal genome or host. Distinguish information supplied by a label from what the image shows.
 
@@ -74,13 +78,13 @@ The image labels identify examples, but visible forms alone do not reveal genome
 
 @body
 
-The elongated form is visible. The micrographs alone do not establish genome type or host.
+*In the image* Elongated particles
 
-A label can supply extra information; distinguish the label from what the image itself shows.
+*Check the record* Genome type and host
 
 @speaker-notes
 
-Ask for a revised claim. The original TMV scale bar belongs only to its own image.
+Ask for a revised claim. A label can tell us the genome or host. Ask whether the student got that information from the label or the micrograph. The original TMV scale bar belongs only to its own image.
 
 === layout: one-panel
 
@@ -88,15 +92,15 @@ Ask for a revised claim. The original TMV scale bar belongs only to its own imag
 
 @body
 
-*Genome* 3,000 nucleotides to 1,200,000 base pairs. *Diameter* 20 to 1,000 nm.
+*Genome length* 3,000 nt &rarr; 1,200,000 bp &emsp; *Diameter* 20 &rarr; 1,000 nm
 
-Find both fold spans. Fix the claim "The biggest genome is eight times wider than the biggest particle."
+Find both fold spans. Fix "The biggest genome is eight times wider than the biggest particle."
 
 => appear
 ![On the shared logarithmic fold scale, genome length spans about 400-fold and particle diameter spans about 50-fold. Each row has its own 1&times; baseline.](assets/lect26b-virus_1-mini/virus26-fold-spans.drawn.svg)
 
 => appear
-Eight compares the fold spans. Genome length counts positions. Diameter measures width.
+*400-fold &divide; 50-fold = 8* &emsp; Ratio of spans (sequence positions and particle width)
 
 @citation
 
@@ -116,10 +120,10 @@ Point to each row's own 1&times; baseline. Let the chart carry the calculations 
 
 @left
 
-- A simple particle contains a genome and protein.
-- Some also have extra proteins or a lipid bilayer.
-- Surface proteins help recognize a compatible cell.
-- Copying the genome and assembling particles require a living cell.
+- *Core* Genome + protein
+- *Extras in some viruses* Proteins or lipid bilayer
+- *Surface proteins* Recognize compatible cells
+- *In a living cell* Genome copying and particle assembly
 
 @right
 
@@ -135,10 +139,10 @@ Original BIOL 301 schematic, 2026.
 
 @body
 
-- Scientists debate whether viruses should be classified as *living or nonliving.*
-  - Which virus features are shared with cellular life?
-  - Which features distinguish viruses from cellular life?
-  - Individually, choose one criterion for life and use one feature as evidence to support your classification.
+- What do viruses share with cells?
+- How do viruses differ from cells?
+
+*On your own* Pick a criterion for life. Use one feature to defend *living* or *nonliving*.
 
 @speaker-notes
 
@@ -150,7 +154,9 @@ Accept either classification if the student gives a criterion and evidence. Does
 
 @body
 
-Viruses and cells both have a genome. A virus particle lacks cellular structure and independent metabolism. Reproduction depends on a cell.
+- *Shared with cells* A genome
+- *Virus particles lack* Cells and independent metabolism
+- *Virus reproduction* Requires a host cell
 
 Name your criterion before your verdict.
 
@@ -167,10 +173,10 @@ Accept reasoned alternatives and identify the criterion. One feature alone does 
 {table-style=standard}
 | Feature | Description |
 | --- | --- |
-| *Helical capsid* | Protein subunits follow a spiral; particle often elongated |
-| *Icosahedral capsid* | 20 triangular faces; particle often roughly spherical |
-| *Lipid envelope* | Layer around some capsids, not a shape category |
-| *Complex particle* | T4 bacteriophage combines parts such as head and tail |
+| *Helical capsid* | Protein spiral, often elongated |
+| *Icosahedral capsid* | 20 triangular faces, often roughly spherical |
+| *Lipid envelope* | Outer layer around some capsids |
+| *Complex particle* | Head and tail in T4 bacteriophage |
 
 === layout: one-panel
 
@@ -180,11 +186,11 @@ Accept reasoned alternatives and identify the criterion. One feature alone does 
 
 ![Comparison of tobacco mosaic virus, adenoviruses, influenza viruses, and bacteriophage T4](assets/lect26b-virus_1-mini/shapes26-morphology.svg)
 
-Describe one visible feature in each column. Which label identifies a host group? Think or type (1 min). Compare with a partner or revise on your own (1 min).
+On your own, name one feature per column. Which label gives the host group?
 
 @speaker-notes
 
-Start the two-minute activity when this image appears. Ask which virus name tells students the host group.
+When the image appears, give students 1 minute to think or type. Give them 1 minute to compare with a partner or revise solo. Ask which virus name tells students the host group.
 
 === layout: one-panel
 
@@ -192,12 +198,10 @@ Start the two-minute activity when this image appears. Ask which virus name tell
 
 @body
 
-- *Tobacco mosaic virus:* helical capsid.
-- *Adenovirus:* icosahedral capsid with 20 triangular faces.
-- *Influenza virus:* a lipid envelope is visible. Its helical nucleocapsid is inside.
-- *T4 bacteriophage:* complex head-and-tail particle. "Bacteriophage" names a virus that infects bacteria.
-
-An envelope is a layer around a particle, not a capsid geometry.
+- *Tobacco mosaic virus* Helical capsid
+- *Adenovirus* Icosahedral capsid, 20 triangular faces
+- *Influenza virus* Lipid envelope (shown), helical nucleocapsid inside
+- *T4 bacteriophage* Complex head and tail &emsp; *Host* Bacteria
 
 @speaker-notes
 
@@ -206,7 +210,7 @@ Adenovirus has an icosahedral capsid with 20 faces.
 Influenza's envelope is its clearest feature in the diagram.
 T4 bacteriophage has a head and a tail.
 "Bacteriophage" tells us that the virus infects bacteria.
-The diagram gives too little information to infer influenza's helical nucleocapsid.
+The diagram gives too little information to infer influenza's helical nucleocapsid. The envelope names an outer layer. Capsid shape is a separate feature.
 
 === layout: one-panel
 
@@ -222,17 +226,28 @@ The diagram gives too little information to infer influenza's helical nucleocaps
 
 === layout: one-panel
 
-# One Image, Two Kinds Of Information
+# Can These Particles Share A Label?
 
 @body
 
-The image shows particles at a bacterial surface. The name *bacteriophage* identifies a virus that infects bacteria.
+*Catalog check* The curator copied an adenovirus label.
 
-What does the picture show? What comes from its label?
+- *Both shells* 20 triangular faces
+- *Second particle* Outer lipid bilayer, ribose as genome sugar, bird host
+
+Label the second particle's genome type, capsid shape, envelope status, and host group.
+
+Cite each clue. Which label can you copy from the matching shell?
+
+=> appear
+Ribose &rarr; *RNA* &emsp; 20 faces &rarr; *Icosahedral capsid* (shared)\
+Bilayer &rarr; *Enveloped* &emsp; Bird &rarr; *Animal host*
 
 @speaker-notes
 
-The photograph shows particles at the cell surface, not inside it. A label adds identity; it is not a visible observation.
+On slide 14, distinguish the particles at the cell surface from the host information supplied by the name bacteriophage. Use the old image-and-label discussion on this slide for the catalog decision. Give 40 seconds to write the four entries and clues. Give 15 seconds to compare or check solo. Reveal the key and give 20 seconds to correct an entry or replace a clue.
+
+Treat the second particle as a hypothetical record. If a student uses the triangular faces for two entries, have them trace the boundary of the protein shell and name the separate lipid layer. The record identifies a bird as the host. Similar shells alone give no host evidence.
 
 === layout: one-panel
 
@@ -240,7 +255,9 @@ The photograph shows particles at the cell surface, not inside it. A label adds 
 
 @body
 
-An image can show a form without revealing a genome or host. Next: can geometry help us count the parts of a shell?
+*From the image* Particle form &emsp; *From records* Genome and host
+
+Can we count the parts of a shell?
 
 === layout: bookend
 
@@ -248,11 +265,11 @@ An image can show a form without revealing a genome or host. Next: can geometry 
 
 @body
 
-- Micrographs can show particle shape. Genome type, host, and evolutionary origin need other evidence.
-- Genome length counts sequence positions. Particle diameter measures width.
-- Compare the endpoints within each row. The chart shows a 400-fold span for genome length and a 50-fold span for particle diameter.
+- Micrographs show shape. Genome type, host, and evolutionary origin need separate evidence.
+- Genome length counts positions. Particle diameter measures width.
+- Compare endpoints within rows. Genome length spans 400-fold. Diameter spans 50-fold.
 - Some capsids sit inside a lipid envelope.
-- Viruses have genomes and need cells to reproduce. Which fact matters depends on your criterion for life.
+- Viruses have genomes and need cells to reproduce. Which criterion for life do you use?
 
 === layout: theend
 
