@@ -1,0 +1,1663 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BIOL 301 Practice Reader</title>
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #102f43;
+  --text: #243e4e;
+  --muted: #4b616c;
+  --accent: #0c5668;
+  --focus: #1965a0;
+  --line: #c9d8dc;
+  --paper: #fff;
+  --page: #f7faf9;
+  --wash: #eaf3f1;
+  --max-page: 68rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 1.0625rem/1.57 "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  overflow-wrap: break-word;
+}
+h1, h2, h3 { margin: 0; line-height: 1.13; }
+h1, h2 { font-family: Georgia, "Times New Roman", serif; }
+h2, h3 { color: var(--ink); }
+p { margin: 0 0 .75em; }
+p:last-child { margin-bottom: 0; }
+a { color: var(--accent); text-underline-offset: .18em; }
+a:focus-visible, summary:focus-visible {
+  outline: .15rem solid var(--focus);
+  outline-offset: .2rem;
+}
+figure { margin: 0; }
+ol, ul { margin: 0; padding-inline-start: 1.4em; }
+li + li { margin-block-start: .38em; }
+.page { width: min(var(--max-page), 100% - 3rem); margin-inline: auto; }
+.skip {
+  position: absolute;
+  transform: translateY(-200%);
+  z-index: 2;
+  inset: .5rem auto auto .5rem;
+  padding: .6rem;
+  background: var(--paper);
+}
+.skip:focus { transform: translateY(0); }
+
+.masthead {
+  background: #12384b;
+  color: #fff;
+  padding-block: clamp(2.2rem, 7vw, 5rem);
+}
+.masthead-inner {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1.35fr 1fr;
+  gap: clamp(1rem, 4vw, 4rem);
+}
+.course {
+  margin-bottom: .5rem;
+  color: #c3e9e2;
+  font-size: .9rem;
+  font-weight: 750;
+  letter-spacing: .1em;
+}
+h1 {
+  max-width: 14ch;
+  font-size: clamp(2.6rem, 7vw, 5.3rem);
+  font-weight: 500;
+  letter-spacing: -.05em;
+}
+.practice-method {
+  max-width: 34ch;
+  padding-inline-start: 1.55rem;
+  color: #f3faf9;
+  font-size: 1rem;
+}
+.practice-method li::marker { color: #a9dfd3; font-weight: 750; }
+
+.practice-index { margin-block: 1.35rem clamp(2.75rem, 7vw, 5rem); }
+.unit-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .8rem;
+}
+.unit-link {
+  display: block;
+  padding: .85rem 1rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  background: var(--paper);
+  font-weight: 650;
+  line-height: 1.35;
+}
+.unit-link:hover { background: var(--wash); }
+.unit-label {
+  display: block;
+  margin-bottom: .25rem;
+  color: var(--muted);
+  font-size: .82rem;
+  font-weight: 750;
+}
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem 1.5rem;
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: .88rem;
+}
+
+.unit { margin-bottom: clamp(3rem, 7vw, 5rem); }
+.unit-head {
+  border-top: .18rem solid var(--accent);
+  padding-top: 1rem;
+  margin-bottom: 1.25rem;
+}
+h2 {
+  max-width: 28ch;
+  font-size: clamp(1.8rem, 4vw, 2.9rem);
+  font-weight: 500;
+  letter-spacing: -.035em;
+}
+.exercise-index {
+  margin-top: .75rem;
+  max-width: 69ch;
+}
+.exercise-index ul {
+  columns: 2;
+  column-gap: 2rem;
+  margin-top: .45rem;
+  font-size: .92rem;
+}
+.exercise-index li { break-inside: avoid; }
+.exercise-index a { display: inline-block; padding-block: .15rem; }
+summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 700;
+}
+summary::marker { font-size: .85em; }
+
+.exercise {
+  max-width: 56rem;
+  margin-block-end: 1rem;
+  padding: clamp(.95rem, 3.3vw, 1.7rem);
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  background: var(--paper);
+  scroll-margin-top: 1rem;
+}
+.exercise:target { outline: .16rem solid var(--focus); outline-offset: .15rem; }
+.lecture-id {
+  margin: 0 0 .3rem;
+  color: var(--muted);
+  font-size: .82rem;
+  font-weight: 750;
+}
+h3 { font-size: clamp(1.22rem, 2.6vw, 1.65rem); }
+.prompt {
+  max-width: 68ch;
+  margin-top: .78rem;
+}
+.art {
+  margin-block: .85rem 0;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  background: #fff;
+}
+.art img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 28rem;
+  margin: auto;
+  padding: clamp(.2rem, 1.6vw, .8rem);
+}
+.art figcaption {
+  border-top: 1px solid var(--line);
+  padding: .43rem .65rem;
+  color: var(--muted);
+  font-size: .81rem;
+}
+.art figcaption p { overflow-wrap: anywhere; }
+.graph-readings {
+  margin-top: .7rem;
+  font-size: .93rem;
+}
+.graph-readings table {
+  margin-block: .5rem;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.graph-readings caption { padding-bottom: .35rem; text-align: left; }
+.graph-readings th, .graph-readings td {
+  border: 1px solid var(--line);
+  padding: .3rem .55rem;
+  text-align: right;
+}
+.graph-readings thead th { background: var(--wash); }
+.art-text {
+  margin-top: .7rem;
+  max-width: 72ch;
+  font-size: .93rem;
+}
+.follow-up { margin-top: .9rem; max-width: 68ch; }
+.answer {
+  margin-top: 1.12rem;
+  background: var(--wash);
+  border-radius: .5rem;
+}
+.answer > summary { padding: .65rem .85rem; }
+.answer > div { padding: 0 .85rem .9rem; }
+.answer p, .answer ol { max-width: 69ch; }
+.answer ol + p { margin-top: .75em; }
+.molecule-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: .65rem;
+  margin-block: .85rem .55rem;
+}
+.molecule-grid figure {
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  background: var(--paper);
+}
+.molecule-grid img {
+  display: block;
+  width: 100%;
+  height: 12rem;
+  object-fit: contain;
+  padding: .35rem;
+}
+.molecule-grid figcaption {
+  border-top: 1px solid var(--line);
+  padding: .45rem .65rem;
+  color: var(--ink);
+  font-size: .9rem;
+  line-height: 1.35;
+}
+.molecule-grid small { display: block; color: var(--accent); }
+.molecule-credit { color: var(--muted); font-size: .84rem; }
+.source {
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: .84rem;
+}
+.back-link, .site-footer { font-size: .88rem; }
+.site-footer {
+  padding-block: 1rem 2rem;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 43rem) {
+  .masthead-inner, .unit-links { grid-template-columns: 1fr; }
+  .exercise-index ul { columns: 1; }
+}
+@media (max-width: 25rem) {
+  .page { width: calc(100% - 1.5rem); }
+}
+@media print {
+  @page { margin: 15mm; }
+  :root { --ink: #000; --text: #000; --muted: #303030; }
+  body { font-size: 10.5pt; background: #fff; }
+  .page { width: 100%; }
+  .masthead { background: #fff; color: #000; padding-block: 0 1rem; }
+  .course, .practice-method, .practice-method li::marker { color: #000; }
+  h1 { font-size: 28pt; }
+  h2 { font-size: 20pt; }
+  h3 { font-size: 13pt; }
+  .skip, .practice-index, .exercise-index, .answer, .graph-readings, .back-link, .site-footer a { display: none; }
+  .site-footer { padding-block: .5rem 0; }
+  .unit + .unit { break-before: page; }
+  .unit, .unit-head { margin-bottom: .65rem; }
+  .unit-head { break-after: avoid; border-color: #555; }
+  .exercise {
+    break-inside: avoid;
+    max-width: none;
+    border: 0;
+    border-radius: 0;
+    border-bottom: 1px solid #aaa;
+    margin: 0 0 .65rem;
+    padding: .4rem 0 .75rem;
+  }
+  .exercise:target { outline: none; }
+  .art { break-inside: avoid; }
+  .art img { max-height: 53mm; }
+}
+
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#practice">Skip to practice</a>
+  <header class="masthead">
+    <div class="page masthead-inner">
+      <div>
+        <p class="course">BIOL 301</p>
+        <h1>Practice reader</h1>
+      </div>
+      <ol class="practice-method" aria-label="How to use this reader">
+        <li>Write or sketch a first answer.</li>
+        <li>Open the answer and compare your reasoning.</li>
+        <li>Use the feedback to revise one part. Keep your first answer visible.</li>
+      </ol>
+    </div>
+  </header>
+  <nav class="page practice-index" aria-label="Units and exercises">
+    <div class="unit-links">
+      <a class="unit-link" href="#unit-1"><span class="unit-label">Unit 1</span>Chemistry, Cells, and Membranes</a>
+      <a class="unit-link" href="#unit-2"><span class="unit-label">Unit 2</span>Energy, Metabolism, and Cell Communication</a>
+      <a class="unit-link" href="#unit-3"><span class="unit-label">Unit 3</span>DNA, Gene Expression, and Disease</a>
+    </div>
+    <p class="tools"><span>Print this page for prompts and their figures.</span></p>
+  </nav>
+  <main class="page" id="practice">
+<section class="unit" id="unit-1" aria-labelledby="unit-1-title">
+  <header class="unit-head"><p class="unit-label">Unit 1</p>
+  <h2 id="unit-1-title">Chemistry, Cells, and Membranes</h2>
+  <details class="exercise-index"><summary>Find an exercise in Unit 1</summary><ul>
+<li><a href="#practice-02b-14">Predict the Number of Bonds</a></li>
+<li><a href="#practice-02b-29">Why Does the Shape of Water Matter?</a></li>
+<li><a href="#practice-02c-4">Water Has Two Kinds Of Connections</a></li>
+<li><a href="#practice-02c-31">How Does a Buffer Limit a pH Change?</a></li>
+<li><a href="#practice-03c-30">Where Does ATP&#x27;s Phosphate Go?</a></li>
+<li><a href="#practice-04c-5">Count Sugar Units, Then Count Carbons</a></li>
+<li><a href="#practice-04d-5">Find the Tail That Bends</a></li>
+<li><a href="#practice-04d-14">Phospholipids</a></li>
+<li><a href="#practice-04e-4">Two Protein Jobs</a></li>
+<li><a href="#practice-05c-33">Trace the Message from DNA</a></li>
+<li><a href="#practice-05d-14">Trace Atoms into an Ester</a></li>
+<li><a href="#practice-05d-15">Starch or Cellulose: Read C1</a></li>
+<li><a href="#practice-06b-14">Rebuild the Five Claims of Cell Theory</a></li>
+<li><a href="#practice-06b-21">Cell Size and Waste Removal</a></li>
+<li><a href="#practice-06c-23">A Pinhole and Two Labels</a></li>
+<li><a href="#practice-06d-5">Where Does the Untagged Enzyme Go?</a></li>
+<li><a href="#practice-07b-6">Which Chromatid Loses the Pull?</a></li>
+<li><a href="#practice-07c-8">Flagella vs. Cilia</a></li>
+<li><a href="#practice-07c-9">Support Outside the Cell</a></li>
+<li><a href="#practice-07d-11">Mark the Route Between Cells</a></li>
+<li><a href="#practice-08b-41">Use the Envelope to Predict the Stain</a></li>
+<li><a href="#practice-08b-58">Classify a Bacterium by Its Energy and Carbon Sources</a></li>
+<li><a href="#practice-08b-69">Bacterial Genome</a></li>
+<li><a href="#practice-09b-10">Membrane Proteins at the Cell Surface</a></li>
+<li><a href="#practice-09b-11">Does the Molecule Cross?</a></li>
+<li><a href="#practice-09c-18">Which Sites Do Both Ions Use?</a></li>
+</ul></details></header>
+<article class="exercise" id="practice-02b-14" aria-labelledby="practice-02b-14-title">
+  <p class="lecture-id">Lecture 02B</p>
+  <h3 id="practice-02b-14-title">Predict the Number of Bonds</h3>
+  <div class="prompt"><p>Neutral H, O, N and C start with 1, 6, 5 and 4 valence electrons, respectively. In this model each bond gives the atom one additional electron to count. A full shell is 2 for H and 8 for O, N and C. Predict the usual number of covalent bonds for each atom and explain one count.</p></div>
+  
+  <details class="answer"><summary id="practice-02b-14-reveal" aria-labelledby="practice-02b-14-reveal practice-02b-14-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">H 1, O 2, N 3 and C 4. For example, O starts with six valence electrons and counts one more from each of two shared pairs. If you counted both electrons as new in a shared pair, count only the one supplied by the other atom and try again.</p>
+      <p class="source"><strong>Reference.</strong> Colleen Belk and Virginia Borden, Biology: Science for Life, 1st ed. (2003), Appendix B, “Electrons and Energy” and “Chemical Bonds,” Figs. B.5 and B.9.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-02b-29" aria-labelledby="practice-02b-29-title">
+  <p class="lecture-id">Lecture 02B</p>
+  <h3 id="practice-02b-29-title">Why Does the Shape of Water Matter?</h3>
+  <div class="prompt"><p>Draw bent H–O–H and an imagined straight H–O–H with O in the middle. In both sketches, draw equal arrows along the two O–H bonds pointing from H toward O. Which sketch has a net dipole? Explain what happens when you add each pair of arrows.</p></div>
+  
+  <details class="answer"><summary id="practice-02b-29-reveal" aria-labelledby="practice-02b-29-reveal practice-02b-29-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">In the straight sketch the equal arrows point in opposite directions and cancel. In bent water, the components toward the oxygen side add and the sideways components cancel. If you canceled both arrows in the bent case, draw their components parallel and perpendicular to the angle bisector.</p>
+      <p class="source"><strong>Reference.</strong> Colleen Belk and Virginia Borden, Biology: Science for Life, 1st ed. (2003), Appendix B, “Basic Chemistry for the Biology Student,” pp. 430–434, on polar O–H bonds and water.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-02c-4" aria-labelledby="practice-02c-4-title">
+  <p class="lecture-id">Lecture 02C</p>
+  <h3 id="practice-02c-4-title">Water Has Two Kinds Of Connections</h3>
+  <div class="prompt"><p>The dashed line joins a hydrogen on one bent water molecule to an oxygen on another. Oxygen draws shared electrons closer within each molecule, making oxygen partially negative and hydrogen partially positive. Why do the two atoms joined by the dashed line attract? Include both atoms and their partial-charge signs.</p></div>
+  <figure class="art"><img src="../LECT02/djot/assets/lect02c-ch03-water/water-polarity-original.drawn.svg" alt="Two bent H₂O molecules. Solid lines join H to O within each molecule. A dashed line joins an H marked δ+ on one molecule to an O marked δ− on the other." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-02c-4-reveal" aria-labelledby="practice-02c-4-reveal practice-02c-4-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The partially positive H attracts the partially negative O on a neighboring water molecule, forming a hydrogen bond. If you traced a solid line inside one molecule, switch to the dashed connection across molecules and mark the two opposite partial charges.</p>
+      <p class="source"><strong>Reference.</strong> George Johnson, The Living World, 3rd ed. (2002), §3.5, “Hydrogen Bonds Give Water Unique Properties,” and Figs. 3.9–3.10.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-02c-31" aria-labelledby="practice-02c-31-title">
+  <p class="lecture-id">Lecture 02C</p>
+  <h3 id="practice-02c-31-title">How Does a Buffer Limit a pH Change?</h3>
+  <div class="prompt"><p>Two samples contain the same buffer, a weak acid and its conjugate base. Add acid to one sample and base to the other. For each sample, name which buffer partner acts and draw or describe an arrow showing who gives H⁺ to whom. How does the transfer limit the pH change?</p></div>
+  
+  <details class="answer"><summary id="practice-02c-31-reveal" aria-labelledby="practice-02c-31-reveal practice-02c-31-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Added acid gives H⁺ to the conjugate base, so pH drops less. Added base takes H⁺ from the weak acid, so pH rises less. As the conjugate base runs low, the pH will drop faster with continued acid addition. To fix an arrow, start it at the proton donor and point it toward the acceptor.</p>
+      <p class="source"><strong>Reference.</strong> George Johnson, The Living World, 3rd ed. (2002), §3.6, “Water Ionizes,” under “Buffers,” and Fig. 3.15.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-03c-30" aria-labelledby="practice-03c-30-title">
+  <p class="lecture-id">Lecture 03C</p>
+  <h3 id="practice-03c-30-title">Where Does ATP&#x27;s Phosphate Go?</h3>
+  <div class="prompt"><p>Use the two reaction rows. Trace the marked terminal phosphate in each and predict the missing product in B. Adding free phosphate to glucose raises free energy. ATP hydrolysis lowers free energy by more. Explain how ATP helps drive glucose phosphorylation.</p></div>
+  <figure class="art"><img src="../LECT03/djot/assets/lect03c-ch04-carbon/two-phosphate-destinations.drawn.svg" alt="Two separate rows use a hexagon for ATP&#x27;s terminal phosphate. A shows ATP plus water giving ADP and a detached hexagon. B shows ATP plus glucose giving ADP and an unlabeled product." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-03c-30-reveal" aria-labelledby="practice-03c-30-reveal practice-03c-30-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">In A, ATP and water give ADP and free inorganic phosphate. In B, ATP transfers the phosphate directly to glucose, giving ADP and phosphorylated glucose. Hexokinase makes glucose 6-phosphate. The free-energy drop from ATP outweighs the cost of phosphorylation. If your B shows free phosphate, redraw the hexagon attached to glucose and compare the free energies for the whole transfer.</p>
+      <p class="source"><strong>Reference.</strong> Geoffrey M. Cooper and Robert E. Hausman, The Cell: A Molecular Approach, 4th ed. (2007), ch. 3, “Free Energy and ATP” and “The Generation of ATP from Glucose,” pp. 83–85.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-04c-5" aria-labelledby="practice-04c-5-title">
+  <p class="lecture-id">Lecture 04C</p>
+  <h3 id="practice-04c-5-title">Count Sugar Units, Then Count Carbons</h3>
+  <div class="prompt"><p>Use the clues to sort glucose, maltose, and starch as mono-, di-, or polysaccharides. Glucose is a sugar building block. Maltose links glucose to glucose. Starch repeats glucose along a chain. Next, use the pictured sugars A and B. Mark each C=O and count each chain&#x27;s carbons. A carbonyl at the end makes an aldose. An internal carbonyl makes a ketose. Five carbons make a pentose and six a hexose. Give each structure a name that combines both clues.</p></div>
+  <figure class="art"><img src="../LECT04/djot/assets/lect04c-carbs/classify-two-sugars.drawn.svg" alt="Two open chains. A reads H–C(=O)–CH(OH)–CH(OH)–CH(OH)–CH₂OH. B reads HOCH₂–C(=O)–CH(OH)–CH(OH)–CH(OH)–CH₂OH." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-04c-5-reveal" aria-labelledby="practice-04c-5-reveal practice-04c-5-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Glucose has one unit and is a monosaccharide. Maltose has two and is a disaccharide. Starch has many and is a polysaccharide. A is an aldopentose because it has five carbons and its C=O is at the end. B is a ketohexose because it has six carbons and its C=O is internal. If your count is short, circle every C on the backbone, including carbonyl carbons and CH₂ groups.</p>
+      <p class="source"><strong>Reference.</strong> Mary Ann Clark, Jung Choi, and Matthew Douglas, OpenStax Biology 2e (2018), §3.2, “Carbohydrates,” “Monosaccharides,” Fig. 3.4, “Disaccharides,” and “Polysaccharides.”</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-04d-5" aria-labelledby="practice-04d-5-title">
+  <p class="lecture-id">Lecture 04D</p>
+  <h3 id="practice-04d-5-title">Find the Tail That Bends</h3>
+  <div class="prompt"><p>Compare three 18-carbon fatty-acid tails at the same temperature: a straight saturated tail, a bent cis-unsaturated tail and a straighter trans-unsaturated tail. Which tails pack more closely? Which otherwise similar fats tend to be firmer? Give a clue from the shape of the tails.</p></div>
+  
+  <details class="answer"><summary id="practice-04d-5-reveal" aria-labelledby="practice-04d-5-reveal practice-04d-5-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The saturated and trans-unsaturated tails can pack more closely than the cis tail, so otherwise similar fats containing those straighter tails tend to be firmer. If you grouped both unsaturated tails together, use the chain shapes around their double bonds to revise the grouping.</p>
+      <p class="source"><strong>Reference.</strong> George Johnson, The Living World, 3rd ed. (2002), §3.9, “Lipids,” Fig. 3.23. For the three tail shapes, see OpenStax, Biology 2e (2018), §3.3, Fig. 3.16.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-04d-14" aria-labelledby="practice-04d-14-title">
+  <p class="lecture-id">Lecture 04D</p>
+  <h3 id="practice-04d-14-title">Phospholipids</h3>
+  <div class="prompt"><p>A phospholipid has a hydrophilic head and two hydrophobic tails. Sketch or describe two layers of these phospholipids in water, with water on both sides. Which parts should face the water on each side, and why?</p></div>
+  
+  <details class="answer"><summary id="practice-04d-14-reveal" aria-labelledby="practice-04d-14-reveal practice-04d-14-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The hydrophilic heads face and interact with water on both sides. The hydrophobic tails face inward, reducing their contact with water. If you pointed tails out on either side, mark the water there and turn that layer so the heads meet it. Trace a path across the hydrophobic middle.</p>
+      <p class="source"><strong>Reference.</strong> George Johnson, The Living World, 3rd ed. (2002), §3.9, “Lipids,” under “Other Types of Lipids.”</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-04e-4" aria-labelledby="practice-04e-4-title">
+  <p class="lecture-id">Lecture 04E</p>
+  <h3 id="practice-04e-4-title">Two Protein Jobs</h3>
+  <div class="prompt"><p>Name two different jobs proteins do in cells or tissues. For each job, name one protein and say what it does.</p></div>
+  
+  <details class="answer"><summary id="practice-04e-4-reveal" aria-labelledby="practice-04e-4-reveal practice-04e-4-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Sucrase catalyzes sucrose breakdown. Hemoglobin transports oxygen in blood. Other accurate examples of two distinct jobs count. If both of your examples are enzymes, keep one and choose a protein with a different job for your second example.</p>
+      <p class="source"><strong>Reference.</strong> Mary Ann Clark, Jung Choi, and Matthew Douglas, OpenStax Biology 2e (2018), §3.4, “Proteins,” “Types and Functions of Proteins” and Table 3.1.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-05c-33" aria-labelledby="practice-05c-33-title">
+  <p class="lecture-id">Lecture 05C</p>
+  <h3 id="practice-05c-33-title">Trace the Message from DNA</h3>
+  <div class="prompt"><p>Start with a protein-coding gene in the nucleus of a eukaryotic cell. Follow the route from 1, the gene in the nucleus, across 2, the nuclear envelope, to 3, a ribosome in the cytoplasm. Name the process, template and product at steps 1 and 3. What crosses at step 2?</p></div>
+  
+  <details class="answer"><summary id="practice-05c-33-reveal" aria-labelledby="practice-05c-33-reveal practice-05c-33-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">At 1, transcription uses DNA to make an RNA transcript. At 2, processed mRNA crosses the nuclear envelope. At 3, translation uses mRNA as the ribosome joins amino acids into a polypeptide. If you moved the gene to the ribosome, keep DNA in the nucleus and follow the copied information in mRNA.</p>
+      <p class="source"><strong>Reference.</strong> Bruce Alberts, Alexander Johnson, Julian Lewis, Martin Raff, Keith Roberts and Peter Walter, Molecular Biology of the Cell, 4th ed. (2002), ch. 6, “How Cells Read the Genome: From DNA to Protein,” Figs. 6-2 and 6-21 and “From DNA to RNA.”</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-05d-14" aria-labelledby="practice-05d-14-title">
+  <p class="lecture-id">Lecture 05D</p>
+  <h3 id="practice-05d-14-title">Trace Atoms into an Ester</h3>
+  <div class="prompt"><p>Assume no atom exchange with the surroundings. The model shows glycerol with a star on the oxygen of one glycerol OH and one fatty acid with a carboxyl OH; its product is monoacylglycerol plus water. Follow the starred O. Which reactant supplies OH to water, which supplies the other H, and, if all three glycerol OH groups react, how many ester bonds and H2O form?</p></div>
+  <figure class="art"><img src="../LECT05/djot/assets/lect05d-chap5_summary/trace-ester-oxygen.drawn.svg" alt="A glycerol molecule has one of its three hydroxyl oxygens starred. A fatty acid has a carboxyl OH. The product model shows monoacylglycerol and water; the student must trace the starred oxygen and account for water atoms." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-05d-14-reveal" aria-labelledby="practice-05d-14-reveal practice-05d-14-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The fatty acid carboxyl supplies water&#x27;s OH and glycerol supplies the other H. The starred glycerol oxygen stays in the ester C(=O)-O linkage, not in water. Three fatty acids give three ester bonds and three H2O. If your starred O is in water, redraw it between glycerol and the fatty-acid carbonyl.</p>
+      <p class="source"><strong>Reference.</strong> Mary Ann Clark, Jung Choi, and Matthew Douglas, Biology 2e (2018), §3.1, ‘Dehydration Synthesis.’</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-05d-15" aria-labelledby="practice-05d-15-title">
+  <p class="lecture-id">Lecture 05D</p>
+  <h3 id="practice-05d-15-title">Starch or Cellulose: Read C1</h3>
+  <div class="prompt"><p>Compare the two D-glucose rings in the same orientation. Why can human enzymes digest the starch in a potato but leave the cellulose in its cell walls intact? Mark C1 in both rings and compare the direction of its hydroxyl group. Sketch the two chain shapes and explain which C1–O–C4 linkage lets chains align into fibers. Then choose. A cellulose contains amino sugars; B cellulose contains L-glucose; C cellulose has beta linkages and these enzymes cut alpha linkages; D cellulose chains are covalently cross-linked.</p></div>
+  <figure class="art"><img src="../LECT04/djot/assets/lect04c-carbs/glucose-anomers-repaired.drawn.svg" alt="Two D-glucose rings in the same orientation. The ring oxygen is at upper right. On the carbon immediately to its right, the alpha form shows OH down and the beta form shows OH up." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-05d-15-reveal" aria-labelledby="practice-05d-15-reveal practice-05d-15-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">C is correct. Amylose&#x27;s repeated alpha(1→4) linkages favor a coil that amylase recognizes. Cellulose&#x27;s beta(1→4) linkage alternates glucose orientation, producing extended chains that align and hydrogen-bond into fibers. If your explanation says covalent cross-links, revise it to beta linkage geometry and interchain hydrogen bonds.</p>
+      <p class="source"><strong>Reference.</strong> Mary Ann Clark, Jung Choi, and Matthew Douglas, Biology 2e (2018), §3.2, ‘Carbohydrates.’</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-06b-14" aria-labelledby="practice-06b-14-title">
+  <p class="lecture-id">Lecture 06B</p>
+  <h3 id="practice-06b-14-title">Rebuild the Five Claims of Cell Theory</h3>
+  <div class="prompt"><p>Write a different claim of cell theory for each example from memory. 1. A microscope view of skin tissue reveals individual cells. 2. A yeast cell buds. 3. Both daughter cells receive a DNA copy. 4. Bacteria and skin cells both contain water, proteins and lipids. 5. Pyruvate oxidation occurs in a mitochondrion.</p></div>
+  
+  <details class="answer"><summary id="practice-06b-14-reveal" aria-labelledby="practice-06b-14-reveal practice-06b-14-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">1. Living organisms are made of cells. 2. New cells come from existing cells. 3. Cell lineages inherit DNA through division. 4. Cells share a basic chemical composition. 5. Life&#x27;s metabolic reactions occur within cells. If 4 and 5 sound the same in your answer, give an ingredient for 4 and locate a reaction for 5.</p>
+      <p class="source"><strong>Reference.</strong> George Johnson, The Living World, 3rd ed. (2002), §4.1, “Cells,” under “The Cell Theory.” Bruce Alberts et al., Molecular Biology of the Cell, 5th ed. (2008), ch. 1, “The Universal Features of Cells on Earth.”</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-06b-21" aria-labelledby="practice-06b-21-title">
+  <p class="lecture-id">Lecture 06B</p>
+  <h3 id="practice-06b-21-title">Cell Size and Waste Removal</h3>
+  <div class="prompt"><p>Cell 1 has a surface area of 26.5 µm² and a volume of 9.3 µm³. Cell 2 has 37.1 µm² and 12.2 µm³. Cell 3 has 40.6 µm² and 17.6 µm³. Calculate the surface-area-to-volume ratio with units for each cell. Which has the greatest ratio? Choose A (Cell 1), B (Cell 2), C (Cell 3), or D (all three tie). How could the ratio affect exchange? What else would you need to predict the waste-removal rate?</p></div>
+  
+  <details class="answer"><summary id="practice-06b-21-reveal" aria-labelledby="practice-06b-21-reveal practice-06b-21-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The ratios for Cells 1, 2 and 3 are 2.85, 3.04 and 2.31 µm⁻¹, respectively. B, Cell 2, has the greatest ratio and the most membrane available for exchange per unit volume. To predict a rate, also examine factors such as the waste gradient and how the waste crosses the membrane. If you chose Cell 3 by total area, divide each area by its own volume and cancel µm² against µm³.</p>
+      <p class="source"><strong>Reference.</strong> George Johnson, The Living World, 3rd ed. (2002), §4.1, “Why Aren&#x27;t Cells Larger?”, Fig. 4.2, relates exchange area to the volume it serves.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-06c-23" aria-labelledby="practice-06c-23-title">
+  <p class="lecture-id">Lecture 06C</p>
+  <h3 id="practice-06c-23-title">A Pinhole and Two Labels</h3>
+  <div class="prompt"><p>Two fluorescent labels are 100 nm apart in one focal plane. Setup A is confocal with a pinhole and a modeled in-plane resolution limit of 180 nm. Setup B is super-resolution with a modeled in-plane limit of 50 nm. A smaller limit means finer detail. What does A&#x27;s pinhole do? Which setup resolves the labels? Justify your choice with the given limits.</p></div>
+  
+  <details class="answer"><summary id="practice-06c-23-reveal" aria-labelledby="practice-06c-23-reveal practice-06c-23-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">A&#x27;s pinhole reduces out-of-focus light from other depths. In A, 100 nm is below the 180 nm limit, so the two labels appear as one blended peak. In B, the gap exceeds the 50 nm limit, so the profiles show two distinct peaks. If you chose A because its slice looks cleaner, compare the 100 nm gap with the in-plane limit separately.</p>
+      <figure class="art"><img src="../LECT06/djot/assets/lect06c-cells_2-microscopy/two-emitter-resolution.drawn.svg" alt="The side view shows two fluorescent labels 100 nm apart in one plane and other labels at different depths. On the same position scale, A shows one blended peak and B shows two separate peaks." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+      <p class="source"><strong>Reference.</strong> Bruce Alberts, Alexander Johnson, Julian Lewis, Martin Raff, Keith Roberts and Peter Walter, Molecular Biology of the Cell, 5th ed. (2008), ch. 9, “Visualizing Cells,” Fig. 9-5 and “The Confocal Microscope Produces Optical Sections by Excluding Out-of-Focus Light,” Figs. 9-20–9-21.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-06d-5" aria-labelledby="practice-06d-5-title">
+  <p class="lecture-id">Lecture 06D</p>
+  <h3 id="practice-06d-5-title">Where Does the Untagged Enzyme Go?</h3>
+  <div class="prompt"><p>Use the normal routes for the two enzymes in the figure. In this animal cell, untagged soluble cargo follows the default secretion route. The lysosomal enzyme enters the rough ER as usual, but its lysosomal sorting tag is missing. Mark the first sorting decision that changes. Where does more of the enzyme end up?</p></div>
+  <figure class="art"><img src="../LECT06/djot/assets/lect06d-cells_3-organelles/golgi-cargo-routes.drawn.svg" alt="Two normal routes share the rough ER, a transport vesicle, and the Golgi from cis to trans. The circle enters a vesicle that releases it outside the cell. The tagged diamond enters a different vesicle and passes through an endosome to a lysosome." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-06d-5-reveal" aria-labelledby="practice-06d-5-reveal practice-06d-5-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The first changed sorting decision occurs at the trans Golgi. The enzyme still enters the ER and passes through the Golgi. Without the tag it is less likely to enter the vesicle to the endosome. More follows default secretion and is released outside the cell. Less reaches the lysosome. If your change is at ER entry, keep that part of the route and redraw only the branch at the trans face.</p>
+      <p class="source"><strong>Reference.</strong> Bruce Alberts, Alexander Johnson, Julian Lewis, Martin Raff, Keith Roberts, and Peter Walter, Molecular Biology of the Cell, 4th ed. (2002), ch. 13, “A Mannose 6-Phosphate Receptor Recognizes Lysosomal Proteins in the Trans Golgi Network” and “Defects in the GlcNAc Phosphotransferase Cause a Lysosomal Storage Disease in Humans.”</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-07b-6" aria-labelledby="practice-07b-6-title">
+  <p class="lecture-id">Lecture 07B</p>
+  <h3 id="practice-07b-6-title">Which Chromatid Loses the Pull?</h3>
+  <div class="prompt"><p>Anaphase has begun and the sister chromatids have separated. Compare the left chromatid in row A with the left chromatid in row B. Which loses the direct pull from shortening spindle microtubules, and what feature of the model supports your choice?</p></div>
+  <figure class="art"><img src="../LECT07/djot/assets/lect07b-cells_4-cytoskeleton/spindle-attachment.drawn.svg" alt="The two rows show separated chromatids in the same positions. In A, spindle fibers touch each kinetochore. In B, a gap separates the left spindle fibers from the left kinetochore. The right attachment matches A." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-07b-6-reveal" aria-labelledby="practice-07b-6-reveal practice-07b-6-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">B. The gap between the left kinetochore and the shortening spindle microtubules breaks the connection that transmits their poleward pull. Trace the fiber from the left pole toward the kinetochore. If you picked A, check where the fiber still reaches its attachment site.</p>
+      <p class="source"><strong>Reference.</strong> Geoffrey M. Cooper and Robert E. Hausman, The Cell: A Molecular Approach, 4th ed. (2007), ch. 12, “Chromosome Movement,” Fig. 12.59.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-07c-8" aria-labelledby="practice-07c-8-title">
+  <p class="lecture-id">Lecture 07C</p>
+  <h3 id="practice-07c-8-title">Flagella vs. Cilia</h3>
+  <div class="prompt"><p>Sketch how a bacterial flagellum, a eukaryotic flagellum, and a row of cilia each move. Predict which motions differ and explain one difference. Compare your sketches with the labeled diagram in the answer.</p></div>
+  
+  <details class="answer"><summary id="practice-07c-8-reveal" aria-labelledby="practice-07c-8-reveal practice-07c-8-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The bacterial flagellum rotates as a unit, as the circular arrows show. A bend travels along the eukaryotic flagellum, as the long wave suggests. Neighboring cilia beat in coordinated strokes, as their staggered positions suggest. If you marked rotation for all three, follow the direction of the wave and compare the positions of neighboring cilia.</p>
+      <figure class="art"><img src="../LECT07/djot/assets/lect07c-cells_5-motion/motion-compare.drawn.svg" alt="Bacterial flagellum, rotation shown by curved arrows. Eukaryotic flagellum, a wave of bending along one long filament. Eukaryotic cilia, coordinated beating shown by a row of short cilia at different angles." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+      <p class="source"><strong>Reference.</strong> Bruce Alberts, Alexander Johnson, Julian Lewis, Martin Raff, Keith Roberts and Peter Walter, Molecular Biology of the Cell, 4th ed. (2002), ch. 16, “Cilia and Flagella Are Motile Structures Built from Microtubules and Dyneins,” Figs. 16-76 and 16-79 and the bacterial rotary-motor comparison in the same section.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-07c-9" aria-labelledby="practice-07c-9-title">
+  <p class="lecture-id">Lecture 07C</p>
+  <h3 id="practice-07c-9-title">Support Outside the Cell</h3>
+  <div class="prompt"><p>Water enters the plant cell. Which structure in the cutaway limits expansion? In the animal cell diagram, trace the intact path of a tug from collagen to actin. Now one link breaks. A tug moves integrin while actin stays still. Identify the side and segment of the break, then compare how the two outside structures support cells.</p></div>
+  <figure class="art"><img src="../LECT07/djot/assets/lect07c-cells_5-motion/wall-cross-section.drawn.svg" alt="Plant cell cutaway with cellulose microfibrils in the wall outside the plasma membrane." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <figure class="art"><img src="../LECT07/djot/assets/lect07c-cells_5-motion/ecm-linkage.drawn.svg" alt="Animal cell cross-section. Outside, collagen contacts fibronectin, which contacts integrin. Integrin crosses the plasma membrane. Inside, an adaptor joins integrin to actin." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-07c-9-reveal" aria-labelledby="practice-07c-9-reveal practice-07c-9-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The cellulose-reinforced wall resists outward expansion. The animal matrix tethers the cell through collagen, fibronectin, integrin, an intracellular adaptor and actin, in that order. Integrin still moves, placing the break between integrin and actin at either adaptor contact. If you placed the break outside, mark the last component that still moves and follow the remaining path inward.</p>
+      <p class="source"><strong>Reference.</strong> Geoffrey M. Cooper and Robert E. Hausman, The Cell: A Molecular Approach, 4th ed. (2007), ch. 14, “Cell Walls” and “The Extracellular Matrix and Cell-Matrix Interactions,” Figs. 14.5, 14.7 and 14.19.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-07d-11" aria-labelledby="practice-07d-11-title">
+  <p class="lecture-id">Lecture 07D</p>
+  <h3 id="practice-07d-11-title">Mark the Route Between Cells</h3>
+  <div class="prompt"><p>A. Heart muscle cells stay attached, but an electrical signal stops spreading between them. B. Tracer leaks along the seam between cells of a bladder lining. C. Cells pull apart when a sheet of tissue stretches. Use each of these choices once: gap junction, tight junction, desmosome. Which junction would you check first in each report? Explain one choice using the junction&#x27;s structure. Which report describes a route that stays outside both cells?</p></div>
+  
+  <details class="answer"><summary id="practice-07d-11-reveal" aria-labelledby="practice-07d-11-reveal practice-07d-11-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">A: gap junction, whose aligned channels let ions pass between cytoplasms. B: tight junction, whose membrane proteins seal the extracellular seam. C: desmosome, whose cadherin links connect to intermediate filaments and bear stress. B is the route outside both cells. If you picked a channel for B, draw the tracer along the seam and check whether it ever enters either cytoplasm.</p>
+      <p class="source"><strong>Reference.</strong> Geoffrey M. Cooper and Robert E. Hausman, The Cell: A Molecular Approach, 4th ed. (2007), Ch. 14, Cell-Cell Interactions, Figs. 14.23–14.26 on desmosomes, tight junctions, and gap junctions.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-08b-41" aria-labelledby="practice-08b-41-title">
+  <p class="lecture-id">Lecture 08B</p>
+  <h3 id="practice-08b-41-title">Use the Envelope to Predict the Stain</h3>
+  <div class="prompt"><p>A bacterium has a thin peptidoglycan layer between an inner and an outer membrane. Predict its Gram class and final stain color. Point to a feature of its envelope that supports your prediction.</p></div>
+  
+  <details class="answer"><summary id="practice-08b-41-reveal" aria-labelledby="practice-08b-41-reveal practice-08b-41-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">It is Gram-negative and stains pink or red. Thin peptidoglycan plus an outer membrane fits the Gram-negative model, and cells in that class take up the pink-red counterstain. If you predicted purple, compare with a Gram-positive envelope’s thick wall outside a single membrane.</p>
+      <p class="source"><strong>Reference.</strong> Mary Ann Clark, Jung Choi and Matthew Douglas, Biology 2e (2018), §22.2, “Structure of Prokaryotes: Bacteria and Archaea,” under “The Cell Wall of Prokaryotes,” Fig. 22.16.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-08b-58" aria-labelledby="practice-08b-58-title">
+  <p class="lecture-id">Lecture 08B</p>
+  <h3 id="practice-08b-58-title">Classify a Bacterium by Its Energy and Carbon Sources</h3>
+  <div class="prompt"><p>A bacterium uses light for energy and organic compounds for carbon. Use photo- for light or chemo- for chemical compounds, and autotroph for carbon dioxide or heterotroph for organic compounds. Write or type the combined class and explain both parts.</p></div>
+  
+  <details class="answer"><summary id="practice-08b-58-reveal" aria-labelledby="practice-08b-58-reveal practice-08b-58-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Photoheterotroph. Light supplies energy, so use photo-. Organic compounds supply carbon, so use heterotroph. If you wrote photoautotroph, keep photo- and check which compound supplies carbon.</p>
+      <p class="source"><strong>Reference.</strong> Lisa A. Urry et al., Campbell Biology, 12th ed., chapter 27, Table 27.1, “Major Nutritional Modes.”</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-08b-69" aria-labelledby="practice-08b-69-title">
+  <p class="lecture-id">Lecture 08B</p>
+  <h3 id="practice-08b-69-title">Bacterial Genome</h3>
+  <div class="prompt"><p>Cell A contains a large, folded DNA loop and one separate small DNA ring. In cell B, the large loop remains but the small ring is gone. Name the DNA molecule cell B lost. Name the region where the chromosome remains packed in both cells.</p></div>
+  <figure class="art"><img src="../LECT08/djot/assets/lect08b-chap_27-microbiol/compare-bacterial-dna.drawn.svg" alt="Two matched rod-shaped cells, A and B, contain the same large folded loop. Only A has a separate small DNA ring." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-08b-69-reveal" aria-labelledby="practice-08b-69-reveal practice-08b-69-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Cell B lost a plasmid, the small ring separate from the chromosome. The large circular chromosome stays folded in the nucleoid of both cells. This region has no surrounding membrane. If you called the missing ring the chromosome, trace the large loop you can see in both views and check which ring actually disappeared.</p>
+      <p class="source"><strong>Reference.</strong> George Johnson, The Living World, 3rd ed. (2002), §§13.1–13.2, “How Bacteria Reproduce” and Table 13.1. Mary Ann Clark, Jung Choi and Matthew Douglas, Biology 2e (2018), §22.2, “Structure of Prokaryotes: Bacteria and Archaea,” Fig. 22.10 and adjacent text.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-09b-10" aria-labelledby="practice-09b-10-title">
+  <p class="lecture-id">Lecture 09B</p>
+  <h3 id="practice-09b-10-title">Membrane Proteins at the Cell Surface</h3>
+  <div class="prompt"><p>Two proteins contact a phospholipid bilayer. Protein A touches only lipid heads at the surface. Protein B reaches the lipid tails within just one leaflet. Classify A and B as integral or peripheral and give the depth clue for each.</p></div>
+  
+  <details class="answer"><summary id="practice-09b-10-reveal" aria-labelledby="practice-09b-10-reveal practice-09b-10-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">A is peripheral because it contacts the surface at the heads. B is integral because it reaches the tail region in one leaflet. If you required B to cross both leaflets, mark where the hydrophobic interior starts and compare each protein&#x27;s contact with that boundary.</p>
+      <figure class="art"><img src="../LECT09/djot/assets/lect09b-membranes_1/membrane-protein-contact-depth.drawn.svg" alt="Three examples across one bilayer. The peripheral protein touches the heads. One integral protein reaches the tails in one leaflet, and the other spans both leaflets." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+      <p class="source"><strong>Reference.</strong> Bruce Alberts, Alexander Johnson, Julian Lewis, Martin Raff, Keith Roberts and Peter Walter, Molecular Biology of the Cell, 4th ed. (2002), ch. 10, “Membrane Proteins Can Be Associated with the Lipid Bilayer in Various Ways,” Fig. 10-17.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-09b-11" aria-labelledby="practice-09b-11-title">
+  <p class="lecture-id">Lecture 09B</p>
+  <h3 id="practice-09b-11-title">Does the Molecule Cross?</h3>
+  <div class="prompt"><p>For each report, choose the main event: transport, signaling, or cell-cell recognition. State what crosses or binds. A. A molecule passes through a membrane protein into a cell. B. A molecule stays outside, binds a receptor, and the cell responds inside. C. A cell binds only to neighbors that display a particular sugar on their surface.</p></div>
+  
+  <details class="answer"><summary id="practice-09b-11-reveal" aria-labelledby="practice-09b-11-reveal practice-09b-11-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">A is transport. The molecule crosses the membrane through a protein. B is signaling. An outside molecule binds a receptor and triggers a response inside. C is cell-cell recognition. The cell binds a sugar displayed on a neighbor&#x27;s surface. The receptor ligand in B and the sugar in C both stay outside. If you grouped B and C together, mark the internal response in B and the binding specific to the sugar in C. Recognition can also trigger signaling.</p>
+      <p class="source"><strong>Reference.</strong> Bruce Alberts et al., Molecular Biology of the Cell, 4th ed. (2002), ch. 10, “The Cell Surface Is Coated with Sugar Residues,” ch. 11, “Principles of Membrane Transport,” and ch. 15, “Extracellular Signal Molecules Bind to Specific Receptors.”</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-09c-18" aria-labelledby="practice-09c-18-title">
+  <p class="lecture-id">Lecture 09C</p>
+  <h3 id="practice-09c-18-title">Which Sites Do Both Ions Use?</h3>
+  <div class="prompt"><p>Compare the occupied ion sites in the two sodium-potassium pump structures. Each cycle uses one ATP, moving its bound Na⁺ out and its bound K⁺ in. Write the shared site labels. What net charge moves per ATP, and in which direction? Explain using site III.</p></div>
+  <figure class="art"><img src="../LECT09/djot/assets/lect09c-membranes_2/pump-binding-sites.drawn.svg" alt="Two matched views of the pump. Circles mark sodium at sites I, II, and III in the pig pump. Squares mark potassium at sites I and II in the shark pump." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p><p>PDB 3WGU coordinates by R. Kanai, H. Ogawa, B. Vilsen, F. Cornelius and C. Toyoshima. “Crystal structure of a Na+-bound Na+,K+-ATPase preceding the E1P state without oligomycin.” CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://www.rcsb.org/structure/3WGU · https://doi.org/10.1038/nature12578. Adapted for this figure. Pig alpha1, model 1, author chain A. Simplified local helix outlines and projected deposited Na+ centers at sites I, II and III in a shared orthographic view.</p><p>PDB 2ZXE coordinates by T. Shinoda, H. Ogawa, F. Cornelius and C. Toyoshima. “Crystal structure of the sodium - potassium pump in the E2.2K+.Pi state.” CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://www.rcsb.org/structure/2ZXE · https://doi.org/10.1038/nature07939. Adapted for this figure. Spiny dogfish alpha1, model 1, author chain A. Simplified local helix outlines and projected deposited K+ centers at sites I and II in a shared orthographic view.</p></figcaption></figure>
+  <details class="answer"><summary id="practice-09c-18-reveal" aria-labelledby="practice-09c-18-reveal practice-09c-18-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Sites I and II carry one positive ion in each direction over the cycle. Site III carries one additional Na⁺ out, giving one net positive charge outward per ATP. If your tally gives five or zero, count 3 outward and 2 inward with opposite signs.</p>
+      <p class="source"><strong>Reference.</strong> Geoffrey M. Cooper and Robert E. Hausman, The Cell: A Molecular Approach, 4th ed. (2007), ch. 13, “Active Transport Driven by ATP Hydrolysis,” Fig. 13.28.</p>
+    </div>
+  </details>
+</article>
+  <p class="back-link"><a href="#top">Back to contents</a></p>
+</section>
+<section class="unit" id="unit-2" aria-labelledby="unit-2-title">
+  <header class="unit-head"><p class="unit-label">Unit 2</p>
+  <h2 id="unit-2-title">Energy, Metabolism, and Cell Communication</h2>
+  <details class="exercise-index"><summary>Find an exercise in Unit 2</summary><ul>
+<li><a href="#practice-11b-6">Diagnose the Inhibitor</a></li>
+<li><a href="#practice-11c-2">Two ATP Sites on PFK</a></li>
+<li><a href="#practice-11c-24">Track Electrons and Check the ATP Ledger</a></li>
+<li><a href="#practice-11c-29">Draw the Glycolysis Pathway</a></li>
+<li><a href="#practice-12c-13">Follow the Electrons from NADH</a></li>
+<li><a href="#practice-13b-15">Trace Carbon And The Two Carriers</a></li>
+<li><a href="#practice-13c-21">Read Pigment Absorption at 480 nm</a></li>
+<li><a href="#practice-13d-5">Two Transfers At Photosystem II</a></li>
+<li><a href="#practice-14b-4">Where Does The Electron Go?</a></li>
+<li><a href="#practice-14b-6">Which Path Survives Without PS II?</a></li>
+<li><a href="#practice-14c-6">Trace Proton Inputs and the Leak</a></li>
+<li><a href="#practice-14d-8">The Cost Of One Net G3P</a></li>
+<li><a href="#practice-14e-3">Predict Rubisco’s Reaction After Stomata Close</a></li>
+<li><a href="#practice-14e-10">Choose a Strategy for Each Garden Plot</a></li>
+<li><a href="#practice-15b-9">How Far Does the Signal Travel?</a></li>
+<li><a href="#practice-15c-3">Which Arrow Crosses the Membrane?</a></li>
+<li><a href="#practice-15d-7">Trace the Kinase Relay</a></li>
+<li><a href="#practice-16b4-3">Termination Requires Reversal or Removal</a></li>
+<li><a href="#practice-camp-decay">Read a Signal Decay Graph</a></li>
+<li><a href="#practice-16b5-7">Trace the Signal to the Fragments</a></li>
+<li><a href="#practice-16b5-9">Recycling, Leakage, or Fragments?</a></li>
+<li><a href="#practice-16c-3">What Does the Enzyme Change?</a></li>
+<li><a href="#practice-16c-4">Can One ATP Drive This Pump?</a></li>
+</ul></details></header>
+<article class="exercise" id="practice-11b-6" aria-labelledby="practice-11b-6-title">
+  <p class="lecture-id">Lecture 11B</p>
+  <h3 id="practice-11b-6-title">Diagnose the Inhibitor</h3>
+  <div class="prompt"><p>The model assay holds enzyme, pH and temperature constant and uses one concentration of X. At 1 mM substrate, initial rates without and with X are 60 and 30 µmol product/min. At 10 mM they are 90 and 78. Use both rate pairs to explain how substrate concentration changes the effect of X. State the inhibition pattern they support. What separate experiment could test whether X binds in the active site?</p></div>
+  
+  <details class="answer"><summary id="practice-11b-6-reveal" aria-labelledby="practice-11b-6-reveal practice-11b-6-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">X lowers the rate by 50% at 1 mM and about 13% at 10 mM. Weaker inhibition at higher substrate fits competition. Compare enzyme structures bound to X and to substrate to test whether they occupy the same pocket. If you inferred the binding site from the rates, revise the claim to state what the two rate comparisons show and what the structures would add.</p>
+      <p class="source"><strong>Reference.</strong> Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), §3.3, equation 3-1 and the discussion of competitive inhibitors.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-11c-2" aria-labelledby="practice-11c-2-title">
+  <p class="lecture-id">Lecture 11C</p>
+  <h3 id="practice-11c-2-title">Two ATP Sites on PFK</h3>
+  <div class="prompt"><p>Both cells have enough ATP for PFK catalysis. One is ATP-rich. The other has less ATP and more ADP. Hold other conditions equal. Which cell has higher PFK activity? Write a prediction and use the figure to explain both roles of ATP.</p></div>
+  <figure class="art"><img src="../LECT11/djot/assets/lect11c-glycolysis/pfk-atp-roles.drawn.svg" alt="A single PFK molecule has two ATP pockets. At the catalytic site, a solid arrow shows phosphate transfer from ATP to fructose 6-phosphate. At the allosteric site, excess ATP binds and a dashed arrow points toward weaker fructose 6-phosphate binding." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-11c-2-reveal" aria-labelledby="practice-11c-2-reveal practice-11c-2-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">PFK is faster in the high-demand cell. More ADP cues higher ATP use. Both cells can supply ATP as a phosphate donor at the catalytic site. Excess ATP binds the ATP-rich cell&#x27;s allosteric site, weakening fructose 6-phosphate binding. If you chose the ATP-rich cell, trace both ATP sites and check which one weakens sugar binding.</p>
+      <p class="source"><strong>Reference.</strong> Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), §12.2, “The Rate of Glycolysis Is Adjusted to Meet the Cell&#x27;s Need for ATP,” Fig. 12-4.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-11c-24" aria-labelledby="practice-11c-24-title">
+  <p class="lecture-id">Lecture 11C</p>
+  <h3 id="practice-11c-24-title">Track Electrons and Check the ATP Ledger</h3>
+  <div class="prompt"><p>Put GAP, 1,3-BPG and 3-PG in pathway order. Circle the arrow where NADH forms and label its electron donor, acceptor and carrier. Then check a three-glucose ledger. A student adds 6 ATP invested to 12 ATP formed and claims 18 net ATP. Correct the claim. List ATP used, ATP formed, net ATP, NADH formed and pyruvate formed. Explain why the investment is subtracted.</p></div>
+  
+  <details class="answer"><summary id="practice-11c-24-reveal" aria-labelledby="practice-11c-24-reveal practice-11c-24-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">GAP → 1,3-BPG → 3-PG. On the first arrow, GAP donates electrons to NAD⁺, forming NADH to carry them onward. For three glucose, six ATP are used, twelve form, six are gained net, six NADH form, and six pyruvate form. If you added the investment, mark it as a cost. Trace the two GAP branches per glucose to check the NADH count.</p>
+      <p class="source"><strong>Reference.</strong> Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), §12.2, Fig. 12-3, step 6 and the net glycolysis yield discussion.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-11c-29" aria-labelledby="practice-11c-29-title">
+  <p class="lecture-id">Lecture 11C</p>
+  <h3 id="practice-11c-29-title">Draw the Glycolysis Pathway</h3>
+  <div class="prompt"><p>Draw and label all 11 glycolysis molecules on your own. Use arrows to show their order from glucose to pyruvate and show how the DHAP branch rejoins at GAP.</p></div>
+  
+  <details class="answer"><summary id="practice-11c-29-reveal" aria-labelledby="practice-11c-29-reveal practice-11c-29-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Glucose → G6P → F6P → F1,6BP. F1,6BP splits into DHAP and GAP. DHAP becomes a second GAP. Each GAP proceeds through 1,3-BPG → 3-PG → 2-PG → PEP → pyruvate. If you swapped 3-PG and 2-PG, label the carboxylate carbon as C1 and trace which carbon carries the phosphate.</p>
+      <p class="answer-text">To infer omitted hydrogens, count bond orders around the atom. A double bond counts twice. Add enough H atoms to give neutral carbon four bonds and neutral oxygen two bonds. An O⁻ with one bond has no implied H.</p><div class="molecule-grid"><figure><img src="../LECT11/djot/assets/lect11c-glycolysis/mol11-glucose.drawn.svg" alt="Six-membered sugar ring with ring hydroxyls and a CH₂OH branch." decoding="async"><figcaption><strong>1.</strong> Glucose</figcaption></figure>
+<figure><img src="../LECT11/djot/assets/lect11c-glycolysis/mol11-glucose-6-phosphate.drawn.svg" alt="Six-membered sugar ring with ring hydroxyls and a phosphate linked through the CH₂O branch." decoding="async"><figcaption><strong>2.</strong> Glucose-6-phosphate (G6P)</figcaption></figure>
+<figure><img src="../LECT11/djot/assets/lect11c-glycolysis/mol11-fructose-6-phosphate.drawn.svg" alt="Five-membered sugar ring with a CH₂O-phosphate branch and a CH₂OH branch." decoding="async"><figcaption><strong>3.</strong> Fructose-6-phosphate (F6P)</figcaption></figure>
+<figure><img src="../LECT11/djot/assets/lect11c-glycolysis/mol11-fructose-1-6-bisphosphate.drawn.svg" alt="Five-membered sugar ring with two CH₂O-phosphate branches." decoding="async"><figcaption><strong>4.</strong> Fructose-1,6-bisphosphate (F1,6BP)</figcaption></figure>
+<figure><img src="../LECT11/djot/assets/lect11c-glycolysis/mol11-dihydroxyacetone-phosphate.drawn.svg" alt="Three-carbon chain with a central carbonyl, a CH₂O-phosphate end, and a CH₂OH end." decoding="async"><figcaption><strong>5.</strong> Dihydroxyacetone phosphate (DHAP)<small>Converts to 6. GAP</small></figcaption></figure>
+<figure><img src="../LECT11/djot/assets/lect11c-glycolysis/mol11-glyceraldehyde-3-phosphate.drawn.svg" alt="Three-carbon chain with an aldehyde, a C2 hydroxyl projecting toward the viewer on a solid wedge, and a CH₂O-phosphate end." decoding="async"><figcaption><strong>6.</strong> Glyceraldehyde-3-phosphate (GAP)</figcaption></figure>
+<figure><img src="../LECT11/djot/assets/lect11c-glycolysis/mol11-1-3-bisphosphoglycerate.drawn.svg" alt="Three-carbon chain with an acyl phosphate, a C2 hydroxyl projecting toward the viewer on a solid wedge, and a CH₂O-phosphate end." decoding="async"><figcaption><strong>7.</strong> 1,3-bisphosphoglycerate (1,3-BPG)</figcaption></figure>
+<figure><img src="../LECT11/djot/assets/lect11c-glycolysis/mol11-3-phosphoglycerate.drawn.svg" alt="Three-carbon chain with a carboxylate, a C2 hydroxyl projecting toward the viewer on a solid wedge, and a CH₂O-phosphate end. C2 has the R configuration." decoding="async"><figcaption><strong>8.</strong> 3-phosphoglycerate (3-PG)</figcaption></figure>
+<figure><img src="../LECT11/djot/assets/lect11c-glycolysis/mol11-2-phosphoglycerate.drawn.svg" alt="Three-carbon chain with a carboxylate, a phosphate-bearing oxygen projecting toward the viewer on a solid wedge at C2, and a CH₂OH end. C2 has the R configuration." decoding="async"><figcaption><strong>9.</strong> 2-phosphoglycerate (2-PG)</figcaption></figure>
+<figure><img src="../LECT11/djot/assets/lect11c-glycolysis/mol11-phosphoenolpyruvate.drawn.svg" alt="Three-carbon chain with a carboxylate and a phosphate linked through oxygen on the carbon double-bonded to CH₂." decoding="async"><figcaption><strong>10.</strong> Phosphoenolpyruvate (PEP)</figcaption></figure>
+<figure><img src="../LECT11/djot/assets/lect11c-glycolysis/mol11-pyruvate.drawn.svg" alt="Three-carbon chain with a carboxylate, a central carbonyl, and a CH₃ end." decoding="async"><figcaption><strong>11.</strong> Pyruvate</figcaption></figure></div><p class="molecule-credit">Original course drawings by BIOL 301 course team.</p>
+      <p class="source"><strong>Reference.</strong> Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), §12.2, Fig. 12-3, which shows the structures and the convergence of the two products of the aldolase reaction at GAP.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-12c-13" aria-labelledby="practice-12c-13-title">
+  <p class="lecture-id">Lecture 12C</p>
+  <h3 id="practice-12c-13-title">Follow the Electrons from NADH</h3>
+  <div class="prompt"><p>Neither route uses oxygen. In A, NADH sends electrons directly to acetaldehyde and NAD⁺ returns to glycolysis. In B, NADH sends electrons through a membrane chain to nitrate, and protons return through ATP synthase. Which is fermentation and which is anaerobic respiration? Cite an arrow and locate ATP production for each.</p></div>
+  <figure class="art"><img src="../LECT12/djot/assets/lect12c-fermentation/two-electron-routes.drawn.svg" alt="In A, a solid electron arrow goes from NADH to acetaldehyde, which becomes ethanol. NAD⁺ returns to glycolysis. In B, solid arrows pass from NADH through membrane carriers to nitrate. Dashed arrows show proton movement out at the chain and return through ATP synthase." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-12c-13-reveal" aria-labelledby="practice-12c-13-reveal practice-12c-13-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">A is fermentation. NADH reduces acetaldehyde to ethanol, restoring NAD⁺. Glycolysis makes two net ATP per glucose. B is anaerobic respiration. Nitrate accepts electrons from the chain, and proton return can drive ATP synthase. If you classified both as fermentation, follow each electron arrow to its destination and look for the chain.</p>
+      <p class="source"><strong>Reference.</strong> George Johnson, The Living World, 3rd ed. (2002), §§5.11, 5.12 and 5.14, especially Fig. 5.28 for fermentation and Fig. 5.33 for a respiratory membrane chain.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-13b-15" aria-labelledby="practice-13b-15-title">
+  <p class="lecture-id">Lecture 13B</p>
+  <h3 id="practice-13b-15-title">Trace Carbon And The Two Carriers</h3>
+  <div class="prompt"><p>Use these two locations in a chloroplast: the thylakoid membrane and the surrounding fluid, called the stroma. Label where the light reactions and Calvin cycle occur. Write three arrows. Use one to trace carbon from CO₂ to glyceraldehyde 3-phosphate (G3P). Use one each for ATP and NADPH to show which stage makes and uses each carrier. Label what each carrier supplies.</p></div>
+  
+  <details class="answer"><summary id="practice-13b-15-reveal" aria-labelledby="practice-13b-15-reveal practice-13b-15-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Place the light reactions at the thylakoid membrane and the Calvin cycle in the stroma. CO₂ enters the Calvin cycle and supplies carbon for G3P. ATP delivers energy through phosphate transfer. NADPH supplies electrons for reduction. ADP, inorganic phosphate, and NADP⁺ can return to the light reactions. If your carbon arrow starts at a carrier, redraw it from CO₂ directly into the Calvin cycle.</p>
+      <p class="source"><strong>Reference.</strong> George Johnson, The Living World, 3rd ed. (2002), section 5.6, “An Overview of Photosynthesis,” and section 5.8, “Organizing Pigments into Photosystems.”</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-13c-21" aria-labelledby="practice-13c-21-title">
+  <p class="lecture-id">Lecture 13C</p>
+  <h3 id="practice-13c-21-title">Read Pigment Absorption at 480 nm</h3>
+  <div class="prompt"><p>Find 480 nm on the graph. Use the guide to estimate the mass-specific absorption (m²/mg) of β-carotene and chlorophyll a. Which pair matches your readings, with β-carotene first? A (0.05, 0.05), B (near zero, near zero), C (near zero, 0.05), D (0.05, near zero), or E (0.02, 0.04). Explain using both readings.</p></div>
+  <figure class="art"><img src="../LECT13/djot/assets/lect13c-photo2-light/refresh/measured-pigment-absorption.drawn.svg" alt="Measured absorption in square meters per milligram versus wavelength from 400 to 720 nanometers. Chlorophyll a is solid, chlorophyll b is dashed, and beta-carotene is dotted. A vertical guide marks 480 nanometers. Selected graph readings follow." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p><p>Spectral curves by Lesley A. Clementson and Bozena Wojtasiewicz. “Dataset on the absorption characteristics of extracted phytoplankton pigments.” CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). https://doi.org/10.1016/j.dib.2019.103875. Adapted for this figure. Selected three source series, subtracted interpolated 750 nm baselines, plotted 400–720 nm without peak normalization.</p></figcaption></figure>
+  <details class="graph-readings"><summary>Read selected graph values as a table</summary><table><caption>Approximate mass-specific absorption (m²/mg)</caption><thead><tr><th scope="col">Wavelength (nm)</th><th scope="col">Chlorophyll a</th><th scope="col">Chlorophyll b</th><th scope="col">β-Carotene</th></tr></thead><tbody><tr><th scope="row">440</th><td>0.013</td><td>0.014</td><td>0.045</td></tr><tr><th scope="row">480</th><td>0.00034</td><td>0.00573</td><td>0.04916</td></tr><tr><th scope="row">520</th><td>0.001</td><td>0.001</td><td>0.002</td></tr><tr><th scope="row">660</th><td>0.019</td><td>0.004</td><td>Near zero</td></tr></tbody></table></details>
+  <details class="answer"><summary id="practice-13c-21-reveal" aria-labelledby="practice-13c-21-reveal practice-13c-21-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">D. β-Carotene is about 0.05 m²/mg, while chlorophyll a is near zero at 480 nm. If you chose C, check the order of the two pigments in the answer choices. β-Carotene can broaden the wavelengths a mixture absorbs. Measuring leaf photosynthetic yield requires separate data.</p>
+      <p class="source"><strong>Reference.</strong> George Johnson, The Living World, 3rd ed. (2002), §5.7, Fig. 5.12, compares absorption spectra of chlorophylls and carotenoids. The measurements are from Clementson and Wojtasiewicz (2019), Data in Brief 24, 103875, Appendix A.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-13d-5" aria-labelledby="practice-13d-5-title">
+  <p class="lecture-id">Lecture 13D</p>
+  <h3 id="practice-13d-5-title">Two Transfers At Photosystem II</h3>
+  <div class="prompt"><p>Write these three labels: antenna pigments, P680 reaction-center chlorophyll, and primary electron acceptor. Draw two arrows between the labels. Mark which arrow carries excitation energy and which arrow carries an electron.</p></div>
+  
+  <details class="answer"><summary id="practice-13d-5-reveal" aria-labelledby="practice-13d-5-reveal practice-13d-5-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Excitation energy passes among antenna pigments to P680, where it excites the reaction-center chlorophyll. The excited electron moves from P680 to the primary acceptor. If you drew a single electron traveling the whole way, keep the first arrow and relabel it as energy transfer.</p>
+      <p class="source"><strong>Reference.</strong> George Johnson, The Living World, 3rd ed. (2002), section 5.8, “Organizing Pigments into Photosystems,” Figure 5.16.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-14b-4" aria-labelledby="practice-14b-4-title">
+  <p class="lecture-id">Lecture 14B</p>
+  <h3 id="practice-14b-4-title">Where Does The Electron Go?</h3>
+  <div class="prompt"><p>Start with an electron from water in the thylakoid and follow it to NADP⁺. Put these intermediate stops in order: ferredoxin, P700 in PS I, the PS II primary acceptor, plastocyanin, NADP⁺ reductase, the cytochrome complex, the PS I primary acceptor, P680 in PS II, and plastoquinone. Mark both points where light raises the electron&#x27;s energy.</p></div>
+  
+  <details class="answer"><summary id="practice-14b-4-reveal" aria-labelledby="practice-14b-4-reveal practice-14b-4-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Water → P680 in PS II → PS II primary acceptor → plastoquinone → cytochrome complex → plastocyanin → P700 in PS I → PS I primary acceptor → ferredoxin → NADP⁺ reductase → NADP⁺. Light raises electron energy at P680 and P700. If you included H⁺ transport in your trace, follow the electron from the cytochrome complex to plastocyanin.</p>
+      <figure class="art"><img src="../LECT14/djot/assets/lect14b-photo4-electron_flow/electron-linear.drawn.svg" alt="Electrons travel from water to PS II, its acceptor, plastoquinone, the cytochrome complex, plastocyanin, PS I, its acceptor, ferredoxin, and NADP⁺ reductase, which reduces NADP⁺. Light enters both photosystems. A separate arrow marks proton movement." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+      <p class="source"><strong>Reference.</strong> Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), section 12.9, stages 1–2 and Figure 12-34.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-14b-6" aria-labelledby="practice-14b-6-title">
+  <p class="lecture-id">Lecture 14B</p>
+  <h3 id="practice-14b-6-title">Which Path Survives Without PS II?</h3>
+  <div class="prompt"><p>A thylakoid has no PS II. PS I still receives light and its cyclic carriers still work. Consider the two routes, linear flow from water to NADP⁺ and cyclic flow from PS I through carriers back to PS I. Mark the route that can continue. Predict whether the thylakoid can sustain ATP, NADPH, and O₂ production. Give a reason for each.</p></div>
+  
+  <details class="answer"><summary id="practice-14b-6-reveal" aria-labelledby="practice-14b-6-reveal practice-14b-6-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The cyclic route survives. Electrons loop through the PS I acceptor, ferredoxin, plastoquinone, the cytochrome complex, and plastocyanin back to PS I. Transfer through the cytochrome complex maintains the proton gradient for ATP synthase. Without PS II, water oxidation cannot release O₂ or supply the net electrons needed for sustained NADPH production. If you predicted NADPH, follow the electron from ferredoxin through the cyclic carriers back to PS I.</p>
+      <figure class="art"><img src="../LECT14/djot/assets/lect14b-photo4-electron_flow/electron-cyclic.drawn.svg" alt="Electrons loop from PS I through its acceptor, ferredoxin, plastoquinone, the cytochrome complex, and plastocyanin back to PS I. A separate arrow shows protons crossing into the lumen." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+      <p class="source"><strong>Reference.</strong> Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), section 12.9, Figures 12-34 and 12-39.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-14c-6" aria-labelledby="practice-14c-6-title">
+  <p class="lecture-id">Lecture 14C</p>
+  <h3 id="practice-14c-6-title">Trace Proton Inputs and the Leak</h3>
+  <div class="prompt"><p>A thylakoid has its lumen above the membrane and stroma below. Arrow A goes from PSII into the lumen. Arrow B goes from stroma past PQ and cytochrome b₆f into the lumen. Name each source of lumen H⁺. What do the light-driven electrons do in B? A leak sends H⁺ from lumen to stroma around ATP synthase. Light and electron flow continue. Enough of the proton gradient remains to drive ATP synthesis. Predict ATP output compared with an intact thylakoid and explain why.</p></div>
+  <figure class="art"><img src="../LECT14/djot/assets/lect14c-photo5-chemiosmosis/thylakoid-proton-routes.drawn.svg" alt="A thylakoid cross section has lumen above and stroma below. Solid arrow A rises from PSII into the lumen. Solid arrow B rises from the stroma past PQ and cytochrome b₆f. A solid return arrow runs through ATP synthase into the stroma. A dashed arrow returns through a separate leak." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-14c-6-reveal" aria-labelledby="practice-14c-6-reveal practice-14c-6-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">A is H⁺ released from water oxidation at PSII. For B, light-driven electrons reduce PQ, which takes up stromal H⁺ and releases it on the lumen side at cytochrome b₆f. ATP output falls because the leak bypasses ATP synthase and weakens the gradient. If you predicted zero, follow the normal return arrow and use the given condition that the weakened gradient still drives ATP synthesis.</p>
+      <p class="source"><strong>Reference.</strong> Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), §12.9, Fig. 12-34, stages 1–3, and glossary entry “uncoupler.”</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-14d-8" aria-labelledby="practice-14d-8-title">
+  <p class="lecture-id">Lecture 14D</p>
+  <h3 id="practice-14d-8-title">The Cost Of One Net G3P</h3>
+  <div class="prompt"><p>Three turns of the Calvin cycle yield one net G3P. In fixation, each of three RuBP accepts one CO₂. Reduction converts six 3-PGA to G3P using one ATP and one NADPH per 3-PGA. Regeneration uses one ATP for each of three RuBP rebuilt. How many CO₂, ATP, and NADPH does the cycle use per net G3P? Show the contribution of each stage.</p></div>
+  
+  <details class="answer"><summary id="practice-14d-8-reveal" aria-labelledby="practice-14d-8-reveal practice-14d-8-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Fixation uses 3 × 1 = 3 CO₂. Reduction uses 6 × 1 = 6 ATP and 6 × 1 = 6 NADPH. Regenerating RuBP adds 3 × 1 = 3 ATP. The total is 3 CO₂, 9 ATP, and 6 NADPH per net G3P. If you got 6 ATP, add the separate cost of regenerating the three CO₂ acceptors.</p>
+      <p class="source"><strong>Reference.</strong> Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), section 12.10, Figure 12-40. The figure shows the same accounting for six turns and two net G3P.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-14e-3" aria-labelledby="practice-14e-3-title">
+  <p class="lecture-id">Lecture 14E</p>
+  <h3 id="practice-14e-3-title">Predict Rubisco’s Reaction After Stomata Close</h3>
+  <div class="prompt"><p>Two hot C3 leaves receive the same bright light. One keeps its stomata open. The other closes them to save water. Assume carbon fixation continues in the closed leaf and its O₂ concentration stays steady. How does the CO₂:O₂ ratio near Rubisco change in the closed leaf? Which Rubisco reaction accounts for a larger share, adding CO₂ or adding O₂ to RuBP? Give one reason.</p></div>
+  
+  <details class="answer"><summary id="practice-14e-3-reveal" aria-labelledby="practice-14e-3-reveal practice-14e-3-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The ratio falls because closed stomata slow CO₂ entry while Rubisco keeps using CO₂. O₂ stays steady in this model. Adding O₂ to RuBP then accounts for a larger share of Rubisco reactions. If you predicted that O₂ must rise, hold the denominator fixed and revise the ratio from the falling CO₂ numerator.</p>
+      <p class="source"><strong>Reference.</strong> Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), §12.10, Photorespiration Competes with Carbon Fixation and Is Reduced in C4 Plants.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-14e-10" aria-labelledby="practice-14e-10-title">
+  <p class="lecture-id">Lecture 14E</p>
+  <h3 id="practice-14e-10-title">Choose a Strategy for Each Garden Plot</h3>
+  <div class="prompt"><p>Plot A has hot, bright afternoons and irrigation. Aim for steady daytime carbon gain. Plot B has very little water. Slower growth is acceptable. For each plot, choose C4 or CAM. Explain how it separates CO₂ capture from the Calvin cycle and give one trade-off. Compare your predictions with a partner or check your reasoning on your own. Revise or defend one choice.</p></div>
+  
+  <details class="answer"><summary id="practice-14e-10-reveal" aria-labelledby="practice-14e-10-reveal practice-14e-10-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">C4 fits A. Mesophyll cells capture CO₂, and bundle-sheath cells release it near Rubisco. This reduces photorespiration at an extra ATP cost. CAM fits B. The plant captures CO₂ at night and releases it near Rubisco by day. Closing stomata by day saves water. Limited overnight storage can restrict carbon gain. To revise, link each advantage to the plot’s main constraint.</p>
+      <p class="source"><strong>Reference.</strong> Lars Olof Björn and Govindjee, Evolution of Photosynthesis, in Photobiology: The Science of Life and Light, 2nd ed. (2008), §§12.10–12.11.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-15b-9" aria-labelledby="practice-15b-9-title">
+  <p class="lecture-id">Lecture 15B</p>
+  <h3 id="practice-15b-9-title">How Far Does the Signal Travel?</h3>
+  <div class="prompt"><p>Use each signaling route name once: autocrine, direct, endocrine, and paracrine. For each case, name the route and mark a clue about where or how far the signal travels. A. Ions cross a pore joining two cells. B. A wound signal diffuses to neighboring cells. C. Blood carries a signal to distant bone. D. A skin cell&#x27;s signal returns to the cell that released it.</p></div>
+  
+  <details class="answer"><summary id="practice-15b-9-reveal" aria-labelledby="practice-15b-9-reveal practice-15b-9-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">A is direct because the pore joins the two cells. B is paracrine because the signal diffuses through local extracellular fluid. C is endocrine because blood carries the signal to a distant target. D is autocrine because the same cell sends and receives it. If you grouped A and B together as local, underline what each signal crosses and revise the two labels.</p>
+      <p class="source"><strong>Reference.</strong> Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), section 15.1, “Signaling Molecules Can Act Locally or at a Distance,” Figure 15-2. The direct gap-junction example follows Mary Ann Clark, Jung Choi, and Matthew Douglas, OpenStax Biology 2e (2018), section 9.1, Figure 9.2.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-15c-3" aria-labelledby="practice-15c-3-title">
+  <p class="lecture-id">Lecture 15C</p>
+  <h3 id="practice-15c-3-title">Which Arrow Crosses the Membrane?</h3>
+  <div class="prompt"><p>Draw a membrane line for each case. In A, place a receptor in the membrane and its ligand outside. In B, place a receptor inside and its membrane-permeable steroid ligand outside. Draw a solid arrow from each ligand to where it binds. Draw a dashed arrow to show how the signal reaches the inside in each case. Circle any solid arrow that crosses the membrane.</p></div>
+  
+  <details class="answer"><summary id="practice-15c-3-reveal" aria-labelledby="practice-15c-3-reveal practice-15c-3-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">In A, the solid arrow ends at the receptor&#x27;s outer binding site. The dashed arrow follows the effect of binding through the receptor to an intracellular relay. In B, both arrows follow the steroid across the membrane to the internal receptor. Circle the solid arrow in B. If A shows the ligand entering, stop that arrow at the outside binding site and start the intracellular relay from the receptor&#x27;s inner face.</p>
+      <p class="source"><strong>Reference.</strong> George Johnson, The Living World, 3rd ed. (2002), §27.2, “Steroid Hormones Enter Cells,” and §27.3, “Peptide Hormones Act at the Cell Surface,” Figs. 27.4–27.5.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-15d-7" aria-labelledby="practice-15d-7-title">
+  <p class="lecture-id">Lecture 15D</p>
+  <h3 id="practice-15d-7-title">Trace the Kinase Relay</h3>
+  <div class="prompt"><p>A ligand has bound a receptor. The pathway includes an intracellular relay, kinases 1, 2, and 3, and a final protein target. Sketch the route from receptor to response and mark which protein each kinase phosphorylates. Phosphate activates the final target. Predict what happens to the response if a phosphatase keeps that target dephosphorylated.</p></div>
+  
+  <details class="answer"><summary id="practice-15d-7-reveal" aria-labelledby="practice-15d-7-reveal practice-15d-7-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The bound receptor activates the relay, which activates kinase 1. Kinase 1 phosphorylates kinase 2, kinase 2 phosphorylates kinase 3, and kinase 3 phosphorylates the final target. The active target drives the response. When a phosphatase keeps the target dephosphorylated, its activity falls and the response weakens. If you erased earlier relay steps, restore them and change only the final target&#x27;s phosphate state.</p>
+      <p class="source"><strong>Reference.</strong> Bruce Alberts et al., Molecular Biology of the Cell, 5th ed. (2008), chapter 3, Figure 3-64, on regulation by phosphate addition and removal.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-16b4-3" aria-labelledby="practice-16b4-3-title">
+  <p class="lecture-id">Lecture 16B4</p>
+  <h3 id="practice-16b4-3-title">Termination Requires Reversal or Removal</h3>
+  <div class="prompt"><p>Compare the return times for Cells A and B after the same brief epinephrine pulse. Find the first readout where the times differ. In a second test, start both cells at the same cAMP level and stop cAMP production. Which result supports slower cAMP removal in B, a slower drop in B or matching drops? Give a reason.</p></div>
+  <figure class="art"><img src="../LECT16/djot/assets/lect16b-cell_comm_4-response/response-time-to-baseline.drawn.svg" alt="Fictional dot plot of seconds after an epinephrine pulse. Active receptors return at 10 seconds in both cells. cAMP returns at 20 in A and 90 in B. Glycogen breakdown returns at 30 in A and 100 in B." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-16b4-3-reveal" aria-labelledby="practice-16b4-3-reveal practice-16b4-3-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The first difference is at cytosolic cAMP, which returns at 20 seconds in A and 90 seconds in B. In the second test, a slower drop in B supports slower net cAMP removal because both cells start at the same level and stop making cAMP. Matching drops leave longer production possible in the original pulse experiment. If your answer names an enzyme, first say what the decay comparison establishes. Phosphodiesterases break down cAMP and phosphatases remove target phosphates.</p>
+      <p class="source"><strong>Reference.</strong> Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), §§15.1 and 15.4, Fig. 15-18 and “Multiple Feedback Mechanisms Suppress Signaling by the GPCR/cAMP/PKA Pathway.”</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-camp-decay" aria-labelledby="practice-camp-decay-title">
+  <p class="lecture-id">Lecture 16B4</p>
+  <h3 id="practice-camp-decay-title">Read a Signal Decay Graph</h3>
+  <div class="prompt"><p>Two cells receive the same brief epinephrine pulse. In this hypothetical example, cytosolic cAMP stays elevated longer in Cell B. Adenylyl cyclase makes cAMP. In a second experiment, researchers start with equal cytosolic cAMP concentrations and switch off all cAMP production in both cells at time zero. The figure shows two possible outcomes of this second experiment.</p></div>
+  <figure class="art"><img src="camp-loss-comparison.drawn.svg" alt="Two possible cAMP declines after cyclase shutoff. Graph in words follows." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <p class="art-text"><strong>Graph in words.</strong> Both panels use the same axes. The vertical axis shows cytosolic cAMP concentration and the horizontal axis shows time after cyclase shutoff. In each panel, both cells start at the same concentration at time zero, then both curves fall. The solid line represents Cell A and the dashed line represents Cell B. In Pattern 1, the curves overlap throughout. In Pattern 2, the dashed Cell B curve lies above the solid Cell A curve after time zero.</p>
+  <div class="follow-up"><ol><li>Which pattern supports slower cAMP removal in Cell B? Compare the two cells at the same time after shutoff and explain how that observation supports your answer.</li><li>Suppose the outcome is Pattern 1. What could have kept cAMP elevated longer in Cell B during the original pulse experiment? Explain why matching declines leave that explanation possible.</li><li>Now track the fraction of one target protein with a phosphate at a specific site. Both cells start with the same fraction phosphorylated. You switch off the only kinase that adds phosphate at that site. The fraction falls more slowly in Cell B. Which type of enzyme would you investigate first? Explain what it does to the target.</li></ol></div>
+  <details class="answer"><summary id="practice-camp-decay-reveal" aria-labelledby="practice-camp-decay-reveal practice-camp-decay-title">Show answer and revision</summary>
+    <div>
+      <ol><li><strong>Pattern 2.</strong> At the same later time, Cell B has more cAMP left than Cell A. The two cells started at the same level and stopped making cAMP, so Cell B shows slower net cAMP loss.</li><li><strong>Longer cAMP production could explain the original result.</strong> Adenylyl cyclase could have stayed active longer in Cell B. Matching declines show similar net loss under the shutoff conditions and leave earlier differences in production possible.</li><li><strong>Investigate a protein phosphatase that acts on the target.</strong> Its substrate is the phosphorylated protein. It removes the phosphate after kinase activity stops. Slower loss of phosphorylation makes phosphatase activity or access to the target worth investigating.</li></ol>
+      <p class="answer-text">Choose one later time and compare the two curves there. Then add one sentence connecting your observation to the process that continues after shutoff.</p>
+      <p class="source"><strong>Reference.</strong> Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), §§15.1 and 15.4, Fig. 15-18.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-16b5-7" aria-labelledby="practice-16b5-7-title">
+  <p class="lecture-id">Lecture 16B5</p>
+  <h3 id="practice-16b5-7-title">Trace the Signal to the Fragments</h3>
+  <div class="prompt"><p>Severe DNA damage starts apoptosis in a cell. Draw a short arrow trace from DNA damage to membrane-bound fragments. Include caspases, which are enzymes that cut proteins. Mark the step that limits leakage.</p></div>
+  
+  <details class="answer"><summary id="practice-16b5-7-reveal" aria-labelledby="practice-16b5-7-reveal practice-16b5-7-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The intrinsic pathway activates caspases, which cut target proteins and help dismantle the cell. Membranes enclose the fragments and limit leakage. An outside ligand can also start the extrinsic route by binding a death receptor. If you marked caspase activation as the containment step, move the mark to the membranes around the fragments.</p>
+      <p class="source"><strong>Reference.</strong> Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), §22.4, Fig. 22-34, “Caspases Amplify the Initial Apoptotic Signal and Destroy Key Cellular Proteins,” and the subsections on environmental stress and death ligands.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-16b5-9" aria-labelledby="practice-16b5-9-title">
+  <p class="lecture-id">Lecture 16B5</p>
+  <h3 id="practice-16b5-9-title">Recycling, Leakage, or Fragments?</h3>
+  <div class="prompt"><p>Match each observation to apoptosis, autophagy, or necrosis. A: Vesicles deliver cell material to lysosomes. B: The cell swells and its membrane ruptures. C: The cell shrinks and forms membrane-bound fragments. Which cell is most likely to leak right away? Name the clue.</p></div>
+  
+  <details class="answer"><summary id="practice-16b5-9-reveal" aria-labelledby="practice-16b5-9-reveal practice-16b5-9-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">A shows autophagy, which recycles cargo and can support survival. B shows necrosis, with rupture releasing contents. C shows apoptosis, with fragment membranes containing material for clearance. If you picked C for immediate leakage, compare a ruptured cell membrane with sealed fragment membranes and revise the clue.</p>
+      <p class="source"><strong>Reference.</strong> Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), §§14.6 and 22.4, lysosomal recycling, apoptotic dismantling, and necrotic morphology.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-16c-3" aria-labelledby="practice-16c-3-title">
+  <p class="lecture-id">Lecture 16C</p>
+  <h3 id="practice-16c-3-title">What Does the Enzyme Change?</h3>
+  <div class="prompt"><p>Start the same reversible reaction in two mixtures with identical initial reactant and product concentrations at the same temperature. One has an enzyme. It reaches equilibrium sooner, but both mixtures have the same equilibrium composition. Evaluate this claim: ‘The enzyme must make the reaction&#x27;s ΔG more negative.’ Identify the clue about reaction speed and the clue about equilibrium. Explain what the enzyme changes.</p></div>
+  
+  <details class="answer"><summary id="practice-16c-3-reveal" aria-labelledby="practice-16c-3-reveal practice-16c-3-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The shorter time indicates a faster approach to equilibrium. The same endpoint indicates the equilibrium composition is unchanged. The enzyme lowers the activation barrier and leaves reaction ΔG unchanged at a given composition. If you used the time to infer a new ΔG, compare the final mixtures separately from how long each took to get there.</p>
+      <p class="source"><strong>Reference.</strong> Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), §2.3, ‘A Chemical Reaction Is in Equilibrium When the Rates of the Forward and Reverse Reactions Are Equal,’ and §2.4, ‘Biochemical Energetics.’ Bruce Alberts et al., Molecular Biology of the Cell, 4th ed. (2002), Fig. 2-53, on enzymes and equilibrium.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-16c-4" aria-labelledby="practice-16c-4-title">
+  <p class="lecture-id">Lecture 16C</p>
+  <h3 id="practice-16c-4-title">Can One ATP Drive This Pump?</h3>
+  <div class="prompt"><p>The same model pump hydrolyzes one ATP to move ions uphill in each cycle. Under the same conditions, ATP hydrolysis has ΔG of −7.3 kcal/mol of cycles and uphill work has ΔG of +5.0. Find the net ΔG. Is uphill transport favored? Point to the step linking ATP to pump motion. Would a separate ATPase nearby drive this pump?</p></div>
+  <figure class="art"><img src="../LECT16/djot/assets/lect16c-chapter_8-11-review/pump-coupling-work.drawn.svg" alt="Two snapshots show the same membrane pump. The first pocket opens to the side with fewer ions and the second to the side with more ions. In the first snapshot a diamond marks ATP&#x27;s terminal phosphate. In the second, ADP is separate and the diamond is on the pump." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-16c-4-reveal" aria-labelledby="practice-16c-4-reveal practice-16c-4-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The net ΔG is −2.3 kcal/mol of cycles, so the coupled cycle is favorable. ATP transfers a phosphate to this pump and changes its shape to move the ion uphill. A separate ATPase does not share that step, so the uphill work stays at +5.0. If you added the magnitudes, write each sign and trace the phosphate onto the pump.</p>
+      <p class="source"><strong>Reference.</strong> Bruce Alberts et al., Molecular Biology of the Cell, 4th ed. (2002), Ch. 11, Figs. 11-13 and 11-14. Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), §2.4, subsection on coupling favorable and unfavorable reactions. The teaching values come from Lecture 10B18–19.</p>
+    </div>
+  </details>
+</article>
+  <p class="back-link"><a href="#top">Back to contents</a></p>
+</section>
+<section class="unit" id="unit-3" aria-labelledby="unit-3-title">
+  <header class="unit-head"><p class="unit-label">Unit 3</p>
+  <h2 id="unit-3-title">DNA, Gene Expression, and Disease</h2>
+  <details class="exercise-index"><summary>Find an exercise in Unit 3</summary><ul>
+<li><a href="#practice-17b-9">Same Genome, Different Cells</a></li>
+<li><a href="#practice-18b-3">Evidence Constrains a Model</a></li>
+<li><a href="#practice-18c-33">Choose by Location and Timing</a></li>
+<li><a href="#practice-18d-9">How Does Telomerase Help?</a></li>
+<li><a href="#practice-18d-15">Both Kinds of Chromosomes Need Packing</a></li>
+<li><a href="#practice-18d-17">Same DNA, Tighter Packaging?</a></li>
+<li><a href="#practice-19b-11">How the Model Changed</a></li>
+<li><a href="#practice-19c-15">Compare the Start, Extension, and End</a></li>
+<li><a href="#practice-20c-8">Build the Mature Message</a></li>
+<li><a href="#practice-21b-11">Predict the Effect of One Extra Base</a></li>
+<li><a href="#practice-21c-23">Diagnose a Translation Error</a></li>
+<li><a href="#practice-22b-28">Ribosome Snapshot: Match Form to Function</a></li>
+<li><a href="#practice-22b-31">Which Cell Can Translate an Unfinished Transcript?</a></li>
+<li><a href="#practice-22c-30">Trace Both tRNAs After One Codon of Movement</a></li>
+<li><a href="#practice-22c-46">Predict: Failed Release</a></li>
+<li><a href="#practice-22c-57">What Happens at an Early Stop?</a></li>
+<li><a href="#practice-22d-3">What Enters the A Site?</a></li>
+<li><a href="#practice-22d-5">Classify Each DNA Change</a></li>
+<li><a href="#practice-22d-7">Predict the Glowzyme Peptides and Choose a Test</a></li>
+<li><a href="#practice-22d-9">How Could Glu6Val Help Tetramers Stick?</a></li>
+<li><a href="#practice-22d-14">Set Up the Glowzyme Activity Test</a></li>
+<li><a href="#practice-22d-15">Does a Missense Change Alter Dye Output?</a></li>
+<li><a href="#practice-22d-17">Use Sequence and Assay Evidence</a></li>
+<li><a href="#practice-22d-19">What Would You Count in Cells?</a></li>
+<li><a href="#practice-22e-3">When Should a Cell Divide?</a></li>
+<li><a href="#practice-22e-5">What Counts as Cancer?</a></li>
+<li><a href="#practice-22e-10">Cell-Division Control: Read the Evidence</a></li>
+<li><a href="#practice-23b-3">Two-Minute Definition Check</a></li>
+<li><a href="#practice-23b-5">One Lineage, Three New Clues</a></li>
+<li><a href="#practice-23c-3">One Lineage, Different Descendants</a></li>
+<li><a href="#practice-23d-7">Why Can’t the Historical Rate Give the 2021 Count?</a></li>
+<li><a href="#practice-23e-3">Which Cells Changed?</a></li>
+<li><a href="#practice-23e-4">What Would Support Each Growth-Control Model?</a></li>
+<li><a href="#practice-23e-8">What Does Checkpoint Blockade Change?</a></li>
+<li><a href="#practice-24b-12">One Promoter, Three Genes</a></li>
+<li><a href="#practice-24b-44">Predict lac Transcription</a></li>
+<li><a href="#practice-24c-41">When the Activator Cannot Make Contact</a></li>
+<li><a href="#practice-25c-4">Read a Cell Lineage Carefully</a></li>
+<li><a href="#practice-25c-11">From MyoD to Muscle Proteins</a></li>
+<li><a href="#practice-26b-7">Genome and Particle Sizes</a></li>
+<li><a href="#practice-26c-19">From Information To Evidence</a></li>
+<li><a href="#practice-26d-9">A Paris site? A parasite?</a></li>
+<li><a href="#practice-26e-6">What Does Each Source Let Us Say?</a></li>
+</ul></details></header>
+<article class="exercise" id="practice-17b-9" aria-labelledby="practice-17b-9-title">
+  <p class="lecture-id">Lecture 17B</p>
+  <h3 id="practice-17b-9-title">Same Genome, Different Cells</h3>
+  <div class="prompt"><p>The South American lungfish has about 91 billion base pairs, and much of the extra DNA is repeat-rich sequence. Muscle and nerve cells from the same animal have the same genome. Why are DNA amount and protein-coding gene count each insufficient to rank animals by complexity? Write one reason for each, using the lungfish and the two cell types.</p></div>
+  
+  <details class="answer"><summary id="practice-17b-9-reveal" aria-labelledby="practice-17b-9-reveal practice-17b-9-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Repeats can add bases without adding protein-coding genes. Muscle and nerve cells use different genes from the same set, so the count does not tell you which products cells make. Define and measure a trait, such as the number of distinct cell types. If your gene-count answer assumes different cells have different gene sets, revise it to explain which genes the cells use.</p>
+      <p class="source"><strong>Reference.</strong> T. A. Brown, Genomes, 2nd ed. (2002), §2.1.1, “Genomes of eukaryotes,” Fig. 2.2, and §3.1, “Genome Expression in Outline.”</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-18b-3" aria-labelledby="practice-18b-3-title">
+  <p class="lecture-id">Lecture 18B</p>
+  <h3 id="practice-18b-3-title">Evidence Constrains a Model</h3>
+  <div class="prompt"><p>In a bacterial transformation experiment, capsule-free bacteria receive material from capsule-producing bacteria. In different treatments, protein, RNA, or DNA in that material is destroyed. What pattern of capsule production in the descendants would support a role for DNA in the inherited change? Predict one result for the DNA treatment and one for another treatment.</p></div>
+  
+  <details class="answer"><summary id="practice-18b-3-reveal" aria-labelledby="practice-18b-3-reveal practice-18b-3-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Descendants failed to make capsules when DNA was destroyed. They still made capsules after protein or RNA destruction. The contrasting outcomes support a requirement for intact DNA in the heritable change. If your answer only names DNA, add the capsule result for both conditions.</p>
+      <p class="source"><strong>Reference.</strong> Robert F. Weaver, Molecular Biology, 5th ed. (2012), §2.1, “The Nature of Genetic Material,” bacterial transformation and identification of DNA.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-18c-33" aria-labelledby="practice-18c-33-title">
+  <p class="lecture-id">Lecture 18C</p>
+  <h3 id="practice-18c-33-title">Choose by Location and Timing</h3>
+  <div class="prompt"><p>Compare three DNA snapshots. A shows G opposite T at the growing 3′ end of the new strand. B shows G opposite T within the new strand, with correctly paired bases beyond it. In C, a solid bridge links two neighboring T bases on the same strand. Match A, B and C to proofreading, mismatch repair or nucleotide excision repair. Mark or name the clue for each match.</p></div>
+  <figure class="art"><img src="../LECT18/djot/assets/lect18c-dna_replication/choose-dna-repair.drawn.svg" alt="A shows G opposite T at the growing 3′ end of new DNA. B shows G opposite T inside new DNA with paired bases on both sides. C shows a solid link joining two neighboring T bases on the same strand." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-18c-33-reveal" aria-labelledby="practice-18c-33-reveal practice-18c-33-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">A calls for proofreading because the mismatched G is at the growing 3′ tip. B calls for mismatch repair because the same mismatch remains behind the growing tip. C calls for nucleotide excision repair because a UV-linked thymine dimer is damage on one strand. If you matched A and B to the same mechanism, circle the new strand’s end in each and check whether synthesis has passed the mismatch.</p>
+      <p class="source"><strong>Reference.</strong> James D. Watson, Tania A. Baker, Stephen P. Bell, Alexander Gann, Michael Levine and Richard Losick, Molecular Biology of the Gene, 7th ed. (2013 catalog date), ch. 10, pp. 314–316 and 328. Mary Ann Clark, Jung Choi and Matthew Douglas, Biology 2e (2018), §14.6, “DNA Repair.”</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-18d-9" aria-labelledby="practice-18d-9-title">
+  <p class="lecture-id">Lecture 18D</p>
+  <h3 id="practice-18d-9-title">How Does Telomerase Help?</h3>
+  <div class="prompt"><p>The right end of a linear chromosome has a gap after the final primer is removed. In B, the upper G-rich DNA pairs with telomerase’s RNA. In C, an RNA primer pairs with the extended upper strand. Draw or describe the direction of DNA growth in B and C. Mark the growing 3′ end in each and where the primer pairs in C.</p></div>
+  <figure class="art"><img src="../LECT18/djot/assets/lect18d-telomeres_packaging/telomere-end-extension.drawn.svg" alt="Three aligned snapshots show the same right-hand chromosome end. In A, upper G-rich DNA has its 3′ end at right above a gap beyond the lower daughter strand’s right-hand 5′ end. In B, added repeats on the upper strand pair with the RNA template inside telomerase. In C, a dashed RNA primer pairs with the added repeats, with new DNA attached to the primer and a G-rich overhang at far right. The lower new DNA has a 3′ label at its left tip." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-18d-9-reveal" aria-labelledby="practice-18d-9-reveal practice-18d-9-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">In B, telomerase uses its own RNA to extend the upper G-rich DNA at its right-hand 3′ end. In C, a primer pairs with added repeats and provides a 3′ OH for leftward DNA synthesis. The G-rich 3′ overhang remains. If both arrows point right, find the primer’s 3′ end and follow the opposite orientation of the lower strand.</p>
+      <p class="source"><strong>Reference.</strong> James D. Watson et al., Molecular Biology of the Gene, 7th ed. (2013), ch. 9, “Finishing Replication,” Figs. 9-38 and 9-39, pp. 305–306.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-18d-15" aria-labelledby="practice-18d-15-title">
+  <p class="lecture-id">Lecture 18D</p>
+  <h3 id="practice-18d-15-title">Both Kinds of Chromosomes Need Packing</h3>
+  <div class="prompt"><p>A models a typical circular bacterial chromosome. B shows part of a linear chromosome in a eukaryotic nucleus. Each dark line represents a whole DNA double helix. Trace or describe its path in each model. What does it coil around? Write which model illustrates supercoiling and which shows nucleosomes. Give one clue for each match.</p></div>
+  <figure class="art"><img src="../LECT18/djot/assets/lect18d-telomeres_packaging/two-dna-packing-models.drawn.svg" alt="Two simplified models use one dark line for each whole DNA double helix. A has one closed line that repeatedly passes above and below other parts of the same line, with small labeled DNA-binding proteins nearby. B has an open line that takes turns around two labeled histone cores, with linker DNA between the cores." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-18d-15-reveal" aria-labelledby="practice-18d-15-reveal practice-18d-15-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">A shows supercoiling: the DNA double helix crosses over and under itself, and DNA-binding proteins help organize the nucleoid. B shows nucleosomes: the DNA winds around histone cores, with linker DNA connecting the wrapped segments. Chromatin can fold further. If both answers say only that proteins pack DNA, trace one crossing in A and one turn around a core in B.</p>
+      <p class="source"><strong>Reference.</strong> T. A. Brown, Genomes, 2nd ed. (2002), §2.3.1, “The physical structure of the prokaryotic genome.” Bruce Alberts et al., Molecular Biology of the Cell, 4th ed. (2002), ch. 4, “Chromosomal DNA and Its Packaging in the Chromatin Fiber.”</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-18d-17" aria-labelledby="practice-18d-17-title">
+  <p class="lecture-id">Lecture 18D</p>
+  <h3 id="practice-18d-17-title">Same DNA, Tighter Packaging?</h3>
+  <div class="prompt"><p>Order these classic-model structures from smallest to largest: nucleosome, condensed chromatid, double helix, looped domain, chromatin fiber, and metaphase sister pair. In G2, two extended sister chromatids are already present. In metaphase, the same two sisters have condensed. Imagine the same DNA site marked at both stages. Does the DNA amount change? How might tighter packing affect a protein’s access to the marked site? Explain both predictions.</p></div>
+  
+  <details class="answer"><summary id="practice-18d-17-reveal" aria-labelledby="practice-18d-17-reveal practice-18d-17-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The classic model orders double helix, nucleosome, fiber, looped domain, chromatid, and sister pair. A regular fiber is a historical proposal. ChromEMT found irregular chains in the cells examined. DNA amount stays the same because both stages have the same two copies. Access may decrease if nearby DNA or proteins cover the site. If you predicted more DNA, count the sisters at both stages and locate the earlier S phase.</p>
+      <p class="source"><strong>Reference.</strong> Bruce Alberts et al., Molecular Biology of the Cell, 4th ed. (2002), ch. 4, “The Global Structure of Chromosomes” and “ATP-driven Chromatin Remodeling Machines Change Nucleosome Structure.” For the ChromEMT observations, see Ou et al. (2017), PMID 28751582.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-19b-11" aria-labelledby="practice-19b-11-title">
+  <p class="lecture-id">Lecture 19B</p>
+  <h3 id="practice-19b-11-title">How the Model Changed</h3>
+  <div class="prompt"><p>In one example, genes A and B specify separate chains that assemble into one enzyme. In another, gene C specifies the single chain of a protein that carries oxygen. Why did the one gene–one enzyme model change to one gene–one polypeptide? Explain what each example adds.</p></div>
+  <figure class="art"><img src="../LECT19/djot/assets/lect19b-genes/gene19-genes-to-chains.drawn.svg" alt="In the upper example, arrows lead from genes A and B to differently shaped chains A and B, which are drawn together under One enzyme. In the lower example, an arrow leads from gene C to chain C in the oxygen carrier, with an O₂ marker beside it." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-19b-11-reveal" aria-labelledby="practice-19b-11-reveal practice-19b-11-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The oxygen carrier has a protein job besides catalysis. In the enzyme example, each gene specifies a single chain, and the chains assemble into one enzyme. If you counted only the finished proteins, follow the arrows from genes A and B and count the separately specified chains. Some genes make functional RNA, and one gene can sometimes yield multiple polypeptide forms.</p>
+      <p class="source"><strong>Reference.</strong> Robert F. Weaver, Molecular Biology, 5th ed. (2012), §1.2, “The Relationship Between Genes and Proteins,” pp. 6–7.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-19c-15" aria-labelledby="practice-19c-15-title">
+  <p class="lecture-id">Lecture 19C</p>
+  <h3 id="practice-19c-15-title">Compare the Start, Extension, and End</h3>
+  <div class="prompt"><p>Compare a bacterial intrinsic terminator with a typical animal Pol II transcript. In the bacterial example, the transcript forms a hairpin beside a weakly paired U-rich tail, and the released RNA retains both features. In the animal example, pre-mRNA is cleaved and Pol II is still farther along on the DNA with downstream RNA attached. Write each promoter helper and which RNA end grows in both cases. For each polymerase, state when copying stops relative to release of the main RNA.</p></div>
+  
+  <details class="answer"><summary id="practice-19c-15-reveal" aria-labelledby="practice-19c-15-reveal practice-19c-15-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Sigma helps bacterial polymerase start, and general transcription factors help Pol II start. Both extend the RNA at the 3′ end. The bacterial intrinsic terminator releases RNA as copying stops. Pol II continues after cleavage, then leaves DNA farther downstream. If you put Pol II termination at the cut, find the polymerase and its attached downstream RNA and mark its later departure separately.</p>
+      <p class="source"><strong>Reference.</strong> Robert F. Weaver, Molecular Biology, 5th ed. (2012), §§6.1, “Sigma as a Specificity Factor,” 6.5, “Rho-Independent Termination,” 11.1, “The Class II Preinitiation Complex,” and 15.3, “Coupling Transcription Termination with mRNA 3′-End Processing.”</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-20c-8" aria-labelledby="practice-20c-8-title">
+  <p class="lecture-id">Lecture 20C</p>
+  <h3 id="practice-20c-8-title">Build the Mature Message</h3>
+  <div class="prompt"><p>This 5′→3′ pre-mRNA already has a 5′ cap. Exon 1 contains a 5′ UTR and first coding segment. An intron connects it to exon 2, which contains a second coding segment and 3′ UTR. The cut site is just after the 3′ UTR, with more RNA downstream. Draw or type the mature RNA 5′→3′. Show the exon join, label what stays and comes off, and mark the early and post-cleavage end changes. In your mature RNA, mark one untranslated region that was already part of the pre-mRNA.</p></div>
+  <figure class="art"><img src="../LECT20/djot/assets/lect20c-rna_processing/precursor-to-message.drawn.svg" alt="A capped pre-mRNA runs 5′ to 3′. Exon 1 contains a 5′ UTR and coding segment, followed by an intron, then exon 2 with a coding segment and 3′ UTR. A cut site follows the 3′ UTR, RNA continues beyond it, and a blank line is supplied for a mature-message sketch." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-20c-8-reveal" aria-labelledby="practice-20c-8-reveal practice-20c-8-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Keep the early 5′ cap, both UTRs, and exons 1 and 2 joined in order. Splicing removes the intron. Cleavage separates the RNA downstream of the cut. Poly(A) polymerase adds a tail to the new 3′ end without copying DNA. If the cap is added after cleavage or the intron remains, revise the event and boundary labels. Either retained UTR is acceptable. Both lie outside the coding region and can affect mRNA stability and translation.</p>
+      <p class="source"><strong>Reference.</strong> Robert F. Weaver, Molecular Biology, 5th ed. (2012), §14.1, “RNA Splicing,” §§15.1–15.2 on capping and polyadenylation, and §25.3, “Finding Regulatory Motifs in Mammalian Genomes,” on 3′ UTR effects.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-21b-11" aria-labelledby="practice-21b-11-title">
+  <p class="lecture-id">Lecture 21B</p>
+  <h3 id="practice-21b-11-title">Predict the Effect of One Extra Base</h3>
+  <div class="prompt"><p>Read each mRNA from 5′ to 3′. Reference AUGGAACCUUGGUAA. Extra C AUGCGAACCUUGGUAA. Start at AUG in each strip. Mark complete triplets, write the amino acids, and say whether each strip shows an in-frame stop. Code key follows. ACC = Thr, AUG = Met, CCU = Pro, CGA = Arg, GAA = Glu, GUA = Val, UAA = stop, UGG = Trp, UUG = Leu.</p></div>
+  
+  <details class="answer"><summary id="practice-21b-11-reveal" aria-labelledby="practice-21b-11-reveal practice-21b-11-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The diagram compares the first four triplets. In the reference, AUG | GAA | CCU | UGG gives Met–Glu–Pro–Trp, then UAA stops translation. With the extra C, AUG | CGA | ACC | UUG gives Met–Arg–Thr–Leu, then GUA adds Val. One A remains and the altered strip shows no in-frame stop. If you marked the original UAA as a stop in the altered strip, regroup from AUG and find its U and first A inside GUA.</p>
+      <figure class="art"><img src="../LECT21/djot/assets/lect21b-translation_1-genetic_code/code21-insertion-frameshift.drawn.svg" alt="First four triplets of each strip. Reference AUG, GAA, CCU, UGG gives Met, Glu, Pro, Trp. With the extra C, AUG, CGA, ACC, UUG gives Met, Arg, Thr, Leu." decoding="async"><figcaption><p>First four triplets of each strip.</p><p>Original course figure by BIOL 301 course team · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</p></figcaption></figure>
+      <p class="source"><strong>Reference.</strong> Robert F. Weaver, Molecular Biology, 5th ed. (2012), §18.2, The Triplet Code, Fig. 18.3.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-21c-23" aria-labelledby="practice-21c-23-title">
+  <p class="lecture-id">Lecture 21C</p>
+  <h3 id="practice-21c-23-title">Diagnose a Translation Error</h3>
+  <div class="prompt"><p>Both tRNAs have the anticodon 3′-GUC-5′, which pairs with the glutamine codon 5′-CAG-3′. One tRNA has a change outside the anticodon. The reference carries glutamine. The altered tRNA carries no amino acid. Both measurements were made before either tRNA reached a ribosome. Respond to the claim that both can deliver glutamine. When did the difference appear, and what evidence would show why it occurred?</p></div>
+  
+  <details class="answer"><summary id="practice-21c-23-reveal" aria-labelledby="practice-21c-23-reveal practice-21c-23-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Both anticodons match CAG. Only the reference can supply glutamine because the altered tRNA was uncharged before either reached the ribosome. The comparison leaves open whether the altered tRNA failed to bind the synthetase or bound without retaining glutamine. Revise by citing the pre-ribosome cargo measurement and asking for direct evidence about synthetase binding or amino-acid attachment.</p>
+      <p class="source"><strong>Reference.</strong> Robert F. Weaver, Molecular Biology, 5th ed. (2012), §19.2, Recognition of tRNAs by Aminoacyl-tRNA Synthetase: The Second Genetic Code, p. 626.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-22b-28" aria-labelledby="practice-22b-28-title">
+  <p class="lecture-id">Lecture 22B</p>
+  <h3 id="practice-22b-28-title">Ribosome Snapshot: Match Form to Function</h3>
+  <div class="prompt"><p>Imagine two images of molecular models, one of a bacterial 30S subunit and one of an archaeal 50S subunit. They use different or unknown magnifications. A student claims they are a matching pair, the bigger one binds mRNA, and the other joins amino acids. Correct the claim using what you know about the two subunit types. Explain one thing the shapes can show and one they cannot establish. After seeing the key, revise one part of your answer.</p></div>
+  
+  <details class="answer"><summary id="practice-22b-28-reveal" aria-labelledby="practice-22b-28-reveal practice-22b-28-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The bacterial 30S is a small subunit that binds mRNA and helps match codons to tRNAs. Large-subunit rRNA catalyzes peptide-bond formation, including in the archaeal 50S. The two subunits come from different organisms. Each model shows its subunit’s shape, and a common scale would be needed to compare sizes. If you inferred function from shape, identify the independently established role and restate what you could tell from the image alone.</p>
+      <p class="source"><strong>Reference.</strong> OpenStax, Biology 2e (2018), §15.5, “Ribosomes and Protein Synthesis,” particularly “Ribosomes” and “Translation, Elongation, and Termination.”</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-22b-31" aria-labelledby="practice-22b-31-title">
+  <p class="lecture-id">Lecture 22B</p>
+  <h3 id="practice-22b-31-title">Which Cell Can Translate an Unfinished Transcript?</h3>
+  <div class="prompt"><p>In cell A, a ribosome starts translating an mRNA while transcription continues. In cell B, mRNA made from a nuclear gene leaves the nucleus before translation. For each cell, write whether it is bacterial or eukaryotic and whether the ribosome is 70S or 80S. Explain where transcription and translation take place and how those locations affect timing.</p></div>
+  
+  <details class="answer"><summary id="practice-22b-31-reveal" aria-labelledby="practice-22b-31-reveal practice-22b-31-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">A is bacterial with a 70S ribosome. Transcription and translation share the cytoplasm, so a ribosome can bind the emerging transcript. B is eukaryotic with a cytosolic 80S ribosome. The nuclear envelope separates nuclear transcription from cytosolic translation, so the mRNA must be exported first. If you used the S value as the cause, trace where the RNA and ribosome can meet and revise the timing explanation.</p>
+      <p class="source"><strong>Reference.</strong> T. A. Brown, Genomes, 2nd ed. (2002), §§10.1.1, Synthesis of Bacterial mRNAs, 10.5, Transport of RNA Within the Eukaryotic Cell, and 11.2.1, Ribosome Structure.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-22c-30" aria-labelledby="practice-22c-30-title">
+  <p class="lecture-id">Lecture 22C</p>
+  <h3 id="practice-22c-30-title">Trace Both tRNAs After One Codon of Movement</h3>
+  <div class="prompt"><p>Find the two tRNAs in the peptide-bond diagram. Which one carries Met–Phe? The ribosome now advances one codon along the mRNA. Sketch or write where each tRNA ends up. Label both sites and show which tRNA still carries Met-Phe.</p></div>
+  <figure class="art"><img src="../LECT22/djot/assets/lect22c-ribosome-refresh/tr22_peptide_bond.drawn.svg" alt="After peptide bond formation, the P-site tRNA at AUG is empty and the A-site tRNA at UUC carries Met–Phe." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-22c-30-reveal" aria-labelledby="practice-22c-30-reveal practice-22c-30-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Immediately after translocation, the empty tRNA paired with AUG shifts from P to E. The UUC-paired tRNA shifts from A to P and still carries Met-Phe. The next codon is exposed at A. If you moved the peptide by itself again, follow each codon and its paired tRNA together and keep the peptide attached to the UUC-paired tRNA. The empty tRNA subsequently leaves the ribosome.</p>
+      <figure class="art"><img src="../LECT22/djot/assets/lect22c-ribosome-refresh/tr22_translocation.drawn.svg" alt="After the ribosome advances one codon, AUG and the empty tRNA are in E. UUC and the tRNA carrying Met–Phe are in P. The next codon is in A." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+      <p class="source"><strong>Reference.</strong> Robert F. Weaver, Molecular Biology, 5th ed. (2012), §18.3, Overview of Elongation, Fig. 18.10.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-22c-46" aria-labelledby="practice-22c-46-title">
+  <p class="lecture-id">Lecture 22C</p>
+  <h3 id="practice-22c-46-title">Predict: Failed Release</h3>
+  <div class="prompt"><p>Locate UAA and the tRNA carrying Met–Phe in the diagram. Suppose a release factor binds but cleavage fails. Write what stays attached and to what. Then explain normal release. What does the factor recognize, and how does it free the chain? Name the sites and identify the bond that breaks.</p></div>
+  <figure class="art"><img src="../LECT22/djot/assets/lect22c-translation_4-stages/tr22-stop-in-a.drawn.svg" alt="Ribosome with a tRNA carrying Met–Phe at UUC in P. The adjacent codon UAA is in A. The E and A sites are empty." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-22c-46-reveal" aria-labelledby="practice-22c-46-reveal practice-22c-46-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">If cleavage fails, Met-Phe stays joined to the tRNA in P. Normally a release factor recognizes UAA in A and promotes hydrolysis of the ester bond between the chain and its tRNA in P. Met-Phe is released intact, and the components can dissociate afterward. If you chose the bond between Met and Phe, trace the connection from Phe to the tRNA and identify that bond instead.</p>
+      <p class="source"><strong>Reference.</strong> Robert F. Weaver, Molecular Biology, 5th ed. (2012), §18.4, “Release Factors,” and OpenStax, Biology 2e (2018), §15.5, Fig. 15.19.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-22c-57" aria-labelledby="practice-22c-57-title">
+  <p class="lecture-id">Lecture 22C</p>
+  <h3 id="practice-22c-57-title">What Happens at an Early Stop?</h3>
+  <div class="prompt"><p>In a simplified bacterial model, charge 100 amino acids at 2 ATP equivalents each. Count 1 GTP for initiation, 1 each for 99 deliveries and 99 translocations, and 1 for a release-factor recycling cycle. Each GTP is 1 ATP equivalent. What is the total? Revise one line after checking the result. Then predict what enters the A site and what happens to the chain if a mutation puts a stop codon there before the usual stop.</p></div>
+  
+  <details class="answer"><summary id="practice-22c-57-reveal" aria-labelledby="practice-22c-57-reveal practice-22c-57-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The total is 200 charging equivalents plus 200 GTP equivalents, or 400 ATP equivalents. Water hydrolyzes the bond to the P-site tRNA. The last GTP in the model is for release-factor recycling. An early stop brings a release factor to A, and the shortened chain is released from P. If you counted 100 deliveries, put the first tRNA in the initiation step.</p>
+      <p class="source"><strong>Reference.</strong> Robert F. Weaver, Molecular Biology, 5th ed. (2012), §18.3, “G Proteins and Translation,” and §18.4, “Release Factors.”</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-22d-3" aria-labelledby="practice-22d-3-title">
+  <p class="lecture-id">Lecture 22D</p>
+  <h3 id="practice-22d-3-title">What Enters the A Site?</h3>
+  <div class="prompt"><p>Two ribosomes read fictional Glowzyme mRNA 5′ to 3′. Both have GGU in E and UCU in P. Each P-site tRNA carries a chain ending in Met–Gly–Ser. Both A sites are empty. The reference has UGG in A and variant C has UAG in A. UGG specifies Trp, UAG signals stop, and UAA lies one codon downstream in both messages. For each ribosome, write what enters A next and what happens to the growing chain.</p></div>
+  <figure class="art"><img src="../LECT22/djot/assets/lect22d-translation_5-mutations/glowzyme-a-site.drawn.svg" alt="Two ribosomes read mRNA left to right from 5′ to 3′. Both have GGU in E and UCU in P. A P-site tRNA holds a chain ending in Met–Gly–Ser in both panels. Both A sites are empty. The reference A-site codon is UGG and variant C’s is UAG. The changed middle base is highlighted. UAA lies one codon downstream in both." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-22d-3-reveal" aria-labelledby="practice-22d-3-reveal practice-22d-3-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">A Trp-charged tRNA pairs with UGG. The chain transfers from the P-site tRNA to the Trp on the A-site tRNA and extends by one residue. A release factor binds at UAG and promotes hydrolysis of the link from Ser to the P-site tRNA. The chain is released ending at Ser. If you added an amino acid at UAG, follow the attachment from Ser back to the P-site tRNA and mark the bond that water breaks.</p>
+      <figure class="art"><img src="../LECT22/djot/assets/lect22d-translation_5-mutations/glowzyme-chain-fates.drawn.svg" alt="At UGG, the chain now ends in Trp, which is attached to the A-site tRNA. The P-site tRNA is empty. At UAG, a release factor occupies A and the intact chain ending in Ser is free from the P-site tRNA." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+      <p class="source"><strong>Reference.</strong> Lisa A. Urry et al., Campbell Biology, 12th ed., Concept 17.4, Figs. 17.20–17.21, pp. 352–353. Mary Ann Clark, Jung Choi, and Matthew Douglas, OpenStax Biology 2e, §15.5, Fig. 15.19.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-22d-5" aria-labelledby="practice-22d-5-title">
+  <p class="lecture-id">Lecture 22D</p>
+  <h3 id="practice-22d-5-title">Classify Each DNA Change</h3>
+  <div class="prompt"><p>All four coding-DNA excerpts are written 5′ to 3′. The reference is GGTTCTTGG. Sample 1 is GGTTTTGG, sample 2 is GGTTCTTAG, and sample 3 is GGTATCTTGG. Each sample is a separate comparison with the reference. Mark the changed site and classify each edit as a substitution, insertion, or deletion.</p></div>
+  
+  <details class="answer"><summary id="practice-22d-5-reveal" aria-labelledby="practice-22d-5-reveal practice-22d-5-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Sample 1 deletes C from the reference’s TCT triplet. Sample 2 substitutes A for the middle G in TGG, changing it to TAG. This is Glowzyme C and yields UAG in mRNA. Sample 3 inserts A immediately after GGT. This is the insertion in Glowzyme D. If a length change seems to create several mismatches, put in one alignment gap and match the bases on both sides first.</p>
+      <p class="source"><strong>Reference.</strong> Lisa A. Urry et al., Campbell Biology, 12th ed., Concept 17.5, Types of Small-Scale Mutations, pp. 357–359. Mary Ann Clark, Jung Choi, and Matthew Douglas, OpenStax Biology 2e, §14.6, p. 380.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-22d-7" aria-labelledby="practice-22d-7-title">
+  <p class="lecture-id">Lecture 22D</p>
+  <h3 id="practice-22d-7-title">Predict the Glowzyme Peptides and Choose a Test</h3>
+  <div class="prompt"><p>Read these fictional Glowzyme mRNA excerpts 5′ to 3′ from the first displayed codon. Reference AUG GGU UCU UGG UAA. A AUG GGU UCC UGG UAA. B AUG GGU ACU UGG UAA. C AUG GGU UCU UAG UAA. D has an A inserted immediately after the reference’s GGU. Use this code key. AUG = Met, GGU = Gly, UCU and UCC = Ser, ACU = Thr, UGG = Trp, and UAA and UAG = stop. Write the displayed peptide for the reference and A–C. Label each of A–D silent, missense, nonsense, or frameshift and mark where D first regroups. Choose two versions to compare to test the effect of the amino-acid substitution.</p></div>
+  
+  <details class="answer"><summary id="practice-22d-7-reveal" aria-labelledby="practice-22d-7-reveal practice-22d-7-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The reference and silent A yield Met–Gly–Ser–Trp. UCU and UCC both specify Ser. Missense B yields Met–Gly–Thr–Trp. Nonsense C yields Met–Gly–Ser because the first UAG signals release. D keeps Met–Gly and regroups immediately after GGU. Its excerpt reads AUG GGU AUC UUG GUA with one A left over. The complete tail extends beyond the excerpt. Compare the activity of equal molar amounts of B and the reference under the same conditions. If you predicted an activity effect from the sequence, mark the changed codon and add an activity measurement to test your claim.</p>
+      <p class="source"><strong>Reference.</strong> Lisa A. Urry et al., Campbell Biology, 12th ed., Concept 17.5, Fig. 17.27 and Insertions and Deletions, pp. 357–359. Mary Ann Clark, Jung Choi, and Matthew Douglas, OpenStax Biology 2e, §15.1, Figs. 15.4–15.5.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-22d-9" aria-labelledby="practice-22d-9-title">
+  <p class="lecture-id">Lecture 22D</p>
+  <h3 id="practice-22d-9-title">How Could Glu6Val Help Tetramers Stick?</h3>
+  <div class="prompt"><p>Wild-type beta-globin mRNA has GAG for Glu. HbS has GUG for Val at the same position. Glu is negatively charged and Val is nonpolar. Find Val6 in the close-up of the contact between two deoxygenated HbS tetramers. Look for Phe85 and Leu88 in the hydrophobic pocket on the other tetramer. Predict how Glu6Val could change the contact and write one reason. Then decide whether a mutation always changes phenotype. Name one observable phenotype you could measure in a blood smear.</p></div>
+  <figure class="art"><img src="../LECT04/djot/assets/lect04e-protein/sickle-hemoglobin-contact.drawn.svg" alt="Two deoxygenated HbS tetramers, with their contact enlarged. Val6 from one tetramer sits by Phe85 and Leu88 in a pocket on the other." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p><p>PDB 2HBS coordinates by D. J. Harrington, K. Adachi, and W. E. Royer Junior. “Deoxyhemoglobin S crystal structure.” CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://www.rcsb.org/structure/2HBS · https://doi.org/10.1006/jmbi.1997.1253. Adapted for this figure. Projected both complete asymmetric-unit tetramers and enlarged the same view of chain H Val6 against chain B Phe85 and Leu88. Simplified the projected contours and omitted heme, water, and other contacts.</p></figcaption></figure>
+  <details class="answer"><summary id="practice-22d-9-reveal" aria-labelledby="practice-22d-9-reveal practice-22d-9-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Nonpolar Val6 fits the hydrophobic pocket on the neighboring tetramer and helps stabilize the contact in fibers. A negatively charged Glu at that position would be less compatible with the pocket. You could score the fraction of sickle-shaped red blood cells in a smear. The claim that mutations always change phenotype is false. If you inferred that a tetramer must unfold, trace the interface between the two intact tetramers.</p>
+      <p class="source"><strong>Reference.</strong> Mary Ann Clark, Jung Choi, and Matthew Douglas, OpenStax Biology 2e, §3.4, Figs. 3.26–3.27. Lisa A. Urry et al., Campbell Biology, 12th ed., Concept 17.5, Fig. 17.26. The contact drawing uses Harrington, Adachi, and Royer’s 2HBS coordinates.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-22d-14" aria-labelledby="practice-22d-14-title">
+  <p class="lecture-id">Lecture 22D</p>
+  <h3 id="practice-22d-14-title">Set Up the Glowzyme Activity Test</h3>
+  <div class="prompt"><p>Glowzyme makes a dye. Test equal molar amounts of each version under the same conditions and measure dye after one minute. Compare the reference enzyme and no-enzyme blank in the diagram. State what each control tells you and what the nmol value measures.</p></div>
+  <figure class="art"><img src="../LECT22/djot/assets/lect22d-translation_5-mutations/mut22-glowzyme-setup.drawn.svg" alt="Glowzyme converts substrate to dye. The reference tail is Met–Gly–Ser–Trp. After one minute, the no-enzyme blank yields 0 nmol of dye and the reference yields 8 nmol." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-22d-14-reveal" aria-labelledby="practice-22d-14-reveal practice-22d-14-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The blank measures background dye production without enzyme. The reference shows the output of the original enzyme under these conditions. The nmol value is the amount of dye product at one minute. If you called both controls baselines, label one background and the other reference activity so you can interpret a variant against both.</p>
+      <p class="source"><strong>Reference.</strong> Mary Ann Clark, Jung Choi, and Matthew Douglas, OpenStax Biology 2e, §6.5, Enzyme Active Site and Substrate Specificity. The controls, product readings, and Glowzyme sequence are fictional classroom data.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-22d-15" aria-labelledby="practice-22d-15-title">
+  <p class="lecture-id">Lecture 22D</p>
+  <h3 id="practice-22d-15-title">Does a Missense Change Alter Dye Output?</h3>
+  <div class="prompt"><p>Compare the Glowzyme tails and the control readings in the diagram. The assay uses equal molar amounts of enzyme under the same conditions for one minute. Predict lower, same, or higher than reference for A and B. Identify a part of your prediction that requires measurement. Record your prediction before opening the answer. Use the results to revise what you can claim about B’s activity.</p></div>
+  <figure class="art"><img src="../LECT22/djot/assets/lect22d-translation_5-mutations/mut22-glowzyme-ab-predict.drawn.svg" alt="A has the reference tail Met–Gly–Ser–Trp. B has Thr in place of Ser. Only the control readings appear, 0 nmol for the blank and 8 nmol for the reference at one minute." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-22d-15-reveal" aria-labelledby="practice-22d-15-reveal practice-22d-15-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Several predictions are reasonable from the sequence alone. The results reveal 8 nmol for A, B, and the reference and 0 nmol for the blank. B retains activity and matches the reference’s one-minute dye output in this assay. A’s same peptide leaves open how much protein cells make. If you claimed B necessarily lost activity, compare its 8 nmol with both controls and revise the claim to the tested conditions.</p>
+      <figure class="art"><img src="../LECT22/djot/assets/lect22d-translation_5-mutations/mut22-glowzyme-ab-results.drawn.svg" alt="At one minute, A and B both match the reference at 8 nmol of dye. The blank reads 0 nmol." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+      <p class="source"><strong>Reference.</strong> Lisa A. Urry et al., Campbell Biology, 12th ed., Concept 17.5, Substitutions, pp. 357–358. Mary Ann Clark, Jung Choi, and Matthew Douglas, OpenStax Biology 2e, §6.5, Enzyme Active Site and Substrate Specificity.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-22d-17" aria-labelledby="practice-22d-17-title">
+  <p class="lecture-id">Lecture 22D</p>
+  <h3 id="practice-22d-17-title">Use Sequence and Assay Evidence</h3>
+  <div class="prompt"><p>Glowzyme C has UAG in place of the reference Trp codon and releases its chain after Ser. D has an A inserted after GGU and a new reading frame after Gly. Its full tail extends beyond the mRNA excerpt. Read the controls in the diagram. The assay measures dye at one minute for equal molar amounts of enzyme under the same conditions. Write which of C and D, if either, you predict will make more dye than the blank. Record your prediction before opening the answer. In your revision, distinguish the evidence for C’s stopping point from the evidence for its dye output.</p></div>
+  <figure class="art"><img src="../LECT22/djot/assets/lect22d-translation_5-mutations/mut22-glowzyme-cd-predict.drawn.svg" alt="C stops after Ser. D keeps Met–Gly and changes downstream. Only the control readings appear, 0 nmol for the blank and 8 nmol for the reference at one minute." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-22d-17-reveal" aria-labelledby="practice-22d-17-reveal practice-22d-17-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The mRNA and A-site model place C’s stop at UAG after Ser. The assay reveals 0 nmol for C, matching the blank, and 4 nmol for D, between blank and reference. D retains some activity in the tested conditions. If you explained C’s dye output using its sequence alone, point to the C and blank values and state what was observed at one minute.</p>
+      <figure class="art"><img src="../LECT22/djot/assets/lect22d-translation_5-mutations/mut22-glowzyme-cd-results.drawn.svg" alt="At one minute, C and the blank both read 0 nmol of dye. D reads 4 nmol, and the reference reads 8 nmol." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+      <p class="source"><strong>Reference.</strong> Lisa A. Urry et al., Campbell Biology, 12th ed., Concept 17.4, Fig. 17.21, and Concept 17.5, Fig. 17.27. Mary Ann Clark, Jung Choi, and Matthew Douglas, OpenStax Biology 2e, §6.5 and §15.5.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-22d-19" aria-labelledby="practice-22d-19-title">
+  <p class="lecture-id">Lecture 22D</p>
+  <h3 id="practice-22d-19-title">What Would You Count in Cells?</h3>
+  <div class="prompt"><p>An enzyme assay measures the amount of dye produced. Now suppose you want to test whether a change affects growth in a dish of cells. Which two events would you count over the same observation interval? Write both counts you would collect.</p></div>
+  
+  <details class="answer"><summary id="practice-22d-19-reveal" aria-labelledby="practice-22d-19-reveal practice-22d-19-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Count cells added by division and cells lost through death over the same interval. The difference gives the net change. If you wrote only the final cell number, split the change into additions and losses.</p>
+      <p class="source"><strong>Reference.</strong> Mary Ann Clark, Jung Choi, and Matthew Douglas, OpenStax Biology 2e, §10.3, Negative Regulation of the Cell Cycle, and §10.4, Cancer and the Cell Cycle.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-22e-3" aria-labelledby="practice-22e-3-title">
+  <p class="lecture-id">Lecture 22E</p>
+  <h3 id="practice-22e-3-title">When Should a Cell Divide?</h3>
+  <div class="prompt"><p>The fictional Glowzyme assay measured dye as a readout of enzyme activity. In a separate colon-lining case, Dish A and Dish B each start with 100 cells and add 8 by division over one interval. A loses 8 cells to apoptosis and B loses 2. Write the final count for each dish. Which process accounts for the difference?</p></div>
+  
+  <details class="answer"><summary id="practice-22e-3-reveal" aria-labelledby="practice-22e-3-reveal practice-22e-3-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Dish A ends at 100 and B at 106. Both add eight cells, and fewer die in B. A final count gives net change. The separate division and apoptosis counts identify the process that differed during this interval. If you wrote that B divided faster, compare the two division entries and revise your explanation.</p>
+      <figure class="art"><img src="../LECT22/djot/assets/lect22e-cancer_1_defined/c22e-cell-gains-and-losses.drawn.svg" alt="Dish A gains eight cells by division and loses eight to apoptosis, for no change. Dish B also gains eight by division but loses only two to apoptosis, for a net gain of six cells." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+      <p class="source"><strong>Reference.</strong> Raymond W. Ruddon, Cancer Biology, 4th ed. (2007), chapter 1, What Is Cancer?, Description of Cancer. The population change reflects the balance of cell replication and death.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-22e-5" aria-labelledby="practice-22e-5-title">
+  <p class="lecture-id">Lecture 22E</p>
+  <h3 id="practice-22e-5-title">What Counts as Cancer?</h3>
+  <div class="prompt"><p>Leukemia usually forms no solid mass. A malignant solid tumor can grow into nearby tissue. Write one definition of cancer that fits both examples. What do the two diseases have in common?</p></div>
+  
+  <details class="answer"><summary id="practice-22e-5-reveal" aria-labelledby="practice-22e-5-reveal practice-22e-5-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Cancer is a group of diseases in which abnormal cells grow outside normal controls. Both examples share that feature, though a solid mass is uncommon in leukemia. If your definition requires a lump, replace that condition with a statement about how the abnormal cells grow.</p>
+      <p class="source"><strong>Reference.</strong> Raymond W. Ruddon, Cancer Biology, 4th ed. (2007), chapter 1, What Is Cancer?, especially Definition of Cancer and Description of Cancer.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-22e-10" aria-labelledby="practice-22e-10-title">
+  <p class="lecture-id">Lecture 22E</p>
+  <h3 id="practice-22e-10-title">Cell-Division Control: Read the Evidence</h3>
+  <div class="prompt"><p>In a later test of the fictional colon-lining case, both groups receive a stop signal after DNA damage. Group A pauses division, and its cells repair the damage or die. Group B keeps dividing, and its descendants still carry the damage. Cite both observations about Group B and name the cancer-associated capability. During A&#x27;s pause, suppose the groups lose the same number of cells. Which group would have a larger net change, and why?</p></div>
+  
+  <details class="answer"><summary id="practice-22e-10-reveal" aria-labelledby="practice-22e-10-reveal practice-22e-10-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Group B continued dividing after the stop signal, and the damage persisted in its descendants. This supports evasion of growth suppression. During A&#x27;s pause, B adds cells while A adds none. At equal losses B therefore has the higher net change, even if its own count falls when deaths exceed additions. The test leaves the responsible gene open. If your prediction only compares final counts or says B must grow, write cells added minus cells lost for each group and compare the differences.</p>
+      <p class="source"><strong>Reference.</strong> Raymond W. Ruddon, Cancer Biology, 4th ed. (2007), chapter 4, Cell Cycle Checkpoints, especially Fig. 4-9 on damage-associated pauses, repair, and apoptosis.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-23b-3" aria-labelledby="practice-23b-3-title">
+  <p class="lecture-id">Lecture 23B</p>
+  <h3 id="practice-23b-3-title">Two-Minute Definition Check</h3>
+  <div class="prompt"><p>In a fictional colon-lining case, each dish starts with 100 cells and adds 8 by division during the first interval. A loses 8 cells to apoptosis and B loses 2. In a later test after DNA damage, both receive a stop signal. A pauses division and B keeps dividing. Why did B&#x27;s count rise in the first interval? During A&#x27;s pause, if the groups lose the same number of cells, which would have the larger net change? Write one growth-control claim using both records and name the response that failed. What tissue observation would support invasion?</p></div>
+  
+  <details class="answer"><summary id="practice-23b-3-reveal" aria-labelledby="practice-23b-3-reveal practice-23b-3-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">A stays at 100 and B rises to 106 because additions match and B loses fewer cells. In the later test, B fails to pause division after damage. During A&#x27;s pause, B adds more cells, so equal losses would give B the greater net change. The first record shows net growth through lower losses and the second shows weakened growth restraint. For local invasion, look for descendants from a solid growth crossing into adjacent tissue. Revise any claim that names a faster division rate in the first interval or a specific gene by labeling the record that supports each inference.</p>
+      <p class="source"><strong>Reference.</strong> Raymond W. Ruddon, Cancer Biology, 4th ed. (2007), chapter 1, Description of Cancer, and chapter 4, Cell Cycle Checkpoints. The case separates population balance from a failure to pause after damage.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-23b-5" aria-labelledby="practice-23b-5-title">
+  <p class="lecture-id">Lecture 23B</p>
+  <h3 id="practice-23b-5-title">One Lineage, Three New Clues</h3>
+  <div class="prompt"><p>Three observations come from one fictional colon-cell lineage. For the same number of cells, a larger share of glucose carbon goes into new cell material. A T cell recognizes a marker, and another signal weakens its response. Some tracked cells lose specialized features and later regain them. Match each observation to metabolic rewiring, immune evasion, or plasticity. For the third observation, propose a change in gene expression that could explain it and predict one finding in those same cells that would support your idea.</p></div>
+  
+  <details class="answer"><summary id="practice-23b-5-reveal" aria-labelledby="practice-23b-5-reveal practice-23b-5-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The glucose-carbon observation is metabolic rewiring, the weakened response after recognition is immune evasion, and the reversible state change is plasticity. The cells could make less of a protein that helps maintain a specialized feature and later make more. The corresponding mRNA could fall as the feature disappears and rise as it returns. Revise the prediction to specify what to measure, the change over time, and which tracked cells to measure. The parallel changes would support the hypothesis and leave causation open.</p>
+      <p class="source"><strong>Reference.</strong> Bruce Alberts et al., Molecular Biology of the Cell, 5th ed. (2008), chapter 7, An Overview of Gene Control, Figs. 7-1 to 7-3 and External Signals Can Cause a Cell to Change the Expression of Its Genes.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-23c-3" aria-labelledby="practice-23c-3-title">
+  <p class="lecture-id">Lecture 23C</p>
+  <h3 id="practice-23c-3-title">One Lineage, Different Descendants</h3>
+  <div class="prompt"><p>A cell in the colon lining carries mutation 1. Solid arrows connect parents to daughters. A dot marks mutation 1 and a diamond marks mutation 2. The original cell has two daughters with a dot. A dashed arrow follows the lower daughter to a later drawing of the same cell with both marks. Its two daughters bear both marks. The later daughters in the upper branch have only the dot. All cells remain above the tissue boundary. Where in the history does mutation 2 first appear, and which cells inherit it? If both branches divide equally often and cells with both mutations die less often, predict what happens to their share of the tumor. Explain why.</p></div>
+  <figure class="art"><img src="../LECT23/djot/assets/lect23c-cancer_2_spread/branch-within-tumor.drawn.svg" alt="Time runs left to right in a continuous colon lining. A dot represents mutation 1 and a diamond represents mutation 2. Solid arrows branch from the original cell with a dot to two daughters with dots. On the lower branch a dashed arrow leads from the daughter marked with a dot to that same cell marked with both shapes. Two solid arrows from that cell lead to two cells with both shapes. Upper descendants have dots only. All cells lie above the tissue boundary." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-23c-3-reveal" aria-labelledby="practice-23c-3-reveal practice-23c-3-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Mutation 2 appears in the lower daughter during the interval marked by the dashed arrow. The two daughters reached by the following solid arrows inherit both mutations. If the death rates continue to differ at the same division rate, more cells survive in the branch with both mutations and its share increases. If you drew extra divisions, keep division equal and change how many cells survive. The boundary remains intact in this model.</p>
+      <p class="source"><strong>Reference.</strong> Fred Bunz, Principles of Cancer Genetics (2008), chapter 1, Darwinian Selection and the Clonal Evolution of Cancers, Multiple Somatic Mutations Punctuate Clonal Evolution, and Fig. 1.14.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-23d-7" aria-labelledby="practice-23d-7-title">
+  <p class="lecture-id">Lecture 23D</p>
+  <h3 id="practice-23d-7-title">Why Can’t the Historical Rate Give the 2021 Count?</h3>
+  <div class="prompt"><p>These data compare historical U.S. age-adjusted rates per 100,000 people from 2013–2017 with projected invasive case counts for 2021. Read each entry as site, sex group, rate, and count. Female breast, females, 126.0, 281,550. Lung and bronchus, both sexes, 58.4, 235,760. Prostate, males, 104.6, 248,530. Mark each population group, the years, and the rate unit. Why can’t the female breast rate alone give the number of U.S. female breast cancer cases in 2021? Use the relevant group, dates, and age mix.</p></div>
+  
+  <details class="answer"><summary id="practice-23d-7-reveal" aria-labelledby="practice-23d-7-reveal practice-23d-7-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The 126.0 is a rate per 100,000 U.S. females for 2013–2017 weighted to a standard age mix. The 281,550 projects the number of invasive cases in 2021. To estimate that total from rates, apply the 2021 age-specific rates to their corresponding U.S. female age-group populations and add the results. If you multiplied by the whole U.S. population, first correct the population group, then check the year and replace the standard weights with the populations for matching age groups.</p>
+      <p class="source"><strong>Reference.</strong> Fred Bunz, Principles of Cancer Genetics (2008), chapter 6, Cancer Incidence and Prevalence, Table 6.1. Raymond W. Ruddon, Cancer Biology, 4th ed. (2007), chapter 3, Trends in Cancer Incidence and Mortality, Fig. 3-2. The in-class data are from Siegel et al., Cancer Statistics, 2021.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-23e-3" aria-labelledby="practice-23e-3-title">
+  <p class="lecture-id">Lecture 23E</p>
+  <h3 id="practice-23e-3-title">Which Cells Changed?</h3>
+  <div class="prompt"><p>Four groups each start with 100 cells. After the same interval, the untreated tumor and healthy groups still have 100 each. With Treatment X, the tumor group has 30 and the healthy group has 80. Write each treated group&#x27;s change and what it shows about selectivity. Add measurements that could distinguish slower division from more deaths.</p></div>
+  
+  <details class="answer"><summary id="practice-23e-3-reveal" aria-labelledby="practice-23e-3-reveal practice-23e-3-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">There are 70 fewer tumor cells and 20 fewer healthy cells, with unchanged controls. Treatment X has a greater effect on the tumor cell count, and both treated counts changed. Track divisions and deaths separately over the same interval in treated and untreated groups of each type. Add either measurement if it is missing from your answer.</p>
+      <p class="source"><strong>Reference.</strong> Stephen R. Bolsover et al., Cell Biology: A Short Course, 2nd ed. (2004), chapter 19, ‘Cell Cycle and Control of Cell Number.’ The counts are fictional teaching data.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-23e-4" aria-labelledby="practice-23e-4-title">
+  <p class="lecture-id">Lecture 23E</p>
+  <h3 id="practice-23e-4-title">What Would Support Each Growth-Control Model?</h3>
+  <div class="prompt"><p>Two models could explain why a fictional tumor lineage keeps dividing. Write a result that would support each model. For an overactive growth relay, predict what a relay-activity measurement would show after the external growth cue is removed. For a failed DNA-damage checkpoint, predict whether cells would pause after comparable DNA damage. Compare each prediction with cells whose growth control works.</p></div>
+  
+  <details class="answer"><summary id="practice-23e-4-reveal" aria-labelledby="practice-23e-4-reveal practice-23e-4-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">With an overactive relay, signaling can persist after cue removal, while the comparison cells turn the relay off. With a failed checkpoint, cells can keep cycling after damage while the comparison cells pause. If you wrote only a final cell count, revise it to name the specific relay activity or cell-cycle behavior you would observe.</p>
+      <p class="source"><strong>Reference.</strong> Fred Bunz, Principles of Cancer Genetics (2008), chapter 5, Fig. 5.14 and Many Cancer Cells are Cell Cycle Checkpoint-Deficient.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-23e-8" aria-labelledby="practice-23e-8-title">
+  <p class="lecture-id">Lecture 23E</p>
+  <h3 id="practice-23e-8-title">What Does Checkpoint Blockade Change?</h3>
+  <div class="prompt"><p>Compare the T cell’s contacts with the tumor cell on the left (A) and right (B). The straight line marks recognition and a dashed curved line marks weaker inhibition. Predict how T-cell activity may change from A to B. Point to or describe the clue that supports your prediction.</p></div>
+  <figure class="art"><img src="../LECT23/djot/assets/lect23e-cancer_4_treatment/immun23-checkpoint.drawn.svg" alt="The straight recognition contact between the T cell and tumor cell stays the same from left (A) to right (B). On the right (B), an antibody binds PD-1, and the curved inhibitory signal changes from solid to dashed." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-23e-8-reveal" aria-labelledby="practice-23e-8-reveal practice-23e-8-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">T-cell activity may increase because the dashed curved line shows weaker restraint. The straight recognition contact is the same in both panels. Before blockade, the separate inhibitory signal can keep activity weak even when the target is recognized. If you predicted recognition of a new target, trace the straight contact in the two panels and revise what you say changed.</p>
+      <p class="source"><strong>Reference.</strong> Chih-Ping Mao and T.-C. Wu, “Inhibitory RNA Molecules in Immunotherapy for Cancer,” in RNA Interference: From Biology to Clinical Applications, ed. Wei-Ping Min and Thomas Ichim (2010), ch. 21, §§2.1 and 3.1. PD-1 signaling can inhibit T-cell activity.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-24b-12" aria-labelledby="practice-24b-12-title">
+  <p class="lecture-id">Lecture 24B</p>
+  <h3 id="practice-24b-12-title">One Promoter, Three Genes</h3>
+  <div class="prompt"><p>A bacterial operon has one upstream promoter followed by an operator and three adjacent genes in order 1, 2, and 3. In the baseline, RNA polymerase starts at the shared promoter and makes one RNA spanning all three genes. In case A, transcription fails to start. In case B, a coding change disables only protein 2. For each case, sketch any new operon RNA and mark which working proteins that RNA can supply. Explain why the baseline RNA spans all three genes.</p></div>
+  
+  <details class="answer"><summary id="practice-24b-12-reveal" aria-labelledby="practice-24b-12-reveal practice-24b-12-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">One initiation at the shared promoter precedes copying all three adjacent genes. In A there is no new operon RNA and therefore no new supply of any of the three proteins from this transcription event. In B there is still one full-length RNA. Its three coding regions are translated separately, and proteins 1 and 3 work. If you erased gene 2 from the RNA, restore its coding region and mark the loss of function at protein 2.</p>
+      <p class="source"><strong>Reference.</strong> Benjamin Lewin, Genes IX (2008), §12.3, Structural Gene Clusters Are Coordinately Controlled, and Fig. 12.4.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-24b-44" aria-labelledby="practice-24b-44-title">
+  <p class="lecture-id">Lecture 24B</p>
+  <h3 id="practice-24b-44-title">Predict lac Transcription</h3>
+  <div class="prompt"><p>Model low lactose as absent. When lactose is available, allolactose weakens repressor binding to the operator. When glucose is scarce, cAMP activates CAP, which can bind upstream and help recruit RNA polymerase. For each condition write off (repressed), basal (low), or strong, and select the strongest. A has high glucose and low lactose. B has high glucose and high lactose. C has low glucose and high lactose. D has low glucose and low lactose. Then use the repressor and CAP binding states to explain each prediction.</p></div>
+  
+  <details class="answer"><summary id="practice-24b-44-reveal" aria-labelledby="practice-24b-44-reveal practice-24b-44-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">A is off because the repressor is bound and CAP is unbound. B is basal because the operator is clear and CAP is unbound. C is strongest because the operator is clear and bound CAP-cAMP helps recruit RNA polymerase. D is off because the repressor still occupies the operator even with CAP-cAMP bound. Compare C and D if you predicted that low glucose alone gives strong transcription. Check whether the repressor still blocks in D and revise one answer or reason.</p>
+      <p class="source"><strong>Reference.</strong> Benjamin Lewin, Genes IX (2008), chapter 12, The lac Operon Can Be Induced and Cyclic AMP Is an Effector That Activates CRP to Act at Many Operons. CAP is also called CRP.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-24c-41" aria-labelledby="practice-24c-41-title">
+  <p class="lecture-id">Lecture 24C</p>
+  <h3 id="practice-24c-41-title">When the Activator Cannot Make Contact</h3>
+  <div class="prompt"><p>A and B show the same gene. The enhancer and promoter are accessible in both. The same activator is bound to both enhancers. Only case A shows contact between the activator and Mediator. For this gene, Mediator is the activator&#x27;s only bridge to the promoter machinery. For B relative to A, predict more, less, or the same activator binding, Pol II recruitment, and new RNA. Cite the feature that supports your prediction.</p></div>
+  <figure class="art"><img src="../LECT24/djot/assets/lect24c-euk_gene_expression_1/bound-activator-contact.drawn.svg" alt="Two DNA loops bring an accessible enhancer near an accessible promoter. The same activator is attached to the enhancer in A and B. In A a short line connects the activator and Mediator. In B there is a gap between the same proteins." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <details class="answer"><summary id="practice-24c-41-reveal" aria-labelledby="practice-24c-41-reveal practice-24c-41-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Activator binding stays the same. Loss of the contact with Mediator reduces Pol II recruitment at the promoter and decreases new RNA. Some basal transcription may remain. If you predicted less enhancer binding, point to the bound activator in both panels and mark the gap at its contact with Mediator in B.</p>
+      <p class="source"><strong>Reference.</strong> Harvey Lodish et al., Molecular Cell Biology, 7th ed. (2013), §7.5, The Mediator Complex Forms a Molecular Bridge Between Activation Domains and Pol II, pp. 320–321, Figs. 7-38 and 7-39.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-25c-4" aria-labelledby="practice-25c-4-title">
+  <p class="lecture-id">Lecture 25C</p>
+  <h3 id="practice-25c-4-title">Read a Cell Lineage Carefully</h3>
+  <div class="prompt"><p>In an early embryo, one precursor is marked and followed. Later its descendants include myoblasts. In developing muscle, marked descendants lie in skeletal muscle and make muscle-specific proteins. Was the first precursor already committed to muscle? Say what the observations establish. Propose a comparison and a result that would support commitment at the initial stage.</p></div>
+  
+  <details class="answer"><summary id="practice-25c-4-reveal" aria-labelledby="practice-25c-4-reveal practice-25c-4-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Marked descendants became specialized skeletal muscle in the observed surroundings. Compare equivalent marked precursors of the same kind and initial stage in their original surroundings and in surroundings that normally give rise to another tissue. Muscle in both settings supports prior commitment under those conditions. A different fate in the new setting shows flexibility. If you based the claim on a later myoblast, revise it to test precursors at the original stage. If the cell dies, the record leaves its possible fate open.</p>
+      <p class="source"><strong>Reference.</strong> Bruce Alberts et al., Molecular Biology of the Cell, 4th ed. (2002), chapter 21, A Cell Makes Developmental Decisions Long Before It Shows a Visible Change, Fig. 21-7.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-25c-11" aria-labelledby="practice-25c-11-title">
+  <p class="lecture-id">Lecture 25C</p>
+  <h3 id="practice-25c-11-title">From MyoD to Muscle Proteins</h3>
+  <div class="prompt"><p>MyoD is a transcription factor. Complete the dashed path to myosin (20 seconds). Show how MyoD and its partners help turn on a muscle gene. Label the missing steps. What does myosin help a muscle fiber do?</p></div>
+  <figure class="art"><img src="../LECT25/djot/assets/lect25c-develop_biology/myod-two-outcomes.drawn.svg" alt="MyoD and its partners sit at DNA in a myoblast nucleus. A dashed branch with a question mark leads to myosin in a thick filament. A separate solid branch leads to cell-cycle exit." decoding="async"><figcaption><p>Original course figure by OpenAI Codex for BIOL 301</p></figcaption></figure>
+  <details class="answer"><summary id="practice-25c-11-reveal" aria-labelledby="practice-25c-11-reveal practice-25c-11-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">MyoD and partner regulators help turn on transcription of muscle genes. Ribosomes translate the resulting mRNA to make myosin, which helps a muscle fiber contract. If your arrow jumps directly from a gene to a protein, add mRNA and label transcription and translation. In the separate branch, regulators such as p21 help stop division.</p>
+      <p class="source"><strong>Reference.</strong> Bruce Alberts et al., Molecular Biology of the Cell, 4th ed. (2002), chapter 7, Fig. 7-72. Thomas D. Pollard, William C. Earnshaw, and Jennifer Lippincott-Schwartz, Cell Biology, 2nd ed. (2007), chapter 39, Thick Filaments, Fig. 39-6, and chapter 41, G1 Phase and Regulation of Cell Proliferation, Fig. 41-3 and accompanying text.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-26b-7" aria-labelledby="practice-26b-7-title">
+  <p class="lecture-id">Lecture 26B</p>
+  <h3 id="practice-26b-7-title">Genome and Particle Sizes</h3>
+  <div class="prompt"><p>The genome examples range from 3,000 nucleotides to 1,200,000 base pairs. Count one position per nucleotide in a single strand and one per base pair in a double strand. Particle diameters range from 20 to 1,000 nm. Divide the larger endpoint by the smaller endpoint in each row. Repair the claim “The biggest genome is eight times wider than the biggest particle.” Use a fold scale with ticks at 1×, 10×, 100×, and 1,000×. For each calculated ratio, name the two labeled ticks that bracket it. What factor separates adjacent ticks?</p></div>
+  
+  <details class="answer"><summary id="practice-26b-7-reveal" aria-labelledby="practice-26b-7-reveal practice-26b-7-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The genome span is 1,200,000 ÷ 3,000 = 400-fold, between 100× and 1,000×. The diameter span is 1,000 ÷ 20 = 50-fold, between 10× and 100×. Adjacent ticks differ by a factor of ten. Eight compares the two fold spans, 400 ÷ 50. To repair the caption, write both original units, divide within each row from its own baseline, and say that the relative genome-length span is eight times the relative diameter span.</p>
+      <figure class="art"><img src="../LECT26/djot/assets/lect26b-virus_1-mini/virus26-fold-spans.drawn.svg" alt="Both bars start at 1× on a logarithmic scale. Genome length ends at about 400×, between 100× and 1,000×. Particle diameter ends at about 50×, between 10× and 100×." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+      <p class="source"><strong>Reference.</strong> David Clark, Molecular Biology: Understanding the Genetic Revolution (2005), chapter 17, The Great Diversity of Viruses, pp. 462–463, supports treating the genome and particle as separate properties. The rounded endpoint examples are given in the existing BIOL 301 chart.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-26c-19" aria-labelledby="practice-26c-19-title">
+  <p class="lecture-id">Lecture 26C</p>
+  <h3 id="practice-26c-19-title">From Information To Evidence</h3>
+  <div class="prompt"><p>A retrovirus particle supplies RNA. The model has three stages labeled RNA from the particle, viral DNA, and new viral RNA. Draw two arrows in the directions in which information is copied. Label each arrow with the enzyme or process that does the copying. Circle the template for new viral RNA.</p></div>
+  
+  <details class="answer"><summary id="practice-26c-19-reveal" aria-labelledby="practice-26c-19-reveal practice-26c-19-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">Reverse transcriptase acts on the arrow from particle RNA to viral DNA. Host transcription acts on the arrow from viral DNA to new viral RNA. Circle viral DNA. If you drew both arrows out of the original RNA, redraw the second arrow from the DNA intermediate, which provides the information for new RNA.</p>
+      <p class="source"><strong>Reference.</strong> David Clark, Molecular Biology: Understanding the Genetic Revolution (2005), chapter 17, Retroviruses Use both RNA and DNA, Fig. 17.26.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-26d-9" aria-labelledby="practice-26d-9-title">
+  <p class="lecture-id">Lecture 26D</p>
+  <h3 id="practice-26d-9-title">A Paris site? A parasite?</h3>
+  <div class="prompt"><p>Nutrients move from a host to a tapeworm. Mark which organism benefits (+) and which bears a cost (−). Explain both marks from the movement of nutrients. Name a feature you would look for to decide whether the tapeworm is cellular.</p></div>
+  
+  <details class="answer"><summary id="practice-26d-9-reveal" aria-labelledby="practice-26d-9-reveal practice-26d-9-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">The tapeworm gains nutrients and the host loses those nutrients. Look for cells with membranes, cytoplasm, and ribosomes. If you used the host relationship as your structural clue, revise by naming one of the features that would show cells.</p>
+      <p class="source"><strong>Reference.</strong> Enger and Ross, Concepts in Biology, 10th ed. (2002), §15.2, Kinds of Organism Interactions, under Parasitism and Fig. 15.4.</p>
+    </div>
+  </details>
+</article>
+
+<article class="exercise" id="practice-26e-6" aria-labelledby="practice-26e-6-title">
+  <p class="lecture-id">Lecture 26E</p>
+  <h3 id="practice-26e-6-title">What Does Each Source Let Us Say?</h3>
+  <div class="prompt"><p>Read four records. (1) Contagion (2011) shows MEV-1 spreading across borders, and its closing scene traces bat to pig to person. (2) A WHO webpage gives 11,325 deaths and more than 28,600 reported cases for Ebola in West Africa in 2014–16. (3) A China CDC Weekly table through February 11, 2020, gives 1,023 deaths among 44,672 confirmed COVID-19 cases (2.3%) in mainland China. (4) A viewer says, ‘This is a good film.’ Sort the records as a fictional scene, dated report, scientific publication, or opinion. Write what each supports and one limit. Name the outcome and denominator for each numerical record. A pandemic spreads across countries or continents. WHO called COVID-19 a pandemic on March 11, 2020. Its 2025 assessment left the exact SARS-CoV-2 origin pathway unresolved. Using these two dated statements, name one parallel with the film and one event that belongs to its plot.</p></div>
+  
+  <details class="answer"><summary id="practice-26e-6-reveal" aria-labelledby="practice-26e-6-reveal practice-26e-6-title">Show answer and revision</summary>
+    <div>
+      <p class="answer-text">1 is fiction. It supports a claim about events depicted in the film and offers no evidence about a real outbreak. 2 is a dated WHO report. Deaths are the outcome and more than 28,600 reported Ebola cases are the denominator in West Africa in 2014–16. The record is limited to that outbreak and reported cases. 3 is a scientific publication. Deaths are the outcome and 44,672 confirmed COVID-19 cases are the denominator in mainland China through February 11, 2020. It does not include infections outside those confirmed cases. 4 is an opinion. It reports that viewer&#x27;s judgment about the film and cannot establish what other viewers think. The 2020 pandemic statement supports the parallel of spread across borders. The film scripts its MEV-1 origin route, and the 2025 assessment leaves the real origin pathway unresolved. If your claim says 2.3% of all infections or treats the film&#x27;s route as real evidence, underline the denominator or the dated assessment and revise the claim to match it.</p>
+      <p class="source"><strong>Reference.</strong> Colleen Belk and Virginia Borden, Biology: Science for Life (2003), §1.2, ‘Evaluating Scientific Information,’ Fig. 1.11 and ‘Information from Anecdotes.’</p>
+    </div>
+  </details>
+</article>
+  <p class="back-link"><a href="#top">Back to contents</a></p>
+</section>
+  </main>
+  <footer class="page site-footer">
+    <p>Cell ratios (06B), the inhibitor assay (11B), and glycolysis order and electron labels (11C) use prompts adapted from Neil R. Voss, Biology Problems (biologyproblems.org), CC BY 4.0.</p>
+    <a href="#top">Back to contents</a>
+  </footer>
+</body>
+</html>

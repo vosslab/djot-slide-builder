@@ -92,6 +92,7 @@ The final cell-count prompt asks students to identify two cellular observations 
 | Placement | Course artwork and teaching use |
 | --- | --- |
 | 22D:3.1 | `glowzyme-a-site.drawn.svg` pairs the reference UGG with variant C's UAG at A. The shared P-site chain ends in Ser. Students predict the next occupant of A and the fate of the chain before the key on 4. |
+| 22D:4.1 | `glowzyme-chain-fates.drawn.svg` keeps the same ribosomes and codon register. Trp is attached to the A-site tRNA at UGG. At UAG, a release factor occupies A and the intact chain ends in free Ser. |
 | 22D:14.1 | `mut22-glowzyme-setup.drawn.svg` introduces the assay and its controls with the reference tail from 7-8. |
 | 22D:15.1, 16.1 | `mut22-glowzyme-ab-predict.drawn.svg` and `mut22-glowzyme-ab-results.drawn.svg` compare A and B with the reference. |
 | 22D:17.1, 18.1 | `mut22-glowzyme-cd-predict.drawn.svg` and `mut22-glowzyme-cd-results.drawn.svg` compare C and D with the reference and blank. |
@@ -153,7 +154,7 @@ a figure is identified below. OpenStax CC BY-NC-SA 4.0 includes the NonCommercia
 | 22C image placements 5, 7.1, 8-9, 11, 14, 17-22, 24, 26, 28, 30, 32, 34-35, 37, 39, 43, 45-46, 49-53, 55, 59-60 | Original BIOL 301 course diagrams, with editable titles, labels, and captions in Djot. OpenStax section 15.5 is the concept source. | Course authorship. Repeated source art remains grouped by placement in the Djot map. |
 | 22C:7.2 | Original BIOL 301 drawing after [PDB 6QNR](https://www.rcsb.org/structure/6QNR) coordinates, CC0 1.0. | The left exit-tunnel schematic and the right coordinate drawing support different parts of the chain-transfer comparison. |
 | 22C 38; shared with 20C 9 | Xu Yi, Eric J. Vajaria, Yong Chen, Daniel J. Dickinson, and David W. Taylor (2019), Fig. 3A, [article](https://doi.org/10.1074/jbc.RA118.006686), CC BY 4.0. | Cropped panel A from the published composite to remove panel B and its plot; yellow cluster circles and 200 nm bar retained. Both course placements share the same crop. It is a micrograph; individual mRNA strands are not resolved. |
-| 22D 3, 9, 11, 14-18, 23-25, 28-30, 34-36 | Original BIOL 301 ribosome, sequence, cell, Glowzyme assay, and gene-expression diagrams. | Course-authored artwork. The A-site drawing uses the 22C palette and orientation. The fictional assay measures activity under the stated conditions. |
+| 22D 3-4, 9, 11, 14-18, 23-25, 28-30, 34-36 | Original BIOL 301 ribosome, sequence, cell, Glowzyme assay, and gene-expression diagrams. | Course-authored artwork. The A-site prompt and key use the 22C palette and orientation. The fictional assay measures activity under the stated conditions. |
 | 22D 10 (current) | Left panel by Rao, Tag, Ryan, and Fletcher, Texas A&M University, [OpenStax Biology 2e, Fig. 3.26](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0. Right panel is original BIOL 301 artwork from [PDB 2HBS](https://www.rcsb.org/structure/2HBS) coordinates, CC0 1.0. | Left matches the local section 3.4 DOCX exactly. Right shows a contact between two HbS tetramers, using the shared 04E asset. The retired [PDB 2HHB](https://www.rcsb.org/structure/2HHB) Goodsell Oxillustrate render and `mut22-hemoglobin-2hhb.scene.json` remain in the deck asset directory. |
 | 22D 12 (current) | Ed Uthman blood-smear photograph, original Flickr [record](https://www.flickr.com/photos/78147607@N00/5610746554), CC BY 2.0; reused inside OpenStax Biology 2e Fig. 3.27, [protein chapter](https://openstax.org/books/biology-2e/pages/3-4-proteins), CC BY-NC-SA 4.0 (NC applies); scale-bar data Matt Russell. Book contact index confirms Fig. 3.27 is in `3-4-proteins.docx` and records the Ed Uthman and scale-bar credits. | Reused OpenStax composite unchanged from its local source copy; actual blood-smear photo is evidence, not a schematic. |
 | 22E, *Feedback: Count Up, Rate Down* | Original course chart `c22e-rate-vs-count.drawn.svg`, artist unrecorded. Rates from CDC NCHS Data Brief 427, Fig. 4, [source](https://www.cdc.gov/nchs/data/databriefs/db427-tables.pdf#page=4). Data are public domain. | Chart separates counts from age-adjusted rates. |
@@ -308,8 +309,9 @@ universal cost for every organism.
 ## [lect22d-translation_5-mutations.djot](lect22d-translation_5-mutations.djot)
 
 The title and objectives take 30 seconds. Give the matched A-site prompt and key on 3-4
-90 seconds. Use 1 minute for the DNA edit check and peptide terminology on 5-6. On 7-8,
-budget 2 minutes to translate, classify, and propose an assay comparison, 3 minutes to
+90 seconds. Give 25 seconds to write, 15 seconds to compare or check solo, and 50 seconds
+with the illustrated key to revise. Use 1 minute for the DNA edit check and peptide terminology
+on 5-6. On 7-8, budget 2 minutes to translate, classify, and propose an assay comparison, 3 minutes to
 compare with a partner or check independently, and 1 minute to revise with the key in view.
 The matched comparison uses equal molar amounts of reference and B under the same conditions.
 Page 50 uses the same reference and A-C sequences and the reference-versus-B activity test.
@@ -344,8 +346,16 @@ historical sources. The current Glowzyme activity comparison occupies 14-18.
 On 3, the original BIOL 301 [Glowzyme A-site figure](assets/lect22d-translation_5-mutations/glowzyme-a-site.drawn.svg)
 uses the 22C ribosome palette and orientation. The shared register puts GGU in E, UCU in P, and
 UGG or UAG in A. The P-site tRNA carries a chain ending in Ser. Give 25 seconds to write
-what enters A and what happens to the chain, then 15 seconds to compare or check solo. Show
-slide 4 before revision. OpenStax sections 15.1 and 15.5 and Lodish et al., _Molecular Cell
+what enters A and what happens to the chain, then 15 seconds to compare or check solo.
+
+On 4, the original BIOL 301 [Glowzyme chain fates figure](assets/lect22d-translation_5-mutations/glowzyme-chain-fates.drawn.svg)
+keeps the same image dimensions and codon positions. Use the remaining 50 seconds to point
+to the Trp end attached to the A-site tRNA before translocation and to the free Ser end
+after water cleaves the ester bond to the P-site tRNA. The release factor promotes that
+cleavage. UAG adds zero amino acids. Ask students to revise one prediction. The sequence
+shows which residue C lacks. The later assay measures how much activity C retains.
+
+OpenStax sections 15.1 and 15.5 and Lodish et al., _Molecular Cell
 Biology_, 7th ed. (2013), chapter 4, support the standard codon meanings and the mechanisms
 of chain extension, release, and premature termination.
 [OpenStax section 15.1](https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code),

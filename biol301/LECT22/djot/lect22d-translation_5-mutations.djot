@@ -49,23 +49,23 @@ Original BIOL 301 course artwork.
 
 Recall the ribosome from 22C. Here both ribosomes hold the same chain at P. The upstream part of the fictional enzyme is outside the diagram. Only the codon in A differs. Give students 25 seconds to write what enters A and what happens to the chain in both cases. Give 15 seconds to compare or point to the lookups and check both cases alone. Advance before they revise.
 
-=== layout: one-panel
+=== layout: big-image
 
-# Add Trp or Release the Chain?
+@image
 
-@body
+![At UGG, the chain now ends in Trp, which is attached to the A-site tRNA. The P-site tRNA is empty. At UAG, a release factor occupies A and the intact chain ending in Ser is free from the P-site tRNA.](assets/lect22d-translation_5-mutations/glowzyme-chain-fates.drawn.svg)
 
-- *UGG in A.* A tRNA carrying Trp pairs with UGG. The chain transfers from the P-site tRNA to the Trp on the A-site tRNA.
-- *UAG in A.* A release factor binds. Water breaks the bond linking the chain to the P-site tRNA. The chain ends at Ser.
-- A stop codon signals release. It adds zero amino acids.
+@caption
+
+At UGG, the chain transfers to Trp on the A-site tRNA. At UAG, a release factor helps water break the Ser-tRNA bond.
 
 @citation
 
-OpenStax, _Biology 2e_, sections 15.1 and 15.5.
+Original BIOL 301 course artwork. OpenStax, _Biology 2e_, sections 15.1 and 15.5.
 
 @speaker-notes
 
-Use the rest of the 90-second opening check to name the two occupants and point to the bond broken by hydrolysis. The peptide bonds stay intact. Ask students to revise one item in their prediction. We can tell that the variant is missing Trp from the sequence. We'll need a measurement to find out how active it is.
+Use the final 50 seconds for feedback and revision. At UGG, point to the Trp end attached to the A-site tRNA before translocation. At UAG, point to the free Ser end. Trace the gap to the P-site tRNA. Water breaks the ester bond there and the peptide bonds stay intact. UAG adds no amino acids. Have students revise one prediction using what occupies A and where the chain ends. The sequence shows that C is missing Trp. We'll need a measurement to find out how active it is.
 
 === layout: two-panels
 

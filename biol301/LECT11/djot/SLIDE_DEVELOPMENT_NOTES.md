@@ -172,6 +172,12 @@
   The two cofactor panels show their redox-active rings, with R marking the remainder of the
   cofactor. PubChem CIDs identify chemical structures. The source-specific terms for the cached
   records were unverified. [mol11-notes.md](assets/lect11c-glycolysis/mol11-notes.md).
+- The C2-O wedges in 2- and 3-phosphoglycerate show the (2R) configurations documented in
+  the local *Oxford Dictionary of Biochemistry and Molecular Biology* (2000) entries
+  "phosphoglycerate" and "phosphoglycerate mutase." The drawing instructions on 11C95 ask
+  students to infer omitted hydrogens on carbon and oxygen from bonds and charges. Alt text
+  describes the C2 wedges on 11C24, 97, 98, 100, and 101.
+  [mol11-notes.md](assets/lect11c-glycolysis/mol11-notes.md).
 - The nine former `openstax-stageNN-focus.image.svg` wrappers for steps 1-8 and 10 embedded
   Figures 7.8-7.9 on transparent canvases and overlaid step-specific focus rings. Their
   placements are retired. The local source files preserve OpenStax's textbook artwork under

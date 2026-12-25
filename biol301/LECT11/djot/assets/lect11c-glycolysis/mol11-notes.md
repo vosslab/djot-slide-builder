@@ -4,6 +4,17 @@ The figures are first-party vector drawings. Quiz intermediates use exact SMILES
 
 Slide 36 nicotine is rendered in full with RDKit. The NAD and FAD figures show only the redox-active nicotinamide or flavin ring, as in the original comparison; `R` marks the attached ribose/ribityl remainder.
 
+In 2- and 3-phosphoglycerate, the solid C2-O wedge depicts the (2R) forms used in glycolysis.
+At C2 the ligand priorities are oxygen, carboxylate carbon, C3, and hydrogen. The first
+three run clockwise with the implied hydrogen pointing away. The drawing convention leaves
+hydrogens on carbon and oxygen to be inferred from bond orders and charges.
+A. D. Smith et al., *Oxford Dictionary of Biochemistry and Molecular Biology* (2000),
+entries "phosphoglycerate" and "phosphoglycerate mutase," identifies both glycolytic
+intermediates as D-phosphoglycerates with the R configuration.
+
+The editable CDML uses Ferrum's directed single bond `w1` from C2 to oxygen. The SVGs were
+updated by hand to match the solid wedge style in GAP and 1,3-BPG.
+
 PubChem CIDs supply structure references. No PubChem image pixels were copied. PubChem advises checking each contributing source's current license; the source-specific terms for the locally cached entries were not verified. The generated vector drawings are original renderings.
 
 | Figure | Structure reference |

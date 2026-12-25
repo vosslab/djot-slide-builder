@@ -40,10 +40,25 @@ whether a pump cycle is favorable, then identify the phosphate transfer that cou
    **Partial.** Slide 8 elicits and confirms gravitational potential energy converting to kinetic
    energy during the fall. Slide 11 supplies breakdown and synthesis examples. Students do not
    classify a pathway themselves.
+
+   **Optional question for slide 11.** Muscle converts glycogen to glucose phosphates during
+   exercise and stores glucose as glycogen later. Which pathway is catabolic, and which is anabolic?
+   What tells you?
+
+   **Listen for.** Mobilizing glycogen is catabolic because it breaks a polymer into smaller
+   molecules. Restoring glycogen is anabolic because it assembles a polymer from smaller sugar
+   units.
 2. State the first two laws of thermodynamics. Apply them to a cell and its surroundings.
    **Partial.** Slide 8 elicits an energy balance for the bounce with oral feedback. Slide 9 states
    both laws, and 10 and 20 apply them to cells. Students never articulate both laws for that
    boundary.
+
+   **Optional question for slide 10.** Outline one muscle cell in the running bear. If it assembles
+   protein while releasing heat, how do both laws apply to the cell and its surroundings?
+
+   **Listen for.** The heat arrow crosses outward. Energy is conserved for the cell and surroundings
+   together as chemical energy is transformed and transferred through work and heat. Entropy gained
+   by the surroundings more than offsets any decrease inside the cell.
 3. Use &#916;G to predict net direction and classify reactions as exergonic or endergonic.
    **Checked.** Slide 13 teaches sign and direction. Students classify three processes on 14. Slide
    15 confirms that oxidation and coupled synthesis favor forward progress, while synthesis alone is
@@ -88,10 +103,24 @@ curve's peak.
    **Partial.** Students sketch maltose in the active site and predict two glucose products on
    15&#8211;16 with oral feedback. Slides 32&#8211;37 explain positioning and other mechanisms
    without eliciting a causal explanation.
+
+   **Optional question for slide 33.** Suppose sucrose binds with its highlighted bond pointing away
+   from sucrase&#8217;s catalytic groups. How would the changed position affect the activation
+   barrier and rate?
+
+   **Listen for.** The new position makes it harder for catalytic groups to help sucrose reach the
+   transition state. With other conditions fixed, expect a higher activation barrier and slower
+   hydrolysis.
 3. Predict how changes in temperature and pH affect enzyme activity.
    **Partial.** Slides 3 and 51 elicit and explain the cooler-region tyrosinase prediction. Slides
    48&#8211;49 distinguish the 60 &#176;C measured maximum from the curve's peak. Slides 39&#8211;42
    teach pH without a live prediction.
+
+   **Optional question for slide 41.** Pepsin starts near pH 2 and chymotrypsin near pH 8. If both
+   samples shift toward the middle, predict each activity change from the curves.
+
+   **Listen for.** Both activities fall. Increasing pH moves pepsin down the right side of its peak.
+   Decreasing pH moves chymotrypsin down the left side of its peak.
 4. Explain how allosteric regulators can increase or decrease enzyme activity.
    **Checked.** Slides 63&#8211;64 teach both effects. At 65 students explain activation from
    substrate fit before the oral key. At 74 they explain inhibition through separate-site binding at
@@ -129,8 +158,9 @@ changes.
    **Study.** Slides 18 and 21 show both phases. Live checks at 20 and 24 trace segments. The study
    route assigned at 29 uses drawing at 95, order at 96 and structure keys at 100&#8211;102.
 2. Count ATP used, ATP made, and NADH formed per glucose.
-   **Checked.** Slide 25 teaches the per-glucose ledger. Students scale it on 26 and explain
-   subtraction. Slide 27 confirms six ATP spent, twelve formed, six net, six NADH, and six pyruvate.
+   **Checked.** Slide 25 gives the yield per glucose. On 26 students scale it to three glucose
+   molecules and explain why they subtract the investment. Slide 27 confirms 6 ATP spent, 12
+   formed, 6 net, 6 NADH and 6 pyruvate.
 3. Explain how GAP oxidation forms NADH, which carries high-energy electrons.
    **Checked.** Slides 14 and 21&#8211;23 teach the reaction. In response to a spoken prompt at 24,
    students write GAP donor, NAD&#8314; acceptor and NADH carrier before the click and oral
@@ -165,11 +195,26 @@ measurements and tracing which proton or electron route can account for the patt
    **Partial.** Slide 6 checks two acetyl groups, two CO&#8322; and two NADH with oral feedback.
    Slide 7 shows citrate formation and acceptor regeneration. No live prompt elicits the connected
    pyruvate-to-cycle trace.
+
+   **Optional question for slide 7.** Extend this diagram back to pyruvate. Trace one pyruvate into
+   citrate, label the carbon counts, and show where the acceptor for the next turn comes from.
+
+   **Listen for.** Three-carbon pyruvate loses one carbon as CO&#8322;, leaving a two-carbon acetyl
+   group attached to CoA. That group joins four-carbon oxaloacetate to form six-carbon citrate,
+   releasing CoA. The cycle regenerates oxaloacetate.
 2. Count CO<sub>2</sub>, NADH, FADH<sub>2</sub>, and ATP or GTP made per glucose before electron
    transport.
    **Partial.** Slide 8 elicits carbon-row and carrier identification in a completed ledger showing
    six CO&#8322;, ten NADH, two FADH&#8322; and four ATP equivalents. Independent checks on
    31&#8211;32 are study only.
+
+   **Optional question for slide 7.** Use the yield for one turn and what we counted upstream. What
+   are the CO&#8322;, NADH, FADH&#8322;, and net ATP or GTP totals per glucose before electron
+   transport?
+
+   **Listen for.** Glycolysis adds two NADH and two net ATP. Pyruvate oxidation adds two CO&#8322;
+   and two NADH. Two cycle turns bring the totals to six CO&#8322;, ten NADH, two FADH&#8322;, and
+   four net ATP equivalents.
 3. Explain how electron transport builds an H<sup>+</sup> gradient that drives ATP synthase.
    **Checked.** Slide 10 teaches gradient coupling. Students trace electron routes on 11 and predict
    what an alternative proton path changes on 12. Feedback on 11 and 13 links pumping, gradient and
@@ -205,10 +250,25 @@ case, then classify two oxygen-free pathways using electron destinations and the
    **Partial.** Slides 7&#8211;9 teach and check electron transfer to pyruvate and NAD&#8314;
    regeneration. Slide 9 gives the effect on glycolysis. Students predict the effect of failed
    recycling in practice p. 23.
+
+   **Optional question for slide 9.** In this model, if pyruvate stops accepting electrons, which
+   glycolysis step loses a needed reactant? What happens to glycolytic ATP output over time?
+
+   **Listen for.** NADH can no longer reduce pyruvate to regenerate NAD&#8314;. The step that
+   oxidizes GAP needs NAD&#8314;. As available NAD&#8314; runs low, glycolysis slows and its ATP
+   output falls.
 2. Trace carbon atoms and electrons through alcohol and lactic acid fermentation.
    **Partial.** Slides 8&#8211;9 check lactate carrier directions. Slide 13 checks the alcohol
    electron destination and slide 14 reveals predicted ethanol and CO&#8322;. Slide 10 supplies the
    acetaldehyde carbon intermediate.
+
+   **Optional question for slide 10.** Start with one three-carbon pyruvate. Draw its carbon
+   products in each fermentation branch, then circle the molecule that accepts electrons from NADH
+   in each branch.
+
+   **Listen for.** In lactate fermentation, three carbons stay together and pyruvate accepts
+   electrons to form lactate. In alcohol fermentation, one carbon leaves as CO&#8322; and the
+   remaining two form acetaldehyde. Acetaldehyde accepts electrons to form ethanol.
 3. Locate ATP production in the pathway from glucose to lactate or ethanol.
    **Checked.** Slides 8&#8211;9 check where ATP forms on the lactate route. Slides 10, 13 and 14
    teach and check the alcohol route. Feedback identifies glycolysis as both branches' ATP source.
@@ -242,6 +302,14 @@ distinguish the carbon, energy, and electron routes into carbohydrate synthesis.
    **Partial.** Slides 3&#8211;4 and 7 elicit input predictions, keyed at 8&#8211;9. Slides
    14&#8211;15 teach and check the carrier handoff to G3P. Students still don't explain how absorbed
    light generates the carriers.
+
+   **Optional question for slide 14.** Light excites electrons in the thylakoid membrane. Using the
+   mitochondrial gradient model, how could electron flow lead to both NADPH and ATP for sugar
+   production?
+
+   **Listen for.** Light-driven electrons reduce NADP&#8314; to NADPH. Electron flow also helps
+   build a proton gradient. Proton return through ATP synthase drives ATP formation. The Calvin
+   cycle uses electrons from NADPH and energy from ATP to build G3P from CO&#8322;.
 2. Locate chloroplasts in the leaf mesophyll. Find the thylakoid membrane and stroma.
    **Checked.** Students locate chloroplasts in mesophyll at 10&#8211;12 using a leaf cutaway,
    micrograph, and zoom. Slide 13 checks and reveals the enzyme's location in stroma across the
@@ -312,6 +380,14 @@ transfer in PS II, and predict what happens when its replacement electrons run o
    **Partial.** Slide 5 checks what reaches the reaction center and where the excitation arrow ends.
    Slide 6 shows pigment-to-pigment transfer. Students label the transfer without independently
    explaining the excitation mechanism.
+
+   **Optional question for slide 6.** Assume P680 absorbs no photon directly. Follow the dashed
+   arrows and explain what happens to electrons in two neighboring antenna pigments and then in
+   P680.
+
+   **Listen for.** A photon excites an electron in one pigment. As that electron returns to its
+   ground state, energy transfers to a nearby pigment and excites its own electron. The same
+   transfer process excites an electron already in P680.
 2. Trace an electron from the PS II reaction center to its primary acceptor.
    **Checked.** Slide 5 elicits the electron arrow after the antenna item. Slide 6 confirms it
    starts at excited P680 and reaches the primary acceptor. Slide 8 identifies pheophytin in the
@@ -349,6 +425,13 @@ pathway to predict the products when PS II is absent.
    **Partial.** Slides 4&#8211;6 check the linear path and cyclic ATP-only output, with the cyclic
    path shown at feedback. Slide 20 compares both intact routes. Students don't supply the full
    path-and-product comparison.
+
+   **Optional question for slide 6.** Use this loop and the earlier diagram to trace both electron
+   routes. Which products does each route support, and how does the path explain those outputs?
+
+   **Listen for.** Linear flow carries electrons from water through PS II, the cytochrome complex,
+   and PS I to NADP&#8314;, yielding O&#8322; and NADPH. Cyclic flow returns PS I electrons through
+   the cytochrome complex to PS I. Both build a proton gradient for ATP synthesis.
 3. Predict which products can form if PS II is absent or if electrons cycle through PS I.
    **Checked.** Slide 5 asks which products cyclic flow sustains. Slide 6 keys ATP, then checks PS
    II absence with PS I lit. Feedback confirms ATP, with no sustained NADPH or O&#8322;.
@@ -412,9 +495,22 @@ calculate separate carrier costs for reduction and acceptor regeneration.
    **Partial.** Slides 3&#8211;4 identify the stroma and CO&#8322; input. Slides 5&#8211;6 check the
    net G3P output and slide 8 checks CO&#8322; accounting. Naming the stromal location remains
    study-only at 12.
+
+   **Optional question for slide 6.** Sketch a thylakoid beside this loop. Label the compartment the
+   loop occupies and put the net carbon input and output on its arrows.
+
+   **Listen for.** The loop occupies the stroma outside the thylakoid. CO&#8322; supplies the net
+   carbon input, and G3P carries net carbon out.
 2. Trace carbon through fixation, reduction, and RuBP regeneration.
    **Partial.** Slides 4 and 7 teach fixation and reduction. Slides 5&#8211;6 check one G3P leaving
    and five retained to rebuild three RuBP. Slide 8 supplies the fixation and reduction paths.
+
+   **Optional question for slide 8.** A labeled CO&#8322; enters the cycle. Trace its carbon through
+   fixation and reduction, then show the two possible fates of a G3P that carries it.
+
+   **Listen for.** Rubisco joins CO&#8322; to RuBP. The added carbon passes into 3-PGA and then G3P.
+   A labeled G3P can leave as net product or remain in the cycle and contribute carbon to
+   regenerated RuBP.
 3. Count the CO<sub>2</sub>, ATP, and NADPH needed for one net G3P.
    **Checked.** Slides 4, 6 and 7 teach stage counts and costs. Slide 8 elicits and reveals 3
    CO&#8322;, 9 ATP and 6 NADPH. External practice p. 29 varies ATP availability.
@@ -485,6 +581,13 @@ separate exposure, receptor matching, and evidence of response in the yeast setu
    **Partial.** Slides 4&#8211;6 model reciprocal factor binding and ask students to locate
    pre-fusion contact. Slides 7&#8211;8 check one factor and a shape response. Students do not trace
    both factors independently.
+
+   **Optional question for slide 5.** Draw both signal arrows for the cells shown here. Label the
+   factor and receiving cell on each arrow, then show how each cell responds before fusion.
+
+   **Listen for.** The a cell releases a-factor, which binds a receptor on the &#945; cell. The
+   &#945; cell releases &#945;-factor, which binds a receptor on the a cell. Both cells grow
+   projections toward their partner before they fuse.
 
 **Close.** Slide 19 contrasts the five signaling routes and summarizes reciprocal yeast signaling
 through projection growth. It leaves the three separate yeast readouts and the residual transmitter
@@ -557,6 +660,14 @@ interruptions to reason about what changes in a response and what still works up
    **Partial.** Slides 10&#8211;19 teach the messenger routes. Slides 9&#8211;10 check cAMP
    production and 17&#8211;18 check IP&#8323;, calcium release, and DAG availability. cAMP-to-PKA
    and DAG-to-target signaling remain unchecked.
+
+   **Optional question for slide 19.** Trace cAMP and DAG to their kinases. If this cell&#8217;s
+   DAG-responsive kinase also needs calcium, how does low calcium affect phosphorylation by that
+   kinase?
+
+   **Listen for.** cAMP still activates PKA, which phosphorylates its targets. Membrane DAG is
+   present, but low calcium limits activation of this PKC. Phosphorylation at this PKC&#8217;s
+   target sites decreases.
 5. Predict which steps still work when a relay is blocked.
    **Checked.** Slides 14&#8211;16 teach both PLC products. At 17 students mark preserved and failed
    steps. Slide 18 keys both products present, no calcium rise, and uncertain DAG-dependent
@@ -603,6 +714,13 @@ a production block to distinguish continued synthesis from slower net cAMP remov
    **Partial.** At 3 students choose the decay pattern supporting slower net cAMP removal. The
    reveal names phosphodiesterases and phosphatases. Explaining target dephosphorylation stays
    outside the live response.
+
+   **Optional question for slide 8.** cAMP is back at baseline. Glycogen breakdown is still high.
+   Mark a change in the cascade that would bring the breakdown rate down.
+
+   **Listen for.** A phosphatase can remove activating phosphate from glycogen phosphorylase,
+   lowering its activity and the breakdown rate. Removing activating phosphates from upstream
+   kinases can also reduce how much phosphorylase the cascade activates.
 
 **Close.** Slide 27 reinforces target-dependent responses, amplification, cAMP return times, and two
 reset enzymes. It leaves out the matched-start and production-block conditions and the yeast shape
@@ -673,14 +791,37 @@ identifying the physical link between ATP hydrolysis and membrane transport.
    **Partial.** Slides 3&#8211;4 check why oxygen use and ATP output can diverge. Glucose energy
    tracing and the NAD&#8314; recycling explanation remain in selective study slides 18&#8211;26 and
    the slide 53 recap.
+
+   **Optional question for slide 3.** Suppose the cells in B switch to lactate fermentation. Where
+   does their ATP come from, and where do glucose-derived electrons go to keep glycolysis running?
+
+   **Listen for.** Glycolysis transfers energy from glucose to ATP by substrate-level
+   phosphorylation and electrons to NAD&#8314;. NADH passes those electrons to pyruvate, forming
+   lactate and regenerating the NAD&#8314; that glycolysis needs.
 3. Locate the light reactions and Calvin cycle. Trace the energy carriers between them.
    **Partial.** Slides 3&#8211;4 check ATP and NADPH transfer into Calvin-cycle reduction. Slide 5
    offers a thylakoid/stroma sketch, and study slide 30 teaches locations. No shared location
    response is keyed.
+
+   **Optional question for slide 5.** Draw the thylakoid and label where each stage runs. On which
+   side of the membrane do ATP and NADPH become available to the Calvin cycle?
+
+   **Listen for.** The light reactions run at the thylakoid membrane and make ATP and NADPH on the
+   stroma side. The Calvin cycle runs in the stroma and uses both carriers there to reduce fixed
+   carbon.
 4. Trace a signal from reception to response. Distinguish apoptosis from other forms of cell death.
    **Partial.** Slides 3&#8211;4 check the two messengers and dependence on active PKA. Complete
    signal-route figures at 41&#8211;47 and the apoptosis comparisons at 50&#8211;52 remain in the
    selective study bank.
+
+   **Optional question for slide 3.** If PKA in D could activate, how would epinephrine lead to
+   glycogen breakdown? Which better supports apoptosis, membrane-bound fragments or swelling and
+   rupture? Explain using leakage.
+
+   **Listen for.** Epinephrine acts via GPCR, G protein and adenylyl cyclase to raise cAMP. cAMP
+   activates PKA, which activates phosphorylase kinase. This kinase activates glycogen
+   phosphorylase, driving glycogen breakdown. Inactive PKA blocks this relay. Apoptotic fragments
+   retain contents. Ruptured cells leak.
 5. Check claims about enzymes, energy transfer, and signaling against case evidence.
    **Checked.** On 3 students judge the earlier but identical equilibrium, continued oxygen use with
    a leak, and cAMP rising while PKA stays inactive. Slide 4 keys the causal repairs.

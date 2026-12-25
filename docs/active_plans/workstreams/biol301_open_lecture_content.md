@@ -19,14 +19,14 @@ The editorial pass spans 63 academic and ten writing masters. The academic decks
 physical slides, including 2,525 visible and 22 hidden. The writing decks contain 320 physical
 slides, including 306 visible and 14 hidden. The 26 introductory and announcement decks contain
 494 slides for course logistics. Some announcements still have placeholders. The latest 99-source
-snapshot has 3,361 physical slides and 1,532 image placements. The 26 logistics decks account for
+snapshot has 3,361 physical slides and 1,533 image placements. The 26 logistics decks account for
 130 of those placements, with four shared course illustrations and one class QR per deck.
 
-The 73 academic and writing masters contain 1,402 image placements, including 1,383 visible and
-19 hidden. Academic masters have 1,370 placements, including 1,351 visible and 19 hidden, and
+The 73 academic and writing masters contain 1,403 image placements, including 1,384 visible and
+19 hidden. Academic masters have 1,371 placements, including 1,352 visible and 19 hidden, and
 writing masters have 32 visible placements. Counts include repeated uses. The
-[artwork evidence catalog](../../../biol301/artwork_evidence.tsv) records 1,184 distinct asset
-hashes and 1,305 evidence components. Of those hashes, 101 have
+[artwork evidence catalog](../../../biol301/artwork_evidence.tsv) records 1,185 distinct asset
+hashes and 1,306 evidence components. Of those hashes, 101 have
 multiple components. The credit reconciliation found no missing, unmatched, stale, or unresolved
 records. The workflow generates `output/biol301_image_credits.html` and per-master Markdown
 reports in `output/biol301_credits/`. Use `output/biol301_credits/placement_audit.tsv` for private
@@ -64,14 +64,18 @@ students to explain mechanisms, predict consequences, and interpret evidence. Th
 teaching in 55 masters and adjusted the fit of existing figure activities in 09C and 13C. The new
 22D A-site objective brings the count from 234 to 235 objective bullets. See
 [OBJECTIVE_REVIEW.md](../../../biol301/OBJECTIVE_REVIEW.md) and the offline instructor reader at
-`output/biol301_lecture_alignment.html`.
+`output/biol301_lecture_alignment.html`. Use the **Partial** filter to find the 77 optional
+instructor questions and short keys from the unit reviews.
 
 In the 17-minute 22D block, carry the A site forward from 22C70 to compare UGG and UAG at
-22D3-4. Have students compare Glowzyme activity at 22D14-18, then choose separate division and
-death counts at 22D19. Use the same reasoning with the separate colon epithelial case on
-22E3-4. Open `output/biol301_22d.html` for the short walkthrough. Share
-`output/biol301_visual_checks/index.html` for student practice. The standalone
-[cAMP decay practice](../../../biol301/practice/READ_SIGNAL_DECAY.md) includes a comparison SVG.
+22D3-4. The prediction and answer figures hold the ribosome in place as students compare Trp
+addition at UGG with release of the chain ending in Ser at UAG. Have students compare Glowzyme
+activity at 22D14-18, then choose separate division and death counts at 22D19. Use the same
+reasoning with the separate colon epithelial case on 22E3-4. Open `output/biol301_22d.html` for
+the short walkthrough. Share
+`output/biol301_visual_checks/index.html` for 92 student exercises, including the standalone
+[cAMP decay practice](../../../biol301/practice/READ_SIGNAL_DECAY.md). The student packet's
+`editable-figures.zip` contains 57 SVGs.
 
 The writing pass replaced unsuitable legacy images, kept assignment requirements, and added
 question and feedback sequences. The
@@ -99,9 +103,9 @@ evidence and adapted components to their sources. Check readability in a placeme
 using labels and shapes as well as color. The
 [image replacement checklist](../../slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md) covers this review.
 
-The alignment pass adds 20 lecture SVGs to the collection. It now spans 179 figure files in 205
-placements, including one hidden placement, across 198 distinct slides in 46 academic decks and
-24 lecture days. It contains 175 drawn SVGs, three SVGs with embedded images, and one retained TEM
+The alignment pass adds 21 lecture SVGs to the collection. It now spans 180 figure files in 206
+placements, including one hidden placement, across 199 distinct slides in 46 academic decks and
+24 lecture days. It contains 176 drawn SVGs, three SVGs with embedded images, and one retained TEM
 image as a JPEG. The sarcomere model shows how overlap changes while filament lengths stay fixed.
 A pair of tracheal cilia micrographs lets students distinguish surface from section evidence.
 A matched pair of ribosome density views asks where two stacked bases can be distinguished.

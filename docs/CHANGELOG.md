@@ -2,12 +2,18 @@
 
 ### Additions and New Features
 
+- Add 92 BIOL 301 visual checks, with 91 drawn from 57 academic decks and one standalone cAMP
+  exercise. Open the self-contained student packet at `output/biol301_visual_checks/index.html`
+  and find 57 editable SVGs in `output/biol301_visual_checks/editable-figures.zip`. Correct the
+  11C solid C2-O wedges to show the (2R) configurations of 2-PG and 3-PG in the lecture and
+  practice figures. [Editable student packet source](../biol301/practice/visual_checks.html.in)
 - Review 235 learning objective bullets across 63 BIOL 301 lectures. Revise teaching in 55
-  masters and fit existing figure activities in two others. Carry the 22C A-site question through
-  the 22D Glowzyme assay and into the separate 22E cell-count case. Add 20 lecture SVGs and a
-  standalone cAMP comparison, bringing the lecture gallery to 179 figures in 205 placements.
-  Reconcile 1,402 image placements across the academic and writing masters. See
-  [OBJECTIVE_REVIEW.md](../biol301/OBJECTIVE_REVIEW.md).
+  masters and fit existing figure activities in two others. Add 77 optional instructor questions
+  with short keys beside Partial ratings in the unit reviews and offline reader. Pair the 22D
+  A-site prediction with illustrated feedback and carry the result through the Glowzyme assay
+  into the separate 22E cell-count case. Add 21 lecture SVGs, bringing the gallery to 180
+  figures in 206 placements. Reconcile 1,403 image placements across the academic and writing
+  masters. See [OBJECTIVE_REVIEW.md](../biol301/OBJECTIVE_REVIEW.md).
 - Revise slide wording across all 73 BIOL 301 masters so Learning Objectives name what students will
   do and Key Takeaways state what the evidence shows. Add five missing closing slides and revise
   16B5's existing summary in place on slide 29. The deck remains at 30 slides.

@@ -40,10 +40,24 @@ and hold bond polarity constant to test whether a change in shape changes molecu
    **Partial.** Slides 5&#8211;9 and 23&#8211;24 teach the categories. Slide 2 predicts what
    isotopic water does, with feedback on 9&#8211;10. Students do not distinguish all five categories
    in a response.
+
+   **Optional question for slide 9.** Name the elements in D&#8322;O and point to one atom&#8217;s
+   nucleus. Which isotope in H&#8322;O corresponds to D? What makes D&#8314; an ion and D&#8322;O a
+   compound?
+
+   **Listen for.** Hydrogen and oxygen are the elements. Each labeled nucleus marks one atom.
+   Protium and deuterium each have one proton and differ in neutron count. D&#8314; has lost its
+   electron. D&#8322;O has two hydrogen atoms chemically bonded to each oxygen.
 2. Count protons, neutrons, and electrons to find the element, mass number, and charge.
    **Partial.** Slides 6&#8211;9 model particle counts and identify the unchanged proton count in
    deuterium. Slide 23 shows electron transfer. No live check elicits element, mass number and
    charge together.
+
+   **Optional question for slide 6.** Use the element tile. If a particle has two protons, one
+   neutron, and one electron, what are its element, mass number, and charge? Show your counts.
+
+   **Listen for.** Two protons make it helium. Two protons plus one neutron give mass number 3. Two
+   protons minus one electron give charge +1.
 3. Predict an atom's usual number of bonds from its valence electrons.
    **Checked.** Slide 14 supplies valence counts and shell capacities. Students predict four usual
    covalent bond counts before the H 1, O 2, N 3 and C 4 reveal. Slides 15&#8211;18 revisit the atom
@@ -56,9 +70,22 @@ and hold bond polarity constant to test whether a change in shape changes molecu
    **Partial.** Slides 19&#8211;26 teach the attractions. Students sort covalent, ionic and hydrogen
    bonds at 27. Slide 28 keys the sort and explains van der Waals forces, which are outside the
    four-item task.
+
+   **Optional question for slide 27.** Add the gecko&#8217;s toe touching glass as case E. What
+   causes this attraction, and how does it differ from each type in A through D?
+
+   **Listen for.** Temporary shifts in electron density induce dipoles and produce van der Waals
+   attraction. A and B involve shared electron pairs. C involves oppositely charged ions. D attracts
+   a partially positive H to a neighboring partially negative O.
 6. Track bond changes and count atoms before and after a reaction.
    **Partial.** At 32 students count the atoms in water formation. The reveal confirms four H and
    two O on both sides. Students are not asked which bonds break or form.
+
+   **Optional question for slide 32.** Mark every bond that disappears and every bond that appears
+   as the labeled atoms become water. How do the atom counts check your drawing?
+
+   **Listen for.** Two H&#8211;H bonds and one O=O double bond disappear. Four O&#8211;H single
+   bonds appear, two per water molecule. Both sides contain four H atoms and two O atoms.
 
 **Close.** Slide 33 carries the equal-volume ice comparison into 02C. Slide 76, if time allows,
 revisits particle counts, bonding and atom conservation. It leaves net molecular polarity and fixed
@@ -91,14 +118,36 @@ account for both directions of buffer action.
    **Partial.** If the plant is chosen over the strider, slide 7 elicits water&#8211;water and
    water&#8211;wall contacts, with oral feedback. How evaporation initiates tension transmitted
    through the cohesive column is explained.
+
+   **Optional question for slide 7.** Trace the pull from a leaf losing water down the xylem. If an
+   air bubble breaks the water column, what changes and where can adhesion still act?
+
+   **Listen for.** Evaporation creates tension at the leaf. Cohesion transmits the pull toward the
+   roots through continuous water. An air gap interrupts that pull in the vessel. Adhesion still
+   attracts the water touching the xylem walls.
 3. Explain why water resists temperature changes, sweat cools skin, and ice floats.
    **Partial.** Slides 8&#8211;13 teach the three mechanisms. Students predict relative warming on
    8, select the intermolecular bond on 9 and infer lower ice density on 11. Feedback supplies the
    underlying mechanisms.
+
+   **Optional question for slide 11.** Explain how hydrogen bonds slow water&#8217;s warming and
+   help sweat cool skin. Sketch how ice molecules would have to pack for the iceberg to float.
+
+   **Listen for.** Heating also rearranges hydrogen bonds, so temperature rises less for the same
+   energy input. Evaporation takes energy to separate molecules and draws heat from skin. Hydrogen
+   bonds hold ice molecules farther apart, making ice less dense than liquid water.
 4. Predict which ionic and polar substances dissolve. Sketch an ion's hydration shell.
    **Partial.** Slide 17 elicits orientations, and 18 shows oxygen toward sodium and hydrogen toward
    chloride. Slide 20 explains polar solubility. Predicting other solutes' behavior remains in study
    slides 47&#8211;54.
+
+   **Optional question for slide 20.** If you stir potassium chloride, glucose, and cooking oil into
+   separate glasses of water, which dissolve readily? What interactions with water explain each
+   prediction?
+
+   **Listen for.** Potassium chloride dissolves and water hydrates K&#8314; and Cl&#8315; through
+   ion&#8211;dipole attractions. Glucose dissolves because its hydroxyl groups hydrogen-bond with
+   water. Oil&#8217;s nonpolar surfaces interact weakly with water and the oil separates.
 5. Calculate and compare H<sup>+</sup> concentrations from pH. Explain how buffers limit pH changes.
    **Checked.** Slides 25&#8211;27 elicit 10&#8315;&#8309; versus 10&#8315;&#8311; M and the
    100-fold ratio. Slides 29&#8211;31 check smaller pH change, declining reserve and which buffer
@@ -131,6 +180,12 @@ trace a marked atom group and explain how coupling changes the free-energy balan
    **Partial.** Slides 4&#8211;6 teach and check four-bond accounting. Slides 7&#8211;8 check chain
    and branch connectivity. Slides 12 and 20 include rings, but students never account for the bonds
    that allow ring closure.
+
+   **Optional question for slide 7.** Redraw the five-carbon chain in A as a ring with only single
+   bonds. Where does the new C&#8211;C bond go, and what is the hydrogen count?
+
+   **Listen for.** Join the two terminal carbons. Each now bonds to two other carbons and has room
+   for two H atoms. All five carbons are CH&#8322;, so the ring has ten hydrogens.
 2. Distinguish structural, cis-trans, and mirror-image isomers.
    **Checked.** Slides 7&#8211;8 check changed connectivity in equal-formula carbon skeletons. Slide
    13 compares definitions. Slides 14&#8211;17 check methyl position across a double bond and
@@ -139,6 +194,14 @@ trace a marked atom group and explain how coupling changes the free-energy balan
    **Partial.** Slides 23&#8211;24 teach seven groups. Slides 25&#8211;27 check five
    identifications, phosphate energy transfer, and hydroxyl hydrogen bonding. Sulfhydryl and methyl
    identification and several chemical properties remain untested.
+
+   **Optional question for slide 25.** Name &#8211;SH and &#8211;CH&#8323; and give one property
+   each. Which of B and D is charged? Which group in C donates H&#8314;? What does an amino group do
+   with H&#8314;?
+
+   **Listen for.** Two sulfhydryl groups can link by oxidation. Methyl is nonpolar. B&#8217;s
+   carbonyl is polar and uncharged. D&#8217;s phosphate is negatively charged. C&#8217;s carboxyl
+   can donate H&#8314;. An amino group can accept H&#8314;.
 4. Trace ATP's terminal phosphate during hydrolysis and transfer. Explain how ATP helps drive
    cellular work.
    **Checked.** Slide 29 locates gamma phosphate. On 30, students trace each destination and explain
@@ -172,6 +235,12 @@ cut, then reverse the atom accounting on a real glycosidic linkage.
    **Partial.** Slides 5&#8211;6 teach the four classes and polymer criteria. Slide 7 checks which
    class generally lacks repeating monomers. Slide 8 explains the triglyceride example. Students
    neither generate all four names nor justify the exception.
+
+   **Optional question for slide 6.** Name the four macromolecule classes. A fat has three fatty
+   acids attached to one glycerol. What feature of this polymer model is missing from the fat?
+
+   **Listen for.** Carbohydrates, lipids, proteins, and nucleic acids. The model shows similar units
+   repeating along a covalent chain. In the fat, all three fatty acids attach to a single glycerol.
 2. Track where water goes in dehydration synthesis and hydrolysis.
    **Checked.** Slides 10&#8211;11 teach both directions. Slides 12&#8211;13 check water-derived H
    and OH. Students reverse the accounting on 14 before maltose feedback on 15&#8211;16. Practice p.
@@ -213,6 +282,12 @@ linkage and branching evidence to explain polymer jobs and interpret a real bloo
    **Partial.** Slides 12&#8211;15 guide the C1&#8211;O&#8211;C4 trace. Slides 18 and 20&#8211;21
    teach and check branch patterns and covalent versus interchain contacts. Students never mark the
    C1&#8211;O&#8211;C6 bond at a junction.
+
+   **Optional question for slide 18.** Sketch three glucose units at one branch point in the
+   diagram. Label the carbons and bridging oxygen in each of the two glycosidic links.
+
+   **Listen for.** Along the backbone, C1 of one glucose links through oxygen to C4 of the next. The
+   first glucose in the branch links from its C1 through oxygen to C6 of the backbone glucose.
 4. Use the linkages and branches to predict whether a polysaccharide stores glucose or forms fibers.
    **Checked.** Slides 14&#8211;19 teach architecture. Students match four polymers to jobs and cite
    a structural clue on 20. Slide 21 confirms starch and glycogen storage and cellulose fiber
@@ -243,6 +318,13 @@ and explain the orientation in a bilayer sketch by tracking which parts interact
    **Partial.** Slide 9 names types and shared hydrophobic regions. Slides 20&#8211;21 check one
    lipid and one sugar using structural features. Study slide 23 checks the shared property across
    three lipid types.
+
+   **Optional question for slide 20.** Name the lipid types in B and E, then sketch the lipid type
+   that forms bilayers. Mark a hydrophobic region in each of the three.
+
+   **Listen for.** B is a steroid with hydrophobic fused rings and a hydrocarbon tail. E is a fat
+   with three hydrophobic fatty-acid tails. The phospholipid sketch shows two hydrophobic tails and
+   a polar head.
 2. Predict how fatty acid shape affects packing and firmness.
    **Checked.** Slide 4 teaches C=C geometry. At 5 students predict packing and firmness from shape
    at fixed length and temperature. Slide 6 keys closer packing and greater firmness for straighter
@@ -254,6 +336,12 @@ and explain the orientation in a bilayer sketch by tracking which parts interact
    **Partial.** Slides 18&#8211;19 introduce steroid structure and ask students to identify
    cholesterol&#8217;s rings, hydroxyl and tail. Slide 21 keys the rings and names the tail. The
    hydroxyl lacks explicit feedback.
+
+   **Optional question for slide 21.** In B, point to the hydroxyl, fused rings, and tail. Which of
+   those parts can form a hydrogen bond with water?
+
+   **Listen for.** The hydroxyl marked OH can hydrogen-bond with water. It sits on the ring at the
+   end opposite the branched hydrocarbon tail. The four fused rings sit between them.
 
 **Close.** Slide 45 connects fat structure and storage, cis-tail shape to relative firmness, bilayer
 orientation to membrane permeability, and steroids to fused rings. The close leaves shared
@@ -284,6 +372,12 @@ fiber.
    **Partial.** Slides 8&#8211;18 teach sequence, backbone folds, and side chains. Slides
    20&#8211;21 and 24&#8211;25 check disulfide and acid effects. Students never explain how specific
    residue positions favor a fold.
+
+   **Optional question for slide 18.** Replace a nonpolar side chain in the orange core with a
+   charged one. Why might that change favor a different fold in water?
+
+   **Listen for.** Burying the new charge in a nonpolar core removes favorable interactions with
+   water. A fold that exposes the charged side chain to water may become more favorable.
 3. Distinguish primary, secondary, tertiary, and quaternary structure.
    **Checked.** Slides 14&#8211;19 use structure models to distinguish levels. Students classify
    four observations on 20. Slide 21 keys sequence, local backbone fold, one-chain shape, and
@@ -292,6 +386,12 @@ fiber.
    **Partial.** Slides 4 and 22 diagnose reduced binding. Slides 23&#8211;25 check HbS assembly and
    acid denaturation from effects given. Independent predictions across sequence, shape, and
    assembly remain in practice.
+
+   **Optional question for slide 22.** Suppose A and B form the pocket together. How could one
+   amino-acid substitution, a change in A&#8217;s shape, or separation of A and B weaken binding?
+
+   **Listen for.** A substitution can remove a contact with the signal. Reshaping A can distort the
+   pocket. Separation eliminates the shared pocket even if both chains stay folded.
 
 **Close.** Slide 73 revisits the four structure levels, function changes with or without a sequence
 change, and HbS fiber formation. Protein jobs and the chemistry of low-pH unfolding stay in the
@@ -319,14 +419,35 @@ antiparallel strand orientation and trace the templates and products of gene exp
    **Partial.** Slides 5&#8211;7 define the categories. At 8 students sort bases and
    sugar-containing units. Slide 9 keys nucleoside versus nucleotide by phosphate. Polynucleotide
    classification is checked in Unit 1 practice.
+
+   **Optional question for slide 21.** How would you classify A alone, A with its sugar, that pair
+   with the end phosphate, and the whole strand? What changes at each step?
+
+   **Listen for.** A is a nitrogenous base. Its sugar makes a nucleoside. Adding the terminal
+   phosphate gives a nucleotide. The strand is a polynucleotide because it contains covalently
+   linked nucleotide units.
 2. Identify the sugar and bases used in DNA and RNA.
    **Partial.** Slides 7 and 10&#8211;18 teach sugars and bases. Slide 11 keys thymine versus
    uracil, and 16&#8211;17 key the 2&#8242; oxygen difference. No live response identifies both
    complete base sets and sugars.
+
+   **Optional question for slide 16.** Assign each pictured sugar to DNA or RNA and point to the
+   distinguishing group. Then name the four standard bases found in each polymer.
+
+   **Listen for.** DNA uses deoxyribose with H at 2&#8242; and the bases adenine, cytosine, guanine,
+   and thymine. RNA uses ribose with OH at 2&#8242; and the bases adenine, cytosine, guanine, and
+   uracil.
 3. Trace the bonds within a nucleotide and between neighboring nucleotides.
    **Partial.** Slides 21&#8211;25 teach nucleotide attachments. Slide 24 elicits and keys
    C3&#8242;&#8211;O&#8211;P&#8211;O&#8211;C5&#8242;. Slide 22 identifies the base&#8211;1&#8242;
    and sugar&#8211;phosphate attachments without requiring a student trace of both internal bonds.
+
+   **Optional question for slide 24.** Starting at the left sugar, trace three paths to its base,
+   the terminal phosphate, and the next sugar. Name the starting carbon of each path.
+
+   **Listen for.** C1&#8242; bonds directly to the base. The terminal phosphate attaches by
+   C5&#8242;&#8211;O&#8211;P. The bridge starts at C3&#8242; and runs
+   C3&#8242;&#8211;O&#8211;P&#8211;O&#8211;C5&#8242; into the next sugar.
 4. Identify a strand's 5' and 3' ends.
    **Checked.** Slides 21&#8211;22 locate 3&#8242; OH and 5&#8242; phosphate. At 27 students label
    both ends of a partner strand. Slide 28 keys 3&#8242;-TACG-5&#8242; opposite
@@ -406,6 +527,12 @@ waste-removal rate.
    **Partial.** At 16 students identify which entries measure diameter, width or length. Notes
    explain that these describe different dimensions. Students give no explicit comparison between
    cells along a comparable axis.
+
+   **Optional question for slide 16.** About how many sperm-head widths span one red blood cell
+   diameter? Why would using whole sperm length answer a different question?
+
+   **Listen for.** About 2.3 widths fit, since 8 divided by 3.5 is about 2.3. Both measurements go
+   across the cells or cell parts. Whole sperm length runs from head to tail.
 3. Calculate surface-area-to-volume ratios and explain how they relate to material exchange.
    **Checked.** Slides 18&#8211;20 teach scaling. At 21 students calculate ratios, select Cell 2
    (3.04 &#181;m&#8315;&#185;) and explain how membrane area per volume supports exchange. Slide 21
@@ -444,6 +571,13 @@ plane are distinct imaging tasks.
    **Partial.** Slides 12 and 26&#8211;34 teach light, SEM and TEM. Slides 33&#8211;35 compare cilia
    surface tufts and section profiles. A single three-way comparison with feedback occurs in Unit 1
    practice.
+
+   **Optional question for slide 35.** Which method would you use to watch living cilia beat, see
+   their arrangement on the cell surface, and resolve the structures inside one cilium?
+
+   **Listen for.** Live light microscopy records the beat over time. SEM shows how the tufts project
+   from the surface in B. TEM resolves internal features such as microtubules in the thin sections
+   in A.
 3. Explain what confocal and super-resolution add to light microscopy.
    **Checked.** Slides 18&#8211;20 teach confocal sectioning and elicit the widening-pinhole effect.
    At 23 students distinguish suppression of off-plane light from resolution of the pair. The reveal
@@ -452,10 +586,24 @@ plane are distinct imaging tasks.
    **Partial.** Slides 43&#8211;44 list four shared features. Slides 46 and 48&#8211;52 cue a
    nuclear-envelope comparison with oral feedback. The live comparison does not elicit the full
    shared-feature list.
+
+   **Optional question for slide 52.** What four features would you include in drawings of both this
+   animal cell and a typical bacterium? Show where the chromosomal DNA goes in each.
+
+   **Listen for.** Both have a plasma membrane, cytoplasm, DNA, and ribosomes. The animal cell has
+   chromosomes inside a nuclear envelope. The bacterium has chromosomal DNA in a nucleoid without a
+   surrounding membrane.
 5. Describe the plasma membrane's structure and what it controls.
    **Partial.** Slide 52 asks what the outer boundary separates and gives an oral key. Slides
    53&#8211;55 explain structure and passage. A response describing the bilayer, proteins and
    controlled passage is missing.
+
+   **Optional question for slide 55.** Sketch routes for oxygen and sodium ions across the membrane
+   model. Label the phospholipids and a transport protein. Why do the two routes differ?
+
+   **Listen for.** Two phospholipid layers have water-facing heads and inward-facing tails. Oxygen
+   diffuses through the hydrophobic interior. Charged sodium ions cross via a membrane transport
+   protein, such as an open sodium channel.
 
 **Close.** Slide 58 reinforces magnification versus resolution, live light imaging, surface versus
 section views, shared cell features and membrane boundaries. Optical sectioning, super-resolution
@@ -483,10 +631,24 @@ of a missing sorting signal, and use organelle distribution to explain an evolut
    **Partial.** Slides 6 and 55&#8211;61 teach compartmentation. Slides 7&#8211;8 ask for a membrane
    count and job, with peer feedback. Slide 96 explains lysosomal isolation, but a live causal
    membrane explanation remains optional.
+
+   **Optional question for slide 5.** Suppose the lysosome shown here ruptures. What happens to its
+   acidic interior, and what could its digestive enzymes now come into contact with?
+
+   **Listen for.** The membrane confines the digestive enzymes and lets the lysosome maintain an
+   acidic interior. A rupture disrupts that environment and lets enzymes reach molecules in the
+   surrounding cytosol.
 2. Identify major organelles by structure and describe what each does.
    **Partial.** Slides 7&#8211;8 elicit a physical feature and function for one organelle, with peer
    feedback and two reports. Slides 91&#8211;92 check the Golgi. The extended study catalog covers
    more organelles.
+
+   **Optional question for slide 91.** Find the nucleus, a mitochondrion, and the rough ER in this
+   cell. Point out a structural clue and name one job for each.
+
+   **Listen for.** The nucleus has a double envelope around most of the cell&#8217;s DNA. A
+   mitochondrion has inner membrane folds and makes ATP by respiration. Rough ER has ribosomes on
+   membrane sacs and makes proteins for secretion and membranes.
 3. Trace how newly made proteins reach different destinations.
    **Checked.** Slide 4 asks students to trace two cargos. Slide 5 shows their shared ER and Golgi
    route and destination split, then asks for a new prediction before revealing the missorting.
@@ -494,6 +656,14 @@ of a missing sorting signal, and use organelle distribution to explain an evolut
    **Partial.** Slides 63&#8211;64 and 99 compare jobs and membrane counts. Slides 67&#8211;69 check
    endosymbiotic order. Slides 71&#8211;80 add study examples, but no live response compares all
    three organelles by structure and function.
+
+   **Optional question for slide 99.** A plant cell still respires and breaks down peroxide but has
+   lost photosynthesis. Which compartment would you check first? Sketch the three
+   compartments&#8217; boundaries and label their jobs.
+
+   **Listen for.** Check the chloroplast. Both chloroplasts and mitochondria have two enclosing
+   membranes. Chloroplasts carry out photosynthesis and mitochondria make ATP by respiration.
+   Peroxisomes have one enclosing membrane and break down hydrogen peroxide.
 
 **Close.** Slide 99 revisits lysosomal compartmentation, ER and Golgi traffic, and the membrane
 counts and functions of metabolic organelles. It leaves the cargo destinations, endosymbiotic order,
@@ -523,6 +693,13 @@ and lost functions, including an explicit test of spindle attachment after chrom
    **Partial.** Slide 5 shows two-stranded actin, rope-like intermediate filaments, and hollow
    microtubules. Slide 7 checks support roles before feedback. The live check never asks students to
    compare the three architectures.
+
+   **Optional question for slide 5.** Sketch how the three filament shapes differ. Label each sketch
+   and write what kind of support that filament provides in a cell.
+
+   **Listen for.** Actin microfilaments consist of two intertwined strands and resist tension.
+   Rope-like intermediate filaments anchor structures such as the nucleus. Microtubules are hollow
+   tubulin tubes that resist compression.
 2. Predict which filament provides the support a cell has lost.
    **Checked.** Slides 5&#8211;6 teach filament jobs. Students diagnose lost compression resistance
    on 7 and nuclear drift on 8 before feedback, choosing microtubules and intermediate filaments
@@ -562,6 +739,13 @@ path.
    **Partial.** At 5 students keep the base anchored and predict a link failure. Slides 6&#8211;7
    key increased sliding versus bending. Explaining the ATP and dynein roles remains in external
    practice.
+
+   **Optional question for slide 7.** Keep the links and base anchor intact. If dynein cannot
+   hydrolyze ATP, which motion arrow would you erase first, and why?
+
+   **Listen for.** Erase local sliding first. Dynein uses energy from ATP to step along the adjacent
+   doublet. The links and anchor convert motor-driven sliding into bending, so the bend wave also
+   disappears in this model.
 3. Compare how plant cell walls and the animal extracellular matrix support cells.
    **Checked.** Slide 9 elicits an oral comparison before either reveal. The keys and oral feedback
    connect the cellulose wall to resistance against expansion and the animal matrix to anchorage
@@ -598,6 +782,13 @@ evidence of flow.
    **Partial.** Slides 5&#8211;9 teach all four junctions. At 10 students compare a plant channel
    with a gap junction before feedback. Slide 11 distinguishes animal junctions without comparing
    both remaining types with plasmodesmata.
+
+   **Optional question for slide 10.** Trace a small solute from one plant cell into the next. How
+   does this junction&#8217;s job differ from the jobs of a tight junction and a desmosome?
+
+   **Listen for.** A plasmodesma gives the solute a path through the wall into the next cytoplasm. A
+   tight junction seals the space between adjacent cells. A desmosome links their intermediate
+   filaments so the tissue can resist shearing.
 2. Use leakage, cell separation, or lost communication to decide which junction to check.
    **Checked.** Slides 2&#8211;3 connect symptoms with failed functions and junction names. At 11
    students record gap junction, tight junction, and desmosome for three reports before the
@@ -606,6 +797,13 @@ evidence of flow.
    **Partial.** Slides 5&#8211;9 teach each structural link. At 10 students trace a plant channel
    before feedback. Slide 11 keys all three animal mechanisms, but students explain only one of
    their choices.
+
+   **Optional question for slide 11.** For the three reports, sketch the parts of each junction that
+   let a signal pass, seal the seam, or hold the sheet together. Explain how each works.
+
+   **Listen for.** Paired connexons form a channel for ions between cytoplasms. Sealing strands
+   close the seam between cells. Desmosomal cadherins bind across the seam and connect through
+   plaques to intermediate filaments, transmitting pulling forces between cells.
 
 **Close.** Slide 29 reinforces all four junction functions and the desmosome's filament link. The
 seam and cytoplasm routes stay with slides 5&#8211;11. Study slide 28 summarizes the three failure
@@ -633,6 +831,14 @@ missing, and distinguish association from causation in a source.
    **Partial.** Slides 6&#8211;16 introduce domains and shapes. On 23&#8211;25 students limit
    pink-water claims and find both lake peaks at 34 m. Domain diagnosis and shape identification
    lack required live responses.
+
+   **Optional question for slide 41.** In one salty lake sample, you see paired spheres and straight
+   rods. The rods have peptidoglycan walls. Name both shapes and assign a domain wherever the
+   evidence allows.
+
+   **Listen for.** The spheres are cocci and the rods are bacilli. Peptidoglycan places the rods in
+   Bacteria because Archaea lack it. Both domains can share shapes and salty habitats, so the
+   spheres&#8217; domain is unresolved.
 2. Use cell-wall structure to predict a Gram stain result.
    **Checked.** Slide 33 elicits Gram class, and 35&#8211;40 teach envelope and stain differences.
    At 41 students predict class and color before feedback keys Gram-negative and pink or red.
@@ -640,6 +846,13 @@ missing, and distinguish association from causation in a source.
    **Partial.** Slides 46&#8211;51 teach surface structures. On 52&#8211;53 students match fimbriae
    to attachment, sex pili to DNA transfer and flagella to movement. The capsule&#8217;s protective
    function lacks a required match.
+
+   **Optional question for slide 53.** Two otherwise identical cells differ by a thick outer coat.
+   The coated cell survives drying longer. Name the structure and explain how it could account for
+   the difference.
+
+   **Listen for.** A capsule is a hydrated outer coating that can slow water loss and protect the
+   cell as its surroundings dry.
 4. Classify bacteria by energy and carbon sources. Describe how bacteria organize their DNA.
    **Checked.** Slide 58 gives both sources. On 59 students name and justify the class before the
    photoheterotroph reveal. Slide 54 introduces DNA organization. Students identify plasmid loss and
@@ -673,10 +886,24 @@ evidence about crossing, binding and response.
    **Partial.** Slides 4&#8211;6 explain and test why oxygen crosses the hydrophobic core more
    readily than sodium. Slide 7 checks lateral protein motion orally. Students do not describe the
    full fluid mosaic model.
+
+   **Optional question for slide 10.** Using this diagram and the mixing result, what makes the
+   membrane fluid, and what makes it a mosaic?
+
+   **Listen for.** Lipids and at least some proteins can move sideways within the bilayer. The
+   mosaic includes proteins at the surface, in one leaflet, and spanning both, with carbohydrates on
+   the outer face.
 2. Predict how temperature and lipid composition affect fluidity. Describe how phospholipids move.
    **Partial.** At 8 students compare tail packing and hear the effect of cis kinks. Slide 9
    illustrates temperature-dependent cholesterol effects. Temperature predictions and phospholipid
    movement remain untested live. Slides 19&#8211;22 support study.
+
+   **Optional question for slide 8.** What happens to each membrane&#8217;s fluidity as it cools?
+   Which stays more fluid, and why? Why do phospholipids move sideways more easily than they flip?
+
+   **Listen for.** Both tend to become less fluid. Cis-kinked tails pack less tightly, so that
+   membrane stays more fluid. Sideways motion keeps the polar head facing water. Flipping requires
+   the head to cross the hydrophobic core.
 3. Compare how integral and peripheral proteins contact the bilayer.
    **Checked.** At 10 students classify two contacts and justify each before the reveal. A's
    surface-only contact is peripheral, and B's insertion into one leaflet is integral. Slides
@@ -721,6 +948,13 @@ uptake when the driving gradient collapses.
    **Partial.** Slides 10&#8211;11 compare a pore and a carrier, then elicit downhill channel flux
    versus ATP-driven uphill pumping with oral feedback. Slides 22&#8211;23 explain vesicles. The
    three-way comparison goes untested.
+
+   **Optional question for slide 22.** Redraw the K&#8314; channel and pump arrows from slide 11 at
+   0 mV. What drives each? Trace the particle here and explain how it enters.
+
+   **Listen for.** The gradient drives net K&#8314; outward through the channel by facilitated
+   diffusion. The pump uses ATP to move K&#8314; uphill into the cell by active transport. In
+   endocytosis, the membrane wraps around the particle and encloses it in a vesicle.
 4. Find the Na<sup>+</sup> and K<sup>+</sup> binding sites. How much net charge does the pump move
    per ATP?
    **Checked.** Slides 12&#8211;17 model the cycle. On 18 students match occupied sites and tally

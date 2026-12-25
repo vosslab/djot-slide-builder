@@ -2,10 +2,11 @@
 
 BIOL 301 is ambitious at the level of a third general biology course. Students use molecular models
 to predict changes, compare plausible mechanisms against data, and explain which observations
-support a claim. All 63 academic slide decks now ask for work at that level. The remaining risk is
-coverage within individual objectives. The planned live routes ask students to demonstrate every
-part of 157 of 235 printed objectives before receiving feedback. Checks cover only part of another
-77 or leave the feedback unclear, and one objective is assigned for study.
+support a claim. All 63 academic slide decks ask for work at that level and plan at least one
+full live check. The planned routes give students a chance to demonstrate every part of each
+objective and receive feedback in 15 of the 63 decks. Across all decks, that opportunity covers
+157 of 235 printed objectives. Checks cover only part of another 77 or leave the feedback unclear,
+and one objective is assigned for study.
 
 ## What the review covers
 
@@ -19,6 +20,10 @@ numbers where available and identify the part of a multi-part bullet still to be
 Slide numbers are physical ordinals, including hidden slides. Use the planned live route to
 interpret those numbers, especially where the guide calls for a jump or oral feedback.
 [Spring 2027 teaching guide](SPRING_2027_TEACHING_GUIDE.md)
+
+The unit reviews include 77 optional instructor questions with short keys beside the Partial
+ratings. Select **Partial** under **Status** in `output/biol301_lecture_alignment.html` to
+find lectures with these questions. The ratings describe the scheduled route.
 
 | Rating | Evidence | Baseline | Current |
 | --- | --- | ---: | ---: |
@@ -64,7 +69,8 @@ electron donor and NAD&#8314; as the acceptor, and balance an ATP and NADH ledge
 sequence, slide 29 assigns the study route. Draw and label all 11 molecules independently on
 slide 95, showing their order and the DHAP-to-GAP branch. Check the order and branch on slide 96,
 match the structures on slides 97&ndash;99, then check the drawings against the keys on slides
-100&ndash;102. [11C objective evidence](objective_review/UNIT_2.md#lecture-11c)
+100&ndash;102. [11C objective evidence](objective_review/UNIT_2.md#lecture-11c) |
+[Draw the Glycolysis Pathway](practice/visual_checks.html.in#practice-11c-29)
 
 The evidence comes from slide sources, notes, and planned routes. Establishing actual delivery
 time and student mastery requires classroom evidence. In a shortened class, the guide preserves
@@ -80,9 +86,11 @@ explanation.
    that water breaks the link to the P-site tRNA. After the break, use the 5-minute calculation
    at slides 56&ndash;57, then jump to slide 70 and carry the A-site choice into 22D.
    [22C objective evidence](objective_review/UNIT_3.md#lecture-22c)
-2. **22D, follow the same change through the dye assay.** At slides 3&ndash;4, the Glowzyme reference
-   has UGG in A and adds Trp. Variant C has UAG in the same position, recruits a release factor,
-   and releases the chain after Ser. Keep that UGG-to-UAG change visible through the coding-DNA
+2. **22D, follow the same change through the dye assay.** The prediction on slide 3 and the
+   illustrated answer on slide 4 keep the ribosome in the same position. Students can track Ser
+   in both chains and see where Trp is added. In the Glowzyme reference, UGG recruits Trp-tRNA
+   and the chain transfers to Trp. In variant C, UAG recruits a release factor and water frees
+   the chain ending in Ser. Keep that UGG-to-UAG change visible through the coding-DNA
    alignment and peptide comparison at slides 5&ndash;8 and the dye prediction and reveal at
    slides 17&ndash;18. The A-site model identifies where the chain ends. With equal molar amounts
    under the same conditions, C and the blank each yield 0 nmol of dye at one minute, while the
@@ -90,7 +98,8 @@ explanation.
    the tested conditions. On slide 19, ask what to count in a cell population, then jump from 19
    to 40 for the close. The after-break 22D route takes an estimated 17 minutes. Slides
    20&ndash;39, including the BPQ at 26, are for study.
-   [22D objective evidence](objective_review/UNIT_3.md#lecture-22d)
+   [22D objective evidence](objective_review/UNIT_3.md#lecture-22d) |
+   [What Enters the A Site?](practice/visual_checks.html.in#practice-22d-3)
 3. **22E, apply the measurement distinction.** In the independent epithelial-cell case on
    slides 3&ndash;4, both dishes add eight cells by division. Dish A loses eight and ends at 100.
    Dish B loses two and ends at 106. Ask students to name the measurement that explains the
@@ -152,6 +161,8 @@ Four local textbook collections also supplied specific ideas used in the decks.
 
 - Instructor review and lecture navigation in `output/biol301_lecture_alignment.html`.
 - Instructor walkthrough of the mutation sequence in `output/biol301_22d.html`.
-- Student visual checks in `output/biol301_visual_checks/index.html` and editable originals in
-  `output/biol301_visual_checks/editable-figures.zip`.
+- The student visual checks include 92 exercises, with 91 drawn from 57 academic decks and one
+  standalone cAMP exercise. Open `output/biol301_visual_checks/index.html` to use the packet
+  offline. Find 57 editable SVGs in `output/biol301_visual_checks/editable-figures.zip`.
+  [Editable student packet source](practice/visual_checks.html.in)
 - Course artwork and figure provenance in `output/biol301_artwork/index.html`.

@@ -92,6 +92,13 @@ molecular candidates, the level of evidence expected for OpenStax 14.1 and Campb
    gives the descendant DNA signal during discussion, without a prior explanation from each student.
    Slides 24&#8211;25 extend the comparison.
 
+   **Optional question for slide 23.** Which result supports entry into the cells, and which links
+   DNA to inheritance? Use both tracer signals in your answer.
+
+   **Listen for.** Most phosphorus-32 followed the cells while most sulfur-35 stayed outside,
+   supporting DNA entry. The new phages carried appreciable parental phosphorus-32 and very little
+   parental sulfur-35. That result links DNA to T2 inheritance.
+
 **Close.** Slide 27 pairs the three observations with their distinct claims and asks students to
 rebuild one link. Slide 30 preserves the persistence, selective loss and descendant-label results
 but omits the comparison logic and limits in reference slides 28&#8211;29.
@@ -127,6 +134,13 @@ structural predictions against measured base composition, diffraction, and ring 
    **Partial.** Students sketch Photo 51&#8217;s X on slide 11. Slide 12 links it to helical form
    and supplies width. Slide 33 applies that width without eliciting how diffraction constrains
    dimensions.
+
+   **Optional question for slide 11.** Two helix models predict an X but differ in spot spacing
+   across the fiber axis. How would you use Photo 51 to choose between them?
+
+   **Listen for.** Compare the spot spacing across the fiber axis in Photo 51 with each model's
+   prediction. Both models explain the X. The model whose predicted spacing fits the photo better
+   has more support for its width.
 4. Identify complementary base pairs. Explain how they keep the helix an even width.
    **Checked.** Students reject unequal pair widths at 14 and check mixed ring sizes at 15. Slide 16
    checks hydrogen-bond contacts. Slides 25&#8211;28 apply complementary A&#8211;T and G&#8211;C
@@ -165,6 +179,12 @@ matched duplex diagrams.
    **Partial.** Slide 4 elicits three complementary bases. Slides 9 and 13&#8211;17 explain
    parental-strand inheritance and complementary extension. Students do not explain how both
    parental templates generate their respective complementary strands.
+
+   **Optional question for slide 9.** Start with a G-C pair. Draw both first-round copies at that
+   position, label each base old or new, and explain your choices.
+
+   **Listen for.** One copy pairs parental G with newly added C. The other pairs parental C with
+   newly added G. Each parental strand supplies the template for a distinct new complement.
 3. Mark the growing 3&#8242; ends on a fork diagram and trace both new strands.
    **Checked.** Slides 13&#8211;17 teach 3&#8242; extension. On 18 students draw both new strands,
    arrows and ends. Slide 19 keys the drawing, and slides 20&#8211;21 check which strand leads after
@@ -240,6 +260,13 @@ separate molecular examples to explain why gene-to-enzyme correspondence was rev
    **Partial.** Slides 4&#8211;9 check rescue as evidence for a metabolic block. Slide 10 supplies
    the historical genetics link. Students explain bypass without identifying what establishes
    inheritance of the defect.
+
+   **Optional question for slide 9.** Mutant X grows with supplement B. What pattern in offspring
+   from a cross with unaffected mold would tie this block to inheritance?
+
+   **Listen for.** In the same environment, a predictable subset of offspring shows the growth
+   defect and grows when given B. Segregation of that shared rescue pattern supports an inherited
+   block.
 2. Use growth with different supplements to locate a block in arginine synthesis.
    **Checked.** Students order the pathway and compare Class II supplement rows at 5. Slides
    6&#8211;7 place the block between ornithine and citrulline. Slides 8&#8211;9 transfer rescue
@@ -253,6 +280,13 @@ separate molecular examples to explain why gene-to-enzyme correspondence was rev
    **Partial.** Slides 16&#8211;18 model DNA through RNA to polypeptide. At 19&#8211;20 students
    predict where bacterial coupling can occur and compare compartments. The prompt does not require
    an independent trace of both steps.
+
+   **Optional question for slide 20.** Draw the path from DNA to polypeptide in a bacterium and for
+   a nuclear gene in a eukaryote. Label each step, its product, and its location.
+
+   **Listen for.** Both transcribe DNA into RNA and translate mRNA into a polypeptide on ribosomes.
+   Both steps happen in the bacterial cytoplasm. For the nuclear gene, transcription happens in the
+   nucleus, and processed mRNA travels to cytoplasmic ribosomes.
 
 **Close.** Slide 35 reinforces rescue, inference limits, multichain proteins, functional RNA, and
 information flow. The compartment comparison is on slide 20. Historical and supplemental problems on
@@ -290,6 +324,12 @@ transcribing.
    **Partial.** Slides 17&#8211;18 check that Pol II loss reduces new pre-mRNA first. Slide 26 names
    Pol I&#8217;s major pre-rRNA and Pol III&#8217;s tRNA and 5S rRNA in the study section.
 
+   **Optional question for slide 17.** Pol I makes major pre-rRNA. Pol III makes tRNAs and 5S rRNA.
+   If each polymerase stopped separately, which new RNAs would first drop in each case?
+
+   **Listen for.** Production of major pre-rRNA falls first with loss of Pol I. New pre-mRNA falls
+   first with loss of Pol II. Production of both tRNAs and 5S rRNA falls first with loss of Pol III.
+
 **Close.** Slide 38 reinforces strand polarity, coding-strand correspondence, and differences in
 transcription machinery. It leaves out RNA cleavage versus polymerase departure and the
 polymerase-to-product matches. Slides 19&#8211;37 are study material.
@@ -323,6 +363,13 @@ compare studies at different scales, and use limited evidence to defend a purcha
    **Partial.** #12&#8211;13 and #24&#8211;26 develop stakes. Students defend a purchase in
    #24&#8594;25 and assign pest losses to growers. Benefit and access control are discussed without
    required answers. External p. 44 adds contract transfer.
+
+   **Optional question for slide 24.** Would you buy? Use one finding. Who benefits and who bears
+   losses? What does the offer tell you about next year's seed access, and what would you ask?
+
+   **Listen for.** A conditional purchase fits. Five of six Study A farms saw less leaf damage than
+   last year. The supplier gains sales and replaces seed only for failed germination. Growers bear
+   pest losses. Access is unspecified, so ask about saving seed or buying elsewhere.
 4. Revise a conclusion when the evidence is mixed or limited.
    **Checked.** #4 records the initial conclusion; #5 models its limits; #24&#8211;25 revisit the
    mixed case as students revise a purchase decision. #9&#8594;10 also revises trend claims from the
@@ -400,6 +447,13 @@ the original grouping.
    **Partial.** Slide 14 checks redundancy, and slides 16&#8211;17 check shared fish and jellyfish
    codon assignments. Slide 15 explains unambiguity and slide 19 shows mitochondrial exceptions.
    Those two ideas lack student explanations.
+
+   **Optional question for slide 19.** Use UGA and UGG to explain how each code can be unambiguous
+   while the two codes differ. Where do you see redundancy?
+
+   **Listen for.** Each codon has one assignment within a column. UGA is stop in the standard code
+   and Trp in vertebrate mitochondria, an exception to near universality. The mitochondrial column
+   assigns Trp to both UGA and UGG.
 4. Predict how a frameshift affects downstream codons and the amino acid sequence.
    **Checked.** Slide 11 asks students to group and translate both strips. Slide 12 confirms changed
    triplets, a different peptide, and loss of visible stop. Slide 13 explains downstream
@@ -435,6 +489,13 @@ external exercise consistent with its data.
    **Partial.** Slides 11&#8211;13 explain recognition, activation, transfer, and editing. Slides
    14&#8211;15 check a wrong-cargo diagnosis. No live response traces ATP activation and amino-acid
    transfer. Slide 21 is optional study.
+
+   **Optional question for slide 12.** The tRNA arrives after the first reaction. What did the
+   synthetase use ATP to make, and where will it attach the amino acid next?
+
+   **Listen for.** The synthetase uses ATP to form aminoacyl-AMP and release pyrophosphate. It
+   transfers the activated amino acid to the terminal 3&#8242; A of the matching tRNA and releases
+   AMP.
 3. Check whether a tRNA matches its codon and carries the expected amino acid.
    **Checked.** Slides 9 and 11&#8211;13 teach pairing and cargo. Slides 14&#8211;15 check
    CUA&#8211;GAU pairing and Phe incorporation. Slides 18&#8211;19 check wobble. Study slide 23
@@ -470,6 +531,13 @@ ends.
    **Partial.** Slides 9&#8211;12 teach diffraction and fitting, and 21 shows the assembled
    structure. Slide 12 checks what changed, with an atomic model added to the same density. The full
    workflow remains untested.
+
+   **Optional question for slide 12.** Panel B adds atom positions. Trace backward from those
+   positions to the original measurement and explain what constrains where the atoms can go.
+
+   **Listen for.** The atomic model fits the estimated electron density and known molecular
+   geometry. Researchers estimated the density using diffraction intensities and phase information.
+   The crystal's X-ray diffraction pattern is the starting measurement.
 3. Compare ribosomes and sites of transcription and translation in bacteria and eukaryotes.
    **Checked.** Slides 27 and 30 compare ribosomes. On slide 31 students match 70S and 80S and
    explain timing before feedback confirms shared bacterial cytoplasm versus eukaryotic nuclear
@@ -583,6 +651,13 @@ cell-count graph.
    **Partial.** Slides 8&#8211;9 teach Ras and p53. Oral feedback on 8 checks activity per molecule.
    Slides 10&#8211;11 check failed restraint. Connecting altered growth signaling to lost cell-cycle
    control remains untested here.
+
+   **Optional question for slide 8.** Two groups have equal amounts of Ras. Only B's Ras stays
+   active when the growth cue ends. Which group can still receive a division signal, and why?
+
+   **Listen for.** B can keep receiving a downstream signal to divide because its active Ras
+   continues the relay after cue removal. In A, Ras activity normally falls, keeping division
+   signaling responsive to the growth cue.
 3. Use evidence to name a cancer-associated capability. Explain how it can change cell number.
    **Checked.** Slides 3&#8211;4 check net growth from reduced death. At 10 students name evasion of
    growth suppression and predict net change with equal losses. Slide 11 confirms B adds cells while
@@ -656,6 +731,12 @@ circulation, and secondary growth.
    **Partial.** Slides 3&#8211;4 ask where contained and invading cells would lie and show an intact
    boundary. Slides 5&#8211;6 confirm crossing as invasion. The explicit benign versus malignant
    comparison is study slide 15.
+
+   **Optional question for slide 3.** A confirmed benign growth stays in the colon lining. Another
+   starts in the lining. Where would you look for evidence that the second growth has invaded?
+
+   **Listen for.** The benign growth stays within the lining. If cells from the second growth cross
+   the lining's basement membrane into deeper tissue, that shows malignant invasion.
 3. Trace how cancer cells can travel and establish a secondary tumor.
    **Checked.** Slides 3&#8211;4 locate the boundary. On slides 5&#8211;6 students defend
    C&#8594;A&#8594;B, identifying invasion, entry into circulation, and growth of liver descendants
@@ -724,14 +805,34 @@ and how T-cell activity could change when inhibition weakens.
    **Partial.** Slide 4 retrieves 22E. Students predict persistent signaling after cue removal and
    cycling despite comparable damage before feedback. Notes supply the causal links to cancer
    without eliciting both explanations.
+
+   **Optional question for slide 4.** How could a growth relay that stays active after cue removal
+   and a checkpoint that fails after DNA damage each help a cell lineage grow?
+
+   **Listen for.** The active relay keeps promoting division after the usual growth cue disappears.
+   The failed checkpoint lets damaged cells continue cycling before repair, so they can add
+   descendants and pass along changes.
 2. Compare treatments by where they act and what they change.
    **Partial.** Slides 5&#8211;6 check which healthy tissues a circulating drug or radiation field
    can reach. Notes teach the cellular effects. The separate recognition-versus-inhibition practice
    at 9&#8211;10 is optional.
+
+   **Optional question for slide 6.** For each treatment in the two diagrams, name one healthy
+   tissue it could affect and a cellular change you would look for there.
+
+   **Listen for.** A circulating drug could reduce division or increase cell death in the gut lining
+   or hair follicles. Radiation could damage DNA in healthy tissue within the exposed field near the
+   target.
 3. Explain how a T cell can recognize a tumor cell and still respond weakly.
    **Partial.** Slide 8 gives unchanged recognition and asks students to predict activity as
    inhibition weakens. Oral feedback explains the separate restraint. Students need not explain the
    original weak response themselves.
+
+   **Optional question for slide 8.** In the first panel, the T cell recognizes the tumor marker but
+   responds weakly. Trace both contacts and explain why its response stays weak.
+
+   **Listen for.** One contact lets the T cell recognize the tumor marker. PD-L1 on the tumor binds
+   PD-1 on the T cell and sends a separate inhibitory signal that limits the response.
 4. Compare tumor and healthy cell counts with and without treatment. Explain what they show about
    selectivity and what else you would measure.
    **Checked.** At 3 students write both count changes, the selectivity claim, and measurements to
@@ -774,6 +875,13 @@ nutrient response.
    **Partial.** Slides 3&#8211;4 introduce repression from 8 to 1, and 62&#8211;63 check that match.
    Slides 44&#8211;46 predict output from mechanism. Induction and positive-control matches remain
    untested live. Page 56 practices induction independently.
+
+   **Optional question for slide 46.** Match the change in output from A to B and from B to C to
+   induction or positive control. Which binding change supports each match?
+
+   **Listen for.** A to B fits induction. Allolactose reduces repressor binding, raising output from
+   off to basal. B to C fits positive control. CAP with cAMP binds and helps recruit RNA polymerase,
+   raising output from basal to strong.
 
 **Close.** Slide 69 restates shared transcription, Trp repression, Lac induction, CAP activation,
 and the limits of the 8-to-1 pattern. Individual lac conditions and the enzyme reporter are on
@@ -847,6 +955,14 @@ removal.
    **Partial.** Slide 7 explains precursor cleavage beside the completed diagrams, without an
    independent functional prediction. Slides 8&#8211;9 check dephosphorylation, released inorganic
    phosphate, and activity's dependence on the protein.
+
+   **Optional question for slide 7.** Equal amounts of two trypsinogen forms reach the small
+   intestine. One lacks a usable cleavage site. Where would the usual cut occur, and which would
+   digest more protein?
+
+   **Listen for.** Enteropeptidase releases the N-terminal activation peptide from the form it can
+   cut. The cut allows the active site to stabilize, so that form becomes trypsin and digests more
+   protein. The other remains an inactive precursor.
 3. Predict how losing a degradation tag affects protein amount when production stays the same.
    **Checked.** Slide 11 asks for a prediction before slide 12 shows recognition and degradation.
    With unchanged production, loss of a functional tag slows removal and raises intact target
@@ -882,10 +998,24 @@ muscle trait.
    **Partial.** Slides 4&#8211;7 distinguish division, differentiation, and morphogenesis. Learners
    identify specialization from protein expression and replace a redundant mesoderm example. Neither
    prompt elicits an explanation of increasing cell number or tissue rearrangement.
+
+   **Optional question for slide 6.** How can cleavage produce more cells without enlarging the
+   embryo? Describe how the cells are arranged once the blastula has a cavity.
+
+   **Listen for.** Cleavage subdivides the zygote into smaller cells, increasing cell number. The
+   blastula shows cells arranged around a cavity. The change in the embryo&#8217;s form illustrates
+   morphogenesis.
 2. Compare cytoplasmic determinants from the egg with inductive signals from neighboring cells.
    **Partial.** Slides 9&#8211;10 teach inherited maternal molecules and an external cue acting
    through a receptor. Oral retrieval identifies parts of each model and leaves students&#8217;
    comparison of the mechanisms untested.
+
+   **Optional question for slide 10.** If the neighbor never sends its cue, which expression
+   difference could still arise? Trace where the instruction comes from in each model.
+
+   **Listen for.** Unequal maternal RNA or protein inherited from the egg can still lead the
+   daughter cells to express different genes. In the induction model, the target gene stays off
+   without a neighbor&#8217;s cue to activate the receptor and relay.
 3. Use a lineage record to describe what a cell's descendants became. Propose a test for prior
    commitment.
    **Checked.** At 4 students identify skeletal muscle descendants and propose a commitment test.
@@ -899,6 +1029,12 @@ muscle trait.
    **Partial.** Slide 13 teaches fish axes without eliciting a tissue location. Slides 14&#8211;15
    check a comparison of equivalent precursors with and without the cue. Slide 16 applies induction
    to the newt.
+
+   **Optional question for slide 13.** Mark a patch just behind the head on the fish&#8217;s back
+   and another at the tip of its left pectoral fin. Describe both with axis terms.
+
+   **Listen for.** The first patch is dorsal and posterior to the head. The second is distal to the
+   fin&#8217;s attachment and on the fish&#8217;s own left side.
 
 **Close.** Slide 17 reinforces division, specialization, tissue shaping, egg determinants and
 induction, the distinction between fate and commitment, and the newt host contribution. MyoD's role
@@ -939,6 +1075,13 @@ claim.
    identify shape and an envelope or layer, plus the bacterial-host label. Page 60 adds genome
    classification in external practice.
 
+   **Optional question for slide 13.** A particle has 20 triangular faces and lacks a lipid layer.
+   Its record names an animal host and ribose as the genome&#8217;s sugar. Classify all four
+   features.
+
+   **Listen for.** The 20 faces identify an icosahedral capsid. The absence of a lipid layer makes
+   it nonenveloped. Ribose identifies an RNA genome, and the host group is animals.
+
 **Close.** Slide 16 returns to image limits. Slide 17 reinforces observation versus inference, the
 separate units and 400-fold and 50-fold spans, envelopes, and criteria for life. Capsid types and
 the four classification fields remain in the body of the lesson.
@@ -964,10 +1107,24 @@ and label the two information-copying steps that account for new retroviral RNA.
 1. Describe icosahedral capsid geometry. Use a model to count capsid protein subunits.
    **Partial.** Slides 4&#8211;6 teach geometry. At 7&#8211;8 students use the given 20 faces to
    find 80 triangles and 240 subunits. Unit 3 p. 61 separately checks edges and vertices.
+
+   **Optional question for slide 8.** The shell has 20 original triangular faces. How many edges and
+   corners do those faces make? Explain how sharing among faces changes each count.
+
+   **Listen for.** The original icosahedron has 30 edges and 12 corners. The 20 faces contribute 60
+   edge counts and 60 corner counts. Each edge belongs to two faces and each corner to five, so
+   divide by two and five respectively.
 2. Match claims about capsid shape, genome, and host to the evidence each needs.
    **Partial.** Slides 9&#8211;10 check that T=4 establishes capsid architecture. Students reject
    genome and host claims as unsupported. Naming separate positive evidence for each claim remains
    untested.
+
+   **Optional question for slide 9.** Suppose a classmate keeps the RNA genome and animal host
+   claims. What separate evidence would support each claim alongside the capsid image?
+
+   **Listen for.** A genome report documenting RNA supports the first claim. A host record
+   documenting infection in identified animal cells supports the second. The T=4 model supports the
+   shell geometry.
 3. Explain how retroviruses use RNA and reverse transcriptase in their life cycle.
    **Checked.** Slides 15&#8211;18 establish the production stage and reverse transcription. At 19
    students label particle RNA to DNA to new RNA, identify the template, and revise using the
@@ -1040,6 +1197,13 @@ and denominators, and use a published figure to compare adjacent age groups befo
    **Partial.** At 6 students use the March 2020 WHO pandemic statement to infer the cross-border
    parallel, keyed at 7. Slide 5 explicitly labels the invented origin route students are asked to
    identify.
+
+   **Optional question for slide 6.** A viewer says WHO confirmed the film&#8217;s ending. How would
+   you revise that claim using the 2020 pandemic statement and the 2025 origins assessment?
+
+   **Listen for.** WHO&#8217;s March 11, 2020 pandemic characterization supports a parallel in
+   geographic scale. The 2025 assessment leaves the exact origin of SARS-CoV-2 unresolved. The film
+   scripts its own origin for MEV-1.
 
 **Close.** Slide 13 closes live by asking for a claim and its limit. Slide 14 reinforces the
 invented MEV-1 route, WHO's 2025 uncertainty, the dated case denominator, and the limits of opinion.

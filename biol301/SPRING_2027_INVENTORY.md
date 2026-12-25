@@ -41,15 +41,17 @@ the level. Assigned reading follows OpenStax.
 The December 24 alignment review covers all 63 academic masters and 235 current objective
 bullets, up from 234 before the new A-site objective in 22D. The pass revised teaching in 55
 masters and adjusted the fit of existing figure activities in two others. See
-[OBJECTIVE_REVIEW.md](OBJECTIVE_REVIEW.md) for instructor findings by unit. Open
-`output/biol301_lecture_alignment.html` for the offline instructor reader and
-`output/biol301_visual_checks/index.html` for student practice. The
-[cAMP decay comparison](practice/READ_SIGNAL_DECAY.md) has its own standalone SVG.
+[OBJECTIVE_REVIEW.md](OBJECTIVE_REVIEW.md) for instructor findings by unit. Use the **Partial**
+filter in `output/biol301_lecture_alignment.html` to find the 77 optional questions with short
+keys from the unit reviews. Open `output/biol301_visual_checks/index.html` for 92 student exercises,
+including one standalone [cAMP decay comparison](practice/READ_SIGNAL_DECAY.md). Find 57 editable
+SVGs in `output/biol301_visual_checks/editable-figures.zip`.
 
-On Apr 15, carry the A-site question from 22C70 into 22D3-4. Students compare UGG, which recruits
-Trp-tRNA, with UAG, which recruits a release factor and ends the chain early. In 22D14-18, they
-use a fictional Glowzyme assay to judge activity under the tested conditions. In 22D19, they
-choose what to count in cells. The separate case on 22E3-4 uses division and death counts to
+On Apr 15, carry the A-site question from 22C70 into 22D3-4. The prediction and answer pictures
+keep the ribosome fixed as students compare a chain that adds Trp at UGG with one released
+after Ser at UAG. In 22D14-18, they use a fictional Glowzyme assay to judge activity under the
+tested conditions. In 22D19, they choose what to count in cells. The separate case on 22E3-4
+uses division and death counts to
 explain net growth. The 22D live block takes 17 minutes. Open `output/biol301_22d.html` for the short
 walkthrough.
 
@@ -69,20 +71,20 @@ under **Printable companions** in the local instructor calendar. The optional
 ## Open Lecture Content
 
 One authoritative set of Open Lecture Content spans 63 academic and ten writing masters. The 73
-masters contain 1,402 image placements, including 1,383 visible and 19 hidden. The academic decks
-account for 1,370 placements, including 1,351 visible and 19 hidden. The writing decks add 32
-visible placements. The placements include repeats and use 1,184 distinct asset hashes. The catalog
-has 1,305 evidence components and 101 hashes with multiple components. The 99-source snapshot,
-including the 26 logistics decks, has 3,361 physical slides and 1,532 image placements. The
+masters contain 1,403 image placements, including 1,384 visible and 19 hidden. The academic decks
+account for 1,371 placements, including 1,352 visible and 19 hidden. The writing decks add 32
+visible placements. The placements include repeats and use 1,185 distinct asset hashes. The catalog
+has 1,306 evidence components and 101 hashes with multiple components. The 99-source snapshot,
+including the 26 logistics decks, has 3,361 physical slides and 1,533 image placements. The
 placement reconciliation found no missing, unmatched, stale, or unresolved records.
 
 Each of the 73 decks has a Learning Objectives slide. All 63 academic decks and seven writing
 decks close with Key Takeaways. W4, W5, and W7 end with their own checklists. The local wording
 review is at `output/biol301_bookends.html`.
 
-The artwork collection includes 20 new lecture SVGs from the alignment pass. It now contains 179
-figure files in 205 placements, including one hidden placement, across 198 distinct slides in 46
-academic decks and 24 lecture days. It includes 175 drawn SVGs, three SVGs with embedded images,
+The artwork collection includes 21 new lecture SVGs from the alignment pass. It now contains 180
+figure files in 206 placements, including one hidden placement, across 199 distinct slides in 46
+academic decks and 24 lecture days. It includes 176 drawn SVGs, three SVGs with embedded images,
 and one retained transmission electron micrograph as a JPEG. Open `output/biol301_artwork/index.html`
 to see the figures, credits, and slide locations. Download the files from
 `output/biol301_artwork/editable-figures.zip`. The
