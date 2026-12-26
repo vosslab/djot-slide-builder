@@ -18,7 +18,7 @@ color-theme: genetics
 
 @body
 
-- Explain how fermentation regenerates NAD^+^ so glycolysis can continue.
+- Explain how fermentation returns NAD^+^ so glycolysis can continue.
 - Trace carbon atoms and electrons through alcohol and lactic acid fermentation.
 - Locate ATP production in the pathway from glucose to lactate or ethanol.
 - Use the electron route to distinguish fermentation from anaerobic respiration.
@@ -88,13 +88,13 @@ Ask for a claim and one observation before naming enzymes. Both products matched
 @body
 
 - 1 glucose (6 C) &#8594; 2 pyruvate (3 C each)
-- Oxidizing glyceraldehyde 3-phosphate (GAP) reduces NAD^+^ to NADH.
+- A three-carbon sugar (GAP) gives electrons to NAD^+^, making NADH.
 - When the chain can't recycle NAD^+^, *fermentation* can.
-- An organic acceptor takes electrons from NADH, restoring NAD^+^.
+- A carbon-containing molecule takes electrons from NADH, restoring NAD^+^.
 
 @speaker-notes
 
-Revisit the end of 12B. NADH and NAD^+^ are two forms of the carrier. Glycolysis can run without oxygen if NAD^+^ is recycled. Ask where the respiratory chain and fermentation each send the electrons. Recall the ATP investment and payoff from 11C.
+Revisit the end of 12B. NADH and NAD^+^ are two forms of the same electron carrier. Glycolysis can run without oxygen if NAD^+^ is returned. Ask where the respiratory chain and fermentation each send the electrons. Recall the ATP investment and payoff from 11C.
 
 === layout: one-panel
 
@@ -122,7 +122,7 @@ Give a minute to sketch or write both steps. Use the second minute to compare or
 | Glycolysis | 2 pyruvate | 2 NAD^+^ &#8594; 2 NADH | 2 net |
 | Lactate fermentation | 2 lactate | 2 NADH &#8594; 2 NAD^+^. Pyruvate accepts electrons. | 0 added |
 
-Pyruvate reduction stops. No other NAD^+^ recycling. What would restore GAP oxidation, NAD^+^ or ATP? Explain.
+Pyruvate cannot receive electrons. No other route returns NAD^+^. What would let GAP keep giving electrons, NAD^+^ or ATP? Explain.
 
 Predict glycolytic ATP output over time if you add neither.
 
@@ -132,7 +132,7 @@ Added NAD^+^ accepts electrons from GAP. Without it, NAD^+^ runs low, GAP oxidat
 
 @speaker-notes
 
-Use the third minute from the previous slide to check the table and revise the ATP location and both carrier arrows. Glycolysis makes ATP by substrate-level phosphorylation. A substrate transfers a phosphate directly to ADP. Lactate formation regenerates NAD^+^ as NADH donates electrons to pyruvate. The homolactic pathway shown releases no CO~2~.
+Use the third minute from the previous slide to check the table and revise the ATP location and both carrier arrows. Glycolysis makes ATP by transferring a phosphate directly to ADP. Biologists call this *substrate-level phosphorylation*. Lactate formation returns NAD^+^ as NADH gives electrons to pyruvate. The lactate pathway shown releases no CO~2~.
 
 Then give 20 seconds to choose an addition and predict the change in ATP output without it. Give 15 seconds to compare the broken arrow or explain it alone, then click. With pyruvate reduction blocked and no other recycling route, available NAD^+^ falls and NADH builds up. GAP oxidation slows, so less substrate reaches the glycolytic ATP-producing steps. Adding NAD^+^ can supply the missing reactant temporarily. ATP cannot accept the electrons in that reaction. Give 10 seconds to correct the NAD^+^ return arrow or the link to ATP output.
 
@@ -194,8 +194,8 @@ No O~2~. Which route is fermentation? Which is anaerobic respiration? Cite an ar
 => appear
 
 - *A. Fermentation.* NADH reduces acetaldehyde. 2 net ATP per glucose from glycolysis.
-- *B. Anaerobic respiration.* Chain ends at nitrate. H^+^ return drives ATP synthase.
-- *Aerobic respiration.* Chain ends at O~2~.
+- *B. Anaerobic respiration.* A chain ends at nitrate. H^+^ return drives ATP synthase.
+- *Aerobic respiration.* A chain ends at O~2~.
 
 @citation
 
@@ -205,9 +205,9 @@ Original BIOL 301 illustration. Johnson, _The Living World_, 3rd ed., sections 5
 
 Give students 20 seconds to write their choices. Take another 20 seconds to compare reasons with a partner or trace the arrows alone. Ask one student where the electrons end and another where the protons return. Click, then give students a moment to revise one reason.
 
-In A, reducing acetaldehyde to ethanol restores NAD^+^ so glycolysis can continue. The reduction adds no ATP. Lactate fermentation uses pyruvate as the acceptor instead. Both examples get 2 net ATP per glucose from glycolysis. In B, nitrate is the terminal acceptor. The chain builds a proton gradient across the cell membrane and proton return powers ATP synthase. The drawing groups the carriers and represents the gradient qualitatively.
+In A, acetaldehyde receives electrons from NADH and becomes ethanol. This returns NAD^+^ so glycolysis can continue. The electron transfer itself adds no ATP. Lactate fermentation uses pyruvate as the electron receiver instead. Both examples get 2 net ATP per glucose from glycolysis. In B, nitrate is the final electron receiver. The chain builds a proton gradient across the cell membrane and H^+^ return powers ATP synthase. The drawing groups the carriers and shows the gradient as a model.
 
-Contrast this with aerobic respiration in an animal cell, where the chain ends at O~2~. Recall 12B's rounded estimate of about 30 to 32 ATP equivalents per glucose. That includes about 26 to 28 from oxidative phosphorylation and 4 net ATP or GTP equivalents from direct phosphate transfer. The ATP yield depends on the shuttle used by glycolytic NADH and on coupling. The nitrate route has its own energetics.
+Contrast this with aerobic respiration in an animal cell, where the chain ends at O~2~. Recall 12B's estimate of about 30 to 32 ATP per glucose. About 4 come directly from glycolysis and the citric acid cycle. Most of the rest comes from the electron transport chain and ATP synthase. The exact estimate depends on how a cell transfers electrons from glycolysis into the mitochondrion. The nitrate route has its own ATP yield.
 
 On the next slide, have students apply the same ATP reasoning to a switch from lactate to alcohol fermentation. Practice page 23 asks what changes when the ethanol-forming reaction stops.
 

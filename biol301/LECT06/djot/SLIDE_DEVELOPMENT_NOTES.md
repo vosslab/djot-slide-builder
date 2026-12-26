@@ -107,6 +107,48 @@ remain editable and the slide retains Neil R. Voss's *Biology Problems* credit (
 
 ## [lect06c-cells_2-microscopy.djot](lect06c-cells_2-microscopy.djot)
 
+### Contrast and resolution
+
+Use the labeling slot on 06C13 and the two-microscope comparison on 06C24. The 52-minute
+block, Thursday graph, slide numbers and original microscopy images stay in place.
+
+- **06C13, student reasoning.** Each student writes two letters and a graph feature for each
+  choice (30 s). Poll, compare reasons with a neighbor or check alone (20 s), and poll again.
+  If students choose B twice, ask them to find a dip between two peaks in B.
+- **06C13, demonstration.** Use two clicks on the same slide after the second vote. Trace
+  A and B to show one peak rising from 40 to 90. Return to A and compare it with C. Both
+  reach 40, yet C shows two peaks. Students revise or defend one answer (10 s).
+- **06C14.** Students correct a claim about the pollen rim. A bright edge against a dark
+  background supports a claim about contrast. Ask what evidence would establish resolution.
+- **06C24.** Students decide what they can tell from spot count alone (15 s). Click for the
+  brightness readings. Have them explain which spot stands out more (10 s), then click to
+  check. The toy spot rises 60 above background and each college spot rises 25. Only the
+  college microscope resolves the pair. The independent exercise in
+  [READ_CONTRAST.md](../../practice/READ_CONTRAST.md) changes the background and asks
+  students to repair a lab report caption.
+
+The BIOL 301 course team drew `contrast-and-resolution.drawn.svg` for 06C13. The fields and
+center traces model the sum of two equal circular Gaussian spots at -50 and +50 nm.
+A and B use a width (standard deviation) of 65 nm. B scales A's signal above background by
+2.25, taking its peak from 40 to 90 display units. C uses 24 nm and scales its maximum to
+40, giving a central dip to about 9. Width here is a model parameter. The three images use
+the same uniform background, magnification and position axis. The exercise compares display
+contrast and visible separation in noiseless images. Improving the signal relative to noise
+can help distinguish real features. Display stretching alone cannot add a missing dip.
+[Nikon on specimen contrast](https://www.microscopyu.com/techniques/phase-contrast/specimen-contrast)
+and [Evident on two-point resolution](https://evidentscientific.com/en/microscope-resource/knowledge-hub/techniques/confocal/resolutionintro)
+give the optical context.
+
+Three teaching choices guide these checks. Pairing examples to isolate a feature follows
+Daniel L. Schwartz, Jessica M. Tsang and Kristen P. Blair, *The ABCs of How We Learn* (2016),
+chapter C, section II. The private vote, comparison and second vote adapt Elizabeth F.
+Barkley and Claire Howell Major, *Interactive Lecturing* (2018), chapter 2, "Asking Students
+Questions." Asking for the visible clue before an interpretation draws on Ron Ritchhart,
+Mark Church and Karin Morrison, *Making Thinking Visible* (2011), "See-Think-Wonder," steps
+2 and 3. The choice of stimuli and timing is a course design judgment.
+
+### Microscopy methods and images
+
 - **Confocal Microscopy Uses a Pinhole (06C19).** Take 25 seconds to predict how a wider opening
   affects blur at fixed focus and use points A, B, and C in the specimen schematic to explain
   the prediction. The click reveals that more light from A and C outside the outlined slice

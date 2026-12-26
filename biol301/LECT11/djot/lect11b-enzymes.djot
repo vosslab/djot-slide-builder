@@ -783,7 +783,7 @@ Use reaction rates to classify inhibition.
 
 ![A regulatory ligand binds at a separate site from the enzyme active site](assets/lect11b-enzymes/allosteric-site.drawn.svg)
 
-Ligand binds at regulatory site &#8594; activity changes at active site
+A molecule binds at a regulatory site &#8594; activity changes at the active site
 
 === layout: big-image
 
@@ -807,15 +807,17 @@ Point to the two occupied pockets in the right panel. In this model, the substra
 
 @caption
 
-Both lower the maximum rate. Which changes the apparent K~m~?
+In which panel do both curves reach half their own maximum at the same substrate concentration?
 
 @speaker-notes
 
-These are calculated examples. Give students a few seconds to pick a panel and trace their evidence to the substrate axis. Start with each curve's own maximum rate. The control approaches 100 µM/min, so its half-max rate is 50. Both inhibitor curves approach 60 µM/min, so their half-max rate is 30. Trace each marker down. The control and pure noncompetitive curves both reach their own half-max rates at 1 µM substrate. The mixed example reaches its half-max rate at 2 µM.
+These are calculated examples. First find each curve's top rate. The control approaches 100 µM/min, so half is 50. Both inhibited curves approach 60 µM/min, so half is 30. Trace from that rate to the curve and down to the substrate axis. The control and left inhibited curve both reach half at 1 µM substrate. The right inhibited curve reaches half at 2 µM.
 
-In the simple reversible model, a pure noncompetitive inhibitor binds free enzyme (E) and enzyme with substrate (ES) with equal affinity. The inhibitor-bound complex cannot make product in this model. The apparent maximum rate falls while the apparent K~m~ stays the same. With mixed inhibition the affinities differ. Stronger inhibitor binding to E shifts apparent K~m~ higher, as shown here. Stronger binding to ES shifts it lower. The binding diagram alone does not tell us these affinities.
+Give students a few seconds to choose a panel and trace the evidence. In the left panel, the maximum rate drops, but the concentration needed to reach half that rate stays the same. This is *pure noncompetitive inhibition*. In the right panel, that concentration changes too. This is an example of *mixed inhibition*. The binding picture shows that an inhibitor can bind at a separate site. The rate curves tell us which pattern it has.
 
-The distinction is longstanding. The 1981 International Union of Biochemistry recommendations called the equal-constants case of mixed inhibition pure noncompetitive. Terminology can vary across introductory texts.
+Introduce the symbols after reading the graph. V~max~ is the maximum rate. K~m~ is the substrate concentration at half that rate in this model.
+
+Optional detail. In the pure case, the inhibitor binds equally well whether or not the enzyme already holds substrate. If the inhibitor binds both forms but favors one, the concentration needed to reach half the maximum changes. The International Union of Biochemistry described this distinction in 1981.
 
 === layout: two-panels
 

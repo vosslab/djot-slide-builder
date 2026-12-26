@@ -23,8 +23,8 @@ Set up AV.
 @body
 
 - Trace pyruvate through acetyl-CoA into the citric acid cycle.
-- Count CO~2~, NADH, FADH~2~, and ATP or GTP made per glucose before electron transport.
-- Explain how electron transport builds an H^+^ gradient that drives ATP synthase.
+- Count CO~2~, electron carriers, and direct ATP or GTP made per glucose before electron transport.
+- Explain how electron transport builds an H^+^ gradient that ATP synthase uses to make ATP.
 - Distinguish a chain block from an H^+^ leak. Use O~2~ consumption, the H^+^ gradient, and ATP output.
 
 @citation
@@ -60,7 +60,7 @@ Give students 30 seconds to write or type the ID and value. Collect X and 115. O
 
 === layout: section
 
-# Count Carbon, Carriers, And ATP
+# Count Carbon, Electron Carriers, And ATP
 
 === layout: one-panel
 
@@ -101,7 +101,7 @@ Give 25 seconds to draw, then 15 to compare with a partner or check that carbon 
 @body
 
 {table-style=standard}
-| Stage and basis | Carbon products | Reduced carriers | Direct gain |
+| Stage and basis | Carbon products | Electron carriers | Direct gain |
 | --- | --- | --- | --- |
 | Glycolysis, 1 glucose | 2 pyruvate | 2 NADH | 2 net ATP |
 | Oxidation, 1 pyruvate | 1 acetyl-CoA + 1 CO~2~ | 1 NADH | 0 |
@@ -115,7 +115,7 @@ Double the pyruvate and cycle rows. *6 CO~2~, 10 NADH, 2 FADH~2~, 4 direct ATP e
 
 @speaker-notes
 
-Give 30 seconds to write all four totals, then 15 seconds to compare which rows scale or to double-check the units alone. Reveal the totals. Each of the two pyruvates makes an acetyl group, so pyruvate oxidation happens twice and there are two turns. Have students take 15 seconds to correct a total by naming its contributing rows. CO~2~ is 2 from pyruvate oxidation plus 4 from the two turns. NADH is 2 plus 2 plus 6. Both FADH~2~ come from the cycle. Direct yield is 2 net ATP from glycolysis plus 2 ATP or GTP from the cycle. If a total includes ATP made later, circle the column that tracks electrons and underline the direct gain. Succinate dehydrogenase's bound FAD accepts electrons. Energy from a pathway intermediate powers ATP or GTP production by substrate-level phosphorylation. In animal cells, glycolysis is in the cytosol. Pyruvate oxidation and most cycle reactions occur in the mitochondrial matrix. Hand the two kinds of reduced carriers to the chain next.
+Give 30 seconds to write all four totals, then 15 seconds to compare which rows scale or to double-check the units alone. Reveal the totals. Each of the two pyruvates makes an acetyl group, so pyruvate oxidation happens twice and there are two turns. Have students take 15 seconds to correct a total by naming its contributing rows. CO~2~ is 2 from pyruvate oxidation plus 4 from the two turns. NADH is 2 plus 2 plus 6. Both FADH~2~ come from the cycle. Direct yield is 2 net ATP from glycolysis plus 2 ATP or GTP from the cycle. If a total includes ATP made later, circle the column that tracks electrons and underline the direct gain. NADH and FADH~2~ carry high-energy electrons to the chain. In animal cells, glycolysis is in the cytosol. Pyruvate oxidation and most cycle reactions occur in the mitochondrial matrix. Hand the two kinds of electron carriers to the chain next.
 
 === layout: section
 
@@ -133,11 +133,11 @@ Give 30 seconds to write all four totals, then 15 seconds to compare which rows 
 
 - *09C, plant cell* &nbsp; H^+^ returns through a cotransporter. Sucrose moves uphill.
 - *Mitochondrion* &nbsp; H^+^ returns to the matrix through ATP synthase. ATP forms.
-- *Electrochemical gradient* &nbsp; H^+^ concentration and charge differences favor return.
+- *H^+^ gradient* &nbsp; H^+^ is more concentrated outside the matrix and tends to flow back in.
 
 @speaker-notes
 
-Draw the downhill arrow from 09C's Proton Pump And The H+ Gradient and Proton-Powered Sucrose Cotransport. Ask students to name the compartment with more H^+^ and where the protons return. In the plant cell, an ATP-powered pump built the gradient. Here electron transfer releases the energy to build it. The matrix is more negative and less acidic. Chemiosmosis uses the gradient to drive work. Here ATP synthase uses it to combine ADP with inorganic phosphate.
+Draw the downhill arrow from 09C's Proton Pump And The H+ Gradient and Proton-Powered Sucrose Cotransport. Ask students to name the compartment with more H^+^ and where the protons return. In the plant cell, an ATP-powered pump built the gradient. Here electron transfer provides the energy to build it. The matrix is less positive and less acidic. The term *electrochemical gradient* includes both the concentration and charge differences. Here ATP synthase uses the downhill return to join ADP to phosphate.
 
 === layout: one-panel
 
@@ -163,7 +163,7 @@ Original BIOL 301 course illustration.
 
 Wait 25 seconds for students to trace both routes. Ask them to point to the skipped pump and compare with a neighbor or check their own trace before revealing the answer. Invite viewers to pause the recording here.
 
-Trace electrons from NADH to Complex I and from succinate through bound FAD in Complex II. Both routes pass through coenzyme Q, Complex III, cytochrome c, and Complex IV. Oxygen accepts electrons and protons to form water. Complexes I, III, and IV pump protons into the intermembrane space. Complex II transfers electrons without pumping. Oxidative phosphorylation couples electron transport to ATP synthesis through the gradient. ATP synthase makes the ATP. Oxidizing NADH frees NAD^+^ for reuse. Shuttles move reducing equivalents from cytosolic NADH into mitochondria. The ATP yield depends on which shuttle is used. ATP demand changes how much ADP is available and can change respiration rate. Connect this regulation to 11B and assigned section 7.7.
+Trace electrons from NADH to Complex I and from succinate through Complex II. Both routes pass through coenzyme Q, Complex III, cytochrome c, and Complex IV. Oxygen accepts electrons and H^+^ to form water. Complexes I, III, and IV pump H^+^ into the intermembrane space. Complex II passes electrons onward without pumping. This use of electron transport and a proton gradient to make ATP is called *oxidative phosphorylation*. ATP synthase makes the ATP. NADH becomes NAD^+^ again and can be reused. The 30 to 32 ATP estimate later in the deck varies because cells handle glycolysis NADH differently. The names of those transfer routes are optional details.
 
 Carry the distinction between the two kinds of arrows into the next slide. Let students predict the effects of the new return path.
 
@@ -211,21 +211,21 @@ The model gives two possible faults. Here, low ATP plus continued oxygen use sup
 
 === layout: one-panel
 
-# *Where Can The Energy Go?*
+# *Estimate ATP From The Proton Count*
 
 @body
 
 ![Per electron pair, NADH drives pumping of 10 protons and succinate drives pumping of 6. Groups of four represent about one exported ATP each, giving about 2.5 ATP from NADH or 1.5 from succinate.](assets/lect12b-respiration/drawn/atp-accounting.drawn.svg)
 
-About 4 H^+^ equivalents per exported ATP, including transport.
+About 4 H^+^ per ATP covers both making and transporting ATP.
 
 How much less ATP does skipping Complex I yield per electron pair?
 
-Same fuel oxidized, more leak. What happens to ATP yield? How would you test for more heat?
+Same amount of fuel used, more protons leak back. What happens to ATP yield? How would you test for more heat?
 
 @speaker-notes
 
-Give students 20 seconds to compare the rows and predict the effect of a leak. Ask someone to point to the group of four that disappears when electrons enter at II. Complex I pumps four H^+^ per electron pair. Skipping I lowers the estimated yield by about one ATP per pair (2.5 versus 1.5). These are average yields. In vertebrate mitochondria, the synthase uses 8 H^+^ per 3 ATP. Phosphate import and ATP/ADP exchange together add about one H^+^ equivalent of gradient energy per ATP, for a total rounded to four.
+Give students 20 seconds to compare the rows and predict the effect of a leak. Ask someone to point to the group of four that disappears when electrons enter at II. Complex I pumps four H^+^ per electron pair. Skipping I lowers the estimated yield by about one ATP per pair, from about 2.5 to about 1.5. These are average yields, so treat them as estimates. Instructor detail: in vertebrate mitochondria, ATP synthase uses 8 H^+^ per 3 ATP. Moving phosphate in and ATP out costs additional gradient energy. Together these costs round to about four H^+^ per ATP available to the cell.
 
 With matched fuel oxidation and more leak, less gradient energy is captured in ATP and more can dissipate as heat. Measure heat directly or work out an energy balance. O~2~ use tracks respiration in this model. Heat output cannot be inferred from either ATP or O~2~ use alone, and the oxygen-use response to a leak can vary. Recall 10B's bear. Heat can warm the body. Brown fat makes use of this bypass.
 
@@ -548,13 +548,15 @@ The coordinates capture one state with the inhibitor IF~1~ bound. The cutaway hi
 
 ![Per electron pair, NADH entry drives 10 pumped protons and succinate entry via bound FAD drives 6. Each complete group of four represents the estimated energy cost of one exported ATP. The groups show about 2.5 ATP from NADH and 1.5 from succinate.](assets/lect12b-respiration/drawn/atp-accounting.drawn.svg)
 
-About 4 H^+^ equivalents per exported ATP, including ATP synthase and transport.
+*Per glucose* &nbsp; 4 made directly + about 28 from electron transport = *32 ATP*
+
+If electrons from both NADH made in glycolysis skip pump I &rarr; about *30 ATP*
 
 @speaker-notes
 
 Ask which pump accounts for the four-proton difference. NADH enters at I, which contributes four. Succinate transfers electrons through bound FAD at II, bypassing I. Complex II pumps none. Both electron pairs drive four at III and two at IV. Count the groups of four, then the half group. The fractional ATP numbers are average yields across many electron pairs.
 
-In vertebrate mitochondria, eight protons pass through the synthase rotor in a full turn, yielding three ATP. That's 8/3 H^+^ per ATP at the synthase. Phosphate import uses the pH difference. Exchanging matrix ATP for cytosolic ADP uses the membrane voltage. Together these transport steps cost about one additional H^+^ equivalent per exported ATP. One equivalent is the gradient energy associated with one proton moving downhill. The total is about 3.7, rounded to 4 in this model. Transport is already included when we divide by four.
+Optional detail. In vertebrate mitochondria, eight protons pass through the synthase rotor in a full turn, yielding three ATP. That's 8/3 H^+^ per ATP at the synthase. Phosphate import uses the pH difference. Exchanging matrix ATP for cytosolic ADP uses the membrane voltage. Together these transport steps cost about one additional H^+^ equivalent per exported ATP. One equivalent is the gradient energy associated with one proton moving downhill. The total is about 3.7, rounded to 4 in this model. Transport is already included when we divide by four.
 
 Return to the carrier tally per glucose. If all 10 NADH electron pairs enter at Complex I, 10 x 2.5 plus 2 x 1.5 gives about 28 ATP by oxidative phosphorylation. Add 4 net ATP or GTP equivalents from direct phosphate transfer for about 32 ATP equivalents. If the two cytosolic NADH electron pairs enter at coenzyme Q through a shuttle, each gives about 1.5 instead of 2.5, for about 30 ATP equivalents total. Actual yield varies with the shuttle and coupling, including proton leak. Use the two totals to practice tracking which carriers enter where.
 

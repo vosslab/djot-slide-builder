@@ -254,7 +254,7 @@ Original BIOL 301 course illustration.
 
 ![The left panel shows substrate binding the active site. In the middle, an inhibitor occupies the active site. On the right, an inhibitor binds at a separate site.](repo:biol301/LECT11/djot/assets/lect11b-enzymes/inhibitor-comparison.drawn.svg)
 
-Which panel shows separate-site binding? What rate evidence would support *pure noncompetitive* inhibition?
+Where can both molecules bind at once? What two clues on a rate graph would show pure noncompetitive inhibition?
 
 @citation
 
@@ -262,9 +262,9 @@ Original BIOL 301 course illustration.
 
 @speaker-notes
 
-Give 20 seconds to write the panel and two features of an initial-rate curve. Give 10 seconds to compare or self-check. The right panel shows a separate binding site. To support pure noncompetitive inhibition, compare initial rates across substrate concentrations, with and without a fixed inhibitor concentration. Look for a lower maximum rate and the same substrate concentration at half of each curve's own maximum (apparent K~m~). Have students revise their answer with both clues.
+Give 20 seconds to write the panel and two features of an initial-rate curve. Give 10 seconds to compare or self-check. The right panel shows a separate binding site. Compare rates across substrate concentrations, with and without a fixed inhibitor concentration. Look for a lower top rate and the same substrate concentration at half of each curve's own top rate. Have students revise their answer with both clues.
 
-In the simple reversible model, the inhibitor binds free enzyme and the enzyme–substrate complex equally well in pure noncompetitive inhibition. With mixed inhibition and unequal binding affinities, the maximum rate falls and apparent K~m~ can shift either way. The binding diagram gives the location. Use the rate curves to distinguish the two patterns.
+Name that pattern *pure noncompetitive* after the evidence is visible. The graph's top rate is V~max~. The substrate concentration at half that rate is K~m~. If this concentration also changes, the curves show a mixed pattern in our model. The binding diagram tells students where the inhibitor can bind. The rate curves distinguish the two patterns. Equal binding to free enzyme and enzyme already holding substrate is an optional molecular definition of the pure case.
 
 === layout: one-panel
 
@@ -369,15 +369,15 @@ H^+^ pumped per electron pair
 | NADH via I | 4 | 4 | 2 | 10 |
 | Succinate via bound FAD at II | 0 | 4 | 2 | 6 |
 
-About 4 H^+^ equivalents per exported ATP, including ATP synthase and transport.
+About 4 H^+^ worth of gradient energy per ATP delivered outside the mitochondrion.
 
 10 / 4 &asymp; *2.5 ATP* &nbsp; · &nbsp; 6 / 4 &asymp; *1.5 ATP*
 
 @speaker-notes
 
-Ask which complex accounts for the four-proton difference. NADH supplies an electron pair to complex I. Succinate supplies an electron pair through bound FAD at complex II, which pumps no protons. Both routes pump four at III and two at IV. Divide each total by the estimated cost. These are average ATP yields per electron pair.
+Ask which complex accounts for the four-proton difference. NADH enters at complex I. Succinate enters at complex II, which does not pump protons. Both routes pump four at III and two at IV. Count the dots, then divide each total by four. These are average yields, not counts from one molecule.
 
-In vertebrate mitochondria, a full turn of the ATP synthase rotor passes eight protons and makes three ATP. That is 8/3 H^+^ per ATP at the synthase. Phosphate import uses the pH difference, and exchange of matrix ATP for cytosolic ADP uses the membrane voltage. Together they cost about one additional H^+^ equivalent, the energy of one proton moving down its electrochemical gradient. The total is about 3.7 equivalents. Round to 4 for this classroom calculation.
+For this classroom calculation, making and exporting one ATP costs energy equal to moving about four protons down the gradient. The detailed accounting includes ATP synthase and moving ATP, ADP and phosphate across the membrane. Use the rounded four to explain 10 / 4 = 2.5 and 6 / 4 = 1.5. The rotor and transport details are useful later, after students can follow the two electron routes.
 
 === layout: one-panel
 

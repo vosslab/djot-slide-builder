@@ -18,9 +18,9 @@ color-theme: genetics
 
 @body
 
-- Choose a method by resolution and whether live imaging is needed.
-- Compare what light microscopy, SEM, and TEM show.
-- Explain what confocal and super-resolution add to light microscopy.
+- Distinguish contrast from resolution.
+- Choose a light or electron microscope based on detail and whether cells must stay alive.
+- Explain how light microscopes can show one layer or separate close pairs.
 - Identify shared cell features. Distinguish prokaryotes from eukaryotes.
 - Describe the plasma membrane's structure and what it controls.
 
@@ -60,8 +60,10 @@ Read the light-microscopy range as conventional. Later we will see how specializ
 @body
 
 - *Magnification* = image size / actual size
-- *Resolution* = smallest gap between points you can tell apart
-- *Contrast* = visible differences within the sample
+- *Contrast* &rarr; How much does a feature stand out from its background?
+- *Resolution* &rarr; How close can two points be and still look separate?
+
+1 micrometer (&micro;m) = 1,000 nanometers (nm)
 
 === layout: one-panel
 
@@ -76,7 +78,7 @@ Read the light-microscopy range as conventional. Later we will see how specializ
 | --- | --- | --- |
 | A | Live-cell light image | 200 nm |
 | B | A enlarged on screen | 200 nm |
-| C | Electron image, comparable fixed specimen | 10 nm |
+| C | Electron image of a preserved (fixed) sample | 10 nm |
 
 Which image separates the pair? Which could track motion across frames? Why?
 
@@ -129,7 +131,7 @@ Sources: Bob Blaylock, _Saccharomyces cerevisiae_ live light micrograph, [Wikime
 6 of 10 spaces &rarr; 0.6 &times; 11 &micro;m &asymp; 6.6 &micro;m
 
 - Ruler &rarr; width
-- Resolution &rarr; separable detail
+- Resolution &rarr; can you see two points?
 - Frames over time &rarr; motion
 
 @speaker-notes
@@ -166,13 +168,33 @@ OpenStax, _Biology 2e_, fig. 4.2a, CC BY-NC-SA 4.0; photograph by GcG, public do
 
 === layout: one-panel
 
-# *Labeling Samples*
+# Most Contrast? Two Spots?
 
 @body
 
-- *Stains and labels* increase contrast.
-- Better contrast helps features stand out.
-- Conventional light microscopy &rarr; about 200 nm lateral resolution
+![Same two labels 100 nm apart. A has a broad peak 40 units above background. B has a broad peak of 90. C has two peaks of 40 with a dip to 9 between them.](assets/lect06c-cells_2-microscopy/contrast-and-resolution.drawn.svg)
+
+*30 s* &nbsp; Write two letters. Give a graph clue for each.
+
+=> appear
+*A to B* &nbsp; More contrast. One peak rises from 40 to 90.
+
+=> appear
+*A to C* &nbsp; Less blur. Two peaks at 40 with a dip between.
+
+@speaker-notes
+
+Imagine two tiny glowing tags on a cell. Each tag is a fluorescent label. Each image shows the same pair at the same size, against the same background. Run a finger from one white triangle to the other. The graph shows how much brighter each point is than the background. A high point on the graph is a peak. For a spoken version, read the image description.
+
+Which view has the greatest contrast? Which shows the two tags separately? You may use the same letter twice. Give everyone 30 seconds to write both choices and one clue for each. Poll both letters. Give 20 seconds to compare reasons with a neighbor or check alone. Poll again before either click.
+
+First click. Trace A and B from left to right. B stands out most against the same background. The peak gets taller but stays one peak. If students picked B twice, ask where they see a dip in B.
+
+Second click. Return to A and follow the 40 mark across to C. The height stays the same. In C each tag makes a smaller blur, so we can see two peaks with a dip between them. Only C resolves the pair. Give 10 seconds to revise or defend one choice using a feature of its graph.
+
+A stain can make a cell stand out from the background. Increasing contrast can also bring out details that were faint in a recorded image. Here the original graph has only one peak. Turning up the display contrast cannot split it into two.
+
+Optional detail. A conventional light microscope can typically separate points about 200 nm apart side by side. Noise and how finely we record the image also affect what we see.
 
 === layout: one-panel
 # Light Microscopy Methods
@@ -181,11 +203,15 @@ OpenStax, _Biology 2e_, fig. 4.2a, CC BY-NC-SA 4.0; photograph by GcG, public do
 
 ![Matched rows of brightfield, differential interference contrast, and confocal views of pollen and spores, with original 10 micrometer scale bars](assets/lect06c-cells_2-microscopy/method-brightfield-dic-confocal-2025.jpg)
 
-Compare the same specimen across each row. Original scale bars, 10 &micro;m.
+*Row 2.* "The rim is brighter, so resolution is better." Fix this claim. Bars, 10 &micro;m.
 
 @citation
 
 Jaramillo, Punyasena et al., 2025, fig. 1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://doi.org/10.1002/ppp3.70073).
+
+@speaker-notes
+
+Point to the bumps on the upper edge of the pollen grain in row 2. Compare the first column (light passing through the sample) with the third (one layer seen with a confocal microscope). Give 10 seconds to write a replacement sentence. Hear one before offering this example. The bright rim stands out against the dark background in the third image. That shows contrast. To compare resolution, we could test which microscope separates two dots a known distance apart.
 
 === layout: two-panels
 
@@ -193,8 +219,8 @@ Jaramillo, Punyasena et al., 2025, fig. 1, [CC BY 4.0](https://creativecommons.o
 
 @left
 
-- Gram-positive _Staphylococcus aureus_ cocci
-- Gram-stained Gram-negative _Haemophilus aegyptius_ rods
+- Round cells (cocci) &rarr; _Staphylococcus aureus_
+- Rod-shaped cells &rarr; _Haemophilus aegyptius_
 
 What differs between the stained preparations?
 
@@ -210,16 +236,16 @@ Richard Facklam via OpenStax Microbiology, CC BY 4.0, [source](https://commons.w
 
 @speaker-notes
 
-Staining increases contrast so cell shapes and arrangements are easier to distinguish. These images show different organisms and are not a matched before/after pair. Staining does not increase the microscope's resolving power.
+The Gram stain adds contrast. Look for round cells in clusters and small rods. The round cells here are Gram-positive and the rods are Gram-negative. We will return to what those stain colors tell us about cell walls. These images show different organisms and are not a matched before/after pair. Staining does not increase the microscope's resolving power.
 
 === layout: two-panels
 
-# Phase Contrast and Nomarski DIC
+# Two Ways to Make Edges Stand Out
 
 @left
 
-- Phase contrast &rarr; SF9 cells
-- DIC &rarr; pollen and spores
+- Phase contrast &rarr; insect cells
+- Differential interference contrast (DIC) &rarr; pollen and spores
 
 Compare edges and internal details.
 
@@ -237,7 +263,7 @@ Phase: Rudman; DIC: Jaramillo et al. CC BY 4.0.
 
 Phase: G Lens Microscopist (Lara Rudman), CC BY 4.0: https://commons.wikimedia.org/wiki/File:SF9_Cells_phase_contrast_Lara_Rudman.jpg. DIC: Jaramillo et al., 2025, CC BY 4.0: https://doi.org/10.1002/ppp3.70073.
 
-The DIC images make the edges look shadowed on one side. That 3D appearance comes from the optics. The phase-contrast photo shows a separate cell sample.
+Both methods turn differences in how light travels through a sample into differences in brightness. The DIC images make the edges look shadowed on one side. That 3D appearance comes from the optics. The phase-contrast photo shows a separate cell sample.
 
 === layout: two-panels
 
@@ -246,7 +272,7 @@ The DIC images make the edges look shadowed on one side. That 3D appearance come
 @left
 
 - Selected structures glow against a dark background.
-- Display colors mark label signals.
+- Each color marks a different fluorescent label.
 - No scale bar in the source.
 
 What would identify the green structures?
@@ -268,19 +294,22 @@ Different labels let you tell selected structures apart in the same cell. The di
 
 @body
 
-- Confocal and deconvolution &rarr; less out-of-focus blur in 3D samples
-- Fluorescent labels &rarr; contrast for selected structures
+- *Confocal microscope* &rarr; see one thin layer at a time.
+- A tiny opening (pinhole) blocks much of the light from other layers.
+- Stack images of many layers to build a 3D view.
 
 @speaker-notes
 
-Confocal rejects some out-of-focus light at acquisition. Deconvolution uses computation to reduce out-of-focus blur in an image. Labels help selected components stand out from their surroundings.
+Think of focusing on one page in a stack of transparent pages. We want the letters on that page to stand out. Fluorescent labels mark particular structures. The pinhole cuts down the glow from above and below the layer we want.
+
+Optional detail. Software can also reduce blur after we record the image. One such method is called deconvolution.
 
 === layout: one-plus-two-panels
 # Confocal Microscopy Uses a Pinhole
 
 @left
 
-Confocal pinhole rejects out-of-focus light.
+The pinhole blocks some out-of-focus light.
 
 Same focus, wider pinhole. More blur or less?
 
@@ -382,17 +411,17 @@ Take 45 seconds to point from the upper-left slice to the leftmost M6 circle, th
 
 @left
 
-Fluorescent labels *100 nm apart* in one focal plane.
+Two glowing labels *100 nm apart* in the same layer.
 
-*Modeled in-plane limits*
+*Closest pair each can separate*
 
-- *A.* Pinhole confocal (180 nm)
+- *A.* Confocal (180 nm)
 - *B.* Super-resolution (50 nm)
 
 What does A's pinhole do? Which resolves the pair? Use the limits.
 
 => appear
-*A's pinhole* reduces off-plane light. A &rarr; one peak (100 nm &lt; 180 nm). *B* &rarr; two peaks (100 nm &gt; 50 nm).
+*A* cuts blur from other layers. A &rarr; one peak (100 nm &lt; 180 nm). *B* &rarr; two peaks (100 nm &gt; 50 nm).
 
 @top-right
 
@@ -405,9 +434,11 @@ What does A's pinhole do? Which resolves the pair? Use the limits.
 
 @speaker-notes
 
+Tell students that super-resolution methods let us distinguish labels closer together than a conventional light microscope usually allows. A smaller distance means finer detail. In this example, the pinhole helps us see one layer, but both labels lie in that layer. Can we tell them apart?
+
 Give 20 seconds to explain what the pinhole does and which setup resolves the pair. Take 15 seconds to compare with a partner or explain both answers alone. Click for the answer and again for the diagram. Trace the single peak in A and the two peaks in B. Give students 10 seconds to revise one explanation using the 100 nm separation.
 
-These limits apply to the two example setups. Confocal sectioning suppresses light from other depths. Setup A cannot resolve this pair under the stated conditions. The sketch shows in-plane profiles on the same position scale. Actual resolving power depends on instrument settings, the sample, and signal quality. An instrument can offer optical sectioning and improved in-plane resolution together. The kidney cell photo is a separate experiment and supplies none of the numbers for the model.
+The numbers apply to these two setups. A microscope can combine both abilities. The kidney cell photo shows a super-resolution method called STED. The numbers for the model are independent of that photo.
 
 @citation
 
@@ -415,23 +446,35 @@ Separate STED example, 33 &micro;m image width. [Alison Dun, ESRIC, CC BY 4.0](h
 
 === layout: two-panels
 
-# Toy Microscope
+# Two Microscopes at 400&times;
 
 @left
 
-A toy microscope gives nearly the same magnification as a college microscope. What's the main reason the college microscope costs more?
+*Same test slide* &nbsp; Dots 250 nm apart.
 
-- A) The toy microscope has less precise focus control.
-- B) It magnifies well but has low resolution and poor image quality.
-- C) The college microscope produces greater contrast.
-- D) The toy microscope usually uses a different light wavelength.
+- *Toy* &rarr; one spot
+- *College* &rarr; two spots
+
+Which resolves the pair? Which has greater contrast?
+
+*15 s* &nbsp; Write what you know and what you need to measure.
 
 @right
 
 ![Drawing of a toy light microscope.](assets/lect06c-cells_2-microscopy/toy-microscope.drawn.svg)
 
 => appear
-[Answer\: B]{color=red}
+*Brightness* &nbsp; Toy 70. College 35. Both backgrounds 10.
+
+=> appear
+*Toy* has more contrast. *College* resolves the pair.
+
+@speaker-notes
+
+These are simulated observations. Give 15 seconds to write an answer. Ask someone to name the missing measurements before the first click. We need spot and background brightness for both images. Counting spots alone cannot rank contrast.
+
+Click for the measurements. Each value is the peak brightness of a spot on the same scale. Give 10 seconds to choose a microscope for contrast and explain with numbers. Hear one answer before the second click. The toy spot rises 60 above the background. Each college spot rises 25. Ask students to finish both claims again. This test checks just one spacing.
+
 === layout: section
 
 # Electron Microscopes
@@ -455,8 +498,8 @@ Two EM views of subcellular structure
 
 @left
 
-- *Stained tissue sections* &rarr; cell ultrastructure
-- *Vitrified samples* &rarr; cryo-EM
+- *Thin, stained slices* &rarr; membranes and organelles
+- *Cryo-EM* &rarr; samples frozen very quickly
 - Finer detail than conventional light microscopy
 
 @right
@@ -465,7 +508,9 @@ Two EM views of subcellular structure
 
 @speaker-notes
 
-Electrons must pass through a thin specimen. A conventional biological TEM preparation can use a fixed, resin-embedded thin section with heavy-metal stain to show membranes and organelles. Cryo-EM rapidly freezes water into glass-like ice, preserving the hydrated specimen. Cryo methods can image cell ultrastructure in thin samples or reconstruct a purified protein from many views of separate copies. Nakane et al. (2020) reconstructed apoferritin at 0.122 nm resolution. That number describes the reconstructed map of that sample. The electron wavelength, optics, specimen thickness, beam damage, and signal constrain usable detail. Ask which method could show movement in a living cell.
+Electrons must pass through a thin sample. A stain containing heavy atoms makes some structures stand out. In cryo-electron microscopy (cryo-EM), the water freezes so fast that it forms glass-like ice. This helps preserve the cell or protein. Can we use either preparation to see a living cell move?
+
+Optional example. Researchers combined views of many copies of one protein, apoferritin, to build a 3D model. The 0.122 nm resolution reported by Nakane and colleagues (2020) describes that particular reconstruction.
 
 === layout: one-panel
 # Label the Electron Microscope
@@ -515,9 +560,9 @@ Pause for students to identify the components along the electron path. Reveal th
 
 @body
 
-![Schematic. Conventional light gives one peak for labels 100 nm apart. The STED model gives two peaks at the same spacing. In a separate MINFLUX DNA-origami experiment, two label clusters were distinguished 6 nm apart with about 1 nm precision for individual position estimates.](assets/lect06c-cells_2-microscopy/optical-resolution-and-localization.drawn.svg)
+![Schematic. Conventional light gives one peak for labels 100 nm apart. The STED model gives two peaks at the same spacing. In a separate experiment, MINFLUX finds two groups of dots 6 nm apart. Repeated measurements of each label vary by about 1 nm.](assets/lect06c-cells_2-microscopy/optical-resolution-and-localization.drawn.svg)
 
-Where do you see evidence for two labels? What does &asymp;1 nm describe?
+Which views show two labels? What do the 6 nm and 1 nm numbers measure?
 
 @citation
 
@@ -525,9 +570,11 @@ BIOL 301 schematic. MINFLUX example: [Balzarotti et al. (2017)](https://doi.org/
 
 @speaker-notes
 
-Give 20 seconds to find the two peaks in STED and the two clouds of estimates in MINFLUX. Ask which distance compares two labels and which describes repeat estimates of one label's position. The first two panels model the same 100 nm pair at the same scale. The conventional example is visible-light imaging with a high-numerical-aperture objective. STED suppresses fluorescence around the center of an excitation spot, so each label produces a narrower response. The 50 nm resolution applies to this example. The curves are schematic, with normalized signal on the vertical axis and position on the horizontal axis. The triangles mark the two known label positions in the model.
+Start with the left and middle graphs. The same two labels are 100 nm apart. Give 20 seconds to find the two peaks. STED is a way to make each glowing spot smaller. The labels stay put. Their images overlap less. Point back to C in the contrast activity.
 
-The right panel switches to a much finer distance scale. Balzarotti et al. used immobilized DNA origami to hold fluorophores 6 nm apart. MINFLUX isolates emissions from individual fluorophores and probes them with a patterned beam to estimate their positions. Dots schematically represent repeated estimates. The spread of estimates for one label is localization precision, about 1 nm in that experiment. Separating two clusters supports the separate claim that the pair 6 nm apart was resolved. The result depends on labeling, being able to isolate individual emitters, and collecting enough signal. Ask what TEM would record in a thin cell section. It shows ultrastructure based on electron scattering, while fluorescence shows the positions or distributions of selected labels.
+The right panel shows a different experiment on a much finer scale. Scientists used a method called MINFLUX to measure each label's position many times. Each dot represents one estimate. Point between the two groups of dots, then around just one group. The groups are 6 nm apart. The spread within one group is about 1 nm. That spread tells us how closely repeated measurements agree. We call this precision.
+
+Optional detail. The researchers used folded DNA to hold the labels in place. The figure sketches the experiment. Treat the two method names as examples. Ask students to explain the difference between separating two labels and measuring one label repeatedly.
 
 === layout: one-panel
 
@@ -618,7 +665,7 @@ Darren J. Obbard, *Drosophila melanogaster*, CC BY-NC 4.0, [source](https://obba
 
 @left
 
-- Larval abdominal nerve-cord volume
+- A piece of a fruit fly larva's nerve cord
 - 77,000 image tiles
 - 462 sections
 - 91 &times; 73 &times; 21 &micro;m
@@ -639,7 +686,7 @@ Schneider-Mizell et al., 2016, *eLife* 5:e12059, CC BY 4.0, [doi:10.7554/eLife.1
 
 ![TEM montage of a first-instar Drosophila brain section with source labels and overlays; 4 micrometer scale bar](assets/lect06c-cells_2-microscopy/emcc-flybrain-fig2-panel-a.png)
 
-Source labels mark cortex and neuropile. Scale bar, 4 &micro;m.
+Find the nerve cell bodies (cortex) and the network of nerve fibers (neuropile). Bar, 4 &micro;m.
 
 @citation
 
@@ -653,7 +700,7 @@ Cardona et al. (2010), fig. 2A, *PLOS Biology* 8(10):e1000502, [CC BY 4.0](https
 
 ![Higher-magnification TEM detail from the same larval-brain figure, with source annotations; 0.5 micrometer scale bar](assets/lect06c-cells_2-microscopy/emcc-flybrain-fig2-panel-b.png)
 
-Panel B shows an axon fascicle and glial processes. Scale bar, 0.5 &micro;m.
+Panel B shows a bundle of axons and extensions of support cells (glia). Bar, 0.5 &micro;m.
 
 @citation
 
@@ -669,7 +716,7 @@ Cardona et al. (2010), fig. 2B, *PLOS Biology* 8(10):e1000502, [CC BY 4.0](https
 
 @right
 
-Serial sections &rarr; 3D tissue volume
+Stack thin slices in order &rarr; a 3D view
 
 @citation
 
@@ -679,14 +726,12 @@ Z. Zheng et al., 2018, "Complete Fly Brain Image," Janelia, CC BY-NC 4.0, [sourc
 
 @question
 
-TEM can resolve much finer detail than conventional light microscopy.
+Why can TEM separate closer points than a conventional light microscope?
 
-Why can TEM resolve finer detail?
-
-- A) The focal length of the electron microscope is significantly longer.
-- B) Contrast is enhanced by staining with atoms of heavy metal.
-- C) Electron beams have much shorter wavelengths than visible light.
-- D) The electron microscope has a much greater ratio of image size to real size.
+- A) Its lenses focus farther away.
+- B) Heavy metal stains increase contrast.
+- C) Electrons in the beam have shorter wavelengths than visible light.
+- D) It makes the image look larger.
 
 @answer
 
@@ -694,7 +739,7 @@ Why can TEM resolve finer detail?
 
 @speaker-notes
 
-Shorter electron wavelengths reduce the diffraction limit. Staining can help features stand out, and magnification can make an image larger. Ask students to recall why neither explains TEM's basic advantage over conventional light microscopy. Specialized fluorescence methods can distinguish selected labels a few nanometers apart under suitable conditions. A label map and a TEM image answer different questions.
+With shorter wavelengths, the images of two close points can overlap less. Recall the two glowing spots. Staining can help features stand out, and magnification can make an image larger. Ask students to recall why neither explains TEM's basic advantage over conventional light microscopy. Specialized fluorescence methods can distinguish selected labels a few nanometers apart under suitable conditions. A label map and a TEM image answer different questions.
 
 === layout: section
 
@@ -919,7 +964,7 @@ Prokaryotic cells lack mitochondria, although some bacteria have specialized int
 
 @body
 
-- Magnification enlarges images. Resolution lets you distinguish nearby features.
+- Magnification enlarges. Contrast makes features stand out. Resolution separates nearby points.
 - Must the specimen stay alive? Use light microscopy.
 - SEM scans surfaces. TEM shows internal detail in thin sections.
 - Typical cells share a plasma membrane, cytosol, DNA, and ribosomes.

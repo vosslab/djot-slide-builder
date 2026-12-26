@@ -335,16 +335,27 @@ when time allows.
   detectable motion across a series of live frames.
   Point to the dark-rimmed yeast cell below ruler mark 6. Give 45 s to estimate from the ruler,
   then 30 s to compare. At `Check the Yeast Measurement`, use 6 of 10 spaces across an
-  11-micrometre interval to get about 7 micrometres. Keep the light-microscopy comparison and
-  fluorescence example brief. At `Confocal Microscopy Uses a Pinhole`, give 25 s to predict what a
+  11-micrometre interval to get about 7 micrometres. At `Most Contrast? Two Spots?` (06C13),
+  trace a line between the white triangles. Explain that each graph shows brightness along
+  that line. Collect two letters and a clue for each (30 s). Compare or check alone (20 s)
+  and vote again. Demonstrate the comparisons after the vote. First click, A to B. One peak
+  gets taller. Second click, A to C. Two peaks reach the same height as A. Give 10 s to
+  defend or revise a choice. On 06C14, have students correct the claim about the rim (10 s).
+  Use this minute and ten seconds in place of describing each method. Keep fluorescence
+  brief. At `Confocal Microscopy Uses a Pinhole`, give 25 s to predict what a
   wider pinhole does and point to the source of the blur. Reveal that more light from outside
   the slice reaches the detector and increases blur. After the confocal optical section, give the
   nuclear volume graph 3.5 min. Match the first and last M6 circles to slices with the same
   pressures. A stack gives a volume estimate. The higher-pressure circle sits lower on the volume
-  axis. At `A Pinhole and Two Labels` (20/15/10 s), check that the pinhole suppresses
-  off-plane light and that the 50 nm super-resolution setup resolves the 100 nm pair.
+  axis. At `A Pinhole and Two Labels` (20/15/10 s), check that the pinhole cuts down light
+  from other layers and that the 50 nm super-resolution setup resolves the 100 nm pair.
+  At 06C24 give 15 s to decide which scope resolves the 250 nm pair and name the missing
+  evidence for contrast. Click for brightness readings. Give 10 s to justify a choice.
+  Click again. The toy spot stands out more (70 versus 35 on a background of 10).
+  Only the college scope resolves the pair. Skip the equipment tour to allow this comparison.
   At `How Close Can Two Labels Be?` (06C31, 20 s), ask students to point to the two STED
-  peaks and the two MINFLUX clusters. The right panel uses a finer scale. The 6 nm spacing
+  peaks and the two MINFLUX groups of dots. Treat the names as examples. The right panel
+  uses a finer scale. The 6 nm spacing
   separates the labels. About 1 nm describes the spread of position estimates for one label.
   At `The Cilia Are Still There. Are They Still Beating?` (06C35), use the method puzzle in
   place of narrating both separate cilia images. Give 30 s to choose and annotate, 20 s to
@@ -553,11 +564,11 @@ when time allows.
   dot. The 60 &deg;C dot is the highest measured point. The curve peaks to its left.
   Return to the cat and label its example curve as an illustration.
   Teach cofactors and allostery. At 11B60, point to the two occupied pockets. At 11B61, ask
-  which inhibitor changes the substrate concentration at half of its own maximum rate.
-  The pure noncompetitive curve has a lower plateau and the same half-maximal substrate
-  concentration as the control. The mixed example has a lower plateau and a higher
-  half-maximal substrate concentration. Send [READ_INHIBITION.md](practice/READ_INHIBITION.md)
-  to optional practice. On 11B66, have students use the substrate shape and active-site
+  students to halve 100 for the control and 60 for each inhibited curve. Read across at
+  50 or 30, then down to the substrate axis. The pure noncompetitive example reaches half
+  its maximum at 1 &micro;M, like the control. The mixed example needs 2 &micro;M.
+  Use the student section of [READ_INHIBITION.md](practice/READ_INHIBITION.md) for optional
+  practice. On 11B66, have students use the substrate shape and active-site
   contours to identify A as the activator. Its active site better fits the substrate. Point to both
   regulators' separate binding pockets. Then give 25 s at `Feedback Inhibition In A Pathway`
   (11B74) to point to the first step specific to Q. Reveal E4. E3 feeds both branches. On the

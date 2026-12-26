@@ -18,7 +18,8 @@ color-theme: genetics
 
 @body
 
-- Trace both daughter ends. Distinguish telomerase extension from C-strand fill-in.
+- Explain why copying linear DNA leaves a problem at chromosome ends.
+- Trace how telomerase lengthens an end and DNA polymerase fills in the matching strand.
 - Compare packing in circular bacterial and linear eukaryotic chromosomes.
 - Order the classic packing levels. Explain how packing can change access to the same DNA.
 
@@ -51,7 +52,7 @@ OpenStax, _Biology 2e_, sections 14.2, 14.3, and 14.5.
 *Simplified model.* Remove the last RNA primer.
 
 1. Mark the gap.
-2. Look for a 3&prime; end polymerase can extend.
+2. Is there a 3&prime; end with a free OH group that DNA polymerase can extend?
 3. Compare with a gap between fragments.
 
 @speaker-notes
@@ -70,25 +71,29 @@ Give 45 seconds to mark the gap and 30 seconds to compare or trace the ends solo
 
 *Simplified model*
 
-- *Internal gap* &rarr; extendable 3&prime; OH
+- *Internal gap* &rarr; a free 3&prime; OH to extend
 - *Terminal gap* &rarr; at the new 5&prime; end
-- No neighboring 3&prime; OH &rarr; gap stays
+- No nearby 3&prime; OH &rarr; DNA polymerase cannot begin there
 
 @speaker-notes
 
-Point to the 3' OH that polymerase can extend into an internal gap. The terminal gap lacks that starting end. Trace the missing DNA to the tip. In cells, the replisome's last lagging-strand fragment can already start short of the parental duplex boundary. The next diagram also follows the leading-strand daughter.
+Point to the free 3' OH that DNA polymerase can extend into an internal gap. The terminal gap lacks that starting end. Trace the missing DNA to the tip. The next diagram compares both new chromosome ends. The last lagging-strand fragment can begin short of the parental double-stranded region. That advanced detail helps explain the right-hand branch, yet the core idea remains the missing starting end.
 
 === layout: one-panel
 
-# How Do the Two Daughter Ends Differ?
+# Why Do the Two Daughter Ends Differ?
 
 @body
 
 ![A parental telomere has an upper G-rich 3-prime overhang. The leading-strand daughter copies up to the end of the C-rich template. Trimming its C-rich 5-prime end exposes a new 3-prime overhang. In the lagging-strand daughter, newly made C-rich DNA ends inside the former duplex boundary.](assets/lect18d-telomeres_packaging/telomere-daughter-ends.drawn.svg)
 
+Find the *overhang*, where one DNA strand sticks out beyond the other. Which strand sticks out?
+
 @speaker-notes
 
-Follow one right-hand human telomere into the two daughter molecules. Have students follow the solid parental C strand into the left branch and the solid parental G strand into the right branch. Ask which new strand has a 3' end at the telomere tip. The leading polymerase copies the C-rich template through its 5' end, producing a near-blunt end and missing the parental G-rich overhang. Nucleases trim back the C-rich 5' end to expose a G-rich 3' overhang. On the right, the last Okazaki fragment can start well inside the former duplex. This limits C-strand synthesis even before removal of its RNA primer. These schematic ends precede telomerase and C-strand fill-in.
+The telomere is a stretch of repeated DNA at the end of a chromosome. One strand has many G bases and its partner has many C bases. Trace each original strand into a new DNA molecule. On the left, the two strands start nearly even. Enzymes trim the C-rich strand. On the right, the cell makes a new C-rich strand that falls short of the original one. Both routes leave a G-rich tip exposed. How could the cell lengthen that tip?
+
+For a deeper explanation, the left branch starts after continuous DNA synthesis, while the right branch follows discontinuous synthesis with a last Okazaki fragment. Nucleases trim the C-rich 5' end on the left. The last fragment on the right can begin inside the former double-stranded boundary, limiting C-strand synthesis before its RNA primer is removed.
 
 === layout: two-panels
 
@@ -136,16 +141,18 @@ Image: Hesed Padilla-Nash and Thomas Ried, NCI. [NIGMS Image Gallery](https://ww
 
 ![A shows a G-rich 3-prime overhang. B shows new G-rich repeats paired with the RNA template inside telomerase. C shows the complementary C strand growing from a new RNA primer. D shows the duplex after primer processing, with a G-rich 3-prime overhang still exposed.](assets/lect18d-telomeres_packaging/telomere-end-extension.drawn.svg)
 
-Draw growth arrows in B and C. Mark each growing 3&prime; end.
+Trace the new DNA in B and C. Mark where each growing 3&prime; end is.
 
 => appear
 
-*B.* Telomerase extends the G strand &rarr;\
-*C.* Pol &alpha; extends the primer to fill in the C strand &larr;
+*B.* Telomerase lengthens the G-rich 3&prime; end &rarr;\
+*C.* A primer lets DNA polymerase fill in the matching C-rich strand &larr;
 
 @speaker-notes
 
-Give students 20 seconds to draw or describe their arrows. Click for feedback and give 10 seconds to revise. In B, telomerase uses its own RNA to add DNA at the upper 3' end. In C, CST helps bring DNA polymerase alpha-primase to the overhang. Primase makes an RNA primer on the extended G strand in this example. Pol alpha uses the primer's 3' OH to make C-rich DNA toward the chromosome interior. Both arrows show 5' to 3' synthesis on antiparallel strands. C shows an intermediate. In D, primer processing and joining leave a longer duplex and a remaining G-rich 3' overhang. Fill-in can also occur on ends that telomerase did not extend. Telomerase is often active in germ cells and embryos.
+Give students 20 seconds to draw or describe their arrows. Click for feedback and give 10 seconds to revise. In B, telomerase carries an RNA template and adds DNA to the exposed 3' end. In C, an RNA primer supplies the free 3' OH that DNA polymerase needs to make the matching strand toward the chromosome interior. Both arrows show 5' to 3' DNA synthesis. D is an intermediate after the primer is processed. A G-rich 3' overhang remains.
+
+For a deeper explanation, CST helps recruit DNA polymerase alpha-primase to the overhang. Primase makes the RNA primer and Pol alpha extends it. Fill-in can occur at ends that telomerase did not lengthen. Telomerase is often active in germ cells and embryos.
 
 === layout: subsection
 
@@ -424,7 +431,7 @@ Follow the marked DNA from one chromatid down to the double helix. The classic p
 
 - *Unit 3, page 41:* correct a caption that equates thicker chromosomes with more DNA.
 - *OpenStax 14.2:* compare bacterial DNA packing with histone-based eukaryotic packing.
-- *OpenStax 14.3 and 14.5:* find the final primer in the simplified model. Then trace both daughter ends and the two kinds of synthesis in the lecture diagrams.
+- *OpenStax 14.3 and 14.5:* find the final primer in the simplified model. Then explain how telomerase lengthens an exposed end and DNA polymerase makes the matching strand.
 
 === layout: bookend
 
@@ -432,7 +439,7 @@ Follow the marked DNA from one chromatid down to the double helix. The classic p
 
 @body
 
-- Telomerase extends the G-rich 3&prime; end. CST and Pol &alpha;-primase fill in the C strand.
+- Telomerase lengthens the G-rich 3&prime; end. A primer lets DNA polymerase fill in the matching strand.
 - Telomerase is often active in germ cells and can be active in cancer cells.
 - DNA wraps around histones to form nucleosomes. Further packing varies and can change access.
 

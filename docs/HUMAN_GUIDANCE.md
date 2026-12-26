@@ -16,6 +16,9 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Use my preference for short sentences (December 23, 2026).
 - Give the visuals room and use short cues. I never read from slides. I add the context aloud.
   Use the reference layout for longer diagram explanations students can study (December 24, 2026).
+- Keep demonstrations in the Djot slides. A demonstration alone does not count as active
+  learning. Give students a decision to make and a chance to explain or revise their reasoning
+  (December 26, 2026).
 - I'd love to do more to promote graphical literacy (graphicacy) in my courses. Start with BIOL 301.
   On each teaching Thursday, have students interpret a real graph from a paper that connects to
   that day's lecture (December 23, 2026).
@@ -27,8 +30,9 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   (December 23, 2026).
 - Change examples or content as needed for learning; use OpenStax chapter numbers, active
   learning, and BPQ problems (December 23, 2026).
-- BIOL 301 is a third course in general biology. Use OpenStax as a good gauge of the expected
-  level. Advanced examples such as cancer are welcome when presented at this level.
+- BIOL 301 is a third course in general biology. Keep it at the Campbell Biology and OpenStax
+  Biology level. I welcome advanced examples such as cancer. Write them at that level and use
+  jargon sparingly (December 26, 2026).
 - I personally love natural science and the discovery of nature's laws. Students like human
   health more, which is less interesting to me, so I try to balance both (December 23, 2026).
 - The local `~/MARKDOWN_BOOKS/` collections for general biology, molecular biology, molecular

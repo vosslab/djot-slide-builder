@@ -15,8 +15,8 @@ translate Campbell chapter numbers.
   with about 1 nm localization precision for an individual label. Slide 41 compares conventional
   light microscopy, with roughly 200 nm lateral resolution, with TEM and asks how electron
   wavelength affects resolution.
-  [06C slide 31](../../../biol301/LECT06/djot/lect06c-cells_2-microscopy.djot#L512),
-  [06C slide 41](../../../biol301/LECT06/djot/lect06c-cells_2-microscopy.djot#L678),
+  [06C slide 31](../../../biol301/LECT06/djot/lect06c-cells_2-microscopy.djot#L557),
+  [06C slide 41](../../../biol301/LECT06/djot/lect06c-cells_2-microscopy.djot#L725),
   [Fluorescence nanoscopy](https://pubmed.ncbi.nlm.nih.gov/33674570/),
   [MINFLUX experiment](https://doi.org/10.1126/science.aak9913).
 - **Enzyme inhibition.** 11B slides 58 and 60 and 16C slide 15 identify separate-site binding.
@@ -52,11 +52,12 @@ translate Campbell chapter numbers.
 - **Telomeres.** 18D slides 5 and 6 label the last-primer exercise as a simplified model for
   the 3&prime;-OH rule. Slide 7 shows the short lagging-strand end and the processing of the
   leading-strand end. Slide 10 and the practice item distinguish telomerase extension of the
-  G-rich strand from complementary C-strand fill-in by CST and DNA polymerase alpha-primase.
-  [18D slide 5](../../../biol301/LECT18/djot/lect18d-telomeres_packaging.djot#L41),
-  [18D slide 6](../../../biol301/LECT18/djot/lect18d-telomeres_packaging.djot#L61),
-  [18D slide 7](../../../biol301/LECT18/djot/lect18d-telomeres_packaging.djot#L81),
-  [18D slide 10](../../../biol301/LECT18/djot/lect18d-telomeres_packaging.djot#L131),
+  G-rich strand from copying the matching C-rich strand. The notes cover CST and DNA polymerase
+  alpha-primase.
+  [18D slide 5](../../../biol301/LECT18/djot/lect18d-telomeres_packaging.djot#L42),
+  [18D slide 6](../../../biol301/LECT18/djot/lect18d-telomeres_packaging.djot#L62),
+  [18D slide 7](../../../biol301/LECT18/djot/lect18d-telomeres_packaging.djot#L82),
+  [18D slide 10](../../../biol301/LECT18/djot/lect18d-telomeres_packaging.djot#L136),
   [Practice source](../../../biol301/practice/visual_checks.html.in#L1132),
   [End replication evidence](https://pubmed.ncbi.nlm.nih.gov/38418884/).
 - **Coding length.** 19B slides 28 and 29 use the 1.5% coding fraction from 17B slide 22.
@@ -93,8 +94,8 @@ translate Campbell chapter numbers.
 - **Bacterial organization.** 06C slides 46-48 and 08B slide 54 describe typical bacterial
   organization. The notes offer the giant bacterium *Thiomargarita magnifica*, with
   membrane-bound DNA compartments, as a comparison.
-  [06C slide 46](../../../biol301/LECT06/djot/lect06c-cells_2-microscopy.djot#L722),
-  [06C slide 48](../../../biol301/LECT06/djot/lect06c-cells_2-microscopy.djot#L756),
+  [06C slide 46](../../../biol301/LECT06/djot/lect06c-cells_2-microscopy.djot#L767),
+  [06C slide 48](../../../biol301/LECT06/djot/lect06c-cells_2-microscopy.djot#L801),
   [08B slide 54](../../../biol301/LECT08/djot/lect08b-chap_27-microbiol.djot#L942),
   [Thiomargarita evidence](https://pubmed.ncbi.nlm.nih.gov/35737788/).
 - **Endosymbiosis.** 06D slides 67-69 present one uptake model and prompt students to support
@@ -136,8 +137,8 @@ translate Campbell chapter numbers.
 - **Chromatin as evidence.** 18D slide 18 marks the historical packing model. Slide 24 compares
   the regular 30 nm fiber in OpenStax 14.2 with irregular packing observed by ChromEMT.
   The notes ask what the images show in the cells studied.
-  [18D slide 18](../../../biol301/LECT18/djot/lect18d-telomeres_packaging.djot#L271),
-  [18D slide 24](../../../biol301/LECT18/djot/lect18d-telomeres_packaging.djot#L369),
+  [18D slide 18](../../../biol301/LECT18/djot/lect18d-telomeres_packaging.djot#L278),
+  [18D slide 24](../../../biol301/LECT18/djot/lect18d-telomeres_packaging.djot#L376),
   [OpenStax section 14.2](https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing),
   [ChromEMT study](https://pubmed.ncbi.nlm.nih.gov/28751582/).
 - **Structure predictions and measurements.** 04E slide 67 asks what high local confidence in

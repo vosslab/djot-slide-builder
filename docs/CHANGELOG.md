@@ -1,3 +1,14 @@
+## 2026-12-26
+
+### Additions and New Features
+
+- Revise the BIOL 301 microscopy, enzyme inhibition, ATP and telomere lessons for a general
+  biology audience. Introduce terms through the figures and keep specialist detail in notes.
+- Teach contrast and resolution in BIOL 301 Lecture 06C. Students justify two choices before
+  the slide demonstrates each comparison. They correct a pollen claim and use new measurements
+  to compare two microscopes. Add a lab caption exercise and key in
+  [READ_CONTRAST.md](../biol301/practice/READ_CONTRAST.md).
+
 ## 2026-12-25
 
 ### Additions and New Features
