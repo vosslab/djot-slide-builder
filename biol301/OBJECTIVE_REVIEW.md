@@ -51,6 +51,15 @@ reference layout marks 90 study slides, up from 31.
   ask which change restores the pull, making the walls stickier or filling the gap with water.
   Have them stop their trace at the gap and mark where adhesion still helps. The handout jumps
   to this question at `#check-02c-2`. [02C objective evidence](objective_review/UNIT_1.md#lecture-02c)
+- **06C31, fluorescence measurements.** Ask students to mark the two MINFLUX clusters and
+  point to the spread within one cluster. The 6 nm spacing describes the pair of labels.
+  About 1 nm describes the precision of repeated position estimates for one label.
+  [06C objective evidence](objective_review/UNIT_1.md#lecture-06c)
+- **11B60&ndash;61, inhibition.** Ask students to locate the two pockets in the binding diagram,
+  then use each curve's own plateau to find the half-maximal rate. The pure noncompetitive
+  example lowers the plateau and keeps the half-maximal substrate concentration the same.
+  [11B objective evidence](objective_review/UNIT_2.md#lecture-11b) |
+  [READ_INHIBITION.md](practice/READ_INHIBITION.md)
 - **11C95&ndash;96, glycolysis.** Students use all 11 molecule names to trace the ten reactions
   live in the final five minutes of the 45-minute block. If their diagrams send both branches
   through step 5, circle the GAP made directly at step 4. Have students erase that extra step 5
@@ -59,6 +68,14 @@ reference layout marks 90 study slides, up from 31.
   at `#check-11c-1`. Detailed structures remain for study.
   [11C objective evidence](objective_review/UNIT_2.md#lecture-11c) |
   [Draw the Glycolysis Pathway](practice/visual_checks.html.in#practice-11c-29)
+- **12B14, ATP yield.** Ask which pump accounts for the four-proton difference per electron
+  pair and how that changes the estimated ATP yield. Slide 39 extends the calculation to the
+  two routes for glycolytic NADH electrons.
+  [12B objective evidence](objective_review/UNIT_2.md#lecture-12b)
+- **18D7 and 10, daughter telomeres.** Have students trace the two parental strands into
+  their daughters, then draw the growth arrows for both new strands during telomere extension
+  and fill-in. Ask them to mark the G-rich 3&#8242; overhang that remains.
+  [18D objective evidence](objective_review/UNIT_3.md#lecture-18d)
 - **22D18, Glowzyme activity.** If a student reads C's zero dye as evidence that no chain was
   made, ask which record can carry the zero, the chain sketch or the assay table. Point to the
   released chain ending in Ser on 22D4 and to C and the blank at 0 nmol on 22D18. Have students

@@ -195,23 +195,27 @@ curve's peak.
    Keep the three-minute cupincin graph exercise and the cat temperature follow-up.
 
 4. Explain how allosteric regulators raise or lower activity.
-   **Checked.** Slides 63&#8211;64 teach both effects. At 65 students explain activation from
-   substrate fit before the oral key. At 74 they explain inhibition through separate-site binding at
+   **Checked.** Slides 64&#8211;65 teach both effects. At 66 students explain activation from
+   substrate fit before the oral key. At 75 they explain inhibition through separate-site binding at
    unchanged enzyme amount.
 5. Use rate data to identify an inhibition pattern. Propose binding-site evidence.
    **Checked.** At 6 students compare both rate pairs. Slide 7 confirms that weaker inhibition at
    high substrate fits competition. On 8 students propose separate binding evidence and hear the
-   oral key.
+   oral key. At 60 students identify separate binding pockets. At 61 they compare the plateau
+   and the substrate concentration at half of each curve's own maximum. A lower plateau with
+   the same half-maximal substrate concentration fits pure noncompetitive inhibition. The mixed
+   example has a lower plateau and a shifted half-maximal concentration.
 
-**Close.** Slide 97 reinforces unchanged &#916;G, active-site positioning, temperature and pH
+**Close.** Slide 98 reinforces unchanged &#916;G, active-site positioning, temperature and pH
 effects, allostery, and the limits of rate data. The two sucrase models and buffer swap provide
 live applications on 33 and 41. Branch-specific feedback and measured versus estimated optima stay
-in the live examples. Slides 93&#8211;96 are study summaries.
+in the live examples. Slides 94&#8211;97 are study summaries.
 
 **Best next step.** On slides 6&#8211;8, students compare each initial rate with its control and
 propose direct evidence for binding. X reduces the rate by 50% at 1 mM substrate and about 13% at
 10 mM, consistent with competition. Structures with bound substrate and X can test whether their
-pockets overlap.
+pockets overlap. For a separate-site transfer case, assign
+[READ_INHIBITION.md](../practice/READ_INHIBITION.md) as optional practice.
 
 **Teaching reference.** Harvey Lodish et al., Molecular Cell Biology, 9th ed. (2021), &#167;3.3,
 equation 3-1 and the discussion of competitive inhibitors. The Michaelis&#8211;Menten model relates
@@ -368,7 +372,11 @@ measurements and tracing which proton or electron route can account for the patt
 3. Explain how electron transport builds an H<sup>+</sup> gradient that drives ATP synthase.
    **Checked.** Slide 10 teaches gradient coupling. Students trace electron routes on 11 and predict
    what an alternative proton path changes on 12. Feedback on 11 and 13 links pumping, gradient and
-   ATP synthesis.
+   ATP synthesis. At 14 students compare 10 protons pumped per electron pair entering at I
+   with 6 entering at II. At about 4 proton equivalents per exported ATP, skipping I lowers
+   the estimated yield from about 2.5 to 1.5 ATP per electron pair. Study slide 39 applies the
+   same accounting to the per-glucose carrier ledger. Two shuttle routes give estimates of
+   about 30 or 32 ATP equivalents per glucose, including the direct ATP or GTP.
 4. Distinguish a chain block from an H<sup>+</sup> leak. Use O<sub>2</sub> consumption, the
    H<sup>+</sup> gradient, and ATP output.
    **Checked.** Slides 4 and 10&#8211;11 frame the three measurements. Students diagnose the faults
@@ -381,7 +389,9 @@ slide 16.
 
 **Best next step.** Slides 12&#8211;13 preserve the proton-leak BPQ. Students compare the shallow
 gradients and low ATP outputs, then use X's sustained oxygen use and Y's low oxygen use to
-distinguish a leak from a chain block. They trace the proton bypass into the matrix.
+distinguish a leak from a chain block. They trace the proton bypass into the matrix. At 14
+they use matched fuel oxidation to predict lower ATP yield with more leak and identify a
+direct heat measurement to test whether heat output increases.
 
 **Teaching reference.** Bruce Alberts et al., Molecular Biology of the Cell, 4th ed. (2002), chapter
 14, 'H&#8314; Ionophores Uncouple Electron Transport from ATP Synthesis.' An ionophore permits
@@ -1262,6 +1272,7 @@ identifying the physical link between ATP hydrolysis and membrane transport.
 pathway failure and death morphology. Slides 3&#8211;4 diagnose the claims and ATP coupling.
 Slides 5&#8211;6 require the full class to retrieve and check the fermentation, photosynthesis,
 signaling and death mechanisms.
+Use [READ_INHIBITION.md](../practice/READ_INHIBITION.md) for optional study after the review.
 
 **Best next step.** At slide 4, students add &#8722;7.3 and +5.0 kcal/mol of cycles and point to
 ATP's terminal phosphate moving onto the pump. The reveal keys &#8722;2.3, the pump shape change,

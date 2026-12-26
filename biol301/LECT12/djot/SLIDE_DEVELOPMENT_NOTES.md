@@ -2,6 +2,16 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## Content currency
+
+- **12B14 (live) and 12B39 (study).** Both use the original BIOL 301
+  [atp-accounting.drawn.svg](assets/lect12b-respiration/drawn/atp-accounting.drawn.svg).
+  Grouping the 10 protons pumped per NADH electron pair and 6 per succinate electron pair
+  illustrates average yields of about 2.5 and 1.5 ATP, respectively. The model rounds the
+  cost to 4 H+ equivalents per exported ATP. In vertebrate mitochondria, 8/3 H+ pass
+  through ATP synthase per ATP and phosphate import plus ADP/ATP exchange cost about one
+  additional H+ equivalent. [Watt et al. (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947889/).
+
 ## Protein structure studies
 
 - **12B:38.1, ATP synthase.** One full-width [BIOL 301 cutaway](assets/lect12b-respiration/atp-synthase.drawn.svg)
@@ -236,9 +246,9 @@ continues to apply where the figures are used in the new sequence.
   yeast. The slide does not reproduce the lecture's artwork or wording.
 - The lactate model retains 1 minute each for commitment, comparison and revision.
   The course figure in "What Can Form Without NADH Donation?" shows carbon separately from
-  NADH donation. “Lactate During Muscle Work” uses
+  NADH donation. "Lactate During Muscle Work" uses
   [an original BIOL 301 diagram](assets/lect12c-fermentation/lactate-carrier-cycle.drawn.svg)
-  drawn from the “Check the Balance” table. Its carbon counts match the 11C feedback diagram.
+  drawn from the "Check the Balance" table. Its carbon counts match the 11C feedback diagram.
   A separate pair of arrows shows where NADH delivers electrons and where regenerated
   NAD+ returns. The drawing uses no external artwork. The previous OpenStax Figure 7.16
   is retained in assets with its provenance below. The two old athletics photo placements

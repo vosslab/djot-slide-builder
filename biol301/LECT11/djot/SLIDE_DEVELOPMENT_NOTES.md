@@ -2,16 +2,32 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## Content currency
+
+- **11B56.** The hidden B-complex supplement table preserves historical Daily Values and units.
+  [FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels).
+- **11B58 and 60.** The binding key and revised original BIOL 301
+  [inhibitor-comparison.drawn.svg](assets/lect11b-enzymes/inhibitor-comparison.drawn.svg) use
+  *separate-site inhibition* for the pictured arrangement. 16C15 uses the same SVG via
+  `repo:`. The OpenStax reading presents a separate-site model under the noncompetitive
+  label. [OpenStax section 6.5](https://openstax.org/books/biology-2e/pages/6-5-enzymes).
+- **11B61.** The original BIOL 301 [inhibition-kinetics.drawn.svg](assets/lect11b-enzymes/inhibition-kinetics.drawn.svg)
+  uses ideal Michaelis-Menten curves. The control has a maximum rate of 100 &micro;M/min
+  and an apparent K<sub>m</sub> of 1 &micro;M. Both inhibitor curves approach 60 &micro;M/min.
+  The apparent K<sub>m</sub> is 1 &micro;M for pure noncompetitive inhibition and 2 &micro;M
+  for the mixed example. Section 6.4 defines the pure case by equal inhibitor affinity for
+  free enzyme and the enzyme-substrate complex. [IUB enzyme kinetics recommendations (1981)](https://iubmb.qmul.ac.uk/kinetics/ek4t6.html).
+
 ## [lect11b-enzymes.djot](lect11b-enzymes.djot)
 
 - Two 90-second checks replace walkthroughs on 11B33 and 41. At 33, equal amounts of bound
   sucrose isolate the modeled effect of catalytic alignment. Students point to the active site
   and explain how an aligned catalytic group lowers the barrier. At 41, use the two illustrative
   pH curves to identify pepsin and chymotrypsin after a buffer swap, then predict each response
-  for fresh samples in the reverse swap. OpenStax *Biology 2e*, section 6.5, under “Enzyme Active
-  Site and Substrate Specificity” and “Induced Fit and Enzyme Function,” supports the model and
+  for fresh samples in the reverse swap. OpenStax *Biology 2e*, section 6.5, under "Enzyme Active
+  Site and Substrate Specificity" and "Induced Fit and Enzyme Function," supports the model and
   the effect of pH on the active site. The curve evidence comes from the two course-drawn
-  peaks at approximately pH 2 and pH 8. The temperature work at 48–49 and 51 follows separately.
+  peaks at approximately pH 2 and pH 8. The temperature work at 48-49 and 51 follows separately.
 - Cupincin graph exercise. After the temperature and denaturation setup, \"Did They Measure
   Cupincin's Activity at the Curve's Peak?\" and \"The 60 °C Dot Is Highest\" come immediately
   before \"Effects on Enzymes.\" At pH 4, the highest measured activity in Fig. 5B is the dot at
@@ -52,7 +68,7 @@
 - BPQ match - `problems/multiple_choice_statements/biochemistry/enzyme_inhibitors.yml`.
   The prompt adapts its competitive-inhibitor claim as evidence interpretation, without
   treating rate data as direct proof of binding location.
-- Activity - "Diagnose The Inhibitor" (11B6–8) compares initial rates without X (60, 90) and
+- Activity - "Diagnose The Inhibitor" (11B6-8) compares initial rates without X (60, 90) and
   with X (30, 78) at 1 and 10 mM substrate. Students write a claim using both rows for 1 minute,
   then compare or revise solo for 1 minute. X lowers the rate by 50% at 1 mM and about 13% at
   10 mM. This pattern fits competitive inhibition. Students propose separate evidence on slide 8
@@ -67,17 +83,18 @@
   temperature/pH figures. The four progressive `cycle-owned-stage-{1,2,3,4}.drawn.svg` graphics
   are original course drawings retained as separate editable placements. Current course-authored
   SVGs replace earlier legacy raster placements.
-- On 11B73, "Feedback Inhibition In A Pathway" gives students 25 seconds to point to E4, the first
+- On 11B74, "Feedback Inhibition In A Pathway" gives students 25 seconds to point to E4, the first
   enzyme on the Q branch, and explain why slowing E3 also limits S. Show the feedback on a click.
   The question adapts the committed-step item in Neil R. Voss's *Biology Problems*,
   `problems/biochemistry-problems/enzymes/feedback_splitting_pathway.py`, lines 98-143
   ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The simplified branch schematic
   `branched-feedback.drawn.svg` is an independent original BIOL 301 drawing.
-- On 11B74, `isoleucine-feedback.drawn.svg` is an original BIOL 301 drawing of threonine deaminase
+- On 11B75, `isoleucine-feedback.drawn.svg` is an original BIOL 301 drawing of threonine deaminase
   with a catalytic site and a separate allosteric pocket. Use the binding arrow to explain why
   isoleucine reduces activity of existing enzyme. 24B10 and 16C16 use the same SVG via `repo:`.
-  The former 11B74 image, `feedback-inhibition-openstax-6-21.jpg`, was OpenStax *Biology 2e*
-  Figure 6.21, by Rao, Ryan, Tag, Hawkins, and Fletcher, Department of Biology, Texas A&M
+  The previous placement used `feedback-inhibition-openstax-6-21.jpg` at what was then 11B74.
+  It was OpenStax *Biology 2e* Figure 6.21 by Rao, Ryan, Tag, Hawkins, and Fletcher,
+  Department of Biology, Texas A&M
   University. [OpenStax section 6.5](https://openstax.org/books/biology-2e/pages/6-5-enzymes),
   [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 - Transfer - the 11B case and key are in [UNIT_2_STUDENT.md](../../practice/UNIT_2_STUDENT.md)
@@ -132,8 +149,8 @@
   deliberately simplified to carbon and ATP/ADP accounting; it does not balance protons.
 - Study route. The quiz cue on 11C29 assigns the detailed reaction figures and independent
   structure work. Slide 95 asks students to draw and label all 11 structures for study.
-  They check the order with 96 and try the structure matches on 97–99 before checking the
-  drawings on 100–102. The in-class sequence goes from 29 to 95 and 96, then to 105.
+  They check the order with 96 and try the structure matches on 97-99 before checking the
+  drawings on 100-102. The in-class sequence goes from 29 to 95 and 96, then to 105.
 - Figures and decisions - the local 2024 PDF supports the original sequence and question/reveal order. Recovered legacy figures remain only where named below; replaced Pearson figures are not the provenance of current art. The molecule-order key retains the DHAP-to-GAP branch. PFK, not enolase, is named as the main rate-limiting control point. The cover maps to OpenStax Chapter 7.
 - Step 9 figure. 11C86 uses `enolase_highlights.drawn.svg`, an original course Ferrum illustration
   of 2-phosphoglycerate dehydration. The 2024 lecture PDF, p. 72, documents the sequence and
@@ -198,14 +215,14 @@
 
 ## Objective check 11C
 
-- On physical slide 95, students number reactions 1–10 from a scrambled bank of 11 molecule
+- On physical slide 95, students number reactions 1-10 from a scrambled bank of 11 molecule
   types after tracing both phases on 18 and 21. They tag the two products of step 4, follow each
   set of carbons to pyruvate, and repeat the numbers for reactions shared by both paths. Codex
   drew the original, editable BIOL 301 [answer diagram](assets/lect11c-glycolysis/glycolysis-two-trioses.drawn.svg)
   on 96. It shows direct GAP and DHAP at the split, conversion of DHAP in step 5, and both
-  copies taking steps 6–10. Dots show carbon counts and A/B tags carry each branch through its
+  copies taking steps 6-10. Dots show carbon counts and A/B tags carry each branch through its
   own pyruvate. The caption distinguishes reaction numbers from the molecule numbers in the
-  structure keys on 100–102. OpenStax *Biology 2e*, section 7.2, Figures 7.8 and 7.9, supplies the
+  structure keys on 100-102. OpenStax *Biology 2e*, section 7.2, Figures 7.8 and 7.9, supplies the
   reaction order and stoichiometry in the local `biol301/old/OpenStax/biology-2e/7-2-glycolysis.docx`.
   Use 90 seconds to trace, 60 to compare, and 90 for feedback and revision.
   Compress the respiration preview, redox review, and importance overview to give the trace
@@ -245,7 +262,7 @@
   chemical-reaction review, cooperativity and caspase extensions, and additional summary figures.
 - Live route in 11C. Teach the first-half ledger, PFK, GAPDH, the three-glucose exercise and its
   feedback, and the missing-branch transfer. The first-half prediction precedes the payoff figure.
-  From the quiz cue on 29, jump to the ten-reaction trace and key at 95–96, then go to 105.
+  From the quiz cue on 29, jump to the ten-reaction trace and key at 95-96, then go to 105.
   Redox review, the individual reaction figures, and structure matching remain visible for study.
   The route timings are planning estimates.
 - 11B course art: the four `cycle-owned-stage-{1,2,3,4}.drawn.svg` files are original course schematics. The prior figure was inspected for the sequence; the enzyme and substrate shapes are schematic, not molecular structures. `chemical-reaction.drawn.svg`, `isobutane.drawn.svg`, and `n-butane.drawn.svg` are course drawings based on the reaction concept and known connectivity; restored butane images were inspected for identity, not traced. `energy-lettered.drawn.svg` adapts the course `energy-paired` curve with axis titles and barrier/change arrows, without numeric values.
@@ -255,7 +272,7 @@
   Four listed placements were [retired on December 24](#december-24-2026-course-artwork).
 
   `maltase-cycle`, `substrate-approaches`, `competitive-inhibitor`, `sucrose-sucrase`, `energy-barrier`, `energy-paired`, `product-formation`, `temperature-ph`, `pepsin-chymotrypsin-ph`, `ph-optimum`, `temperature-optimum`, `temperature-denaturation`, `albumen-denaturation-sequence`, `protein-refolding`, `allosteric-site`, `inhibitor-comparison`, `pathway-regulation`, `metabolic-network-v2`, `protein-association-allosteric`, `allosteric-states`, `allosteric-cooperativity-source-labels`, `cooperative-binding`, `allosteric-regulator-states`, `caspase-states-v2`, `feedback-control`, `branched-feedback`, `metabolic-network-organisms-v2`, `metabolic-network-human-v2` (all `.drawn.svg` in `assets/lect11b-enzymes/`). Production records: `_temp/biol301_refresh/public/full/11Bfirst/notes.md`, `11Blast/notes.md`, and `11Bcycle/notes.md`. The records support course authorship, not an individual byline; some art predates this pass.
-- The two cat placements use the unmodified photograph "Siamés gata" by AnuPrieto, Wikimedia Commons, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Siam%C3%A9s_gata.jpg. It replaces the previously held schematic based on an unidentified source photo. The visible face, ears, forelimb and tail are described; not all paws are visible. See `_temp/recording/res11/report.md` for verified provenance.
+- The two cat placements use the unmodified photograph "Siames gata" by AnuPrieto, Wikimedia Commons, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Siam%C3%A9s_gata.jpg. It replaces the previously held schematic based on an unidentified source photo. The visible face, ears, forelimb and tail are described; not all paws are visible. See `_temp/recording/res11/report.md` for verified provenance.
 - On 11C55, students find the FAD bound inside Complex II and trace electrons from succinate to
   coenzyme Q, the first carrier shared with the NADH route. The original BIOL 301 illustration
   `respiration-routes.drawn.svg` comes from 12B11 via `repo:` and also appears on 16C18.
@@ -264,23 +281,23 @@
   combined without crop, redraw or label changes.
   [OpenStax section 7.4](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation),
   [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
-- Correction to the earlier Figure 7.19 note: the current 7.19 caption has no individual creator credit. Mikael Häggström is credited for Figure 7.18, not 7.19. The earlier caption corrections also credited Rao and Ryan for Figure 7.7, Ryan, Rao, and Fletcher for Figure 7.2, and Rao, Ryan, Tag, Hawkins, and Fletcher for the former Figure 6.21 placement, all Texas A&M. See `_temp/recording/OS69/report.md`.
+- Correction to the earlier Figure 7.19 note: the current 7.19 caption has no individual creator credit. Mikael Haggstrom is credited for Figure 7.18, not 7.19. The earlier caption corrections also credited Rao and Ryan for Figure 7.7, Ryan, Rao, and Fletcher for Figure 7.2, and Rao, Ryan, Tag, Hawkins, and Fletcher for the former Figure 6.21 placement, all Texas A&M. See `_temp/recording/OS69/report.md`.
 
 ## December 24, 2026 course artwork
 
 ### Enzyme regulation and structures
 
-- 11B:65.1, 11B:87.1, and 11B:89.1 use original BIOL 301 course team models. At 11B65,
+- 11B:66.1, 11B:88.1, and 11B:90.1 use original BIOL 301 course team models. At 11B66,
   `allosteric-regulators-fit.drawn.svg` lets students compare how one substrate fits two empty
-  active sites when separate distal pockets are occupied. At 11B87,
+  active sites when separate distal pockets are occupied. At 11B88,
   `cooperative-first-substrate.drawn.svg` shows the first binding event and the resulting contour
-  change at the second, still empty site. The 11B86 curves illustrate qualitative initial-rate
+  change at the second, still empty site. The 11B87 curves illustrate qualitative initial-rate
   responses to substrate concentration. The cupincin dots at 11B48-49 come from measured assays.
-  At 11B89, `allosteric-inhibitor-fit.drawn.svg` compares the 11B65 enzyme model with and without
+  At 11B90, `allosteric-inhibitor-fit.drawn.svg` compares the 11B66 enzyme model with and without
   its distal inhibitor. The prompt leads from a change in the model's remote active-site contour
-  to observed ligand positions in caspase-1 at 11B90. The 11B73-74 branch and isoleucine examples
+  to observed ligand positions in caspase-1 at 11B91. The 11B74-75 branch and isoleucine examples
   give feedback-inhibition context. [OpenStax, *Biology 2e*, section 6.5](https://openstax.org/books/biology-2e/pages/6-5-enzymes).
-- 11B:90.1 uses the BIOL 301 course team's `caspase-inhibitor-sites.drawn.svg`. It aligns assembly 1
+- 11B:91.1 uses the BIOL 301 course team's `caspase-inhibitor-sites.drawn.svg`. It aligns assembly 1
   of two inhibitor-bound human caspase-1 structures at the same scale and orientation. Deposited
   heavy atoms determine the smoothed protein outlines and the inhibitor footprints. 1ICE
   (K. P. Wilson, J. P. Griffith, E. E. Kim, and M. A. Navia) has Ac-Tyr-Val-Ala-Asp-aldehyde

@@ -2,6 +2,16 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## Content currency
+
+- **09B19-20.** The BIOL 301 revisions to
+  [phospholipid-motions.drawn.svg](assets/lect09b-membranes_1/phospholipid-motions.drawn.svg) and
+  [movement-rates.drawn.svg](assets/lect09b-membranes_1/movement-rates.drawn.svg) replace fixed
+  event rates with qualitative labels. The arrows contrast rapid lateral diffusion within a
+  leaflet with slow spontaneous flip-flop across the hydrophobic core. Lipid identity,
+  bilayer composition and temperature affect the rate. Slide 21 shows how scramblases
+  accelerate flip-flop. [Membrane lipid transport review](https://pmc.ncbi.nlm.nih.gov/articles/PMC5127727/).
+
 ## [lect09b-membranes_1.djot](lect09b-membranes_1.djot)
 
 - Reading. OpenStax Biology 2e, Mary Ann Clark, Jung Choi, and Matthew Douglas (2018), section 5.1, "Components and Structure." It supports the fluid mosaic model, phospholipid/protein/carbohydrate organization, membrane fluidity, recognition, and receptors. The assigned BPQ is `problems/multiple_choice_statements/cell_biology/membrane_diffusion.yml`. The slide adapts only the O2 versus Na+ bilayer-permeability contrast and limits the question to an intact protein-free bilayer. Water and ethanol are omitted because their permeability is relative.
@@ -25,11 +35,11 @@ The local 2024 PDF and old views support the sequence and historical source-slid
   single-protein model. Students use the two label patterns to write or draw a bilayer model with
   lateral movement and mixed proteins (20/15/15 seconds, write, compare or recheck, then revise
   after the oral key). The protein labels supply evidence about protein motion. The bilayer model
-  accounts for lipid motion and protein diversity. Slides 4–6 retain the selective permeability
+  accounts for lipid motion and protein diversity. Slides 4-6 retain the selective permeability
   teaching, oxygen/sodium prediction, and key. OpenStax *Biology 2e* (2018), section 5.1, and Bruce
   Alberts et al., *Molecular Biology of the Cell*, 4th ed. (2002), ch. 10, "Membrane Proteins Can
   Move Laterally in the Membrane," support the model and marker inference.
-- **8–9. Lipid motion and packing.** Slide 8 uses `bilayer-head-paths.drawn.svg`, an original
+- **8-9. Lipid motion and packing.** Slide 8 uses `bilayer-head-paths.drawn.svg`, an original
   editable BIOL 301 schematic with water on both faces, a hydrophobic core, and a dotted head in
   each patch. Give 25 seconds to predict how cooling changes both patches and trace the path
   from a dotted head during lateral motion and during a flip. Give 20 seconds to compare or
@@ -47,7 +57,7 @@ The local 2024 PDF and old views support the sequence and historical source-slid
   at the cytoplasmic surface and is peripheral. B reaches the tails in one leaflet and is
   integral even though both ends face the same side. The revealed diagram shows the contrast
   and adds a spanning example. Use this as the teaching guide's topology example within
-  the 15-minute deck. Slides 28–29 give students a chance to sketch and read the contacts
+  the 15-minute deck. Slides 28-29 give students a chance to sketch and read the contacts
   independently.
 - Reuses the original BIOL 301 course team's `membrane-protein-contact-depth.drawn.svg`
   from slide 29. The opening description supplies evidence without the drawing's category
@@ -58,8 +68,7 @@ The local 2024 PDF and old views support the sequence and historical source-slid
   Walter, *Molecular Biology of the Cell*, 4th ed. (2002), ch. 10, "Membrane Proteins Can Be
   Associated with the Lipid Bilayer in Various Ways," fig. 10-17, compares surface association,
   insertion in one leaflet, and spanning. The prompt compares direct protein contacts in this
-  model. The chapter also discusses lipid anchors and extraction behavior. [Local textbook
-  copy](../../old/cell_biology/Molecular_Biology_of_the_Cell-Alberts-2002.md).
+  model. The chapter also discusses lipid anchors and extraction behavior.
 
 ## Objective check 09B11
 
@@ -75,8 +84,7 @@ George Johnson, *The Living World*, 3rd ed. (2002), sec. 4.2, "The Plasma Membra
 channels, receptors, and carbohydrate tags. Bruce Alberts et al., *Molecular Biology of the Cell*,
 4th ed. (2002), ch. 10, "The Cell Surface Is Coated with Sugar Residues," describes selective
 binding to surface carbohydrates. Chapter 15, "General Principles of Cell Communication,"
-describes responses to signaling molecules that can remain on a cell surface. [Johnson text](../../old/general_biology/Johnson_The_Living_World-2002.md)
-[Alberts text](../../old/cell_biology/Molecular_Biology_of_the_Cell-Alberts-2002.md).
+describes responses to signaling molecules that can remain on a cell surface.
 
 ## [lect09c-membranes_2.djot](lect09c-membranes_2.djot)
 
@@ -84,7 +92,7 @@ Import record: `assets/lect09c-membranes_2/import_report.json`.
 
 - Reading. OpenStax Biology 2e, Mary Ann Clark, Jung Choi, and Matthew Douglas (2018), sections 5.2, "Passive Transport," 5.3, "Active Transport," and 5.4, "Bulk Transport." These support diffusion/osmosis, active and secondary transport, and vesicular movement. The BPQ match map and source identify transporter type in `problems/biochemistry-problems/membranes/identify_transporter_type.pgml` and driving force in `problems/biochemistry-problems/membranes/driving_force_from_gradient.pgml`. The more advanced `coupled_transport_perturbation.pgml` was not used.
 - Osmolarity activity. Students calculate osmolarity in osmoles per liter from molarity and particles per formula unit. Speaker notes distinguish osmolarity (per liter of solution) from osmolality (per kilogram of solvent); the NaCl calculation assumes complete dissociation and is an ideal estimate.
-- The pH prediction on 09C:49 asks which side has lower pH. The 09C:50 explanation relates lower extracellular pH to higher extracellular H+ concentration. The cotransport-gradient exercise on 09C:19 gives 45 seconds for an individual response, 60 seconds to compare or self-check, and 15 seconds to revise or defend. The proton-pump diagram and sucrose feedback follow on 09C:20–21. The standalone "A Root Cell's Nitrate Cotransport" task uses 3 minutes individual, 3 minutes partner comparison, and 1 minute revision. Its evidence distinguishes H+ moving down its gradient from nitrate moving against its gradient. The H+ gradient is the immediate driving force. Barkley and Major (2018), Part 3, Chapter 13, "Asking and Answering Questions," section "Peer Instruction," informs the response sequence. [Practice task](../../practice/UNIT_1_STUDENT.md#09c---a-root-cells-nitrate-cotransport).
+- The pH prediction on 09C:49 asks which side has lower pH. The 09C:50 explanation relates lower extracellular pH to higher extracellular H+ concentration. The cotransport-gradient exercise on 09C:19 gives 45 seconds for an individual response, 60 seconds to compare or self-check, and 15 seconds to revise or defend. The proton-pump diagram and sucrose feedback follow on 09C:20-21. The standalone "A Root Cell's Nitrate Cotransport" task uses 3 minutes individual, 3 minutes partner comparison, and 1 minute revision. Its evidence distinguishes H+ moving down its gradient from nitrate moving against its gradient. The H+ gradient is the immediate driving force. Barkley and Major (2018), Part 3, Chapter 13, "Asking and Answering Questions," section "Peer Instruction," informs the response sequence. [Practice task](../../practice/UNIT_1_STUDENT.md#09c---a-root-cells-nitrate-cotransport).
 - **22. Three transport paths.** Replace the bulk-transport explanation with a dye access
   prediction and a transfer case after the unequal K+ concentrations on 11. With equal K+
   concentrations at 0 mV, the open channel initially has equal crossing rates and zero net flow.
@@ -93,7 +101,7 @@ Import record: `assets/lect09c-membranes_2/import_report.json`.
   for the oral key and revision. Have students who repeat the outward channel arrow mark equal
   crossings and zero net flow. Endocytosis encloses the particle in a vesicle lumen, with the
   membrane separating it from cytosolic dye. The lower drawing shows fusion and release.
-  OpenStax *Biology 2e* (2018), sections 5.2–5.4, gives the three mechanisms. Alberts et al.,
+  OpenStax *Biology 2e* (2018), sections 5.2-5.4, gives the three mechanisms. Alberts et al.,
   *Molecular Biology of the Cell*, 4th ed. (2002), ch. 11, Panel 11-2, relates ion flow to
   concentration and voltage. Chapter 13, "Transport into the Cell from the Plasma Membrane:
   Endocytosis," explains how an invagination encloses extracellular material. Barkley and Major

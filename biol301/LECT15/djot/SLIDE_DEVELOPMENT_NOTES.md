@@ -274,8 +274,8 @@ already on this slide. The four cases are new course prompts.
 
 On physical slide 5, replace the contact-picture narration with a receptor-loss prediction.
 Give 35 seconds to draw and label both factor routes, 15 to compare, and 20 to key and revise.
-The a cell still produces a-factor, which the α cell receives. The α cell grows toward the
-a cell. The α cell still sends α-factor, and the a cell lacks the receptor it needs to bind it
+The a cell still produces a-factor, which the &alpha; cell receives. The &alpha; cell grows toward the
+a cell. The &alpha; cell still sends &alpha;-factor, and the a cell lacks the receptor it needs to bind it
 and grow a projection. Slide 4 supplies the usual reciprocal exchange. The contact drawing shows
 the usual pair with two boundaries before fusion. The secretion and receptor assignments follow
 the local slide 4 annotation and the production, binding and reception studies cited in the
@@ -301,8 +301,8 @@ cAMP and DAG and different calcium pulses. Give 25 seconds to trace both branche
 and 20 for the oral key and revision. cAMP activates PKA in both cells. DAG stays in the membrane.
 The cell missing the calcium pulse has lower phosphorylation by the conventional PKC in this
 model. Have students add the calcium input to the PKC they traced from DAG. The drawing's
-calmodulin route gives a second example of what raised cytosolic calcium can do. Slides 10–12
-establish cAMP production and action. Slides 14–18 and the local OpenStax Figure 9.13 supply the
-PLC, IP₃, DAG and ER channel sequence. The slide 18 speaker key specifies the dual dependence
+calmodulin route gives a second example of what raised cytosolic calcium can do. Slides 10-12
+establish cAMP production and action. Slides 14-18 and the local OpenStax Figure 9.13 supply the
+PLC, IP&#x2083;, DAG and ER channel sequence. The slide 18 speaker key specifies the dual dependence
 for conventional PKC. The new cases use that dependence as a given.
 

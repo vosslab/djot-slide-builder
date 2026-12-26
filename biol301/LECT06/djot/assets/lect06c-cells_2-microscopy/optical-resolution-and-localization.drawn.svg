@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1152" height="407" viewBox="0 0 1152 407"
+     role="img" aria-labelledby="optical-title optical-description">
+  <title id="optical-title">Resolving two fluorescent labels</title>
+  <desc id="optical-description">Conventional fluorescence merges a pair of labels 100 nm apart into one peak. A STED model at the same scale shows separate peaks. In a different experiment at a finer scale, MINFLUX distinguished DNA-origami labels 6 nm apart. Dot clusters schematically show repeated estimates for each label. About 1 nm is the precision of the individual positions, whereas 6 nm is the separation demonstrated for the pair.</desc>
+  <metadata>Original BIOL 301 schematic. Conventional light and STED profiles are illustrative sums of two Gaussian spots, normalized independently. MINFLUX dots are schematic, based on reported separation and localization precision in Balzarotti et al. (2017), doi:10.1126/science.aak9913.</metadata>
+  <defs>
+    <g id="shared-profile-axes" fill="none" stroke="#525D68" stroke-width="2">
+      <path d="M24 119v145h304m-7-5 7 5-7 5"/>
+      <path d="M138 265v21m76-21v21m-76-6h76"/>
+    </g>
+    <g id="shared-label-positions">
+      <path d="M138 134v126m76-126v126" stroke-dasharray="4 6" stroke-width="1.5" opacity=".58"/>
+      <path d="M132 264l6-10 6 10zm76 0 6-10 6 10z" stroke="none"/>
+    </g>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, sans-serif" fill="#253340">
+    <path d="M383 11v384" fill="none" stroke="#CFD8E1" stroke-width="2"/>
+    <path d="M767 11v384" fill="none" stroke="#A8B6C4" stroke-dasharray="5 7" stroke-width="2"/>
+
+    <g id="conventional-fluorescence" transform="translate(16 0)">
+      <text x="176" y="34" text-anchor="middle" font-size="32" font-weight="700" fill="#164779">Conventional Light</text>
+      <text x="176" y="70" text-anchor="middle" font-size="24">≈200 nm lateral resolution</text>
+      <text x="24" y="109" font-size="20">Signal</text>
+      <path id="conventional-profile" d="M24 248.5C80 227 105 192 138 157C157 139 195 139 214 157C247 192 272 227 328 248.5V264H24Z" fill="#D8E7F7"/>
+      <use xlink:href="#shared-label-positions" fill="#164779" stroke="#164779"/>
+      <path d="M24 248.5C80 227 105 192 138 157C157 139 195 139 214 157C247 192 272 227 328 248.5" fill="none" stroke="#164779" stroke-width="5" stroke-linecap="round"/>
+      <use xlink:href="#shared-profile-axes"/>
+      <text x="176" y="317" text-anchor="middle" font-size="23">100 nm between labels</text>
+      <text x="176" y="379" text-anchor="middle" font-size="28" font-weight="700" fill="#164779">One blended peak</text>
+    </g>
+
+    <g id="sted-fluorescence" transform="translate(400 0)">
+      <text x="176" y="34" text-anchor="middle" font-size="32" font-weight="700" fill="#006452">STED Fluorescence</text>
+      <text x="176" y="70" text-anchor="middle" font-size="24">50 nm lateral resolution (model)</text>
+      <text x="24" y="109" font-size="20">Signal</text>
+      <path id="sted-profile" d="M24 264H87C111 264 117 144 138 144C157 144 159 249 176 249C193 249 195 144 214 144C235 144 241 264 265 264H328Z" fill="#D3EBE5"/>
+      <use xlink:href="#shared-label-positions" fill="#006452" stroke="#006452"/>
+      <path d="M86 264C111 264 117 144 138 144C157 144 159 249 176 249C193 249 195 144 214 144C235 144 241 264 266 264" fill="none" stroke="#006452" stroke-width="5" stroke-linecap="round"/>
+      <use xlink:href="#shared-profile-axes"/>
+      <text x="176" y="317" text-anchor="middle" font-size="23">100 nm between labels</text>
+      <text x="176" y="379" text-anchor="middle" font-size="28" font-weight="700" fill="#006452">Two distinct peaks</text>
+    </g>
+
+    <g id="minflux-localizations" transform="translate(784 0)">
+      <text x="176" y="34" text-anchor="middle" font-size="32" font-weight="700" fill="#633A7B">MINFLUX Fluorescence</text>
+      <text x="176" y="70" text-anchor="middle" font-size="24">DNA origami experiment</text>
+      <text x="176" y="109" text-anchor="middle" font-size="20">Label position estimates</text>
+      <g id="first-label-estimates" fill="#633A7B">
+        <circle cx="71" cy="183" r="5"/><circle cx="91" cy="195" r="5"/>
+        <circle cx="106" cy="162" r="5"/><circle cx="98" cy="174" r="5"/>
+        <circle cx="78" cy="161" r="5"/><circle cx="88" cy="178" r="5"/>
+        <circle cx="114" cy="184" r="5"/><circle cx="106" cy="200" r="5"/>
+        <circle cx="87" cy="212" r="5"/><circle cx="66" cy="198" r="5"/>
+        <circle cx="123" cy="168" r="5"/><circle cx="100" cy="221" r="5"/>
+        <circle cx="118" cy="209" r="5"/><circle cx="83" cy="201" r="5"/>
+        <circle cx="110" cy="146" r="5"/><circle cx="139" cy="197" r="5"/>
+        <circle cx="99" cy="185" r="5"/>
+      </g>
+      <g id="second-label-estimates" fill="#633A7B">
+        <circle cx="231" cy="167" r="5"/><circle cx="252" cy="180" r="5"/>
+        <circle cx="247" cy="197" r="5"/><circle cx="263" cy="201" r="5"/>
+        <circle cx="276" cy="173" r="5"/><circle cx="233" cy="189" r="5"/>
+        <circle cx="263" cy="168" r="5"/><circle cx="286" cy="190" r="5"/>
+        <circle cx="276" cy="214" r="5"/><circle cx="245" cy="216" r="5"/>
+        <circle cx="261" cy="224" r="5"/><circle cx="225" cy="206" r="5"/>
+        <circle cx="242" cy="153" r="5"/><circle cx="271" cy="145" r="5"/>
+        <circle cx="254" cy="188" r="5"/><circle cx="282" cy="202" r="5"/>
+        <circle cx="266" cy="184" r="5"/>
+      </g>
+      <path d="M99 194v70m154-70v70" fill="none" stroke="#633A7B" stroke-width="1.5" stroke-dasharray="4 6" opacity=".58"/>
+      <path d="M99 265v21m154-21v21M99 280h154" fill="none" stroke="#525D68" stroke-width="2"/>
+      <text x="176" y="317" text-anchor="middle" font-size="23">6 nm between labels</text>
+      <text x="176" y="379" text-anchor="middle" font-size="28" font-weight="700" fill="#633A7B">≈1 nm position precision</text>
+    </g>
+  </g>
+</svg>

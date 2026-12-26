@@ -21,7 +21,7 @@ follow Barkley and Major, *Interactive Lecturing* (2018), "Asking Students Quest
 Students apply the reasoning to a deletion in [Unit 3, page 46](../../practice/UNIT_3_STUDENT.md#21b---follow-the-reading-frame).
 
 Slide 19 replaces the mitochondrial table walkthrough with a lookup card for UGA and UGG.
-After the redundancy question on 14 and the fish and jellyfish prediction on 16–17, students
+After the redundancy question on 14 and the fish and jellyfish prediction on 16-17, students
 write for 30 seconds, check against the two columns for 20, and revise for 15 after the reveal.
 The card shows that UGA has one assignment in each code and needs the code label. UGA and
 UGG both give Trp in the vertebrate mitochondrial code. UGA is an exception to broad agreement.
@@ -41,7 +41,7 @@ Activation yields enzyme-bound Tyr-AMP and releases pyrophosphate. The stall lea
 uncharged immediately after activation. In normal transfer, the synthetase puts Tyr onto the
 terminal A of the matching tRNA's 3′ CCA tail and releases AMP. The earlier model supplies the
 mechanism, and the stalled reaction makes students trace which step has occurred. Editing on
-13 and the wrong-cargo comparison on 14–15 keep proofreading and codon pairing distinct.
+13 and the wrong-cargo comparison on 14-15 keep proofreading and codon pairing distinct.
 Weaver, *Molecular Biology*, 5th ed. (2012), Figure 17.2, supports the two reaction products and
 attachment site. Berg et al., *Biochemistry*, 10th ed. (2023), section 30.1 and Figure 30.3 show
 the paired tRNA stems and opposing ends. Section 30.2 under "Amino acids are first activated by

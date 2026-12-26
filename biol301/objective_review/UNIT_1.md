@@ -1009,7 +1009,9 @@ plane are distinct imaging tasks.
 3. Explain what confocal and super-resolution add to light microscopy.
    **Checked.** Slides 18&#8211;20 teach confocal sectioning and elicit the widening-pinhole effect.
    At 23 students distinguish suppression of off-plane light from resolution of the pair. The reveal
-   keys one peak versus two.
+   keys one peak versus two. At 31 students point to the two STED peaks and the two MINFLUX
+   clusters, then distinguish the 6 nm label spacing from the roughly 1 nm precision of
+   repeated estimates for one label in the MINFLUX example.
 4. Identify shared cell features. Distinguish prokaryotes from eukaryotes.
    **Checked.** Slide 44 lists four shared features, and 48 locates the bacterial nucleoid. At 52,
    students label four features in both sketches and test whether a DNA stain suffices to identify

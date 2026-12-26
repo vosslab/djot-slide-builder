@@ -1,3 +1,17 @@
+## 2026-12-25
+
+### Additions and New Features
+
+- Revise 20 BIOL 301 lecture decks and 10 figures following the content currency audit.
+  Update microscopy evidence, inhibition kinetics, ATP accounting, and telomere processing.
+  Add student practice and an instructor key for comparing inhibition curves.
+  [biol301_content_currency.md](active_plans/audits/biol301_content_currency.md),
+  [READ_INHIBITION.md](../biol301/practice/READ_INHIBITION.md).
+
+- Add selected Campbell edition highlights from 8e through 13e to the BIOL 301 content currency
+  audit, with local instructor source paths and newer biology book checks.
+  [biol301_content_currency.md](active_plans/audits/biol301_content_currency.md)
+
 ## 2026-12-24
 
 ### Additions and New Features

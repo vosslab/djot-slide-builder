@@ -412,11 +412,11 @@ Molecule C is the only molecule required for growth.
 === layout: one-panel
 
 
-# *How long is a typical coding region?*
+# *How Many Coding Bases per Locus?*
 
 @body
 
-What is the approximate mean length of the protein-coding region per human protein-coding gene? Exclude introns.
+About how many coding bases per protein-coding locus in humans? Exclude introns.
 
 - A. 20 bp
 - B. 200 bp
@@ -430,21 +430,19 @@ What is the approximate mean length of the protein-coding region per human prote
 
 === layout: reference
 
-# *Estimate coding-region size*
+# *Estimate Coding Bases per Locus*
 
 @body
 
-The human genome has about 3,000,000,000 bp. Roughly 1.1&#8211;1.4% is protein-coding sequence.
+Use the 1.5% coding fraction from Lecture 17B.
 
-- 3,000,000,000 bp &#215; 1.2% = 36,000,000 protein-coding bp
-- 36,000,000 protein-coding bp / about 20,000 protein-coding genes
-- [&#8594; about 1,800 protein-coding bp per gene]{color=red}
-
-This estimates mean coding-region length. Leave introns out.
+- 3 billion bp &#215; 1.5% = 45 million coding bp
+- 45 million coding bp &divide; 20,000 protein-coding loci = 2,250 coding bp per locus
+- [Closest choice: 2,000 coding bp per locus]{color=red}
 
 @speaker-notes
 
-About 1.2% of the human genome is protein-coding sequence. Divide the number of coding bases by the number of protein-coding genes. That gives a rough mean for the coding region alone. Leave introns out.
+The numerator counts genomic coding bases and leaves introns out. This is a rough estimate per protein-coding locus. To calculate mean coding-sequence length using one transcript per locus, first choose a rule for which isoform to count.
 
 === layout: two-panels
 

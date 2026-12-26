@@ -2,6 +2,16 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## Content currency
+
+- **23D8.** The feedback distinguishes age-adjusted 2013-2017 rates from the 2021 case
+  projection, which ACS modeled using incidence data through 2017.
+  [Siegel et al. (2021)](https://doi.org/10.3322/caac.21654).
+- **23D16.** The revised BIOL 301 `risk23-03-inherited-percent.svg`
+  labels lower-grade glioma (8%) separately from glioblastoma (4%). The course chart uses
+  the published percentages of sampled cases carrying at least one rare germline
+  protein-truncating variant in the 114-gene set. [Lu et al. (2015), Fig. 1c](https://digitalcommons.wustl.edu/open_access_pubs/4472/).
+
 ## December 24, 2026 course artwork
 
 - **23B:5.1** uses `rv23-three-clue-records.drawn.svg`, an original BIOL 301 teaching
@@ -216,10 +226,9 @@ added.
 On physical slide 7, **Incidence: Rate and Estimated Case Count**, use the table comparison
 time to ask why the breast cancer rate cannot give the projected 2021 total. Students mark
 the population, periods, and rate unit, write a reason, and compare or check before slide 8.
-The rate refers to U.S. females in 2013-2017 and uses a standard age mix. Estimating the
-projected 2021 total from rates would require the 2021 rate and population size for each
-age group of U.S. females. Ask students to revise for all three ideas. Study slide 12 carries
-the mortality comparison.
+The rate refers to U.S. females in 2013-2017 and uses a standard age mix. ACS used earlier
+incidence data through 2017 to model the 2021 count. Ask students to revise using the group,
+period and standard age mix. Study slide 12 carries the mortality comparison.
 
 Fred Bunz, *Principles of Cancer Genetics* (2008), chapter 6, table 6.1, distinguishes
 projected diagnoses from incidence per 100,000. Raymond W. Ruddon, *Cancer Biology*, 4th ed.

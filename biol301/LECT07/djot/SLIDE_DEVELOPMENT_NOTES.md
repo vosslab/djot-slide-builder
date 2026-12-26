@@ -213,7 +213,7 @@ The notes give the diagram's full key. This replaces the filament figure walkthr
 lesson. The model pairs two intertwined actin strands with tension, hollow tubulin tubes with
 compression, and rope-like intermediate filaments with nuclear anchorage. Cooper and Hausman's
 *The Cell*, 4th ed. (2007), chapter 12, Figures 12.2, 12.37, and 12.42, supports the anatomy.
-Stamenović's "Models of Cytoskeletal Mechanics Based on Tensegrity" (2006), chapter 6 of
+Stamenovic's "Models of Cytoskeletal Mechanics Based on Tensegrity" (2006), chapter 6 of
 *Cytoskeletal Mechanics*, discusses filament tension, nuclear links and microtubule compression.
 The model uses one support per job. Multiple networks can share forces in a living cell.
 
@@ -236,7 +236,7 @@ College Faculty* (2018), chapter 2, "Asking Students Questions."
 ## Objective check 07D
 
 The Biology Problems comparison and credit on physical slide 10 are retained. Teach the
-mechanisms on slides 5–9, then use the course team's `junction-observations.drawn.svg` on slide
+mechanisms on slides 5-9, then use the course team's `junction-observations.drawn.svg` on slide
 11. The four drawings show the evidence for each mechanism. Separate tracer dots in B let
 students draw the seam route, and D shows a tracer passing between cytoplasms. Give students
 60 seconds to name four junctions, sketch or describe how each
@@ -247,7 +247,7 @@ ion passage, tight junction strands seal the bladder lining's seam, and desmosom
 bind across the seam and attach through plaques to intermediate filaments to share the load.
 A membrane-lined plasmodesma provides a channel through the plant wall. The gap junction
 shares that direct cytoplasm-to-cytoplasm route. A sheet with only channels loses the tight
-junction seal and the desmosome anchor. Use the figure-introduction time on slides 6–9 for
+junction seal and the desmosome anchor. Use the figure-introduction time on slides 6-9 for
 the checks within the 20-minute lesson. At 09B2, students compare the seam with a tracer path
 across a single plasma membrane.
 

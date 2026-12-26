@@ -963,6 +963,8 @@ BIOL 301 Goodsell Oxillustrate rendering. RCSB PDB 1AON data (CC0 1.0), Xu et al
 
 The course rendering uses RCSB PDB [1AON](https://www.rcsb.org/structure/1AON), assembly 1. Teal identifies the GroES cap. The view shows the protein assembly with water and nucleotide ligands omitted. See [Xu, Horwich and Sigler (1997)](https://doi.org/10.1038/41944) and [Goodsell et al. (2019)](https://doi.org/10.1016/j.str.2019.08.011).
 
+Point to the teal cap and its contact with the ring. Suppose an AlphaFold model gives high local confidence within one GroES chain. Which feature would you compare with this X-ray structure first: the fold within that chain or how the cap docks? Pause for a choice and reason. Start with the local fold. To test cap placement, compare the interface with the experimental assembly. [Interpreting AlphaFold confidence](https://doi.org/10.1038/s41592-023-02087-4).
+
 === layout: reference
 
 # *Solving Protein Structures*

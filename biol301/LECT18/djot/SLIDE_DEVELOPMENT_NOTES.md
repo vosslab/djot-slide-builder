@@ -6,6 +6,19 @@ Practice materials: [UNIT_3_STUDENT.md](../../practice/UNIT_3_STUDENT.md) and
 [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md). The revised cover and slide 2 in each deck, and
 the final practice versions, define current scope and task wording.
 
+## Content currency
+
+- **18D5-7.** The primer and gap slides label the flush terminal primer as a simplified
+  model for the missing 3&prime; OH. The original BIOL 301
+  [telomere-daughter-ends.drawn.svg](assets/lect18d-telomeres_packaging/telomere-daughter-ends.drawn.svg)
+  adds the leading-end trimming step and shows a lagging C strand that can end short of
+  the parental duplex before primer removal. [End replication evidence](https://pubmed.ncbi.nlm.nih.gov/38418884/).
+- **18D10.** The revised original BIOL 301
+  [telomere-end-extension.drawn.svg](assets/lect18d-telomeres_packaging/telomere-end-extension.drawn.svg)
+  shows four states. Telomerase extends the G-rich 3&prime; end in B. CST with polymerase
+  alpha-primase fills in the C strand in C. The processed end in D keeps a G-rich
+  3&prime; overhang. [End replication evidence](https://pubmed.ncbi.nlm.nih.gov/38418884/).
+
 ## December 24, 2026 course artwork
 
 The BIOL 301 course team drew the following vector figures. Placement numbers follow the
@@ -54,20 +67,20 @@ The earlier junction figures `dna-fork-49-extend.drawn.svg`,
 
 ### Chromosome copying and packaging
 
-- **18D:17.1, S Phase and Condensation Are Separate.**
+- **18D:18.1, S Phase and Condensation Are Separate.**
   `chromosome-copy-and-condensation.drawn.svg` uses matching locus marks to follow one G1
   duplex into two held-together G2 sisters and then the same two sisters at metaphase.
   Students distinguish DNA copying from later condensation. The preceding 1AOI animation
-  shows DNA wrapped around the histone core. One click reveals the nested views from slide 24
+  shows DNA wrapped around the histone core. One click reveals the nested views from slide 25
   so students can trace packaging within one sister.
-- **18D:23.1, DNA Packing in the Classic Model.** `chromatin-axis-continuity.drawn.svg` traces
+- **18D:24.1, DNA Packing in the Classic Model.** `chromatin-axis-continuity.drawn.svg` traces
   one chromatin chain out and back along a modeled protein axis. The regular 30 nm fiber is
   a proposal in that model. ChromEMT found irregular 5-24 nm chains in the cells studied.
   [Ou et al. (2017)](https://pubmed.ncbi.nlm.nih.gov/28751582/).
-- **18D:24.1, Compare the Scales in the Classic Model.** `chromatin-nested-views.drawn.svg`
+- **18D:25.1, Compare the Scales in the Classic Model.** `chromatin-nested-views.drawn.svg`
   uses dashed regions to follow one portion of a metaphase sister pair through a looped
   domain and a nucleosome chain to the double helix. The classic widths distinguish one
-  condensed chromatid (700 nm) from the pair (1,400 nm). In the ordering check on 18D:25,
+  condensed chromatid (700 nm) from the pair (1,400 nm). In the ordering check on 18D:26,
   choice C names the single condensed chromatid in the classic model. Widths are approximate
   and follow Spring 2024 18D pp. 18-19, Campbell Fig. 16-21 and
   [OpenStax _Biology 2e_, section 14.2](https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing).
@@ -345,8 +358,8 @@ Old T C pairs with new A G. The products share the same base pairs in this segme
 retains a different template strand. Show both duplexes side by side on the board. The slide's
 figure continues to depict the round-two bands and examples.
 
-Campbell *Biology*, 12th ed. (2020 local copy), Concept 16.2, “The Basic Principle: Base
-Pairing to a Template Strand,” gives the original duplex, strand separation, and production of
+Campbell *Biology*, 12th ed. (2020 local copy), Concept 16.2, "The Basic Principle: Base
+Pairing to a Template Strand," gives the original duplex, strand separation, and production of
 two new complements. Barkley and Major, *Interactive Lecturing* (2018), ALT 19, informs the
 draw, compare, and revise sequence.
 
@@ -421,7 +434,7 @@ for DNA-end diagrams. Original drawings by Neil Voss show strand polarity and te
 structures with schematic lengths and spacing. The active figures show the terminal primer
 (`telomere18-06-primer.svg`), end gap (`telomere18-07-gap.svg`), telomere buffer
 (`telomere18-09-gene-buffer.svg`). The earlier telomerase extension graphic
-(`telomere18-13-telomerase.svg`) was replaced on 18D slide 9.
+(`telomere18-13-telomerase.svg`) was replaced on what was then 18D slide 9.
 The earlier later-rounds diagram and the strand-direction and nucleotide question/reveal
 sequence (former slides 31-34, from `nucleotide_questions.py`) belong to the earlier source.
 
@@ -482,42 +495,38 @@ Sampled frames 0, 40, 80, and 120 were inspected; assembled ODP and PDF remain f
 
 ## Objective check 18D
 
-Physical slide 9 revisits the terminal gap from slides 5-6. Students trace the two directions
+Physical slide 10 revisits the terminal gap from slides 5-6. Students trace the two directions
 of DNA growth, identify the new primer as the source of a 3&prime; end, and revise after the
 on-click feedback. The prompt uses 30 seconds for writing and revision within the existing
-explanation. The germ cell and embryo examples stay on the slide. Slide 26 sends students back
+explanation. The germ cell and embryo examples stay on the slide. Slide 27 sends students back
 to the final primer and asks them to explain how telomerase helps maintain chromosome ends.
 
 The concept source is James D. Watson, Tania A. Baker, Stephen P. Bell, Alexander Gann, Michael
 Levine, and Richard Losick, *Molecular Biology of the Gene*, 7th ed. (2013), ch. 9, "Finishing
 Replication," Figs. 9-38 and 9-39, pp. 305-306. `telomere-end-extension.drawn.svg` is original
-BIOL 301 vector artwork. It aligns the same right-hand chromosome end across three snapshots and
-keeps the upper G-rich DNA and lower daughter DNA orientations from slides 5-6. Marks on the upper
-backbone identify the added repeats. B depicts the end of a repeat-addition cycle with the
-telomerase RNA template still paired at the tip. C shows ongoing polymerase fill-in before primer
-removal and joining, with a G-rich overhang already visible. The mature chromosome end also
-retains an overhang. The diagram abstracts repeat sequences, enzyme structure, and processing
-details.
+BIOL 301 vector artwork. It aligns the same right-hand chromosome end across four snapshots
+and keeps the upper G-rich DNA and lower C-rich DNA orientations. See
+[Content currency](#content-currency) for the revised extension and fill-in model.
 
 ### Packaging checks
 
-On physical slide 15, **Both Kinds of Chromosomes Need Packing**, give 15 seconds to name
+On physical slide 16, **Both Kinds of Chromosomes Need Packing**, give 15 seconds to name
 one step for each chromosome example, 10 to compare or check, and 5 to revise after the key.
 Point back to the original topology schematic on slide 4. Bacterial DNA supercoils and proteins
 help organize it in the nucleoid. Eukaryotic nuclear DNA wraps around histones to form
 nucleosomes, and chromatin folds further. Ask students who describe shape to give a packing
-step. The 1AOI animation on slide 16 follows DNA wrapping around histones.
+step. The 1AOI animation on slide 17 follows DNA wrapping around histones.
 
-In the existing slide 17 explanation, use the upper `chromosome-copy-and-condensation.drawn.svg`
+In the existing slide 18 explanation, use the upper `chromosome-copy-and-condensation.drawn.svg`
 to show when one DNA double helix becomes two copies. Point to the same two sisters in G2 and
-metaphase. Click to show slide 24's `chromatin-nested-views.drawn.svg` in the lower row. Use it to
+metaphase. Click to show slide 25's `chromatin-nested-views.drawn.svg` in the lower row. Use it to
 connect the double helix to nucleosomes, then explain the proposed regular fiber and folded
 loops of the classic model. Each chromatid has its own packed loops. The two sisters were
 already present before condensation. Both diagrams are existing original BIOL 301 artwork.
 ChromEMT found irregular chromatin chains in the cells studied. [Ou et al. (2017)](https://pubmed.ncbi.nlm.nih.gov/28751582/).
 
-On slide 18, **Same DNA, Tighter Packaging?**, retain 90 seconds to work, 60 to compare
-or check, and 30 to reveal and revise. Slide 19 reinforces the compaction explanation.
+On slide 19, **Same DNA, Tighter Packaging?**, retain 90 seconds to work, 60 to compare
+or check, and 30 to reveal and revise. Slide 20 reinforces the compaction explanation.
 At the marked locus, access may decrease if packing obscures the binding surface. The same
 sisters condense and total DNA stays the same. Unit 3 practice p. 41 revisits the distinction
 in a caption, and 24C returns to access and regulation.
@@ -529,11 +538,11 @@ classic folding model and how nucleosome arrangement affects access.
 
 #### Two DNA packing models
 
-Physical slide 15 gives students visual evidence before they match the mechanisms. In 15 seconds,
+Physical slide 16 gives students visual evidence before they match the mechanisms. In 15 seconds,
 they trace each double helix, point to a crossing or wrap, and write each match. They have
 10 seconds to compare or explain their evidence solo, then 5 seconds to revise after the reveal.
 The key links A's over-under crossings to supercoiling and B's turns around the histone cores
-to nucleosome formation. The 1AOI animation on slide 16 lets students trace that wrap from
+to nucleosome formation. The 1AOI animation on slide 17 lets students trace that wrap from
 another angle.
 
 [Two DNA packing models](assets/lect18d-telomeres_packaging/two-dna-packing-models.drawn.svg)

@@ -1046,7 +1046,7 @@ h3 { font-size: clamp(1.22rem, 2.6vw, 1.65rem); }
 <li><a href="#practice-17b-9">Same Genome, Different Cells</a></li>
 <li><a href="#practice-18b-3">Evidence Constrains a Model</a></li>
 <li><a href="#practice-18c-33">Choose by Location and Timing</a></li>
-<li><a href="#practice-18d-9">How Does Telomerase Help?</a></li>
+<li><a href="#practice-18d-9">How Is the Telomere Rebuilt?</a></li>
 <li><a href="#practice-18d-15">Both Kinds of Chromosomes Need Packing</a></li>
 <li><a href="#practice-18d-17">Same DNA, Tighter Packaging?</a></li>
 <li><a href="#practice-19b-11">How the Model Changed</a></li>
@@ -1128,13 +1128,13 @@ h3 { font-size: clamp(1.22rem, 2.6vw, 1.65rem); }
 
 <article class="exercise" id="practice-18d-9" aria-labelledby="practice-18d-9-title">
   <p class="lecture-id">Lecture 18D</p>
-  <h3 id="practice-18d-9-title">How Does Telomerase Help?</h3>
-  <div class="prompt"><p>The right end of a linear chromosome has a gap after the final primer is removed. In B, the upper G-rich DNA pairs with telomerase’s RNA. In C, an RNA primer pairs with the extended upper strand. Draw or describe the direction of DNA growth in B and C. Mark the growing 3′ end in each and where the primer pairs in C.</p></div>
-  <figure class="art"><img src="../LECT18/djot/assets/lect18d-telomeres_packaging/telomere-end-extension.drawn.svg" alt="Three aligned snapshots show the same right-hand chromosome end. In A, upper G-rich DNA has its 3′ end at right above a gap beyond the lower daughter strand’s right-hand 5′ end. In B, added repeats on the upper strand pair with the RNA template inside telomerase. In C, a dashed RNA primer pairs with the added repeats, with new DNA attached to the primer and a G-rich overhang at far right. The lower new DNA has a 3′ label at its left tip." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
+  <h3 id="practice-18d-9-title">How Is the Telomere Rebuilt?</h3>
+  <div class="prompt"><p>In the simplified last-primer model, an RNA primer is removed from the right-hand 5′ end of the new strand. What starting point would DNA polymerase need to fill that gap? Then use the end-processing diagram below. Draw or describe the direction of DNA growth in B and C. Mark each growing 3′ end. In D, which strand still overhangs?</p></div>
+  <figure class="art"><img src="../LECT18/djot/assets/lect18d-telomeres_packaging/telomere-end-extension.drawn.svg" alt="Four panels show the same right-hand telomere. A has a G-rich 3′ overhang on the upper strand. In B, added repeats at its right-hand 3′ tip pair with the RNA template inside telomerase. In C, an RNA primer pairs with the upper strand and has new C-rich DNA on its left. The new C-rich DNA is labeled 3′ at its left tip and the primer is labeled 5′ at its right tip. D shows the joined C-rich strand, whose right-hand 5′ end sits to the left of the G-rich 3′ end." decoding="async"><figcaption><p>Original course figure by BIOL 301 course team</p></figcaption></figure>
   <details class="answer"><summary id="practice-18d-9-reveal" aria-labelledby="practice-18d-9-reveal practice-18d-9-title">Show answer and revision</summary>
     <div>
-      <p class="answer-text">In B, telomerase uses its own RNA to extend the upper G-rich DNA at its right-hand 3′ end. In C, a primer pairs with added repeats and provides a 3′ OH for leftward DNA synthesis. The G-rich 3′ overhang remains. If both arrows point right, find the primer’s 3′ end and follow the opposite orientation of the lower strand.</p>
-      <p class="source"><strong>Reference.</strong> James D. Watson et al., Molecular Biology of the Gene, 7th ed. (2013), ch. 9, “Finishing Replication,” Figs. 9-38 and 9-39, pp. 305–306.</p>
+      <p class="answer-text">The simplified terminal gap has no neighboring 3′ OH for polymerase to extend into it. In B, telomerase uses its own RNA to extend the G-rich DNA to the right. In C, CST helps position polymerase alpha–primase. The primer provides a 3′ OH for leftward C-strand synthesis. In D, the G-rich strand still has a 3′ overhang. If both arrows point right, trace each new DNA strand from its 5′ end toward its 3′ end.</p>
+      <p class="source"><strong>Reference.</strong> Hiro Takai et al. (2024), <a href="https://doi.org/10.1038/s41586-024-07137-1">CST–polymerase α-primase solves a second telomere end-replication problem</a>.</p>
     </div>
   </details>
 </article>

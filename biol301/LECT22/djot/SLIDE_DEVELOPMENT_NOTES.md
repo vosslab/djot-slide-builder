@@ -41,9 +41,9 @@ Djot decks.
 - **22B:55.1.** `rna-density-cutoffs.drawn.svg` shows equal-scale sections through stacked
   adenines A766 and A767 of 23S rRNA (chain 0 in the _Haloarcula marismortui_ 50S subunit).
   The CC0 coordinates deposited by Ban et al. (2000) for PDB 1FFK orient the shared section.
-  The maps use model-weighted 2Fo–Fc coefficients from the wwPDB validation archive for 1FFK.
+  The maps use model-weighted 2Fo-Fc coefficients from the wwPDB validation archive for 1FFK.
   Reflections finer than 5.0 or 2.5 Å are excluded before Fourier transformation, and both
-  sections contour at 1.5 times their own full-cell RMS variation. Each view covers 10 × 8 Å
+  sections contour at 1.5 times their own full-cell RMS variation. Each view covers 10 x 8 Å
   with a 2 Å scale bar.
   [PDB 1FFK](https://www.rcsb.org/structure/1FFK),
   [coordinate file](https://files.rcsb.org/download/1FFK.cif.gz),
@@ -144,12 +144,12 @@ a figure is identified below. OpenStax CC BY-NC-SA 4.0 includes the NonCommercia
 | 22B 21-32 | Hanging-drop, PEG, and crystallization diagrams are original BIOL 301 art by Neil Voss. Evidence: McPherson and Gavira (2014), [IUCr article](https://journals.iucr.org/f/issues/2014/01/00/en5545/); Muschol and Rosenberger (1997), [Biophysical Journal](https://doi.org/10.1016/S0006-3495(97)78785-2). No third-party figure is copied. | Newly drawn course diagrams; no external image license applies. The MiraLAX bottle is unbranded illustrative course art, not a product image or endorsement. |
 | 22B 34 | Original BIOL 301 conceptual illustration. | Replaces a portrait with unverified reuse terms; original creator is not recorded. |
 | 22B 35-40 | Great Salt Lake: NASA ISS040-E-043230 (2014), via [USGS](https://www.usgs.gov/media/images/great-salt-lake-earths-orbit), public domain. Dead Sea four-image group: UN-derived map (public domain), Eric Gaba / NordNordWest relief map (CC BY-SA 3.0), Juandev shore image (CC BY-SA 3.0), Jan Helebrant shore-crystal image (CC0 1.0); [individual source records](https://commons.wikimedia.org/wiki/File:JordanRiver_en.svg), [relief](https://commons.wikimedia.org/wiki/File:Dead_Sea_terrain_location_map.jpg), [shore](https://commons.wikimedia.org/wiki/File:Dead_Sea,_stones_covered_by_salt.JPG), [crystals](https://commons.wikimedia.org/wiki/File:2010-06-17_14-44-28_Israel_Dead_Sea_JH_(52794304148).jpg). Yellowstone spring: Supercarwaar, [Commons](https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring,_Yellowstone_NP.jpg), CC BY-SA 4.0. Yellowstone aerial: Jim Peaco / NPS, [Commons](https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg), public domain. Vent: W. R. Normark and Dudley Foster / USGS, [Commons](https://commons.wikimedia.org/wiki/File:BlackSmoker.jpg), public domain. Chernobyl: Jesse Allen / NASA Earth Observatory, [Commons](https://commons.wikimedia.org/wiki/File:Chernobyl,_Ukraine.jpg), public domain. Micrograph: Floc'h et al., Figure 1a, CC BY 4.0; see replacement note below. | 22B 36-40 reuse documented 08B assets. Vent is habitat context, not a Thermus image; Chernobyl is satellite context, not the source of the micrograph. |
-| 22B 42-52 | Original BIOL 301 diagrams on 42-45, 47, 50-52. Slide 46 diffraction photo: Del45, [Commons record](https://commons.wikimedia.org/wiki/File:Lysozym_diffraction.png), public-domain dedication. Slide 49 density image: Bassophile, [Commons record](https://commons.wikimedia.org/wiki/File:Example_of_electron_density_map.png), CC BY 2.5 (also offered under CC BY-SA 3.0 and GFDL 1.2+). | Original diagrams replace legacy course art. Slides 46 and 49 use their sourced images unchanged. Slide 49 retains its 1-sigma contour, 2.7 A resolution, and residue context. Slides 50-51 are conceptual comparisons, not measured data. |
+| 22B 42-52 | Original BIOL 301 diagrams on 42-45, 47, 50-52. Slide 46 diffraction photo: Del45, [Commons record](https://commons.wikimedia.org/wiki/File:Lysozym_diffraction.png), public-domain dedication. Slide 49 density image: Bassophile, [Commons record](https://commons.wikimedia.org/wiki/File:Example_of_electron_density_map.png), CC BY 2.5 (also offered under CC BY-SA 3.0 and GFDL 1.2+). | Original diagrams replace legacy course art. Slides 46 and 49 use their sourced images unchanged. Slide 49 retains its 1-sigma contour, 2.7 Å resolution, and residue context. Slides 50-51 are conceptual comparisons, not measured data. |
 | 22B 53 | John Kendrew with myoglobin model: MRC Laboratory of Molecular Biology, photographer and capture date not stated; [Commons record](https://commons.wikimedia.org/wiki/File:KendrewMyoglobin.jpg), CC BY 2.5. | Used as the source photograph; no image edit recorded. Commons upload date is not the capture date. |
 | 22B 54-55 | Goodsell / RCSB PDB 101, [myoglobin](https://pdb101.rcsb.org/motm/001), coordinates [PDB 1MBN](https://www.rcsb.org/structure/1MBN) and [PDB 1PMB](https://www.rcsb.org/structure/1PMB); [hemoglobin](https://pdb101.rcsb.org/motm/41), coordinates [PDB 2DHB](https://www.rcsb.org/structure/2DHB). Goodsell illustrations CC BY 4.0. | Myoglobin JPEG converted to WebP without crop. Hemoglobin GIF first frame converted to WebP; source GIF retained. The Goodsell artwork is CC BY 4.0; PDB coordinates are CC0 1.0. These are later coordinate-based models, not Kendrew's original physical model. |
 | 22B 56-60 | Original course diagrams based on Kendrew et al. (1960), [DOI](https://doi.org/10.1038/185422a0); slide 56 also follows the [1968 Richards box public-domain photo record](https://commons.wikimedia.org/wiki/File:Original_Richards_box_photo.jpg). | Independently drawn diagrams, not reproductions of the historical data plates. The Richards box photo download returned HTTP 429; no photo is placed. |
 | 22B 61-65 | Original BIOL 301 schematics based on Yonath and Wittmann (1980), [DOI](https://doi.org/10.1038/285344a0), and Ban et al. (1998), [DOI](https://doi.org/10.1016/S0092-8674(00)81455-5), and (1999), [DOI](https://doi.org/10.1038/23641). | Abstract course diagrams, not reproductions of published maps or photographs. No third-party figure license applies. |
-| 22B 66-69, 76-77, 83-84 | Local Goodsell Oxillustrate renders from RCSB coordinate models: PDB 1FFK (Ban et al. 2000), 1FKA (Schluenzen et al. 2000), 1FJG (Carter et al. 2000), and 4V42 (Yusupov et al. 2001); [RCSB 1FFK](https://www.rcsb.org/structure/1FFK), [1FKA](https://www.rcsb.org/structure/1FKA), [1FJG](https://www.rcsb.org/structure/1FJG), [4V42](https://www.rcsb.org/structure/4V42). PDB coordinate data CC0 1.0. | Renders are locally generated, labels are not baked in, and paired 1FFK views rotate the same model. 1FJG omits mRNA chain X and ligands. 4V42 is the historical 5.5 A model, with mRNA and three tRNAs but no nascent chain. Coordinates are not published figure artwork. |
+| 22B 66-69, 76-77, 83-84 | Local Goodsell Oxillustrate renders from RCSB coordinate models: PDB 1FFK (Ban et al. 2000), 1FKA (Schluenzen et al. 2000), 1FJG (Carter et al. 2000), and 4V42 (Yusupov et al. 2001); [RCSB 1FFK](https://www.rcsb.org/structure/1FFK), [1FKA](https://www.rcsb.org/structure/1FKA), [1FJG](https://www.rcsb.org/structure/1FJG), [4V42](https://www.rcsb.org/structure/4V42). PDB coordinate data CC0 1.0. | Renders are locally generated, labels are not baked in, and paired 1FFK views rotate the same model. 1FJG omits mRNA chain X and ligands. 4V42 is the historical 5.5 Å model, with mRNA and three tRNAs but no nascent chain. Coordinates are not published figure artwork. |
 | 22B 78-82, 86, 88, 91, 93 | Original BIOL 301 schematics; slides 78-82 preserve the five-part course learning sequence. Slide 90 is an editable table, not artwork. | Course diagrams are schematic and not-to-scale where the notes say so. No external figure is copied. |
 | 22C image placements 5, 7.1, 8-9, 11, 14, 17-22, 24, 26, 28, 30, 32, 34-35, 37, 39, 43, 45-46, 49-53, 55, 59-60 | Original BIOL 301 course diagrams, with editable titles, labels, and captions in Djot. OpenStax section 15.5 is the concept source. | Course authorship. Repeated source art remains grouped by placement in the Djot map. |
 | 22C:7.2 | Original BIOL 301 drawing after [PDB 6QNR](https://www.rcsb.org/structure/6QNR) coordinates, CC0 1.0. | The left exit-tunnel schematic and the right coordinate drawing support different parts of the chain-transfer comparison. |
@@ -171,7 +171,7 @@ schematics. The current source record supplies no Pearson attribution for those 
 ## [lect22b-translation_3-ribosomes.djot](lect22b-translation_3-ribosomes.djot)
 
 Slides 6-8 replace unattributed archival images. Slide 6 summarizes the 1960 negative-stain
-observation from Huxley and Zubay; the new artwork is a separate computation from the later 5.5 A
+observation from Huxley and Zubay; the new artwork is a separate computation from the later 5.5 Å
 PDB 4V42 X-ray coordinates. Slide 7 follows Moore's history of James Lake's mid-1970s coarse
 models; the course schematic represents approximate subunit shapes. Slide 8 cites the published
 30S pairwise distance examples. Its generic diagram is conceptual and does not encode named
@@ -226,7 +226,7 @@ small subunit's mRNA-binding role.
 
 ## Objective check 22B
 
-On 9–11, teach the repeating crystal, measured diffraction pattern, and calculated density.
+On 9-11, teach the repeating crystal, measured diffraction pattern, and calculated density.
 On 12, give students the fitted atom positions in B. They choose and justify one of two equally
 good fits to the mesh, trace measurement to fitted positions, and name the extra input for the map.
 Spend 40 seconds writing, 25 comparing or checking solo, and 25 on the oral key and revision.
@@ -500,7 +500,7 @@ Concept check: Raymond W. Ruddon, _Cancer Biology_, 4th ed. (2007), chapter 1, "
 The retained National Cancer Institute citation on the slide provides the leukemia and solid
 tumor context.
 
-Slides 8–9 replace the signal walkthrough and short guesses with 90 seconds of mechanism
+Slides 8-9 replace the signal walkthrough and short guesses with 90 seconds of mechanism
 checks. On 8, use 25 seconds to write, 15 to compare or check solo, and 15 to revise after the
 oral key. X can still relay division signaling after the cue ends because its Ras remains
 active at equal Ras amounts. On 9, use 15 seconds to write, 10 to compare or check solo, and

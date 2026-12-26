@@ -195,8 +195,8 @@ simple-carbohydrate formula and lipid element statements to avoid overgeneralizi
 
 ## Objective check 05C
 
-Slides 16–17, 21, and 24 follow the same model A–G–C strand. The letters are shared by DNA
-and RNA, so the sugar evidence determines the label. Slides 16–17 extend the oxygen comparison
+Slides 16-17, 21, and 24 follow the same model A-G-C strand. The letters are shared by DNA
+and RNA, so the sugar evidence determines the label. Slides 16-17 extend the oxygen comparison
 to both full base sets. Slide 21 uses three idealized removals to link each component to its
 name. Freeing the first A unit with its terminal phosphate puts the 3′ hydroxyl back on that
 sugar. Removing the phosphate leaves adenosine, and removing the sugar leaves adenine. On slide
@@ -204,19 +204,19 @@ sugar. Removing the phosphate leaves adenosine, and removing the sugar leaves ad
 and the first bridge. Slide 25 then shows contacts between paired bases.
 
 Slide 21 uses `rna-three-unit-trace.drawn.svg`, an original editable BIOL 301 drawing. Its
-three connected rings use the orientation from slide 10 and the A–G–C sequence from the
-previous strand schematic. The explicit ester oxygens and CH₂ branches follow the slide 24
-model. P circles abbreviate phosphates. Follow the terminal phosphate through O to A’s C5′
-CH₂. On C, lower-left HO marks C3′ and lower-right OH marks C2′. Students use these
+three connected rings use the orientation from slide 10 and the A-G-C sequence from the
+previous strand schematic. The explicit ester oxygens and CH&#x2082; branches follow the slide 24
+model. P circles abbreviate phosphates. Follow the terminal phosphate through O to A's C5′
+CH&#x2082;. On C, lower-left HO marks C3′ and lower-right OH marks C2′. Students use these
 connections to place the strand-end labels. The rings schematize connectivity.
 
 The three checks take 80, 80, and 70 seconds within the 28-minute block. They extend the oxygen,
 strand-end, and bridge checks and use time from the nomenclature table walkthrough and repeated
-component and backbone explanations on slides 18 and 21–23. OpenStax, *Biology 2e*, §3.5,
+component and backbone explanations on slides 18 and 21-23. OpenStax, *Biology 2e*, §3.5,
 "DNA and RNA" and Fig. 3.31 in the local
 `biol301/old/OpenStax/biology-2e/3-5-nucleic-acids.docx`, supports the component names,
 standard base sets, 2′ comparison, and 1′/3′/5′ connectivity. Archived 05C PDF pp. 13, 16, and
-18–21 supplies course vocabulary and the strand model context.
+18-21 supplies course vocabulary and the strand model context.
 
 Physical slide 33 remains the live gene-expression map. Students name the process, template, and product of each
 synthesis step and identify what crosses the nuclear envelope. Give 25 seconds to write, 10 to

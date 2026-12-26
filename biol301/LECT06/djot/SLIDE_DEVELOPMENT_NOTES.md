@@ -2,6 +2,20 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## Content currency
+
+- **06C31.** The original BIOL 301 [optical-resolution-and-localization.drawn.svg](assets/lect06c-cells_2-microscopy/optical-resolution-and-localization.drawn.svg)
+  replaces the microscope cost comparison. Conventional fluorescence and STED model the same
+  100 nm label pair. MINFLUX uses a finer scale to show how a DNA-origami experiment resolved
+  labels 6 nm apart and localized individual labels with about 1 nm precision. The plotted
+  dots illustrate repeated position estimates. [Balzarotti et al. (2017)](https://doi.org/10.1126/science.aak9913).
+- **06C41 and 46-48.** The TEM question compares electron wavelengths with conventional visible
+  light. The bacterial slides use a typical cell model.
+  [OpenStax section 4.1](https://openstax.org/books/biology-2e/pages/4-1-studying-cells),
+  [OpenStax section 4.2](https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells).
+- **06D67-69.** The existing course drawing presents one route for bacterial uptake.
+  The speaker notes retain the evidence for bacterial ancestry. [Host-origin study](https://pubmed.ncbi.nlm.nih.gov/32008087/).
+
 ## [lect06b-cells_1-intro.djot](lect06b-cells_1-intro.djot)
 
 - Reading. OpenStax Biology 2e, Clark, Choi, and Douglas (2018), sections 4.1,
@@ -84,13 +98,12 @@ micrometers, compared with 2.85 for Cell 1 and 2.31 for Cell 3. A larger ratio p
 membrane area for exchange per unit volume. Predicting a waste-removal rate requires additional
 evidence about the gradient and how the waste crosses the membrane. Slide 22 works through the
 three ratios. Students use the same area-and-volume reasoning on the cube comparison at slides
-23–24.
+23-24.
 
 George Johnson, *The Living World*, 3rd ed. (2002), ch. 4, sec. 4.1, "Why Aren't Cells Larger?",
 relates surface area per unit volume to the needs of the cell interior. Section 4.2, "The Plasma
 Membrane," describes the membrane as the surface that regulates exchange. The table and answer
 remain editable and the slide retains Neil R. Voss's *Biology Problems* credit (CC BY 4.0).
-[Local textbook copy](../../old/general_biology/Johnson_The_Living_World-2002.md).
 
 ## [lect06c-cells_2-microscopy.djot](lect06c-cells_2-microscopy.djot)
 
@@ -214,10 +227,10 @@ distributions in 3D cell clusters,\" *PLOS ONE* 14(9), e0221753, DOI 10.1371/jou
 Figure 1. Both slides use the complete, unchanged publisher PNG. The article copyright links
 CC BY 4.0, and Crossref records the same license. The figure legend contains no separate credit
 or exclusion, and the Methods describe the authors\' images and measurements.
-[Article](https://doi.org/10.1371/journal.pone.0221753) ·
-[Figure and legend](https://doi.org/10.1371/journal.pone.0221753.g001) ·
-[Original PNG](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0221753.g001&size=large) ·
-[Crossref](https://api.crossref.org/works/10.1371/journal.pone.0221753) ·
+[Article](https://doi.org/10.1371/journal.pone.0221753) *
+[Figure and legend](https://doi.org/10.1371/journal.pone.0221753.g001) *
+[Original PNG](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0221753.g001&size=large) *
+[Crossref](https://api.crossref.org/works/10.1371/journal.pone.0221753) *
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 The figure legend identifies the nuclei in A as M6. Arrows on the feedback slide identify the
@@ -379,7 +392,7 @@ A small square identifies the tagged cargo from sorting at the Golgi exit throug
 ### Live organelle diagnoses and identification
 
 - At 80, students sketch all three envelope structures, match their metabolic jobs, and
-  use slow peroxide clearance to choose a first suspect. Slides 63–64 and 79 supply the
+  use slow peroxide clearance to choose a first suspect. Slides 63-64 and 79 supply the
   jobs and membrane context. The 85-second check replaces narration of the plant-cell
   comparison. Campbell *Biology*, 12th ed., concept 6.5, "Mitochondria and Chloroplasts"
   and "Peroxisomes: Oxidation," supports the envelope counts and jobs.
@@ -390,7 +403,7 @@ A small square identifies the tagged cargo from sorting at the Golgi exit throug
   if the Golgi stops recognizing the tag and secretion continues. Show the animal and sorting
   key at 92 (50 s) and the leaf key at 93 (20 s), then give 20 s to revise. The 5 min 10 s
   uses time from ER and Golgi examples and the organelle recap. Campbell *Biology*, 12th ed.,
-  concepts 6.2–6.5, supports the structures and functions. The original course model supplies local shape
+  concepts 6.2-6.5, supports the structures and functions. The original course model supplies local shape
   and position clues for the lysosome and peroxisome. Those clues identify this depiction.
 - At 96, replace the compartment recap with a 75-second digestion diagnosis. Both model
   cells receive cargo and hydrolases in the sac below the Golgi. Students explain the
@@ -450,7 +463,7 @@ A small square identifies the tagged cargo from sorting at the Golgi exit throug
   the chloroplast, peroxisome, and mitochondrion in the same qualitative plant-cell model.
 - **06D:91.1 and 96.1.** `animal-cell-section-recall.drawn.svg` uses the guide's anatomy in
   an unlabeled section. At 91 students compare structures and jobs, including a prediction
-  about Golgi sorting, before checking both maps on 92–93. At 96 they use the visible
+  about Golgi sorting, before checking both maps on 92-93. At 96 they use the visible
   profiles to locate the sac where digestion slowed. The key locates the lysosome below
   the Golgi and compares the membranes of a lysosome and a mitochondrion.
 - These five original BIOL 301 sections use illustrative positions and spacing. The former

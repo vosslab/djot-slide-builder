@@ -248,13 +248,23 @@ Original BIOL 301 course illustration.
 
 === layout: one-panel
 
+# What Does the Binding Diagram Show?
+
 @body
 
-![Normal binding, competitive inhibition, and noncompetitive inhibition](assets/lect16c-chapter_8-11-review/re16-slide025-refresh.svg)
+![The left panel shows substrate binding the active site. In the middle, an inhibitor occupies the active site. On the right, an inhibitor binds at a separate site.](repo:biol301/LECT11/djot/assets/lect11b-enzymes/inhibitor-comparison.drawn.svg)
+
+Which panel shows separate-site binding? What rate evidence would support *pure noncompetitive* inhibition?
 
 @citation
 
 Original BIOL 301 course illustration.
+
+@speaker-notes
+
+Give 20 seconds to write the panel and two features of an initial-rate curve. Give 10 seconds to compare or self-check. The right panel shows a separate binding site. To support pure noncompetitive inhibition, compare initial rates across substrate concentrations, with and without a fixed inhibitor concentration. Look for a lower maximum rate and the same substrate concentration at half of each curve's own maximum (apparent K~m~). Have students revise their answer with both clues.
+
+In the simple reversible model, the inhibitor binds free enzyme and the enzyme–substrate complex equally well in pure noncompetitive inhibition. With mixed inhibition and unequal binding affinities, the maximum rate falls and apparent K~m~ can shift either way. The binding diagram gives the location. Use the rate curves to distinguish the two patterns.
 
 === layout: one-panel
 
@@ -347,22 +357,27 @@ Original BIOL 301 course illustration.
 
 === layout: one-panel
 
-# *Stoichiometry of ATP Synthesis*
+# From Pumped Protons to ATP
 
 @body
 
+H^+^ pumped per electron pair
+
 {table-style=standard}
-| Per NADH oxidized | Complex I | Complex III | Complex IV | Total |
+| Electron Entry | Complex I | Complex III | Complex IV | Total H^+^ |
 | --- | --- | --- | --- | --- |
-| Protons pumped | 4 | 4 | 2 | 10 |
+| NADH via I | 4 | 4 | 2 | 10 |
+| Succinate via bound FAD at II | 0 | 4 | 2 | 6 |
 
-Proton cost per ATP &asymp; 4 (3 for ATP synthase + 1 for phosphate import)
+About 4 H^+^ equivalents per exported ATP, including ATP synthase and transport.
 
-10/4 = [2.5]{color=red} ATP per NADH &nbsp; · &nbsp; 6/4 = [1.5]{color=red} ATP per FADH~2~
+10 / 4 &asymp; *2.5 ATP* &nbsp; · &nbsp; 6 / 4 &asymp; *1.5 ATP*
 
 @speaker-notes
 
-These are approximate ATP yields for the proton budget used here. Electrons entering through complex II bypass complex I, so use six pumped protons for the FADH2 estimate.
+Ask which complex accounts for the four-proton difference. NADH supplies an electron pair to complex I. Succinate supplies an electron pair through bound FAD at complex II, which pumps no protons. Both routes pump four at III and two at IV. Divide each total by the estimated cost. These are average ATP yields per electron pair.
+
+In vertebrate mitochondria, a full turn of the ATP synthase rotor passes eight protons and makes three ATP. That is 8/3 H^+^ per ATP at the synthase. Phosphate import uses the pH difference, and exchange of matrix ATP for cytosolic ADP uses the membrane voltage. Together they cost about one additional H^+^ equivalent, the energy of one proton moving down its electrochemical gradient. The total is about 3.7 equivalents. Round to 4 for this classroom calculation.
 
 === layout: one-panel
 

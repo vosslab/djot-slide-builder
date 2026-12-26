@@ -136,7 +136,7 @@ classification of [spinach as a nonheme-iron source][iron].
   `refresh-valence-shell.drawn.svg`, produced by the course refresh's 02A artwork job.
   Slide 29 uses `water-methane-models.drawn.svg`, the existing course comparison of
   space-filling, ball-and-stick, and hybrid-orbital models.
-- The original gecko photo and BPQ examples stay on slides 26–28. The grip comparison uses the
+- The original gecko photo and BPQ examples stay on slides 26-28. The grip comparison uses the
   same timed sort and the answer discussion. Campbell Concept 2.3 under "Weak Chemical
   Interactions" describes transient charge distributions and the sum of many small contacts.
 - The slide 32 response expands the conservation check using the same reaction schematic.
@@ -251,10 +251,10 @@ hydration.
 
 Physical slide 7 compares an intact vessel (A) with a full-width air gap (B) so students can
 distinguish upward water flow from transmission of tension from the leaf. Before the key,
-students label water–water and water–wall contacts and explain what transmits tension, where the
+students label water-water and water-wall contacts and explain what transmits tension, where the
 gap stops it, and how adhesion helps support water at wet walls. The check uses the
 surface-behavior time in place of the extended strider explanation. Campbell Concept 36.3 under
-"Pulling Xylem Sap: The Cohesion-Tension Hypothesis" gives the leaf-driven tension, water–water
+"Pulling Xylem Sap: The Cohesion-Tension Hypothesis" gives the leaf-driven tension, water-water
 cohesion, and wall adhesion mechanisms. For slide 7, Codex drew the original, editable BIOL 301
 [xylem comparison](assets/lect02c-ch03-water/xylem-water-gap.drawn.svg). The enlarged water
 molecules make both contacts visible. The molecules, vessels, and plant parts use separate
@@ -262,18 +262,18 @@ scales. Campbell and Reece, *Biology* (Pearson, 2008), Figures 3.3 and 36.15, lo
 the water column, and vessel walls. The local copies are `03_03WaterTransport-L.jpg` and
 `36_15-XylemSapAscent-L.jpg` in `../biol_301-lecture/campbell_reece/images/` from the repository root.
 
-Physical slides 8, 9, and 11–12 use three responses in the existing warming, evaporation,
+Physical slides 8, 9, and 11-12 use three responses in the existing warming, evaporation,
 and ice time. A matched heating comparison tests specific heat and why the network changes.
 Students apply the A/B figure to the transfer of heat from skin to sweat. They sketch equal
 numbers of water molecules in ice and liquid, then use the lattice diagram to check the
 spacing and density. Campbell Concept 3.2 under "Moderation of Temperature by Water" and
 "Floating of Ice on Liquid Water" supplies the three thermal mechanisms.
 
-On physical slides 17–18, students sketch hydration shells for both ions and correct water
+On physical slides 17-18, students sketch hydration shells for both ions and correct water
 orientations from the model. On slide 20, students predict which of three small additions to
 meltwater dissolve and explain why, in place of the polarity exposition. The bilayer is a
 comparison of water-facing polar groups and buried nonpolar groups. Campbell Concept 3.2 under
-"Water: The Solvent of Life" and Figure 3.8 supply the ion orientations and water–solute
+"Water: The Solvent of Life" and Figure 3.8 supply the ion orientations and water-solute
 interactions. The amounts and identities in the check give concrete cases without assuming
 that all salts and polar compounds dissolve.
 

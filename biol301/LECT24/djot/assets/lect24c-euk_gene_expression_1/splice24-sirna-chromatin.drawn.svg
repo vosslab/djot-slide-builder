@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1140" height="344" viewBox="0 0 1140 344" role="img"
+     aria-labelledby="silencing-title silencing-description">
+  <title id="silencing-title">siRNA guides local chromatin silencing in fission yeast</title>
+  <desc id="silencing-description">At fission yeast pericentromeric repeats, a guide siRNA in RITS
+    pairs with a transcript emerging from RNA polymerase II. Nearby nucleosomes gain histone
+    methyl marks, promoting compact heterochromatin at the same locus. Simplified model.</desc>
+  <metadata>Original BIOL 301 model by OpenAI Codex. Mechanism reference: https://doi.org/10.1002/wrna.80.</metadata>
+
+  <defs>
+    <g id="nucleosome">
+      <ellipse rx="18" ry="14" fill="#84CDFA" stroke="#076DAD" stroke-width="3"/>
+      <path d="M-17 4 C-10 11 7 12 17 5" fill="none" stroke="#076DAD" stroke-width="3"/>
+    </g>
+    <g id="marked-nucleosome">
+      <use xlink:href="#nucleosome"/>
+      <path d="M-5 -11 L-9 -19" fill="none" stroke="#B74300" stroke-width="3"/>
+      <path d="M-9 -25 l6 6 -6 6 -6 -6 Z" fill="#B74300"/>
+    </g>
+  </defs>
+
+  <g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#182538">
+    <text x="28" y="39" font-size="27" font-weight="700">Fission yeast</text>
+    <text x="28" y="86" font-size="24" font-weight="700">Guide pairs with nascent RNA</text>
+
+    <g id="repeat-locus">
+      <path d="M38 248 H512" stroke="#076DAD" stroke-width="5" stroke-linecap="round"/>
+      <path d="M38 258 H512" stroke="#076DAD" stroke-width="3" stroke-linecap="round"/>
+      <path d="M100 248 h82 m52 0 h82 m52 0 h82" stroke="#076DAD" stroke-width="12"
+            stroke-dasharray="8 5"/>
+      <use xlink:href="#nucleosome" x="59" y="250"/>
+      <use xlink:href="#nucleosome" x="128" y="250"/>
+      <use xlink:href="#nucleosome" x="209" y="250"/>
+      <use xlink:href="#nucleosome" x="284" y="250"/>
+      <use xlink:href="#nucleosome" x="351" y="250"/>
+      <use xlink:href="#nucleosome" x="490" y="250"/>
+      <path d="M90 277 v9 h370 v-9" fill="none" stroke="#526174" stroke-width="2"/>
+      <text x="275" y="317" text-anchor="middle" font-size="23">Pericentromeric DNA repeats</text>
+    </g>
+
+    <g id="transcription">
+      <path d="M390 216 C390 202 400 192 417 193 L439 194
+               C460 195 472 210 469 230 L466 248 H389 Z"
+            fill="#EDF1F6" stroke="#526174" stroke-width="3"/>
+      <path d="M113 169 H294 C322 169 335 169 350 179
+               C368 192 386 193 395 206 L405 218"
+            fill="none" stroke="#007576" stroke-width="5" stroke-linecap="round"/>
+      <text x="435" y="233" text-anchor="middle" font-size="21" font-weight="700">Pol II</text>
+      <path d="M120 177 v12" stroke="#007576" stroke-width="2"/>
+      <text x="72" y="212" font-size="22" fill="#004C4D">Nascent transcript</text>
+    </g>
+
+    <g id="guide-target-duplex">
+      <path d="M153 147 V134 C153 119 164 110 183 110 H298
+               C316 110 330 120 330 134 V149 Z"
+            fill="#F2CCFF" stroke="#8700B3" stroke-width="3"/>
+      <text x="242" y="137" text-anchor="middle" font-size="22" font-weight="700" fill="#500066">RITS complex</text>
+      <path d="M172 149 H311" stroke="#8700B3" stroke-width="5" stroke-linecap="round"/>
+      <path d="M181 151 v16 m14 -16 v16 m14 -16 v16 m14 -16 v16 m14 -16 v16
+               m14 -16 v16 m14 -16 v16 m14 -16 v16 m14 -16 v16"
+            fill="none" stroke="#526174" stroke-width="2.5"/>
+      <path d="M341 148 h14" stroke="#8700B3" stroke-width="2"/>
+      <text x="365" y="155" font-size="22" fill="#500066">siRNA guide</text>
+    </g>
+
+    <g id="local-modification">
+      <path d="M535 205 H675" fill="none" stroke="#526174" stroke-width="4" stroke-linecap="round"/>
+      <path d="M669 196 L684 205 L669 214 Z" fill="#526174"/>
+      <text x="609" y="162" text-anchor="middle" font-size="21" fill="#662500">Histones gain</text>
+      <text x="609" y="185" text-anchor="middle" font-size="21" fill="#662500">methyl marks</text>
+    </g>
+
+    <g id="compact-chromatin">
+      <text x="705" y="86" font-size="24" font-weight="700">Nearby chromatin compacts</text>
+      <path d="M738 242 C765 239 785 209 809 195
+               S860 182 887 211 S932 246 957 217 S975 178 1000 187
+               S1034 235 1096 241"
+            fill="none" stroke="#076DAD" stroke-width="5" stroke-linecap="round"/>
+      <path d="M742 251 C766 245 797 218 814 202
+               S863 192 882 217 S936 259 963 223 S980 190 998 194
+               S1033 244 1091 249"
+            fill="none" stroke="#076DAD" stroke-width="3" stroke-linecap="round"/>
+      <use xlink:href="#marked-nucleosome" x="811" y="197"/>
+      <use xlink:href="#marked-nucleosome" x="861" y="192"/>
+      <use xlink:href="#marked-nucleosome" x="907" y="227"/>
+      <use xlink:href="#marked-nucleosome" x="953" y="223"/>
+      <use xlink:href="#marked-nucleosome" x="998" y="193"/>
+      <use xlink:href="#marked-nucleosome" x="1037" y="221"/>
+      <path d="M770 277 v9 h289 v-9" fill="none" stroke="#526174" stroke-width="2"/>
+      <text x="914" y="317" text-anchor="middle" font-size="23">Heterochromatin at the same locus</text>
+    </g>
+  </g>
+</svg>

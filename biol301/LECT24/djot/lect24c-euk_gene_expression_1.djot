@@ -191,7 +191,7 @@ Give one minute to write and one minute to compare with a partner or recheck sol
 
 @top-left
 
-- Heritable changes in gene expression with the same DNA sequence.
+- Daughter cells can retain an expression state through mitosis.
 
 @bottom-left
 
@@ -199,13 +199,16 @@ Give one minute to write and one minute to compare with a partner or recheck sol
 
 @right
 
-- DNA packaging and expression can change.
-- Offspring can inherit some DNA or histone marks.
+- Same DNA sequence. Some marks help cells maintain gene expression patterns.
 - Promoter methylation often accompanies lower transcription. Context matters.
 
 @citation
 
 OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+
+@speaker-notes
+
+Ask how daughter cells can keep the same genes active after a cell divides. Marks on DNA and histones can help maintain an expression state. Then distinguish inheritance from parent to offspring. Many marks are reset between generations, although some can persist. See the NHGRI Epigenomics Fact Sheet.
 
 === layout: section
 
@@ -1145,8 +1148,7 @@ Follow each start flag on DNA to the first transcribed base and its cap on RNA. 
 
 @body
 
-![siRNA-guided centromere silencing](assets/lect24c-euk_gene_expression_1/splice24-sirna-target.svg)
-
+![An siRNA guide recognizes a complementary sequence in a target mRNA. The amount of target mRNA falls.](assets/lect24c-euk_gene_expression_1/splice24-sirna-target.svg)
 
 Targeting an mRNA can reduce its availability for translation. This outcome acts after transcription.
 
@@ -1160,14 +1162,17 @@ Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 @body
 
-![siRNA-guided chromatin condensation](assets/lect24c-euk_gene_expression_1/splice24-sirna-chromatin.svg)
+![In fission yeast, an siRNA guide in the RITS complex pairs with RNA still being transcribed at pericentromeric repeats. Nearby histones gain methyl marks and the same region forms compact heterochromatin.](assets/lect24c-euk_gene_expression_1/splice24-sirna-chromatin.drawn.svg)
 
-
-At the matching locus, chromatin becomes more compact. This can reduce transcription of the targeted region.
+Which outcome changes the mRNA available for translation? Which acts at the transcribed locus?
 
 @citation
 
-Artwork: Neil R. Voss, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Concept reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Original BIOL 301 model by OpenAI Codex. [Creamer and Partridge (2011)](https://doi.org/10.1002/wrna.80).
+
+@speaker-notes
+
+Have students point to the guide and trace the RNA back to RNA polymerase II. Pericentromeric repeats are repeated DNA sequences near the centromere. In fission yeast, the siRNA in the RITS complex pairs with a nascent repeat transcript. This helps recruit enzymes that methylate histone H3 at lysine 9. The marks promote local heterochromatin, which can reduce transcription. Compare this outcome with targeting an mRNA after transcription.
 
 === layout: big-image
 

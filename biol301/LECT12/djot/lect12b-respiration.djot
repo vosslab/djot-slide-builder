@@ -215,19 +215,19 @@ The model gives two possible faults. Here, low ATP plus continued oxygen use sup
 
 @body
 
-{table-style=standard}
-| H^+^ return route | Energy transfer |
-| --- | --- |
-| Through ATP synthase | Gradient energy helps make ATP |
-| Around ATP synthase | Gradient energy dissipates |
+![Per electron pair, NADH drives pumping of 10 protons and succinate drives pumping of 6. Groups of four represent about one exported ATP each, giving about 2.5 ATP from NADH or 1.5 from succinate.](assets/lect12b-respiration/drawn/atp-accounting.drawn.svg)
 
-Equal fuel oxidation. More leak could release more heat.
+About 4 H^+^ equivalents per exported ATP, including transport.
 
-What else would you measure to test this?
+How much less ATP does skipping Complex I yield per electron pair?
+
+Same fuel oxidized, more leak. What happens to ATP yield? How would you test for more heat?
 
 @speaker-notes
 
-Measure heat output or work out an energy balance. H^+^ returning around ATP synthase dissipates gradient energy without making ATP through that route. O~2~ use tracks respiration in this model. Neither ATP nor O~2~ use alone tells us how much heat is released. Compare samples that oxidized the same amount of fuel. Recall 10B's two laws and the bear. Energy is conserved and can spread as heat. Heat transfers energy and carries no carbon. It can warm the body, and ATP synthesis is a different kind of work.
+Give students 20 seconds to compare the rows and predict the effect of a leak. Ask someone to point to the group of four that disappears when electrons enter at II. Complex I pumps four H^+^ per electron pair. Skipping I lowers the estimated yield by about one ATP per pair (2.5 versus 1.5). These are average yields. In vertebrate mitochondria, the synthase uses 8 H^+^ per 3 ATP. Phosphate import and ATP/ADP exchange together add about one H^+^ equivalent of gradient energy per ATP, for a total rounded to four.
+
+With matched fuel oxidation and more leak, less gradient energy is captured in ATP and more can dissipate as heat. Measure heat directly or work out an energy balance. O~2~ use tracks respiration in this model. Heat output cannot be inferred from either ATP or O~2~ use alone, and the oxygen-use response to a leak can vary. Recall 10B's bear. Heat can warm the body. Brown fat makes use of this bypass.
 
 === layout: one-panel
 
@@ -542,16 +542,21 @@ The coordinates capture one state with the inhibitor IF~1~ bound. The cutaway hi
 
 === layout: one-panel
 
-# *Stoichiometry of ATP Synthesis*
+# *From Pumped Protons to ATP*
 
 @body
 
-| Electron source | Complex I | Complex III | Complex IV | Total H^+^ pumped | Est. ATP |
-| --- | --- | --- | --- | --- | --- |
-| NADH | 4 | 4 | 2 | 10 | 10 / 4 &#8776; [2.5]{color=red} |
-| FADH~2~ | 0 | 4 | 2 | 6 | 6 / 4 &#8776; [1.5]{color=red} |
+![Per electron pair, NADH entry drives 10 pumped protons and succinate entry via bound FAD drives 6. Each complete group of four represents the estimated energy cost of one exported ATP. The groups show about 2.5 ATP from NADH and 1.5 from succinate.](assets/lect12b-respiration/drawn/atp-accounting.drawn.svg)
 
-Estimate per ATP &#8776; 4 H^+^ equivalents (3 through ATP synthase + 1 for phosphate import). Proton cost and ATP yield vary with coupling.
+About 4 H^+^ equivalents per exported ATP, including ATP synthase and transport.
+
+@speaker-notes
+
+Ask which pump accounts for the four-proton difference. NADH enters at I, which contributes four. Succinate transfers electrons through bound FAD at II, bypassing I. Complex II pumps none. Both electron pairs drive four at III and two at IV. Count the groups of four, then the half group. The fractional ATP numbers are average yields across many electron pairs.
+
+In vertebrate mitochondria, eight protons pass through the synthase rotor in a full turn, yielding three ATP. That's 8/3 H^+^ per ATP at the synthase. Phosphate import uses the pH difference. Exchanging matrix ATP for cytosolic ADP uses the membrane voltage. Together these transport steps cost about one additional H^+^ equivalent per exported ATP. One equivalent is the gradient energy associated with one proton moving downhill. The total is about 3.7, rounded to 4 in this model. Transport is already included when we divide by four.
+
+Return to the carrier tally per glucose. If all 10 NADH electron pairs enter at Complex I, 10 x 2.5 plus 2 x 1.5 gives about 28 ATP by oxidative phosphorylation. Add 4 net ATP or GTP equivalents from direct phosphate transfer for about 32 ATP equivalents. If the two cytosolic NADH electron pairs enter at coenzyme Q through a shuttle, each gives about 1.5 instead of 2.5, for about 30 ATP equivalents total. Actual yield varies with the shuttle and coupling, including proton leak. Use the two totals to practice tracking which carriers enter where.
 
 === layout: one-panel
 

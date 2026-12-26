@@ -77,7 +77,7 @@ sequence and slide numbers. Use the headings here to locate the current placemen
   primary acceptor, plastoquinone, the cytochrome complex, plastocyanin, PS I, its primary
   acceptor, ferredoxin, and NADP+ reductase to NADP+. Mark the light inputs that excite
   reaction-center electrons at PS II and PS I. This replaces the narrated trace.
-- **14B, Which outputs can this route sustain? and Feedback: B) ATP only (slides 5–6).**
+- **14B, Which outputs can this route sustain? and Feedback: B) ATP only (slides 5-6).**
   Use the 45/60/30-second BPQ block to choose cyclic products and compare both routes through
   cytochrome b6f. Show `electron-cyclic.drawn.svg` with slide 6's route and product feedback
   before revision. Linear flow starts with water and ends at NADP+. The cyclic path returns
@@ -114,7 +114,7 @@ sequence and slide numbers. Use the headings here to locate the current placemen
   textbook shows both membrane walls, with the lumen below its photosystems. The prior
   `thylakoid-transport.drawn.svg` remains as a historical course sketch. See the [shared
   diagram's authorship and scientific notes](../../LECT13/djot/SLIDE_DEVELOPMENT_NOTES.md#december-23-2026-course-revision).
-- **14D, Carbon-Balance Check (slides 5–6).** In the existing 60-second response, 45-second
+- **14D, Carbon-Balance Check (slides 5-6).** In the existing 60-second response, 45-second
   comparison, and 30-second revision, students label the stroma and the net CO2 input alongside
   the G3P partition. Reveal the completed model and check 18 C total, 3 C leaving in one G3P,
   and 15 C retained in five G3P to regenerate 3 RuBP. The new labels connect the loop to
@@ -150,7 +150,7 @@ sequence and slide numbers. Use the headings here to locate the current placemen
   a maize leaf cross section at 400x by Berkshire Community College Bioscience Image Library,
   CC0 1.0. Students locate the bundle sheath in the image and infer the C4 carbon pathway
   with the separate schematic. [Wikimedia source record](https://commons.wikimedia.org/wiki/File:Angiosperm_Morphology_Bundle_Sheaths_in_Zea_Leaf_%2836808119403%29.jpg).
-- **14E, A Hot Afternoon With The Stomata Closed and A Leaf Trades CO₂ For Water.**
+- **14E, A Hot Afternoon With The Stomata Closed and A Leaf Trades CO&#x2082; For Water.**
   `stomatal-prediction.drawn.svg` and `stomatal-exchange.drawn.svg` are original BIOL 301
   vector drawings authored with Codex in December 2026. Both give surface views of the same
   pair of guard cells with two different apertures. The prediction shows the anatomy alone.
@@ -311,10 +311,10 @@ The optional 25-second check asks students to repair a student's claim about the
 of carbon in G3P and of released oxygen. Give students time to trace both paths before
 revealing the answer, then have them point to the two starting molecules. The carbon row tracks
 the net amount of carbon entering and leaving across three turns. Lodish et al.,
-*Molecular Cell Biology*, 9th ed. (2021), Chapter 12, “Cellular Energetics,”
-“Review the Concepts,” questions 16 and 17, supplied the learning targets. Question 16
+*Molecular Cell Biology*, 9th ed. (2021), Chapter 12, "Cellular Energetics,"
+"Review the Concepts," questions 16 and 17, supplied the learning targets. Question 16
 addresses oxygen as a by-product of oxygenic photosynthesis. Question 17 addresses
-where photosynthesis stages occur and where sucrose forms. Sections 12.8–12.10 also
+where photosynthesis stages occur and where sucrose forms. Sections 12.8-12.10 also
 support the compartment locations and reactions. The course scenario, wording, and
 artwork are original.
 
@@ -358,7 +358,7 @@ defense. The case and worked answer are in [UNIT_2_STUDENT.md](../../practice/UN
 ### LECT14E
 
 - Current slide 6 uses `assets/lect14e-photo7-c3_c4_plants/c4-spatial-capture.drawn.svg`.
-  Slide 9 uses `c4-cam-when-where.drawn.svg`. OpenStax sections 8.2–8.3 are process sources
+  Slide 9 uses `c4-cam-when-where.drawn.svg`. OpenStax sections 8.2-8.3 are process sources
   for these course diagrams.
   [Section 8.2](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis)
   and [section 8.3](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules).

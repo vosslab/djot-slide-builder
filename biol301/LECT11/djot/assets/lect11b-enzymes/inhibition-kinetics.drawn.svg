@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="566"
+     viewBox="0 0 1280 566" role="img" aria-labelledby="title desc">
+  <title id="title">Initial rates under pure noncompetitive and mixed inhibition</title>
+  <desc id="desc">Calculated example in two same-scale plots. The control reaches a maximum
+  of 100 micromolar per minute and half its maximum at 1 micromolar substrate. Both inhibitor
+  curves approach 60 micromolar per minute. The pure noncompetitive curve reaches half its
+  maximum at 1 micromolar, while the mixed curve shown reaches half at 2 micromolar.</desc>
+  <metadata>Original BIOL 301 course illustration. Calculated Michaelis–Menten curves with
+  (Vmax in micromolar/minute, Km in micromolar) = (100, 1) control, (60, 1) pure
+  noncompetitive and (60, 2) mixed with stronger binding to E than to ES.
+  Model reference https://www.ncbi.nlm.nih.gov/books/NBK92001/</metadata>
+  <style>
+    text {font-family: "Atkinson Hyperlegible Next", sans-serif; fill: #222222;}
+    .panel-title {font-size: 37px; font-weight: 700;}
+    .key {font-size: 26px; font-weight: 700;}
+    .key-detail {font-size: 24px; fill: #464646;}
+    .axis-name {font-size: 29px; font-weight: 700;}
+    .ticks {font-size: 25px;}
+    .axis {fill: none; stroke: #222222; stroke-width: 2.4;}
+    .curve, .limit, .half {fill: none; stroke-linejoin: round; stroke-linecap: round;}
+    .curve {stroke-width: 5;}
+    .curve.control {stroke: #076DAD; stroke-dasharray: 11 7;}
+    .curve.inhibitor {stroke: #B74300;}
+    .limit {stroke-width: 2.3; stroke-dasharray: 2 5;}
+    .limit.control, .half.control {stroke: #076DAD;}
+    .limit.inhibitor, .half.inhibitor {stroke: #B74300;}
+    .half {stroke-width: 2.4; opacity: .78; stroke-dasharray: 4 5;}
+    .control-marker {fill: #FFFFFF; stroke: #076DAD; stroke-width: 4;}
+    .inhibitor-marker {fill: #B74300; stroke: #FFFFFF; stroke-width: 2;}
+    .max-label {font-size: 24px; font-weight: 700;}
+    .max-label.control {fill: #043E62;}
+    .max-label.inhibitor {fill: #662500;}
+  </style>
+  <g id="reading-key">
+    <path class="curve control" d="M191 31H261"/>
+    <g transform="translate(226 31)"><circle class="control-marker" r="9"/></g>
+    <text class="key" x="276" y="40">No inhibitor</text>
+    <path class="curve inhibitor" d="M498 31H568"/>
+    <g transform="translate(533 31)"><path class="inhibitor-marker" d="M0 -11L11 0L0 11L-11 0Z"/></g>
+    <text class="key" x="583" y="40">With inhibitor</text>
+    <text class="key-detail" x="823" y="39">Read K<tspan baseline-shift="sub" font-size="17">m</tspan> at half-max</text>
+  </g>
+  <text class="axis-name" x="27" y="302" text-anchor="middle"
+        transform="rotate(-90 27 302)">Initial rate (µM/min)</text>
+  <g id="pure-noncompetitive" transform="translate(111 0)">
+    <text class="panel-title" x="232" y="103" text-anchor="middle">Pure noncompetitive</text>
+    <g id="pure-noncompetitive-limits">
+      <path class="limit control" d="M0 140.0H464"/>
+      <text class="max-label control" x="464" y="132.0" text-anchor="end">V<tspan baseline-shift="sub" font-size="17">max</tspan> = 100</text>
+      <path class="limit inhibitor" d="M0 270.0H464"/>
+      <text class="max-label inhibitor" x="464" y="262.0" text-anchor="end">V<tspan baseline-shift="sub" font-size="17">max</tspan> = 60</text>
+    </g>
+    <g id="pure-noncompetitive-half-max-guides">
+      <path class="half control" d="M0 302.5H58V367.5"/>
+      <path class="half inhibitor" d="M0 367.5H58V465"/>
+    </g>
+    <path class="axis" d="M0 140V465H464
+      M0 367.5h-5 M0 302.5h-5 M0 270h-5 M0 140h-5
+      M58 465v8 M116 465v8 M232 465v8 M348 465v8 M464 465v8"/>
+    <g id="pure-noncompetitive-tick-labels" class="ticks">
+      <text x="0" y="507" text-anchor="middle">0</text>
+      <text x="58" y="507" text-anchor="middle">1</text>
+      <text x="116" y="507" text-anchor="middle">2</text>
+      <text x="232" y="507" text-anchor="middle">4</text>
+      <text x="348" y="507" text-anchor="middle">6</text>
+      <text x="464" y="507" text-anchor="middle">8</text>
+      <text x="-15" y="375.5" text-anchor="end">30</text>
+      <text x="-15" y="310.5" text-anchor="end">50</text>
+      <text x="-15" y="278.0" text-anchor="end">60</text>
+      <text x="-15" y="148.0" text-anchor="end">100</text>
+    </g>
+    <g id="pure-noncompetitive-curves">
+      <path class="curve control" d="M0 465
+        C2.417 451.458 4.833 439.588 7.250 428.889
+        C9.667 418.189 12.083 408.667 14.500 400.000
+        C19.333 382.667 24.167 368.704 29.000 356.667
+        C33.833 344.630 38.667 334.558 43.500 325.714
+        C48.333 316.871 53.167 309.271 58.000 302.500
+        C67.667 288.958 77.333 278.667 87.000 270.000
+        C96.667 261.333 106.333 254.352 116.000 248.333
+        C135.333 236.296 154.667 228.021 174.000 221.250
+        C193.333 214.479 212.667 209.333 232.000 205.000
+        C251.333 200.667 270.667 197.176 290.000 194.167
+        C309.333 191.157 328.667 188.639 348.000 186.429
+        C367.333 184.218 386.667 182.318 406.000 180.625
+        C425.333 178.932 444.667 177.449 464.000 176.111"/>
+      <path class="curve inhibitor" d="M0 465
+        C2.417 456.875 4.833 449.753 7.250 443.333
+        C9.667 436.914 12.083 431.200 14.500 426.000
+        C19.333 415.600 24.167 407.222 29.000 400.000
+        C33.833 392.778 38.667 386.735 43.500 381.429
+        C48.333 376.122 53.167 371.562 58.000 367.500
+        C67.667 359.375 77.333 353.200 87.000 348.000
+        C96.667 342.800 106.333 338.611 116.000 335.000
+        C135.333 327.778 154.667 322.812 174.000 318.750
+        C193.333 314.688 212.667 311.600 232.000 309.000
+        C251.333 306.400 270.667 304.306 290.000 302.500
+        C309.333 300.694 328.667 299.184 348.000 297.857
+        C367.333 296.531 386.667 295.391 406.000 294.375
+        C425.333 293.359 444.667 292.469 464.000 291.667"/>
+    </g>
+    <g id="pure-noncompetitive-half-max-points">
+      <g class="control" transform="translate(58 302.5)"><circle class="control-marker" r="9"/></g>
+      <g class="inhibitor" transform="translate(58 367.5)"><path class="inhibitor-marker" d="M0 -11L11 0L0 11L-11 0Z"/></g>
+    </g>
+  </g>
+  <g id="mixed" transform="translate(738 0)">
+    <text class="panel-title" x="232" y="103" text-anchor="middle">Mixed inhibition</text>
+    <g id="mixed-limits">
+      <path class="limit control" d="M0 140.0H464"/>
+      <text class="max-label control" x="464" y="132.0" text-anchor="end">V<tspan baseline-shift="sub" font-size="17">max</tspan> = 100</text>
+      <path class="limit inhibitor" d="M0 270.0H464"/>
+      <text class="max-label inhibitor" x="464" y="262.0" text-anchor="end">V<tspan baseline-shift="sub" font-size="17">max</tspan> = 60</text>
+    </g>
+    <g id="mixed-half-max-guides">
+      <path class="half control" d="M0 302.5H58V465"/>
+      <path class="half inhibitor" d="M0 367.5H116V465"/>
+    </g>
+    <path class="axis" d="M0 140V465H464
+      M0 367.5h-5 M0 302.5h-5 M0 270h-5 M0 140h-5
+      M58 465v8 M116 465v8 M232 465v8 M348 465v8 M464 465v8"/>
+    <g id="mixed-tick-labels" class="ticks">
+      <text x="0" y="507" text-anchor="middle">0</text>
+      <text x="58" y="507" text-anchor="middle">1</text>
+      <text x="116" y="507" text-anchor="middle">2</text>
+      <text x="232" y="507" text-anchor="middle">4</text>
+      <text x="348" y="507" text-anchor="middle">6</text>
+      <text x="464" y="507" text-anchor="middle">8</text>
+      <text x="-15" y="375.5" text-anchor="end">30</text>
+      <text x="-15" y="310.5" text-anchor="end">50</text>
+      <text x="-15" y="278.0" text-anchor="end">60</text>
+      <text x="-15" y="148.0" text-anchor="end">100</text>
+    </g>
+    <g id="mixed-curves">
+      <path class="curve control" d="M0 465
+        C2.417 451.458 4.833 439.588 7.250 428.889
+        C9.667 418.189 12.083 408.667 14.500 400.000
+        C19.333 382.667 24.167 368.704 29.000 356.667
+        C33.833 344.630 38.667 334.558 43.500 325.714
+        C48.333 316.871 53.167 309.271 58.000 302.500
+        C67.667 288.958 77.333 278.667 87.000 270.000
+        C96.667 261.333 106.333 254.352 116.000 248.333
+        C135.333 236.296 154.667 228.021 174.000 221.250
+        C193.333 214.479 212.667 209.333 232.000 205.000
+        C251.333 200.667 270.667 197.176 290.000 194.167
+        C309.333 191.157 328.667 188.639 348.000 186.429
+        C367.333 184.218 386.667 182.318 406.000 180.625
+        C425.333 178.932 444.667 177.449 464.000 176.111"/>
+      <path class="curve inhibitor" d="M0 465
+        C2.417 460.938 4.833 457.128 7.250 453.529
+        C9.667 449.931 12.083 446.543 14.500 443.333
+        C19.333 436.914 24.167 431.200 29.000 426.000
+        C33.833 420.800 38.667 416.116 43.500 411.818
+        C48.333 407.521 53.167 403.611 58.000 400.000
+        C67.667 392.778 77.333 386.735 87.000 381.429
+        C96.667 376.122 106.333 371.562 116.000 367.500
+        C135.333 359.375 154.667 353.200 174.000 348.000
+        C193.333 342.800 212.667 338.611 232.000 335.000
+        C251.333 331.389 270.667 328.367 290.000 325.714
+        C309.333 323.061 328.667 320.781 348.000 318.750
+        C367.333 316.719 386.667 314.938 406.000 313.333
+        C425.333 311.728 444.667 310.300 464.000 309.000"/>
+    </g>
+    <g id="mixed-half-max-points">
+      <g class="control" transform="translate(58 302.5)"><circle class="control-marker" r="9"/></g>
+      <g class="inhibitor" transform="translate(116 367.5)"><path class="inhibitor-marker" d="M0 -11L11 0L0 11L-11 0Z"/></g>
+    </g>
+  </g>
+  <text class="axis-name" x="656.5" y="554" text-anchor="middle">Substrate concentration (µM)</text>
+</svg>

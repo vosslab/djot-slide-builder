@@ -2,6 +2,19 @@
 
 [IMAGE_REPLACEMENT_CHECKLIST.md](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## Content currency
+
+- **24C14.** The prompt starts with maintenance of an expression state through mitosis.
+  The notes distinguish inheritance between generations, when many marks are reset.
+  [NHGRI Epigenomics Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet).
+- **24C76.** The existing Neil R. Voss course drawing `splice24-sirna-target.svg`
+  now explicitly identifies a target mRNA in the slide description. The prompt contrasts loss
+  of mRNA available for translation with chromatin silencing at the transcribed locus.
+- **24C77.** OpenAI Codex drew the original BIOL 301 `splice24-sirna-chromatin.drawn.svg`.
+  In this fission yeast model, the RITS guide pairs with nascent RNA at pericentromeric
+  repeats, followed by histone H3 lysine 9 methylation and local heterochromatin formation.
+  [Creamer and Partridge (2011)](https://doi.org/10.1002/wrna.80).
+
 ## December 24, 2026 course artwork
 
 OpenAI Codex drew these original BIOL 301 models. Placement numbers follow the current 24C Djot.
@@ -83,13 +96,15 @@ credits identify image sources; concept readings, activity data, and factual ref
 separate. Course diagrams without documented individual creator or license are credited as course
 artwork only.
 
-- **24B course diagrams:** Slides 10, 12, 19, 21–23, 30, 33, 36–37, 41–43, 45–46, 53–55, 57–60, and 66 use course artwork. The ten active 2026 trp/lac schematics were newly authored by OpenAI Codex for BIOL 301 with `svg-creative-tools/illustrations/biol301/operons.py` and `svg_tools/operons.py`; the legacy artwork remains in the asset folder. Their concepts follow [OpenStax section 16.2](https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation) and [Brown](https://www.ncbi.nlm.nih.gov/sites/books/NBK21115/?report=classic), which are concept sources, not figure licenses. The reproducibility and comparison records are in `_temp/recording/operons/report.md`; no personal license grant is asserted. The diagrams use schematic geometry, a single operator, and relative RNA counts; the lac-on state leaves CAP and glucose unspecified. The prediction graphics leave answers unassigned; the lactose-cleavage and X-Gal reaction drawings were authored for the course refresh, with no personal byline or license grant asserted.
+- **24B course diagrams:** Slides 10, 12, 19, 21-23, 30, 33, 36-37, 41-43, 45-46, 53-55, 57-60, and 66 use course artwork. The ten active 2026 trp/lac schematics were newly authored by OpenAI Codex for BIOL 301 with `svg-creative-tools/illustrations/biol301/operons.py` and `svg_tools/operons.py`; the legacy artwork remains in the asset folder. Their concepts follow [OpenStax section 16.2](https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation) and [Brown](https://www.ncbi.nlm.nih.gov/sites/books/NBK21115/?report=classic), which are concept sources, not figure licenses. The reproducibility and comparison records are in `_temp/recording/operons/report.md`; no personal license grant is asserted. The diagrams use schematic geometry, a single operator, and relative RNA counts; the lac-on state leaves CAP and glucose unspecified. The prediction graphics leave answers unassigned; the lactose-cleavage and X-Gal reaction drawings were authored for the course refresh, with no personal byline or license grant asserted.
   - **24B:34.1** uses an original BIOL 301 drawing from coordinate data. See [Protein structure studies](#protein-structure-studies).
 - **24B external artwork.** 24B:16.1 uses OpenStax Figure 16.4. 24B:31.1 uses Figure 16.6. Both are from OpenStax, *Biology 2e*, CC BY-NC-SA 4.0 (NonCommercial, with ShareAlike applying to adaptations). The slide credits identify this license. [OpenStax book page](https://openstax.org/details/books/biology-2e).
   - **24B:48.1** uses Stefan Walkowski's (Navaho) unchanged "Blue-white test," CC BY-SA 4.0. [Commons source](https://commons.wikimedia.org/wiki/File:Blue-white_test.jpg).
   - **24B:65.1** uses NEUROtiker's unchanged "X-Gal.svg," public domain as a formula ineligible for copyright. [Commons source](https://commons.wikimedia.org/wiki/File:X-Gal.svg).
-- **24C course diagrams:** The active `splice24-*` drawings credit Neil R. Voss, CC BY 4.0.
+- **24C course diagrams:** The active `splice24-*` drawings from the earlier set credit
+  Neil R. Voss, CC BY 4.0.
   The original credit is recorded in `_temp/biol301_refresh/public/full/24Csplice/notes.md`.
+  See [Content currency](#content-currency) for the new chromatin silencing drawing.
   The `enhance24-matching-genes.svg` geometry and labels were authored by OpenAI Codex for
   BIOL 301. Its exercise data credit Neil R. Voss, Biology Problems, CC BY 4.0.
   The original artwork and exercise-data credits are recorded in `_temp/biol301_refresh/public/full/24Cenhancer/notes.md`.
@@ -132,7 +147,7 @@ operon comparison shifts from activity of existing enzymes to regulation of enzy
 Tryptophan is the signal in the _trp_ example.
 
 The original isoleucine case takes its theme of sensing a pathway's end product from Lodish et al.,
-_Molecular Cell Biology_, 9th ed. (2021), chapter 10, “Biomembrane Structure,” Review the Concepts
+_Molecular Cell Biology_, 9th ed. (2021), chapter 10, "Biomembrane Structure," Review the Concepts
 question 16. That exercise asks how a cholesterol biosynthesis enzyme senses cellular cholesterol
 levels. The isoleucine case uses a different molecule, pathway, and mechanism and adds a prediction
 about a selective loss of binding. This reference documents the teaching inspiration. The
@@ -245,7 +260,7 @@ Metabolic Diversification in Flowering Plants*, *PLOS ONE*,
 [Figure 7](https://doi.org/10.1371/journal.pone.0128808.g007) presents the authors' own tomato
 measurements and has no separate credit or rights notice. The article's copyright statement
 links to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Both slides use the
-[complete 1429 × 769 publisher PNG](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0128808.g007&size=large)
+[complete 1429 x 769 publisher PNG](https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0128808.g007&size=large)
 unchanged at `assets/lect24c-euk_gene_expression_1/hofberger-2015-tomato-dxs-expression-fig7.png`.
 
 ## Teaching sources and scope

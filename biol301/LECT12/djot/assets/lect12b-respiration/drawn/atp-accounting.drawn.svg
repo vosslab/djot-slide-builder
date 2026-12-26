@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="368" viewBox="0 0 1200 368" role="img" aria-labelledby="atp-accounting-title atp-accounting-desc">
+  <title id="atp-accounting-title">From pumped protons to exported ATP</title>
+  <desc id="atp-accounting-desc">For each electron pair, NADH starts at Complex I and drives pumping of four, four, and two protons at Complexes I, III, and IV. Succinate starts at non-pumping Complex II through bound FAD and drives pumping of four and two at Complexes III and IV. Filled dots mark pumped protons. Grouping the dots by four gives two and a half groups from ten and one and a half groups from six. Each group represents the rounded gradient-energy cost of one exported ATP, including transport.</desc>
+  <defs>
+    <g id="atp-proton">
+      <circle r="12" fill="#176b68"/>
+      <path d="M-4 0H4M0-4V4" fill="none" stroke="#fff" stroke-width="2.25" stroke-linecap="round"/>
+    </g>
+    <g id="atp-full-group">
+      <rect width="140" height="60" rx="12" fill="#eaf6f4" stroke="#176b68" stroke-width="2"/>
+      <use xlink:href="#atp-proton" x="22" y="30"/>
+      <use xlink:href="#atp-proton" x="54" y="30"/>
+      <use xlink:href="#atp-proton" x="86" y="30"/>
+      <use xlink:href="#atp-proton" x="118" y="30"/>
+    </g>
+    <g id="atp-half-group">
+      <rect width="140" height="60" rx="12" fill="#fff" stroke="#176b68" stroke-width="2" stroke-dasharray="6 4"/>
+      <use xlink:href="#atp-proton" x="22" y="30"/>
+      <use xlink:href="#atp-proton" x="54" y="30"/>
+    </g>
+    <path id="atp-yield-arrow" d="M0 0H56M46-10L56 0 46 10" fill="none" stroke="#176b68" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+
+  <g font-family="Arial, sans-serif" fill="#1e293b">
+    <g font-weight="700" font-size="24">
+      <text x="27" y="34">Electron source</text>
+      <text x="391" y="34">H&#8314; pumped per electron pair</text>
+      <text x="953" y="34">Exported ATP</text>
+    </g>
+    <path d="M26 52H1174M26 210H1174" stroke="#b5c8cc" stroke-width="2"/>
+    <g id="atp-nadh-row">
+      <text x="27" y="110" font-size="37" font-weight="700">NADH</text>
+      <text x="27" y="146" font-size="23">Enters at Complex I</text>
+      <text x="27" y="178" font-size="22" fill="#176b68">4 (I) + 4 (III) + 2 (IV)</text>
+      <use xlink:href="#atp-full-group" x="391" y="102"/>
+      <use xlink:href="#atp-full-group" x="548" y="102"/>
+      <use xlink:href="#atp-half-group" x="705" y="102"/>
+      <use xlink:href="#atp-yield-arrow" x="869" y="132"/>
+      <text x="953" y="115" font-size="26">10 &#247; 4</text>
+      <text x="953" y="168" font-size="48" font-weight="700" fill="#176b68">&#8776; 2.5</text>
+    </g>
+    <g id="atp-succinate-row">
+      <text x="27" y="266" font-size="37" font-weight="700">Succinate</text>
+      <text x="27" y="302" font-size="23">Via bound FAD at Complex II</text>
+      <text x="27" y="334" font-size="22" fill="#176b68">0 (II) + 4 (III) + 2 (IV)</text>
+      <use xlink:href="#atp-full-group" x="391" y="258"/>
+      <use xlink:href="#atp-half-group" x="548" y="258"/>
+      <use xlink:href="#atp-yield-arrow" x="869" y="288"/>
+      <text x="953" y="271" font-size="26">6 &#247; 4</text>
+      <text x="953" y="324" font-size="48" font-weight="700" fill="#176b68">&#8776; 1.5</text>
+    </g>
+  </g>
+</svg>

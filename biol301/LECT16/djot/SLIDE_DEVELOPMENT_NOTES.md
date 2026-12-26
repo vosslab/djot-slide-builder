@@ -8,6 +8,19 @@ OpenStax passages below are from *Biology 2e* by Mary Ann Clark, Jung Choi, and 
 design rationale. The two Lecture 16B decks are distinct. Response covers section 9.3. Cell Death
 centers on apoptosis in 9.3 and includes supplemental autophagy and necrosis.
 
+## Content currency
+
+- **16C15.** The review shares the revised BIOL 301
+  [inhibitor-comparison.drawn.svg](../../LECT11/djot/assets/lect11b-enzymes/inhibitor-comparison.drawn.svg)
+  from 11B60. Students identify separate-site binding and look for a lower maximum rate
+  and unchanged apparent K<sub>m</sub> in pure noncompetitive inhibition.
+  [IUB enzyme kinetics recommendations (1981)](https://iubmb.qmul.ac.uk/kinetics/ek4t6.html).
+- **16C23.** The editable table uses the same rounded accounting as 12B14 and 12B39.
+  The 4 H+ equivalents per exported ATP include ATP synthase, phosphate import and
+  ADP/ATP exchange. The table gives about 2.5 ATP per electron pair entering at complex I
+  and 1.5 per succinate electron pair entering at complex II.
+  [Watt et al. (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2947889/).
+
 ## December 24, 2026 course artwork
 
 - **16C:5.1** uses `separate-cell-samples.drawn.svg`, an original BIOL 301 course
@@ -79,7 +92,7 @@ reduce new phosphorylation along the cascade. The slide 7 cAMP figure and slide 
 locate the messenger and target reactions. Compare the phosphodiesterase reaction in 15D12
 with phosphatase hydrolysis in 15D4. The practice case and Lodish sections 15.1 and 15.4 above
 support the same distinction. The one-to-many kinase mechanism remains visible in the cascade
-figure and is checked separately at slides 9–10.
+figure and is checked separately at slides 9-10.
 
 ## [lect16b-cell_comm_5-cell_death.djot](lect16b-cell_comm_5-cell_death.djot)
 
@@ -203,9 +216,9 @@ Na+-K+ Pump Is an ATPase," and *Biology 2e* (Mary Ann Clark, Jung Choi, and Matt
 2018), sections [5.3, "Active Transport"](https://openstax.org/books/biology-2e/pages/5-3-active-transport)
 and [6.4, "ATP: Adenosine Triphosphate"](https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate).
 
-Physical slides 5–6 replace the most-missed figure detour and one-choice study task with a shared
+Physical slides 5-6 replace the most-missed figure detour and one-choice study task with a shared
 mechanism check. Keep 4 minutes solo and 3 minutes compare for the original claims. Tally, debrief
-and run the pump check in minutes 7–11. At 11:00 elapsed, give all students 3 minutes for all
+and run the pump check in minutes 7-11. At 11:00 elapsed, give all students 3 minutes for all
 three cases. Suggest 45 seconds each for B and C and 90 for D with the death evidence. Use 90
 seconds to compare missing links and leakage evidence or check the reasons alone. At 15:30,
 show the keys. Give about a minute each to work through B, C and D. Use the final 90 seconds to
@@ -223,13 +236,13 @@ revise all three answers. Keep the topic figures for follow-up.
   [Lecture 14D, Reduction Uses ATP And NADPH and Light Reactions Supply The Calvin Cycle](../../LECT14/djot/lect14d-photo6-dark_reactions.djot)
   locates these steps. The original atom-route diagram is available at 16C30.
 - **D. Signaling and death evidence.** Students trace binding, Gs, cyclase, cAMP and PKA from
-  [Lecture 15D slides 10–12](../../LECT15/djot/lect15d-cell_comm_3-transduction.djot).
+  [Lecture 15D slides 10-12](../../LECT15/djot/lect15d-cell_comm_3-transduction.djot).
   With PKA already active, students choose which downstream target to test. The model uses the
   named phosphorylase kinase and glycogen phosphorylase route for the cascade diagram from
   [16B4 slide 8](lect16b-cell_comm_4-response.djot). The morphology clues come from
-  [16B5 slides 6–10](lect16b-cell_comm_5-cell_death.djot). Fragment membranes retain contents,
+  [16B5 slides 6-10](lect16b-cell_comm_5-cell_death.djot). Fragment membranes retain contents,
   ruptured cells leak, and cargo recycling in a surviving cell supports autophagy. The study
-  bank revisits the distinctions at 16C50–52.
+  bank revisits the distinctions at 16C50-52.
 
 ## Figure provenance before the course pass
 
@@ -271,7 +284,7 @@ revise all three answers. Keep the topic figures for follow-up.
   retained locally. The assembled figure placements, including image captions and answer
   visibility, remain for joint ODP/PDF review.
 - **16C16, Feedback Inhibition.** The original BIOL 301 drawing `isoleucine-feedback.drawn.svg`
-  comes from 11B74 via `repo:`. Have students use the allosteric binding arrow to explain why
+  comes from 11B75 via `repo:`. Have students use the allosteric binding arrow to explain why
   the first reaction slows before the amount of enzyme changes. Return to claim A and connect
   enzyme activity to the activation barrier. The former image `re16-slide026-refresh.jpg` was
   OpenStax *Biology 2e* Figure 6.21 by Rao, Ryan, Tag, Hawkins, and Fletcher, Texas A&M.

@@ -47,7 +47,7 @@ Slides 6-7 present possible goals and examples, not guaranteed outcomes: Golden 
 
 "Commit to a Conclusion" at physical slide 4 uses fictional data. Study A covers six farms in one region and one season. Five report fewer pest-damaged leaves than the year before. Study B covers 24 farms in three regions over two seasons. Results vary and show no consistent difference. The 2-minute individual response precedes a 2-minute comparison. Slide 5 checks the scope of the leaf-damage evidence and identifies Study B's missing comparator. The matching transfer and answer guidance are [20B - A seed proposal under review](../../practice/UNIT_3_STUDENT.md#20b---a-seed-proposal-under-review) and [UNIT_3_KEY.md](../../practice/UNIT_3_KEY.md#20b---a-seed-proposal-under-review).
 
-**20B24–25, Buy a Trial or Wait?** Students revisit that conclusion and vote on one trial plot.
+**20B24-25, Buy a Trial or Wait?** Students revisit that conclusion and vote on one trial plot.
 Give 2 minutes to write the vote with an observation, gains, losses, and an access question.
 Give 2 minutes to compare opposite votes or build the other case alone. Use the last minute to
 read the key and revise. This takes the place of the prior purchase prompt and separate guarantee
@@ -56,11 +56,11 @@ growers' pest losses. Both need a term about who can supply seed next year or wh
 can save viable seed. The fictional offer pays for replacement seed after germination failure.
 The supplier benefits from the sale and growers could benefit from less leaf damage.
 
-The separate business and biological questions build on the cotton analyses at 20B12–13 and the
+The separate business and biological questions build on the cotton analyses at 20B12-13 and the
 trait versus population outcome at 20B23. The contrasting votes with a shared open question adapt
-Ritchhart, Church, and Morrison's “Claim-Support-Question” routine in *Making Thinking Visible*
+Ritchhart, Church, and Morrison's "Claim-Support-Question" routine in *Making Thinking Visible*
 (2011). The historical soybean entry in K. Lee Lerner and Brenda Wilmoth Lerner, eds.,
-*Biotechnology: Changing Life Through Science* (2007), “Soybeans, Genetically Engineered,”
+*Biotechnology: Changing Life Through Science* (2007), "Soybeans, Genetically Engineered,"
 describes a seed reuse term as a distinct constraint on access. The class reads only the fictional
 terms for this decision.
 
@@ -169,12 +169,12 @@ gives the circle/square key. The speaker notes describe the axes and line positi
 **Neurons Join Exon 3 to Exon 5** uses [an original CALCA diagram](assets/lect20c-rna_processing/calca-exon-junctions.drawn.svg)
 created with ChatGPT (OpenAI) from the junctions in the preceding activity. The diagram aligns the
 two mature messages at exon 1. The tails mark their different ends, and a leader points to the
-neuronal 3–5 junction. The source supplies the exon identities and tissue forms.
+neuronal 3-5 junction. The source supplies the exon identities and tissue forms.
 [Zhou, Baraniak, and Lou (2007), Figure 1 and introduction](https://pmc.ncbi.nlm.nih.gov/articles/PMC1800674/).
 
 **Which Exon Was Skipped?** uses [an original five-exon teaching model](assets/lect20c-rna_processing/compare-internal-exons.drawn.svg)
 created with ChatGPT (OpenAI). Both messages retain the same two terminal exons, so each internal
-omission has a diagnostic junction. Students can point to 2–4 in the left message and 1–3 in the
+omission has a diagnostic junction. Students can point to 2-4 in the left message and 1-3 in the
 right. Both SVGs were drawn from numbered relationships. The former OpenStax Figure 16.11 JPEG
 remains in the deck's assets with its provenance below.
 

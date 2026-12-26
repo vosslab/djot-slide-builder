@@ -159,7 +159,7 @@ The tracer follows labeled material. Use slides 24-25 to ask what progeny signal
 protein in the counterfactual. Appreciable parental sulfur-35 and very little phosphorus-32
 would strengthen the protein model in that hypothetical.
 
-Benjamin Lewin, *Genes IX* (2008), chapter 1, “DNA Is the Genetic Material of Viruses,”
+Benjamin Lewin, *Genes IX* (2008), chapter 1, "DNA Is the Genetic Material of Viruses,"
 describes the separate cell-associated and progeny measurements and compares the parental
 tracers in each. Elizabeth F. Barkley and Claire Howell Major, *Interactive Lecturing* (2018),
 ALT 19, informs the individual commitment and comparison before feedback.

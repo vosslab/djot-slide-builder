@@ -510,6 +510,8 @@ Selected estimates reported by Pertea and Salzberg, Genome Biology 11:206 (2010)
 
 Vogel thought 6.7 million was far too high. He considered a separate estimate of 60,000 more reliable. The rejected figure shows how much the assumptions can change an estimate. See https://doi.org/10.1002/bies.201900066. Pertea and Salzberg count protein-coding genes. They leave out noncoding RNA genes. The table gives selected historical estimates.
 
+Point to the two 2009 estimates. Recall 19,853 from 17B. The same RefSeq release also lists 20,024. Ask what you would check before comparing those two counts. After a few guesses, explain that both count protein-coding genes. The 17B number is for the GRCh38.p14 primary assembly. The larger number covers all assembly units in the release. [NCBI RefSeq annotation release 110](https://www.ncbi.nlm.nih.gov/refseq/annotation_euk/Homo_sapiens/110/).
+
 === layout: big-image
 
 @image

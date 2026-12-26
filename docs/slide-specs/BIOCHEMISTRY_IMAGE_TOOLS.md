@@ -136,7 +136,7 @@ The lecture scene colors alpha and beta chains separately and highlights hemes. 
 mmCIF alternative and canvas handling. Keep the coordinate source (or its PDB ID and URL),
 assembly, scene JSON, and command as provenance.
 
-### BIOL 301 sodium–potassium pump
+### BIOL 301 sodium-potassium pump
 
 Use the [8D3W scene](../../biol301/LECT09/djot/assets/lect09c-membranes_2/pump-8d3w.json)
 to reproduce the cytoplasm-open pump projection. Save [8D3W.cif](https://files.rcsb.org/download/8D3W.cif)
@@ -157,7 +157,7 @@ printf '%s  %s\n' \
 The hash is for `illustrate 26.12.0`. The vector style retains the editable disks, including
 covered disks with `--keep-hidden`. The `goodsell` style produces raster output. The scene
 registers the membrane helices to 8D3U so the states share a view and scale. Combine colored
-disks by subunit and α3 lobe, close small gaps, and smooth the edges into editable curves.
+disks by subunit and &alpha;3 lobe, close small gaps, and smooth the edges into editable curves.
 Draw the access route, ions, and ATP chemistry as separate schematic layers. Compare with the
 [finished Step 1](../../biol301/LECT09/djot/assets/lect09c-membranes_2/sodium-potassium-cutaway-01.drawn.svg)
 and the [structure paper](https://doi.org/10.1038/s41467-022-32990-x).

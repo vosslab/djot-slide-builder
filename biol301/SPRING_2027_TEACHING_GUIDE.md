@@ -112,17 +112,17 @@ Try one of these if answers split. Use the feedback time already on the slide to
 clue and have students change one mark or sentence. If they already have it, use the last move
 when time allows.
 
-- **Unit 1, 02C7 (25 s).** Point to B. “I could make the walls stickier and leave the gap open, or
-  fill it with water. Which gets the leaf’s pull past the gap?” Filling it restores the cohesive
-  column. Stop the trace at B’s gap. Adhesion still helps hold water at the wet walls. If they
+- **Unit 1, 02C7 (25 s).** Point to B. "I could make the walls stickier and leave the gap open, or
+  fill it with water. Which gets the leaf's pull past the gap?" Filling it restores the cohesive
+  column. Stop the trace at B's gap. Adhesion still helps hold water at the wet walls. If they
   have it, mark flow toward the leaf in A.
-- **Unit 2, 11C96 (90 s).** “Suppose I draw a step 5 arrow on both routes. Which arrow do I erase?”
+- **Unit 2, 11C96 (90 s).** "Suppose I draw a step 5 arrow on both routes. Which arrow do I erase?"
   Circle the GAP made directly at step 4. Erase step 5 on that route and keep it on the DHAP
   route. Trace each set of three carbons to its own pyruvate. If they have it, box the reactions
-  that run twice per glucose, steps 6–10.
-- **Unit 3, 22D18 (65 s).** “C gave us a zero. Does that belong on my chain sketch or on my dye
-  vial?” Point to C and the blank at 0 nmol. Recall the free chain ending in Ser on 22D4. Have
-  students revise their claim to “C matched the blank in this assay.” If they have it, suggest
+  that run twice per glucose, steps 6-10.
+- **Unit 3, 22D18 (65 s).** "C gave us a zero. Does that belong on my chain sketch or on my dye
+  vial?" Point to C and the blank at 0 nmol. Recall the free chain ending in Ser on 22D4. Have
+  students revise their claim to "C matched the blank in this assay." If they have it, suggest
   comparing the intact masses of C and the reference to check for the shorter chain.
 
 ## Unit 1 | What does structure let us predict?
@@ -132,10 +132,10 @@ when time allows.
 - **9:30 | 02B, 50 min | 02B p. 1.** Start with `Two Ice Cubes, One Glass`. Keep both predictions
   (35 s solo, 45 s compare, 15 s revise). At 02B7, replace the count-table walkthrough with a
   lab-log correction (25 s solo, 15 s compare, 20 s key and revise). Two protons give helium,
-  2 + 1 gives mass number 3, and 2 − 1 gives charge +1. At 02B9, replace the isotope-model
+  2 + 1 gives mass number 3, and 2 - 1 gives charge +1. At 02B9, replace the isotope-model
   walkthrough with a bottle-label decision (35/20/25 s). Name hydrogen and oxygen, mark a
   nucleus, and compare the equal proton counts and differing neutron counts of H and D. Check
-  that D₂O has two D atoms bonded per O and that D⁺ has lost its electron. Reveal
+  that D&#x2082;O has two D atoms bonded per O and that D⁺ has lost its electron. Reveal
   `Which Cube Floats?`. Compare each solid with the same liquid. Ordinary ice floats and D2O
   ice sinks in ordinary liquid water. Use one isotope application. At 02B14, predict usual
   neutral bond counts (20/15/5 s). Check H 1, O 2, N 3, C 4 by counting shared pairs toward full
@@ -162,7 +162,7 @@ when time allows.
   `Why Does Sweat Cool You?`, keep the 15/10 s bond-identification pauses. Bond B gives way
   while A stays intact. Use 15 s from the separate sweating explanation to check that heat
   flows from skin to sweat. Replace the quick density-word response and lattice explanation at
-  02C11–12 with an equal-mass ice-chip sketch (25/15/25 s). The hydrogen-bonded lattice opens up
+  02C11-12 with an equal-mass ice-chip sketch (25/15/25 s). The hydrogen-bonded lattice opens up
   the spacing, so the chip is less dense and takes up less space after melting. Use
   `Same Glass, Two Density Comparisons` to revisit the first answers. Give the lake temperature
   graph 3.5 min. Trace the 3 m and 35 m lines. They spread under ice and come together around
@@ -278,29 +278,29 @@ when time allows.
   hold it through `Name Each Base or Structure` (BPQ). At `Feedback: Identify The Parts In Each
   Clue`, check the four labels, then return to the opening: locate sugar and base on one side,
   glycerol and tails on the other.
-  - At 05C16–17, use 80 s for `File the A–G–C Strand` and `Check the Sugar and the Base Sets`
+  - At 05C16-17, use 80 s for `File the A-G-C Strand` and `Check the Sugar and the Base Sets`
     (35 s write, 15 s compare, 20 s key, 10 s revise). Extend the oxygen comparison and use the
     time from walking through the names in the 05C18 table. Ten riboses have 10 extra O atoms at
     their 2′ OH groups. File this strand as RNA. Both polymers use A, C, and G. DNA uses
     2-deoxyribose and T, and RNA uses ribose and U.
-  - At 05C21, use 80 s for `Take Apart the A–G–C Strand`
+  - At 05C21, use 80 s for `Take Apart the A-G-C Strand`
     (35 s write, 15 s compare, 20 s key, 10 s revise). Extend the end-label pause and use
-    the time from repeating the nucleotide parts at 05C21–22. Trace A’s end phosphate through
-    O to its 5′ CH₂. On C, the lower-left HO marks 3′ and the lower-right OH is at 2′.
-    Follow polynucleotide → nucleotide with the terminal phosphate → nucleoside after
-    phosphate loss → adenine after sugar loss.
+    the time from repeating the nucleotide parts at 05C21-22. Trace A's end phosphate through
+    O to its 5′ CH&#x2082;. On C, the lower-left HO marks 3′ and the lower-right OH is at 2′.
+    Follow polynucleotide -> nucleotide with the terminal phosphate -> nucleoside after
+    phosphate loss -> adenine after sugar loss.
     Use the image at 05C22 to point out the attachment carbons.
   - At 05C24, use 70 s for `Trace Three Paths from One Sugar`
     (30 s write, 10 s compare, 20 s key, 10 s revise). Extend the bridge trace and use the time
-    from reading through the backbone description at 05C23. Trace C1′–base, C5′–O–P, and
-    C3′–O–P–O–C5′. The 2′ OH stays free.
+    from reading through the backbone description at 05C23. Trace C1′-base, C5′-O-P, and
+    C3′-O-P-O-C5′. The 2′ OH stays free.
   - At 05C25, ask where the DNA strands meet before following the pink paired-base highlights.
     Hydrogen bonds connect the facing bases. At `Predict A Partner Strand`, give 1 min to write
     and compare both ends and bases. On `Feedback: Read Both Directions`, check that 5′-ATGC-3′
-    pairs with 3′-TACG-5′. At 05C31, follow the tRNA backbone through both members of its A–U pair.
+    pairs with 3′-TACG-5′. At 05C31, follow the tRNA backbone through both members of its A-U pair.
     On 05C33, trace the message (25 s solo, 10 s compare, 15 s key, 10 s revise). DNA templates
     RNA in the nucleus, processed mRNA crosses the nuclear envelope, and the ribosome reads it
-    to make a polypeptide. Use 05C34–37 for study and return to the takeaways.
+    to make a polypeptide. Use 05C34-37 for study and return to the takeaways.
 - **05D, 17 min | 05D p. 9.** Hold `Four Structures. Is C a Nucleic Acid?` (BPQ, 90 s solo, 2 min
   compare, 30 s revise). On `Feedback: Use the Whole Structure`, check A protein, B carbohydrate,
   C phospholipid and D nucleic acid. If phosphate seems decisive, ask what else appears on C and
@@ -320,7 +320,7 @@ when time allows.
   claims from the examples. Check cellular composition, cells from cells, inherited DNA,
   shared chemistry and metabolism within cells. At `Across the Cell` (06B16), replace the
   size-table walkthrough with 20 s to check a drawing's width ratio, 15 s to compare axes, then the
-  reveal and 10 s to revise. Check 8 ÷ 3.5 ≈ 2.3 head widths. The 55 µm measurement runs
+  reveal and 10 s to revise. Check 8 / 3.5 ~ 2.3 head widths. The 55 µm measurement runs
   from head to tail. Pair `Same Volume, Different Surface` with the cube reveal.
   At `Cell Size and Waste Removal` (06B21, BPQ, 60 s solo, 60 s compare), calculate each ratio
   with units and explain what the ratio tells us about exchange surface. Reveal Cell 2 at 3.04
@@ -343,6 +343,9 @@ when time allows.
   pressures. A stack gives a volume estimate. The higher-pressure circle sits lower on the volume
   axis. At `A Pinhole and Two Labels` (20/15/10 s), check that the pinhole suppresses
   off-plane light and that the 50 nm super-resolution setup resolves the 100 nm pair.
+  At `How Close Can Two Labels Be?` (06C31, 20 s), ask students to point to the two STED
+  peaks and the two MINFLUX clusters. The right panel uses a finer scale. The 6 nm spacing
+  separates the labels. About 1 nm describes the spread of position estimates for one label.
   At `The Cilia Are Still There. Are They Still Beating?` (06C35), use the method puzzle in
   place of narrating both separate cilia images. Give 30 s to choose and annotate, 20 s to
   compare, then 15 s for the reveal and revision. Test beating with live light video of
@@ -351,10 +354,10 @@ when time allows.
   a Nucleus?` (52). Replace the boundary walkthrough with two labeled sketches
   (30 s write, 20 s compare, 20 s key, 10 s revise). Check plasma membrane, cytoplasm,
   DNA and ribosomes in both. Look for a nuclear envelope around chromosomal DNA.
-  Use 53–54 for a quick bilayer setup. At `Two Routes Across the Membrane` (55), replace
+  Use 53-54 for a quick bilayer setup. At `Two Routes Across the Membrane` (55), replace
   the surface-image narration with a sketch. Say that the open channel is the only Na⁺
   path in the model before students start (25 s write, 20 s compare, 15 s key, 10 s
-  revise). Water-facing heads surround a hydrophobic core that passes O₂ directly.
+  revise). Water-facing heads surround a hydrophobic core that passes O&#x2082; directly.
   Closing the modeled Na⁺ channel removes the ion's path.
   Leave equipment, extra modality images, and the full stack for study.
   **Stop at `THE END`.**
@@ -367,10 +370,10 @@ when time allows.
   use `Organelle Presentation: Peer Check`, take two reports and point out the shared plan on
   9 and 11. Use the notes on 9 to connect nucleus, nucleolus and ribosomes to their jobs.
   Use 13 min to follow ER and Golgi, then compare uptake and lysosomal routing with the
-  vacuole. Use 45–46 and 48 for rough and smooth ER and 53 for the Golgi stack. At 55,
+  vacuole. Use 45-46 and 48 for rough and smooth ER and 53 for the Golgi stack. At 55,
   explain the proton pump and acidic lysosome before uptake (56) and the central vacuole (61).
-  Use 7 min for the metabolic overview (63–64) and `Predict the Two Endosymbioses`. Collect
-  the proposed order before the explanation and diagram on 68–69.
+  Use 7 min for the metabolic overview (63-64) and `Predict the Two Endosymbioses`. Collect
+  the proposed order before the explanation and diagram on 68-69.
   Mitochondria have a wider eukaryotic distribution than chloroplasts, supporting the order in
   the model.
   In the last 9 min, use 79 to set up `Where Did Peroxide Breakdown Slow?` (80). Replace
@@ -422,7 +425,7 @@ when time allows.
 - **07D, 20 min | 07D p. 15.** At `Diagnose The Junction From The Evidence` (90 s solo, 2 min
   compare/revise), have students mark seal, anchor and signal. Leakage picks tight junction,
   separation under stress picks desmosome, and a stopped signal between attached cells picks gap
-  junction. Use one image per mechanism. On 07D6–9 point to each critical part and trace its route
+  junction. Use one image per mechanism. On 07D6-9 point to each critical part and trace its route
   in place of the extended figure narration, freeing about 90 seconds for the added comparison
   and debrief at 07D11.
   At `Plasmodesmata Under The Microscope` (07D10, 15/10 s), keep the Biology Problems comparison.
@@ -475,7 +478,7 @@ when time allows.
   `Membrane Protein Mixing` (09B7) with a model repair (20 s solo, 15 s compare or recheck, 15 s
   oral key and revision). A bilayer carries a mix of proteins. Lipids and at least some proteins
   move sideways. Replace the packing narration at 09B8 with
-  `How Does Cooling Change Each Patch’s Fluidity?` (25 s solo, 20 s compare or recheck, 20 s oral
+  `How Does Cooling Change Each Patch's Fluidity?` (25 s solo, 20 s compare or recheck, 20 s oral
   key and revision). Cool both patches by the same amount from the same starting temperature.
   Both lose fluidity. The kinked tails pack less tightly, so that patch stays more fluid. Trace
   from either dotted head. A lipid slides with its head facing water in its own leaflet. A flip
@@ -549,40 +552,45 @@ when time allows.
   denaturation, give cupincin's temperature graph 3 min. Ask whether the curve peaks at a measured
   dot. The 60 &deg;C dot is the highest measured point. The curve peaks to its left.
   Return to the cat and label its example curve as an illustration.
-  Teach cofactors and allostery. On 11B65, have students use the substrate shape and active-site
+  Teach cofactors and allostery. At 11B60, point to the two occupied pockets. At 11B61, ask
+  which inhibitor changes the substrate concentration at half of its own maximum rate.
+  The pure noncompetitive curve has a lower plateau and the same half-maximal substrate
+  concentration as the control. The mixed example has a lower plateau and a higher
+  half-maximal substrate concentration. Send [READ_INHIBITION.md](practice/READ_INHIBITION.md)
+  to optional practice. On 11B66, have students use the substrate shape and active-site
   contours to identify A as the activator. Its active site better fits the substrate. Point to both
   regulators' separate binding pockets. Then give 25 s at `Feedback Inhibition In A Pathway`
-  (11B73) to point to the first step specific to Q. Reveal E4. E3 feeds both branches. On the
-  isoleucine figure (11B74), give 20 s to point to the allosteric site and explain why activity
+  (11B74) to point to the first step specific to Q. Reveal E4. E3 feeds both branches. On the
+  isoleucine figure (11B75), give 20 s to point to the allosteric site and explain why activity
   changes while enzyme amount stays the same. Jump over `Study Route: Enzyme Extensions` to `Key Takeaways`.
   **Stop at `THE END`.**
 - **11:00 | 11C, 45 min | 11C p. 21.** Resume at the 11C title and `One Glucose, Two Branches`.
-  - **11:00–11:07.** Set up the carbon, electron and ATP ledger. Compress the stage preview
-    on 11C5–9 to 90 s and the redox review to one electron transfer to NADH.
-  - **11:07–11:16.** Introduce the role of glycolysis on 11C16 in one sentence and show the
-    investment on 11C17–18. Trace the two products of step 4 and the DHAP-to-GAP arrow. At 11C19
+  - **11:00-11:07.** Set up the carbon, electron and ATP ledger. Compress the stage preview
+    on 11C5-9 to 90 s and the redox review to one electron transfer to NADH.
+  - **11:07-11:16.** Introduce the role of glycolysis on 11C16 in one sentence and show the
+    investment on 11C17-18. Trace the two products of step 4 and the DHAP-to-GAP arrow. At 11C19
     (20/15/10 s), check that ATP donates phosphate at PFK and excess ATP inhibits it at a
     second site. PFK is faster in the cell with less ATP and more ADP in the stated model.
     Predict the first-half ledger on 11C20.
-  - **11:16–11:27.** Show both GAP copies taking steps 6–10 on 11C21. Then focus on GAPDH.
-    At `GAPDH in BIOL 301`, give 20–30 s to order GAP → 1,3-BPG → 3-PG and circle the NADH
+  - **11:16-11:27.** Show both GAP copies taking steps 6-10 on 11C21. Then focus on GAPDH.
+    At `GAPDH in BIOL 301`, give 20-30 s to order GAP -> 1,3-BPG -> 3-PG and circle the NADH
     step. Before revealing, add 15 s to name the donor, acceptor and carrier, then 10 s to
     compare. Reveal GAP as donor, NAD+ as acceptor, and NADH as carrier. Give 5 s to revise.
     Use the per-glucose ledger on 11C25 to set up the scaling case.
-  - **11:27–11:37.** Protect **8 min** for `Check the Glycolysis ATP Balance` and **2 min** for
+  - **11:27-11:37.** Protect **8 min** for `Check the Glycolysis ATP Balance` and **2 min** for
     `Glycolysis ATP Balance: Feedback`. Students record 6 ATP used, 12 formed, 6 net, 6 NADH,
     and 6 pyruvate for three glucose molecules. If used ATP gets added, ask which column
     spends it. Trace two GAP per glucose to six NADH.
-  - **11:37–11:40.** Test the ledger with one missing branch. Keep the quiz cue at 11C29.
+  - **11:37-11:40.** Test the ledger with one missing branch. Keep the quiz cue at 11C29.
     Assign the detailed reaction figures and the full 11-structure drawing and matching work.
-  - **11:40–11:44.** Jump from 11C29 to `Rebuild Glycolysis` (11C95, 90 s solo, 60 s compare)
+  - **11:40-11:44.** Jump from 11C29 to `Rebuild Glycolysis` (11C95, 90 s solo, 60 s compare)
     for a ten-reaction trace from the scrambled bank. Reuse reaction numbers on both paths.
     At `Glycolysis Molecules: Order and Branch` (11C96, 90 s feedback and revision), use the
     diagram to check the six-to-three-plus-three split, the direct GAP and DHAP made in step 4,
-    the second GAP made in step 5, and both copies through steps 6–10 to two pyruvate. The shorter
-    preview, redox review, and importance overview make time for the trace. Leave 11C30–94
-    and 97–104 for study, including the 97–102 structure matching and keys.
-  - **11:44–11:45.** Jump from 11C96 to `Key Takeaways` (11C105). Hand off the carriers to 12B.
+    the second GAP made in step 5, and both copies through steps 6-10 to two pyruvate. The shorter
+    preview, redox review, and importance overview make time for the trace. Leave 11C30-94
+    and 97-104 for study, including the 97-102 structure matching and keys.
+  - **11:44-11:45.** Jump from 11C96 to `Key Takeaways` (11C105). Hand off the carriers to 12B.
 
 ### 12 - Tue Mar 9
 
@@ -602,9 +610,11 @@ when time allows.
   and skips pump I. Both routes use III and IV. At `A Proton Leak Separates Electron Flow From ATP`
   (12B12, BPQ, 45/60/30 s), make three predictions and pick X or Y. Reveal the two return routes at
   `Feedback: The Gradient Couples Both Processes`. X still uses O2 despite weaker gradient and
-  low ATP, while Y fits a block. Ask for a heat measurement before discussing brown fat. At
-  `What If Oxygen Is Unavailable?`, jump to 12C. Leave `Study Route: From Pyruvate To The Chain`
-  for later.
+  low ATP, while Y fits a block. At 12B14, give 20 s to compare 10 versus 6 pumped protons
+  per electron pair. Skipping Complex I costs four, or about one exported ATP. With matched fuel
+  oxidation, more leak lowers ATP yield. Ask for a heat measurement before discussing brown fat.
+  At `What If Oxygen Is Unavailable?`, jump to 12C. Leave the per-glucose ATP estimates and
+  shuttle comparison on 12B39 in `Study Route: From Pyruvate To The Chain` for later.
 - **12C, 23 min | 12C p. 23.** At `Why Does Bread Dough Rise?`, use the dough and sparkling-water
   cross sections. Give 20-30 seconds to identify which traps gas and rises, then ask whether
   bubbles alone establish alcoholic fermentation and what other product could support it. Dough
@@ -725,7 +735,7 @@ when time allows.
 - **9:30 | 15B, 16 min | 15B p. 31.** Start from the yeast mating projection. At 15B5, replace
   the contact-picture explanation with 35 s to draw both factor routes after the a cell loses its
   receptor, 15 s to compare, and 20 s for the oral key and revision. Both factors travel. The
-  α cell binds a-factor and grows a projection. The a cell's reception and projection fail. At `Which Cells Can
+  &alpha; cell binds a-factor and grows a projection. The a cell's reception and projection fail. At `Which Cells Can
   Sense the Factor?` (60 s solo, 45 s compare), ask which cell can receive it and what response
   would establish reception. Use `Feedback: Reach Is Not Reception`, then match the
   signal routes on 15B9 (30 s solo, 10 s compare, 10 s key and revise). Check direct
@@ -790,7 +800,7 @@ when time allows.
   Save the cell-count question for 22E.
 - **16C, 20 min | 16C p. 36.** At `Four Claims to Check` (16C3), use the 4 min solo and 3 min
   compare or check to cite the case evidence in A, B and D. Name epinephrine and cAMP in the
-  BPQ-adapted item. Use minutes 7–11 to tally A, B and D and debrief at
+  BPQ-adapted item. Use minutes 7-11 to tally A, B and D and debrief at
   `Repair the Causal Links` (16C4). Use the same
   equilibrium reached sooner in A, O2 use despite a proton leak in B, and inactive PKA despite
   rising cAMP in D.
@@ -798,15 +808,16 @@ when time allows.
   debrief, test the pump coupling (20 s solo, 10 s compare, then reveal and revise). Net
   free energy is -2.3 kcal/mol of cycles. Phosphate transfer reshapes the pump and couples
   hydrolysis to uphill work. Replace the most-missed figure detour and one-choice task with
-  `Where Does Each Path Stall?` (16C5, minutes 11–15:30). Every student works on all three
+  `Where Does Each Path Stall?` (16C5, minutes 11-15:30). Every student works on all three
   cases for 3 min, then compares or checks the links and death evidence for 90 s.
   Compare membrane clues for leakage or containment in the separate samples.
-  Use `Check Your Routes` (16C6, minutes 15:30–20). Spend about 1 min per case. Trace
+  Use `Check Your Routes` (16C6, minutes 15:30-20). Spend about 1 min per case. Trace
   glucose-derived electrons through NADH to lactate to restore NAD⁺ and sustain ATP production in
   glycolysis. Place ATP and NADPH production on the stroma side of the thylakoid membrane and use
   in the stromal Calvin cycle. Trace epinephrine to glycogen breakdown and test a kinase target
   downstream of PKA. Use containment, rupture and recycling to distinguish apoptosis, necrosis
-  and autophagy. Give 90 s to revise all three answers. Leave `Study References by Topic` for later.
+  and autophagy. Give 90 s to revise all three answers. Leave `Study References by Topic` and
+  [READ_INHIBITION.md](practice/READ_INHIBITION.md) for later.
 
 ## Unit 3 | Same DNA, different result. What changed?
 
@@ -865,18 +876,20 @@ when time allows.
   repair, and the UV-linked bases to nucleotide excision repair. Carry the extendable 3' end
   question into 18D and skip `Study the Fork and Repair`.
 - **11:00 continued | 18D, 24 min | 18D p. 41.** At `What Does Polymerase Need at the End?`, mark
-  the gap after the final primer and ask where an extendable 3' end would come from. On 18D9,
-  take 20 s to draw growth arrows, then reveal and give 10 s to revise. Telomerase extends
-  the G-rich 3' end rightward. DNA polymerase extends a new primer leftward, leaving a
-  3' overhang. Ask what the FISH image locates. After `Telomeres and Cancer`, give
+  the gap after the final primer and ask where an extendable 3' end would come from. At 18D7,
+  follow the parental strands into the two daughters. Compare leading-end trimming with how
+  far inward the last lagging primer can sit. Use the FISH image to locate the telomeres.
+  On 18D10, take 20 s to draw growth arrows, then reveal and give 10 s to revise.
+  Telomerase extends the G-rich 3' end rightward. DNA polymerase alpha extends a new primer
+  leftward. After primer processing, a G-rich 3' overhang remains. After `Telomeres and Cancer`, give
   the parrot graph 3 min. Sketch two filled dots where the older bird has longer telomeres. The dot
   near age 17 is higher than the dot near age 10 even though both fitted curves slope down. On the
-  paired packing drawings at 18D15 (15/10/5 s), trace each double helix. A coils around itself
+  paired packing drawings at 18D16 (15/10/5 s), trace each double helix. A coils around itself
   and nucleoid proteins help organize it. B wraps around histone cores. Before the nucleosome view
   tips, ask students to trace DNA around the core. Both arcs are part of the same double helix.
-  At 18D17, follow the chromosome from G1 through replication and condensation. Reveal the nested
+  At 18D18, follow the chromosome from G1 through replication and condensation. Reveal the nested
   views below it and trace from the double helix back to the sister pair. Use the marked locus in
-  G2 and metaphase to set up 18D18 (90/60/30 s). Order helix, nucleosome, fiber, loop, chromatid
+  G2 and metaphase to set up 18D19 (90/60/30 s). Order helix, nucleosome, fiber, loop, chromatid
   and sister pair in the classic model. Identify the regular fiber as a proposal in that model.
   Condensation keeps DNA amount steady and may reduce access. Skip
   `Study the Models and Data`. Keep accessibility for 24C and telomere maintenance for 22E.
@@ -889,11 +902,11 @@ when time allows.
   lets a later product bypass the block. At 19B10, `Did the Block Run in the Family?`, replace the
   history recap with a sentence and a 30/15/15 s check. Before students write, point to the diploid
   pea cross in the image and identify the mold offspring as haploid. Write two claims, compare
-  or recheck, then reveal and revise. The 4–4 split in matched conditions supports inheritance.
+  or recheck, then reveal and revise. The 4-4 split in matched conditions supports inheritance.
   Growth with citrulline and failure with ornithine locate the metabolic block. At 19B11, give 25 s to write
   what the two examples change and 5 s to compare or retrace the arrows. Show the key and give 5 s
   to revise. The carrier has a noncatalytic job, separate genes specify the two enzyme chains, and some genes yield
-  functional RNA. Teach producer and product together in one pass on 19B17–18. At 19B19,
+  functional RNA. Teach producer and product together in one pass on 19B17-18. At 19B19,
   `Ribosomes on an Unfinished Message`, sketch both paths and choose the cell (40 s), then compare
   or check the labels (10 s). Use 25 s for the key and revision on 19B20, `Where the RNA Goes`.
   RNA polymerase makes RNA from DNA and a ribosome uses mRNA to make a polypeptide. Both machines
@@ -911,7 +924,7 @@ when time allows.
   terminator, copying stops as the RNA comes free. Pol II transcribes farther after pre-mRNA cleavage,
   then stops.
   Trade the single Pol II prediction and longer toxin discussion for the three-sample check.
-  Trace 19C11–13 continuously. After the comparison at 19C16, take 20 s to teach the nuclear
+  Trace 19C11-13 continuously. After the comparison at 19C16, take 20 s to teach the nuclear
   polymerases. At 19C17, `Which Polymerase Went Quiet?`, match samples and predict two consequences
   (35 s), then compare or recheck (10 s). Give the key at 19C18, `The RNA Points to the Polymerase`,
   and 15 s for revision. A loses Pol III and stops making 5S rRNA and tRNA. B loses Pol II and
@@ -988,7 +1001,7 @@ when time allows.
   the cytosol, and the emerging signal routes the complex to the ER. Use `Evidence: Which
   Ribosomes Bind Membranes?` (30/30 s) to check the evidence for cargo-dependent targeting.
   Take about 6 min for targeting and evidence, then 6 min for diffraction and one historical
-  comparison. Teach the crystal and density steps on 22B9–11. On 22B12, replace the spoken
+  comparison. Teach the crystal and density steps on 22B9-11. On 22B12, replace the spoken
   map-and-model walkthrough with a choice between two equally good fits and a trace from measurement
   to fitted atom positions (40 s write, 25 s compare or check solo, 25 s oral key and revise). Ask
   what extra input the map needs. Measured diffraction intensities and phase estimates give the
@@ -1143,8 +1156,8 @@ when time allows.
   revise. With low lactose treated as absent, A (high glucose, low lactose) is off. B (high
   glucose, high lactose) is basal. C (low glucose, high lactose) is strongest. D (low glucose,
   low lactose) is off even with CAP bound.
-  Read the plate as a reporter of enzyme activity. Use 24B53–60 as quick visual references and
-  move 30 s of recap narration to `Match the Output to a Control Model` (24B62–63). Give
+  Read the plate as a reporter of enzyme activity. Use 24B53-60 as quick visual references and
+  move 30 s of recap narration to `Match the Output to a Control Model` (24B62-63). Give
   45 s to match all three and predict a binding change for each, 20 s to compare or check
   solo, 15 s for `Feedback: Output and Mechanism`, and 10 s to revise one explanation.
   P's 8-to-1 pattern fits repression and predicts greater repressor binding. Adding lactose

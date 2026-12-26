@@ -196,22 +196,22 @@ is one bacterial route. The comparison holds the shared direction of RNA synthes
 ## Live checks for inheritance, information flow, and polymerase products
 
 - **19B10, Did the Block Run in the Family?** The history recap becomes a model cross after the
-  arginine and BPQ rescue work on slides 4–9. Students use the 4–4 split among haploid offspring
+  arginine and BPQ rescue work on slides 4-9. Students use the 4-4 split among haploid offspring
   to support inheritance and the different responses to ornithine and citrulline to locate the
   block. Use 30 seconds to write, 15 to compare or recheck, and 15 for the reveal and revision.
   Before writing, point out that the pea graphic shows a diploid cross and the mold offspring
   are haploid. Give the history in one sentence. Robert F. Weaver, *Molecular Biology*,
   5th ed. (2012), section 3.1, Figure 3.11 and its discussion,
-  supports the haploid segregation model. Slides 5–7 use the simplified arginine findings from
+  supports the haploid segregation model. Slides 5-7 use the simplified arginine findings from
   [Srb and Horowitz (1944)](https://authors.library.caltech.edu/records/p0r1d-b3g19). The cross
   combines those ideas as a fictional example.
-- **19B19–20, Ribosomes on an Unfinished Message.** Pair each machine with its product on slides
-  17–18 in one quick pass. Students have 40 seconds to trace DNA to a polypeptide in both cells
+- **19B19-20, Ribosomes on an Unfinished Message.** Pair each machine with its product on slides
+  17-18 in one quick pass. Students have 40 seconds to trace DNA to a polypeptide in both cells
   and explain the ribosome observation, 10 to compare or check the places, and 25 to revise from
   the spoken key with the existing compartment diagram. *Campbell Biology*, 12th ed. (2020),
-  Concept 17.4 and Figures 17.24–25, supports the comparison of bacterial coupling with nuclear
+  Concept 17.4 and Figures 17.24-25, supports the comparison of bacterial coupling with nuclear
   transcription, mRNA export, and cytoplasmic translation.
-- **19C16–18, Which Polymerase Went Quiet?** Spend 20 seconds on the three nuclear polymerases
+- **19C16-18, Which Polymerase Went Quiet?** Spend 20 seconds on the three nuclear polymerases
   after the existing comparison at 16. Give 35 seconds for the sample matches and two predictions,
   10 for a check with a peer or alone, and 15 for the feedback and correction. Trace the preceding
   stage pictures in one pass. This replaces the single Pol II prompt and expanded toxin discussion.
@@ -221,5 +221,5 @@ is one bacterial route. The comparison holds the shared direction of RNA synthes
   10.1, Figure 10.2 and Table 10.1, supports the locations and major products.
 
 The individual response followed by comparison and a second response follows Barkley and Major,
-*Interactive Lecturing* (2018), “Asking Students Questions.” Each check asks for a small correction
+*Interactive Lecturing* (2018), "Asking Students Questions." Each check asks for a small correction
 students can make before continuing.

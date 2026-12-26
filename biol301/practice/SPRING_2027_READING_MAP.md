@@ -36,6 +36,10 @@ Student practice: [Unit 1 practice](UNIT_1_STUDENT.md).
 
 Student practice: [Unit 2 practice](UNIT_2_STUDENT.md).
 
+For 11B, section 6.5 uses a separate binding site to illustrate enzyme inhibition. Compare each
+curve's maximum rate and the substrate concentration at half of that rate to identify a pure
+noncompetitive pattern. Try the optional [READ_INHIBITION.md](READ_INHIBITION.md) after class.
+
 | Date | Lecture and topic | OpenStax Biology 2e | Practice page |
 | --- | --- | --- | ---: |
 | Feb 23 | **10B** Energy | [6.1](https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism), [6.2](https://openstax.org/books/biology-2e/pages/6-2-potential-kinetic-free-and-activation-energy), [6.3](https://openstax.org/books/biology-2e/pages/6-3-the-laws-of-thermodynamics), [6.4](https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate) | 19 |
@@ -60,6 +64,10 @@ Student practice: [Unit 2 practice](UNIT_2_STUDENT.md).
 ## Unit 3
 
 Student practice: [Unit 3 practice](UNIT_3_STUDENT.md).
+
+For 18D, use section 14.2 to trace DNA around histone cores and through the classic packing
+model. The regular 30 nm fiber is a proposed step in that model. Compare it with the irregular
+packing observed in the ChromEMT study example.
 
 | Date | Lecture and topic | OpenStax Biology 2e | Practice page |
 | --- | --- | --- | ---: |

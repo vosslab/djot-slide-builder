@@ -723,7 +723,7 @@ Use the table to match vitamins to coenzymes and their roles. TPP is thiamine py
 === layout: one-panel
 hidden: true
 
-# Supplement Facts: B-Complex Example
+# Historical B-Complex Supplement Label
 
 @body
 
@@ -742,7 +742,7 @@ hidden: true
 
 @speaker-notes
 
-The amounts and Daily Values come from the label. Values are per tablet. The container has 150 servings. The label lists vitamin C (ascorbic acid), thiamin (thiamin mononitrate), niacin (niacinamide), vitamin B-6 (pyridoxine hydrochloride), vitamin B-12 (cyanocobalamin), biotin (d-biotin), and pantothenic acid (d-calcium pantothenate).
+Read these amounts and percentages as a historical label. The percentages reflect the Daily Values printed on that label. The FDA has since updated many Daily Values and some reporting units. Values are per tablet. The container has 150 servings. The label lists vitamin C (ascorbic acid), thiamin (thiamin mononitrate), niacin (niacinamide), vitamin B-6 (pyridoxine hydrochloride), vitamin B-12 (cyanocobalamin), biotin (d-biotin), and pantothenic acid (d-calcium pantothenate).
 
 === layout: two-over-one-panels
 
@@ -762,19 +762,19 @@ Some toxins, poisons, pesticides, and antibiotics inhibit enzymes.
 
 === layout: one-panel
 
-# *Two Types of Enzyme Inhibitors*
+# *Where Does the Inhibitor Bind?*
 
 @body
 
 {table-style=standard}
 | Model | Where the inhibitor binds | Result |
 | --- | --- | --- |
-| Competitive | Active site | Competes with substrate |
-| Noncompetitive | Separate site | Shape changes, activity falls |
+| Active-site competition | Active site | Excludes substrate |
+| Separate-site inhibition | Another site | Can slow catalysis |
 
 Locate the active-site competitor.
 
-Kinetic classification requires rate evidence.
+Use reaction rates to classify inhibition.
 
 === layout: one-panel
 
@@ -789,15 +789,33 @@ Ligand binds at regulatory site &#8594; activity changes at active site
 
 @image
 
-![Three panels show substrate binding, a molecule in the active-site pocket, and a molecule at another site](assets/lect11b-enzymes/inhibitor-comparison.drawn.svg)
+![Three enzyme models show substrate in the active site, a competitor in the same pocket, and substrate and inhibitor bound at separate sites.](assets/lect11b-enzymes/inhibitor-comparison.drawn.svg)
 
 @caption
 
-(a) Substrate binding | (b) Active-site competition | (c) Separate-site inhibition (labeled 'noncompetitive')
+Which inhibitor can bind while the substrate is in the active site?
 
 @speaker-notes
 
-Use the labels for these models. Allostery describes regulation through a separate site. Pure noncompetitive inhibition describes a specific pattern of reaction rates. The binding site alone cannot establish that pattern.
+Point to the two occupied pockets in the right panel. In this model, the substrate and inhibitor can bind at the same time. Allostery describes regulation through a separate site. To tell whether a separate-site inhibitor is pure noncompetitive, measure how it affects the rates across substrate concentrations. OpenStax Biology 2e section 6.5 introduces a separate-site model using the term noncompetitive. Ask what rate evidence would distinguish the pure case from other possibilities.
+
+=== layout: big-image
+
+@image
+
+![Calculated initial-rate curves. In each panel the control approaches 100 micromolar per minute and reaches half that rate at 1 micromolar substrate. Both inhibitors lower the maximum to 60. The pure noncompetitive example reaches half of 60 at 1 micromolar and the mixed example at 2 micromolar.](assets/lect11b-enzymes/inhibition-kinetics.drawn.svg)
+
+@caption
+
+Both lower the maximum rate. Which changes the apparent K~m~?
+
+@speaker-notes
+
+These are calculated examples. Give students a few seconds to pick a panel and trace their evidence to the substrate axis. Start with each curve's own maximum rate. The control approaches 100 µM/min, so its half-max rate is 50. Both inhibitor curves approach 60 µM/min, so their half-max rate is 30. Trace each marker down. The control and pure noncompetitive curves both reach their own half-max rates at 1 µM substrate. The mixed example reaches its half-max rate at 2 µM.
+
+In the simple reversible model, a pure noncompetitive inhibitor binds free enzyme (E) and enzyme with substrate (ES) with equal affinity. The inhibitor-bound complex cannot make product in this model. The apparent maximum rate falls while the apparent K~m~ stays the same. With mixed inhibition the affinities differ. Stronger inhibitor binding to E shifts apparent K~m~ higher, as shown here. Stronger binding to ES shifts it lower. The binding diagram alone does not tell us these affinities.
+
+The distinction is longstanding. The 1981 International Union of Biochemistry recommendations called the equal-constants case of mixed inhibition pure noncompetitive. Terminology can vary across introductory texts.
 
 === layout: two-panels
 

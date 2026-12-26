@@ -51,6 +51,8 @@ OpenStax, CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 OpenStax, _Biology 2e_, fig. 4.6 (CC BY-NC-SA 4.0): https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells
 
+Read the light-microscopy range as conventional. Later we will see how specialized fluorescence methods distinguish selected labels at smaller separations.
+
 === layout: one-panel
 
 # *Key Microscopy Terms*
@@ -168,10 +170,9 @@ OpenStax, _Biology 2e_, fig. 4.2a, CC BY-NC-SA 4.0; photograph by GcG, public do
 
 @body
 
-- About 1,000 &times; magnification
 - *Stains and labels* increase contrast.
-- Better contrast helps larger components stand out.
-- Many organelle details are below ordinary LM resolution.
+- Better contrast helps features stand out.
+- Conventional light microscopy &rarr; about 200 nm lateral resolution
 
 === layout: one-panel
 # Light Microscopy Methods
@@ -268,7 +269,7 @@ Different labels let you tell selected structures apart in the same cell. The di
 @body
 
 - Confocal and deconvolution &rarr; less out-of-focus blur in 3D samples
-- New labels &rarr; better contrast for selected structures
+- Fluorescent labels &rarr; contrast for selected structures
 
 @speaker-notes
 
@@ -454,14 +455,17 @@ Two EM views of subcellular structure
 
 @left
 
-- Typical light microscope &asymp; 200 nm resolution
-- Some electron microscopes &lt; 1 nm
-- Electrons have much shorter wavelengths than visible light.
-- Limits vary by instrument and specimen.
+- *Stained tissue sections* &rarr; cell ultrastructure
+- *Vitrified samples* &rarr; cryo-EM
+- Finer detail than conventional light microscopy
 
 @right
 
 ![Diagram of an electron microscope column beside its control console.](assets/lect06c-cells_2-microscopy/tem-instrument.drawn.svg)
+
+@speaker-notes
+
+Electrons must pass through a thin specimen. A conventional biological TEM preparation can use a fixed, resin-embedded thin section with heavy-metal stain to show membranes and organelles. Cryo-EM rapidly freezes water into glass-like ice, preserving the hydrated specimen. Cryo methods can image cell ultrastructure in thin samples or reconstruct a purified protein from many views of separate copies. Nakane et al. (2020) reconstructed apoferritin at 0.122 nm resolution. That number describes the reconstructed map of that sample. The electron wavelength, optics, specimen thickness, beam damage, and signal constrain usable detail. Ask which method could show movement in a living cell.
 
 === layout: one-panel
 # Label the Electron Microscope
@@ -505,32 +509,25 @@ Pause for students to identify the components along the electron path. Reveal th
 
 - [https\://semc.nysbc.org/instrumentation/](https://semc.nysbc.org/instrumentation/)
 
-=== layout: four-panels
-# Cryo-Electron Microscopy in Practice
+=== layout: one-panel
 
-@top-left
+# How Close Can Two Labels Be?
 
-![Diagram of the joined modules that enclose a cryo-electron microscope.](assets/lect06c-cells_2-microscopy/cryo-enclosure.drawn.svg)
+@body
 
-@top-right
+![Schematic. Conventional light gives one peak for labels 100 nm apart. The STED model gives two peaks at the same spacing. In a separate MINFLUX DNA-origami experiment, two label clusters were distinguished 6 nm apart with about 1 nm precision for individual position estimates.](assets/lect06c-cells_2-microscopy/optical-resolution-and-localization.drawn.svg)
 
-![Diagram looking into the service bay of an electron microscope.](assets/lect06c-cells_2-microscopy/cryo-service-bay.drawn.svg)
-
-@bottom-left
-
-*2019 institutional figures*
-
-CU Boulder reported USD 5 million.
-
-Purdue request, USD 6.91 million.
-
-@bottom-right
-
-FEI Titan Krios. Instrument information: [New York Structural Biology Center](https://semc.nysbc.org/instrumentation/)
+Where do you see evidence for two labels? What does &asymp;1 nm describe?
 
 @citation
 
-[CU Boulder 2019 report](https://www.colorado.edu/today/2019/06/20/5-million-titan-krios-microscope-will-advance-biomedical-life-science-research); [Purdue 2019 request](https://www.purdue.edu/bot/meetings/past-meetings/2019/02.%20apr/fic/purchase%20electron%20microscope.pdf); [NYSBC instrument info](https://semc.nysbc.org/instrumentation/).
+BIOL 301 schematic. MINFLUX example: [Balzarotti et al. (2017)](https://doi.org/10.1126/science.aak9913).
+
+@speaker-notes
+
+Give 20 seconds to find the two peaks in STED and the two clouds of estimates in MINFLUX. Ask which distance compares two labels and which describes repeat estimates of one label's position. The first two panels model the same 100 nm pair at the same scale. The conventional example is visible-light imaging with a high-numerical-aperture objective. STED suppresses fluorescence around the center of an excitation spot, so each label produces a narrower response. The 50 nm resolution applies to this example. The curves are schematic, with normalized signal on the vertical axis and position on the horizontal axis. The triangles mark the two known label positions in the model.
+
+The right panel switches to a much finer distance scale. Balzarotti et al. used immobilized DNA origami to hold fluorophores 6 nm apart. MINFLUX isolates emissions from individual fluorophores and probes them with a patterned beam to estimate their positions. Dots schematically represent repeated estimates. The spread of estimates for one label is localization precision, about 1 nm in that experiment. Separating two clusters supports the separate claim that the pair 6 nm apart was resolved. The result depends on labeling, being able to isolate individual emitters, and collecting enough signal. Ask what TEM would record in a thin cell section. It shows ultrastructure based on electron scattering, while fluorescence shows the positions or distributions of selected labels.
 
 === layout: one-panel
 
@@ -682,7 +679,7 @@ Z. Zheng et al., 2018, "Complete Fly Brain Image," Janelia, CC BY-NC 4.0, [sourc
 
 @question
 
-Modern TEM can resolve sub-nanometer detail. The best super-resolution light microscopes resolve tens of nanometers.
+TEM can resolve much finer detail than conventional light microscopy.
 
 Why can TEM resolve finer detail?
 
@@ -694,6 +691,10 @@ Why can TEM resolve finer detail?
 @answer
 
 [Answer\: C]{color=red}
+
+@speaker-notes
+
+Shorter electron wavelengths reduce the diffraction limit. Staining can help features stand out, and magnification can make an image larger. Ask students to recall why neither explains TEM's basic advantage over conventional light microscopy. Specialized fluorescence methods can distinguish selected labels a few nanometers apart under suitable conditions. A label map and a TEM image answer different questions.
 
 === layout: section
 
@@ -725,18 +726,18 @@ Why can TEM resolve finer detail?
 @body
 
 - [_No nucleus, mitochondria, or endoplasmic reticulum (ER)_]{color=red}
-- DNA in a [nucleoid]{color=red} without a nuclear envelope
+- Typical cells &rarr; DNA in a [nucleoid]{color=red}
 - Plasma membrane encloses the [cytoplasm]{color=red}.
 
 Must a cell with internal membranes have a nucleus?
 
 @speaker-notes
 
-No. Some bacteria have specialized internal membranes, including thylakoids in many cyanobacteria. Look for the nuclear envelope around the DNA.
+No. Some bacteria have specialized internal membranes, including thylakoids in many cyanobacteria. The typical bacterial nucleoid lacks a nuclear envelope.
 
 === layout: two-panels
 
-# *Prokaryotic (Simple) Cells*
+# A Typical Bacterial Cell
 
 @left
 
@@ -746,7 +747,7 @@ No. Some bacteria have specialized internal membranes, including thylakoids in m
 
 @right
 
-![Diagram of a rod-shaped bacterium with a labeled cell envelope, nucleoid, ribosomes, fimbriae, and flagellum.](assets/lect06c-cells_2-microscopy/bacterial-anatomy.drawn.svg)
+![Typical rod-shaped bacterial cell model with a labeled cell envelope, nucleoid, ribosomes, fimbriae, and flagellum.](assets/lect06c-cells_2-microscopy/bacterial-anatomy.drawn.svg)
 
 @speaker-notes
 
@@ -754,7 +755,7 @@ Early cells had prokaryotic organization. When discussing adaptation to early Ea
 
 === layout: two-panels
 
-# *Prokaryotic (Simple) Cells*
+# Find the Nucleoid
 
 @left
 
@@ -762,22 +763,23 @@ Early cells had prokaryotic organization. When discussing adaptation to early Ea
 
 @right
 
-- Bacteria and Archaea
-- Find the DNA in the [nucleoid]{underline=true}. Does a membrane enclose it?
-- No nucleus, mitochondria, or ER
-- Generally fewer compartments than eukaryotes
+*Typical bacterial cell*
+
+Trace the plasma membrane. What does it enclose?
+
+Where would a nuclear envelope have to go?
 
 @speaker-notes
 
-The nucleoid has no nuclear envelope. In some bacteria, internal membranes carry out photosynthesis.
+Point to the DNA in the nucleoid and the plasma membrane just inside the outermost boundary in this model. The typical nucleoid has no nuclear envelope. Archaea also lack eukaryotic nuclei. Some bacteria have internal membranes that carry out photosynthesis. For a counterexample to the typical DNA arrangement, the giant bacterium _Candidatus Thiomargarita magnifica_ holds DNA in membrane-bound compartments. Volland et al. (2022) used fluorescence labeling and electron microscopy to examine those compartments.
 
 === layout: two-panels
 
-# *Prokaryotic Cell: Diagram and SEM*
+# Bacteria: Diagram and SEM
 
 @left
 
-![Unlabeled cross-section diagram of a bacterium with DNA and ribosomes inside its cell boundary.](assets/lect06c-cells_2-microscopy/bacterial-cross-section.drawn.svg)
+![Unlabeled cross-section of a typical bacterial cell with DNA and ribosomes inside its cell boundary.](assets/lect06c-cells_2-microscopy/bacterial-cross-section.drawn.svg)
 ![SEM image of *Escherichia coli* with the source 10 micrometer scale bar intact](assets/lect06c-cells_2-microscopy/ecoli-sem.jpg)
 
 @right
@@ -838,7 +840,7 @@ BIOL 301 course illustration.
 
 Teach with the shared-features list and the bacterial diagram first. Give 30 seconds for two simple outlines and labels. Give 20 seconds to compare or check privately. Ask which boundary the tech needs to find before giving the oral key.
 
-Check in 20 seconds. Both drawings need a plasma membrane, cytoplasm, DNA, and ribosomes. The model omits ribosomes so add them to both sketches. A bacterium's chromosome is in a nucleoid without a nuclear envelope. Most animal-cell DNA is inside the double nuclear envelope. Each plasma membrane separates the cell interior from its environment. Trace it around the entire cell, then trace the nuclear envelope between nucleus and cytosol. Give 10 seconds to fix one label or boundary before looking at the plasma membrane.
+Check in 20 seconds. Both drawings need a plasma membrane, cytoplasm, DNA, and ribosomes. The model omits ribosomes so add them to both sketches. A typical bacterium keeps its chromosome in a nucleoid. Most animal-cell DNA is inside the double nuclear envelope. Each plasma membrane separates the cell interior from its environment. Trace it around the entire cell, then trace the nuclear envelope between nucleus and cytosol. Give 10 seconds to fix one label or boundary before looking at the plasma membrane.
 
 The drawing widens the gap between nuclear membranes. The nucleus and mitochondrion are membrane-bound organelles. Animals, plants, and fungi are eukaryotes.
 
@@ -882,9 +884,9 @@ TEM: Kevin Mackenzie, University of Aberdeen / Wellcome Collection, CC BY 4.0; a
 
 @speaker-notes
 
-Teach the bilayer with the section model. Point out that the left image is a freeze-fracture TEM showing ridges at the membrane surface. The concentration gradient favors O₂ entry. The electrochemical gradient favors Na⁺ entry. Before students sketch, point to the spanning protein on the right and say, "This open channel is the only path for Na⁺ in our model." Give 25 seconds to sketch, 20 seconds to compare or check the two paths privately, 15 seconds for the oral key, and 10 seconds to make a correction.
+Teach the bilayer with the section model. Point out that the left image is a freeze-fracture TEM showing ridges at the membrane surface. The concentration gradient favors O&#x2082; entry. The electrochemical gradient favors Na⁺ entry. Before students sketch, point to the spanning protein on the right and say, "This open channel is the only path for Na⁺ in our model." Give 25 seconds to sketch, 20 seconds to compare or check the two paths privately, 15 seconds for the oral key, and 10 seconds to make a correction.
 
-Two layers of phospholipids put water-facing heads on both sides and tails in the hydrophobic center. Draw small nonpolar O₂ through that center. Draw charged Na⁺ through the open channel protein. Close the channel. Na⁺ loses its route in this model and O₂ still diffuses down its concentration gradient. Ask students who drew both molecules through the lipid to move the ion arrow to the protein and cross it out for the closed state.
+Two layers of phospholipids put water-facing heads on both sides and tails in the hydrophobic center. Draw small nonpolar O&#x2082; through that center. Draw charged Na⁺ through the open channel protein. Close the channel. Na⁺ loses its route in this model and O&#x2082; still diffuses down its concentration gradient. Ask students who drew both molecules through the lipid to move the ion arrow to the protein and cross it out for the closed state.
 
 The left image uses freeze-fracture and etching. Its catalogue specifies a 14 &micro;m image width. The added 1 &micro;m scale bar is 1/14 of the full image width. The original TEM credit is Kevin Mackenzie, University of Aberdeen, Wellcome Collection, CC BY 4.0. Source: https://wellcomecollection.org/works/rz9fhb2m.
 
@@ -921,7 +923,7 @@ Prokaryotic cells lack mitochondria, although some bacteria have specialized int
 - Must the specimen stay alive? Use light microscopy.
 - SEM scans surfaces. TEM shows internal detail in thin sections.
 - Typical cells share a plasma membrane, cytosol, DNA, and ribosomes.
-- Prokaryotes lack a nucleus, mitochondria, and ER. Eukaryotes keep most DNA in a nucleus.
+- Typical bacterial and archaeal cells keep DNA in a nucleoid. Eukaryotes keep most DNA in a nucleus.
 - A phospholipid bilayer with proteins controls entry and exit.
 
 @citation

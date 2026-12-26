@@ -285,24 +285,28 @@ condensation.
 
 1. Explain end shortening during linear DNA replication and how telomerase helps.
    **Checked.** Students mark the end gap on 5. Slide 6 keys the missing extendable 3&#8242; OH. At
-   9 students trace directions and primer placement before feedback links telomerase extension to
-   complementary fill-in.
+   7 students compare leading-end trimming and limited lagging-strand synthesis. At 10 they trace
+   directions and primer placement before feedback links telomerase extension to complementary
+   fill-in. A G-rich 3&#8242; overhang remains after primer processing.
 2. Compare packing in circular bacterial and linear eukaryotic chromosomes.
-   **Checked.** Slide 4 shows chromosome topology. At 15 students trace each DNA path and match the
+   **Checked.** Slide 4 shows chromosome topology. At 16 students trace each DNA path and match the
    models before the reveal contrasts bacterial supercoiling and nucleoid proteins with DNA wrapping
    around histone cores.
 3. Order the classic packing levels. Explain how packing can change access to the same DNA.
-   **Checked.** Slide 16 shows histone wrapping, and slide 17 zooms in on the packed chromatid.
-   Students order six classic levels and predict DNA amount and accessibility at 18 before feedback
-   on 18&#8211;20.
+   **Checked.** Slide 17 shows histone wrapping, and slide 18 zooms in on the packed chromatid.
+   Students order six classic levels and predict DNA amount and accessibility at 19 before feedback
+   on 19&#8211;21.
 
-**Close.** Slide 27 reinforces telomere buffering, telomerase, and nucleosome-based access. Slide 20
+**Close.** Slide 28 reinforces telomere buffering, telomerase, and nucleosome-based access. Slide 21
 distinguishes copying, compaction, and accessibility. The bookend omits the missing terminal
-3&#8242; end, bacterial packaging, and the classic ordering applied on slide 18.
+3&#8242; end, bacterial packaging, and the classic ordering applied on slide 19.
 
-**Best next step.** Keep the slide 9 direction trace after the terminal-gap check on slides
-5&#8211;6. Telomerase extends the upper G-rich 3&#8242; end rightward, and a primer on the added
-repeats supplies a 3&#8242; end for leftward complementary DNA synthesis.
+**Best next step.** After the terminal-gap check on slides 5&#8211;6, trace each parental
+strand into its daughter on slide 7. The leading daughter exposes a G-rich overhang by
+trimming the C-rich 5&#8242; end. In the lagging daughter, the last fragment can already start
+inside the former duplex. On slide 10, telomerase extends the upper G-rich 3&#8242; end
+rightward. A primer on the added repeats supplies a 3&#8242; end for leftward complementary
+DNA synthesis.
 
 **Teaching reference.** James D. Watson et al., Molecular Biology of the Gene, 7th ed. (2013), ch.
 9, &#8220;Finishing Replication,&#8221; Figs. 9-38 and 9-39. Telomerase&#8217;s RNA templates
