@@ -328,7 +328,7 @@ Ask students to write the missing group before revealing the answer. Have them c
 
 @top-right
 
-![An amide bond links the C terminus of one ubiquitin to the Lys48 side chain of another.](assets/lect25b-post-translation/mod25-ubiquitin-linkage.drawn.svg)
+![An amide bond links the C terminus of one ubiquitin to the Lys48 side chain of another.](assets/lect25b-post-translation/gly76-lys48-linkage.drawn.svg)
 
 @bottom-left
 
@@ -340,11 +340,13 @@ Gly76 links to Lys48 on another ubiquitin.
 
 @citation
 
-Voss Lab, Protein Structure Animator ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), GIF conversion. [PDB 1UBQ](https://www.rcsb.org/structure/1UBQ) data, CC0. Linkage: original BIOL 301 diagram.
+Voss Lab animation ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), [PDB 1UBQ](https://www.rcsb.org/structure/1UBQ) (CC0). BIOL 301 diagram ([PDB 1AAR](https://www.rcsb.org/structure/1AAR)).
 
 @speaker-notes
 
 Lys48 is one possible linkage in a ubiquitin chain. Other lysines and the amino terminus can participate in distinct chain types. Yeast and human ubiquitin differ at only three of 76 positions, illustrating conservation. The gold tail contains residues 71-76. Follow the moving teal sequence guide toward the tail. The animation is a fixed structure with a moving color guide, not a conjugation event.
+
+The animation is a GIF conversion of a Voss Lab Protein Structure Animator render. The diagram shows the Lys48-Gly76 linkage as a capped local fragment.
 
 === layout: one-panel
 

@@ -39,7 +39,7 @@ normal activation. Students have 35 seconds to trace the usual products, 20 to c
 check solo, and 15 to revise after the reveal. Both normal equations appear on the same click.
 Activation yields enzyme-bound Tyr-AMP and releases pyrophosphate. The stall leaves the tRNA
 uncharged immediately after activation. In normal transfer, the synthetase puts Tyr onto the
-terminal A of the matching tRNA's 3′ CCA tail and releases AMP. The earlier model supplies the
+terminal A of the matching tRNA's 3&prime; CCA tail and releases AMP. The earlier model supplies the
 mechanism, and the stalled reaction makes students trace which step has occurred. Editing on
 13 and the wrong-cargo comparison on 14-15 keep proofreading and codon pairing distinct.
 Weaver, *Molecular Biology*, 5th ed. (2012), Figure 17.2, supports the two reaction products and

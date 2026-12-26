@@ -65,7 +65,9 @@ Weekly announcements follow [ANNOUNCEMENT_DECK_GUIDE.md](ANNOUNCEMENT_DECK_GUIDE
 For figure replacement and source matching, see
 [IMAGE_REPLACEMENT_CHECKLIST.md](IMAGE_REPLACEMENT_CHECKLIST.md). For raster sourcing, editing,
 and review, see [RASTER_IMAGE_GUIDE.md](RASTER_IMAGE_GUIDE.md).
-For molecular structures, Fischer and Haworth projections, PDB rendering and motion, and biology SVG tools, see [BIOCHEMISTRY_IMAGE_TOOLS.md](BIOCHEMISTRY_IMAGE_TOOLS.md).
+Apply the [scientific illustration standard](SCIENTIFIC_ILLUSTRATION_STANDARD.md) when creating
+or reviewing scientific figures. See the [biochemistry image tools](BIOCHEMISTRY_IMAGE_TOOLS.md)
+for chemistry generation, protein rendering and motion, and biology drawing recipes.
 
 ### Slide development notes
 

@@ -1,4 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="615" height="481" viewBox="128 131 615 481" role="img" aria-labelledby="title desc">
-<title id="title">Enzyme active site and substrate</title><desc id="desc">Schematic enzyme surface with a shaped active-site cleft and the specified molecule state. Not a molecular structure.</desc>
-<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="context-stroke"/></marker></defs>
-<g><path d="M 307.2 420.8 C 273.59999999999997 297.6, 374.4 180.0, 475.2 202.39999999999998 C 542.4 90.39999999999998, 710.4 151.99999999999997, 727.2 269.6 C 749.6 398.4, 665.6 482.4, 581.6 454.4 C 525.6 434.24, 525.6 359.2, 472.96 346.88 C 428.15999999999997 336.8, 424.8 454.4, 307.2 420.8 Z" fill="#d9e8ee" stroke="#52788a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="520" y="565" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="600" fill="#3d82b7">Enzyme</text><text x="520" y="598" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="19" font-weight="500" fill="#62717d">active-site pocket</text><circle cx="458" cy="390" r="26" fill="#5576b7" stroke="#344f86" stroke-width="3"/><text x="458" y="398" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="700" fill="white">X</text><text x="515" y="478" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="600" fill="#344f86">inhibitor X in active site</text><path d="M140 300 l17.5 -30.099999999999998 l35 0 l17.5 30.099999999999998 l-17.5 30.099999999999998 l-35 0 Z" fill="#e9cc70" stroke="#9c7020" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M192.5 300 l17.5 -30.099999999999998 l35 0 l17.5 30.099999999999998 l-17.5 30.099999999999998 l-35 0 Z" fill="#e9cc70" stroke="#9c7020" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="192.5" cy="300" r="7" fill="#d98032" stroke="none" stroke-width="3"/><text x="210" y="303" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="19" font-weight="500" fill="#7f5f1d">&#8226;</text><path d="M245 300 L360 300" stroke="#198f88" stroke-width="4" fill="none" marker-end="url(#arrow)"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" role="img" aria-labelledby="title desc">
+  <title id="title">An inhibitor occupies the active site</title>
+  <desc id="desc">Inhibitor X occupies the same cleft used by the substrate. The substrate approaches but remains outside because the site is occupied.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#172e39"/>
+    </marker>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#176ba1"/>
+    </marker>
+    <marker id="red-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#a04424"/>
+    </marker><g id="enzyme"><path d="M-109 31 C-119 7 -98 -38 -63 -45 C-47 -50 -38 -47 -28 -36 C-18 -26 -8 -31 0 -37 C8 -31 18 -26 28 -36 C38 -47 50 -50 67 -44 C97 -39 119 -11 112 23 C105 56 73 72 31 66 C6 62 -13 62 -34 67 C-73 73 -99 59 -109 31Z" fill="#b5d9e8" stroke="#315f77" stroke-width="3"/><path d="M-91 12 Q-81 -22 -57 -26 M48 47 Q82 49 94 24" fill="none" stroke="#deeff5" stroke-width="4"/></g><g id="sugar-unit"><path d="M-25 -6 Q-24 -18 -12 -20 Q1 -22 12 -15 L21 -9 L26 0 L20 10 Q11 17 -4 18 Q-24 17 -25 -6Z" fill="#eabb62" stroke="#87561d" stroke-width="2.2"/><path d="M-15 -7 Q-12 -16 0 -14" fill="none" stroke="#f6ddb0" stroke-width="3"/></g><g id="substrate"><path d="M-7 0 H7" fill="none" stroke="#87561d" stroke-width="6"/><use href="#sugar-unit" transform="translate(-26 0) scale(.79)"/><use href="#sugar-unit" transform="translate(26 0) scale(-.79 .79)"/></g>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
+    <g id="occupied-site">
+      <use href="#enzyme" transform="translate(363 226) scale(1.51)"/>
+      <path d="M339 147 Q344 125 363 122 Q383 121 390 138 Q396 160 382 171 Q368 186 351 174 Q338 165 339 147Z" fill="#6486bc" stroke="#31557f" stroke-width="2.9"/>
+      <text x="364" y="157" font-size="23" text-anchor="middle" font-weight="bold" fill="#ffffff">X</text>
+      <text x="557" y="174" font-size="23" text-anchor="start" font-weight="bold" fill="#172e39">Inhibitor in</text>
+      <text x="557" y="200" font-size="23" text-anchor="start" font-weight="bold" fill="#172e39">the active site</text>
+      <path d="M548 166 L391 149" fill="none" stroke="#31557f" stroke-width="1.9"/>
+    </g>
+    <g id="excluded-substrate">
+      <use href="#substrate" transform="translate(363 58) scale(1.18)"/>
+      <text x="297" y="63" font-size="23" text-anchor="end" font-weight="bold" fill="#a04424">Substrate</text>
+      <path d="M363 84 V114" fill="none" stroke="#a04424" stroke-width="3" marker-end="url(#red-arrow)"/>
+    </g>
+  </g>
+</svg>

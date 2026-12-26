@@ -167,11 +167,11 @@ Researchers record where the crystal diffracts X-rays and measure the spot inten
 
 @image
 
-![Panel A shows a schematic density estimate. Panel B adds a fitted atomic model to the same mesh.](assets/lect22b-diff22/diff22-map-fit.svg)
+![Panel A shows schematic electron-density contours. Panels B and C add separate candidate models inside the same contours.](assets/lect22b-diff22/diff22-map-fit.svg)
 
 @caption
 
-*B adds fitted atoms.* Equal mesh fits, one with overly long bonds. Choose and justify. Trace measurement to model. What else does the map need?
+*B and C add candidate models.* Both fit the broad density contours. Which has plausible bond lengths? Trace measurement to model. What else does the map need?
 
 @citation
 
@@ -926,11 +926,11 @@ These sections cut through the same stacked adenines, A766 and A767 of 23S rRNA 
 
 @body
 
-![Simplified original comparison of glycine, alanine, valine, and tryptophan side-chain shapes](assets/lect22b-diff22/diff22-sidechains.svg)
+![Four amino acids at the same bond scale. Side-chain bonds are teal, including the fused five- and six-membered rings of tryptophan.](assets/lect22b-diff22/diff22-sidechains-ferrum.drawn.svg)
 
 @citation
 
-Original BIOL 301 teaching illustration; simplified schematic.
+BIOL 301 drawing from the [wwPDB Chemical Component Dictionary](https://www.wwpdb.org/data/ccd).
 
 === layout: one-panel
 

@@ -626,7 +626,7 @@ Compare B with A. More, less, or the same for activator binding, Pol II recruitm
 
 => appear
 
-Same activator binding. Lost Mediator contact → less Pol II recruitment → less new RNA.
+Same activator binding. Lost Mediator contact -> less Pol II recruitment -> less new RNA.
 
 @citation
 
@@ -663,7 +663,7 @@ Chromatin modifications can change DNA accessibility and affect transcription. T
 
 @body
 
-![DNA and pre-mRNA have exons 1, 2, and 3 in order. mRNA A joins 1–2–3. mRNA B skips exon 2, so exons 1 and 3 meet. Both messages have a 5′ cap and poly(A) tail.](assets/lect24c-euk_gene_expression_1/rna-exon-inclusion.drawn.svg)
+![DNA and pre-mRNA have exons 1, 2, and 3 in order. mRNA A joins 1-2-3. mRNA B skips exon 2, so exons 1 and 3 meet. Both messages have a 5&prime; cap and poly(A) tail.](assets/lect24c-euk_gene_expression_1/rna-exon-inclusion.drawn.svg)
 
 Which exon joins exon 1 in each mRNA?
 
@@ -808,8 +808,8 @@ Give 30 seconds to write one mechanism and 30 seconds to compare with a partner 
 
 @body
 
-- Different DNA access or regulators → different transcription from the same genes
-- Different processing → different mature RNAs
+- Different DNA access or regulators -> different transcription from the same genes
+- Different processing -> different mature RNAs
 - The samples show RNA abundance. The mechanism remains open.
 
 === layout: section
@@ -922,11 +922,11 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-![Five panels show chromatin becoming more open as regulatory proteins recruit remodeling factors and transcription machinery](assets/lect24c-euk_gene_expression_1/enhance24-chromatin-access.svg)
+![At left, spaced nucleosomes leave more DNA exposed. At right, closely packed nucleosomes make DNA less accessible on average.](assets/lect24c-euk_gene_expression_1/enhance24-chromatin-access.svg)
 
 @citation
 
-OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+BIOL 301 schematic. See [OpenStax, Biology 2e, section 16.3](https://openstax.org/books/biology-2e/pages/16-3-eukaryotic-epigenetic-gene-regulation).
 
 === layout: one-panel
 
@@ -974,7 +974,7 @@ Original BIOL 301 model by OpenAI Codex. Concept from OpenStax _Biology 2e_ (CC 
 
 @speaker-notes
 
-The cap forms early, so the pre-mRNA is already capped here. Follow the three exons from DNA into the pre-mRNA and then into the compact mature message. Cleavage creates a 3′ end where the poly(A) tail is added. The downstream RNA fragment separates. Splicing and 3′-end processing can overlap.
+The cap forms early, so the pre-mRNA is already capped here. Follow the three exons from DNA into the pre-mRNA and then into the compact mature message. Cleavage creates a 3&prime; end where the poly(A) tail is added. The downstream RNA fragment separates. Splicing and 3&prime;-end processing can overlap.
 
 === layout: reference
 
@@ -1004,7 +1004,7 @@ Cells can also regulate gene expression after transcription. Changes in RNA proc
 
 @image
 
-![A five-exon region of troponin T has blocks 1–2–3–4–5 in DNA and pre-mRNA. In the two mature mRNAs, this region contains joined blocks 1–2–3–5 or 1–2–4–5. Dots mark continuation on both sides.](assets/lect24c-euk_gene_expression_1/rna-troponin-splice-choice.drawn.svg)
+![A five-exon region of troponin T has blocks 1-2-3-4-5 in DNA and pre-mRNA. In the two mature mRNAs, this region contains joined blocks 1-2-3-5 or 1-2-4-5. Dots mark continuation on both sides.](assets/lect24c-euk_gene_expression_1/rna-troponin-splice-choice.drawn.svg)
 
 @caption
 
@@ -1016,7 +1016,7 @@ Original BIOL 301 artwork by OpenAI Codex. Exon choices from Watson et al., _Mol
 
 @speaker-notes
 
-Compare the 2–3 and 2–4 junctions. Blocks 3 and 4 are mutually exclusive in this example. The labels number blocks within the displayed region. The dots indicate flanking sequence beyond the model. Contrast this case with skipping one block on the earlier Alternative Splicing slide.
+Compare the 2-3 and 2-4 junctions. Blocks 3 and 4 are mutually exclusive in this example. The labels number blocks within the displayed region. The dots indicate flanking sequence beyond the model. Contrast this case with skipping one block on the earlier Alternative Splicing slide.
 
 === layout: one-panel
 
@@ -1112,9 +1112,9 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
 
 @body
 
-![Cuts A and B mark two cleavage sites on pre-mRNA aligned to a DNA map. Cleavage at A leaves a shorter exon 3. Cleavage at B retains the hatched segment. Both mRNAs receive a poly(A) tail at their new 3′ ends.](assets/lect24c-euk_gene_expression_1/rna-alternative-cleavage.drawn.svg)
+![Cuts A and B mark two cleavage sites on pre-mRNA aligned to a DNA map. Cleavage at A leaves a shorter exon 3. Cleavage at B retains the hatched segment. Both mRNAs receive a poly(A) tail at their new 3&prime; ends.](assets/lect24c-euk_gene_expression_1/rna-alternative-cleavage.drawn.svg)
 
-Both mRNAs retain exons 1–3. Cutting the pre-mRNA at A leaves less of exon 3.
+Both mRNAs retain exons 1-3. Cutting the pre-mRNA at A leaves less of exon 3.
 
 @citation
 
@@ -1122,7 +1122,7 @@ Original BIOL 301 model by OpenAI Codex. Concept from OpenStax _Biology 2e_ (CC 
 
 @speaker-notes
 
-Cuts A and B are marked on the pre-mRNA. The DNA map aligns the coordinates. Both products have the same 1–2 and 2–3 junctions. Ask which product retains the hatched segment. Cleavage at B keeps this region and creates a new 3′ end for addition of the tail.
+Cuts A and B are marked on the pre-mRNA. The DNA map aligns the coordinates. Both products have the same 1-2 and 2-3 junctions. Ask which product retains the hatched segment. Cleavage at B keeps this region and creates a new 3&prime; end for addition of the tail.
 
 === layout: one-panel
 
@@ -1130,7 +1130,7 @@ Cuts A and B are marked on the pre-mRNA. The DNA map aligns the coordinates. Bot
 
 @body
 
-![Start A is upstream of start B in exon 1. RNA A includes the hatched upstream region. RNA B starts after it. The two capped mRNAs keep exons 2 and 3 and share the same 3′ cleavage site.](assets/lect24c-euk_gene_expression_1/rna-alternative-start.drawn.svg)
+![Start A is upstream of start B in exon 1. RNA A includes the hatched upstream region. RNA B starts after it. The two capped mRNAs keep exons 2 and 3 and share the same 3&prime; cleavage site.](assets/lect24c-euk_gene_expression_1/rna-alternative-start.drawn.svg)
 
 Two transcription start sites produce different 5&prime; ends and the same downstream exon junctions.
 
@@ -1140,7 +1140,7 @@ Original BIOL 301 model by OpenAI Codex. Concept from OpenStax _Biology 2e_ (CC 
 
 @speaker-notes
 
-Follow each start flag on DNA to the first transcribed base and its cap on RNA. The longer 5′ segment of mRNA A was transcribed from upstream of start B. Both messages retain the same downstream junctions. The flags mark transcription start sites.
+Follow each start flag on DNA to the first transcribed base and its cap on RNA. The longer 5&prime; segment of mRNA A was transcribed from upstream of start B. Both messages retain the same downstream junctions. The flags mark transcription start sites.
 
 === layout: one-panel
 
@@ -1202,7 +1202,7 @@ Genes 1 and 4 share orange, blue, and green in that order. Gene 1 also has black
 
 @body
 
-- Same genome, different DNA access or regulators → different expression
+- Same genome, different DNA access or regulators -> different expression
 - Enhancer-bound activators can contact promoter machinery through Mediator and other proteins.
 - Regulation continues through RNA processing, translation, and protein turnover.
 - The puzzle uses activator matches. Real genes can have other controls.

@@ -43,7 +43,7 @@ At 11:00, bring back the question from 20B. Can a cell make a different product 
 
 @body
 
-![The six-exon CALCA pre-mRNA yields two messages. From 5′ to 3′, thyroid C cells join exons 1-2-3-4 and add a poly(A) tail. Neurons join exons 1-2-3-5-6 and add a poly(A) tail.](assets/lect20c-rna_processing/calca-exon-junctions.drawn.svg)
+![The six-exon CALCA pre-mRNA yields two messages. From 5&prime; to 3&prime;, thyroid C cells join exons 1-2-3-4 and add a poly(A) tail. Neurons join exons 1-2-3-5-6 and add a poly(A) tail.](assets/lect20c-rna_processing/calca-exon-junctions.drawn.svg)
 
 - *Neurons* &#8594; 3 joins 5, skipping exon 4
 - *Last exon* &#8594; 4 in thyroid C cells, 6 in neurons
@@ -91,7 +91,7 @@ Diagram: Neil R. Voss, CC BY 4.0.
 
 @left
 
-![Pre-mRNA with cap and poly(A) tail, with an intron marked for removal between retained exons.](assets/lect20c-rna_processing/proc20-15-end-modifications.svg)
+![Two views of the same transcript show it before and after end changes. The lower view adds a triangular 5-prime cap and a wavy 3-prime poly(A) tail. Both views retain the intron.](assets/lect20c-rna_processing/proc20-15-end-modifications.svg)
 
 @right
 
@@ -179,7 +179,7 @@ Give students 30 seconds to mark a region. Accept either UTR. The coding region 
 
 @body
 
-![In this pre-mRNA segment, Exon 1, the intron, and Exon 2 form one continuous 5′ to 3′ path. The intron has a splice site at each end and a branch A near its 3′ end. An snRNP contains snRNA and protein.](assets/lect20c-rna_processing/spliceosome-sites.drawn.svg)
+![In this pre-mRNA segment, Exon 1, the intron, and Exon 2 form one continuous 5&prime; to 3&prime; path. The intron has a splice site at each end and a branch A near its 3&prime; end. An snRNP contains snRNA and protein.](assets/lect20c-rna_processing/spliceosome-sites.drawn.svg)
 
 - *5&prime;* Exon 1 &#8594; intron &#8594; Exon 2 *3&prime;*
 - *snRNP* = snRNA + proteins. Other proteins join the spliceosome.
@@ -199,7 +199,7 @@ Trace the pre-mRNA segment left to right through both splice sites. The branch A
 
 @body
 
-![Exon 1 has a free 3′–OH after the first cut. The intron 5′ end joins branch A, creating a loop whose tail remains attached to Exon 2 at the 3′ splice site.](assets/lect20c-rna_processing/spliceosome-first-reaction.drawn.svg)
+![Exon 1 has a free 3&prime;-OH after the first cut. The intron 5&prime; end joins branch A, creating a loop whose tail remains attached to Exon 2 at the 3&prime; splice site.](assets/lect20c-rna_processing/spliceosome-first-reaction.drawn.svg)
 
 - The spliceosome brings branch A to the 5&prime; splice site.
 - Exon 1 separates. The intron's 5&prime; end bonds to branch A, forming a lariat.
@@ -210,7 +210,7 @@ Original BIOL 301 model by OpenAI Codex.
 
 @speaker-notes
 
-The spliceosome positions branch A near the 5&prime; splice site. Trace from the marked intron 5′ end around the loop back to branch A. The 2′–OH of branch A forms the new bond. Then follow the intron tail to its attachment at Exon 2. Point to the free 3′–OH of Exon 1 and ask students to follow it into the next reaction.
+The spliceosome positions branch A near the 5&prime; splice site. Trace from the marked intron 5&prime; end around the loop back to branch A. The 2&prime;-OH of branch A forms the new bond. Then follow the intron tail to its attachment at Exon 2. Point to the free 3&prime;-OH of Exon 1 and ask students to follow it into the next reaction.
 
 === layout: one-panel
 
@@ -219,7 +219,7 @@ The spliceosome positions branch A near the 5&prime; splice site. Trace from the
 
 @body
 
-![Exon 1 and Exon 2 touch at the 1–2 junction in the spliced RNA. The excised intron retains its loop at branch A and has a free 3′ tail.](assets/lect20c-rna_processing/spliceosome-products.drawn.svg)
+![Exon 1 and Exon 2 touch at the 1-2 junction in the spliced RNA. The excised intron retains its loop at branch A and has a free 3&prime; tail.](assets/lect20c-rna_processing/spliceosome-products.drawn.svg)
 
 - *3&prime; splice site* &#8594; Exon 1 joins Exon 2
 - *Intron lariat* &#8594; released. The cell can reuse spliceosome components.
@@ -230,7 +230,7 @@ Original BIOL 301 model by OpenAI Codex.
 
 @speaker-notes
 
-The free 3′–OH of Exon 1 attacks the 3′ splice site, joining the two exons and releasing the intron. Trace the retained RNA from 5′ to 3′. In the excised intron, show that the branch at A is still intact and the tail now has a free 3′ end.
+The free 3&prime;-OH of Exon 1 attacks the 3&prime; splice site, joining the two exons and releasing the intron. Trace the retained RNA from 5&prime; to 3&prime;. In the excised intron, show that the branch at A is still intact and the tail now has a free 3&prime; end.
 
 === layout: one-panel
 
@@ -375,7 +375,7 @@ Have students mark a shared feature, a splice choice, and a 3&prime; end choice 
 
 @body
 
-![One pre-mRNA has exons 1-2-3-4-5. From 5′ to 3′, the left mRNA contains exons 1-2-4-5 and the right mRNA contains exons 1-3-4-5.](assets/lect20c-rna_processing/compare-internal-exons.drawn.svg)
+![One pre-mRNA has exons 1-2-3-4-5. From 5&prime; to 3&prime;, the left mRNA contains exons 1-2-4-5 and the right mRNA contains exons 1-3-4-5.](assets/lect20c-rna_processing/compare-internal-exons.drawn.svg)
 
 Which exon did each message skip? What stays the same?
 

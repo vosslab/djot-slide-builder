@@ -1,1 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><rect width="900" height="520" rx="24" fill="white"/><style>text{font:600 21px Arial,Helvetica,sans-serif;fill:#243746}.s{font-size:17px;font-weight:400}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#17324d"/></marker></defs><path d="M138 245q8 -82 82 -82q82 0 82 82q0 82 -82 82q-82 0 -82 -82q-82 -82 0 -82z" fill="#d5eaf3" stroke="#2878a5" stroke-width="5"/><circle cx="220" cy="245" r="12" fill="#2878a5"/><circle cx="666" cy="245" r="94" fill="#e9c46a" opacity=".18" stroke="#e9c46a" stroke-width="5"/><circle cx="666" cy="245" r="23.5" fill="#e9c46a"/><path d="M300 245H550" stroke="#2a9d8f" stroke-width="8"/><path d="M550 220v50m0-50l-18-18m18 18l18-18" fill="none" stroke="#e9c46a" stroke-width="7"/><text x="220" y="370" text-anchor="middle" class="s">T cell + new receptor</text><text x="666" y="370" text-anchor="middle" class="s">surface marker</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 622 352" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Chimeric antigen receptor recognition</title>
+  <desc id="figure-description">A CAR anchored in the T-cell membrane directly binds a marker anchored in the target-cell membrane.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 9 4 0 8Z" fill="#19374a"/>
+    </marker>
+  </defs>
+  <g font-family="Liberation Sans, Arial, sans-serif" fill="#19374a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 100 C52 38 134 43 217 66 Q268 81 265 132 L255 190 Q262 214 240 240 Q148 307 28 259 L10 237Z" stroke="#478398" stroke-width="2.5" fill="#d7edf4" />
+    <path d="M612 100 C574 38 486 43 403 66 Q352 81 355 132 L365 190 Q358 214 380 240 Q472 307 592 259 L612 237Z" stroke="#b2674f" stroke-width="2.5" fill="#fae5d9" />
+    <path d="M72 121 C28 138 28 208 93 220 C156 223 173 152 118 124Z" stroke="#77a0af" stroke-width="2" fill="#b9d8e4" />
+    <path d="M550 120 C591 138 589 207 528 219 C472 220 450 152 504 125Z" stroke="#bf8979" stroke-width="2" fill="#efc7b7" />
+    <path d="M216 199 Q239 193 259 169 H289" stroke="#236b66" stroke-width="7" fill="none" />
+    <path d="M286 159 L306 168 287 181" stroke="#236b66" stroke-width="7" fill="none" />
+    <path d="M364 169 H329 L316 181 303 169 316 156 329 169" stroke="#a04a12" stroke-width="3" fill="#efba76" />
+    <text x="192" y="113" text-anchor="middle" font-size="21" font-weight="700">CAR</text>
+    <path d="M219 117 L275 155" stroke="#526c78" stroke-width="1.5" fill="none" />
+    <text x="467" y="93" text-anchor="middle" font-size="20" font-weight="700">Surface marker</text>
+    <path d="M447 103 L404 126 327 157" stroke="#526c78" stroke-width="1.5" fill="none" />
+    <text x="113" y="326" text-anchor="middle" font-size="22" font-weight="700">Engineered T cell</text>
+    <text x="506" y="326" text-anchor="middle" font-size="22" font-weight="700">Target cell</text>
+
+  </g>
+</svg>

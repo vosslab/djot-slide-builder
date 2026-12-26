@@ -1,1 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><rect width="900" height="520" rx="24" fill="white"/><style>text{font:600 21px Arial,Helvetica,sans-serif;fill:#243746}.s{font-size:17px;font-weight:400}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#17324d"/></marker></defs><rect x="35" y="45" width="390" height="420" rx="22" fill="#f2f6f8" stroke="#cddbe3" stroke-width="3"/><text x="230" y="90" text-anchor="middle" class="">same contact</text><path d="M89 240q8 -56 56 -56q56 0 56 56q0 56 -56 56q-56 0 -56 -56q-56 -56 0 -56z" fill="#d5eaf3" stroke="#2878a5" stroke-width="5"/><circle cx="145" cy="240" r="12" fill="#2878a5"/><circle cx="317" cy="240" r="59" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><circle cx="317" cy="240" r="14.75" fill="#e76f51"/><path d="M201 240h55" stroke="#7868a6" stroke-width="7"/><text x="230" y="334" text-anchor="middle" class="s">target recognized</text><path d="M200 282q50 38 100 0" stroke="#e76f51" stroke-width="7" fill="none"/><text x="230" y="391" text-anchor="middle" class="s">inhibitory signal</text><rect x="470" y="45" width="390" height="420" rx="22" fill="#f2f6f8" stroke="#cddbe3" stroke-width="3"/><text x="665" y="90" text-anchor="middle" class="">block restraint</text><path d="M524 240q8 -56 56 -56q56 0 56 56q0 56 -56 56q-56 0 -56 -56q-56 -56 0 -56z" fill="#d5eaf3" stroke="#2878a5" stroke-width="5"/><circle cx="580" cy="240" r="12" fill="#2878a5"/><circle cx="752" cy="240" r="59" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><circle cx="752" cy="240" r="14.75" fill="#e76f51"/><path d="M636 240h55" stroke="#7868a6" stroke-width="7"/><text x="665" y="334" text-anchor="middle" class="s">target recognized</text><path d="M635 282q50 38 100 0" stroke="#e76f51" stroke-width="5" fill="none" stroke-dasharray="8 8"/><path d="M640 277q20-22 38 0q-18 20-38 0" fill="#e9c46a" stroke="#17324d" stroke-width="3"/><text x="665" y="391" text-anchor="middle" class="s">signal reduced</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 932 380" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">PD-1 checkpoint and its blockade</title>
+  <desc id="figure-description">Tumor antigen recognition persists in both panels. In the first, tumor PD-L1 binds T-cell PD-1. In the second an anti&#8211;PD-1 antibody interrupts this contact and reduces inhibition.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 9 4 0 8Z" fill="#19374a"/>
+    </marker>
+  </defs>
+  <g font-family="Liberation Sans, Arial, sans-serif" fill="#19374a" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(10 16)">
+    <rect x="0" y="0" width="446" height="344" rx="12" fill="#f8fbfc" stroke="#c8dde4"/>
+    <text x="223" y="36" text-anchor="middle" font-size="23" font-weight="700">Checkpoint engaged</text>
+    <path d="M29 95 Q68 60 133 73 Q169 80 178 108 Q164 134 179 152 Q167 172 181 194 Q185 229 147 246 Q63 268 28 223Z" stroke="#478398" stroke-width="2.5" fill="#d7edf4" />
+    <path d="M417 95 Q378 60 313 73 Q277 80 268 108 Q282 134 267 152 Q279 172 265 194 Q261 229 299 246 Q383 268 418 223Z" stroke="#b2674f" stroke-width="2.5" fill="#fae5d9" />
+    <path d="M76 128 C37 133 39 193 82 199 C121 207 135 159 110 137Z" stroke="#77a0af" stroke-width="1.5" fill="#b9d8e4" />
+    <path d="M363 129 C402 138 406 188 370 201 C329 208 309 165 337 139Z" stroke="#bf8979" stroke-width="1.5" fill="#efc7b7" />
+    <text x="82" y="100" text-anchor="middle" font-size="18" font-weight="700">T cell</text>
+    <text x="362" y="100" text-anchor="middle" font-size="18" font-weight="700">Tumor cell</text>
+    <path d="M174 126 H206 L224 114 242 126 H274" stroke="#236b66" stroke-width="5" fill="none" />
+    <circle cx="224" cy="115" r="5" fill="#d79034" stroke="none" stroke-width="2"/>
+    <text x="224" y="71" text-anchor="middle" font-size="17" >Tumor target</text>
+    <path d="M224 81 V103" stroke="#526c78" stroke-width="1.5" fill="none" />
+    <path d="M174 188 H209 Q229 187 228 173" stroke="#913f72" stroke-width="4" fill="none" />
+    <path d="M270 188 H251 Q241 188 235 176" stroke="#913f72" stroke-width="4" fill="none" />
+    <text x="165" y="229" text-anchor="middle" font-size="17" >PD-1</text>
+    <path d="M182 215 L202 191" stroke="#526c78" stroke-width="1.4" fill="none" />
+    <text x="285" y="229" text-anchor="middle" font-size="17" >PD-L1</text>
+    <path d="M266 215 L251 191" stroke="#526c78" stroke-width="1.4" fill="none" />
+    <path d="M229 174 H235" stroke="#913f72" stroke-width="4" fill="none" />
+    <path d="M174 188 H121 M121 181 V195" stroke="#913f72" stroke-width="3" fill="none" />
+    <text x="223" y="313" text-anchor="middle" font-size="21" font-weight="700">Inhibitory signal</text>
+    </g>
+    <g transform="translate(476 16)">
+    <rect x="0" y="0" width="446" height="344" rx="12" fill="#f8fbfc" stroke="#c8dde4"/>
+    <text x="223" y="36" text-anchor="middle" font-size="23" font-weight="700">Checkpoint blocked</text>
+    <path d="M29 95 Q68 60 133 73 Q169 80 178 108 Q164 134 179 152 Q167 172 181 194 Q185 229 147 246 Q63 268 28 223Z" stroke="#478398" stroke-width="2.5" fill="#d7edf4" />
+    <path d="M417 95 Q378 60 313 73 Q277 80 268 108 Q282 134 267 152 Q279 172 265 194 Q261 229 299 246 Q383 268 418 223Z" stroke="#b2674f" stroke-width="2.5" fill="#fae5d9" />
+    <path d="M76 128 C37 133 39 193 82 199 C121 207 135 159 110 137Z" stroke="#77a0af" stroke-width="1.5" fill="#b9d8e4" />
+    <path d="M363 129 C402 138 406 188 370 201 C329 208 309 165 337 139Z" stroke="#bf8979" stroke-width="1.5" fill="#efc7b7" />
+    <text x="82" y="100" text-anchor="middle" font-size="18" font-weight="700">T cell</text>
+    <text x="362" y="100" text-anchor="middle" font-size="18" font-weight="700">Tumor cell</text>
+    <path d="M174 126 H206 L224 114 242 126 H274" stroke="#236b66" stroke-width="5" fill="none" />
+    <circle cx="224" cy="115" r="5" fill="#d79034" stroke="none" stroke-width="2"/>
+    <text x="224" y="71" text-anchor="middle" font-size="17" >Tumor target</text>
+    <path d="M224 81 V103" stroke="#526c78" stroke-width="1.5" fill="none" />
+    <path d="M174 188 H209 Q229 187 228 173" stroke="#913f72" stroke-width="4" fill="none" />
+    <path d="M270 188 H251 Q241 188 235 176" stroke="#913f72" stroke-width="4" fill="none" />
+    <text x="165" y="229" text-anchor="middle" font-size="17" >PD-1</text>
+    <path d="M182 215 L202 191" stroke="#526c78" stroke-width="1.4" fill="none" />
+    <text x="285" y="229" text-anchor="middle" font-size="17" >PD-L1</text>
+    <path d="M266 215 L251 191" stroke="#526c78" stroke-width="1.4" fill="none" />
+    <path d="M222 150 L229 161 238 152 M229 161 L224 175" stroke="#a04a12" stroke-width="5" fill="none" />
+    <text x="225" y="270" text-anchor="middle" font-size="16" fill="#a04a12">Anti&#8211;PD-1 antibody</text>
+    <path d="M225 250 V204 M225 202 V182" stroke="#a04a12" stroke-width="1.3" fill="none" stroke-dasharray="3 4"/>
+    <path d="M154 188 H120" stroke="#913f72" stroke-width="3" fill="none" stroke-dasharray="3 4"/>
+    <text x="223" y="313" text-anchor="middle" font-size="21" font-weight="700">Inhibition reduced</text>
+    </g>
+
+  </g>
+</svg>

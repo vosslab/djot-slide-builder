@@ -32,7 +32,7 @@ reveal with phosphate explanation.
 
 ### Active figure credits and new course artwork
 
-OpenStax Figures 2.22 and 2.23 appear on 03C:34 and 40 (earlier slides 18 and 29).
+03C:34 retains the OpenStax Figure 2.22 molecular models. On 03C:40, course Ferrum drawings show the four ring types from OpenStax Figure 2.23.
 The slides credit CC BY-NC-SA 4.0 and include the OpenStax free-access line.
 [OpenStax, *Biology 2e*, Section 2.3, Carbon](https://openstax.org/books/biology-2e/pages/2-3-carbon).
 The adipose-tissue micrograph on 03C:42 (earlier slide 24) is Ganimedes' *Tejido adiposo*,
@@ -41,7 +41,7 @@ magnification. [Wikimedia Commons source image](https://commons.wikimedia.org/wi
 
 The former pie-chart jokes on earlier slides 10-11 were original course drawings. The
 stereoisomer comparison, ATP diagrams, amino-acid formula, and other molecular SVGs
-are course drawings using RDKit or Ferrum as recorded in their figure source notes.
+use Ferrum-rendered structures. The molecular inputs are recorded in the BIOL 301 chemistry catalog. The phosphate-transfer activity uses schematic markers.
 
 The archived 2024 source `biol301/old/Current-Unit_1-Spring_2024/lect03c-ch04-carbon.pdf`
 provides concept and sequence context: pages 6-7 for carbon models and valence, pages 12-15, 20,
@@ -50,7 +50,7 @@ groups, pages 43-44 for ATP, and page 45 for amino-acid structure. Figure 4.7c's
 identifies L-alanine and D-alanine, their four substituents, formula C3H7NO2, and non-superimposable
 mirror relationship without assigning unsupported R/S labels.
 
-The current enantiomer comparison is an RDKit drawing in `assets/lect03c-ch04-carbon/enantiomer-pairs.drawn.svg` at 03C:18 (earlier slide 30). The adjacent teaching text describes both activity patterns. S-ibuprofen is more directly active against inflammation and pain, with some R-to-S conversion in the body. R-albuterol relaxes airway muscles, while S-albuterol is less active for that effect. [Ibuprofen review](https://pubmed.ncbi.nlm.nih.gov/2207301/) and [DailyMed albuterol label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=37c9da32-d2e0-35e0-e063-6394a90a1bba).
+The current enantiomer comparison is a Ferrum drawing in `assets/lect03c-ch04-carbon/enantiomer-pairs.drawn.svg` at 03C:18 (earlier slide 30). The adjacent teaching text describes both activity patterns. S-ibuprofen is more directly active against inflammation and pain, with some R-to-S conversion in the body. R-albuterol relaxes airway muscles, while S-albuterol is less active for that effect. [Ibuprofen review](https://pubmed.ncbi.nlm.nih.gov/2207301/) and [DailyMed albuterol label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=37c9da32-d2e0-35e0-e063-6394a90a1bba).
 The six-carbon question keeps its choices, timing, and reveal, and now states that hydrogen count, rings, and multiple bonds may vary; its speaker-note key gives the five C6H14 skeletons plus cyclohexane and benzene as examples.
 
 The C6H12O6 question now limits the answer to molecular mass: the formula alone does not establish

@@ -4,7 +4,7 @@
   <desc id="peaks-description">Two rows share a linear wavelength scale from 400 to 700 nanometers. Photosystem II reaction-center chlorophyll a has absorption peaks at 437 and 672 nanometers. The leaf action spectrum has a peak near 450 nanometers and its highest response from 600 to 625 nanometers. About 12 absorbed photons were needed per carbon dioxide molecule fixed at 450 nanometers and about 10 in the 600 to 625 nanometer band.</desc>
   <metadata>Original BIOL 301 course diagram. Reported values from Plants in Action 2e, section 1.2.2, as cited in lecture 13C, slide 3.</metadata>
 
-  <!-- Both data rows use x = 326 + 2.4 × (wavelength in nm − 400). -->
+  <!-- Both data rows use x = 326 + 2.4 &#215; (wavelength in nm &#8722; 400). -->
   <g id="peaks-wavelength-guides" fill="none" stroke="#CCCCCC"
      stroke-width="2" stroke-dasharray="5 5">
     <path d="M326 74V108 M326 148V200 M326 251V282
@@ -39,15 +39,15 @@
       </g>
       <g id="peaks-action-band" fill="#662500" text-anchor="middle">
         <text x="836" y="111" font-size="24">Highest response</text>
-        <text x="836" y="141" font-weight="700">600–625 nm</text>
+        <text x="836" y="141" font-weight="700">600&#8211;625 nm</text>
         <rect x="806" y="166" width="60" height="20" fill="#FFDFCC"
               stroke="#662500" stroke-width="3"/>
       </g>
       <g id="peaks-photon-count">
         <text x="20" y="217" font-size="24">Absorbed photons</text>
-        <text x="20" y="245" font-size="24">per CO₂ fixed</text>
-        <text x="446" y="237" text-anchor="middle" font-weight="700">≈12</text>
-        <text x="836" y="237" text-anchor="middle" font-weight="700">≈10</text>
+        <text x="20" y="245" font-size="24">per CO&#8322; fixed</text>
+        <text x="446" y="237" text-anchor="middle" font-weight="700">&#8776;12</text>
+        <text x="836" y="237" text-anchor="middle" font-weight="700">&#8776;10</text>
       </g>
     </g>
 

@@ -1,1 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="855" height="214" viewBox="47 113 855 214" role="img"><title>transmittance-method.drawn.svg</title><desc>Conceptual chlorophyll solution measurement: a prism separates wavelengths and a photodetector measures transmission, shown qualitatively higher for green than blue.</desc><style>text{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#183344}.label{font-size:22px}.small{font-size:17px}.title{font-size:25px;font-weight:700}.axis{stroke:#354b58;stroke-width:2;fill:none}.blue{stroke:#1769aa}.red{stroke:#c84535}.green{stroke:#25805b}.gold{stroke:#c08a00}</style><defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#354b58" /></marker></defs><path d="M60 170 L160 170 L125 235 L95 235Z" fill="#dde7ed" stroke="#354b58" stroke-width="3" /><text x="108" y="150" class="small" text-anchor="middle">white light</text><path d="M160 202 L300 202" stroke="#d0a000" stroke-width="5" /><text x="220" y="190" class="small" text-anchor="middle">prism</text><path d="M300 202 L460 135" stroke="#6455aa" stroke-width="4" /><path d="M300 202 L460 169" stroke="#246ab3" stroke-width="4" /><path d="M300 202 L460 203" stroke="#25805b" stroke-width="4" /><path d="M300 202 L460 237" stroke="#d6a500" stroke-width="4" /><path d="M300 202 L460 271" stroke="#d45535" stroke-width="4" /><rect x="450" y="145" width="170" height="170" rx="10" fill="#e7f0df" stroke="#397450" stroke-width="3" /><text x="535" y="225" class="label" text-anchor="middle">pigment</text><text x="535" y="253" class="label" text-anchor="middle">solution</text><path d="M620 135 L760 135" stroke="#6455aa" stroke-width="1.5" /><path d="M620 169 L760 169" stroke="#246ab3" stroke-width="1.5" /><path d="M620 203 L760 203" stroke="#25805b" stroke-width="4" /><path d="M620 237 L760 237" stroke="#d6a500" stroke-width="4" /><path d="M620 271 L760 271" stroke="#d45535" stroke-width="4" /><rect x="760" y="125" width="130" height="190" rx="12" fill="#f5f7f8" stroke="#354b58" stroke-width="3" /><text x="825" y="185" class="small" text-anchor="middle">photodetector</text><text x="825" y="214" class="small" text-anchor="middle">and meter</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 370" role="img" aria-labelledby="title desc">
+  <title id="title">Measuring transmitted light at one wavelength</title>
+  <desc id="desc">White light enters a prism and separates into different colors. A slit selects one wavelength to pass through a cuvette of pigment solution. A photodetector measures the transmitted beam.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#172e39"/>
+    </marker>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#176ba1"/>
+    </marker>
+    <marker id="red-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#a04424"/>
+    </marker>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
+    <g id="optical-path">
+      <path d="M43 171 H180" fill="none" stroke="#172e39" stroke-width="3" marker-end="url(#arrow)"/>
+      <path d="M50 171 H179" fill="none" stroke="#efd97e" stroke-width="6"/>
+      <path d="M181 225 L232 122 294 225Z" fill="#d9ebf3" stroke="#4c778e" stroke-width="2.8"/>
+      <path d="M191 171 L270 183" fill="none" stroke="#f3d479" stroke-width="3"/>
+      <path d="M270 183 L418 130" fill="none" stroke="#9c54a6" stroke-width="2.3"/>
+      <path d="M270 183 L418 147" fill="none" stroke="#366aa6" stroke-width="2.3"/>
+      <path d="M270 183 H850" fill="none" stroke="#26836b" stroke-width="3.7"/>
+      <path d="M270 183 L418 202" fill="none" stroke="#dd9a35" stroke-width="2.3"/>
+      <path d="M270 183 L418 222" fill="none" stroke="#b8543b" stroke-width="2.3"/>
+      <rect x="419" y="106" width="13" height="68" rx="8" fill="#263a48" stroke="none" stroke-width="2"/>
+      <rect x="419" y="192" width="13" height="54" rx="8" fill="#263a48" stroke="none" stroke-width="2"/>
+      <rect x="535" y="114" width="116" height="145" rx="8" fill="#d9e8e7" stroke="#436773" stroke-width="2.8"/>
+      <path d="M542 153 Q591 144 644 153 V250 H542Z" fill="#a7cc96" stroke="#557e63" stroke-width="1.9"/>
+      <path d="M433 183 H535" fill="none" stroke="#26836b" stroke-width="3.7"/>
+      <path d="M536 183 H648" fill="none" stroke="#276b53" stroke-width="3.1"/>
+      <path d="M651 183 H802" fill="none" stroke="#146d67" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <rect x="802" y="123" width="140" height="129" rx="13" fill="#dbe7ed" stroke="#436773" stroke-width="2.8"/>
+      <rect x="822" y="147" width="100" height="47" rx="8" fill="#fbfcf9" stroke="#627c89" stroke-width="2"/>
+      <text x="872" y="177" font-size="17" text-anchor="middle" font-weight="bold" fill="#172e39">Intensity</text>
+      <path d="M847 219 H897" fill="none" stroke="#7892a1" stroke-width="3"/>
+    </g>
+    <g id="method-labels">
+      <text x="95" y="121" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">White light</text>
+      <text x="228" y="286" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">Prism</text>
+      <text x="425" y="289" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">Selection slit</text>
+      <text x="593" y="309" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">Pigment solution</text>
+      <text x="872" y="287" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">Photodetector</text>
+      <text x="474" y="67" font-size="21" text-anchor="middle" font-weight="bold" fill="#146d67">Selected wavelength</text>
+      <path d="M474 76 V170" fill="none" stroke="#146d67" stroke-width="1.8"/>
+    </g>
+  </g>
+</svg>

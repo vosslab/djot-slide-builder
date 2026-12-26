@@ -1,17 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="479" viewBox="90 51 920 479" role="img" aria-labelledby="desc">
-  <title id="desc">A ribosome reads mRNA codons as tRNAs deliver amino acids</title>
-  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#20364C" stroke-linejoin="round">
-    <path d="M100 350H1000" stroke="#A84B4B" stroke-width="12"/>
-    <g font-family="Atkinson Hyperlegible Mono, monospace" font-size="23" text-anchor="middle">
-      <rect x="280" y="325" width="115" height="52" fill="#F4F8FA" stroke="#42657B" stroke-width="2"/><text x="337" y="359">AUG</text>
-      <rect x="395" y="325" width="115" height="52" fill="#F4F8FA" stroke="#42657B" stroke-width="2"/><text x="452" y="359">GGC</text>
-      <rect x="510" y="325" width="115" height="52" fill="#F4F8FA" stroke="#42657B" stroke-width="2"/><text x="567" y="359">UCU</text>
-    </g>
-    <path d="M230 260 C230 200 350 170 555 170 C760 170 880 200 880 260 L880 310 C880 330 820 342 555 342 C290 342 230 330 230 310Z" fill="#E8EDF0" stroke="#526B78" stroke-width="5"/>
-    <text x="555" y="235" text-anchor="middle" font-size="28" font-weight="700">Ribosome</text>
-    <path d="M360 295L320 180L285 140M470 295L450 170L450 125M610 295L650 180L690 145" fill="none" stroke="#2D7D7C" stroke-width="16" stroke-linecap="round"/>
-    <circle cx="450" cy="115" r="20" fill="#D18B4B"/><circle cx="470" cy="84" r="20" fill="#D18B4B"/><circle cx="690" cy="135" r="20" fill="#D18B4B"/>
-    <text x="337" y="395" text-anchor="middle" font-size="22">E site</text><text x="452" y="395" text-anchor="middle" font-size="22">P site</text><text x="567" y="395" text-anchor="middle" font-size="22">A site</text>
-    <path d="M285 100 C340 55 405 55 450 90" fill="none" stroke="#D18B4B" stroke-width="6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 624 329" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Ribosome during elongation</title>
+  <desc id="figure-description">Three marked groups on a strand run from 5&#8242; to 3&#8242;: AUG, GGC, and UCU. Three shapes carry no bead, two linked beads, or one bead respectively and display UAC, CCG, and AGA above the groups.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 9 4 0 8Z" fill="#19374a"/>
+    </marker>
+  </defs>
+  <g font-family="Liberation Sans, Arial, sans-serif" fill="#19374a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M87 186 C58 160 67 111 116 103 C143 71 195 80 219 89 C261 66 292 80 322 94 C359 71 415 78 437 101 C487 96 520 116 507 151 Q497 182 476 184 Q454 155 431 164 Q397 180 369 168 Q330 145 308 167 Q271 185 232 164 Q203 151 177 173 Q135 201 87 186Z" stroke="#687f8a" stroke-width="2.5" fill="#f7e4bb" />
+    <path d="M85 260 Q111 225 148 241 Q174 252 225 242 Q273 228 324 243 Q371 253 406 241 Q466 223 499 254 Q515 279 479 299 Q441 315 414 301 Q385 288 332 303 Q289 324 243 302 Q191 287 150 302 Q99 305 85 260Z" stroke="#39768a" stroke-width="2.5" fill="#d9edf3" />
+    <path d="M64 258 H563" stroke="#913f72" stroke-width="4" fill="none" />
+    <text x="43" y="264" text-anchor="middle" font-size="18" >5&#8242;</text>
+    <text x="584" y="264" text-anchor="middle" font-size="18" >3&#8242;</text>
+    <rect x="127" y="243" width="74" height="31" rx="5" fill="#fff0f5" stroke="#913f72"/>
+    <text x="164" y="264" text-anchor="middle" font-size="17" font-weight="700">AUG</text>
+    <text x="164" y="232" text-anchor="middle" font-size="16" font-weight="700" fill="#56788b">UAC</text>
+    <path d="M164 212 C136 201 149 182 167 171 Q182 160 181 139" stroke="#56788b" stroke-width="8" fill="none" />
+    <rect x="252" y="243" width="74" height="31" rx="5" fill="#fff0f5" stroke="#913f72"/>
+    <text x="289" y="264" text-anchor="middle" font-size="17" font-weight="700">GGC</text>
+    <text x="289" y="232" text-anchor="middle" font-size="16" font-weight="700" fill="#236b66">CCG</text>
+    <path d="M289 212 C261 201 274 182 292 171 Q307 160 306 139" stroke="#236b66" stroke-width="8" fill="none" />
+    <rect x="377" y="243" width="74" height="31" rx="5" fill="#fff0f5" stroke="#913f72"/>
+    <text x="414" y="264" text-anchor="middle" font-size="17" font-weight="700">UCU</text>
+    <text x="414" y="232" text-anchor="middle" font-size="16" font-weight="700" fill="#745285">AGA</text>
+    <path d="M414 212 C386 201 399 182 417 171 Q432 160 431 139" stroke="#745285" stroke-width="8" fill="none" />
+    <path d="M306 137 306 120" stroke="#a04a12" stroke-width="4" fill="none" />
+    <circle cx="306" cy="137" r="7" fill="#a04a12" stroke="none" stroke-width="2"/>
+    <circle cx="306" cy="120" r="7" fill="#a04a12" stroke="none" stroke-width="2"/>
+    <circle cx="431" cy="137" r="7" fill="#a04a12" stroke="none" stroke-width="2"/>
+    <text x="450" y="125" text-anchor="middle" font-size="16" >Ser</text>
+    <text x="274" y="114" text-anchor="end" font-size="16" >Met&#8211;Gly</text>
+    <text x="294" y="46" text-anchor="middle" font-size="26" font-weight="700">Ribosome during elongation</text>
+
   </g>
 </svg>

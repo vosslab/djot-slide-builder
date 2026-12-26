@@ -8,10 +8,12 @@ slide-builder repository root. Companion repositories are under `$HOME/nsh`.
 
 For figure replacement and source matching, see
 [IMAGE_REPLACEMENT_CHECKLIST.md](IMAGE_REPLACEMENT_CHECKLIST.md).
+Apply the [scientific illustration standard](SCIENTIFIC_ILLUSTRATION_STANDARD.md) to the
+generated or placed artwork.
 
 | Need | Tool | Best output |
 | --- | --- | --- |
-| Molecules, reactions, Fischer/Haworth projections | Ferrum Chemical Forge | CDML plus finished SVG |
+| Explicit 2D structures and reactions | Ferrum Chemical Forge Rust CLI | SVG from verified isomeric SMILES and the required projection |
 | Protein from PDB/mmCIF coordinates | goodsell-oxillustrate-rs | Editable SVG or WebP with scene JSON |
 | A protein motion aid | protein-structure-animator | Animated WebP plus inputs and command |
 | Enzymes, cells, membranes, and teaching schematics | svg-creative-tools | SVG recipe plus `.drawn.svg` |
@@ -23,28 +25,40 @@ vector artwork, and `.image.svg` when the SVG embeds raster artwork.
 
 ## Ferrum chemistry and sugars
 
-Ferrum draws explicit structures and reactions. The default executable is
-`$HOME/nsh/RUST/ferrum-chemical-forge/build/bin/ferrum`. Its `convert` route accepts declared
-molecular-interchange formats, while `coords` lays out a CDML document and `render` exports it. The
-standalone `haworth` command is narrower. It renders one supported closed direct-glycosidic Haworth
-structural SMILES as SVG. It does not generate a general set of monosaccharides. Ferrum does not
-overwrite an existing output, so make a fresh scratch directory for each run.
+Use verified isomeric SMILES (IsoSMILES) for explicit 2D chemistry, including structures placed
+inside published textbook figures. Generate the requested projection with a qualified CLI route
+and preserve the generated atom-and-bond geometry when composing each figure. Keep the source
+IsoSMILES, Ferrum version, and command so authors can regenerate the structure. Follow the
+[chemistry requirements](SCIENTIFIC_ILLUSTRATION_STANDARD.md#generate-explicit-2d-chemistry)
+for checking the molecule and projection.
 
-Only when creating new chemistry, if the default executable is absent, follow the installation
-requirements in `$HOME/nsh/RUST/ferrum-chemical-forge/docs/INSTALL.md`, run `./build.sh` from that
-repository root, and verify `build/bin/ferrum --version`. Alternatively, set `FERRUM` to an
-existing working executable.
+The default executable is `$HOME/nsh/RUST/ferrum-chemical-forge/build/bin/ferrum`. Ferrum preserves
+existing output files, so use a fresh scratch directory for each run.
 
-This ethanol example converts SMILES to CDML, lays out the molecule, and renders SVG:
+To build Ferrum for new chemistry work, follow that repository's `docs/INSTALL.md`, run
+`./build.sh` from its root, and verify `build/bin/ferrum --version`. In direct CLI examples,
+`FERRUM` is the shell variable for the executable path.
 
-```sh
-mkdir -p _temp
-out="$(mktemp -d "$PWD/_temp/ferrum.XXXXXX")"
-F="${FERRUM:-$HOME/nsh/RUST/ferrum-chemical-forge/build/bin/ferrum}"
-printf 'CCO\n' | "$F" convert - --from smiles --to cdml -o "$out/ethanol.cdml"
-"$F" coords "$out/ethanol.cdml" -o "$out/ethanol.coords.cdml"
-"$F" render "$out/ethanol.coords.cdml" -o "$out/ethanol.svg"
-```
+For ordinary 2D structures, use the [BIOL 301 Ferrum helper](../../biol301/chemistry/ferrum.py).
+It places the verified IsoSMILES with Ferrum's native Rust insertion API, checks the native stereo
+records, and uses the Rust CLI to validate and render the document. Inspect the final SVG for all
+expected bonds, including bonds to carbons shown without labels. The helper locates
+`build/bin/ferrum` and the matching `ferrum_chem` Python module under
+`$HOME/nsh/RUST/ferrum-chemical-forge`. Set `FERRUM_ROOT` to use a different Ferrum
+repository root.
+Keep lecture recipes and compound catalogs in the owning lecture's `chemistry/` folder. Shared
+rendering and composition use the [BIOL 301 chemistry guide](../../biol301/chemistry/README.md).
+
+Ferrum 26.12.0's generic `convert`, `coords`, and `render` workflow overlapped atom labels and
+clipped an ethanol drawing. It also collapsed tested tetrahedral epimers to identical layouts.
+The CLI has no general Fischer route. Its `haworth` command accepts restricted syntax for
+directly linked glycosidic rings. For standalone Haworth sugars, record verified IsoSMILES plus
+the sugar code, ring size, and anomer for the requested projection. For example, `ARLRDM`
+identifies D-glucose. The standalone sugar workflow awaits Ferrum support. Keep the intended
+molecular forms in [sugars.yaml](../../biol301/LECT04/chemistry/sugars.yaml) and check the requested view
+against the [glucose projection conventions](SCIENTIFIC_ILLUSTRATION_STANDARD.md#generate-explicit-2d-chemistry).
+See [ferrum_26_12_handoff.md](../active_plans/audits/ferrum_26_12_handoff.md) for reproducible
+CLI tests, expected stereochemistry, and priority course examples.
 
 Before rendering a reaction, name the net transformation and check the atom balance. For example,
 in phosphoglucose isomerase, glucose-6-phosphate and fructose-6-phosphate have the same formula.
@@ -63,48 +77,10 @@ source does not consume that file for exercise generation. Use Ferrum for suppor
 check each drawn or generated answer by hand for D/L, ring size, anomer, every OH direction,
 charges, and agreement with the stated key.
 
-For the water-properties quick question in LECT02, render its checked-in CDML directly. It is
-already laid out, so do not run `coords`. A fresh output directory makes the example rerunnable
-because Ferrum preserves existing files:
-
-```sh
-mkdir -p _temp/active_spring/recipe_checks
-out="$(mktemp -d "$PWD/_temp/active_spring/recipe_checks/ferrum-water.XXXXXX")"
-F="${FERRUM:-$HOME/nsh/RUST/ferrum-chemical-forge/build/bin/ferrum}"
-"$F" render biochem/LECT02/djot/assets/lect02b-ch2-water/quick_question.cdml \
-  -o "$out/quick_question.svg"
-rsvg-convert --width 900 --background-color white \
-  --output "$out/quick_question.png" "$out/quick_question.svg"
-```
-
-The glucose Fischer drawing in LECT08B is also a ready-to-use, composed SVG. Its exact-byte copies
-are [`LECT02 solubility_glucose.drawn.svg`](../../biochem/LECT02/djot/assets/lect02b-ch2-water/solubility_glucose.drawn.svg)
-and [`BIOL301 LECT02 solubility_glucose.drawn.svg`](../../biol301/LECT02/djot/assets/lect02c-ch03-water/solubility_glucose.drawn.svg).
-All three files have SHA-256
-`a920350072ec2ef56c9d8a3e61308cdb5c336692684e35a5f68843c7fea31336`. Keep the CDML source when
-a chemically editable projection is needed.
-
-Shipped examples include [Fischer D-fructose](../../biochem/LECT08/djot/assets/lect08b-carbs_1-monosaccharides/recovered_12.drawn.svg)
+Recovered lecture figures include arranged CDML sources for
+[Fischer D-fructose](../../biochem/LECT08/djot/assets/lect08b-carbs_1-monosaccharides/recovered_12.drawn.svg)
 and [Haworth glucose](../../biochem/LECT08/djot/assets/lect08b-carbs_1-monosaccharides/recovered_06.drawn.svg).
-Their CDML files are the editable structural sources. The `.drawn.svg` files are the composed
-figures. These known-good projections are already arranged, so validate and render them without
-running `coords`, which could change the projection layout. Preview each raw SVG with
-`rsvg-convert`:
-
-```sh
-F="${FERRUM:-$HOME/nsh/RUST/ferrum-chemical-forge/build/bin/ferrum}"
-mkdir -p _temp
-out="$(mktemp -d "$PWD/_temp/ferrum-projections.XXXXXX")"
-base=biochem/LECT08/djot/assets/lect08b-carbs_1-monosaccharides
-for id in recovered_12 recovered_06; do
-  "$F" validate "$base/$id.cdml" --level structural
-  "$F" render "$base/$id.cdml" -o "$out/$id.raw.svg"
-  rsvg-convert -b white -o "$out/$id.png" "$out/$id.raw.svg"
-done
-```
-
-`recovered_12` is D-fructose in Fischer form and `recovered_06` is D-glucose in Haworth form.
-Raw Ferrum renders may need the delivered SVG canvas and text treatment restored. See the
+The recovery history is in the
 [LECT08 development notes](../../biochem/LECT08/djot/SLIDE_DEVELOPMENT_NOTES.md).
 
 ## Protein structure images
@@ -149,12 +125,9 @@ scene=biol301/LECT09/djot/assets/lect09c-membranes_2/pump-8d3w.json
 illustrate="$HOME/nsh/RUST/goodsell-oxillustrate-rs/target/release/illustrate"
 "$illustrate" _temp/8D3W.cif --style vector --lighting flat --outlines depth \
   --keep-hidden --scene "$scene" --metadata "$out/8D3W.json" --output "$out/8D3W.svg"
-printf '%s  %s\n' \
-  abd3698341ca73e4de6cf37908f21dbc24a64ebfe8d82c6313ff2ae5e995f042 "$out/8D3W.svg" \
-  | shasum -a 256 -c -
 ```
 
-The hash is for `illustrate 26.12.0`. The vector style retains the editable disks, including
+The original recipe uses `illustrate 26.12.0`. The vector style retains the editable disks, including
 covered disks with `--keep-hidden`. The `goodsell` style produces raster output. The scene
 registers the membrane helices to 8D3U so the states share a view and scale. Combine colored
 disks by subunit and &alpha;3 lobe, close small gaps, and smooth the edges into editable curves.
@@ -301,8 +274,9 @@ Embed an accepted vector with a relative Djot path and useful alt text, for exam
 ```
 
 Use `.drawn.svg` for vector-only artwork and
-`.image.svg` when the SVG embeds raster artwork. Keep the editable source (CDML, drawing recipe,
-scene, or coordinate file) and provenance beside the asset or in the lecture development notes.
+`.image.svg` when the SVG embeds raster artwork. Keep the editable source (IsoSMILES and
+generation command, drawing recipe, scene, or coordinate file) and provenance beside the asset
+or in the lecture development notes.
 Use the tool's natural output for images. In ODP, keep authored slide text editable above
 transparent objects and slide objects movable; labels integral to a figure can remain in its image.
 

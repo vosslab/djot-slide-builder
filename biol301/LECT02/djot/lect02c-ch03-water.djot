@@ -657,7 +657,7 @@ Cory Zanker. [OpenStax, Biology 2e](https://openstax.org/books/biology-2e/pages/
 
 @left
 
-![Diagram of long, narrow tracheids and vessel elements. Both conduct water in xylem. The drawings are not to scale.](assets/lect02c-ch03-water/xylem-cell-types-original.drawn.svg)
+![In two xylem cutaways, water travels through paired wall pits between tapered tracheids and through a perforation plate between wider vessel elements.](assets/lect02c-ch03-water/xylem-cell-types-original.drawn.svg)
 
 @right
 
@@ -708,7 +708,7 @@ Water has an unusually [high specific heat]{color=red}. This is directly related
 
 @left
 
-![A schematic shows a small droplet on a support before cooling.](assets/lect02c-ch03-water/sample-cooling-original.drawn.svg)
+![A sample on a thin support can cool in two ways. Growing ice crystals can disrupt its structures. Glass-like ice can preserve them.](assets/lect02c-ch03-water/sample-cooling-original.drawn.svg)
 
 @right
 
@@ -928,7 +928,15 @@ Glucose and glycerol are polar; wax is mostly nonpolar; phosphatidylcholine has 
 
 @body
 
-![Original schematic shows water molecules moving through an aquaporin pore across a membrane](assets/lect02c-ch03-water/aquaporin-channel-original.drawn.svg)
+![Side cutaway of one aquaporin subunit. Blue water symbols line up in the narrow pore connecting the outside of the cell and the cytosol.](repo:biol301/LECT09/djot/assets/lect09c-membranes_2/aquaporin-single-pore.drawn.svg)
+
+@citation
+
+BIOL 301 model from bovine AQP1, Sui et al. (2001), [PDB 1J4N](https://www.rcsb.org/structure/1J4N).
+
+@speaker-notes
+
+Trace the pore from one side of the membrane to the other. Water molecules can pass in either direction. The narrow middle holds a single file of water molecules. The figure shows one subunit of a four-subunit channel, with a separate water pore in each subunit.
 
 === layout: one-panel
 

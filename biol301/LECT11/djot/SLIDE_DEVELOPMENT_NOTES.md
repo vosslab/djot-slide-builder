@@ -8,12 +8,15 @@
   [FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels).
 - **11B58 and 60.** The binding key and revised original BIOL 301
   [inhibitor-comparison.drawn.svg](assets/lect11b-enzymes/inhibitor-comparison.drawn.svg) use
-  *separate-site inhibition* for the pictured arrangement. 16C15 uses the same SVG via
-  `repo:`. The OpenStax reading presents a separate-site model under the noncompetitive
-  label. [OpenStax section 6.5](https://openstax.org/books/biology-2e/pages/6-5-enzymes).
+  *separate-site inhibition* for the pictured arrangement. The same generic enzyme contour
+  across all three panels lets students compare occupancy of the active site and the
+  separate pocket. 16C15 uses the same SVG via `repo:`. The OpenStax reading presents a
+  separate-site model under the noncompetitive label.
+  [OpenStax section 6.5](https://openstax.org/books/biology-2e/pages/6-5-enzymes).
 - **11B61.** The original BIOL 301 [inhibition-kinetics.drawn.svg](assets/lect11b-enzymes/inhibition-kinetics.drawn.svg)
-  uses ideal Michaelis-Menten curves. The control has a maximum rate of 100 &micro;M/min
-  and an apparent K<sub>m</sub> of 1 &micro;M. Both inhibitor curves approach 60 &micro;M/min.
+  uses ideal Michaelis-Menten curves. Explicit SVG stroke attributes restore the missing curves
+  and guides. The control has a maximum rate of 100 &micro;M/min and an apparent K<sub>m</sub>
+  of 1 &micro;M. Both inhibitor curves approach 60 &micro;M/min.
   The apparent K<sub>m</sub> is 1 &micro;M for pure noncompetitive inhibition and 2 &micro;M
   for the mixed example. Section 6.4 defines the pure case by equal inhibitor affinity for
   free enzyme and the enzyme-substrate complex. [IUB enzyme kinetics recommendations (1981)](https://iubmb.qmul.ac.uk/kinetics/ek4t6.html).
@@ -190,20 +193,13 @@
   from [section 7.2](https://openstax.org/books/biology-2e/pages/7-2-glycolysis). Both carry
   [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 - New course diagrams: `redox-leo.drawn.svg`, `sodium-chlorine-transfer.drawn.svg`, `isomerase-industry.drawn.svg`, `gap-energy-profile.drawn.svg`, and `thioester-coupling.drawn.svg` are original course drawings. They explain the redox mnemonic, ionic transfer, industry process, free-energy profile, and coupling, respectively; no third-party artwork is embedded. No license is claimed for a source concept alone.
-- The molecule practice at 11C24 and 97-102 uses original Ferrum drawings from exact SMILES
-  inputs. Editable CDML and added stereobonds record the inputs. The structures show near-neutral
-  carboxylates and phosphate oxyanions, the 1,3-bisphosphoglycerate acyl phosphate, and matching
-  alpha anomers. At 11C52, the original nicotine and FAD/FADH2 vectors use RDKit geometry.
-  The center NAD+/NADH panel is the [December 24 course drawing](#december-24-2026-course-artwork).
-  The two cofactor panels show their redox-active rings, with R marking the remainder of the
-  cofactor. PubChem CIDs identify chemical structures. The source-specific terms for the cached
-  records were unverified. [mol11-notes.md](assets/lect11c-glycolysis/mol11-notes.md).
-- The C2-O wedges in 2- and 3-phosphoglycerate show the (2R) configurations documented in
-  the local *Oxford Dictionary of Biochemistry and Molecular Biology* (2000) entries
-  "phosphoglycerate" and "phosphoglycerate mutase." The drawing instructions on 11C95 ask
-  students to infer omitted hydrogens on carbon and oxygen from bonds and charges. Alt text
-  describes the C2 wedges on 11C24, 97, 98, 100, and 101.
-  [mol11-notes.md](assets/lect11c-glycolysis/mol11-notes.md).
+- The practice at 11C24 and 97-102 uses the [verified glycolysis and redox structures](#verified-glycolysis-and-redox-structures).
+  The earlier matching drawings used manually added stereobonds. The original nicotine and
+  flavin panels used RDKit, and the earlier NAD panel marked the attachment point with R.
+- The (2R) configurations in 2- and 3-phosphoglycerate agree with the *Oxford Dictionary
+  of Biochemistry and Molecular Biology* (2000) entries "phosphoglycerate" and
+  "phosphoglycerate mutase." Students infer omitted hydrogens on carbon from bonds and charges.
+  [Molecule artwork notes](assets/lect11c-glycolysis/mol11-notes.md).
 - The nine former `openstax-stageNN-focus.image.svg` wrappers for steps 1-8 and 10 embedded
   Figures 7.8-7.9 on transparent canvases and overlaid step-specific focus rings. Their
   placements are retired. The local source files preserve OpenStax's textbook artwork under
@@ -316,6 +312,17 @@
   90 are retired. The former caspase panel used schematic states and referenced the PDB entries
   as context. The old assets and Spring 2024 lecture pages 71 and 73 document the teaching sequence.
 
+### Verified glycolysis and redox structures
+
+The 11C matching figures and 12B lettered cards share one Ferrum structure per compound.
+11C13 shows the full oxidized and reduced NAD structures, with the reactive ring highlighted.
+11C52 magnifies the nicotinamide and flavin groups from the complete molecules. The structures
+show the C4 hydrogens in NAD and the N1 and N5 hydrogens gained by FAD. The nicotine drawing
+shows the S stereocenter. The current structure records and recipe are listed in the
+[molecule artwork notes](assets/lect11c-glycolysis/mol11-notes.md).
+The former 11C13 figure came from OpenStax *Biology 2e*, Figure 7.3, CC BY-NC-SA 4.0.
+[OpenStax, *Biology 2e*, section 7.1](https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems).
+
 ### Glycolysis reactions and redox
 
 Steps 1-8 and 10 use original BIOL 301 course team figures in `assets/lect11c-glycolysis/`.
@@ -343,7 +350,7 @@ textbook reading credit for the sequence. [OpenStax, *Biology 2e*, section 7.2](
   teaching sequence. The current phase overviews, BPQ molecule prompt at 11C24, accounting
   feedback at 11C27, and the step 7 and 10 standard free-energy comparisons retain their own
   provenance above.
-- At 11C:52.2, `nad-nicotinamide-pair.drawn.svg` is an original BIOL 301 course team drawing.
+- The earlier 11C:52.2 image, `nad-nicotinamide-pair.drawn.svg`, is an original BIOL 301 course team drawing.
   Both nicotinamide rings have the carboxamide at C3. NAD+ gains a hydride at C4 and the ring
   nitrogen becomes neutral in NADH. Teal locates C4 and orange tracks the added hydrogen.
   OpenStax Figure 7.3 at 11C13 and the PubChem structure references in the molecule notes

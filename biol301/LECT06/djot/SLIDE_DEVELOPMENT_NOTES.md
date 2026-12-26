@@ -120,12 +120,32 @@ block, Thursday graph, slide numbers and original microscopy images stay in plac
   reach 40, yet C shows two peaks. Students revise or defend one answer (10 s).
 - **06C14.** Students correct a claim about the pollen rim. A bright edge against a dark
   background supports a claim about contrast. Ask what evidence would establish resolution.
-- **06C24.** Students decide what they can tell from spot count alone (15 s). Click for the
+- **06C24.** The course drawing shows the toy microscope's objective, stage, and light in
+  line, based on local reference `image_015.png`. Students decide what they can tell from
+  spot count alone (15 s). Click for the
   brightness readings. Have them explain which spot stands out more (10 s), then click to
   check. The toy spot rises 60 above background and each college spot rises 25. Only the
   college microscope resolves the pair. The independent exercise in
   [READ_CONTRAST.md](../../practice/READ_CONTRAST.md) changes the background and asks
   students to repair a lab report caption.
+- **06C27-30.** BIOL 301 equipment drawings show a conventional TEM with a side-entry
+  specimen holder, six numbered leaders along the electron path for the one-click label key,
+  and a researcher for scale beside a cryo-EM enclosure. The Titan Krios views compare the
+  closed enclosure with the open access bay that exposes the column and service lines.
+  Equipment concept references include local `image_016.jpg`, `image_018.png`, and
+  `image_019.png`, the [UW-Madison TEM demo](https://ceto.cryoem.wisc.edu/transmission_electron_microscopy_demo/),
+  and the [Institut Pasteur Titan Krios installation](https://www.pasteur.fr/en/whats-new/press-area/press-releases-and-press-kits/titan-krios-gives-institut-pasteur-closer-look-life).
+- **06C32.** The path schematic follows light upward to the eye, transmitted electrons downward
+  through a thin section to a detector, and electrons from the scanned surface to a side
+  detector in SEM. [OpenStax Biology 2e, section 4.1](https://openstax.org/books/biology-2e/pages/4-1-studying-cells).
+- **06C47-49.** Three views share a walled bacterial cell model. The full view labels the
+  capsule and appendages. The next view isolates the cell wall, plasma membrane, and nucleoid.
+  The unlabeled section supports the comparison with the separate *E. coli* surface SEM.
+  [OpenStax Biology 2e, section 4.2](https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells).
+- **06C54-55.** The same bilayer section labels both sides of the membrane, the phospholipid
+  heads and tails, the proteins, and an exterior carbohydrate chain. Students use the visible
+  opening through the integral protein to sketch the sodium route, then predict what happens
+  when it closes. [OpenStax Biology 2e, section 5.1](https://openstax.org/books/biology-2e/pages/5-1-components-and-structure).
 
 The BIOL 301 course team drew `contrast-and-resolution.drawn.svg` for 06C13. The fields and
 center traces model the sum of two equal circular Gaussian spots at -50 and +50 nm.
@@ -319,7 +339,7 @@ with a 150 nm separation and a 200 nm resolving limit.
   comparison. Campbell *Biology*, 12th ed., concept 6.2, "Comparing Prokaryotic and
   Eukaryotic Cells," supports the four shared features and the nuclear-envelope distinction.
 - At 55, the original bilayer figure supplies heads, tails, and a spanning protein. Say
-  before students sketch that the open channel is the only Na⁺ path in the model. Students
+  before students sketch that the open channel is the only Na&#x207A; path in the model. Students
   sketch both routes, then explain why closing the channel leaves oxygen diffusion intact.
   Use the time normally spent narrating the yeast surface image. Alberts et al., *Molecular Biology of the Cell*,
   5th ed. (2008), chapters 10 and 11, "The Lipid Bilayer" and "Principles of Membrane

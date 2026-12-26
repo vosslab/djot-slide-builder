@@ -1,10 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
-<title id="title">Toy microscope schematic</title><desc id="desc">An original, unlabelled schematic illustration of a toy microscope, used as a visual prompt rather than evidence about optical performance.</desc>
-<defs><style>.body{fill:#f4c74d;stroke:#233f54;stroke-width:12;stroke-linejoin:round}.part{fill:#d9e7ec;stroke:#233f54;stroke-width:10;stroke-linejoin:round}.line{fill:none;stroke:#233f54;stroke-width:12;stroke-linecap:round;stroke-linejoin:round}</style></defs>
-<rect width="1200" height="650" fill="#f4f8fa"/>
-<path class="body" d="M500 500h320l80 70H430z"/><path class="body" d="M520 490l75-205 90 18-54 203z"/>
-<path class="body" d="M576 272l-36-94 78-39 55 94z"/><rect class="part" x="526" y="107" width="66" height="110" rx="15" transform="rotate(-23 559 162)"/>
-<path class="line" d="M595 261l175 45M707 297l-15 70M695 366h145"/><rect class="part" x="676" y="359" width="210" height="31" rx="8"/>
-<rect class="part" x="749" y="383" width="44" height="52" rx="8"/><path d="M736 437h70l28 48H708z" fill="#ffe28a" stroke="#233f54" stroke-width="9"/>
-<circle cx="566" cy="324" r="32" fill="#d96d56" stroke="#233f54" stroke-width="9"/><circle cx="566" cy="324" r="11" fill="#f4f8fa"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="394" viewBox="48 23 280 394" role="img" aria-labelledby="title desc">
+  <title id="title">Monocular toy microscope</title>
+  <desc id="desc">A cast arm holds the tube and stage. The objective, slide opening and lamp share one axis. The focus wheel is on the arm.</desc>
+  <metadata>Original construction. Local toy reference image_015.png and OpenStax compound light microscope figure 4.2.</metadata>
+  <defs>
+    <linearGradient id="metal">
+      <stop offset="0.00" stop-color="#7f929e"/>
+      <stop offset="0.33" stop-color="#e5eced"/>
+      <stop offset="0.67" stop-color="#bdcbd1"/>
+      <stop offset="1.00" stop-color="#728693"/>
+    </linearGradient>
+    <linearGradient id="porcelain">
+      <stop offset="0.00" stop-color="#bdcdd0"/>
+      <stop offset="0.33" stop-color="#faf7e8"/>
+      <stop offset="0.67" stop-color="#e2e4d8"/>
+      <stop offset="1.00" stop-color="#a8b9bd"/>
+    </linearGradient>
+    <linearGradient id="graphite">
+      <stop offset="0.00" stop-color="#445663"/>
+      <stop offset="0.33" stop-color="#6e7f87"/>
+      <stop offset="0.67" stop-color="#425462"/>
+      <stop offset="1.00" stop-color="#283d48"/>
+    </linearGradient>
+    <linearGradient id="gold">
+      <stop offset="0.00" stop-color="#d38c31"/>
+      <stop offset="0.50" stop-color="#ffe19a"/>
+      <stop offset="1.00" stop-color="#efb94f"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g id="base">
+      <path d="M62 363Q64 355 81 348L224 315Q237 313 253 318L302 335Q311 341 306 350L295 365Q291 370 279 373L126 405Q109 409 96 404L65 391Q58 388 61 379Z" fill="#397580" stroke="#243b49" stroke-width="3"/>
+      <path d="M61 373Q61 364 78 359L230 325Q241 323 251 326L297 341Q306 345 294 350L130 390Q117 393 106 389Z" fill="#80b7ba" stroke="#243b49" stroke-width="3"/>
+    </g>
+    <g id="lamp">
+      <path d="M96 350a30 5.7 0 0 1 60 0v10a30 5.7 0 0 1 -60 0z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="126" cy="350" rx="30" ry="5.7" fill="#7a8d97" stroke="#243b49" stroke-width="2"/>
+      <ellipse cx="126" cy="348" rx="19" ry="5" fill="#fff2b4" stroke="#243b49" stroke-width="3"/>
+    </g>
+    <g id="cast-arm">
+      <path d="M210 337L216 292Q270 261 263 202Q258 168 222 141L208 131L219 100Q286 113 304 177Q326 256 265 299L264 328Q248 343 210 337Z" fill="#588c91" stroke="#243b49" stroke-width="3"/>
+      <path d="M201 337L207 287Q253 259 252 219Q253 175 202 145L192 139L204 107Q275 124 292 188Q307 246 252 290L251 330Q229 344 201 337Z" fill="#8ebdba" stroke="#243b49" stroke-width="3"/>
+    </g>
+    <g id="stage">
+      <path d="M78 261h142v11h-142z" fill="#4f6571" stroke="#243b49" stroke-width="3"/>
+      <path d="M220 261l27 -13v11l-27 13z" fill="#354854" stroke="#243b49" stroke-width="3"/>
+      <path d="M78 261l27 -13h142l-27 13z" fill="#91a1a9" stroke="#243b49" stroke-width="3"/>
+      <path d="M94 252L159 252L174 245L109 245Z" fill="#d8ede9" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="126" cy="251" rx="10" ry="3" fill="#d6bb69" stroke="#243b49" stroke-width="1"/>
+      <path d="M166 248l11 2 27-1" fill="none" stroke="#243b49" stroke-width="2"/>
+    </g>
+    <g id="focus">
+      <ellipse cx="223" cy="157" rx="26" ry="25" fill="#475c69" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="218" cy="159" rx="23" ry="24" fill="#f0b955" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="217" cy="159" rx="13" ry="14" fill="#f8d989" stroke="#243b49" stroke-width="2"/>
+    </g>
+    <g id="optical-tube">
+      <path d="M109 125Q111 115 125 108L172 81Q184 76 196 83L222 100Q227 117 208 131L159 158L144 161L117 148Z" fill="url(#gold)" stroke="#243b49" stroke-width="3"/>
+      <path d="M108 149a18 3.4 0 0 1 36 0v13a18 3.4 0 0 1 -36 0z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="126" cy="149" rx="18" ry="3.4" fill="#7a8d97" stroke="#243b49" stroke-width="2"/>
+      <path d="M109 159a17 3.2 0 0 1 34 0v42a17 3.2 0 0 1 -34 0z" fill="url(#metal)" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="126" cy="159" rx="17" ry="3.2" fill="#dbe6e8" stroke="#243b49" stroke-width="2"/>
+      <path d="M114 195a12 2.3 0 0 1 24 0v11a12 2.3 0 0 1 -24 0z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="126" cy="195" rx="12" ry="2.3" fill="#7a8d97" stroke="#243b49" stroke-width="2"/>
+      <path d="M147 119l24-17" fill="none" stroke="#fce3a9" stroke-width="4"/>
+    </g>
+    <g id="eyepiece">
+      <path d="M165 93l25-43 18 10-24 44z" fill="url(#metal)" stroke="#243b49" stroke-width="3"/>
+      <path d="M186 56l10-20q8-4 22 10l-9 21q-12 2-23-11Z" fill="#455966" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="207" cy="41" rx="12" ry="5" fill="#263b47" stroke="#243b49" stroke-width="2"/>
+    </g>
+  </g>
 </svg>

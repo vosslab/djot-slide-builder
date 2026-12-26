@@ -13,12 +13,12 @@
     <g id="sodium">
       <circle r="19.5" fill="#CEEBFD" stroke="#043E62" stroke-width="2.4" />
       <path d="M-11-10Q-9-14-4-15" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" />
-      <text y="6.7" text-anchor="middle" fill="#043E62" font-size="20">Na⁺</text>
+      <text y="6.7" text-anchor="middle" fill="#043E62" font-size="20">Na&#8314;</text>
     </g>
     <g id="potassium">
       <rect x="-17" y="-17" width="34" height="34" rx="4.2" fill="#FFFFFF" stroke="#004D3E" stroke-width="2.65" />
       <rect x="-13.5" y="-13.5" width="27" height="27" rx="2" fill="#CCFFF5" />
-      <text y="6.7" text-anchor="middle" fill="#004D3E" font-size="20">K⁺</text>
+      <text y="6.7" text-anchor="middle" fill="#004D3E" font-size="20">K&#8314;</text>
     </g>
     <path id="phosphate-form" d="M-15.5-8.5 0-17.7 15.5-8.5V8.5L0 17.7-15.5 8.5Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="2.15" />
     <g id="phosphate">

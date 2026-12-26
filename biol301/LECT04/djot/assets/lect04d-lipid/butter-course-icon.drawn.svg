@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="382" height="330" viewBox="209 74 382 330" role="img"><title>butter icon</title><desc>Original butter icon used to cue a solid fat at room temperature.</desc><style>text{font-family:Arial,sans-serif;fill:#213547}.label{font-size:25px;font-weight:600}.small{font-size:19px}.bond{stroke:#244c67;stroke-width:5;stroke-linecap:round;fill:none}.soft{fill:#e8f2f5;stroke:#244c67;stroke-width:4}.head{fill:#f1bd55;stroke:#744d16;stroke-width:3}.tail{stroke:#407d99;stroke-width:5;fill:none;stroke-linecap:round}</style><rect x="230" y="95" width="340" height="230" rx="28" fill="#f3d98d" stroke="#7c5d20" stroke-width="6"/><path d="M255 155 L545 155 M255 205 L545 205" stroke="#fff1be" stroke-width="12"/><text x="280" y="385" class="label">butter: solid fat</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="356" height="212" viewBox="0 0 356 212" role="img" aria-labelledby="title desc">
+  <title id="title">Butter</title>
+  <desc id="desc">A cut block of solid butter with flat cut faces and a slice line.</desc>
+  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
+    <g id="butter">
+      <path d="M41 129 108 167 333 113 269 87Z" fill="#293e40" opacity=".12"/>
+      <path d="M35 77 105 115 105 158 35 120Z" fill="#d1a853" stroke="#785324" stroke-width="3"/>
+      <path d="M105 115 321 63 321 106 105 158Z" fill="#edc971" stroke="#785324" stroke-width="3"/>
+      <path d="M35 77 250 25 321 63 105 115Z" fill="#f9e2a1" stroke="#785324" stroke-width="3"/>
+      <path d="m45 78 61 32 203-48M114 145l192-45" fill="none" stroke="#fff1c8" stroke-width="3"/>
+      <path d="M155 103 85 65M155 145v-42" fill="none" stroke="#ac8038" stroke-width="2"/>
+    </g>
+    <text x="178" y="202" text-anchor="middle" font-size="25" font-weight="600">Butter · solid fat</text>
+  </g>
+</svg>

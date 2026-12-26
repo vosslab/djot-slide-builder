@@ -18,6 +18,8 @@ See the [animation gallery](../ANIMATION_GALLERY.md) for motion examples.
 - [TABLE_AUTHORING_GUIDE.md](TABLE_AUTHORING_GUIDE.md): native table presets, local formatting, and recipes.
 - [RASTER_IMAGE_GUIDE.md](RASTER_IMAGE_GUIDE.md): source handling, resolution, trimming, and background removal.
 - [IMAGE_REPLACEMENT_CHECKLIST.md](IMAGE_REPLACEMENT_CHECKLIST.md): manager workflow, source matching, and review for replacement figures.
+- [SCIENTIFIC_ILLUSTRATION_STANDARD.md](SCIENTIFIC_ILLUSTRATION_STANDARD.md): scientific evidence,
+  vector geometry, explicit chemistry, sugar-code records, and review examples.
 - [BIOCHEMISTRY_IMAGE_TOOLS.md](BIOCHEMISTRY_IMAGE_TOOLS.md): molecular structures, sugar projections, PDB rendering, motion, and biology SVG tools.
 - [SVG_DIAGRAMS.md](SVG_DIAGRAMS.md): diagram composition, label options, and asset requirements.
 - [../SVG_REPAIR_BACKLOG.md](../SVG_REPAIR_BACKLOG.md): rejected LLM drawings, replacements, and repair targets.

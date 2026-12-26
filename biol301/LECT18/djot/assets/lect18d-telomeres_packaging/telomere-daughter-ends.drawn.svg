@@ -18,8 +18,8 @@
     <path id="pairs-middle" class="pair" d="M335 0v32 M365 0v32"/>
     <path id="pairs-long" class="pair" d="M395 0v32"/>
     <g id="left-ends" class="end" text-anchor="end">
-      <text x="59" y="7">5′</text>
-      <text x="59" y="39">3′</text>
+      <text x="59" y="7">5&#8242;</text>
+      <text x="59" y="39">3&#8242;</text>
     </g>
   </defs>
 
@@ -32,8 +32,8 @@
     <path class="g" d="M77 80H479"/>
     <path class="c" d="M77 112H408"/>
     <use href="#left-ends" y="80"/>
-    <text class="end" x="495" y="87">3′</text>
-    <text class="end" x="424" y="119">5′</text>
+    <text class="end" x="495" y="87">3&#8242;</text>
+    <text class="end" x="424" y="119">5&#8242;</text>
     <text class="label" x="77" y="147" fill="#603C00">C-rich</text>
     <path d="M416 63v-9h63v9" fill="none" stroke="#043E62" stroke-width="2"/>
     <text class="label" x="448" y="46" text-anchor="middle" fill="#043E62">Overhang</text>
@@ -53,21 +53,21 @@
     <path class="new" d="M84 289H404"/>
     <path class="c" d="M77 321H408"/>
     <use href="#left-ends" y="289"/>
-    <text class="end" x="424" y="296">3′</text>
-    <text class="end" x="424" y="328">5′</text>
+    <text class="end" x="424" y="296">3&#8242;</text>
+    <text class="end" x="424" y="328">5&#8242;</text>
     <path d="M408 342v10h71v-10" fill="none" stroke="#043E62" stroke-width="2"/>
     <text class="label" x="443.5" y="380" text-anchor="middle" fill="#043E62">Missing G repeats</text>
 
     <path d="M259 341v36 M252 369l7 8 7-8" fill="none" stroke="#666666" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <text class="label" x="77" y="406">5′ trimming exposes a 3′ overhang.</text>
+    <text class="label" x="77" y="406">5&#8242; trimming exposes a 3&#8242; overhang.</text>
     <use href="#pairs-short" y="430"/>
     <use href="#pairs-middle" y="430"/>
     <path class="g" d="M77 430H408"/>
     <path class="new" d="M84 430H404"/>
     <path class="c" d="M77 462H374"/>
     <use href="#left-ends" y="430"/>
-    <text class="end" x="424" y="437">3′</text>
-    <text class="end" x="390" y="469">5′</text>
+    <text class="end" x="424" y="437">3&#8242;</text>
+    <text class="end" x="390" y="469">5&#8242;</text>
   </g>
 
   <g id="lagging-daughter" transform="translate(592 0)">
@@ -79,8 +79,8 @@
     <path class="c" d="M77 321H317"/>
     <path class="new" d="M84 321H313"/>
     <use href="#left-ends" y="289"/>
-    <text class="end" x="495" y="296">3′</text>
-    <text class="end" x="332" y="328">5′</text>
+    <text class="end" x="495" y="296">3&#8242;</text>
+    <text class="end" x="332" y="328">5&#8242;</text>
     <path d="M317 344v10h91v-10" fill="none" stroke="#603C00" stroke-width="2"/>
     <text x="363" y="381" class="label" text-anchor="middle" fill="#603C00">Missing C repeats</text>
     <text x="408" y="420" class="label" text-anchor="middle">Old duplex boundary</text>

@@ -48,7 +48,7 @@
     </g>
 
     <g id="oxygen-lane">
-      <text x="297.5" y="38" font-size="34" font-weight="700" text-anchor="middle">O₂</text>
+      <text x="297.5" y="38" font-size="34" font-weight="700" text-anchor="middle">O&#8322;</text>
       <text x="297.5" y="73" font-size="26" fill="#666666" text-anchor="middle">Small, nonpolar</text>
       <use xlink:href="#oxygen" transform="translate(228 126) rotate(-19)"/>
       <use xlink:href="#oxygen" transform="translate(252 164) rotate(24)"/>
@@ -61,12 +61,12 @@
       <path d="M298 131 V334" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
       <path d="M298 131 V334" fill="none" stroke="#00775F" stroke-width="6" stroke-linecap="round"/>
       <path d="M286 330 H310 L298 352 Z" fill="#00775F" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" paint-order="stroke fill"/>
-      <text x="297.5" y="373" font-size="22" font-weight="700" fill="#00775F" text-anchor="middle">Net O₂ movement</text>
+      <text x="297.5" y="373" font-size="22" font-weight="700" fill="#00775F" text-anchor="middle">Net O&#8322; movement</text>
       <text x="297.5" y="421" font-size="29" font-weight="700" fill="#00775F" text-anchor="middle">Crosses readily</text>
     </g>
 
     <g id="water-lane">
-      <text x="544.5" y="38" font-size="34" font-weight="700" text-anchor="middle">H₂O</text>
+      <text x="544.5" y="38" font-size="34" font-weight="700" text-anchor="middle">H&#8322;O</text>
       <text x="544.5" y="73" font-size="26" fill="#666666" text-anchor="middle">Small, polar</text>
       <use xlink:href="#water" transform="translate(498 158) rotate(-21)"/>
       <use xlink:href="#water" transform="translate(580 141) rotate(9)"/>
@@ -92,7 +92,7 @@
     </g>
 
     <g id="sodium-lane">
-      <text x="1038.5" y="38" font-size="34" font-weight="700" text-anchor="middle">Na⁺</text>
+      <text x="1038.5" y="38" font-size="34" font-weight="700" text-anchor="middle">Na&#8314;</text>
       <text x="1038.5" y="73" font-size="26" fill="#666666" text-anchor="middle">Charged ion</text>
       <use xlink:href="#sodium" transform="translate(971 155)"/>
       <use xlink:href="#sodium" transform="translate(1039 132)"/>

@@ -1,1 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="622" viewBox="92 18 1000 622"><text x="300" y="70" font-family="Arial, sans-serif" font-size="38" font-weight="bold" text-anchor="middle" fill="#172b3a">Animal cells</text><text x="900" y="70" font-family="Arial, sans-serif" font-size="38" font-weight="bold" text-anchor="middle" fill="#172b3a">Plant cells</text><circle cx="230" cy="290" r="110" fill="#dcecf4" stroke="#28536b" stroke-width="7"/><circle cx="450" cy="290" r="110" fill="#dcecf4" stroke="#28536b" stroke-width="7"/><rect x="580" y="145" width="245" height="290" rx="18" fill="#cce0ad" stroke="#5d7547" stroke-width="6"/><rect x="820" y="145" width="245" height="290" rx="18" fill="#cce0ad" stroke="#5d7547" stroke-width="6"/><rect x="327" y="212" width="28" height="26" rx="10" fill="#d8742c" stroke="#172b3a" stroke-width="3"/><rect x="327" y="277" width="28" height="26" rx="10" fill="#d8742c" stroke="#172b3a" stroke-width="3"/><rect x="327" y="342" width="28" height="26" rx="10" fill="#d8742c" stroke="#172b3a" stroke-width="3"/><line x1="580" y1="145" x2="580" y2="435" stroke="#5d7547" stroke-width="12"/><line x1="820" y1="145" x2="820" y2="435" stroke="#5d7547" stroke-width="12"/><rect x="812" y="270" width="16" height="40" rx="8" fill="#7745a5" stroke="#172b3a" stroke-width="3"/><path d="M 355 205 l 28 -24 l 28 24 l -28 24 z" fill="#d8742c" stroke="#172b3a" stroke-width="3"/><path d="M 505 205 l 28 -24 l 28 24 l -28 24 z" fill="#7745a5" stroke="#172b3a" stroke-width="3"/><path d="M 355 375 l 28 -24 l 28 24 l -28 24 z" fill="#d8742c" stroke="#172b3a" stroke-width="3"/><path d="M 505 375 l 28 -24 l 28 24 l -28 24 z" fill="#7745a5" stroke="#172b3a" stroke-width="3"/><text x="340" y="520" font-family="Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle" fill="#172b3a">Gap junctions</text><text x="705" y="520" font-family="Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle" fill="#172b3a">Plasmodesma</text><text x="940" y="520" font-family="Arial, sans-serif" font-size="31" font-weight="bold" text-anchor="middle" fill="#172b3a">Cell-surface</text><text x="940" y="557" font-family="Arial, sans-serif" font-size="31" font-weight="bold" text-anchor="middle" fill="#172b3a">recognition</text><text x="340" y="610" font-family="Arial, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#172b3a">animal cells</text><text x="705" y="610" font-family="Arial, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#172b3a">plant cells</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1070 345" role="img" aria-labelledby="title desc">
+  <title id="title">Three forms of cell-to-cell contact</title>
+  <desc id="desc">A gap-junction channel joins animal-cell cytoplasms. A membrane-lined plasmodesma passes through adjoining plant walls. In a separate example, membrane-tethered proteins bind across the extracellular space.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#172e39"/>
+    </marker>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#176ba1"/>
+    </marker>
+    <marker id="red-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#a04424"/>
+    </marker>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
+    <g id="gap-junction">
+      <text x="180" y="46" font-size="26" text-anchor="middle" font-weight="bold" fill="#172e39">Gap junction</text>
+      <text x="180" y="78" font-size="20" text-anchor="middle" font-weight="normal" fill="#172e39">Animal cells</text>
+      <rect x="59" y="115" width="111" height="100" rx="18" fill="#dfedf1" stroke="#376775" stroke-width="2.8"/>
+      <rect x="190" y="115" width="111" height="100" rx="18" fill="#dfedf1" stroke="#376775" stroke-width="2.8"/>
+      <rect x="151" y="152" width="59" height="32" rx="7" fill="#328284" stroke="#205a61" stroke-width="2.5"/>
+      <rect x="150" y="160" width="61" height="16" rx="0" fill="#b9e7df" stroke="none" stroke-width="2"/>
+      <path d="M180 152 V160 M180 176 V184" fill="none" stroke="#205a61" stroke-width="2.2"/>
+      <path d="M120 168 H235" fill="none" stroke="#176ba1" stroke-width="3" marker-end="url(#blue-arrow)"/>
+      <text x="180" y="269" font-size="20" text-anchor="middle" font-weight="normal" fill="#172e39">Small molecules travel</text>
+      <text x="180" y="293" font-size="20" text-anchor="middle" font-weight="normal" fill="#172e39">between cytoplasms</text>
+    </g>
+    <g id="plasmodesma">
+      <text x="535" y="46" font-size="26" text-anchor="middle" font-weight="bold" fill="#172e39">Plasmodesma</text>
+      <text x="535" y="78" font-size="20" text-anchor="middle" font-weight="normal" fill="#172e39">Plant cells</text>
+      <rect x="408" y="109" width="254" height="112" rx="16" fill="#b5bc78" stroke="#676c40" stroke-width="2.5"/>
+      <rect x="419" y="120" width="98" height="90" rx="8" fill="#e5efbb" stroke="#486744" stroke-width="2.2"/>
+      <rect x="554" y="120" width="97" height="90" rx="8" fill="#e5efbb" stroke="#486744" stroke-width="2.2"/>
+      <path d="M535 110 V148 M535 186 V220" fill="none" stroke="#777b48" stroke-width="2"/>
+      <rect x="513" y="150" width="45" height="34" rx="0" fill="#e5efbb" stroke="none" stroke-width="2"/>
+      <path d="M516 150 H555 M516 184 H555" fill="none" stroke="#486744" stroke-width="2.5"/>
+      <path d="M501 179 H565" fill="none" stroke="#867758" stroke-width="4"/>
+      <path d="M470 162 H603" fill="none" stroke="#176ba1" stroke-width="3" marker-end="url(#blue-arrow)"/>
+      <text x="535" y="269" font-size="20" text-anchor="middle" font-weight="normal" fill="#172e39">A membrane-lined channel</text>
+      <text x="535" y="293" font-size="20" text-anchor="middle" font-weight="normal" fill="#172e39">crosses the cell walls</text>
+    </g>
+    <g id="surface-recognition">
+      <text x="889" y="46" font-size="26" text-anchor="middle" font-weight="bold" fill="#172e39">Surface recognition</text>
+      <text x="889" y="78" font-size="20" text-anchor="middle" font-weight="normal" fill="#172e39">Adjacent cells</text>
+      <rect x="754" y="115" width="117" height="100" rx="18" fill="#dfedf1" stroke="#376775" stroke-width="2.8"/>
+      <rect x="891" y="115" width="117" height="100" rx="18" fill="#dfedf1" stroke="#376775" stroke-width="2.8"/>
+      <path d="M862 161 H882 V152 L897 168 L882 183 V175 H862Z" fill="#c97d39" stroke="#845021" stroke-width="2"/>
+      <path d="M900 151 L886 151 L904 168 L887 185 H900 V177 H910 V159 H900Z" fill="#8f6b99" stroke="#5b4166" stroke-width="2"/>
+      <text x="886" y="269" font-size="20" text-anchor="middle" font-weight="normal" fill="#172e39">Surface proteins bind</text>
+      <text x="886" y="293" font-size="20" text-anchor="middle" font-weight="normal" fill="#172e39">across the space</text>
+    </g>
+    <path d="M358 84 V305 M713 84 V305" fill="none" stroke="#d4e0e2" stroke-width="2"/>
+  </g>
+</svg>

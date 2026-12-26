@@ -190,6 +190,10 @@ continues to apply where the figures are used in the new sequence.
 
 ### Active artwork credits
 
+- The 11 hidden glycolysis matching cards reuse the corresponding Ferrum structures from 11C.
+  Letters A-L identify the cards on slide 21. The exact charged forms and stereochemistry
+  are documented in the [11C molecule artwork notes](../../LECT11/djot/assets/lect11c-glycolysis/mol11-notes.md).
+
 - Current Djot source slide 11 uses the original BIOL 301 illustration
   [respiration-routes.drawn.svg](assets/lect12b-respiration/drawn/respiration-routes.drawn.svg).
   SHA-256 `f97fecc0d8d46ba993580e645e26c8885e4571243033b71d2794f199317c8079`.

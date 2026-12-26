@@ -1,57 +1,81 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-     width="1200" height="371" viewBox="0 0 1200 371"
-     role="img" aria-labelledby="title desc">
-  <title id="title">Substrate binding and two inhibitor binding arrangements</title>
-  <desc id="desc">The triangular substrate occupies the enzyme's notched active site in the
-  first panel. In the second panel, an active-site competitor blocks the same pocket.
-  In the third, the substrate occupies the active site while an inhibitor binds at a separate
-  pocket beneath the enzyme.</desc>
-  <metadata>Original BIOL 301 course schematic. Binding locations are schematic.</metadata>
+     width="1200" height="371" viewBox="0 0 1200 371" role="img" aria-labelledby="title desc">
+  <title id="title">Three binding arrangements on the same enzyme</title>
+  <desc id="desc">The substrate nests between two lobes. An active-site inhibitor occupies
+  that cleft in the middle view. In the right view a second kind of inhibitor occupies a
+  lower pocket while substrate remains bound in the cleft.</desc>
+  <metadata>Original BIOL 301 course illustration. Generic, schematic protein surfaces and
+  ligands. Shape and scale are illustrative. The three panels compare occupancy.</metadata>
   <defs>
-    <path id="enzyme" d="M19 84C19 44 55 23 96 23H222
-      C245 23 257 48 257 73V93L212 124L257 155V174
-      C257 201 234 224 201 224H152C152 201 129 201 129 224H89
-      C44 224 19 201 19 174Z"
-      fill="#CEEBFD" stroke="#076DAD" stroke-width="4.5" stroke-linejoin="round"/>
-    <path id="substrate" d="M218 124L267 91V157Z"
-      fill="#1AFFD1" stroke="#00775F" stroke-width="4.5" stroke-linejoin="round"/>
+    <g id="enzyme">
+      <path fill="#B0DCF5" stroke="#09577E" stroke-width="4" stroke-linejoin="round"
+        d="M252 73 C244 61 234 67 222 71 C207 76 204 66 189 69
+           C175 72 175 88 185 95 C194 102 200 103 206 115 C213 130 226 132 240 122
+           C254 115 267 127 265 141 C264 157 254 164 249 177
+           C243 194 226 197 213 202 C198 213 173 218 157 211
+           C146 207 140 205 130 206
+           C123 202 124 194 118 191 C111 186 103 190 101 198 C100 205 94 207 88 208
+           C67 218 51 207 41 195 C35 187 23 183 20 170
+           C15 153 23 144 18 130 C8 114 7 98 17 86
+           C23 79 29 77 32 65 C36 48 48 43 64 41
+           C79 39 87 24 106 25 C122 22 132 31 145 26
+           C162 15 181 11 197 21 C210 30 220 24 233 33
+           C248 40 256 55 252 73 Z"/>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path stroke="#6DADCD" stroke-width="3.4"
+          d="M33 91 C40 76 53 77 58 67 C62 60 65 55 77 54
+             M88 36 C105 30 117 44 133 41 C150 40 153 30 166 29
+             M224 47 C213 39 198 41 188 48 C176 55 167 53 160 61
+             M174 98 C178 108 187 110 190 122 C193 137 205 146 223 146
+             M243 157 C236 173 220 169 206 176 C191 184 178 184 166 178
+             M44 167 C47 183 64 186 70 191"/>
+        <path stroke="#DFEFF9" stroke-width="5.5"
+          d="M46 87 C51 79 58 82 66 73 M153 44 C163 38 170 35 177 36
+             M50 146 C45 137 49 129 42 121"/>
+      </g>
+    </g>
+    <path id="substrate" fill="#3CD9B0" stroke="#006956" stroke-width="3.6" stroke-linejoin="round"
+      d="M222 71 C207 76 204 66 189 69 C175 72 175 88 185 95
+         C194 102 200 103 206 115 C213 130 226 132 240 122
+         C244 114 243 106 236 100 C228 95 233 87 232 82 C232 75 228 72 222 71Z"/>
+    <path id="competitor" fill="#FFAA72" stroke="#9B410E" stroke-width="3.6" stroke-linejoin="round"
+      d="M222 71 C207 76 204 66 189 69 C175 72 175 88 185 95
+         C194 102 200 103 206 115 C213 130 226 132 240 122
+         C247 122 252 114 251 106 C251 100 246 93 241 91
+         C235 88 242 80 236 75 C231 70 226 75 222 71Z"/>
+    <path id="other-inhibitor" fill="#FFAA72" stroke="#9B410E" stroke-width="3.6" stroke-linejoin="round"
+      d="M130 206 C123 202 124 194 118 191 C111 186 103 190 101 198
+         C100 205 94 207 88 208 C82 213 87 222 95 224 C103 225 107 232 115 231
+         C125 230 126 223 132 218 C137 213 135 208 130 206Z"/>
   </defs>
-  <style>
-    text {font-family: "Atkinson Hyperlegible Next", sans-serif; fill: #222222;}
-    .title {font-size: 29px; font-weight: 700;}
-    .label {font-size: 26px; font-weight: 700;}
-    .leader {fill: none; stroke-width: 2.8; stroke-linecap: round;}
-  </style>
-  <g id="substrate-bound">
-    <text class="title" x="200" y="34" text-anchor="middle">Substrate binding</text>
-    <g transform="translate(37 57)">
+  <g id="substrate-bound" transform="translate(0 0)" font-family="Atkinson Hyperlegible Next, sans-serif" text-anchor="middle" fill="#222222">
+    <text x="200" y="37" font-size="31" font-weight="700">Substrate binding</text>
+    <g transform="translate(8 50) scale(1.22)">
       <use xlink:href="#enzyme"/>
       <use xlink:href="#substrate"/>
-      <path class="leader" d="M257 148l34 107" stroke="#00775F"/>
     </g>
-    <text class="label" x="327" y="339" text-anchor="middle">Substrate</text>
+    <path d="M300 175 L347 180 V295" fill="none" stroke="#455461" stroke-width="2.6" stroke-linejoin="round"/>
+    <text x="335" y="325" font-size="26" font-weight="700">Substrate</text>
   </g>
-  <g id="active-site-competitor">
-    <text class="title" x="600" y="34" text-anchor="middle">Active-site competition</text>
-    <g transform="translate(437 57)">
+  <g id="active-site-competitor" transform="translate(400 0)" font-family="Atkinson Hyperlegible Next, sans-serif" text-anchor="middle" fill="#222222">
+    <text x="200" y="37" font-size="31" font-weight="700">Active-site competition</text>
+    <g transform="translate(8 50) scale(1.22)">
       <use xlink:href="#enzyme"/>
-      <path d="M218 124L256 98H279V150H256Z"
-        fill="#FFAE80" stroke="#B74300" stroke-width="4.5" stroke-linejoin="round"/>
-      <path class="leader" d="M271 150l20 105" stroke="#B74300"/>
+      <use xlink:href="#competitor"/>
     </g>
-    <text class="label" x="727" y="339" text-anchor="middle">Inhibitor</text>
+    <path d="M313 175 L347 180 V295" fill="none" stroke="#455461" stroke-width="2.6" stroke-linejoin="round"/>
+    <text x="335" y="325" font-size="26" font-weight="700">Inhibitor</text>
   </g>
-  <g id="separate-site-inhibitor">
-    <text class="title" x="1000" y="34" text-anchor="middle">Separate-site inhibition</text>
-    <g transform="translate(837 57)">
+  <g id="separate-site-inhibitor" transform="translate(800 0)" font-family="Atkinson Hyperlegible Next, sans-serif" text-anchor="middle" fill="#222222">
+    <text x="200" y="37" font-size="31" font-weight="700">Separate-site inhibition</text>
+    <g transform="translate(8 50) scale(1.22)">
       <use xlink:href="#enzyme"/>
       <use xlink:href="#substrate"/>
-      <path d="M127 223C128 202 153 202 154 223L163 238L140 252L118 238Z"
-        fill="#FFAE80" stroke="#B74300" stroke-width="4.5" stroke-linejoin="round"/>
-      <path class="leader" d="M141 251v20" stroke="#B74300"/>
-      <path class="leader" d="M257 148l34 107" stroke="#00775F"/>
+      <use xlink:href="#other-inhibitor"/>
     </g>
-    <text class="label" x="978" y="355" text-anchor="middle">Inhibitor</text>
-    <text class="label" x="1127" y="339" text-anchor="middle">Substrate</text>
+    <path d="M300 175 L347 180 V295" fill="none" stroke="#455461" stroke-width="2.6" stroke-linejoin="round"/>
+    <text x="335" y="325" font-size="26" font-weight="700">Substrate</text>
+    <path d="M146 334 V342" fill="none" stroke="#455461" stroke-width="2.6"/>
+    <text x="146" y="366" font-size="26" font-weight="700">Inhibitor</text>
   </g>
 </svg>

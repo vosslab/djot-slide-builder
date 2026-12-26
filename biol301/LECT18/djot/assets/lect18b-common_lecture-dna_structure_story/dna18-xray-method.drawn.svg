@@ -1,20 +1,46 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="40 90 1120 410">
-  <rect width="1200" height="680" rx="28" fill="#f7f9fc" />
-  <g fill="#fff" stroke="#c4d0da" stroke-width="3">
-    <rect x="70" y="145" width="270" height="360" rx="18" /><rect x="465" y="145" width="270" height="360" rx="18" /><rect x="860" y="145" width="270" height="360" rx="18" />
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="303" viewBox="0 0 770 303" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">DNA fiber X-ray diffraction</title>
+  <desc id="figure-description">X-rays strike a vertically aligned fiber from the side. Scattered X-rays reach a detector, shown face-on, with an idealized X-shaped diffraction pattern.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#677c8c"/>
+    </marker>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+    <text x="130" y="55" font-size="27" fill="#24384b" text-anchor="middle" font-weight="700">Incident X-rays</text>
+    <text x="391" y="55" font-size="27" fill="#24384b" text-anchor="middle" font-weight="700">Aligned DNA fiber</text>
+    <text x="665" y="55" font-size="23" fill="#24384b" text-anchor="middle" font-weight="700">Diffraction record</text>
+    <path d="M64 142h315v36H64Z" fill="#f9e5aa" stroke="none" stroke-width="0" />
+    <path d="M68 160 L379 160" fill="none" stroke="#aa6310" stroke-width="3" />
+    <path d="M377 155l12 5-12 5Z" fill="#aa6310" stroke="#aa6310" stroke-width="1" />
+    <path d="M390 160 L620 87" fill="none" stroke="#bd8650" stroke-width="1.8" />
+    <path d="M390 160 L620 233" fill="none" stroke="#bd8650" stroke-width="1.8" />
+    <path d="M390 160 L620 160" fill="none" stroke="#bd8650" stroke-width="1.8" stroke-dasharray="5 5"/>
+    <rect x="600" y="77" width="132" height="167" rx="7" fill="#edf3f6" stroke="#677c8c" stroke-width="2"/>
+    <text x="665" y="282" font-size="22" fill="#496173" text-anchor="middle">Pattern schematic</text>
+    <text x="391" y="282" font-size="22" fill="#496173" text-anchor="middle">Fiber axis</text>
+    <path d="M366 97 q5 8 0 16t0 16t0 16t0 16t0 16t0 16t0 16t0 16" fill="none" stroke="#087768" stroke-width="2.7" />
+    <path d="M374 97 q5 8 0 16t0 16t0 16t0 16t0 16t0 16t0 16t0 16" fill="none" stroke="#087768" stroke-width="2.7" />
+    <path d="M382 97 q5 8 0 16t0 16t0 16t0 16t0 16t0 16t0 16t0 16" fill="none" stroke="#087768" stroke-width="2.7" />
+    <path d="M390 97 q5 8 0 16t0 16t0 16t0 16t0 16t0 16t0 16t0 16" fill="none" stroke="#087768" stroke-width="2.7" />
+    <path d="M398 97 q5 8 0 16t0 16t0 16t0 16t0 16t0 16t0 16t0 16" fill="none" stroke="#087768" stroke-width="2.7" />
+    <path d="M406 97 q5 8 0 16t0 16t0 16t0 16t0 16t0 16t0 16t0 16" fill="none" stroke="#087768" stroke-width="2.7" />
+    <path d="M414 97 q5 8 0 16t0 16t0 16t0 16t0 16t0 16t0 16t0 16" fill="none" stroke="#087768" stroke-width="2.7" />
+    <path d="M432 102v116 m-5 -111l5 -5 5 5 m-10 106l5 5 5 -5" fill="none" stroke="#677c8c" stroke-width="1.5" />
+    <ellipse cx="705.36" cy="112" rx="4.9" ry="2.5" fill="#24384b" stroke="none" stroke-width="2"/>
+    <ellipse cx="626.64" cy="112" rx="4.9" ry="2.5" fill="#24384b" stroke="none" stroke-width="2"/>
+    <ellipse cx="693.06" cy="127" rx="4.9" ry="2.5" fill="#24384b" stroke="none" stroke-width="2"/>
+    <ellipse cx="638.94" cy="127" rx="4.9" ry="2.5" fill="#24384b" stroke="none" stroke-width="2"/>
+    <ellipse cx="679.94" cy="143" rx="4.9" ry="2.5" fill="#24384b" stroke="none" stroke-width="2"/>
+    <ellipse cx="652.06" cy="143" rx="4.9" ry="2.5" fill="#24384b" stroke="none" stroke-width="2"/>
+    <ellipse cx="652.06" cy="177" rx="4.9" ry="2.5" fill="#24384b" stroke="none" stroke-width="2"/>
+    <ellipse cx="679.94" cy="177" rx="4.9" ry="2.5" fill="#24384b" stroke="none" stroke-width="2"/>
+    <ellipse cx="638.94" cy="193" rx="4.9" ry="2.5" fill="#24384b" stroke="none" stroke-width="2"/>
+    <ellipse cx="693.06" cy="193" rx="4.9" ry="2.5" fill="#24384b" stroke="none" stroke-width="2"/>
+    <ellipse cx="626.64" cy="208" rx="4.9" ry="2.5" fill="#24384b" stroke="none" stroke-width="2"/>
+    <ellipse cx="705.36" cy="208" rx="4.9" ry="2.5" fill="#24384b" stroke="none" stroke-width="2"/>
+    <ellipse cx="666" cy="160" rx="3.4" ry="3.4" fill="#24384b" stroke="none" stroke-width="2"/>
+    <ellipse cx="666" cy="103" rx="5" ry="2.5" fill="#24384b" stroke="none" stroke-width="2"/>
+    <ellipse cx="666" cy="217" rx="5" ry="2.5" fill="#24384b" stroke="none" stroke-width="2"/>
   </g>
-  <g fill="#0b7285" font-family="Arial, sans-serif" text-anchor="middle" font-size="25" font-weight="700">
-    <text x="205" y="205">ordered fiber</text><text x="600" y="205">X-ray beam</text><text x="995" y="205">diffraction record</text>
-  </g>
-  <path d="M130 285 C175 230 235 230 280 285 S340 340 315 395 S215 450 160 395 S120 340 130 285" fill="none" stroke="#0b7285" stroke-width="8" />
-  <path d="M130 285 C175 340 235 340 280 285 S340 230 315 175" fill="none" stroke="#c14953" stroke-width="8" />
-  <path d="M375 322 H445 M428 304 L446 322 L428 340 M770 322 H840 M823 304 L841 322 L823 340" stroke="#6f8495" stroke-width="4" fill="none" stroke-linejoin="round" />
-  <path d="M515 323 H690" stroke="#e0a42e" stroke-width="8" stroke-dasharray="18 12" />
-  <circle cx="600" cy="323" r="72" fill="#eaf2f7" stroke="#8ca2b2" stroke-width="3" />
-  <circle cx="600" cy="323" r="8" fill="#344657" />
-  <g stroke="#d45d4c" stroke-width="5"><path d="M548 271 L652 375 M652 271 L548 375" /></g>
-  <g fill="#344657" font-family="Arial, sans-serif" text-anchor="middle" font-size="20">
-    <text x="205" y="455">molecules aligned</text><text x="600" y="455">scattered rays</text><text x="995" y="455">pattern constrains shape</text>
-  </g>
-  </svg>
+</svg>

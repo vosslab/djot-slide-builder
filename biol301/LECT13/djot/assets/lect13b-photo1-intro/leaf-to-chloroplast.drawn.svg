@@ -1,10 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1228" height="446" viewBox="52 55 1228 446" role="img">
- <title>From leaf tissue to chloroplast</title><desc>Original schematic zooms from leaf cross section to a mesophyll cell and then to a chloroplast.</desc><g stroke="#375d48" stroke-width="5"><path d="M65 215 Q220 120 370 215 L345 400 Q210 445 90 400Z" fill="#a9d38f"/><path d="M88 235 Q210 175 347 235 L333 280 Q210 250 80 280Z" fill="#719c65"/><path d="M95 340 Q220 320 340 340 L333 382 Q210 405 90 378Z" fill="#719c65"/><ellipse cx="200" cy="310" rx="68" ry="38" fill="#d8e9c7"/></g>
- <path d="M370 310 H495" stroke="#526d65" stroke-width="6"/><path d="M477 294 L500 310 L477 326Z" fill="#526d65"/>
- <rect x="515" y="180" width="300" height="260" rx="70" fill="#cce6a8" stroke="#375d48" stroke-width="6"/><ellipse cx="665" cy="310" rx="98" ry="58" fill="#9dc75f" stroke="#3c6a3e" stroke-width="5"/><g fill="#397a45"><ellipse cx="610" cy="300" rx="13" ry="8"/><ellipse cx="637" cy="323" rx="13" ry="8"/><ellipse cx="667" cy="291" rx="13" ry="8"/><ellipse cx="696" cy="320" rx="13" ry="8"/><ellipse cx="720" cy="294" rx="13" ry="8"/></g>
- <path d="M815 310 H930" stroke="#526d65" stroke-width="6"/><path d="M912 294 L935 310 L912 326Z" fill="#526d65"/>
- <ellipse cx="1080" cy="310" rx="190" ry="120" fill="#b6d986" stroke="#3c6a3e" stroke-width="6"/><ellipse cx="1080" cy="310" rx="172" ry="102" fill="#d7edaa" stroke="#679b51" stroke-width="5"/>
- <g fill="#4c9a55" stroke="#286b3d" stroke-width="3"><rect x="985" y="275" width="85" height="24" rx="12"/><rect x="985" y="305" width="85" height="24" rx="12"/><rect x="1090" y="275" width="85" height="24" rx="12"/><rect x="1090" y="305" width="85" height="24" rx="12"/></g><path d="M1065 287 H1090 M1065 317 H1090" stroke="#286b3d" stroke-width="9"/>
- <g font-family="Arial,sans-serif" fill="#203b32" font-size="27" font-weight="600"><text x="92" y="85">leaf cross section</text><text x="560" y="120">mesophyll cell</text><text x="1000" y="145">chloroplast</text><text x="1010" y="485">thylakoid stacks</text><text x="78" y="478">mesophyll</text></g>
- <path d="M1050 462 L1035 345" stroke="#203b32" stroke-width="3"/><path d="M190 460 L200 350" stroke="#203b32" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 360" role="img" aria-labelledby="title desc">
+  <title id="title">From leaf section to chloroplast</title>
+  <desc id="desc">The first view identifies one palisade mesophyll cell. The enlarged cell has chloroplasts near its wall and a large central vacuole. The final enlargement shows the chloroplast envelope, stroma and thylakoid stacks.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#172e39"/>
+    </marker>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#176ba1"/>
+    </marker>
+    <marker id="red-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#a04424"/>
+    </marker><g id="palisade"><path d="M-24 -41 Q-12 -48 6 -46 Q25 -45 24 -23 L21 28 Q18 48 -3 47 Q-26 45 -24 23Z" fill="#9bc877" stroke="#35654e" stroke-width="1.7"/><ellipse cx="-15" cy="-25" rx="4.5" ry="7" fill="#538850" stroke="none" stroke-width="2"/><ellipse cx="15" cy="-16" rx="4.5" ry="7" fill="#538850" stroke="none" stroke-width="2"/><ellipse cx="-14" cy="4" rx="4.5" ry="7" fill="#538850" stroke="none" stroke-width="2"/><ellipse cx="13" cy="24" rx="4.5" ry="7" fill="#538850" stroke="none" stroke-width="2"/><ellipse cx="-7" cy="33" rx="4.5" ry="7" fill="#538850" stroke="none" stroke-width="2"/></g><g id="spongy"><path d="M-38 6 Q-45 -13 -23 -19 Q-8 -31 5 -17 Q18 -9 30 -17 Q45 -16 40 2 Q37 19 20 17 Q8 17 -3 26 Q-24 24 -24 15 Q-34 15 -38 6Z" fill="#b8d98d" stroke="#35654e" stroke-width="1.6"/><ellipse cx="-21" cy="2" rx="5" ry="3.5" fill="#548a51" stroke="none" stroke-width="2"/><ellipse cx="-7" cy="-12" rx="5" ry="3.5" fill="#548a51" stroke="none" stroke-width="2"/><ellipse cx="0" cy="13" rx="5" ry="3.5" fill="#548a51" stroke="none" stroke-width="2"/><ellipse cx="26" cy="1" rx="5" ry="3.5" fill="#548a51" stroke="none" stroke-width="2"/></g><g id="disc"><path d="M-56 0 A56 13 0 0 1 56 0 V11 A56 13 0 0 1 -56 11Z" fill="#53936e" stroke="#295b4a" stroke-width="2"/><ellipse cx="0" cy="0" rx="56" ry="13" fill="#9bc887" stroke="#295b4a" stroke-width="2"/></g><g id="stack"><use href="#disc" transform="translate(0 64)"/><use href="#disc" transform="translate(0 48)"/><use href="#disc" transform="translate(0 32)"/><use href="#disc" transform="translate(0 16)"/><use href="#disc" transform="translate(0 0)"/></g>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
+    <g id="leaf-section">
+      <path d="M31 136 Q151 109 272 132 L272 239 Q150 260 31 236Z" fill="#f1f5dc" stroke="#35654e" stroke-width="2"/>
+      <path d="M31 136 Q151 109 272 132 L272 147 Q151 127 31 150Z" fill="#a5c67f" stroke="#35654e" stroke-width="2"/>
+      <path d="M31 225 Q151 249 272 228 L272 239 Q151 260 31 236Z" fill="#a5c67f" stroke="#35654e" stroke-width="2"/>
+      <use href="#palisade" transform="translate(56 185) scale(.64)"/>
+      <use href="#palisade" transform="translate(92 180) scale(.64)"/>
+      <use href="#palisade" transform="translate(128 179) scale(.64)"/>
+      <use href="#palisade" transform="translate(164 178) scale(.64)"/>
+      <use href="#palisade" transform="translate(201 179) scale(.64)"/>
+      <use href="#palisade" transform="translate(241 184) scale(.64)"/>
+      <use href="#spongy" transform="translate(59 224) scale(.47)"/>
+      <use href="#spongy" transform="translate(100 214) scale(.47)"/>
+      <use href="#spongy" transform="translate(144 224) scale(.47)"/>
+      <use href="#spongy" transform="translate(195 215) scale(.47)"/>
+      <use href="#spongy" transform="translate(245 220) scale(.47)"/>
+      <rect x="147" y="146" width="34" height="64" rx="12" fill="none" stroke="#a04424" stroke-width="3"/>
+      <text x="151" y="77" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">Leaf section</text>
+      <text x="151" y="284" font-size="20" text-anchor="middle" font-weight="bold" fill="#172e39">Palisade mesophyll cell</text>
+      <path d="M154 261 L165 212" fill="none" stroke="#a04424" stroke-width="2"/>
+    </g>
+    <g id="mesophyll-cell">
+      <path d="M392 100 Q430 81 485 96 Q517 106 516 146 L513 237 Q503 277 460 273 L403 267 Q370 262 369 226 L372 142 Q374 117 392 100Z" fill="#d1e3a0" stroke="#35654e" stroke-width="4"/>
+      <path d="M400 107 Q447 87 489 104 Q506 114 507 147 L504 234 Q496 266 458 264 L408 260 Q379 253 378 224 L382 146 Q383 119 400 107Z" fill="#f3f7dc" stroke="#35654e" stroke-width="1.5"/>
+      <path d="M416 121 Q448 105 475 122 Q486 136 484 162 L481 225 Q476 251 451 249 L414 245 Q397 238 397 218 L401 147 Q402 132 416 121Z" fill="#e0efe9" stroke="#759793" stroke-width="1.4"/>
+      <ellipse cx="401" cy="117" rx="10" ry="5" fill="#6a9d54" stroke="#35654e" stroke-width="1.1"/>
+      <ellipse cx="456" cy="108" rx="9" ry="5" fill="#6a9d54" stroke="#35654e" stroke-width="1.1"/>
+      <ellipse cx="498" cy="144" rx="6" ry="11" fill="#6a9d54" stroke="#35654e" stroke-width="1.1"/>
+      <ellipse cx="495" cy="187" rx="6" ry="11" fill="#6a9d54" stroke="#35654e" stroke-width="1.1"/>
+      <ellipse cx="494" cy="219" rx="6" ry="9" fill="#6a9d54" stroke="#35654e" stroke-width="1.1"/>
+      <ellipse cx="483" cy="250" rx="11" ry="5" fill="#6a9d54" stroke="#35654e" stroke-width="1.1"/>
+      <ellipse cx="437" cy="253" rx="9" ry="5" fill="#6a9d54" stroke="#35654e" stroke-width="1.1"/>
+      <ellipse cx="388" cy="191" rx="6" ry="10" fill="#6a9d54" stroke="#35654e" stroke-width="1.1"/>
+      <ellipse cx="391" cy="151" rx="6" ry="10" fill="#6a9d54" stroke="#35654e" stroke-width="1.1"/>
+      <ellipse cx="495" cy="188" rx="13" ry="16" fill="none" stroke="#a04424" stroke-width="2.6"/>
+      <text x="444" y="55" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">Mesophyll cell</text>
+      <text x="440" y="183" font-size="16" text-anchor="middle" font-weight="normal" fill="#172e39">Vacuole</text>
+      <text x="444" y="315" font-size="20" text-anchor="middle" font-weight="bold" fill="#172e39">Chloroplast</text>
+      <path d="M487 297 L497 205" fill="none" stroke="#a04424" stroke-width="2"/>
+    </g>
+    <g id="chloroplast">
+      <ellipse cx="776" cy="185" rx="160" ry="96" fill="#bcdaa0" stroke="#35654e" stroke-width="3"/>
+      <ellipse cx="776" cy="185" rx="152" ry="88" fill="#eff2d6" stroke="#35654e" stroke-width="2"/>
+      <use href="#stack" transform="translate(696 161) scale(.68)"/>
+      <use href="#stack" transform="translate(779 147) scale(.7)"/>
+      <use href="#stack" transform="translate(861 175) scale(.68)"/>
+      <path d="M733 187 Q752 173 743 171 L745 177 Q751 178 735 194Z" fill="#679d70" stroke="#35654e" stroke-width="1.5"/>
+      <path d="M816 177 Q829 184 827 197 L827 204 Q828 195 816 186Z" fill="#679d70" stroke="#35654e" stroke-width="1.5"/>
+      <text x="776" y="55" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">Chloroplast</text>
+      <text x="781" y="253" font-size="21" text-anchor="middle" font-weight="normal" fill="#172e39">Stroma</text>
+      <text x="777" y="315" font-size="20" text-anchor="middle" font-weight="bold" fill="#172e39">Thylakoid stacks</text>
+      <path d="M811 298 L842 216" fill="none" stroke="#172e39" stroke-width="2"/>
+    </g>
+    <g id="enlargements">
+      <path d="M282 178 H350" fill="none" stroke="#a04424" stroke-width="3" marker-end="url(#red-arrow)"/>
+      <path d="M531 188 H595" fill="none" stroke="#a04424" stroke-width="3" marker-end="url(#red-arrow)"/>
+    </g>
+  </g>
 </svg>

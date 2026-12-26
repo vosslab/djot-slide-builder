@@ -9,8 +9,8 @@
 <text x="642" y="126" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="56" font-weight="700">A</text>
 <path d="M549 83v48" fill="none" stroke="#004D3E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M611 83v48" fill="none" stroke="#004D3E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="445" y="115" fill="#666666" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="27" font-weight="400">5′</text>
-<text x="715" y="115" fill="#666666" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="27" font-weight="400">3′</text>
+<text x="445" y="115" fill="#666666" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="27" font-weight="400">5&#8242;</text>
+<text x="715" y="115" fill="#666666" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="27" font-weight="400">3&#8242;</text>
 <path d="M580 154v42M190 196H970" fill="none" stroke="#004D3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M190 196v31" fill="none" stroke="#004D3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M184 217l6 10 6-10" fill="none" stroke="#004D3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -41,7 +41,7 @@
 <path d="M1001 262v48" fill="none" stroke="#004D3E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M48 418H1112" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="580" y="465" fill="#004D3E" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="30" font-weight="700">Code key</text>
-<text x="210" y="527" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="37" font-weight="400">CGA, CGG → Arg</text>
-<text x="580" y="527" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="37" font-weight="400">CAA → Gln</text>
-<text x="950" y="527" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="37" font-weight="400">UGA → Stop</text>
+<text x="210" y="527" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="37" font-weight="400">CGA, CGG &#8594; Arg</text>
+<text x="580" y="527" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="37" font-weight="400">CAA &#8594; Gln</text>
+<text x="950" y="527" fill="#333333" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="37" font-weight="400">UGA &#8594; Stop</text>
 </svg>

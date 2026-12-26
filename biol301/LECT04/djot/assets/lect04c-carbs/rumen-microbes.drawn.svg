@@ -1,4 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1075" height="513" viewBox="72 58 1075 513">
-<title>Microbes digest cellulose in ruminants</title><desc>Schematic illustration: microbial cellulase activity allows ruminants to use cellulose; the organisms are illustrative, not a micrograph.</desc>
-<style>text{font-family:Atkinson Hyperlegible Next, sans-serif;fill:#17324D}.label{font-size:30px;font-weight:600}.small{font-size:24px}.head{font-size:36px;font-weight:700}.line{fill:none;stroke:#17324D;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}</style>
-<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17324D"/></marker><marker id="arrg" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2D8063"/></marker></defs><text x="290" y="95" text-anchor="middle" class="head" fill="#3977A8">Ruminant digestive tract</text><text x="890" y="95" text-anchor="middle" class="head" fill="#2D8063">Cellulose-digesting microbes</text><ellipse cx="300" cy="330" rx="160" ry="110" fill="#F6E7C4" stroke="#D3952C" stroke-width="6"/><circle cx="160" cy="330" r="42" fill="white" stroke="#17324D" stroke-width="5"/><path d="M160 330 H85 M460 330 H560" class="line"/><text x="300" y="340" text-anchor="middle" class="head" fill="#17324D">rumen</text><text x="300" y="500" text-anchor="middle" class="small">microbial community</text><rect x="645" y="226" width="110" height="48" rx="24" fill="#DDEFE6" stroke="#2D8063" stroke-width="4" transform="rotate(-18 700 250)"/><circle cx="720" cy="250" r="6" fill="#2D8063" stroke="#2D8063" stroke-width="1"/><rect x="775" y="306" width="110" height="48" rx="24" fill="#DDEFE6" stroke="#2D8063" stroke-width="4" transform="rotate(-18 830 330)"/><circle cx="850" cy="330" r="6" fill="#2D8063" stroke="#2D8063" stroke-width="1"/><rect x="915" y="216" width="110" height="48" rx="24" fill="#DDEFE6" stroke="#2D8063" stroke-width="4" transform="rotate(-18 970 240)"/><circle cx="990" cy="240" r="6" fill="#2D8063" stroke="#2D8063" stroke-width="1"/><rect x="695" y="416" width="110" height="48" rx="24" fill="#DDEFE6" stroke="#2D8063" stroke-width="4" transform="rotate(-18 750 440)"/><circle cx="770" cy="440" r="6" fill="#2D8063" stroke="#2D8063" stroke-width="1"/><rect x="905" y="426" width="110" height="48" rx="24" fill="#DDEFE6" stroke="#2D8063" stroke-width="4" transform="rotate(-18 960 450)"/><circle cx="980" cy="450" r="6" fill="#2D8063" stroke="#2D8063" stroke-width="1"/><text x="850" y="560" text-anchor="middle" class="small" fill="#2D8063">microbes make cellulase</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="735" height="444" viewBox="0 0 735 444" role="img" aria-labelledby="title desc">
+  <title id="title">Microbes in a cow&#8217;s rumen</title>
+  <desc id="desc">A cow&#8217;s four stomach compartments are shown schematically. An inset enlarges the rumen contents, where a community of microbes breaks down plant cellulose.</desc>
+  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Anatomy reference: OpenStax Biology 2e, section 34.1, Digestive Systems. -->
+    <g id="ruminant-outline">
+      <path d="M70 124 98 118 126 130 148 105 174 85Q239 73 276 85L387 91Q459 82 482 114Q503 136 498 196L487 244 469 284 456 356H426L430 317 408 272 359 262 215 275 196 309 192 356H163l6-112-20-48-45-7-35-25Q56 141 70 124Z" fill="#ede6d9" stroke="#7c7163" stroke-width="3"/>
+      <path d="M480 112q33 22 31 80l-7 30" fill="none" stroke="#7c7163" stroke-width="4"/>
+      <path d="m104 127 15-14 20 18M80 154l23 5" fill="none" stroke="#7c7163" stroke-width="3"/>
+      <circle cx="115" cy="136" r="3" fill="#595148"/>
+    </g>
+    <g id="stomach-compartments" stroke="#72634a" stroke-width="3">
+      <path d="M114 156q56-1 124 35" fill="none" stroke="#947f69" stroke-width="11"/>
+      <path d="M236 174c8-26 34-42 67-39 62 0 99 22 97 57-1 33-33 56-77 57-45 0-71-5-84-30-11-17-8-30-3-45Z" fill="#d3e9d4"/>
+      <path d="M240 185q19 2 24 18t-13 29q-25 8-32-10-5-25 21-37Z" fill="#e6c482"/>
+      <path d="M280 229q12-17 32-12t17 25q-2 19-24 18-21 0-25-19Z" fill="#f0d9ab"/>
+      <path d="M318 246q27 12 49-8 11-7 17 3-4 22-38 30-29 3-34-9-2-7 6-16Z" fill="#e1b39f"/>
+    </g>
+    <text x="302" y="192" font-size="25" font-weight="650" text-anchor="middle">Rumen</text>
+    <path d="M367 159 503 117M390 217 503 302" fill="none" stroke="#426655" stroke-width="2"/>
+    <g id="rumen-inset">
+      <circle cx="600" cy="208" r="114" fill="#eef5e9" stroke="#426655" stroke-width="4"/>
+      <path d="M528 183 633 152 650 170 543 202ZM535 211l108-31 15 20-112 34Z" fill="#cda365" stroke="#7f6741" stroke-width="3"/>
+      <path d="m628 221 39 11-6 19-49-9m-6 13 32 23-12 11-34-21" fill="#cda365" stroke="#7f6741" stroke-width="3"/>
+      <g fill="#7bb7a4" stroke="#255e52" stroke-width="3">
+        <rect x="534" y="150" width="35" height="15" rx="7" transform="rotate(-19 552 157)"/>
+        <rect x="554" y="250" width="46" height="17" rx="8" transform="rotate(27 577 259)"/>
+        <rect x="649" y="208" width="34" height="15" rx="7" transform="rotate(-20 666 215)"/>
+        <ellipse cx="609" cy="127" rx="12" ry="9"/><ellipse cx="669" cy="169" rx="10" ry="7"/>
+      </g>
+    </g>
+    <text x="600" y="354" font-size="23" font-weight="600" text-anchor="middle">Plant fiber + microbes</text>
+    <text x="600" y="382" font-size="21" text-anchor="middle">Microbes digest cellulose</text>
+  </g>
+</svg>

@@ -1,1 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="14in" height="8.5in" viewBox="0 0 1400 850"><title>Yeast mating response and polarized cell growth</title><desc>&lt;text x="250" y="155" text-anchor="middle" class="label"&gt;Wild type + pheromone&lt;/text&gt;&lt;text x="700" y="155" text-anchor="middle" class="label"&gt;No Fus3&lt;/text&gt;&lt;text x="1150" y="155" text-anchor="middle" class="label"&gt;No formin&lt;/text&gt;&lt;ellipse cx="250" cy="420" rx="112" ry="140" fill="#e8f4e6" stroke="#4f8c62" stroke-width="7"/&gt;&lt;path d="M250 280 C240 215 255 190 295 165 C260 220 280 250 290 287" fill="#e8f4e6" stroke="#4f8c62" stroke-width="7"/&gt;&lt;ellipse cx="700" cy="420" rx="112" ry="140" fill="#f1f4f6" stroke="#52616b" stroke-width="7"/&gt;&lt;ellipse cx="1150" cy="420" rx="112" ry="140" fill="#f1f4f6" stroke="#52616b" stroke-width="7"/&gt;&lt;text x="250" y="650" text-anchor="middle" class="small"&gt;polarized shmoo projection&lt;/text&gt;&lt;text x="700" y="650" text-anchor="middle" class="small"&gt;signal relay cannot activate Fus3&lt;/text&gt;&lt;text x="1150" y="650" text-anchor="middle" class="small"&gt;actin cable assembly is impaired&lt;/text&gt;&lt;text x="700" y="750" text-anchor="middle" class="small"&gt;Schematic outcome model; not microscopy data.&lt;/text&gt;</desc><rect width="1400" height="850" fill="#ffffff"/><style>text{font-family:Arial,sans-serif;fill:#17324d}.label{font-size:34px;font-weight:700}.sub{font-size:27px}.small{font-size:23px}.arrow{stroke:#17324d;stroke-width:7;fill:none;marker-end:url(#a)}.cell{fill:#e9f4f4;stroke:#137c8b;stroke-width:7}.protein{fill:#f9d99c;stroke:#e18b32;stroke-width:6}</style><defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#17324d"/></marker></defs><text x="250" y="155" text-anchor="middle" class="label">Wild type + pheromone</text><text x="700" y="155" text-anchor="middle" class="label">No Fus3</text><text x="1150" y="155" text-anchor="middle" class="label">No formin</text><ellipse cx="250" cy="420" rx="112" ry="140" fill="#e8f4e6" stroke="#4f8c62" stroke-width="7"/><path d="M250 280 C240 215 255 190 295 165 C260 220 280 250 290 287" fill="#e8f4e6" stroke="#4f8c62" stroke-width="7"/><ellipse cx="700" cy="420" rx="112" ry="140" fill="#f1f4f6" stroke="#52616b" stroke-width="7"/><ellipse cx="1150" cy="420" rx="112" ry="140" fill="#f1f4f6" stroke="#52616b" stroke-width="7"/><text x="250" y="650" text-anchor="middle" class="small">polarized shmoo projection</text><text x="700" y="650" text-anchor="middle" class="small">signal relay cannot activate Fus3</text><text x="1150" y="650" text-anchor="middle" class="small">actin cable assembly is impaired</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 425" role="img" aria-labelledby="title desc">
+  <title id="title">Yeast cell polarization after pheromone</title>
+  <desc id="desc">Representative schematics compare wild type, cells lacking Fus3 kinase and cells lacking the formin Bni1. Wild type shows a broad mating projection. Mutant examples remain rounded and have defective polarized growth.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#172e39"/>
+    </marker>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#176ba1"/>
+    </marker>
+    <marker id="red-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#a04424"/>
+    </marker>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
+    <g id="wild-type">
+      <text x="170" y="66" font-size="28" text-anchor="middle" font-weight="bold" fill="#172e39">Wild type</text>
+      <path d="M88 246 C75 209 86 167 117 148 C134 138 148 134 157 115 C170 87 206 95 221 116 C229 126 229 144 228 164 C227 181 245 194 250 216 C260 263 217 304 174 303 C123 310 101 284 88 246Z" fill="#d3e5ce" stroke="#426d53" stroke-width="3"/>
+      <path d="M101 244 C90 210 100 178 125 159 Q157 144 167 120 Q181 100 204 115" fill="none" stroke="#eff7e7" stroke-width="4"/>
+      <text x="170" y="349" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">Mating projection</text>
+    </g>
+    <g id="fus3-mutant">
+      <text x="500" y="66" font-size="28" text-anchor="middle" font-weight="bold" fill="#172e39">No Fus3 kinase</text>
+      <ellipse cx="500" cy="217" rx="78" ry="84" fill="#e5eeef" stroke="#597682" stroke-width="3"/>
+      <path d="M439 236 C427 202 444 168 462 151" fill="none" stroke="#f6fbfb" stroke-width="4"/>
+      <text x="500" y="349" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">Polarized growth impaired</text>
+    </g>
+    <g id="bni1-mutant">
+      <text x="827" y="66" font-size="28" text-anchor="middle" font-weight="bold" fill="#172e39">No Bni1 formin</text>
+      <ellipse cx="827" cy="217" rx="82" ry="76" fill="#e5eeef" stroke="#597682" stroke-width="3"/>
+      <path d="M761 237 Q744 191 792 152" fill="none" stroke="#f6fbfb" stroke-width="4"/>
+      <text x="827" y="349" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">Polarized growth impaired</text>
+    </g>
+    <text x="500" y="401" font-size="21" text-anchor="middle" font-weight="normal" fill="#172e39">Representative cell shapes after pheromone treatment</text>
+  </g>
+</svg>

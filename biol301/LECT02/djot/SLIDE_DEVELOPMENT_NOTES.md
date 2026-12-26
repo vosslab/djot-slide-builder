@@ -195,10 +195,15 @@ ratio. Record the prompt and answer on different pages.
   Students can observe from the photo that the floating iceberg
   sits at the lake surface. Molecular spacing and insulation are explained separately.
 - **Hydration and water polarity**. The orientation, phase, polarity, ionization,
-  membrane, aquaporin, evaporation, and plant transport assets are original course drawings.
+  membrane, evaporation, and plant transport assets are original course drawings.
   The glucose Fischer projection uses Ferrum. Course provenance for the phase, polarity,
-  bilayer, aquaporin, evaporation, glucose, and ionization files is in the early-rights
+  bilayer, evaporation, glucose, and ionization files is in the early-rights
   production audit and the authored drawings in `_temp/biol301_refresh/public/`.
+- **Aquaporin**. Slide 58 reuses the [09C cutaway of bovine AQP1 chain A](../../LECT09/djot/assets/lect09c-membranes_2/aquaporin-single-pore.drawn.svg).
+  The protein profile and pore position follow the structure. Blue circles represent water;
+  the pore openings and symbol sizes are schematic. The original BIOL 301 model uses the
+  [CC0 coordinate data](https://www.wwpdb.org/about/usage-policies) deposited by
+  [Sui et al. (2001), PDB 1J4N](https://www.rcsb.org/structure/1J4N).
 - **Ideal buffer comparison**. [Original calculated SVG](assets/lect02c-ch03-water/buffer-comparison.drawn.svg)
   and adjacent [editable generator](assets/lect02c-ch03-water/buffer-comparison.py). The acidified
   unbuffered comparison begins at the same pH as the buffer. The plot is calculated for two

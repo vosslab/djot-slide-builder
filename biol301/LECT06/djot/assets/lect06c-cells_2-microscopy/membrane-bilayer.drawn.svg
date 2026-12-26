@@ -1,24 +1,120 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
-  <title id="title">Schematic plasma membrane bilayer</title>
-  <desc id="desc">An original cross-section schematic labels phospholipid heads and tails, an integral protein, a peripheral protein, and carbohydrate side chains. It is not a TEM.</desc>
-  <defs><style>.label{font-family:'Atkinson Hyperlegible Next',sans-serif;font-size:28px;font-weight:700;fill:#173044}.small{font-family:'Atkinson Hyperlegible Next',sans-serif;font-size:21px;fill:#405a69}.leader{fill:none;stroke:#173044;stroke-width:4;stroke-linecap:round}.head{fill:#65c1c9;stroke:#167784;stroke-width:3}.tail{stroke:#e3a73c;stroke-width:8;stroke-linecap:round}.protein{fill:#6f75b7;stroke:#3f477f;stroke-width:6}.carb{fill:#66b65c;stroke:#2f7538;stroke-width:3}</style></defs>
-  
-  <rect x="0" y="0" width="1200" height="700" fill="#ffffff"/>
-  <g id="outside"><rect x="55" y="122" width="1090" height="100" rx="22" fill="#e7f6fc"/><text x="85" y="180" class="label">Outside of cell</text></g>
-  <g id="bilayer" transform="translate(0,0)">
-    <rect x="55" y="222" width="1090" height="250" fill="#fff6df"/>
-    <g id="upper-phospholipids">
-      <circle cx="135" cy="248" r="22" class="head"/><circle cx="220" cy="248" r="22" class="head"/><circle cx="305" cy="248" r="22" class="head"/><circle cx="390" cy="248" r="22" class="head"/><circle cx="475" cy="248" r="22" class="head"/><circle cx="560" cy="248" r="22" class="head"/><circle cx="645" cy="248" r="22" class="head"/><circle cx="730" cy="248" r="22" class="head"/><circle cx="815" cy="248" r="22" class="head"/><circle cx="900" cy="248" r="22" class="head"/><circle cx="985" cy="248" r="22" class="head"/><circle cx="1070" cy="248" r="22" class="head"/>
-      <path d="M127 270v68m17-68v68M212 270v68m17-68v68M297 270v68m17-68v68M382 270v68m17-68v68M467 270v68m17-68v68M552 270v68m17-68v68M637 270v68m17-68v68M722 270v68m17-68v68M807 270v68m17-68v68M892 270v68m17-68v68M977 270v68m17-68v68M1062 270v68m17-68v68" class="tail"/>
-    </g>
-    <g id="lower-phospholipids">
-      <circle cx="135" cy="446" r="22" class="head"/><circle cx="220" cy="446" r="22" class="head"/><circle cx="305" cy="446" r="22" class="head"/><circle cx="390" cy="446" r="22" class="head"/><circle cx="475" cy="446" r="22" class="head"/><circle cx="560" cy="446" r="22" class="head"/><circle cx="645" cy="446" r="22" class="head"/><circle cx="730" cy="446" r="22" class="head"/><circle cx="815" cy="446" r="22" class="head"/><circle cx="900" cy="446" r="22" class="head"/><circle cx="985" cy="446" r="22" class="head"/><circle cx="1070" cy="446" r="22" class="head"/>
-      <path d="M127 424v-68m17 68v-68M212 424v-68m17 68v-68M297 424v-68m17 68v-68M382 424v-68m17 68v-68M467 424v-68m17 68v-68M552 424v-68m17 68v-68M637 424v-68m17 68v-68M722 424v-68m17 68v-68M807 424v-68m17 68v-68M892 424v-68m17 68v-68M977 424v-68m17 68v-68M1062 424v-68m17 68v-68" class="tail"/>
-    </g>
-    <rect id="integral-protein" x="520" y="228" width="105" height="238" rx="45" class="protein"/><path d="M561 260h23v170h-23z" fill="#c9d8ed"/>
-    <ellipse id="peripheral-protein" cx="840" cy="420" rx="60" ry="25" class="protein"/>
-    <g id="carbohydrate-chain"><path d="M940 226v-50l28-25 28 25 28-25" fill="none" stroke="#2f7538" stroke-width="7" stroke-linejoin="round"/><circle cx="940" cy="226" r="10" class="carb"/><circle cx="940" cy="176" r="10" class="carb"/><circle cx="968" cy="151" r="10" class="carb"/><circle cx="996" cy="176" r="10" class="carb"/><circle cx="1024" cy="151" r="10" class="carb"/></g>
-  </g>
-  <g id="inside"><rect x="55" y="472" width="1090" height="72" rx="22" fill="#f2eefb"/><text x="85" y="518" class="label">Inside of cell (cytosol)</text></g>
-  <g id="annotations"><path d="M307 248L307 150H490" class="leader"/><text x="505" y="159" class="label">Hydrophilic heads</text><path d="M432 345H285" class="leader"/><text x="72" y="353" class="label">Hydrophobic tails</text><path d="M570 360L700 540" class="leader"/><text x="625" y="578" class="label">Integral protein</text><path d="M840 420L900 540" class="leader"/><text x="848" y="618" class="label">Peripheral protein</text><path d="M996 150L1050 110" class="leader"/><text x="780" y="110" class="label">Carbohydrate side chain</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="810" height="445" viewBox="0 0 810 445" role="img" aria-labelledby="title description">
+<title id="title">Two leaflets and an open membrane channel</title>
+<desc id="description">In this section, lipid heads face water and paired tails face inward. A branched carbohydrate chain attaches to an outer-leaflet lipid. A peripheral protein contacts the cytosolic surface. An integral channel surrounds an open route across the bilayer.</desc>
+<metadata>Original BIOL 301 teaching illustration. Orthographic section, dimensions schematic. Concept reference: OpenStax Biology 2e, section 5.1, https://openstax.org/books/biology-2e/pages/5-1-components-and-structure.</metadata>
+<style>
+text { font-family: "Atkinson Hyperlegible Next",Arial,sans-serif; font-size: 25px; font-weight: 650; fill: #183644 }
+.leader { fill: none; stroke: #354e58; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round }
+</style>
+<defs>
+ <g id="phospholipid" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M-3 4 Q-5 15 -3 24 L-4 45 M3 4 Q5 13 4 23 L9 31 L7 44" fill="none" stroke="#ae7841" stroke-width="3.8"/>
+  <circle r="7.6" fill="#77c0b8" stroke="#286760" stroke-width="2"/>
+ </g>
+</defs>
+<path id="hydrophobic-core" d="M30 183H463V294H30Z M610 183H782V294H610Z" fill="#faf0dd"/>
+<g id="extracellular-leaflet">
+<use xlink:href="#phospholipid" transform="translate(38 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(55 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(72 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(89 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(106 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(123 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(140 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(157 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(174 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(191 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(208 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(225 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(242 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(259 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(276 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(293 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(310 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(327 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(344 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(361 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(378 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(395 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(412 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(429 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(446 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(463 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(614 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(631 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(648 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(665 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(682 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(699 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(716 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(733 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(750 187) rotate(0)"/>
+<use xlink:href="#phospholipid" transform="translate(767 187) rotate(0)"/>
+</g>
+<g id="cytoplasmic-leaflet">
+<use xlink:href="#phospholipid" transform="translate(38 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(55 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(72 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(89 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(106 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(123 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(140 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(157 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(174 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(191 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(208 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(225 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(242 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(259 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(276 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(293 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(310 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(327 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(344 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(361 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(378 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(395 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(412 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(429 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(446 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(463 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(614 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(631 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(648 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(665 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(682 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(699 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(716 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(733 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(750 291) rotate(180)"/>
+<use xlink:href="#phospholipid" transform="translate(767 291) rotate(180)"/>
+</g>
+<g id="channel-in-section" fill="#ae9acb" stroke="#59456f" stroke-width="3.2" stroke-linejoin="round">
+ <path d="M473 163 C454 164 448 179 455 193 C463 211 464 225 459 248 C457 262 447 286 454 302 C462 320 482 318 494 311 C503 306 510 301 519 302 C521 277 526 261 527 237 C528 211 518 183 503 174 Q487 161 473 163Z"/>
+ <path d="M600 162 C618 162 626 182 617 201 C608 222 610 248 616 266 C623 284 626 304 611 313 C592 325 573 309 556 307 C558 285 549 263 549 240 C547 217 552 187 567 175 Q584 159 600 162Z"/>
+</g>
+<g id="carbohydrate-on-outer-lipid" stroke="#497840" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M242 180 L242 160 L227 146 L228 127 M242 160 L260 146 L269 129" fill="none" stroke-width="4"/>
+ <g fill="#b3cf82" stroke-width="2.3">
+  <circle cx="242" cy="160" r="6"/><circle cx="227" cy="146" r="6"/><circle cx="228" cy="127" r="6"/>
+  <circle cx="260" cy="146" r="6"/><circle cx="269" cy="129" r="6"/>
+ </g>
+</g>
+<path id="peripheral-protein" d="M277 305 C284 298 290 299 298 299 C308 299 310 303 321 299 C333 294 341 299 347 305 C354 315 347 325 336 328 C327 332 323 342 307 339 C293 338 292 329 284 327 C273 324 269 314 277 305Z" fill="#dfac84" stroke="#895c40" stroke-width="3"/>
+<g id="orientation" fill="#3b6573" font-family="Arial,sans-serif">
+ <text x="27" y="35" style="font-weight:500;fill:#3b6573">Outside cell</text>
+ <text x="27" y="427" style="font-weight:500;fill:#3b6573">Cytosol</text>
+</g>
+<path class="leader" d="M102 113 V144 L106 178"/>
+<text x="39" y="102" text-anchor="start">Hydrophilic head</text>
+<path class="leader" d="M328 82 V98 L275 126"/>
+<text x="329" y="72" text-anchor="middle">Carbohydrate chain</text>
+<path class="leader" d="M560 114 L542 132 L539 179"/>
+<text x="564" y="105" text-anchor="middle">Open channel</text>
+<path class="leader" d="M106 339 V320 H23 V267 H34"/>
+<text x="40" y="364" text-anchor="start">Hydrophobic tails</text>
+<path class="leader" d="M311 369 V343"/>
+<text x="311" y="397" text-anchor="middle">Peripheral protein</text>
+<path class="leader" d="M612 357 V340 L598 316"/>
+<text x="619" y="386" text-anchor="middle">Integral protein</text>
 </svg>

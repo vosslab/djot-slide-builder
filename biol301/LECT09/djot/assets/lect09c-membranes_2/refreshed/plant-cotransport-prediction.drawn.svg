@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="537" viewBox="0 3 760 537" role="img" aria-labelledby="title description">
 <title id="title">Plant plasma membrane transport prediction</title>
-<desc id="description">A vertical plant plasma membrane has extracellular space at the left and cytoplasm at the right. AHA2 consumes ATP to pump H⁺ from right to left. Unequal numbers of H⁺ circles and sucrose ring pairs show relative abundances. The figure shows six H⁺ and one sucrose outside, and two H⁺ and four sucrose inside. SUC1 is shown below AHA2.</desc>
-<metadata>Original BIOL 301 course model. Protein silhouettes use native Goodsell vector renders of chain A, assembly 1, from Arabidopsis thaliana AHA2 (PDB 5KSD, Focht et al., https://www.rcsb.org/structure/5KSD) and SUC1 (PDB 8BB6, Bavnhøj et al., https://www.rcsb.org/structure/8BB6). The PDB coordinate data are CC0 1.0, https://www.wwpdb.org/about/usage-policies. Transmembrane orientation estimated from OPM helix ranges. The drawing represents a transport cycle and qualitative symbol counts.</metadata>
+<desc id="description">A vertical plant plasma membrane has extracellular space at the left and cytoplasm at the right. AHA2 consumes ATP to pump H&#8314; from right to left. Unequal numbers of H&#8314; circles and sucrose ring pairs show relative abundances. The figure shows six H&#8314; and one sucrose outside, and two H&#8314; and four sucrose inside. SUC1 is shown below AHA2.</desc>
+<metadata>Original BIOL 301 course model. Protein silhouettes use native Goodsell vector renders of chain A, assembly 1, from Arabidopsis thaliana AHA2 (PDB 5KSD, Focht et al., https://www.rcsb.org/structure/5KSD) and SUC1 (PDB 8BB6, Bavnh&#248;j et al., https://www.rcsb.org/structure/8BB6). The PDB coordinate data are CC0 1.0, https://www.wwpdb.org/about/usage-policies. Transmembrane orientation estimated from OPM helix ranges. The drawing represents a transport cycle and qualitative symbol counts.</metadata>
 <defs>
 <g id="lipid-pair" stroke="#666666" stroke-width="1.7" stroke-linecap="round">
   <path d="M312 -2 C327 -9 334 -3 347 -5 M312 2 C326 1 337 7 347 5 M396 -2 C381 -9 374 -3 361 -5 M396 2 C382 1 371 7 361 5" fill="none"/>
@@ -9,7 +9,7 @@
 </g>
 <g id="proton">
   <circle r="17" fill="#FFECCC" stroke="#603C00" stroke-width="2.5"/>
-  <text x="0" y="7" fill="#603C00" font-size="22" font-weight="750" text-anchor="middle">H⁺</text>
+  <text x="0" y="7" fill="#603C00" font-size="22" font-weight="750" text-anchor="middle">H&#8314;</text>
 </g>
 <g id="sucrose" stroke="#004D3E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
   <path d="M-23 0 L-17 -10 H-5 L1 0 L-5 10 H-17 Z M7 0 L15 -10 L25 -5 L25 6 L14 10 Z M1 0 H7" fill="#BFE3DC"/>
@@ -57,7 +57,7 @@
 <circle cx="528" cy="181" r="4" fill="#043E62"/>
 <rect x="626" y="167" width="114" height="58" rx="10" fill="#FFFFFF" stroke="#043E62" stroke-width="2"/>
 <text x="683" y="191" fill="#043E62" font-size="20" font-weight="750" text-anchor="middle">ATP used</text>
-<text x="683" y="214" fill="#043E62" font-size="19" font-weight="650" text-anchor="middle">ADP + Pᵢ</text>
+<text x="683" y="214" fill="#043E62" font-size="19" font-weight="650" text-anchor="middle">ADP + P&#7522;</text>
 <path d="M480 298 H462 L442 312" fill="none" stroke="#460A5C" stroke-width="2" stroke-linecap="round"/>
 <text x="487" y="305" fill="#460A5C" font-size="25" font-weight="750" text-anchor="start">SUC1 cotransporter</text>
 <g id="relative-abundance"><use href="#proton" xlink:href="#proton" x="64" y="106"/>
@@ -80,7 +80,7 @@
 <path d="M 432 260 C 398 257 400 205 362 205 H 201" stroke="#603C00" stroke-width="7" fill="none"/>
 <path d="M 181 205 L 205 193 V 217 Z" fill="#603C00"/>
 </g>
-<text x="221" y="188" fill="#603C00" font-size="23" font-weight="650" text-anchor="middle">H⁺ out</text>
+<text x="221" y="188" fill="#603C00" font-size="23" font-weight="650" text-anchor="middle">H&#8314; out</text>
 
 <text x="354" y="505" fill="#333333" font-size="22" font-weight="750" text-anchor="middle">Plasma membrane</text>
 <text x="380" y="530" fill="#333333" font-size="19" font-weight="550" text-anchor="middle">Symbols show relative abundance. Arrows show net movement.</text>

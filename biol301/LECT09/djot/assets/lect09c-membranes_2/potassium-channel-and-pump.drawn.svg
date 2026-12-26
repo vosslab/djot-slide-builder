@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1070" height="476" viewBox="0 14 1070 476" role="img" aria-labelledby="figure-title figure-desc" font-family="Atkinson Hyperlegible Next" text-anchor="middle" fill="#043E62">
-  <title id="figure-title">Opposite net K⁺ movements under the same conditions</title>
-  <desc id="figure-desc">Two models have more K⁺ in the cytoplasm at left than outside at right.
-    Membrane voltage is held at 0 mV. The open archaeal channel lets K⁺ move out down its
-    gradient. The human Na⁺/K⁺ pump moves K⁺ in against that gradient. Only K⁺ is shown.</desc>
+  <title id="figure-title">Opposite net K&#8314; movements under the same conditions</title>
+  <desc id="figure-desc">Two models have more K&#8314; in the cytoplasm at left than outside at right.
+    Membrane voltage is held at 0 mV. The open archaeal channel lets K&#8314; move out down its
+    gradient. The human Na&#8314;/K&#8314; pump moves K&#8314; in against that gradient. Only K&#8314; is shown.</desc>
   <metadata>BIOL 301 comparison of transport under shared model conditions. Protein vectors
     use PDB 3LDC (S. Ye) and PDB 8D3Y (P. T. Nguyen and X. Bai), via
     Goodsell-based course vector simplifications. wwPDB coordinate data are CC0 1.0.
@@ -10,7 +10,7 @@
   <defs>
     <g id="potassium">
       <path d="M-10 -13 H10 L13 -10 V10 L10 13 H-10 L-13 10 V-10 Z" fill="#CCFFF5" stroke="#004D3E" stroke-width="1.7"/>
-      <text y="5" font-size="15" font-weight="700" fill="#004D3E">K⁺</text>
+      <text y="5" font-size="15" font-weight="700" fill="#004D3E">K&#8314;</text>
     </g>
     <g id="lipid">
       <path d="M5 -2 Q11 -6 17 -3 Q22 -1 29 -4 M5 2 Q12 6 18 4 Q23 3 28 5" fill="none" stroke="#84CDFA" stroke-width="2" stroke-linecap="round"/>
@@ -40,8 +40,8 @@
     <g id="compartment-labels">
       <text x="123" y="121" font-size="24" font-weight="700">Cytoplasm</text>
       <text x="398" y="121" font-size="24" font-weight="700">Outside</text>
-      <text x="123" y="149" font-size="23" fill="#004D3E">Higher K⁺</text>
-      <text x="398" y="149" font-size="23" fill="#004D3E">Lower K⁺</text>
+      <text x="123" y="149" font-size="23" fill="#004D3E">Higher K&#8314;</text>
+      <text x="398" y="149" font-size="23" fill="#004D3E">Lower K&#8314;</text>
       <use href="#potassium" x="59" y="172"/>
       <use href="#potassium" x="91" y="172"/>
       <use href="#potassium" x="123" y="172"/>
@@ -56,10 +56,10 @@
     <path id="net-arrow" d="M123 439 H373 V431 L397 443 L373 455 V447 H123 Z" fill="#00775F"/>
   </defs>
   <text x="535" y="43" font-size="25" fill="#333333">
-    Same K⁺ gradient · Membrane voltage held at 0 mV · Only K⁺ shown
+    Same K&#8314; gradient &#183; Membrane voltage held at 0 mV &#183; Only K&#8314; shown
   </text>
   <g id="channel-comparison">
-    <text x="260" y="85" font-size="26" font-weight="700">Open K⁺ Channel (Archaeal)</text>
+    <text x="260" y="85" font-size="26" font-weight="700">Open K&#8314; Channel (Archaeal)</text>
     <use href="#view-frame"/>
     <use href="#compartment-labels"/>
     <use href="#bilayer" y="192"/>
@@ -73,7 +73,7 @@
     <use href="#net-arrow"/>
   </g>
   <g id="pump-comparison" transform="translate(550 0)">
-    <text x="260" y="85" font-size="26" font-weight="700">Na⁺/K⁺ Pump (Human)</text>
+    <text x="260" y="85" font-size="26" font-weight="700">Na&#8314;/K&#8314; Pump (Human)</text>
     <use href="#view-frame"/>
     <use href="#compartment-labels"/>
     <use href="#bilayer" y="192"/>
@@ -95,5 +95,5 @@
     </g>
     <use href="#net-arrow" transform="translate(520 0) scale(-1 1)"/>
   </g>
-  <text x="535" y="479" font-size="22" font-weight="700" fill="#004D3E">Net K⁺ movement</text>
+  <text x="535" y="479" font-size="22" font-weight="700" fill="#004D3E">Net K&#8314; movement</text>
 </svg>

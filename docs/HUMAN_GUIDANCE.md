@@ -53,9 +53,9 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - After 15 years teaching BIOL 301, I am tired of my original slides and want a fresh take. Keep
   my unique voice, learning objectives, and active learning (December 23, 2026).
 - For BIOL 301, I want suitable NC images kept unless a change improves teaching or reuse rights
-  are unclear. I want our own artwork to teach the concept clearly, use our visual style, and have
-  a distinct design. Many earlier drawings looked almost identical to their sources (December 24,
-  2026).
+  are unclear (December 24, 2026).
+- I want our own artwork to teach the concept clearly, use our visual style, and have a distinct
+  design. Many earlier drawings looked almost identical to their sources (December 24, 2026).
 - I expect almost all materials to be Creative Commons, CC0, public domain, or made by us. I want
   to avoid YouTube takedown notices. My channel is not monetized, and I expect explicit license
   terms to be followed (December 23, 2026).
@@ -64,7 +64,11 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Aim to keep generated PDFs under 1 MiB; files with animations may be larger (December 22, 2026).
 - Retain original SVGs; use a size cutoff to convert large SVGs to WebP for exports (December 22,
   2026).
-- Use Ferrum for Fischer and Haworth sugar projections (December 22, 2026).
+- Use the Ferrum Rust CLI with verified isomeric SMILES and the requested projection for every
+  explicit 2D chemical structure, including structures inside published textbook figures.
+  [Scientific illustration standard](slide-specs/SCIENTIFIC_ILLUSTRATION_STANDARD.md)
+- For Haworth drawings, I prefer a verified sugar code alongside the isomeric SMILES when a code
+  exists. Record the ring size and anomer for each cyclic form (December 26, 2026).
 - I prefer smaller animated WebPs and aim to keep them clear of the 50 MiB warning, without treating
   that warning as a hard size limit (December 22, 2026).
 - Use librsvg's `rsvg-convert` for SVG rendering. Never use Inkscape (December 22, 2026).
@@ -577,6 +581,9 @@ inform [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) once it is settled, and an ent
 
 ## Illustration script organization
 
+- I want precise SVG artwork with consistent viewpoints and clear line hierarchy. Preserve
+  experimental and 3D evidence. Simplify teaching mechanisms at the course level.
+  [Scientific illustration standard](slide-specs/SCIENTIFIC_ILLUSTRATION_STANDARD.md)
 - C28 is exemplary; the only addition I want is our white zigzag for joined chromosome material.
   I am considering a differentiability requirement because C18, C30, and C57 have awkward corners.
 - Use consistent recipe names for slide-specific SVG illustration scripts.

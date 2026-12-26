@@ -28,10 +28,10 @@
       <path d="M8 184h1264v126H8Z" fill="#f1e9d8"/>
       <path d="M8 184h1264v126H8Z" fill="url(#bilayer)"/>
       <text x="32" y="51" font-size="34" font-weight="700">Intermembrane space</text>
-      <text x="33" y="84" font-size="23" fill="#374957">Higher H⁺ concentration</text>
+      <text x="33" y="84" font-size="23" fill="#374957">Higher H&#8314; concentration</text>
       <text x="28" y="243" font-size="23" font-weight="700">Inner<tspan x="28" dy="26">membrane</tspan></text>
       <text x="32" y="463" font-size="34" font-weight="700">Matrix</text>
-      <text x="33" y="492" font-size="23" fill="#374957">Lower H⁺ concentration</text>
+      <text x="33" y="492" font-size="23" fill="#374957">Lower H&#8314; concentration</text>
     </g>
 
     <g id="complexes" stroke="#56687e" stroke-width="3.5" stroke-linejoin="round">
@@ -98,15 +98,15 @@
         <text x="805" y="159">cyt <tspan font-style="italic">c</tspan></text>
         <text x="255" y="417">NADH</text>
         <text x="399" y="447">Succinate</text>
-        <text x="923" y="410">O₂ → H₂O</text>
+        <text x="923" y="410">O&#8322; &#8594; H&#8322;O</text>
       </g>
       <text x="1158" y="447" font-size="26" font-weight="700">ATP synthase</text>
-      <text x="1158" y="480" font-size="25">ADP + Pᵢ → <tspan font-weight="700">ATP</tspan></text>
+      <text x="1158" y="480" font-size="25">ADP + P&#7522; &#8594; <tspan font-weight="700">ATP</tspan></text>
     </g>
 
     <g font-size="24" font-weight="700">
       <text x="794" y="52" fill="#8f3615">Electron transfer</text>
-      <text x="1057" y="52" fill="#155a7e">H⁺ movement</text>
+      <text x="1057" y="52" fill="#155a7e">H&#8314; movement</text>
     </g>
   </g>
 </svg>

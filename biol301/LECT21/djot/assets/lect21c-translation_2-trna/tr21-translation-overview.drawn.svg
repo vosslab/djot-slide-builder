@@ -1,10 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="824" height="412" viewBox="88 7 824 412">
-<title>Translation overview</title><desc>Schematic overview of charged tRNA entry, antiparallel anticodon pairing with mRNA codons, and amino-acid chain growth.</desc><style>
-text{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#18324b}
-.title{font-size:27px;font-weight:700}.label{font-size:20px}.small{font-size:16px}
-.bold{font-weight:700}.rna{fill:#e7f3f4;stroke:#087f73;stroke-width:5}
-.blue{fill:#dce8f6;stroke:#285d9b;stroke-width:3}.gold{fill:#fff0c2;stroke:#a86d11;stroke-width:3}
-.line{fill:none;stroke:#18324b;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
-.arrow{fill:none;stroke:#d34c3e;stroke-width:5;marker-end:url(#arrow)}
-.bond{stroke:#55a8a1;stroke-width:3}.box{fill:#f6f8fa;stroke:#9aabba;stroke-width:2}
-</style><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#d34c3e"/></marker></defs><g><path d="M100 315H900" class="line"/><text x="100" y="348" class="small" text-anchor="start">5&#8242;</text><text x="900" y="348" class="small" text-anchor="end">3&#8242;</text><rect x="285" y="277" width="105" height="55" rx="4" fill="#dce8f6" stroke="#285d9b" stroke-width="2"/><rect x="390" y="277" width="105" height="55" rx="4" fill="#dce8f6" stroke="#285d9b" stroke-width="2"/><rect x="495" y="277" width="105" height="55" rx="4" fill="#dce8f6" stroke="#285d9b" stroke-width="2"/><text x="338" y="312" class="bold" text-anchor="middle">UGG</text><text x="443" y="312" class="bold" text-anchor="middle">UUU</text><text x="548" y="312" class="bold" text-anchor="middle">GGC</text><path d="M220 270Q230 145 500 145Q770 145 780 270Z" fill="#dceee9" stroke="#087f73" stroke-width="4"/><text x="500" y="180" class="title" text-anchor="middle">ribosome</text><path d="M360 270V225Q360 205 380 205H400V270M500 270V225Q500 205 520 205H540V270" class="line"/><circle cx="380" cy="196" r="18" fill="#e8a43b"/><circle cx="520" cy="196" r="18" fill="#e8a43b"/><text x="380" y="250" class="small" text-anchor="middle">anticodon</text><text x="520" y="250" class="small" text-anchor="middle">anticodon</text><path d="M380 196L420 155L460 130" class="line"/><circle cx="460" cy="130" r="16" fill="#e8a43b"/><path d="M520 196L560 155L600 130" class="line"/><circle cx="600" cy="130" r="16" fill="#e8a43b"/><path d="M700 245C790 205 805 135 755 110" class="arrow"/><circle cx="780" cy="95" r="15" fill="#e8a43b"/><circle cx="815" cy="78" r="15" fill="#e8a43b"/><circle cx="850" cy="95" r="15" fill="#e8a43b"/><path d="M780 95L815 78L850 95" class="line"/><text x="815" y="48" class="small" text-anchor="middle">polypeptide</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="808" height="449" viewBox="0 0 808 449" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Charged tRNAs on a translating ribosome</title>
+  <desc id="figure-description">Two tRNAs pair with neighboring codons between the ribosomal subunits. The P-site tRNA holds the growing polypeptide. The A-site tRNA brings the incoming amino acid. The scene shows the state before peptide transfer.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#677c8c"/>
+    </marker>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M138 197 C133 152 165 91 221 107 C325 85 343 105 390 94 C451 70 512 96 548 120 C600 104 659 137 663 182 C690 212 638 242 597 233 C558 257 498 250 444 231 C391 251 333 247 282 231 C222 254 143 237 138 197Z" fill="#e0eff2" stroke="#618999" stroke-width="2.6" />
+    <path d="M175 318 C150 344 175 384 234 390 C315 388 335 406 398 394 C449 397 475 384 507 389 C588 406 654 359 630 318 C570 289 478 302 423 306 C337 290 275 315 219 303 Q183 297 175 318Z" fill="#c9e0e8" stroke="#618999" stroke-width="2.6" />
+    <text x="238" y="184" font-size="24" fill="#0c638f" text-anchor="middle" font-weight="700">Large subunit</text>
+    <text x="404" y="367" font-size="24" fill="#0c638f" text-anchor="middle" font-weight="700">Small ribosomal subunit</text>
+    <path d="M62 305 L744 305" fill="none" stroke="#24384b" stroke-width="5" />
+    <text x="39" y="313" font-size="24" fill="#24384b" text-anchor="middle">5&#8242;</text>
+    <text x="766" y="313" font-size="24" fill="#24384b" text-anchor="middle">3&#8242;</text>
+    <rect x="232" y="286" width="92" height="39" rx="4" fill="#edf4f9" stroke="#0c638f" stroke-width="2"/>
+    <text x="278" y="313" font-size="24" fill="#24384b" text-anchor="middle" font-weight="700">UGG</text>
+    <rect x="359" y="286" width="92" height="39" rx="4" fill="#edf4f9" stroke="#0c638f" stroke-width="2"/>
+    <text x="405" y="313" font-size="24" fill="#24384b" text-anchor="middle" font-weight="700">UUU</text>
+    <rect x="486" y="286" width="92" height="39" rx="4" fill="#edf4f9" stroke="#0c638f" stroke-width="2"/>
+    <text x="532" y="313" font-size="24" fill="#24384b" text-anchor="middle" font-weight="700">GCC</text>
+    <g transform="translate(405 271) scale(1)">
+      <path d="M-42 -123 H9 Q22 -123 23 -105 L13 -90 Q5 -78 7 -62 L16 -31 Q27 -24 25 -13 Q23 3 5 2 H-16 Q-28 -2 -28 -16 Q-29 -29 -19 -34 L-25 -72 Q-28 -88 -42 -91 L-57 -92 Q-68 -95 -68 -105 Q-69 -117 -57 -121Z" fill="#d2e9df" stroke="#087768" stroke-width="2.5" />
+      <path d="M-58 -108H-9Q-4 -108 -6 -100Q-16 -86 -11 -73L-3 -35" fill="none" stroke="#087768" stroke-width="2.3" />
+    </g>
+    <text x="403" y="263" font-size="22" fill="#087768" text-anchor="middle" font-weight="700">AAA</text>
+    <path d="M387 275 L387 285" fill="none" stroke="#087768" stroke-width="1.5" stroke-dasharray="1 3"/>
+    <path d="M405 275 L405 285" fill="none" stroke="#087768" stroke-width="1.5" stroke-dasharray="1 3"/>
+    <path d="M423 275 L423 285" fill="none" stroke="#087768" stroke-width="1.5" stroke-dasharray="1 3"/>
+    <g transform="translate(532 271) scale(1)">
+      <path d="M-42 -123 H9 Q22 -123 23 -105 L13 -90 Q5 -78 7 -62 L16 -31 Q27 -24 25 -13 Q23 3 5 2 H-16 Q-28 -2 -28 -16 Q-29 -29 -19 -34 L-25 -72 Q-28 -88 -42 -91 L-57 -92 Q-68 -95 -68 -105 Q-69 -117 -57 -121Z" fill="#e7daf1" stroke="#64508d" stroke-width="2.5" />
+      <path d="M-58 -108H-9Q-4 -108 -6 -100Q-16 -86 -11 -73L-3 -35" fill="none" stroke="#64508d" stroke-width="2.3" />
+    </g>
+    <text x="530" y="263" font-size="22" fill="#64508d" text-anchor="middle" font-weight="700">CGG</text>
+    <path d="M514 275 L514 285" fill="none" stroke="#64508d" stroke-width="1.5" stroke-dasharray="1 3"/>
+    <path d="M532 275 L532 285" fill="none" stroke="#64508d" stroke-width="1.5" stroke-dasharray="1 3"/>
+    <path d="M550 275 L550 285" fill="none" stroke="#64508d" stroke-width="1.5" stroke-dasharray="1 3"/>
+    <path d="M345 163 L320 142 296 127 276 95 251 75" fill="none" stroke="#aa6310" stroke-width="3.5" />
+    <ellipse cx="320" cy="142" rx="11" ry="11" fill="#f6c86b" stroke="#aa6310" stroke-width="1.4"/>
+    <ellipse cx="296" cy="127" rx="11" ry="11" fill="#f6c86b" stroke="#aa6310" stroke-width="1.4"/>
+    <ellipse cx="276" cy="95" rx="11" ry="11" fill="#f6c86b" stroke="#aa6310" stroke-width="1.4"/>
+    <ellipse cx="251" cy="75" rx="11" ry="11" fill="#f6c86b" stroke="#aa6310" stroke-width="1.4"/>
+    <path d="M465 163 L450 138" fill="none" stroke="#aa6310" stroke-width="3.5" />
+    <ellipse cx="450" cy="138" rx="13" ry="13" fill="#f6c86b" stroke="#aa6310" stroke-width="1.4"/>
+    <text x="52" y="39" font-size="26" fill="#24384b" text-anchor="start" font-weight="700">Growing polypeptide</text>
+    <path d="M191 48Q226 55 242 65" fill="none" stroke="#677c8c" stroke-width="1.8" />
+    <text x="665" y="39" font-size="26" fill="#24384b" text-anchor="middle" font-weight="700">Incoming amino acid</text>
+    <path d="M620 48 Q563 83 488 113 L455 125" fill="none" stroke="#677c8c" stroke-width="1.8" />
+    <text x="405" y="427" font-size="27" fill="#087768" text-anchor="middle" font-weight="700">P site</text>
+    <text x="532" y="427" font-size="27" fill="#64508d" text-anchor="middle" font-weight="700">A site</text>
+    <text x="74" y="360" font-size="24" fill="#24384b" text-anchor="start" font-weight="700">mRNA</text>
+  </g>
+</svg>

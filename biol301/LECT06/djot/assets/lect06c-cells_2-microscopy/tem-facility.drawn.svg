@@ -1,6 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
-<title id="title">Electron microscopy facility scale model</title><desc id="desc">Original schematic of a large electron microscope installation with a researcher for scale. It is not a photograph of a named facility.</desc>
-<defs><style>.cab{fill:#dce1e3;stroke:#334d5c;stroke-width:8}.dark{fill:#536b78;stroke:#2c4554;stroke-width:8}.person{fill:#637a8a;stroke:#294556;stroke-width:6}</style></defs><rect width="1200" height="680" fill="#f6f9fa"/><path d="M70 585h1060" stroke="#a9bbc3" stroke-width="9"/>
-<rect x="280" y="110" width="440" height="465" rx="24" class="cab"/><rect x="385" y="135" width="230" height="350" rx="108" class="dark"/><rect x="425" y="163" width="150" height="245" rx="72" class="cab"/><rect x="450" y="185" width="100" height="184" rx="48" fill="#9fc7d1" stroke="#334d5c" stroke-width="7"/><rect x="335" y="510" width="330" height="55" class="dark"/>
-<circle cx="875" cy="180" r="48" class="person"/><path d="M820 240q55-38 110 0l40 170-36 15-45-112-6 148h-55l-8-148-45 112-35-15z" class="person"/><path d="M825 456l-15 122h45l22-105 19 105h45l-18-122" class="person"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="458" viewBox="6 5 500 458" role="img" aria-labelledby="title desc">
+  <title id="title">A floor-standing cryo-electron microscope</title>
+  <desc id="desc">An adult stands at floor level beside a room-height microscope enclosure. Their relative heights illustrate the scale of a large instrument.</desc>
+  <metadata>Original geometry. Local exterior image_018.png and service photograph image_019.png. Exterior and interior corroborated by https://indico.cern.ch/event/244890/contributions/538099/attachments/419181/582119/Wasi-CERN_EU_Meeting_Detector_8_April.pdf Illustrative scale. https://www.pasteur.fr/en/whats-new/press-area/press-releases-and-press-kits/titan-krios-gives-institut-pasteur-closer-look-life</metadata>
+  <defs>
+    <linearGradient id="metal">
+      <stop offset="0.00" stop-color="#7f929e"/>
+      <stop offset="0.33" stop-color="#e5eced"/>
+      <stop offset="0.67" stop-color="#bdcbd1"/>
+      <stop offset="1.00" stop-color="#728693"/>
+    </linearGradient>
+    <linearGradient id="porcelain">
+      <stop offset="0.00" stop-color="#bdcdd0"/>
+      <stop offset="0.33" stop-color="#faf7e8"/>
+      <stop offset="0.67" stop-color="#e2e4d8"/>
+      <stop offset="1.00" stop-color="#a8b9bd"/>
+    </linearGradient>
+    <linearGradient id="graphite">
+      <stop offset="0.00" stop-color="#445663"/>
+      <stop offset="0.33" stop-color="#6e7f87"/>
+      <stop offset="0.67" stop-color="#425462"/>
+      <stop offset="1.00" stop-color="#283d48"/>
+    </linearGradient>
+    <linearGradient id="gold">
+      <stop offset="0.00" stop-color="#d38c31"/>
+      <stop offset="0.50" stop-color="#ffe19a"/>
+      <stop offset="1.00" stop-color="#efb94f"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g id="floor">
+      <path d="M18 452H450l48-19" fill="none" stroke="#aab9bd" stroke-width="2"/>
+    </g>
+    <g id="instrument">
+      <path d="M56 46h176v405h-176z" fill="#e1e5e3" stroke="#243b49" stroke-width="3"/>
+      <path d="M232 46l75 -28v405l-75 28z" fill="#b8c4c7" stroke="#243b49" stroke-width="3"/>
+      <path d="M56 46l75 -28h176l-75 28z" fill="#f3f4ed" stroke="#243b49" stroke-width="3"/>
+      <path d="M56 193h176l75-28v128l-75 28H56Z" fill="#465762" stroke="#243b49" stroke-width="3"/>
+      <path d="M232 193l75-28v128l-75 28z" fill="#384a54" stroke="#243b49" stroke-width="3"/>
+      <path d="M56 426h176l75-28v25l-75 28H56z" fill="#465965" stroke="#243b49" stroke-width="3"/>
+      <path d="M56 105h176l75-28" fill="none" stroke="#697c83" stroke-width="1.6"/>
+      <path d="M56 371h176l75-28" fill="none" stroke="#697c83" stroke-width="1.6"/>
+      <path d="M96 46Q102 34 131 33Q158 33 181 46V432Q135 451 96 429Z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
+      <path d="M96 189Q135 201 181 189V323Q134 336 96 323Z" fill="#30434e" stroke="#243b49" stroke-width="3"/>
+      <path d="M101 53V184m0 149v90" fill="none" stroke="#90a0a7" stroke-width="1.6"/>
+      <path d="M196 208v23" fill="none" stroke="#c1cdce" stroke-width="2"/>
+      <path d="M201 208v15" fill="none" stroke="#c1cdce" stroke-width="1"/>
+    </g>
+    <g id="adult-for-scale">
+      <path d="M360 313q-13 0-17 15l-4 47 4 5 10-3 4-39 7-8z" fill="#7c9a9e" stroke="#243b49" stroke-width="3"/>
+      <path d="M351 376l1 30-6 37 9 2 10-35 6-19 4 21 6 31h11l-5-39-2-33z" fill="#405868" stroke="#243b49" stroke-width="3"/>
+      <path d="M346 441q-3 4-10 6l-3 5h22l3-10zM380 441l1 11h23q1-5-6-7l-9-5z" fill="#344753" stroke="#243b49" stroke-width="3"/>
+      <path d="M354 312q10-8 17-7l12 5q10 5 10 20l-9 46q-18 4-36-2l4-35z" fill="#94b2ae" stroke="#243b49" stroke-width="3"/>
+      <path d="M383 316q9 0 10 11l1 24-15 19-7-5 12-18-4-20z" fill="#81a39e" stroke="#243b49" stroke-width="3"/>
+      <path d="M373 362l-5 5q-2 5 2 7l6-2 5-6z" fill="#cf9d7b" stroke="#243b49" stroke-width="3"/>
+      <path d="M361 307v-11l13 1v10q-4 8-13 0z" fill="#d5a083" stroke="#243b49" stroke-width="3"/>
+      <path d="M353 282q0-12 12-14t17 11l-2 15-6 6q-5 5-11 1l-5-5-4-1v-6l-4-1Z" fill="#e3b89b" stroke="#243b49" stroke-width="3"/>
+      <path d="M353 282q-2-14 11-17 15-5 21 10l-4 17-5-1-1-10-10 1-5-4z" fill="#4c4541" stroke="#243b49" stroke-width="3"/>
+    </g>
+  </g>
 </svg>

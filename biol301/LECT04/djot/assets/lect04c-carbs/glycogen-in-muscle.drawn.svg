@@ -1,4 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="721" height="461" viewBox="239 124 721 461">
-<title>Glycogen storage in muscle</title><desc>Original schematic of polysaccharide storage or structural organization; individual circles represent glucose units.</desc>
-<style>text{font-family:Atkinson Hyperlegible Next, sans-serif;fill:#17324D}.label{font-size:30px;font-weight:600}.small{font-size:24px}.head{font-size:36px;font-weight:700}.line{fill:none;stroke:#17324D;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}</style>
-<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17324D"/></marker><marker id="arrg" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2D8063"/></marker></defs><path d="M250 320 H950" fill="none" stroke="#3977A8" stroke-width="5"/><path d="M250 360 H950" fill="none" stroke="#3977A8" stroke-width="5"/><path d="M250 400 H950" fill="none" stroke="#3977A8" stroke-width="5"/><circle cx="270" cy="360" r="19" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><circle cx="350" cy="360" r="19" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><path d="M350 360 V280 H455" fill="none" stroke="#3977A8" stroke-width="5"/><circle cx="395" cy="280" r="17" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><circle cx="445" cy="280" r="17" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><circle cx="430" cy="360" r="19" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><circle cx="510" cy="360" r="19" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><path d="M510 360 V280 H615" fill="none" stroke="#3977A8" stroke-width="5"/><circle cx="555" cy="280" r="17" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><circle cx="605" cy="280" r="17" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><circle cx="590" cy="360" r="19" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><circle cx="670" cy="360" r="19" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><path d="M670 360 V280 H775" fill="none" stroke="#3977A8" stroke-width="5"/><circle cx="715" cy="280" r="17" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><circle cx="765" cy="280" r="17" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><circle cx="750" cy="360" r="19" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><circle cx="830" cy="360" r="19" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><path d="M830 360 V280 H935" fill="none" stroke="#3977A8" stroke-width="5"/><circle cx="875" cy="280" r="17" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><circle cx="925" cy="280" r="17" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><circle cx="910" cy="360" r="19" fill="#DCECF5" stroke="#3977A8" stroke-width="3"/><text x="600" y="160" text-anchor="middle" class="head" fill="#3977A8">many short branches</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="430" viewBox="0 0 930 430" role="img" aria-labelledby="title desc">
+  <title id="title">Glycogen reserves in muscle and liver</title>
+  <desc id="desc">A schematic skeletal muscle fiber and a hepatocyte contain small glycogen granules. An enlarged portion of one granule shows branched glucose chains.</desc>
+  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
+
+    <defs>
+      <pattern id="sarcomeres" width="43" height="100" patternUnits="userSpaceOnUse">
+        <rect width="43" height="100" fill="#f4d6cc"/><path d="M16 0v100m9-100v100" stroke="#d6a091" stroke-width="6"/>
+        <path d="M2 0v100" stroke="#bc7b6d" stroke-width="2"/>
+      </pattern>
+      <g id="granule"><circle r="7" fill="#bc852f" stroke="#795624" stroke-width="2"/><circle cx="-2" cy="-2" r="2" fill="#f4d398"/></g>
+    </defs>
+    <g id="muscle-fiber">
+      <path d="M45 88q-25 60 0 119h315q24-59 0-119Z" fill="url(#sarcomeres)" stroke="#805345" stroke-width="3"/>
+      <path d="M43 119h320m-323 30h328m-324 30h320" fill="none" stroke="#c28272" stroke-width="2"/>
+      <ellipse cx="360" cy="148" rx="24" ry="60" fill="#f3cab9" stroke="#805345" stroke-width="3"/>
+      <path d="M352 113q17 37 0 73m10-79q17 40 1 84" fill="none" stroke="#bd7e6b" stroke-width="3"/>
+      <g fill="#766181" stroke="#554365" stroke-width="2">
+        <ellipse cx="90" cy="100" rx="19" ry="6"/><ellipse cx="283" cy="196" rx="17" ry="6"/>
+      </g>
+      <use href="#granule" x="119" y="128"/><use href="#granule" x="148" y="174"/><use href="#granule" x="234" y="146"/>
+      <use href="#granule" x="285" y="119"/><use href="#granule" x="302" y="128"/><use href="#granule" x="267" y="131"/>
+    </g>
+    <g id="liver-cell">
+      <path d="M72 268 154 242 238 275 254 339 182 391 103 383 58 339Z" fill="#f2dcce" stroke="#805345" stroke-width="3"/>
+      <ellipse cx="153" cy="321" rx="34" ry="30" fill="#ae91b3" stroke="#655278" stroke-width="3"/>
+      <circle cx="160" cy="321" r="9" fill="#826988"/>
+      <use href="#granule" x="104" y="292"/><use href="#granule" x="121" y="280"/><use href="#granule" x="204" y="298"/>
+      <use href="#granule" x="212" y="345"/><use href="#granule" x="189" y="364"/><use href="#granule" x="125" y="364"/>
+    </g>
+    <path d="M300 112 541 99m-228 41 228 205" fill="none" stroke="#a28565" stroke-width="2"/>
+    <g id="enlarged-branch-chain">
+      <path d="M541 99Q655 41 773 81 893 122 882 220q-10 100-129 145-115 33-212-20" fill="#f9f0dc" stroke="#a28565" stroke-width="2"/>
+      <path d="M585 221h240m-190 0 32-50h100m-50 0 33-50h42m-82 100 28 50h91m-53 0 30 45h37m-235-95 33 49h31"
+        fill="none" stroke="#906629" stroke-width="5"/>
+      <circle cx="585" cy="221" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="610" cy="221" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="635" cy="221" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="660" cy="221" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="685" cy="221" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="710" cy="221" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="735" cy="221" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="760" cy="221" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="785" cy="221" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="810" cy="221" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="825" cy="221" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="667" cy="171" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="692" cy="171" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="717" cy="171" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="742" cy="171" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="767" cy="171" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="750" cy="121" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="775" cy="121" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="792" cy="121" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="738" cy="271" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="763" cy="271" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="776" cy="271" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="801" cy="271" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="829" cy="271" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="641" cy="271" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="672" cy="271" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="806" cy="316" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="831" cy="316" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+      <circle cx="843" cy="316" r="6" fill="#e4b86a" stroke="#906629" stroke-width="2"/>
+    </g>
+    <g font-size="24" font-weight="600">
+      <text x="46" y="64">Skeletal muscle fiber</text>
+      <text x="296" y="316">Liver cell</text>
+      <text x="718" y="402" text-anchor="middle">Branched glycogen</text>
+    </g>
+    <text x="921" y="40" font-size="20" text-anchor="end">Schematic</text>
+  </g>
+</svg>

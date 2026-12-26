@@ -3,8 +3,8 @@
   <desc id="desc">Each view has the same background. A horizontal scan through the center of A has one broad maximum 40 units above background. B has one maximum at 90 with the same width. In C two maxima at 40 flank a central dip near 9. All plots use the same scales.</desc>
   <metadata>BIOL 301 course model. Equal Gaussian spots centered at minus and plus 50 nm. Sigma in nm, peak above background in display units: A (65, 40), B (65, 90), C (24, 40). The monochrome fields show contours of the sum. Line profiles use the same function at y=0. Does not model noise, diffraction rings or sampling.</metadata>
   <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#1e2c36" font-size="27" text-anchor="middle">
-    <text x="744" y="30" font-size="30" font-weight="bold">Same two labels · 100 nm apart</text>
-    <text x="30" y="392" transform="rotate(-90 30 392)" font-size="24">Signal − background</text>
+    <text x="744" y="30" font-size="30" font-weight="bold">Same two labels &#183; 100 nm apart</text>
+    <text x="30" y="392" transform="rotate(-90 30 392)" font-size="24">Signal &#8722; background</text>
     <text x="744" y="536" font-size="27">Position across the center (nm)</text>
     <g id="view-A" transform="translate(315 0)">
       <g transform="translate(0 157)">
@@ -72,7 +72,7 @@
       <g id="profile-A">
         <path stroke="#a8b7bc" stroke-dasharray="6 5" stroke-width="2" d="M-200 293H200 M-200 373H-25M25 373H200"/>
         <path stroke="#384a52" fill="none" stroke-width="2.8" d="M-200 293V453H200 M-100 453v8 M0 453v8 M100 453v8"/>
-        <text x="-100" y="490">−100</text><text x="0" y="490">0</text><text x="100" y="490">100</text>
+        <text x="-100" y="490">&#8722;100</text><text x="0" y="490">0</text><text x="100" y="490">100</text>
         <text x="-214" y="462.0" text-anchor="end">0</text>
         <text x="-214" y="382.0" text-anchor="end">50</text>
         <text x="-214" y="302.0" text-anchor="end">100</text>
@@ -147,7 +147,7 @@
       <g id="profile-B">
         <path stroke="#a8b7bc" stroke-dasharray="6 5" stroke-width="2" d="M-200 293H-25M25 293H200 M-200 373H200"/>
         <path stroke="#384a52" fill="none" stroke-width="2.8" d="M-200 293V453H200 M-100 453v8 M0 453v8 M100 453v8"/>
-        <text x="-100" y="490">−100</text><text x="0" y="490">0</text><text x="100" y="490">100</text>
+        <text x="-100" y="490">&#8722;100</text><text x="0" y="490">0</text><text x="100" y="490">100</text>
         <polyline stroke="#006868" stroke-linecap="round" stroke-linejoin="round" stroke-width="6.5" fill="none" points="-200,446.2 -196,445.2 -192,444.0 -188,442.7 -184,441.3 -180,439.7 -176,438.0 -172,436.1 -168,434.0 -164,431.8 -160,429.4 -156,426.8 -152,424.0 -148,421.0 -144,417.9 -140,414.5 -136,411.1 -132,407.4 -128,403.6 -124,399.7 -120,395.6 -116,391.5 -112,387.3 -108,383.0 -104,378.6 -100,374.2 -96,369.9 -92,365.5 -88,361.3 -84,357.0 -80,352.9 -76,348.9 -72,345.0 -68,341.2 -64,337.6 -60,334.2 -56,331.0 -52,328.0 -48,325.2 -44,322.6 -40,320.2 -36,318.1 -32,316.2 -28,314.5 -24,313.0 -20,311.8 -16,310.8 -12,310.0 -8,309.4 -4,309.1 0,309.0 4,309.1 8,309.4 12,310.0 16,310.8 20,311.8 24,313.0 28,314.5 32,316.2 36,318.1 40,320.2 44,322.6 48,325.2 52,328.0 56,331.0 60,334.2 64,337.6 68,341.2 72,345.0 76,348.9 80,352.9 84,357.0 88,361.3 92,365.5 96,369.9 100,374.2 104,378.6 108,383.0 112,387.3 116,391.5 120,395.6 124,399.7 128,403.6 132,407.4 136,411.1 140,414.5 144,417.9 148,421.0 152,424.0 156,426.8 160,429.4 164,431.8 168,434.0 172,436.1 176,438.0 180,439.7 184,441.3 188,442.7 192,444.0 196,445.2 200,446.2"/>
         <circle cx="0" cy="309.0" r="7" fill="#006868"/>
         <text x="0" y="295.0" font-size="29" font-weight="bold" fill="#004f51" >90</text>
@@ -219,7 +219,7 @@
       <g id="profile-C">
         <path stroke="#a8b7bc" stroke-dasharray="6 5" stroke-width="2" d="M-200 293H200 M-200 373H-75M-25 373H25M75 373H200"/>
         <path stroke="#384a52" fill="none" stroke-width="2.8" d="M-200 293V453H200 M-100 453v8 M0 453v8 M100 453v8"/>
-        <text x="-100" y="490">−100</text><text x="0" y="490">0</text><text x="100" y="490">100</text>
+        <text x="-100" y="490">&#8722;100</text><text x="0" y="490">0</text><text x="100" y="490">100</text>
         <polyline stroke="#006868" stroke-linecap="round" stroke-linejoin="round" stroke-width="6.5" fill="none" points="-200,453.0 -196,453.0 -192,453.0 -188,453.0 -184,453.0 -180,453.0 -176,453.0 -172,453.0 -168,453.0 -164,453.0 -160,453.0 -156,453.0 -152,453.0 -148,453.0 -144,453.0 -140,452.9 -136,452.9 -132,452.8 -128,452.7 -124,452.4 -120,452.1 -116,451.5 -112,450.7 -108,449.5 -104,447.9 -100,445.7 -96,442.8 -92,439.2 -88,434.7 -84,429.5 -80,423.7 -76,417.4 -72,411.0 -68,404.7 -64,399.0 -60,394.3 -56,391.0 -52,389.2 -48,389.2 -44,390.9 -40,394.3 -36,398.9 -32,404.5 -28,410.6 -24,416.9 -20,422.8 -16,428.1 -12,432.5 -8,435.7 -4,437.7 0,438.4 4,437.7 8,435.7 12,432.5 16,428.1 20,422.8 24,416.9 28,410.6 32,404.5 36,398.9 40,394.3 44,390.9 48,389.2 52,389.2 56,391.0 60,394.3 64,399.0 68,404.7 72,411.0 76,417.4 80,423.7 84,429.5 88,434.7 92,439.2 96,442.8 100,445.7 104,447.9 108,449.5 112,450.7 116,451.5 120,452.1 124,452.4 128,452.7 132,452.8 136,452.9 140,452.9 144,453.0 148,453.0 152,453.0 156,453.0 160,453.0 164,453.0 168,453.0 172,453.0 176,453.0 180,453.0 184,453.0 188,453.0 192,453.0 196,453.0 200,453.0"/>
         <circle cx="-50" cy="389.0" r="7" fill="#006868"/>
         <text x="-50" y="375.0" font-size="29" font-weight="bold" fill="#004f51" >40</text>

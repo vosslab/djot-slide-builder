@@ -1,0 +1,37 @@
+# PubChem structures. PIP2 is the pentaanion of CID 5497157 with the same acyl chains.
+cyclic-amp:
+  name: Adenosine 3',5'-cyclic monophosphate
+  smiles: C1[C@@H]2[C@H]([C@H]([C@@H](O2)N3C=NC4=C(N=CN=C43)N)O)OP(=O)(O1)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/6076
+adenosine-2-5-bisphosphate:
+  name: Adenosine 2',5'-bisphosphate
+  smiles: C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)O)O)OP(=O)(O)O)N
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/440141
+chlorophyll-a:
+  name: Chlorophyll a
+  smiles: CCC1=C(C2=NC1=CC3=C(C4=C([N-]3)C(=C5[C@H]([C@@H](C(=N5)C=C6C(=C(C(=C2)[N-]6)C=C)C)C)CCC(=O)OC/C=C(\C)/CCC[C@H](C)CCC[C@H](C)CCCC(C)C)[C@H](C4=O)C(=O)OC)C)C.[Mg+2]
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/12085802
+chlorophyll-b:
+  name: Chlorophyll b
+  smiles: CCC1=C(C2=NC1=CC3=C(C4=C([N-]3)C(=C5[C@H]([C@@H](C(=N5)C=C6C(=C(C(=C2)[N-]6)C=C)C)C)CCC(=O)OC/C=C(\C)/CCC[C@H](C)CCC[C@H](C)CCCC(C)C)[C@H](C4=O)C(=O)OC)C)C=O.[Mg+2]
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/11593175
+beta-carotene:
+  name: All-trans-beta-carotene
+  smiles: CC1=C(/C=C/C(C)=C/C=C/C(C)=C/C=C/C=C(C)/C=C/C=C(C)/C=C/C2=C(C)CCCC2(C)C)C(C)(C)CCC1
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5280489
+pip2-18-0-20-4:
+  name: 1-Stearoyl-2-arachidonoyl PI(4,5)P2(5-)
+  smiles: CCCCCCCCCCCCCCCCCC(=O)OC[C@H](COP(=O)([O-])O[C@@H]1[C@@H]([C@@H]([C@H]([C@@H]([C@H]1O)OP(=O)([O-])[O-])OP(=O)([O-])[O-])O)O)OC(=O)CCC/C=C\C/C=C\C/C=C\C/C=C\CCCCC
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5497157
+dag-18-0-20-4:
+  name: 1-Stearoyl-2-arachidonoyl-sn-glycerol
+  smiles: CCCCCCCCCCCCCCCCCC(=O)OC[C@H](CO)OC(=O)CCC/C=C\C/C=C\C/C=C\C/C=C\CCCCC
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/6438587
+inositol-145-trisphosphate:
+  name: 1D-myo-Inositol 1,4,5-trisphosphate(6-)
+  smiles: '[C@H]1([C@@H]([C@H]([C@@H]([C@H]([C@@H]1OP(=O)([O-])[O-])O)OP(=O)([O-])[O-])OP(=O)([O-])[O-])O)O'
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/21761708
+g3p-aldehyde-h:
+  name: D-Glyceraldehyde 3-phosphate with explicit aldehyde hydrogen
+  smiles: C([C@H](C([H])=O)O)OP(=O)([O-])[O-]
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/24794350

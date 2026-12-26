@@ -1,4 +1,105 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
-<title id="title">Cryo-electron microscope service bay</title><desc id="desc">Original schematic view into a cryo-electron microscope service bay, showing an upright column and side cabinet; it is not a specific instrument photograph.</desc>
-<defs><style>.outer{fill:#4c5962;stroke:#243945;stroke-width:9}.inner{fill:#d8dfe2;stroke:#243945;stroke-width:8}.glass{fill:#a7cdd5;stroke:#345563;stroke-width:7}.rack{fill:#73838b;stroke:#243945;stroke-width:7}</style></defs><rect width="1200" height="680" fill="#f5f8f9"/><rect x="160" y="90" width="880" height="500" rx="30" class="outer"/><rect x="220" y="145" width="430" height="390" rx="18" class="inner"/><rect x="335" y="170" width="200" height="315" rx="98" class="rack"/><rect x="375" y="195" width="120" height="240" rx="60" class="glass"/><rect x="695" y="145" width="290" height="390" rx="15" fill="#bac7cd" stroke="#243945" stroke-width="8"/><path d="M725 190h230v290H725z" fill="#eff4f6" stroke="#455d69" stroke-width="6"/><path d="M752 224h175M752 267h175M752 310h175M752 353h175M752 396h175M752 439h175" stroke="#d19747" stroke-width="8"/><circle cx="904" cy="206" r="13" fill="#68bb8c"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="333" viewBox="10 4 370 333" role="img" aria-labelledby="title desc">
+  <title id="title">FEI Titan Krios with access door open</title>
+  <desc id="desc">A close view of the central access bay shows the stacked vacuum column, side fittings and service lines. The hinged door opens to the right. Components are simplified.</desc>
+  <metadata>Original geometry. Local exterior image_018.png and service photograph image_019.png. Exterior and interior corroborated by https://indico.cern.ch/event/244890/contributions/538099/attachments/419181/582119/Wasi-CERN_EU_Meeting_Detector_8_April.pdf</metadata>
+  <defs>
+    <linearGradient id="metal">
+      <stop offset="0.00" stop-color="#7f929e"/>
+      <stop offset="0.33" stop-color="#e5eced"/>
+      <stop offset="0.67" stop-color="#bdcbd1"/>
+      <stop offset="1.00" stop-color="#728693"/>
+    </linearGradient>
+    <linearGradient id="porcelain">
+      <stop offset="0.00" stop-color="#bdcdd0"/>
+      <stop offset="0.33" stop-color="#faf7e8"/>
+      <stop offset="0.67" stop-color="#e2e4d8"/>
+      <stop offset="1.00" stop-color="#a8b9bd"/>
+    </linearGradient>
+    <linearGradient id="graphite">
+      <stop offset="0.00" stop-color="#445663"/>
+      <stop offset="0.33" stop-color="#6e7f87"/>
+      <stop offset="0.67" stop-color="#425462"/>
+      <stop offset="1.00" stop-color="#283d48"/>
+    </linearGradient>
+    <linearGradient id="gold">
+      <stop offset="0.00" stop-color="#d38c31"/>
+      <stop offset="0.50" stop-color="#ffe19a"/>
+      <stop offset="1.00" stop-color="#efb94f"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g id="cabinet-at-access-height">
+      <path d="M21 38L69 16H289L338 43V301L288 325H21Z" fill="#d8dfe0" stroke="#243b49" stroke-width="3"/>
+      <path d="M21 38h48v246H21Z" fill="#414f59" stroke="#243b49" stroke-width="3"/>
+      <path d="M21 284h48v41H21z" fill="#a3b1b8" stroke="#243b49" stroke-width="3"/>
+      <path d="M69 44h220v244H69z" fill="#293c47" stroke="#243b49" stroke-width="3"/>
+      <path d="M69 44l15 12v215l-15 17Z" fill="#596c75" stroke="#243b49" stroke-width="3"/>
+      <path d="M69 288l15-17h189l16 17z" fill="#84959b" stroke="#243b49" stroke-width="3"/>
+      <path d="M69 16h220v29H69Z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
+      <path d="M69 291h220v34H69Z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
+    </g>
+    <g id="inside-column-frame">
+      <path d="M101 51h113v212h-10V65h-94v198h-9Z" fill="#637984" stroke="#243b49" stroke-width="3"/>
+      <path d="M118 55q-23 50-11 116t-6 77M174 54q41 22 30 80t14 65" fill="none" stroke="#a9b9bd" stroke-width="3"/>
+    </g>
+    <g id="exposed-column">
+      <path d="M131 63a20 4.8 0 0 1 40 0v32a20 4.8 0 0 1 -40 0z" fill="url(#metal)" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="151" cy="63" rx="20" ry="4.8" fill="#dbe6e8" stroke="#243b49" stroke-width="2"/>
+      <path d="M126 95a25 6.0 0 0 1 50 0v15a25 6.0 0 0 1 -50 0z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="151" cy="95" rx="25" ry="6.0" fill="#7a8d97" stroke="#243b49" stroke-width="2"/>
+      <path d="M130 110a21 5.0 0 0 1 42 0v23a21 5.0 0 0 1 -42 0z" fill="url(#metal)" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="151" cy="110" rx="21" ry="5.0" fill="#dbe6e8" stroke="#243b49" stroke-width="2"/>
+      <path d="M122 132a29 7.0 0 0 1 58 0v30a29 7.0 0 0 1 -58 0z" fill="url(#metal)" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="151" cy="132" rx="29" ry="7.0" fill="#dbe6e8" stroke="#243b49" stroke-width="2"/>
+      <path d="M127 162a24 5.8 0 0 1 48 0v16a24 5.8 0 0 1 -48 0z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="151" cy="162" rx="24" ry="5.8" fill="#7a8d97" stroke="#243b49" stroke-width="2"/>
+      <path d="M133 179a18 4.3 0 0 1 36 0v38a18 4.3 0 0 1 -36 0z" fill="url(#metal)" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="151" cy="179" rx="18" ry="4.3" fill="#dbe6e8" stroke="#243b49" stroke-width="2"/>
+      <path d="M127 217a24 5.8 0 0 1 48 0v23a24 5.8 0 0 1 -48 0z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="151" cy="217" rx="24" ry="5.8" fill="#7a8d97" stroke="#243b49" stroke-width="2"/>
+      <path d="M131 240a20 4.8 0 0 1 40 0v22a20 4.8 0 0 1 -40 0z" fill="url(#metal)" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="151" cy="240" rx="20" ry="4.8" fill="#dbe6e8" stroke="#243b49" stroke-width="2"/>
+      <path d="M131 77q20 7 40 0v4q-20 7 -40 0z" fill="#8398a2" stroke="#243b49" stroke-width="1"/>
+      <path d="M130 114q21 7 42 0v4q-21 7 -42 0z" fill="#8398a2" stroke="#243b49" stroke-width="1"/>
+      <path d="M133 191q18 7 36 0v4q-18 7 -36 0z" fill="#8398a2" stroke="#243b49" stroke-width="1"/>
+      <path d="M131 248q20 7 40 0v4q-20 7 -40 0z" fill="#8398a2" stroke="#243b49" stroke-width="1"/>
+      <path d="M132 88l-8 3v5l8-3z" fill="#a8b7bc" stroke="#243b49" stroke-width="1.4"/>
+      <path d="M168 122l-8 3v5l8-3z" fill="#a8b7bc" stroke="#243b49" stroke-width="1.4"/>
+      <path d="M167 200l-8 3v5l8-3z" fill="#a8b7bc" stroke="#243b49" stroke-width="1.4"/>
+      <path d="M151 48v13m0 204v8" fill="none" stroke="#b5c4c6" stroke-width="7"/>
+      <ellipse cx="153" cy="146" rx="9" ry="10" fill="#718792" stroke="#243b49" stroke-width="3"/>
+      <ellipse cx="153" cy="146" rx="4" ry="4" fill="#273c48" stroke="#243b49" stroke-width="3"/>
+      <path d="M171 146l29-6v8l-29 5z" fill="#c3d0d2" stroke="#243b49" stroke-width="3"/>
+      <path d="M132 81q-17 1-18 12v14q0 7-11 7" fill="none" stroke="#9cb2b7" stroke-width="3"/>
+      <path d="M132 119q-17 1-18 12v14q0 7-11 7" fill="none" stroke="#9cb2b7" stroke-width="3"/>
+      <path d="M132 188q-17 1-18 12v14q0 7-11 7" fill="none" stroke="#9cb2b7" stroke-width="3"/>
+    </g>
+    <g id="door-hinges">
+      <path d="M282 67h8v19h-8zm0 174h8v19h-8z" fill="#96a5a8" stroke="#243b49" stroke-width="1.5"/>
+    </g>
+    <g id="service-lines">
+      <path d="M222 60h30v33h-30z" fill="#617982" stroke="#243b49" stroke-width="3"/>
+      <path d="M225 67h23m-23 7h23" fill="none" stroke="#afbec1" stroke-width="2"/>
+      <path d="M231 95v33q0 12 9 18v70q0 16-22 17M245 96v25q0 13 10 15v106" fill="none" stroke="#ae966a" stroke-width="3"/>
+      <path d="M257 58v42q0 10 7 12v70q0 13-11 22" fill="none" stroke="#a0afb4" stroke-width="2"/>
+    </g>
+    <g id="open-access-door">
+      <path d="M288 44l71-29 9 4v241l-80 31Z" fill="#354955" stroke="#243b49" stroke-width="3"/>
+      <path d="M294 52l62-24v223l-62 25Z" fill="#77848a" stroke="#243b49" stroke-width="3"/>
+      <path d="M301 65l46-17v138l-46 18Z" fill="#a99880" stroke="#243b49" stroke-width="3"/>
+      <path d="M299 212l51-20v49l-51 19Z" fill="#596973" stroke="#243b49" stroke-width="3"/>
+    </g>
+    <ellipse cx="308" cy="79" rx="1.4" ry="2.2" fill="#52636b" stroke="none" stroke-width="0"/>
+    <ellipse cx="318" cy="75" rx="1.4" ry="2.2" fill="#52636b" stroke="none" stroke-width="0"/>
+    <ellipse cx="328" cy="71" rx="1.4" ry="2.2" fill="#52636b" stroke="none" stroke-width="0"/>
+    <ellipse cx="338" cy="67" rx="1.4" ry="2.2" fill="#52636b" stroke="none" stroke-width="0"/>
+    <ellipse cx="308" cy="94" rx="1.4" ry="2.2" fill="#52636b" stroke="none" stroke-width="0"/>
+    <ellipse cx="318" cy="90" rx="1.4" ry="2.2" fill="#52636b" stroke="none" stroke-width="0"/>
+    <ellipse cx="328" cy="86" rx="1.4" ry="2.2" fill="#52636b" stroke="none" stroke-width="0"/>
+    <ellipse cx="338" cy="82" rx="1.4" ry="2.2" fill="#52636b" stroke="none" stroke-width="0"/>
+    <ellipse cx="308" cy="109" rx="1.4" ry="2.2" fill="#52636b" stroke="none" stroke-width="0"/>
+    <ellipse cx="318" cy="105" rx="1.4" ry="2.2" fill="#52636b" stroke="none" stroke-width="0"/>
+    <ellipse cx="328" cy="101" rx="1.4" ry="2.2" fill="#52636b" stroke="none" stroke-width="0"/>
+    <ellipse cx="338" cy="97" rx="1.4" ry="2.2" fill="#52636b" stroke="none" stroke-width="0"/>
+  </g>
 </svg>

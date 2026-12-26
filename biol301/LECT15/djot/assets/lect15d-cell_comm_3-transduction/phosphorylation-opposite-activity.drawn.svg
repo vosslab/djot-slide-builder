@@ -22,7 +22,7 @@
 </g>
 <path d="M503 143H667" fill="none" stroke="#333333" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#transfer)"/>
 <text x="370" y="211" font-size="32" text-anchor="middle" fill="#333333" font-weight="700">Lower activity</text>
-<text x="792" y="211" font-size="32" text-anchor="middle" fill="#333333" font-weight="700">↑  Higher activity</text>
+<text x="792" y="211" font-size="32" text-anchor="middle" fill="#333333" font-weight="700">&#8593;  Higher activity</text>
 <text x="22" y="299" font-size="33" text-anchor="start" fill="#333333" font-weight="700">Glycogen</text>
 <text x="22" y="337" font-size="33" text-anchor="start" fill="#333333" font-weight="700">synthase</text>
 <g transform="translate(370 307)">
@@ -36,6 +36,6 @@
 </g>
 <path d="M503 307H667" fill="none" stroke="#333333" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#transfer)"/>
 <text x="370" y="375" font-size="32" text-anchor="middle" fill="#333333" font-weight="700">Higher activity</text>
-<text x="792" y="375" font-size="32" text-anchor="middle" fill="#333333" font-weight="700">↓  Lower activity</text>
+<text x="792" y="375" font-size="32" text-anchor="middle" fill="#333333" font-weight="700">&#8595;  Lower activity</text>
 </g>
 </svg>

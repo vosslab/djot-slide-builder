@@ -1,21 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="935" height="408" viewBox="91 96 935 408" role="img" aria-labelledby="desc">
-  <title id="desc">Pre-mRNA processing produces mature mRNA with a 5 prime cap and poly-A tail</title>
-  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#20364C">
-    <text x="100" y="125" font-size="28" font-weight="700">Pre-mRNA</text>
-    <path d="M225 185H900" stroke="#A84B4B" stroke-width="12" stroke-linecap="round"/>
-    <rect x="320" y="158" width="130" height="54" rx="12" fill="#DCEAF2" stroke="#42657B" stroke-width="3"/>
-    <rect x="560" y="158" width="125" height="54" rx="12" fill="#DCEAF2" stroke="#42657B" stroke-width="3"/>
-    <text x="385" y="194" text-anchor="middle" font-size="22">exon</text><text x="622" y="194" text-anchor="middle" font-size="22">exon</text>
-    <rect x="450" y="158" width="110" height="54" rx="12" fill="#E8EDF0" stroke="#617985" stroke-width="3" stroke-dasharray="7 5"/>
-    <text x="505" y="194" text-anchor="middle" font-size="22">intron</text>
-    <path d="M550 255V315" stroke="#42657B" stroke-width="5"/>
-    <path d="M535 300L550 320L565 300" fill="none" stroke="#42657B" stroke-width="5"/>
-    <text x="620" y="294" font-size="23">spliceosome removes intron; exons join</text>
-    <text x="100" y="405" font-size="28" font-weight="700">Mature mRNA</text>
-    <path d="M300 425H820" stroke="#A84B4B" stroke-width="12" stroke-linecap="round"/>
-    <path d="M285 405L300 425L285 445L270 425Z" fill="#E8C85B" stroke="#8D762B" stroke-width="3"/>
-    <text x="300" y="490" text-anchor="middle" font-size="22">5&#8242; cap</text>
-    <text x="845" y="438" font-size="23" fill="#8D762B">AAAAAA</text>
-    <text x="830" y="490" text-anchor="middle" font-size="22">poly-A tail at 3&#8242; end</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 692 299" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">RNA before and after processing</title>
+  <desc id="figure-description">Three blocks lie between the 5&#8242; and 3&#8242; ends of the upper strand. In the lower strand, blocks 1 and 2 touch, with a diamond at the 5&#8242; end and a run of A letters at the 3&#8242; end.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 9 4 0 8Z" fill="#19374a"/>
+    </marker>
+  </defs>
+  <g font-family="Liberation Sans, Arial, sans-serif" fill="#19374a" stroke-linecap="round" stroke-linejoin="round">
+    <text x="150" y="51" text-anchor="middle" font-size="24" font-weight="700">Pre-mRNA</text>
+    <path d="M76 98 H624" stroke="#913f72" stroke-width="5" fill="none" />
+    <rect x="100" y="76" width="162" height="44" rx="4" fill="#c6e5ee" stroke="#39839e"/>
+    <rect x="262" y="76" width="152" height="44" rx="4" fill="#fbf2df" stroke="#a26a24"/>
+    <rect x="414" y="76" width="184" height="44" rx="4" fill="#d1e8dd" stroke="#4a856f"/>
+    <text x="181" y="104" text-anchor="middle" font-size="19" >1</text>
+    <text x="506" y="104" text-anchor="middle" font-size="19" >2</text>
+    <text x="55" y="104" text-anchor="middle" font-size="18" >5&#8242;</text>
+    <text x="650" y="104" text-anchor="middle" font-size="18" >3&#8242;</text>
+    <path d="M345 134 V208" stroke="#19374a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+    <text x="159" y="210" text-anchor="middle" font-size="24" font-weight="700">Mature mRNA</text>
+    <path d="M77 257 H628" stroke="#913f72" stroke-width="5" fill="none" />
+    <rect x="100" y="236" width="162" height="44" rx="4" fill="#c6e5ee" stroke="#39839e"/>
+    <rect x="262" y="236" width="184" height="44" rx="4" fill="#d1e8dd" stroke="#4a856f"/>
+    <text x="181" y="264" text-anchor="middle" font-size="19" >1</text>
+    <text x="354" y="264" text-anchor="middle" font-size="19" >2</text>
+    <path d="M66 257 80 243 94 257 80 271Z" stroke="#997123" stroke-width="2" fill="#efd591" />
+    <rect x="455" y="239" width="168" height="38" rx="4" fill="#fcf0dd" stroke="#b27339"/>
+    <text x="539" y="264" text-anchor="middle" font-size="19" font-weight="700">AAAAAA&#8230;</text>
+    <text x="51" y="263" text-anchor="middle" font-size="18" >5&#8242;</text>
+    <text x="649" y="263" text-anchor="middle" font-size="18" >3&#8242;</text>
+
   </g>
 </svg>

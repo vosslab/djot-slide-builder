@@ -1,22 +1,46 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="768.938" height="472.289" viewBox="40.500 62.410 768.938 472.289">
-<title>Pressure and temperature regions for water</title>
-<desc>Original schematic phase diagram labels ice, liquid water, and water vapor, with the triple and critical points marked. The axes and phase boundaries are schematic.</desc>
-<rect width="900" height="560" fill="none" />
-<g font-family="sans-serif" fill="#172b45" stroke="#172b45">
-  <path d="M150 460V80M150 460H800" fill="none" stroke-width="4" />
-  <path d="M150 460C225 390 265 320 320 295C382 268 445 270 520 225C610 170 690 130 760 100" fill="none" stroke="#2887ad" stroke-width="6" />
-  <path d="M320 295C315 250 307 190 300 100" fill="none" stroke="#2887ad" stroke-width="6" />
-  <path d="M320 295C400 325 500 355 600 370C665 382 720 390 760 400" fill="none" stroke="#2887ad" stroke-width="6" />
-  <circle cx="320" cy="295" r="8" fill="#d67d2c" stroke="none" />
-  <circle cx="760" cy="100" r="8" fill="#d67d2c" stroke="none" />
-  <text x="400" y="190" font-size="36" stroke="none">Liquid water</text>
-  <text x="210" y="180" font-size="36" stroke="none">Ice</text>
-  <text x="500" y="420" font-size="36" stroke="none">Water vapor</text>
-  <text x="330" y="282" font-size="22" stroke="none">Triple point</text>
-  <text x="660" y="88" font-size="22" stroke="none">Critical point</text>
-  <text x="455" y="520" text-anchor="middle" font-size="28" stroke="none">Temperature (°C)</text>
-  <text x="320" y="486" text-anchor="middle" font-size="16" stroke="none">0.01</text><text x="520" y="486" text-anchor="middle" font-size="16" stroke="none">100</text><text x="760" y="486" text-anchor="middle" font-size="16" stroke="none">374</text>
-  <text x="138" y="465" text-anchor="end" font-size="16" stroke="none">0.006</text><text x="138" y="295" text-anchor="end" font-size="16" stroke="none">1</text><text x="138" y="105" text-anchor="end" font-size="16" stroke="none">218</text>
-  <text x="70" y="270" text-anchor="middle" font-size="28" transform="rotate(-90 70 270)" stroke="none">Pressure</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="518" viewBox="0 0 920 518" role="img" aria-labelledby="title desc">
+  <title id="title">Water phase diagram</title>
+  <desc id="desc">Schematic pressure-temperature diagram. The ice&#8211;vapor boundary rises to the triple point. The ice&#8211;liquid boundary slopes left of the triple point as pressure rises. The liquid&#8211;vapor boundary rises to the critical point. Temperature spacing is schematic.</desc>
+  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
+
+    <defs>
+      <marker id="axis-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+        <path d="M1 1 7 4 1 7" fill="none" stroke="#213341" stroke-width="1.5"/>
+      </marker>
+    </defs>
+    <!-- Topology and representative coordinates: OpenStax University Physics 2, Figure 1.12; IAPWS. Temperature spacing is schematic. -->
+    <g id="phase-regions">
+      <path d="M103 36H243C246 112 257 208 284 347C225 408 171 431 103 442Z" fill="#e2ecf4"/>
+      <path d="M243 36H769V83C649 124 530 169 434 225C372 260 322 299 284 347C257 208 246 112 243 36Z" fill="#d1eded"/>
+      <path d="M103 442C171 431 225 408 284 347C322 299 372 260 434 225C530 169 649 124 769 83H868V448H103Z" fill="#f6edda"/>
+      <path d="M103 442C171 431 225 408 284 347M243 36C246 112 257 208 284 347C322 299 372 260 434 225C530 169 649 124 769 83" fill="none" stroke="#205b6c" stroke-width="4"/>
+    </g>
+    <g fill="none" stroke="#213341" stroke-width="3">
+      <path d="M103 448H879" marker-end="url(#axis-arrow)"/>
+      <path d="M103 448V29" marker-end="url(#axis-arrow)"/>
+    </g>
+    <path d="M106 272h298" stroke="#546976" stroke-width="2" stroke-dasharray="5 6"/>
+    <circle cx="319" cy="272" r="5" fill="#314d5b"/>
+    <path d="M319 272l23-53h42" fill="none" stroke="#546976" stroke-width="2"/>
+    <text x="137" y="262" font-size="19">1 atm</text>
+    <text x="308" y="207" font-size="17">Room temperature</text>
+    <g fill="#205b6c"><circle cx="284" cy="347" r="6"/><circle cx="769" cy="83" r="6"/></g>
+    <g font-size="29" font-weight="600">
+      <text x="145" y="214">Ice</text><text x="380" y="155">Liquid water</text>
+      <text x="601" y="322">Water vapor</text>
+    </g>
+    <g font-size="21" font-weight="600">
+      <text x="297" y="376">Triple point</text>
+      <text x="758" y="55" text-anchor="end">Critical point</text>
+    </g>
+    <g font-size="19">
+      <text x="297" y="399">0.01 &#176;C, 0.6117 kPa</text>
+      <text x="759" y="77" text-anchor="end">374 &#176;C, 22.06 MPa</text>
+    </g>
+    <g font-size="25" font-weight="600">
+      <text x="500" y="497" text-anchor="middle">Temperature</text>
+      <text x="50" y="238" text-anchor="middle" transform="rotate(-90 50 238)">Pressure</text>
+    </g>
+    <text x="868" y="488" text-anchor="end" font-size="19">Schematic</text>
+  </g>
+</svg>

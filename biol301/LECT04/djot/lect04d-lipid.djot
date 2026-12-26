@@ -57,7 +57,7 @@ Ask what makes a tail unsaturated. Count C=C bonds first. Then look at the shape
 
 @body
 
-![Three 18-carbon fatty acids. At the top is straight saturated stearic acid. In the middle is a bent cis-unsaturated chain. At the bottom is a straighter trans-unsaturated chain.](assets/lect04d-lipid/openstax-3-16.jpg)
+![Three 18-carbon fatty acids. At the top is straight saturated stearic acid. In the middle is a bent cis-unsaturated chain. At the bottom is a straighter trans-unsaturated chain.](assets/lect04d-lipid/fatty-acid-packing.drawn.svg)
 
 *Same tail length and temperature.* Which tails pack closer? Which otherwise similar fats tend to be firmer?
 
@@ -65,7 +65,7 @@ Give a shape clue for your picks.
 
 @citation
 
-OpenStax, Biology 2e, Figure 3.16 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+BIOL 301 drawing from PubChem CIDs 5281, 445639, and 637517, rendered with Ferrum.
 
 @speaker-notes
 
@@ -154,11 +154,11 @@ Lipids generally lack repeating monomer chains.
 
 @bottom
 
-![Glycerol has three connected carbons, each bonded to a hydroxyl group. Palmitic acid has a carboxyl group with C=O and O–H bonds at one end of its hydrocarbon chain.](assets/lect04d-lipid/glycerol-and-fatty-acid-structures.drawn.svg)
+![Glycerol has three connected carbons, each bonded to a hydroxyl group. Palmitic acid has a carboxyl group with C=O and O-H bonds at one end of its hydrocarbon chain.](assets/lect04d-lipid/glycerol-and-fatty-acid-structures.drawn.svg)
 
 @speaker-notes
 
-Trace the three glycerol carbons across the top. Follow the bond down from each carbon to its hydroxyl group. On the fatty acid, find the carboxyl carbon and both oxygens. Each bend and the far end of the zigzag represent carbons in the hydrocarbon chain.
+Trace the three glycerol carbons. Follow the bond from each carbon to its hydroxyl group. On the fatty acid, find the carboxyl carbon and both oxygens. Trace the connected carbons in the hydrocarbon chain.
 
 === layout: stacked-panels
 
@@ -186,19 +186,21 @@ Start with the first glycerol O-H. Trace that O and the neighboring fatty acid's
 
 @image
 
-![A phospholipid shown as a structural formula, a space-filling model, and a membrane symbol; the diagram labels phosphate, glycerol, saturated and unsaturated fatty-acid tails, a hydrophilic head, and hydrophobic tails](assets/lect04d-lipid/openstax-3-19.png)
+![A phosphatidylcholine structural formula with its phosphate marked and two fatty-acid tails, alongside a space-filling model and a membrane symbol with labeled hydrophilic head and hydrophobic tails](assets/lect04d-lipid/phospholipid-three-views.image.svg)
 
 @caption
 
-Find the polar head and both hydrophobic tails in each view. *R* = choline in phosphatidylcholine. *Cis* C=C bends one tail.
+Find the phosphate-containing head and both hydrophobic tails in each view. *Cis* C=C bends one tail.
 
 @citation
 
-OpenStax, Biology 2e, Figure 3.19 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+BIOL 301 structure. Model and symbol adapted from OpenStax Fig. 3.19 (CC BY-NC-SA 4.0).
 
 @speaker-notes
 
-Start with the formula. R stands for the group attached to phosphate. In phosphatidylcholine, that group is choline. Then find phosphate, glycerol, and both tails in the three views. Point to the bend at the cis double bond.
+Start with the marked phosphorus in the formula. Trace the phosphate to choline on one side and to glycerol on the other. Then find the head and both tails in the three views. Point to the bend at the cis double bond.
+
+BIOL 301 rendered the structure with Ferrum from PubChem CID 5497103. The model and symbol are from OpenStax, _Biology 2e_, Figure 3.19.
 
 === layout: two-panels
 
@@ -274,7 +276,7 @@ Give 30 seconds to write names and underline, then 15 seconds to compare or chec
 
 @body
 
-![RDKit cholesterol structure with four fused rings, hydroxyl group, and branched hydrocarbon tail](assets/lect04d-lipid/steroid-cholesterol.drawn.svg)
+![Cholesterol structure with four fused rings, hydroxyl group, and branched hydrocarbon tail](assets/lect04d-lipid/steroid-cholesterol.drawn.svg)
 
 - Mark four fused rings, OH, and tail. What can H-bond with water?
 
@@ -296,7 +298,7 @@ Keep all seven structures on screen while students write. In class, give 30 seco
 
 ![B. Four fused rings with an OH group and a branched hydrocarbon tail](assets/lect04d-lipid/quiz-B-steroid.drawn.svg)
 
-![C. Six-membered ring drawn flat, with one ring oxygen and several OH groups](assets/lect04d-lipid/quiz-C-glucose.drawn.svg)
+![C. Six-membered ring in Haworth projection with one ring oxygen and several OH groups](repo:biol301/LECT05/djot/assets/lect05d-chap5_summary/glucose-haworth-card-c.drawn.svg)
 
 ![D. Open chain drawn vertically, with an aldehyde at one end and OH groups along the chain](assets/lect04d-lipid/quiz-D-glucose-open-chain.drawn.svg)
 
@@ -322,7 +324,7 @@ Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 ![B, cholesterol with four fused rings and a hydrocarbon tail](assets/lect04d-lipid/quiz-B-steroid.drawn.svg)
 
-![C, beta-D-glucose in Haworth projection](assets/lect04d-lipid/quiz-C-glucose.drawn.svg)
+![C, beta-D-glucopyranose in Haworth projection](repo:biol301/LECT05/djot/assets/lect05d-chap5_summary/glucose-haworth-card-c.drawn.svg)
 
 ![D, D-glucose in Fischer projection](assets/lect04d-lipid/quiz-D-glucose-open-chain.drawn.svg)
 
@@ -340,7 +342,7 @@ Adapted from Neil R. Voss, _Biology Problems_ (CC BY 4.0).
 
 @speaker-notes
 
-A and C are two views of beta-D-glucose. D shows open-chain D-glucose. Look for the fused rings in B with the hydroxyl and tail at opposite ends, and three ester-linked tails in E. Both F and G have a carboxyl group at the end of a hydrocarbon chain. G is the short-chain fatty acid butyrate. If someone counted oxygens, ask them to use the whole structure to check their answer.
+A and C are two views of beta-D-glucose. D shows open-chain D-glucose. Look for the fused rings in B with the hydroxyl and tail at opposite ends, and three ester-linked tails in E. Both F and G have a carboxyl group at the end of a hydrocarbon chain. G shows butyric acid, the protonated form of butyrate. If someone counted oxygens, ask them to use the whole structure to check their answer.
 
 === layout: section
 
@@ -372,7 +374,7 @@ What do a triacylglycerol, cholesterol, and a glycerol-based phospholipid have i
 
 @body
 
-![RDKit triacylglycerol structure with glycerol joined by three ester linkages to fatty-acid chains](assets/lect04d-lipid/classify-E-triacylglycerol.drawn.svg)
+![Triacylglycerol structure with glycerol joined by three ester linkages to fatty-acid chains](assets/lect04d-lipid/classify-E-triacylglycerol.drawn.svg)
 
 - Three ester linkages connect the glycerol backbone to three fatty-acid chains.
 
@@ -382,7 +384,7 @@ What do a triacylglycerol, cholesterol, and a glycerol-based phospholipid have i
 
 @body
 
-![Tripalmitin has a horizontal three-carbon glycerol backbone. From each backbone carbon, a bond leads to an oxygen, then to a carbonyl carbon that starts a fatty-acid chain. The three O–C(=O) groups are highlighted.](assets/lect04d-lipid/tripalmitin-ester-connections.drawn.svg)
+![Tripalmitin has a three-carbon glycerol backbone. Each highlighted ester oxygen connects one backbone carbon to a carbonyl carbon at the start of a fatty-acid chain.](assets/lect04d-lipid/tripalmitin-ester-connections.drawn.svg)
 
 Start at the glycerol backbone. Trace an O-C(=O) linkage out to each of the three tails.
 
@@ -452,7 +454,7 @@ WHO, [Trans Fat Fact Sheet](https://www.who.int/news-room/fact-sheets/detail/tra
 
 @body
 
-![RDKit structures of ALA 18:3, EPA 20:5, and DHA 22:6 omega-3 fatty acids](assets/lect04d-lipid/omega3-comparison.drawn.svg)
+![Structures of ALA 18:3, EPA 20:5, and DHA 22:6 omega-3 fatty acids](assets/lect04d-lipid/omega3-comparison.drawn.svg)
 
 @speaker-notes
 
@@ -546,7 +548,7 @@ Start in the water on either side and trace toward the middle. Which part of the
 
 @body
 
-![RDKit cholesterol structure shows the four fused-ring steroid nucleus](assets/lect04d-lipid/cholesterol-four-rings.drawn.svg)
+![Cholesterol structure shows the four fused-ring steroid nucleus](assets/lect04d-lipid/cholesterol-four-rings.drawn.svg)
 
 === layout: one-panel
 

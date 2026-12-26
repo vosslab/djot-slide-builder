@@ -1,21 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="603" viewBox="76 37 1128 603" role="img">
-  <title>Leaf cross section and gas exchange</title>
-  <desc>Original schematic showing epidermis, palisade and spongy mesophyll, vein, and a stoma with carbon dioxide entering and oxygen leaving.</desc>
-  <path d="M90 118 Q640 70 1190 118 L1190 518 Q640 556 90 518Z" fill="#d5ead0" stroke="#355e4b" stroke-width="8"/>
-  <path d="M100 132 Q640 90 1180 132 L1180 184 Q640 148 100 184Z" fill="#eaf5df" stroke="#4a7554" stroke-width="4"/>
-  <path d="M100 470 Q640 504 1180 470 L1180 505 Q640 540 100 505Z" fill="#eaf5df" stroke="#4a7554" stroke-width="4"/>
-  <g fill="#8cbc77" stroke="#4a7554" stroke-width="3">
-    <rect x="155" y="195" width="82" height="120" rx="34"/><rect x="260" y="191" width="82" height="124" rx="34"/><rect x="365" y="188" width="82" height="128" rx="34"/><rect x="470" y="185" width="82" height="130" rx="34"/><rect x="575" y="182" width="82" height="132" rx="34"/><rect x="680" y="182" width="82" height="132" rx="34"/><rect x="785" y="185" width="82" height="130" rx="34"/><rect x="890" y="188" width="82" height="128" rx="34"/><rect x="995" y="191" width="82" height="124" rx="34"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 405" role="img" aria-labelledby="title desc">
+  <title id="title">Broadleaf cross section and gas exchange</title>
+  <desc id="desc">Upper palisade cells overlie spongy mesophyll and air spaces. An open stoma between lower guard cells connects the outside air to those spaces. Carbon dioxide enters and oxygen exits.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#172e39"/>
+    </marker>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#176ba1"/>
+    </marker>
+    <marker id="red-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#a04424"/>
+    </marker><g id="palisade"><path d="M-24 -41 Q-12 -48 6 -46 Q25 -45 24 -23 L21 28 Q18 48 -3 47 Q-26 45 -24 23Z" fill="#9bc877" stroke="#35654e" stroke-width="1.7"/><ellipse cx="-15" cy="-25" rx="4.5" ry="7" fill="#538850" stroke="none" stroke-width="2"/><ellipse cx="15" cy="-16" rx="4.5" ry="7" fill="#538850" stroke="none" stroke-width="2"/><ellipse cx="-14" cy="4" rx="4.5" ry="7" fill="#538850" stroke="none" stroke-width="2"/><ellipse cx="13" cy="24" rx="4.5" ry="7" fill="#538850" stroke="none" stroke-width="2"/><ellipse cx="-7" cy="33" rx="4.5" ry="7" fill="#538850" stroke="none" stroke-width="2"/></g><g id="spongy"><path d="M-38 6 Q-45 -13 -23 -19 Q-8 -31 5 -17 Q18 -9 30 -17 Q45 -16 40 2 Q37 19 20 17 Q8 17 -3 26 Q-24 24 -24 15 Q-34 15 -38 6Z" fill="#b8d98d" stroke="#35654e" stroke-width="1.6"/><ellipse cx="-21" cy="2" rx="5" ry="3.5" fill="#548a51" stroke="none" stroke-width="2"/><ellipse cx="-7" cy="-12" rx="5" ry="3.5" fill="#548a51" stroke="none" stroke-width="2"/><ellipse cx="0" cy="13" rx="5" ry="3.5" fill="#548a51" stroke="none" stroke-width="2"/><ellipse cx="26" cy="1" rx="5" ry="3.5" fill="#548a51" stroke="none" stroke-width="2"/></g>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
+    <g id="leaf-tissue">
+      <path d="M60 108 Q455 76 915 109 L915 282 Q855 290 803 293 L788 291 Q777 263 803 243 C829 224 809 205 782 206 C748 206 726 228 747 251 Q773 269 760 294 Q395 302 60 280Z" fill="#f5f7e7" stroke="none" stroke-width="2"/><path d="M60 108V280 M915 109V282" fill="none" stroke="#35654e" stroke-width="2"/>
+      <path d="M60 108 Q455 76 915 109 L915 128 Q455 95 60 127Z" fill="#90bb6e" stroke="#35654e" stroke-width="2"/>
+      <path d="M60 107 Q455 75 915 108" fill="none" stroke="#315944" stroke-width="5"/>
+      <path d="M111 104.4 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M163 101.2 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M215 98.5 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M267 96.3 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M319 94.5 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M371 93.2 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M423 92.4 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M475 92.0 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M527 92.1 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M579 92.7 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M631 93.8 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M683 95.4 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M735 97.4 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M787 99.9 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M839 102.8 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M891 106.3 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <use href="#palisade" transform="translate(96 175) rotate(5)"/>
+      <use href="#palisade" transform="translate(150 170) rotate(3)"/>
+      <use href="#palisade" transform="translate(207 165) rotate(-2)"/>
+      <use href="#palisade" transform="translate(264 164) rotate(4)"/>
+      <use href="#palisade" transform="translate(323 163) rotate(-1)"/>
+      <use href="#palisade" transform="translate(382 161) rotate(3)"/>
+      <use href="#palisade" transform="translate(444 160) rotate(-4)"/>
+      <use href="#palisade" transform="translate(502 161) rotate(1)"/>
+      <use href="#palisade" transform="translate(559 161) rotate(-1)"/>
+      <use href="#palisade" transform="translate(617 160) rotate(-5)"/>
+      <use href="#palisade" transform="translate(675 163) rotate(4)"/>
+      <use href="#palisade" transform="translate(730 166) rotate(-3)"/>
+      <use href="#palisade" transform="translate(785 169) rotate(3)"/>
+      <use href="#palisade" transform="translate(841 172) rotate(2)"/>
+      <use href="#palisade" transform="translate(890 176) rotate(7)"/>
+      <use href="#spongy" transform="translate(102 234) rotate(8) scale(0.9)"/>
+      <use href="#spongy" transform="translate(180 249) rotate(-5) scale(1)"/>
+      <use href="#spongy" transform="translate(250 225) rotate(12) scale(0.9)"/>
+      <use href="#spongy" transform="translate(296 261) rotate(-8) scale(1)"/>
+      <use href="#spongy" transform="translate(369 224) rotate(-14) scale(0.9)"/>
+      <use href="#spongy" transform="translate(410 263) rotate(14) scale(0.85)"/>
+      <use href="#spongy" transform="translate(498 215) rotate(8) scale(0.85)"/>
+      <use href="#spongy" transform="translate(553 250) rotate(-4) scale(0.85)"/>
+      <use href="#spongy" transform="translate(616 235) rotate(-22) scale(0.84)"/>
+      <use href="#spongy" transform="translate(705 227) rotate(18) scale(0.85)"/>
+      <use href="#spongy" transform="translate(796 217) rotate(-3) scale(0.75)"/>
+      <use href="#spongy" transform="translate(876 240) rotate(13) scale(0.95)"/>
+      <path d="M60 280 Q390 302 745 294 L751 275 Q400 281 60 261Z" fill="#a5c67f" stroke="#35654e" stroke-width="2"/>
+      <path d="M795 274 Q855 271 915 262 L915 282 Q853 288 795 293Z" fill="#a5c67f" stroke="#35654e" stroke-width="2"/>
+      <path d="M742 294 C731 278 740 264 752 267 C769 268 769 288 760 294Z" fill="#7eb36b" stroke="#35654e" stroke-width="2.2"/>
+      <path d="M786 294 C780 284 778 271 793 265 C805 262 816 279 804 293Z" fill="#7eb36b" stroke="#35654e" stroke-width="2.2"/>
+      <path d="M60 281 Q395 302 740 295 M807 293 Q861 290 915 283" fill="none" stroke="#35654e" stroke-width="3"/>
+      <path d="M110 268.8 v17" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M165 272.3 v17" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M220 275.2 v17" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M275 277.4 v17" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M330 278.9 v17" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M385 279.8 v17" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M440 280.0 v17" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M495 279.5 v17" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M550 278.4 v17" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M605 276.6 v17" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M660 274.2 v17" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M715 271.1 v17" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <path d="M844 271 v19 M882 267 v18" fill="none" stroke="#35654e" stroke-width="1.1"/>
+      <ellipse cx="473" cy="251" rx="52" ry="26" fill="#eed5a3" stroke="#876641" stroke-width="2.4"/>
+      <ellipse cx="452" cy="242" rx="8" ry="8" fill="#b7e0e4" stroke="#866c49" stroke-width="1.2"/>
+      <ellipse cx="472" cy="240" rx="10" ry="10" fill="#b7e0e4" stroke="#866c49" stroke-width="1.2"/>
+      <ellipse cx="495" cy="243" rx="8" ry="8" fill="#b7e0e4" stroke="#866c49" stroke-width="1.2"/>
+      <ellipse cx="451" cy="259" rx="4" ry="4" fill="#e9b472" stroke="#866c49" stroke-width="1.2"/>
+      <ellipse cx="466" cy="260" rx="5" ry="5" fill="#e9b472" stroke="#866c49" stroke-width="1.2"/>
+      <ellipse cx="479" cy="260" rx="5" ry="5" fill="#e9b472" stroke="#866c49" stroke-width="1.2"/>
+      <ellipse cx="494" cy="258" rx="4" ry="4" fill="#e9b472" stroke="#866c49" stroke-width="1.2"/>
+    </g>
+    <g id="gas-exchange">
+      <path d="M757 349 C757 329 768 314 772 280 Q775 253 747 240 L729 236" fill="none" stroke="#176ba1" stroke-width="3" marker-end="url(#blue-arrow)" stroke-dasharray="6 5"/>
+      <path d="M795 223 Q776 242 781 273 Q784 311 824 337" fill="none" stroke="#a04424" stroke-width="3" marker-end="url(#red-arrow)" stroke-dasharray="6 5"/>
+      <text x="735" y="377" font-size="21" text-anchor="end" font-weight="bold" fill="#176ba1">CO&#8322; enters</text>
+      <text x="833" y="377" font-size="21" text-anchor="start" font-weight="bold" fill="#a04424">O&#8322; exits</text>
+    </g>
+    <g id="anatomy-labels">
+      <text x="76" y="61" font-size="22" text-anchor="start" font-weight="bold" fill="#172e39">Upper epidermis</text>
+      <path d="M173 68 L178 109" fill="none" stroke="#172e39" stroke-width="2"/>
+      <text x="373" y="55" font-size="22" text-anchor="middle" font-weight="bold" fill="#172e39">Palisade mesophyll</text>
+      <path d="M375 62 L380 133" fill="none" stroke="#172e39" stroke-width="2"/>
+      <text x="890" y="55" font-size="22" text-anchor="end" font-weight="bold" fill="#172e39">Spongy mesophyll</text>
+      <path d="M862 62 L937 115 L937 219 L891 236" fill="none" stroke="#172e39" stroke-width="2"/>
+      <text x="65" y="343" font-size="21" text-anchor="start" font-weight="bold" fill="#172e39">Lower epidermis</text>
+      <path d="M164 320 L159 283" fill="none" stroke="#172e39" stroke-width="2"/>
+      <text x="474" y="342" font-size="21" text-anchor="middle" font-weight="bold" fill="#172e39">Vein</text>
+      <path d="M475 317 V279" fill="none" stroke="#172e39" stroke-width="2"/>
+      <text x="665" y="320" font-size="21" text-anchor="end" font-weight="bold" fill="#172e39">Stoma</text>
+      <path d="M675 313 L736 302 L772 295" fill="none" stroke="#172e39" stroke-width="2"/>
+    </g>
   </g>
-  <g fill="#d9e8c7" stroke="#759263" stroke-width="3">
-    <ellipse cx="185" cy="375" rx="63" ry="40"/><ellipse cx="330" cy="370" rx="76" ry="48"/><ellipse cx="490" cy="382" rx="70" ry="44"/><ellipse cx="760" cy="375" rx="82" ry="48"/><ellipse cx="940" cy="382" rx="70" ry="46"/><ellipse cx="1085" cy="368" rx="63" ry="40"/>
-  </g>
-  <path d="M525 438 Q635 360 755 438 Q635 470 525 438Z" fill="#f6d78b" stroke="#8c6b35" stroke-width="4"/><path d="M565 434 Q635 414 715 434" fill="none" stroke="#6f8e56" stroke-width="12"/>
-  <g font-family="Arial,sans-serif" font-size="28" fill="#203b32" font-weight="600">
-    <text x="110" y="68">upper epidermis</text><text x="420" y="170">palisade mesophyll</text><text x="420" y="350">spongy mesophyll</text><text x="580" y="487">vein</text><text x="100" y="598">lower epidermis</text><text x="880" y="568">stoma</text>
-  </g>
-  <g stroke="#203b32" stroke-width="3" fill="none"><path d="M235 76 L235 125"/><path d="M605 178 L605 206"/><path d="M600 356 L600 379"/><path d="M645 475 L645 444"/><path d="M1000 540 L1000 485"/></g>
-  <path d="M900 584 C965 572 1015 556 1045 500" stroke="#287db0" stroke-width="8" fill="none" marker-end="url(#a)"/><text x="880" y="625" font-family="Arial" font-size="25" fill="#175c86">CO&#8322; enters</text>
-  <path d="M1070 500 C1100 542 1130 559 1170 570" stroke="#b7573c" stroke-width="8" fill="none" marker-end="url(#b)"/><text x="1090" y="625" font-family="Arial" font-size="25" fill="#8d3c27">O&#8322; exits</text>
-  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#287db0"/></marker><marker id="b" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#b7573c"/></marker></defs>
 </svg>

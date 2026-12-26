@@ -109,7 +109,7 @@ The course used [Mol*](https://doi.org/10.1093/nar/gkab314) to render three view
 
 @image
 
-![Amino acid diagram with an amino group, a carboxyl group, hydrogen, and an R group bonded to the alpha carbon.](assets/lect04e-protein/openstax-fig-3-22-general-amino-acid.png)
+![Neutral L-alanine with an explicit hydrogen, amino group, carboxyl group, and methyl side chain attached to its gold-marked alpha carbon.](assets/lect04e-protein/alanine-alpha-carbon.drawn.svg)
 
 @caption
 
@@ -117,7 +117,7 @@ Trace the bonds from the &alpha;-carbon to H, amino, carboxyl, and R. Which grou
 
 @citation
 
-OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+BIOL 301 molecular drawing from the [wwPDB Chemical Component Dictionary](https://www.wwpdb.org/data/ccd).
 
 @speaker-notes
 
@@ -157,13 +157,13 @@ Give students 20 seconds. Keep A-C(=O) on the left and NH-B on the right as we a
 
 @speaker-notes
 
-Trace OH from the left and H from the right into water. Use the paired slides to compare the reactants and products. Keep A and B on the board when we move to sequence. The textbook figure is in the reference slides.
+Trace OH from the left and H from the right into water. Use the paired slides to compare the reactants and products. Keep A and B on the board when we move to sequence. The reference slides show this model with glycine and alanine.
 
 === layout: big-image
 
 @image
 
-![Three residues joined by two peptide bonds, with their side chains and chain direction shown](assets/lect04e-protein/three-residue-chain.svg)
+![Ala-Ser-Val with the two peptide bonds in gold and the N end in teal and the C end in violet.](assets/lect04e-protein/asv-peptide.drawn.svg)
 
 @caption
 
@@ -544,7 +544,7 @@ Use the two poses to trace one step. The heads take turns attaching to the micro
 
 @image
 
-![Amino acid schematic with its central alpha carbon circled.](assets/lect04e-protein/alpha-carbon-focus.drawn.svg)
+![Gold marks the alpha carbon in L-alanine. The side chain is methyl.](assets/lect04e-protein/alanine-alpha-carbon.drawn.svg)
 
 @caption
 
@@ -552,7 +552,7 @@ Use the two poses to trace one step. The heads take turns attaching to the micro
 
 @citation
 
-Original BIOL 301 schematic.
+BIOL 301 molecular drawing from the [wwPDB Chemical Component Dictionary](https://www.wwpdb.org/data/ccd).
 
 === layout: one-panel
 
@@ -568,7 +568,7 @@ Original BIOL 301 schematic.
 
 @image
 
-![OpenStax amino-acid structures cropped to show nonpolar side chains](assets/lect04e-protein/amino-nonpolar-crops.image.svg)
+![Nine amino acids with nonpolar side chains. Glycine has H as its side chain.](assets/lect04e-protein/amino-nonpolar.drawn.svg)
 
 @caption
 
@@ -576,13 +576,13 @@ Original BIOL 301 schematic.
 
 @citation
 
-OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+BIOL 301 molecular drawing from the [wwPDB Chemical Component Dictionary](https://www.wwpdb.org/data/ccd).
 
 === layout: big-image
 
 @image
 
-![OpenStax amino-acid structures cropped to show polar side chains](assets/lect04e-protein/amino-polar-crops.image.svg)
+![Six amino acids with polar uncharged side chains, including the phenolic hydroxyl of tyrosine.](assets/lect04e-protein/amino-polar.drawn.svg)
 
 @caption
 
@@ -590,13 +590,13 @@ OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @citation
 
-OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+BIOL 301 molecular drawing from the [wwPDB Chemical Component Dictionary](https://www.wwpdb.org/data/ccd).
 
 === layout: big-image
 
 @image
 
-![OpenStax amino-acid structures cropped to show the charged side chains](assets/lect04e-protein/amino-charged-crops.image.svg)
+![Aspartate and glutamate have negatively charged side chains. Lysine, arginine, and the protonated form of histidine have positively charged side chains.](assets/lect04e-protein/amino-charged.drawn.svg)
 
 @caption
 
@@ -604,7 +604,7 @@ OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @citation
 
-OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+BIOL 301 molecular drawing from the [wwPDB Chemical Component Dictionary](https://www.wwpdb.org/data/ccd).
 
 === layout: one-panel
 
@@ -630,7 +630,7 @@ Each chain has a specific amino-acid sequence. Read it from the amino end (N-ter
 
 @image
 
-![OpenStax diagram showing two amino acids joining to form a peptide bond and water](assets/lect04e-protein/openstax-fig-3-24-peptide-bond.jpg)
+![Glycine and alanine form glycylalanine and water. Gold marks the peptide bond.](assets/lect04e-protein/gly-ala-condensation.drawn.svg)
 
 @caption
 
@@ -638,7 +638,7 @@ Each chain has a specific amino-acid sequence. Read it from the amino end (N-ter
 
 @citation
 
-OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
+BIOL 301 molecular drawing of glycine, L-alanine, glycylalanine, and water.
 
 === layout: one-panel
 
@@ -646,7 +646,7 @@ OpenStax, Biology 2e. CC BY-NC-SA 4.0. Access for free at openstax.org.
 
 @body
 
-![Peptide bond formation joins a carbonyl carbon to an amino nitrogen and releases water](assets/lect04e-protein/dehydration-peptide.svg)
+![Glycine and alanine form glycylalanine and water. Gold marks the peptide bond.](assets/lect04e-protein/gly-ala-condensation.drawn.svg)
 
 === layout: section
 
@@ -676,7 +676,7 @@ Read the residues in order to get the *primary structure*.
 
 @image
 
-![Five-residue fragment GPSQP drawn as a peptide backbone, with the N terminus at left and the C terminus at right](assets/lect04e-protein/sequence-backbone-example.svg)
+![The GPSQP pentapeptide has four peptide bonds marked in gold. Teal marks the N-terminal amino nitrogen and violet marks the C-terminal carboxyl carbon.](assets/lect04e-protein/gpsqp-peptide.drawn.svg)
 
 @caption
 

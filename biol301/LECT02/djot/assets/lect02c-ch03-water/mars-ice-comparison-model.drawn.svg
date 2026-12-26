@@ -1,2 +1,33 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="866.284" height="449.408" viewBox="39.086 60.592 866.284 449.408" role="img" aria-labelledby="title desc"><title id="title">Measured scale of a Martian impact crater and image field</title><desc id="desc">A 35-meter image field is compared with a 6-meter crater. The circles use the reported dimensions to scale the crater relative to the image field; they are a diagram and not the NASA images.</desc><g transform="translate(210 285)"><circle r="160" fill="#c9a77c" stroke="#30445c" stroke-width="4" /><path d="M-110 23C-81-77 43-94 101-22C121 13 99 81 27 101C-56 124-124 82-110 23Z" fill="#8c735c" stroke="#30445c" stroke-width="3" /><circle r="27.43" fill="#d7edf0" stroke="#356d82" stroke-width="3" /><text y="8" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="700" fill="#172b45">6 m</text><text y="190" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="21" fill="#172b45">35 m across</text><text y="218" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="19" fill="#172b45">crater diameter shown to scale</text></g><g transform="translate(565 140)" font-family="Atkinson Hyperlegible Next, sans-serif" fill="#172b45"><rect width="330" height="128" rx="12" fill="#eee5d8" stroke="#30445c" stroke-width="3" /><text x="165" y="37" text-anchor="middle" font-size="22" font-weight="700">October 18, 2008</text><circle cx="165" cy="83" r="28" fill="#837968" /><path d="M147 89 Q165 48 183 81 Q168 105 147 89Z" fill="#f7f3dd" /><rect y="154" width="330" height="128" rx="12" fill="#eee5d8" stroke="#30445c" stroke-width="3" /><text x="165" y="191" text-anchor="middle" font-size="22" font-weight="700">January 14, 2009</text><circle cx="165" cy="237" r="28" fill="#837968" /><path d="M151 243 Q165 215 179 238 Q166 251 151 243Z" fill="#f7f3dd" /></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="456" viewBox="0 0 800 456" role="img" aria-labelledby="title desc">
+  <title id="title">Exposed ice in a Martian impact crater</title>
+  <desc id="desc">Two side-by-side schematic enlargements of the same crater show a larger bright region in October 2008 and a smaller bright region in January 2009. A lower inset compares the width of the six-meter crater to the 35-meter image field.</desc>
+  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Dimensions and observation from NASA/JPL-Caltech/University of Arizona, PIA12217. Patch silhouettes are schematic. -->
+    <defs>
+      <radialGradient id="crater-floor" cx=".41" cy=".32" r=".62">
+        <stop stop-color="#946b52"/><stop offset=".72" stop-color="#7a5443"/><stop offset="1" stop-color="#b48a65"/>
+      </radialGradient>
+      <g id="crater">
+        <path d="M-134-18q-8-36 32-64 38-26 104-23 73 1 102 24 42 31 31 70-13 42-53 54-33 12-83 12-64 1-105-21-28-17-28-52Z" fill="#c7a283" stroke="#7e5944" stroke-width="3"/>
+        <path d="M-89-14q-3-30 21-42 34-20 73-19 50 2 74 19 26 19 18 44-13 40-94 43-87 6-92-45Z" fill="url(#crater-floor)" stroke="#765340" stroke-width="3"/>
+        <path d="M-123-12q4 30 38 44m162-112q22 5 38 24" fill="none" stroke="#ecceb3" stroke-width="4"/>
+      </g>
+    </defs>
+    <use href="#crater" x="198" y="174"/><use href="#crater" x="600" y="174"/>
+    <path d="M132 170q6-22 29-26 11-14 38-7 18-8 41 13l17 7q-3 15-27 21-13 16-40 16-12 5-28-4-22-4-30-20Z" fill="#fff5d9" stroke="#dab994" stroke-width="2"/>
+    <path d="M570 169q9-13 21-13 18-9 31 3l14 9q-5 9-19 9-10 12-22 6-16 1-25-14Z" fill="#fff5d9" stroke="#dab994" stroke-width="2"/>
+    <g text-anchor="middle" font-size="25" font-weight="600">
+      <text x="198" y="44">October 18, 2008</text><text x="600" y="44">January 14, 2009</text>
+    </g>
+    <text x="400" y="274" font-size="21" text-anchor="middle">Enlarged schematic views</text>
+    <g id="scale-comparison">
+      <rect x="177" y="304" width="140" height="140" fill="#f1e3d1" stroke="#806b57" stroke-width="2"/>
+      <circle cx="247" cy="368" r="12" fill="#a17355" stroke="#72503d" stroke-width="2"/>
+      <path d="M177 321h140m-139-5v10m138-10v10m-58 43h71" fill="none" stroke="#63573f" stroke-width="2"/>
+      <text x="247" y="347" font-size="20" text-anchor="middle">35 m wide</text>
+      <text x="338" y="375" font-size="22">6 m crater</text>
+      <text x="338" y="406" font-size="19">Diameter shown to scale</text>
+    </g>
+  </g>
+</svg>

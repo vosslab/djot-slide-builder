@@ -1,0 +1,16 @@
+hydrocortisone-acetate:
+  name: hydrocortisone acetate
+  smiles: CC(=O)OCC(=O)[C@]1(CC[C@@H]2[C@@]1(C[C@@H]([C@H]3[C@H]2CCC4=CC(=O)CC[C@]34C)O)C)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5744
+linoleic-acid:
+  name: linoleic acid
+  smiles: CCCCC/C=C\C/C=C\CCCCCCCC(=O)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5280450
+propanoic-acid:
+  name: propanoic acid
+  smiles: CCC(=O)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/1032
+glyceryl-1-monopropionate:
+  name: glyceryl 1-monopropionate
+  smiles: CCC(=O)OCC(CO)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/117335

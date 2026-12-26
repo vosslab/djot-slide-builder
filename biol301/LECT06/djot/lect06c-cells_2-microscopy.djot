@@ -108,7 +108,7 @@ Ask students to revise using the distance between the features and how each imag
 
 @caption
 
-*Large, round, dark-rimmed cell below tick 6* is about 6 spaces wide. Ticks 6–7 span 10 spaces (11 &micro;m). Width (0.7, 7, or 70 &micro;m)? Show your work.
+*Large, round, dark-rimmed cell below tick 6* is about 6 spaces wide. Ticks 6-7 span 10 spaces (11 &micro;m). Width (0.7, 7, or 70 &micro;m)? Show your work.
 
 @citation
 
@@ -457,17 +457,17 @@ Separate STED example, 33 &micro;m image width. [Alison Dun, ESRIC, CC BY 4.0](h
 
 Which resolves the pair? Which has greater contrast?
 
-*15 s* &nbsp; Write what you know and what you need to measure.
-
-@right
-
-![Drawing of a toy light microscope.](assets/lect06c-cells_2-microscopy/toy-microscope.drawn.svg)
+*15 s* &nbsp; Write what you know and what to measure.
 
 => appear
-*Brightness* &nbsp; Toy 70. College 35. Both backgrounds 10.
+*Spot brightness* &nbsp; Toy 70, college 35. Both backgrounds 10.
 
 => appear
 *Toy* has more contrast. *College* resolves the pair.
+
+@right
+
+![Toy light microscope with an eyepiece above the objective, a test slide on the stage, and a light below.](assets/lect06c-cells_2-microscopy/toy-microscope.drawn.svg)
 
 @speaker-notes
 
@@ -504,7 +504,7 @@ Two EM views of subcellular structure
 
 @right
 
-![Diagram of an electron microscope column beside its control console.](assets/lect06c-cells_2-microscopy/tem-instrument.drawn.svg)
+![Transmission electron microscope with a vertical column, a specimen holder entering from the side, and a control monitor beside it.](assets/lect06c-cells_2-microscopy/tem-instrument.drawn.svg)
 
 @speaker-notes
 
@@ -512,23 +512,29 @@ Electrons must pass through a thin sample. A stain containing heavy atoms makes 
 
 Optional example. Researchers combined views of many copies of one protein, apoferritin, to build a 3D model. The 0.122 nm resolution reported by Nakane and colleagues (2020) describes that particular reconstruction.
 
-=== layout: one-panel
+=== layout: two-panels
+
 # Label the Electron Microscope
 
+@left
 
-@body
+![A beam runs down the center of a TEM column. Leader 1 points to the beam's starting point. There are coils at 2, a thin strip across the beam at 3, and two more sets of coils at 4 and 5. The beam ends at a flat plate at 6.](assets/lect06c-cells_2-microscopy/tem-labeling-prompt.drawn.svg)
 
-![Unlabeled TEM column and optical path with six blank leader lines for a labeling activity](assets/lect06c-cells_2-microscopy/tem-labeling-prompt.drawn.svg)
+@right
 
-Name each part in the electron path.
+Name parts 1 through 6 along the electron path.
 
 => appear
-
-Electron source, condenser lens, thin specimen, objective lens, projector lens, detector.
+1. Electron source
+2. Condenser lens
+3. Thin specimen
+4. Objective lens
+5. Projector lens
+6. Detector
 
 @speaker-notes
 
-Pause for students to identify the components along the electron path. Reveal the component names after they have labeled the blank leader lines.
+Pause for students to identify parts 1 through 6 along the electron path. Reveal the names in order from top to bottom.
 
 === layout: one-panel
 
@@ -536,7 +542,7 @@ Pause for students to identify the components along the electron path. Reveal th
 
 @body
 
-![Diagram of an electron microscope installation with a researcher standing beside it for scale.](assets/lect06c-cells_2-microscopy/tem-facility.drawn.svg)
+![A tall electron microscope enclosure towers over a researcher standing beside it.](assets/lect06c-cells_2-microscopy/tem-facility.drawn.svg)
 
 === layout: two-over-one-panels
 
@@ -544,11 +550,11 @@ Pause for students to identify the components along the electron path. Reveal th
 
 @top-left
 
-![Diagram of the joined modules that enclose a cryo-electron microscope.](assets/lect06c-cells_2-microscopy/cryo-enclosure.drawn.svg)
+![Exterior of the Titan Krios cryo-electron microscope with the enclosure closed.](assets/lect06c-cells_2-microscopy/cryo-enclosure.drawn.svg)
 
 @top-right
 
-![Diagram looking into the service bay of an electron microscope.](assets/lect06c-cells_2-microscopy/cryo-service-bay.drawn.svg)
+![Open access door exposes the vertical column, fittings, and service lines inside the cryo-electron microscope.](assets/lect06c-cells_2-microscopy/cryo-service-bay.drawn.svg)
 
 @bottom
 
@@ -585,7 +591,7 @@ Optional detail. The researchers used folded DNA to hold the labels in place. Th
 - TEM electrons &rarr; through thin specimen
 - SEM electrons &rarr; scan surface
 
-![Three schematic imaging paths: light microscope, transmission electron microscope, and scanning electron microscope](assets/lect06c-cells_2-microscopy/em-paths.drawn.svg)
+![In a light microscope, light travels up from the lamp through the specimen and lenses to the eye. In TEM, electrons travel down through a thin specimen to a detector below. In SEM, a beam scans the specimen surface and electrons from the surface reach a detector at the side.](assets/lect06c-cells_2-microscopy/em-paths.drawn.svg)
 
 === layout: one-panel
 
@@ -792,7 +798,7 @@ No. Some bacteria have specialized internal membranes, including thylakoids in m
 
 @right
 
-![Typical rod-shaped bacterial cell model with a labeled cell envelope, nucleoid, ribosomes, fimbriae, and flagellum.](assets/lect06c-cells_2-microscopy/bacterial-anatomy.drawn.svg)
+![Rod-shaped bacterium. A capsule surrounds the cell wall and plasma membrane. Ribosomes and DNA in the nucleoid are inside. Short fimbriae and a long flagellum project from the surface.](assets/lect06c-cells_2-microscopy/bacterial-anatomy.drawn.svg)
 
 @speaker-notes
 
@@ -804,7 +810,7 @@ Early cells had prokaryotic organization. When discussing adaptation to early Ea
 
 @left
 
-![Diagram of a typical bacterial envelope with DNA in the nucleoid. The DNA has no nuclear envelope around it.](assets/lect06c-cells_2-microscopy/bacterial-envelope-focus.drawn.svg)
+![The plasma membrane lies just inside the cell wall. DNA loops through the nucleoid without a surrounding nuclear envelope.](assets/lect06c-cells_2-microscopy/bacterial-envelope-focus.drawn.svg)
 
 @right
 
@@ -824,7 +830,7 @@ Point to the DNA in the nucleoid and the plasma membrane just inside the outermo
 
 @left
 
-![Unlabeled cross-section of a typical bacterial cell with DNA and ribosomes inside its cell boundary.](assets/lect06c-cells_2-microscopy/bacterial-cross-section.drawn.svg)
+![Unlabeled bacterial cross-section. A looping DNA strand and scattered ribosomes lie inside the plasma membrane and cell wall.](assets/lect06c-cells_2-microscopy/bacterial-cross-section.drawn.svg)
 ![SEM image of *Escherichia coli* with the source 10 micrometer scale bar intact](assets/lect06c-cells_2-microscopy/ecoli-sem.jpg)
 
 @right
@@ -907,7 +913,7 @@ Greek roots of _eukaryote_\: _eu-_ means good or true, and _karyon_ means nut or
 
 @body
 
-![Cross-section diagram of the phospholipid bilayer and its associated proteins.](assets/lect06c-cells_2-microscopy/membrane-bilayer.drawn.svg)
+![In the bilayer, hydrophilic heads face the cell exterior and cytosol. Hydrophobic tails point inward. An integral protein forms an open channel, a peripheral protein sits on the cytosolic side, and a carbohydrate chain projects outside.](assets/lect06c-cells_2-microscopy/membrane-bilayer.drawn.svg)
 
 === layout: two-panels
 
@@ -919,7 +925,7 @@ Greek roots of _eukaryote_\: _eu-_ means good or true, and _karyon_ means nut or
 
 @right
 
-![Bilayer diagram with labels for the hydrophilic heads, hydrophobic tails, proteins, and carbohydrate side chains.](assets/lect06c-cells_2-microscopy/membrane-bilayer.drawn.svg)
+![In the bilayer, hydrophilic heads face the cell exterior and cytosol. Hydrophobic tails point inward. An integral protein forms an open channel, a peripheral protein sits on the cytosolic side, and a carbohydrate chain projects outside.](assets/lect06c-cells_2-microscopy/membrane-bilayer.drawn.svg)
 
 Driving forces favor O~2~ and Na^+^ entry. Here, only the open channel passes Na^+^. Sketch both routes. Label heads, tails, and channel. What still crosses if the channel closes? Why?
 
@@ -929,9 +935,9 @@ TEM: Kevin Mackenzie, University of Aberdeen / Wellcome Collection, CC BY 4.0; a
 
 @speaker-notes
 
-Teach the bilayer with the section model. Point out that the left image is a freeze-fracture TEM showing ridges at the membrane surface. The concentration gradient favors O&#x2082; entry. The electrochemical gradient favors Na⁺ entry. Before students sketch, point to the spanning protein on the right and say, "This open channel is the only path for Na⁺ in our model." Give 25 seconds to sketch, 20 seconds to compare or check the two paths privately, 15 seconds for the oral key, and 10 seconds to make a correction.
+Teach the bilayer with the section model. Point out that the left image is a freeze-fracture TEM showing ridges at the membrane surface. The concentration gradient favors O&#x2082; entry. The electrochemical gradient favors Na&#x207A; entry. Before students sketch, point to the spanning protein on the right and say, "This open channel is the only path for Na&#x207A; in our model." Give 25 seconds to sketch, 20 seconds to compare or check the two paths privately, 15 seconds for the oral key, and 10 seconds to make a correction.
 
-Two layers of phospholipids put water-facing heads on both sides and tails in the hydrophobic center. Draw small nonpolar O&#x2082; through that center. Draw charged Na⁺ through the open channel protein. Close the channel. Na⁺ loses its route in this model and O&#x2082; still diffuses down its concentration gradient. Ask students who drew both molecules through the lipid to move the ion arrow to the protein and cross it out for the closed state.
+Two layers of phospholipids put water-facing heads on both sides and tails in the hydrophobic center. Draw small nonpolar O&#x2082; through that center. Draw charged Na&#x207A; through the open channel protein. Close the channel. Na&#x207A; loses its route in this model and O&#x2082; still diffuses down its concentration gradient. Ask students who drew both molecules through the lipid to move the ion arrow to the protein and cross it out for the closed state.
 
 The left image uses freeze-fracture and etching. Its catalogue specifies a 14 &micro;m image width. The added 1 &micro;m scale bar is 1/14 of the full image width. The original TEM credit is Kevin Mackenzie, University of Aberdeen, Wellcome Collection, CC BY 4.0. Source: https://wellcomecollection.org/works/rz9fhb2m.
 

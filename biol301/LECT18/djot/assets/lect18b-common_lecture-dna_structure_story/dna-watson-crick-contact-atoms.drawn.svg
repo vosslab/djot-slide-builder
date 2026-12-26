@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1154" height="431" viewBox="9 7 1154 431" role="img" aria-labelledby="title description">
-<title id="title">Atom-level Watson–Crick hydrogen-bond contacts</title>
-<desc id="description">Two skeletal base-pair diagrams show covalent bonds as solid lines and hydrogen bonds as dotted lines. Adenine N6–H contacts thymine O4 and thymine N3–H contacts adenine N1. Cytosine N4–H contacts guanine O6, guanine N1–H contacts cytosine N3, and guanine N2–H contacts cytosine O2. The sugars attach through C1′ to N9 in purines and N1 in pyrimidines.</desc>
-<metadata>Original course drawing from 1BNA A:DA5/B:DT20 and A:DG4/B:DC21, DOI 10.2210/pdb1bna/pdb, CC0 structural data. The plane is fit to the heavy ring atoms. H locations are modeled. C1′ labels mark sugar attachment.</metadata>
+<title id="title">Atom-level Watson&#8211;Crick hydrogen-bond contacts</title>
+<desc id="description">Two skeletal base-pair diagrams show covalent bonds as solid lines and hydrogen bonds as dotted lines. Adenine N6&#8211;H contacts thymine O4 and thymine N3&#8211;H contacts adenine N1. Cytosine N4&#8211;H contacts guanine O6, guanine N1&#8211;H contacts cytosine N3, and guanine N2&#8211;H contacts cytosine O2. The sugars attach through C1&#8242; to N9 in purines and N1 in pyrimidines.</desc>
+<metadata>Original course drawing from 1BNA A:DA5/B:DT20 and A:DG4/B:DC21, DOI 10.2210/pdb1bna/pdb, CC0 structural data. The plane is fit to the heavy ring atoms. H locations are modeled. C1&#8242; labels mark sugar attachment.</metadata>
 <g font-family="Atkinson Hyperlegible Next, sans-serif">
 <g id="AT-pair">
-<text x="284.00" y="46.00" font-size="36" fill="#333333" font-weight="700" text-anchor="middle">Adenine–thymine</text>
+<text x="284.00" y="46.00" font-size="36" fill="#333333" font-weight="700" text-anchor="middle">Adenine&#8211;thymine</text>
 <line id="A-N6-T-O4-contact" x1="304.28" y1="138.63" x2="363.24" y2="138.52" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 10"/>
 <line id="T-N3-A-N1-contact" x1="326.71" y1="243.32" x2="276.23" y2="245.68" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 10"/>
 <polygon points="141.97,277.63 156.38,214.97 221.44,199.20 262.24,246.34 241.33,305.36 182.50,326.39" fill="#FFDFCC" stroke="none" stroke-linejoin="round" stroke-width="0"/>
@@ -27,7 +27,7 @@
 <line x1="256.34" y1="138.72" x2="276.28" y2="138.69" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
 <line x1="230.95" y1="129.76" x2="216.10" y2="118.05" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
 <line x1="69.39" y1="294.18" x2="49.10" y2="324.49" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
-<text id="A-C1-prime" x="39.38" y="348.10" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">C1′</text>
+<text id="A-C1-prime" x="39.38" y="348.10" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">C1&#8242;</text>
 <text id="A-H6" x="290.28" y="147.76" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">H</text>
 <text id="A-H6b" x="204.70" y="118.16" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">H</text>
 <text id="A-N1" x="262.24" y="255.44" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">N</text>
@@ -50,8 +50,8 @@
 <line x1="515.98" y1="228.65" x2="494.82" y2="271.68" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
 <line x1="497.09" y1="297.18" x2="517.85" y2="324.71" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
 <line x1="374.60" y1="241.09" x2="354.69" y2="242.02" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
-<text id="T-C1-prime" x="528.62" y="348.10" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">C1′</text>
-<text id="T-C7" x="510.09" y="122.92" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">CH₃</text>
+<text id="T-C1-prime" x="528.62" y="348.10" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">C1&#8242;</text>
+<text id="T-C7" x="510.09" y="122.92" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">CH&#8323;</text>
 <text id="T-H3" x="340.70" y="251.77" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">H</text>
 <text id="T-N1" x="488.13" y="294.39" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">N</text>
 <text id="T-N3" x="388.59" y="249.53" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">N</text>
@@ -59,7 +59,7 @@
 <text id="T-O4" x="377.24" y="147.59" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">O</text>
 </g>
 <g id="GC-pair">
-<text x="888.00" y="46.00" font-size="36" fill="#333333" font-weight="700" text-anchor="middle">Guanine–cytosine</text>
+<text x="888.00" y="46.00" font-size="36" fill="#333333" font-weight="700" text-anchor="middle">Guanine&#8211;cytosine</text>
 <line id="C-N4-G-O6-contact" x1="921.69" y1="146.63" x2="876.73" y2="158.05" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 10"/>
 <line id="G-N1-C-N3-contact" x1="929.41" y1="253.52" x2="979.28" y2="242.35" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 10"/>
 <line id="G-N2-C-O2-contact" x1="946.97" y1="359.02" x2="993.24" y2="346.49" stroke="#460A5C" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 10"/>
@@ -85,7 +85,7 @@
 <line x1="900.70" y1="371.56" x2="919.78" y2="366.39" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
 <line x1="880.98" y1="389.17" x2="873.94" y2="405.20" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
 <line x1="677.63" y1="295.28" x2="655.59" y2="324.70" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
-<text id="G-C1-prime" x="644.88" y="348.10" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">C1′</text>
+<text id="G-C1-prime" x="644.88" y="348.10" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">C1&#8242;</text>
 <text id="G-H1" x="915.69" y="265.69" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">H</text>
 <text id="G-H2" x="933.37" y="371.80" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">H</text>
 <text id="G-H2b" x="867.82" y="428.23" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">H</text>
@@ -110,7 +110,7 @@
 <line x1="1101.00" y1="296.13" x2="1120.99" y2="324.58" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
 <line x1="968.15" y1="134.83" x2="948.98" y2="139.70" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
 <line x1="989.85" y1="118.69" x2="999.46" y2="103.57" stroke="#333333" stroke-width="3.2" stroke-linecap="round"/>
-<text id="C-C1-prime" x="1131.12" y="348.10" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">C1′</text>
+<text id="C-C1-prime" x="1131.12" y="348.10" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">C1&#8242;</text>
 <text id="C-H4" x="935.33" y="152.26" font-size="27" fill="#460A5C" font-weight="700" text-anchor="middle">H</text>
 <text id="C-H4b" x="1007.52" y="100.00" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">H</text>
 <text id="C-N1" x="1092.40" y="293.00" font-size="27" fill="#333333" font-weight="700" text-anchor="middle">N</text>

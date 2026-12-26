@@ -1,0 +1,120 @@
+cholesterol:
+  name: cholesterol
+  smiles: C[C@H](CCCC(C)C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O)C)C
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5997
+tripalmitin:
+  name: tripalmitin
+  smiles: CCCCCCCCCCCCCCCC(=O)OCC(COC(=O)CCCCCCCCCCCCCCC)OC(=O)CCCCCCCCCCCCCCC
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/11147
+tricaprylin:
+  name: tricaprylin
+  smiles: CCCCCCCC(=O)OCC(COC(=O)CCCCCCC)OC(=O)CCCCCCC
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/10850
+butyric-acid:
+  name: butyric acid
+  smiles: CCCC(=O)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/264
+oleic-acid:
+  name: oleic acid
+  smiles: CCCCCCCC/C=C\CCCCCCCC(=O)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/445639
+elaidic-acid:
+  name: elaidic acid
+  smiles: CCCCCCCC/C=C/CCCCCCCC(=O)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/637517
+stearic-acid:
+  name: stearic acid
+  smiles: CCCCCCCCCCCCCCCCCC(=O)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5281
+epa:
+  name: Eicosapentaenoic acid
+  smiles: CC/C=C\C/C=C\C/C=C\C/C=C\C/C=C\CCCC(=O)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/446284
+palmitic-acid:
+  name: palmitic acid
+  smiles: CCCCCCCCCCCCCCCC(=O)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/985
+cortisol:
+  name: cortisol
+  smiles: C[C@]12CCC(=O)C=C1CC[C@@H]3[C@@H]2[C@H](C[C@]4([C@H]3CC[C@@]4(C(=O)CO)O)C)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5754
+aldosterone:
+  name: aldosterone
+  smiles: C[C@]12CCC(=O)C=C1CC[C@@H]3[C@@H]2[C@H](C[C@]4([C@H]3CC[C@@H]4C(=O)CO)C=O)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5839
+progesterone:
+  name: progesterone
+  smiles: CC(=O)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CCC4=CC(=O)CC[C@]34C)C
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5994
+pregnenolone:
+  name: pregnenolone
+  smiles: CC(=O)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O)C)C
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/8955
+androstenedione:
+  name: androstenedione
+  smiles: C[C@]12CCC(=O)C=C1CC[C@@H]3[C@@H]2CC[C@]4([C@H]3CCC4=O)C
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/6128
+estrone:
+  name: estrone
+  smiles: C[C@]12CC[C@H]3[C@H]([C@@H]1CCC2=O)CCC4=C3C=CC(=C4)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5870
+trenbolone-acetate:
+  name: trenbolone acetate
+  smiles: CC(=O)O[C@H]1CC[C@@H]2[C@@]1(C=CC3=C4CCC(=O)C=C4CC[C@@H]23)C
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/66359
+pge1:
+  name: prostaglandin E1
+  smiles: CCCCC[C@@H](/C=C/[C@H]1[C@@H](CC(=O)[C@@H]1CCCCCCC(=O)O)O)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5280723
+txa2:
+  name: thromboxane A2
+  smiles: CCCCC[C@@H](/C=C/[C@@H]1[C@H]([C@@H]2C[C@@H](O2)O1)C/C=C\CCCC(=O)O)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5280497
+ltb4:
+  name: leukotriene B4
+  smiles: CCCCC/C=C\C[C@H](/C=C/C=C/C=C\[C@H](CCCC(=O)O)O)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5280492
+pgi2:
+  name: prostacyclin
+  smiles: CCCCC[C@@H](/C=C/[C@H]1[C@@H](C[C@H]2[C@@H]1C/C(=C/CCCC(=O)O)/O2)O)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5282411
+lte4:
+  name: leukotriene E4
+  smiles: CCCCC/C=C\C/C=C\C=C\C=C\[C@H]([C@H](CCCC(=O)O)O)SC[C@@H](C(=O)O)N
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5280879
+benzaldehyde:
+  name: benzaldehyde
+  smiles: C1=CC=C(C=C1)C=O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/240
+isoamyl-thiol:
+  name: 3-methyl-1-butanethiol
+  smiles: CC(C)CCS
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/10925
+geraniol:
+  name: geraniol
+  smiles: C(/CCC=C(C)C)(=C\CO)C
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/637566
+zingiberene:
+  name: (-)-alpha-zingiberene
+  smiles: CC1=CC[C@@H](C=C1)[C@@H](C)CCC=C(C)C
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/92776
+r-carvone:
+  name: (-)-carvone
+  smiles: CC1=CC[C@H](CC1=O)C(=C)C
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/439570
+s-carvone:
+  name: (+)-carvone
+  smiles: CC1=CC[C@@H](CC1=O)C(=C)C
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/16724
+dha:
+  name: Docosahexaenoic acid
+  smiles: CC/C=C\C/C=C\C/C=C\C/C=C\C/C=C\C/C=C\CCC(=O)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/445580
+alpha-linolenic-acid:
+  name: alpha-linolenic acid
+  smiles: CC/C=C\C/C=C\C/C=C\CCCCCCCC(=O)O
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5280934
+popc:
+  name: 1-palmitoyl-2-oleoyl-sn-glycero-3-phosphocholine
+  smiles: CCCCCCCCCCCCCCCC(=O)OC[C@H](COP(=O)([O-])OCC[N+](C)(C)C)OC(=O)CCCCCCC/C=C\CCCCCCCC
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/5497103

@@ -1,1 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="686" height="445" viewBox="149 14 686 445"><title>Leaf growth: missing timeline</title><desc>Illustrative drawings of a leaf at two observations.</desc><style>text{font-family:Arial,sans-serif;fill:#182638} .title{font-size:28px;font-weight:bold} .label{font-size:25px} .small{font-size:21px} .leaf{fill:#b4dcb6;stroke:#286341;stroke-width:5} .line{fill:none;stroke:#305270;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}</style><text x="500" y="45" text-anchor="middle" class="title">One leaf, two observations</text><g transform="translate(250, 350) scale(0.8)"><path class="leaf" d="M0 0 C-80 -45 -75 -150 0 -205 C75 -150 80 -45 0 0Z"/><path class="line" d="M0 0 L0 -185 M0 -70 L-42 -105 M0 -105 L39 -140"/></g><g transform="translate(730, 350) scale(1.25)"><path class="leaf" d="M0 0 C-80 -45 -75 -150 0 -205 C75 -150 80 -45 0 0Z"/><path class="line" d="M0 0 L0 -185 M0 -70 L-42 -105 M0 -105 L39 -140"/></g><path class="line" d="M405 230 H570 M550 210 L570 230 L550 250"/><text x="250" y="390" text-anchor="middle" class="label">First observation</text><text x="730" y="390" text-anchor="middle" class="label">Later observation</text><text x="500" y="446" text-anchor="middle" class="small">Illustrative observation; sizes are schematic.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 425" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">One leaf, two observations</title>
+  <desc id="figure-description">Two drawings show the same leaf at different times, without time labels or measurements.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 9 4 0 8Z" fill="#19374a"/>
+    </marker>
+  </defs>
+  <g font-family="Liberation Sans, Arial, sans-serif" fill="#19374a" stroke-linecap="round" stroke-linejoin="round">
+    <text x="440" y="50" text-anchor="middle" font-size="29" font-weight="700">One leaf, two observations</text>
+    <g transform="translate(224 164)">
+    <g transform="scale(.64)">
+    <path d="M0 0 C-39 25 -78 63 -73 113 C-70 153 -47 182 0 212 C44 188 73 155 76 113 C79 69 49 28 0 0Z" stroke="#31705d" stroke-width="3" fill="#bee1bf" />
+    <path d="M0 9 C3 82 -5 140 0 212 Q4 221 2 230" stroke="#31705d" stroke-width="3.5" fill="none" />
+    <path d="M2 54 Q25 38 35 33" stroke="#518b68" stroke-width="2" fill="none" />
+    <path d="M1 75 Q-26 66 -43 49" stroke="#518b68" stroke-width="2" fill="none" />
+    <path d="M-1 98 Q34 77 59 70" stroke="#518b68" stroke-width="2" fill="none" />
+    <path d="M-2 119 Q-37 104 -63 86" stroke="#518b68" stroke-width="2" fill="none" />
+    <path d="M-3 139 Q35 125 68 104" stroke="#518b68" stroke-width="2" fill="none" />
+    <path d="M-3 159 Q-38 145 -62 125" stroke="#518b68" stroke-width="2" fill="none" />
+    <path d="M-2 177 Q32 166 53 151" stroke="#518b68" stroke-width="2" fill="none" />
+    </g>
+    </g>
+    <g transform="translate(634 71)">
+    <g transform="scale(1.12)">
+    <path d="M0 0 C-39 25 -78 63 -73 113 C-70 153 -47 182 0 212 C44 188 73 155 76 113 C79 69 49 28 0 0Z" stroke="#31705d" stroke-width="3" fill="#bee1bf" />
+    <path d="M0 9 C3 82 -5 140 0 212 Q4 221 2 230" stroke="#31705d" stroke-width="3.5" fill="none" />
+    <path d="M2 54 Q25 38 35 33" stroke="#518b68" stroke-width="2" fill="none" />
+    <path d="M1 75 Q-26 66 -43 49" stroke="#518b68" stroke-width="2" fill="none" />
+    <path d="M-1 98 Q34 77 59 70" stroke="#518b68" stroke-width="2" fill="none" />
+    <path d="M-2 119 Q-37 104 -63 86" stroke="#518b68" stroke-width="2" fill="none" />
+    <path d="M-3 139 Q35 125 68 104" stroke="#518b68" stroke-width="2" fill="none" />
+    <path d="M-3 159 Q-38 145 -62 125" stroke="#518b68" stroke-width="2" fill="none" />
+    <path d="M-2 177 Q32 166 53 151" stroke="#518b68" stroke-width="2" fill="none" />
+    </g>
+    </g>
+    <path d="M364 191 H495" stroke="#19374a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+    <text x="223" y="350" text-anchor="middle" font-size="23" font-weight="700">First observation</text>
+    <text x="634" y="350" text-anchor="middle" font-size="23" font-weight="700">Later observation</text>
+    <text x="440" y="399" text-anchor="middle" font-size="20" >Illustrative observation; sizes are schematic.</text>
+
+  </g>
+</svg>

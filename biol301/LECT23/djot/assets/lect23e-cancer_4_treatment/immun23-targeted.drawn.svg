@@ -1,1 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><rect width="900" height="520" rx="24" fill="white"/><style>text{font:600 21px Arial,Helvetica,sans-serif;fill:#243746}.s{font-size:17px;font-weight:400}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#17324d"/></marker></defs><circle cx="135" cy="253" r="82" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><circle cx="135" cy="253" r="20.5" fill="#e76f51"/><path d="M135 171v-38m0 0l-14-14m14 14l14-14" stroke="#2878a5" stroke-width="6" fill="none"/><text x="135" y="390" text-anchor="middle" class="s">growth receptor</text><path d="M230 245L354 245" stroke="#17324d" stroke-width="5" fill="none" marker-end="url(#a)"/><rect x="368" y="196" width="155" height="100" rx="18" fill="#e9c46a" opacity=".15" stroke="#e9c46a" stroke-width="4"/><text x="445.5" y="253.0" text-anchor="middle" class="">signal relay</text><path d="M535 245L650 245" stroke="#17324d" stroke-width="5" fill="none" marker-end="url(#a)"/><circle cx="730" cy="245" r="65" fill="#2878a5" opacity=".18" stroke="#2878a5" stroke-width="5"/><circle cx="730" cy="245" r="16.25" fill="#2878a5"/><text x="730" y="350" text-anchor="middle" class="s">cell response</text><path d="M555 200l44 44m0-44l-44 44" stroke="#e76f51" stroke-width="8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 746 395" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Blocking an intracellular growth signal</title>
+  <desc id="figure-description">A targeted drug interrupts the relay from a growth receptor to the cell response. All parts of the pathway are shown in one cell.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 9 4 0 8Z" fill="#19374a"/>
+    </marker>
+  </defs>
+  <g font-family="Liberation Sans, Arial, sans-serif" fill="#19374a" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="119" y="51" width="581" height="319" rx="110" fill="#f8fbfc" stroke="#8baab8"/>
+    <text x="372" y="92" text-anchor="middle" font-size="26" font-weight="700">Inside a target-bearing cell</text>
+    <path d="M77 181 H162 M77 181 V161 L94 148 M77 161 L61 148" stroke="#236b66" stroke-width="5" fill="none" />
+    <circle cx="77" cy="145" r="5" fill="#a04a12" stroke="none" stroke-width="2"/>
+    <text x="91" y="226" text-anchor="middle" font-size="17" >Growth receptor</text>
+    <path d="M168 181 H235" stroke="#19374a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+    <rect x="243" y="152" width="166" height="57" rx="7" fill="#f4e8cb" stroke="#ad8d4f"/>
+    <text x="326" y="187" text-anchor="middle" font-size="20" font-weight="700">Signal relay</text>
+    <path d="M410 181 H479" stroke="#19374a" stroke-width="2" fill="none" />
+    <path d="M472 173 L486 189 M472 189 L486 173" stroke="#a94045" stroke-width="4" fill="none" />
+    <path d="M489 181 H528" stroke="#78909c" stroke-width="2" fill="none" stroke-dasharray="4 5"/>
+    <rect x="530" y="152" width="139" height="57" rx="7" fill="#e5eff4" stroke="#93afb9"/>
+    <text x="599" y="187" text-anchor="middle" font-size="19" >Cell response</text>
+    <text x="481" y="271" text-anchor="middle" font-size="20" >Targeted drug interrupts the signal</text>
+    <path d="M477 248 L479 195" stroke="#526c78" stroke-width="1.5" fill="none" />
+
+  </g>
+</svg>

@@ -264,7 +264,7 @@ OpenStax, Biology 2e (CC BY-NC-SA 4.0). Rao, Hawkins, Fletcher & Ryan. Access fo
 
 @image
 
-![RDKit structures show S- and R-ibuprofen in the top row and R- and S-albuterol in the bottom row. The left column is S-ibuprofen and R-albuterol.](assets/lect03c-ch04-carbon/enantiomer-pairs.drawn.svg)
+![Ferrum structures show S- and R-ibuprofen in the top row and R- and S-albuterol in the bottom row. The left column is S-ibuprofen and R-albuterol.](assets/lect03c-ch04-carbon/enantiomer-pairs.drawn.svg)
 
 @caption
 
@@ -413,7 +413,7 @@ Give students 60 seconds to write all four matches, the letter for the energy-tr
 
 @citation
 
-PubChem CID 5757 (estradiol) and CID 6013 (testosterone); rendered with RDKit.
+PubChem CID 5757 (estradiol) and CID 6013 (testosterone); rendered with Ferrum Chemical Forge.
 
 @speaker-notes
 
@@ -425,7 +425,7 @@ Give students 20 seconds to find the group. Estradiol's phenolic OH can donate a
 
 @left
 
-![General amino acid formula H2N-CH(R)-COOH. H2N is in salmon on the left. COOH is in yellow on the right.](assets/lect03c-ch04-carbon/amino-acid-groups.drawn.svg)
+![Glycine has an amino group highlighted in salmon and a carboxyl group highlighted in yellow.](assets/lect03c-ch04-carbon/amino-acid-groups.drawn.svg)
 
 @right
 
@@ -444,7 +444,7 @@ Name the salmon group, then the yellow group. Write both before the reveal (20 s
 
 @left
 
-![ATP has alpha, beta, and gamma phosphate groups attached to adenosine.](assets/lect03c-ch04-carbon/atp-structure.drawn.svg)
+![ATP has adenine joined to ribose. Its alpha, beta, and gamma phosphates are marked in order from ribose outward.](assets/lect03c-ch04-carbon/atp-structure.drawn.svg)
 
 @right
 
@@ -575,7 +575,7 @@ Urea (CO(NH~2~)~2~). A carbonyl carbon bonds to two nitrogens, each with two H a
 
 One carbon per unlabeled corner. How many carbons did I draw each time?
 
-![Three uneven closed sketches. Each bends at the top, upper right, lower right, bottom, lower left, and upper left.](assets/lect03c-ch04-carbon/hexagon-notebook.drawn.svg)
+![Three differently oriented six-membered rings each have six corners connected by single bonds.](assets/lect03c-ch04-carbon/hexagon-notebook.drawn.svg)
 
 @speaker-notes
 
@@ -589,17 +589,17 @@ One carbon per unlabeled corner. How many carbons did I draw each time?
 
 Find the changed bond. Count the H on each of its carbons in both drawings.
 
-![Two matching ring outlines. The right drawing has a second line parallel to its upper-right edge. The note between them reads "MAGIC?"](assets/lect03c-ch04-carbon/one-line-ring-comparison.drawn.svg)
+![Two six-membered rings. The right drawing has a second line along one edge. The note between them reads "MAGIC?"](assets/lect03c-ch04-carbon/one-line-ring-comparison.drawn.svg)
 
 @speaker-notes
 
-"My pencil says magic. Carbon says four." Give students ten seconds to write two counts and compare with a neighbor. Point to the same upper-right carbon in both drawings. It has two single bonds to carbon on the left, so it carries two hydrogens. On the right it has one single and one double bond to carbon, so it carries one hydrogen. The other carbon at that bond follows the same rule. Name cyclohexane on the left and cyclohexene on the right. On the next slide, look for which ring has five corners and which has a corner labeled N.
+"My pencil says magic. Carbon says four." Give students ten seconds to write two counts and compare with a neighbor. Point to one end of the changed bond in each drawing. It has two single bonds to carbon on the left, so it carries two hydrogens. On the right it has one single and one double bond to carbon, so it carries one hydrogen. The other carbon at that bond follows the same rule. Name cyclohexane on the left and cyclohexene on the right. On the next slide, look for which ring has five corners and which has a corner labeled N.
 
 === layout: big-image
 
 @image
 
-![OpenStax Figure 2.23 compares cyclopentane, cyclohexane, benzene, and pyridine ring skeletons.](assets/lect03c-ch04-carbon/openstax-2.3-fig-2-23.png)
+![Ferrum structures compare cyclopentane, cyclohexane, benzene, and pyridine ring skeletons.](assets/lect03c-ch04-carbon/openstax-ring-skeletons.drawn.svg)
 
 @caption
 
@@ -607,7 +607,11 @@ Carbon skeletons vary in length, branching, and rings. Compare cyclopentane, cyc
 
 @citation
 
-OpenStax, _Biology 2e_, Figure 2.23 (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Adapted from OpenStax, _Biology 2e_, Fig. 2.23 (CC BY-NC-SA 4.0).
+
+@speaker-notes
+
+The course structures were rendered with Ferrum Chemical Forge. Access _Biology 2e_ for free at openstax.org.
 
 === layout: reference
 
@@ -709,7 +713,7 @@ Original BIOL 301 course drawing.
 
 @image
 
-![Glycinate's amino nitrogen has a lone pair and two hydrogens. After protonation, it has three hydrogens and a positive charge.](assets/lect03c-ch04-carbon/group-amino.drawn.svg)
+![Glycinate has a neutral amino group and a negative carboxylate. Protonation gives an ammonium group while the carboxylate stays negative.](assets/lect03c-ch04-carbon/group-amino.drawn.svg)
 
 @caption
 
@@ -723,7 +727,7 @@ Original BIOL 301 course drawing.
 
 @image
 
-![Two cysteine side chains each end in S-H. Oxidation joins their sulfur atoms in an S-S cross-link.](assets/lect03c-ch04-carbon/group-sulfhydryl.drawn.svg)
+![Two L-cysteine thiols are oxidized to form L-cystine, with a disulfide bond joining their sulfur atoms.](assets/lect03c-ch04-carbon/group-sulfhydryl.drawn.svg)
 
 @caption
 
@@ -755,7 +759,7 @@ Original BIOL 301 course drawing.
 
 @image
 
-![A hydrogen at carbon 5 of cytosine in DNA is replaced by a methyl group. Both bases remain attached to a DNA sugar.](assets/lect03c-ch04-carbon/group-methyl.drawn.svg)
+![A hydrogen at carbon 5 of cytosine in DNA is replaced by a methyl group. Both structures include deoxyribose.](assets/lect03c-ch04-carbon/group-methyl.drawn.svg)
 
 @caption
 

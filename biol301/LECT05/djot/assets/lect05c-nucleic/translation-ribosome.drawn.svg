@@ -1,7 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="434" viewBox="120 101 840 434" role="img" aria-labelledby="title desc"><title id="title">Translation at a ribosome</title><desc id="desc">Schematic ribosome on mRNA with codons, tRNAs and a growing polypeptide chain.</desc>
-<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#168A8A"/></marker></defs>
-<style>text{font-family:'Atkinson Hyperlegible Next','Arial',sans-serif;fill:#26394B}.h{font-size:27px;font-weight:700;fill:#17324D}.l{font-size:20px;font-weight:700}.s{font-size:16px}.tiny{font-size:13px}.atom{font-size:17px;font-weight:700;paint-order:stroke;stroke:white;stroke-width:5px}.bond{fill:none;stroke:#26394B;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#26394B;stroke-width:2.5;stroke-linecap:round}.arrow{fill:none;stroke:#168A8A;stroke-width:5;marker-end:url(#a)}.card{fill:white;stroke:#D5E0E6;stroke-width:2}.dash{fill:none;stroke:#647687;stroke-width:2;stroke-dasharray:8 7}</style><text x="130" y="130" class="h" text-anchor="start">CYTOPLASM</text>
-<path d="M325 405q-45-48 20-110 60-55 190-15 105 32 140 100 20 40-25 50H380z" fill="#DDECE7" stroke="#168A8A" stroke-width="5"/><path d="M360 422q120 46 280 4" fill="#BFDCD3" stroke="#168A8A" stroke-width="5"/><text x="360" y="325" class="s" text-anchor="middle">ribosome</text>
-<path d="M477 420V335M477 335 442 300M477 335l35-35M577 420V338M577 338l-33-34m33 34 33-34" fill="none" stroke="#3979B8" stroke-width="8" stroke-linecap="round"/><circle cx="477" cy="282" r="15" fill="#8064A2"/><circle cx="577" cy="292" r="15" fill="#8064A2"/>
-<path d="M477 267q-30-35 15-60t70-55" fill="none" stroke="#8064A2" stroke-width="10" stroke-linecap="round"/><circle cx="492" cy="242" r="9" fill="#8064A2"/><circle cx="532" cy="222" r="9" fill="#8064A2"/><text x="665" y="170" class="s" text-anchor="start">growing polypeptide</text>
-<path d="M150 430h800" stroke="#D56550" stroke-width="9"/><rect x="445" y="407" width="64" height="46" rx="8" fill="white" stroke="#D56550" stroke-width="3"/><rect x="545" y="407" width="64" height="46" rx="8" fill="white" stroke="#D56550" stroke-width="3"/><text x="477" y="437" class="tiny" text-anchor="middle">AUG</text><text x="577" y="437" class="tiny" text-anchor="middle">GCU</text><text x="550" y="525" class="h" text-anchor="middle">mRNA</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="399" viewBox="0 0 710 399" role="img" aria-labelledby="title desc">
+  <title id="title">Ribosome translates mRNA</title>
+  <desc id="desc">An mRNA strand runs between the ribosomal subunits. Two tRNAs pair with adjacent codons. A connected chain of amino acids exits the large subunit.</desc>
+  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
+
+    <g id="large-subunit">
+      <path d="M200 259c-36-27-30-80-4-110 16-20 35-15 53-33s53-36 91-30c30 5 53 23 79 19 48-3 82 27 78 66 43 12 64 61 31 88Z" fill="#d9e9e4" stroke="#3f736c" stroke-width="4"/>
+      <path d="M214 242c-23-31-3-65 25-78m245 5q28 9 39 34" fill="none" stroke="#9dc3b7" stroke-width="3"/>
+    </g>
+    <path id="small-subunit" d="M210 278c24 53 104 61 160 51 54 21 123-7 153-51Z" fill="#b2d3cb" stroke="#3f736c" stroke-width="4"/>
+    <g id="trnas" fill="none" stroke="#876193" stroke-width="6">
+      <path d="M344 161 369 185 Q372 188 369 191 L344 214 V247 M328 247 H360"/>
+      <path d="M447 158 472 182 Q475 185 472 188 L447 213 V247 M431 247 H463"/>
+      <path d="M328 247v12 M344 247v12 M360 247v12 M431 247v12 M447 247v12 M463 247v12" stroke-width="3"/>
+    </g>
+    <g id="amino-acids" fill="#ad87b3" stroke="#694974" stroke-width="3">
+      <path d="M344 161 320 134 327 105 306 76 317 49 295 23" fill="none" stroke-width="5"/>
+      <circle cx="344" cy="161" r="10"/><circle cx="320" cy="134" r="10"/>
+      <circle cx="327" cy="105" r="10"/><circle cx="306" cy="76" r="10"/>
+      <circle cx="317" cy="49" r="10"/><circle cx="295" cy="23" r="10"/>
+      <circle cx="447" cy="158" r="10" fill="#d0a352" stroke="#7f5d2e"/>
+    </g>
+    <path id="mrna" d="M65 271H643" stroke="#ad5044" fill="none" stroke-width="6"/>
+    <g stroke="#ad5044" stroke-width="3">
+      <path d="M328 271v-12m16 12v-12m16 12v-12m71 12v-12m16 12v-12m16 12v-12"/>
+    </g>
+    <g fill="none" stroke="#53615a" stroke-width="2">
+      <path d="M315 49h76m61 162 102-44h94m-423-13-63-52H73m181 208-95 42H68"/>
+    </g>
+    <g font-size="22" font-weight="600">
+      <text x="397" y="56">Growing polypeptide</text><text x="575" y="157">tRNAs</text>
+      <text x="50" y="89">Large subunit</text><text x="50" y="381">Small subunit</text>
+      <text x="612" y="304" fill="#963f35">mRNA</text>
+      <text x="45" y="278" fill="#963f35">5&#8242;</text><text x="650" y="278" fill="#963f35">3&#8242;</text>
+    </g>
+  </g>
+</svg>

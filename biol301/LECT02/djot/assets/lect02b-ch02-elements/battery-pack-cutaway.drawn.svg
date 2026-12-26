@@ -1,2 +1,51 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="898.617" height="421.462" viewBox="50.691 78.543 898.617 421.462"><title>Battery pack cutaway</title><desc>Original generic battery pack cutaway with repeated cells, bus bars, terminals, and an external-circuit path.</desc><style>text{font-family:Arial,sans-serif;fill:#20212B}.h{font-size:28px;font-weight:bold}.l{font-size:21px;font-weight:bold}.s{font-size:16px}.line{stroke:#333;stroke-width:3;fill:none}.purple{fill:#7C4A9E}.orange{fill:#F4B183}.yellow{fill:#FFE982}</style><rect x="120" y="90" width="760" height="355" rx="25" fill="#ECEAF0" stroke="#333" stroke-width="4" /><rect x="155" y="130" width="310" height="260" rx="15" fill="#D8E8F0" stroke="#555" stroke-width="3" /><rect x="535" y="130" width="310" height="260" rx="15" fill="#D8E8F0" stroke="#555" stroke-width="3" /><text class="l" x="310" y="165" text-anchor="middle">Cell module</text><text class="l" x="690" y="165" text-anchor="middle">Cell module</text><rect x="190" y="190" width="48" height="130" rx="22" fill="#FAF9F6" stroke="#555" stroke-width="2" /><line x1="202" y1="205" x2="226" y2="205" stroke="#D95757" stroke-width="4" /><rect x="260" y="190" width="48" height="130" rx="22" fill="#FAF9F6" stroke="#555" stroke-width="2" /><line x1="272" y1="205" x2="296" y2="205" stroke="#D95757" stroke-width="4" /><rect x="330" y="190" width="48" height="130" rx="22" fill="#FAF9F6" stroke="#555" stroke-width="2" /><line x1="342" y1="205" x2="366" y2="205" stroke="#D95757" stroke-width="4" /><rect x="400" y="190" width="48" height="130" rx="22" fill="#FAF9F6" stroke="#555" stroke-width="2" /><line x1="412" y1="205" x2="436" y2="205" stroke="#D95757" stroke-width="4" /><rect x="570" y="190" width="48" height="130" rx="22" fill="#FAF9F6" stroke="#555" stroke-width="2" /><line x1="582" y1="205" x2="606" y2="205" stroke="#D95757" stroke-width="4" /><rect x="640" y="190" width="48" height="130" rx="22" fill="#FAF9F6" stroke="#555" stroke-width="2" /><line x1="652" y1="205" x2="676" y2="205" stroke="#D95757" stroke-width="4" /><rect x="710" y="190" width="48" height="130" rx="22" fill="#FAF9F6" stroke="#555" stroke-width="2" /><line x1="722" y1="205" x2="746" y2="205" stroke="#D95757" stroke-width="4" /><rect x="780" y="190" width="48" height="130" rx="22" fill="#FAF9F6" stroke="#555" stroke-width="2" /><line x1="792" y1="205" x2="816" y2="205" stroke="#D95757" stroke-width="4" /><path d="M180 350 H820" stroke="#C88435" stroke-width="13" /><text class="s" x="500" y="380" text-anchor="middle">bus bars connect cells</text><line x1="120" y1="260" x2="65" y2="260" stroke="#D95757" stroke-width="6" /><line x1="880" y1="260" x2="935" y2="260" stroke="#265D87" stroke-width="6" /><text class="l" x="65" y="235" text-anchor="middle">&#8722;</text><text class="l" x="935" y="235" text-anchor="middle">+</text><path d="M65 260 V490 H935 V260" stroke="#777" stroke-dasharray="8 7" stroke-width="2" fill="none" /></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="764" height="374" viewBox="0 0 764 374" role="img" aria-labelledby="title desc">
+  <title id="title">Where electrons and ions move in an EV battery</title>
+  <desc id="desc">A schematic EV battery pack cutaway shows two groups of cells, bus bars and positive and negative terminals. One cell is enlarged to show ions inside it. A separate wire and charger represent the external electron path.</desc>
+  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <marker id="flow" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+        <path d="M0 0 10 4.5 0 9Z" fill="#6c587f"/>
+      </marker>
+    </defs>
+    <defs>
+      <g id="cell">
+        <rect width="77" height="38" rx="5" fill="#dceaf0" stroke="#4b7187" stroke-width="2"/>
+        <path d="M3 10h71v18H3Z" fill="#afcbd8"/>
+        <path d="M14 5H61" stroke="#fbfdff" stroke-width="3"/>
+        <path d="M76 13h7v13h-7" fill="#b7bfc4" stroke="#4b7187" stroke-width="2"/>
+      </g>
+    </defs>
+    <g id="pack">
+      <path d="M44 105 389 105 444 148 441 293 91 294 44 247Z" fill="#7693a1" stroke="#304554" stroke-width="4"/>
+      <path d="M44 105h346v140H44Z" fill="#edf3f5" stroke="#304554" stroke-width="3"/>
+      <rect x="54" y="113" width="164" height="124" rx="8" fill="#c5d8e0" stroke="#557382" stroke-width="2"/>
+      <rect x="226" y="113" width="154" height="124" rx="8" fill="#c5d8e0" stroke="#557382" stroke-width="2"/>
+      <g>
+        <use href="#cell" x="87" y="121"/><use href="#cell" x="87" y="159"/><use href="#cell" x="87" y="197"/>
+        <use href="#cell" x="257" y="121"/><use href="#cell" x="257" y="159"/><use href="#cell" x="257" y="197"/>
+      </g>
+      <path d="M71 105v124m119-109v109m17-107v107m165-124v124" stroke="#98613d" stroke-width="6"/>
+      <circle cx="71" cy="104" r="8" fill="#dfe9ec" stroke="#304554" stroke-width="3"/>
+      <circle cx="372" cy="104" r="8" fill="#ecb7a3" stroke="#6b4038" stroke-width="3"/>
+      <text x="46" y="99" font-size="22">&#8722;</text><text x="388" y="99" font-size="22">+</text>
+      <path d="M71 96V52h112m77 0h112v44" stroke="#344957" fill="none" stroke-width="4"/>
+      <rect x="183" y="35" width="77" height="34" rx="5" fill="#f1e1c7" stroke="#7e6544" stroke-width="2"/>
+      <text x="221" y="59" text-anchor="middle" font-size="19">Charger</text>
+    </g>
+    <path d="M166 52H86" stroke="#6c587f" stroke-width="4" marker-end="url(#flow)"/>
+    <text x="221" y="23" text-anchor="middle" font-size="21" font-weight="600">Electrons in circuit</text>
+    <path d="M181 234V253H224m99-84 159-34m-155 55 155 58" stroke="#425c6c" fill="none" stroke-width="2"/>
+    <text x="233" y="264" font-size="21" font-weight="600">Bus bars</text>
+    <g id="cell-cutaway">
+      <rect x="481" y="119" width="264" height="158" rx="13" fill="#e2f0ee" stroke="#4b756f" stroke-width="3"/>
+      <path d="M513 145v104m203-104v104" fill="none" stroke="#58767b" stroke-width="9"/>
+      <path d="M614 147v99" stroke="#73988e" stroke-dasharray="4 6" stroke-width="4"/>
+      <path d="M675 198H551" stroke="#6c587f" stroke-width="4" marker-end="url(#flow)"/>
+      <circle cx="650" cy="198" r="13" fill="#fff0c0" stroke="#806b42" stroke-width="2"/>
+      <text x="650" y="205" font-size="18" text-anchor="middle">+</text>
+    </g>
+    <text x="222" y="339" text-anchor="middle" font-size="24" font-weight="600">Battery pack</text>
+    <text x="612" y="325" text-anchor="middle" font-size="24" font-weight="600">Ions move inside the cell</text>
+    <text x="612" y="352" text-anchor="middle" font-size="20">Charging &#183; schematic</text>
+  </g>
+</svg>

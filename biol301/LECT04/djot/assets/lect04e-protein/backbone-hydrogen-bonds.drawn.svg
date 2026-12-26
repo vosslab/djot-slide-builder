@@ -5,10 +5,10 @@
 <g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
 <path d="M23.0,198.0 L537.0,198.0" fill="none" stroke="#CCCCCC" stroke-width="1.5"/>
 <path d="M23.0,375.0 L537.0,375.0" fill="none" stroke="#CCCCCC" stroke-width="1.5"/>
-<text x="23.0" y="37.0" text-anchor="start" font-size="27" font-weight="700" fill="#333333">α helix</text>
+<text x="23.0" y="37.0" text-anchor="start" font-size="27" font-weight="700" fill="#333333">&#945; helix</text>
 <text x="537.0" y="34.0" text-anchor="end" font-size="20" font-weight="400" fill="#666666">Within one chain</text>
-<text x="280.0" y="181.0" text-anchor="middle" font-size="19" font-weight="400" fill="#333333">C=O at residue i  ···  H–N at residue i + 4</text>
-<text x="23.0" y="228.0" text-anchor="start" font-size="27" font-weight="700" fill="#333333">β sheet</text>
+<text x="280.0" y="181.0" text-anchor="middle" font-size="19" font-weight="400" fill="#333333">C=O at residue i  &#183;&#183;&#183;  H&#8211;N at residue i + 4</text>
+<text x="23.0" y="228.0" text-anchor="start" font-size="27" font-weight="700" fill="#333333">&#946; sheet</text>
 <text x="537.0" y="226.0" text-anchor="end" font-size="20" font-weight="400" fill="#666666">Antiparallel segments of one chain</text>
 <path d="M191.0,122.6 L213.9,133.1" fill="none" stroke="#999999" stroke-width="4.5"/>
 <path d="M174.8,107.3 L191.0,122.6" fill="none" stroke="#999999" stroke-width="4.5"/>
@@ -126,8 +126,8 @@
 <circle cx="169.6" cy="314.2" r="5" fill="#D40000" stroke="none" stroke-width="2" id="sheet-o-15"/>
 <circle cx="175.3" cy="268.2" r="5" fill="#0067CC" stroke="none" stroke-width="2" id="sheet-n-3"/>
 <circle cx="176.4" cy="283.4" r="3.7" fill="#FFFFFF" stroke="#0067CC" stroke-width="2" id="sheet-h-3"/>
-<text x="63.0" y="283.0" text-anchor="middle" font-size="18" font-weight="700" fill="#333333">N → C</text>
-<text x="63.0" y="335.0" text-anchor="middle" font-size="18" font-weight="700" fill="#333333">C ← N</text>
+<text x="63.0" y="283.0" text-anchor="middle" font-size="18" font-weight="700" fill="#333333">N &#8594; C</text>
+<text x="63.0" y="335.0" text-anchor="middle" font-size="18" font-weight="700" fill="#333333">C &#8592; N</text>
 <text x="96.0" y="401.0" text-anchor="end" font-size="18" font-weight="400" fill="#333333">Carbonyl</text>
 <text x="109.0" y="401.0" text-anchor="middle" font-size="20" font-weight="700" fill="#333333">C</text>
 <path d="M120.0,392.0 L130.0,392.0" fill="none" stroke="#D40000" stroke-width="2"/>

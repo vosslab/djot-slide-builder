@@ -41,13 +41,13 @@
 <path d="M530 292 C509 309 489 332 455 347" fill="none" stroke="#003366" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#navy-arrow)" stroke-dasharray="8 6"/>
 </g>
 <g id="callouts" transform="">
-<text x="714" y="277" text-anchor="start" font-size="32" font-weight="700" fill="#603C00">ATP → ADP</text>
+<text x="714" y="277" text-anchor="start" font-size="32" font-weight="700" fill="#603C00">ATP &#8594; ADP</text>
 <text x="714" y="311" text-anchor="start" font-size="25" font-weight="400" fill="#333333">Phosphate transfer</text>
 <text x="714" y="362" text-anchor="start" font-size="28" font-weight="700" fill="#603C00">P on each tail</text>
 <path d="M700 352 H654 L631 357" fill="none" stroke="#603C00" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="186" y="290" text-anchor="start" font-size="26" font-weight="700" fill="#003366">Partner targets</text>
-<text x="186" y="322" text-anchor="start" font-size="25" font-weight="400" fill="#333333">A → Tyr B</text>
-<text x="186" y="352" text-anchor="start" font-size="25" font-weight="400" fill="#333333">B → Tyr A</text>
+<text x="186" y="322" text-anchor="start" font-size="25" font-weight="400" fill="#333333">A &#8594; Tyr B</text>
+<text x="186" y="352" text-anchor="start" font-size="25" font-weight="400" fill="#333333">B &#8594; Tyr A</text>
 </g>
 </g>
 </svg>

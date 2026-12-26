@@ -1,0 +1,141 @@
+# PubChem stereochemistry and protonation. Individual H atoms are expanded where students count bonds.
+methane:
+  name: 'Methane'
+  smiles: '[H]C([H])([H])[H]'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/297'
+ethane:
+  name: 'Ethane'
+  smiles: '[H]C([H])([H])C([H])([H])[H]'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/6324'
+ethene:
+  name: 'Ethene'
+  smiles: '[H]C([H])=C([H])[H]'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/6325'
+methanol:
+  name: 'Methanol'
+  smiles: '[H]C([H])([H])O[H]'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/887'
+formaldehyde:
+  name: 'Formaldehyde'
+  smiles: '[H]C([H])=O'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/712'
+pentane:
+  name: 'Pentane'
+  smiles: 'CCCCC'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/8003'
+isopentane:
+  name: '2-Methylbutane'
+  smiles: 'CCC(C)C'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/6556'
+cis-butene:
+  name: 'cis-2-Butene'
+  smiles: 'C/C=C\C'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/5287573'
+trans-butene:
+  name: 'trans-2-Butene'
+  smiles: 'C/C=C/C'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/62695'
+s-ibuprofen:
+  name: '(S)-Ibuprofen'
+  smiles: 'C[C@@H](C1=CC=C(C=C1)CC(C)C)C(=O)O'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/39912'
+r-ibuprofen:
+  name: '(R)-Ibuprofen'
+  smiles: 'C[C@H](C1=CC=C(C=C1)CC(C)C)C(=O)O'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/114864'
+r-albuterol:
+  name: '(R)-Albuterol'
+  smiles: 'CC(C)(C)N([H])C[C@@H](C1=CC(=C(C=C1)O)CO)O'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/123600'
+s-albuterol:
+  name: '(S)-Albuterol'
+  smiles: 'CC(C)(C)N([H])C[C@H](C1=CC(=C(C=C1)O)CO)O'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/182176'
+estradiol:
+  name: 'Estradiol'
+  smiles: 'C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@@H]2O)CCC4=C3C=CC(=C4)O'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/5757'
+testosterone:
+  name: 'Testosterone'
+  smiles: 'C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@@H]2O)CCC4=CC(=O)CC[C@]34C'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/6013'
+carbon-dioxide:
+  name: 'Carbon dioxide'
+  smiles: 'C(=O)=O'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/280'
+urea:
+  name: 'Urea'
+  smiles: 'C(=O)(N([H])[H])N([H])[H]'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/1176'
+cyclohexane:
+  name: 'Cyclohexane'
+  smiles: 'C1CCCCC1'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/8078'
+cyclohexene:
+  name: 'Cyclohexene'
+  smiles: 'C1CCC=CC1'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/8079'
+cyclopentane:
+  name: 'Cyclopentane'
+  smiles: 'C1CCCC1'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/9253'
+benzene:
+  name: 'Benzene'
+  smiles: 'C1=CC=CC=C1'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/241'
+pyridine:
+  name: 'Pyridine'
+  smiles: 'C1=CC=NC=C1'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/1049'
+ethanol:
+  name: 'Ethanol'
+  smiles: 'CCO[H]'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/702'
+water:
+  name: 'Water'
+  smiles: '[H]O[H]'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/962'
+acetic-acid:
+  name: 'Acetic acid'
+  smiles: 'CC(=O)O'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/176'
+acetate:
+  name: 'Acetate'
+  smiles: 'CC(=O)[O-]'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/175'
+glycinate:
+  name: 'Glycinate'
+  smiles: 'C(C(=O)[O-])N([H])[H]'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/26066'
+glycine-zwitterion:
+  name: 'Glycine zwitterion'
+  smiles: 'C(C(=O)[O-])[N+]([H])([H])[H]'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/5257127'
+cysteine:
+  name: 'L-Cysteine'
+  smiles: 'C([C@@H](C(=O)O)N)S'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/5862'
+cystine:
+  name: 'L-Cystine'
+  smiles: 'C([C@@H](C(=O)O)N)SSC[C@@H](C(=O)O)N'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/67678'
+glycerol:
+  name: 'Glycerol'
+  smiles: 'C(C(CO)O)O'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/753'
+glycerol-phosphate:
+  name: 'sn-Glycerol 3-phosphate'
+  smiles: 'C([C@H](COP(=O)([O-])[O-])O)O'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/7048686'
+deoxycytidine:
+  name: "2'-Deoxycytidine"
+  smiles: 'C1[C@@H]([C@H](O[C@H]1N2C=CC(=NC2=O)N)CO)O'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/13711'
+methyl-deoxycytidine:
+  name: "5-Methyl-2'-deoxycytidine"
+  smiles: 'C1[C@@H]([C@H](O[C@H]1N2C=C(C)C(=NC2=O)N)CO)O'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/440055'
+atp:
+  name: 'ATP(4-)'
+  smiles: 'C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)([O-])OP(=O)([O-])OP(=O)([O-])[O-])O)O)N'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/5461108'

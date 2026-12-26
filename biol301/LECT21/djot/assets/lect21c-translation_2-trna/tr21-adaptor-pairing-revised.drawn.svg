@@ -2,7 +2,7 @@
   <title id="title">A charged tRNA pairs with an mRNA codon</title>
   <desc id="desc">Simplified cloverleaf model. Alanine attaches to the terminal A of the 3-prime CCA tail. The anticodon 3-prime CGG 5-prime sits in the opposite loop and pairs with the mRNA codon 5-prime GCC 3-prime.</desc>
   <style>
-    text { font-family: Arial, sans-serif; fill: #18324b; }
+    text { font-family: "Atkinson Hyperlegible Next", Arial, sans-serif; fill: #18324b; }
     .label { font-size: 25px; }
     .base { font-size: 28px; font-weight: bold; }
     .small { font-size: 22px; }
@@ -23,7 +23,8 @@
   <text class="small bold" x="246" y="75" text-anchor="middle">C</text>
   <text class="small bold" x="280" y="96" text-anchor="middle">C</text>
   <text class="small" x="145" y="24" text-anchor="middle">amino acid</text>
-  <text class="small bold" x="215" y="122" text-anchor="middle">3&#8242; CCA</text>
+  <text class="small bold" x="213" y="104" text-anchor="middle">3&#8242;</text>
+  <text class="small" x="242" y="145" text-anchor="middle">CCA tail</text>
   <path class="link" d="M390 125 H408"/>
   <text class="small bold" x="417" y="132">5&#8242; G</text>
   <!-- Bases are inside the loop and align with their complementary codon bases. -->
@@ -32,8 +33,8 @@
   <text class="base" x="390" y="414" text-anchor="middle">G</text>
   <text class="small bold" x="273" y="416" text-anchor="end">3&#8242;</text>
   <text class="small bold" x="427" y="416">5&#8242;</text>
-  <text class="small" x="512" y="399">anticodon</text>
-  <path class="link" d="M503 405 L415 420"/>
+  <text class="small" x="510" y="385">anticodon</text>
+  <path class="link" d="M500 378 H441 L411 394"/>
   <path class="stem" d="M310 453 V480 M350 459 V480 M390 453 V480" stroke-dasharray="3 6"/>
   <text class="base" x="310" y="512" text-anchor="middle">G</text>
   <text class="base" x="350" y="512" text-anchor="middle">C</text>

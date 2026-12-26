@@ -48,7 +48,7 @@ Messengers in D adapted from [Neil R. Voss, Biology Problems](https://biologypro
 
 @speaker-notes
 
-After 4 minutes of writing and 3 minutes of comparing or checking alone, tally answers to A, B, and D by hands, chat, or paper. Ask students to point to the words in the case that support each reason. Pause here in the recording. Use minutes 7–11 for the tally, feedback and pump check.
+After 4 minutes of writing and 3 minutes of comparing or checking alone, tally answers to A, B, and D by hands, chat, or paper. Ask students to point to the words in the case that support each reason. Pause here in the recording. Use minutes 7-11 for the tally, feedback and pump check.
 
 === layout: two-panels
 
@@ -130,7 +130,7 @@ From 11:00 to 14:00 elapsed, have everyone use arrows or short phrases to answer
 {table-style=comparison column-widths="1.4,9.6" padding="1pt 6pt"}
 | Case | Route or evidence |
 | --- | --- |
-| B. Lactate | Glycolysis &rarr; phosphate to ADP &rarr; ATP. Glucose e^−^ &rarr; NADH &rarr; pyruvate &rarr; lactate. Block lactate formation &rarr; less NAD^+^ &rarr; less glycolytic ATP. |
+| B. Lactate | Glycolysis &rarr; phosphate to ADP &rarr; ATP. Glucose e^-^ &rarr; NADH &rarr; pyruvate &rarr; lactate. Block lactate formation &rarr; less NAD^+^ &rarr; less glycolytic ATP. |
 | C. Photosynthesis | Light reactions at thylakoid membrane &rarr; ATP + NADPH on stroma side &rarr; Calvin cycle in stroma. No NADPH &rarr; reduction to G3P stalls. |
 | D. Signaling | Epinephrine &rarr; GPCR &rarr; Gs &rarr; adenylyl cyclase &rarr; cAMP &rarr; PKA &rarr; phosphorylase kinase &rarr; glycogen phosphorylase &rarr; glycogen breakdown. Test glycogen phosphorylase activity. |
 | Samples | Sealed fragments &rarr; apoptosis, contents held. Swelling and rupture &rarr; necrosis, contents leak. Lysosomal recycling in survivors &rarr; autophagy. |
@@ -307,7 +307,7 @@ Return to claim B. Ask students to point to the normal proton return route and s
 
 @body
 
-![Carbon oxidation numbers rise from −4 in methane to −2 in methanol, 0 in formaldehyde, +2 in formic acid, and +4 in carbon dioxide. Methane has four C–H bonds and carbon dioxide has two C=O bonds.](assets/lect16c-chapter_8-11-review/carbon-oxidation.drawn.svg)
+![Carbon oxidation numbers rise from -4 in methane to -2 in methanol, 0 in formaldehyde, +2 in formic acid, and +4 in carbon dioxide. Methane has four C-H bonds and carbon dioxide has two C=O bonds.](assets/lect16c-chapter_8-11-review/carbon-oxidation.drawn.svg)
 
 Compare the most reduced and most oxidized carbons. Which bond helps explain the difference?
 
@@ -371,7 +371,7 @@ H^+^ pumped per electron pair
 
 About 4 H^+^ worth of gradient energy per ATP delivered outside the mitochondrion.
 
-10 / 4 &asymp; *2.5 ATP* &nbsp; · &nbsp; 6 / 4 &asymp; *1.5 ATP*
+10 / 4 &asymp; *2.5 ATP* &nbsp; * &nbsp; 6 / 4 &asymp; *1.5 ATP*
 
 @speaker-notes
 
@@ -446,7 +446,7 @@ OpenStax, _Biology 2e_, Fig. 8.6 ([CC BY-NC-SA 4.0](https://creativecommons.org/
 
 @body
 
-![Marked oxygen atoms in two water molecules lead through the light reactions at the thylakoid membrane to the two marked atoms in O₂. Light enters from above. A separate row compares the three carbons that enter as CO₂ with the three carbons that leave in one net G3P over three turns of the Calvin cycle in the stroma. ATP and NADPH arrows point down to the Calvin cycle. ADP plus inorganic phosphate and NADP+ arrows point up to the light reactions.](repo:biol301/LECT14/djot/assets/lect14d-photo6-dark_reactions/photosynthesis-atom-routes.drawn.svg)
+![Marked oxygen atoms in two water molecules lead through the light reactions at the thylakoid membrane to the two marked atoms in O&#x2082;. Light enters from above. A separate row compares the three carbons that enter as CO&#x2082; with the three carbons that leave in one net G3P over three turns of the Calvin cycle in the stroma. ATP and NADPH arrows point down to the Calvin cycle. ADP plus inorganic phosphate and NADP+ arrows point up to the light reactions.](repo:biol301/LECT14/djot/assets/lect14d-photo6-dark_reactions/photosynthesis-atom-routes.drawn.svg)
 
 @citation
 
@@ -489,11 +489,15 @@ Original BIOL 301 course illustration.
 
 @body
 
-![Structures and absorption curves for chlorophyll a, chlorophyll b and beta-carotene](assets/lect16c-chapter_8-11-review/re16-slide078-refresh.jpg)
+![Structures and absorption curves for chlorophyll a, chlorophyll b and beta-carotene](repo:biol301/LECT13/djot/assets/lect13c-photo2-light/pigment-spectra.image.svg)
 
 @citation
 
-OpenStax, _Biology 2e_, Fig. 8.14, Rao, Ryan, Tag, Fletcher and Hawkins, Texas A&M ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Access for free at openstax.org.
+Adapted from [OpenStax Fig. 8.14](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis) ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Panel C: [PubChem CID 5280489](https://pubchem.ncbi.nlm.nih.gov/compound/5280489).
+
+@speaker-notes
+
+OpenStax, _Biology 2e_, Figure 8.14. Figure art by Rao, Ryan, Tag, Fletcher, and Hawkins, Texas A&M. Access for free at openstax.org. Panel C was redrawn with Ferrum.
 
 === layout: one-panel
 

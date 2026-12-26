@@ -1,4 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="846" height="442" viewBox="164 133 846 442">
-<title>Cellulose microfibril organization</title><desc>Original schematic of polysaccharide storage or structural organization; individual circles represent glucose units.</desc>
-<style>text{font-family:Atkinson Hyperlegible Next, sans-serif;fill:#17324D}.label{font-size:30px;font-weight:600}.small{font-size:24px}.head{font-size:36px;font-weight:700}.line{fill:none;stroke:#17324D;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}</style>
-<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17324D"/></marker><marker id="arrg" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2D8063"/></marker></defs><circle cx="200" cy="290" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="286" cy="290" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="372" cy="290" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="458" cy="290" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="544" cy="290" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="630" cy="290" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="716" cy="290" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="802" cy="290" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="888" cy="290" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="974" cy="290" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="200" cy="470" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="286" cy="470" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="372" cy="470" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="458" cy="470" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="544" cy="470" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="630" cy="470" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="716" cy="470" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="802" cy="470" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="888" cy="470" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><circle cx="974" cy="470" r="24" fill="#DCECF5" stroke="#3977A8" stroke-width="4"/><path d="M200 290 H974 M200 470 H974 M280 315 v130 M452 315 v130 M624 315 v130 M796 315 v130 M968 315 v130" fill="none" stroke="#2D8063" stroke-width="4" stroke-dasharray="10 9"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="399" viewBox="0 0 760 399" role="img" aria-labelledby="title desc">
+  <title id="title">Cellulose chains form a microfibril</title>
+  <desc id="desc">Three parallel cellulose chains lie side by side. Solid lines indicate covalent links along each chain. Dashes indicate hydrogen bonds between chains. Alternating shapes show the alternating projection of glucose residues.</desc>
+  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
+
+    <defs>
+      <g id="chain">
+        <path d="M53 0h634" stroke="#275c6c" stroke-width="4"/>
+        <g fill="#dbe9ed" stroke="#275c6c" stroke-width="3">
+          <path d="M68-14h47l12 14-12 14H68L56 0Z"/>
+          <path d="M145-14h47l12 14-12 14h-47L133 0Z"/>
+          <path d="M222-14h47l12 14-12 14h-47L210 0Z"/>
+          <path d="M299-14h47l12 14-12 14h-47L287 0Z"/>
+          <path d="M376-14h47l12 14-12 14h-47L364 0Z"/>
+          <path d="M453-14h47l12 14-12 14h-47L441 0Z"/>
+          <path d="M530-14h47l12 14-12 14h-47L518 0Z"/>
+          <path d="M607-14h47l12 14-12 14h-47L595 0Z"/>
+        </g>
+        <path d="M79-14v-11m77 39v11m77-39v-11m77 39v11m77-39v-11m77 39v11m77-39v-11m77 39v11" stroke="#275c6c" stroke-width="3"/>
+      </g>
+    </defs>
+    <g id="interchain-hydrogen-bonds" stroke="#7b6397" stroke-width="4" stroke-dasharray="4 7">
+      <path d="M91 97v54m77-54v54m77-54v54m77-54v54m77-54v54m77-54v54m77-54v54m77-54v54"/>
+      <path d="M91 180v57m77-57v57m77-57v57m77-57v57m77-57v57m77-57v57m77-57v57m77-57v57"/>
+    </g>
+    <g id="parallel-chains">
+      <use href="#chain" y="83"/><use href="#chain" y="166"/><use href="#chain" y="249"/>
+    </g>
+    <g font-size="23" font-weight="600">
+      <path d="M73 312h52" stroke="#275c6c" stroke-width="4"/>
+      <text x="141" y="320">Covalent link within a chain</text>
+      <path d="M73 364h52" stroke="#7b6397" stroke-width="4" stroke-dasharray="4 7"/>
+      <text x="141" y="372">Hydrogen bond between chains</text>
+    </g>
+  </g>
+</svg>

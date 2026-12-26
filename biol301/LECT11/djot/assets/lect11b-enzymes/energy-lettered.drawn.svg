@@ -1,1 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="942" height="567" viewBox="5 53 942 567" role="img" aria-labelledby="title desc"><title id="title">Lettered reaction energy profiles</title><desc id="desc">The paired reaction profiles share exactly the same reactant and product levels. A marks the uncatalyzed activation barrier, B the lower catalyzed barrier, and C the shared net free-energy change.</desc><defs><marker id="a" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#3d82b7"/></marker><marker id="b" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#198f88"/></marker><marker id="c" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#d98032"/></marker></defs><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M65 560 H935 M65 560 V65" stroke="#263238" stroke-width="3"/><path d="M65 340 H935" stroke="#62717d" stroke-width="2" stroke-dasharray="8 8"/><path d="M90 340 C200 340 235 95 470 95 C650 95 690 445 900 445" stroke="#3d82b7" stroke-width="6"/><path d="M90 340 C240 340 275 235 470 235 C660 235 690 445 900 445" stroke="#198f88" stroke-width="6"/><path d="M160 340 L160 110" stroke="#3d82b7" stroke-width="5" marker-end="url(#a)"/><path d="M300 340 L300 250" stroke="#198f88" stroke-width="5" marker-end="url(#b)"/><path d="M875 340 L875 435" stroke="#d98032" stroke-width="5" marker-end="url(#c)"/></g><g font-family="Atkinson Hyperlegible Next, sans-serif"><g fill="#263238" font-size="22"><text x="500" y="610" text-anchor="middle">Reaction progress</text><text x="30" y="290" text-anchor="middle" transform="rotate(-90 30 290)">Free energy</text><text x="180" y="315">Reactants</text><text x="830" y="490">Products</text></g><text x="170" y="230" font-size="29" font-weight="700" fill="#3d82b7">A</text><text x="310" y="310" font-size="29" font-weight="700" fill="#198f88">B</text><text x="888" y="390" font-size="29" font-weight="700" fill="#d98032">C</text><text x="740" y="110" font-size="19" fill="#3d82b7">without enzyme</text><text x="740" y="250" font-size="19" fill="#198f88">with enzyme</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 505" role="img" aria-labelledby="title desc">
+  <title id="title">Activation energies and identical reaction free-energy change</title>
+  <desc id="desc">Both reaction paths start and end at the same free energy. A measures the uncatalyzed barrier, B the catalyzed barrier and C the shared drop from reactants to products.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#172e39"/>
+    </marker>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#176ba1"/>
+    </marker>
+    <marker id="red-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#a04424"/>
+    </marker>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
+    <g id="axes">
+      <path d="M93 54 V431 H758" fill="none" stroke="#172e39" stroke-width="2.5"/>
+      <g transform="translate(37 233) rotate(-90)"><text x="0" y="0" font-size="27" text-anchor="middle" font-weight="normal" fill="#172e39">Free energy</text></g>
+      <text x="422" y="476" font-size="27" text-anchor="middle" font-weight="normal" fill="#172e39">Reaction progress</text>
+      <path d="M107 327 H742" fill="none" stroke="#899a9f" stroke-width="1.8" stroke-dasharray="6 5"/>
+      <path d="M639 399 H742" fill="none" stroke="#899a9f" stroke-width="1.8" stroke-dasharray="6 5"/>
+    </g>
+    <g id="reaction-profiles">
+      <path d="M111 327 C232 327 265 91 414 91 C540 91 595 399 666 399" fill="none" stroke="#176ba1" stroke-width="4.5"/>
+      <path d="M111 327 C224 327 306 222 414 222 C517 222 566 399 666 399" fill="none" stroke="#a45119" stroke-width="4.5"/>
+      <text x="154" y="360" font-size="23" text-anchor="middle" font-weight="normal" fill="#172e39">Reactants</text>
+      <text x="644" y="422" font-size="23" text-anchor="middle" font-weight="normal" fill="#172e39">Products</text>
+      <text x="533" y="75" font-size="23" text-anchor="start" font-weight="bold" fill="#176ba1">Uncatalyzed</text>
+      <text x="533" y="211" font-size="23" text-anchor="start" font-weight="bold" fill="#a45119">Catalyzed</text>
+      <path d="M417 91 H470" fill="none" stroke="#176ba1" stroke-width="1.8" stroke-dasharray="5 4"/>
+      <path d="M402 222 H372" fill="none" stroke="#a45119" stroke-width="1.8" stroke-dasharray="5 4"/>
+    </g>
+    <g id="measurements">
+      <path d="M472 327 V91" fill="none" stroke="#176ba1" stroke-width="2.7" marker-end="url(#blue-arrow)"/>
+      <path d="M368 327 V222" fill="none" stroke="#a45119" stroke-width="2.7" marker-end="url(#red-arrow)"/>
+      <path d="M728 327 V399" fill="none" stroke="#146d67" stroke-width="2.7" marker-end="url(#arrow)"/>
+      <text x="488" y="195" font-size="27" text-anchor="start" font-weight="bold" fill="#176ba1">A</text>
+      <text x="353" y="278" font-size="27" text-anchor="end" font-weight="bold" fill="#a45119">B</text>
+      <text x="745" y="373" font-size="27" text-anchor="start" font-weight="bold" fill="#146d67">C</text>
+    </g>
+  </g>
+</svg>

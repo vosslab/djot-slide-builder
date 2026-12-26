@@ -1,15 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="464" height="441" viewBox="33 24 464 441" role="img" aria-labelledby="figure-title figure-desc" font-family="Atkinson Hyperlegible Next, sans-serif">
-<title id="figure-title">One chain of chromatin folds into loops</title>
-<desc id="figure-desc">A continuous chromatin path leaves and returns to an axis at several places. This drawing illustrates the classic looped-domain model.</desc>
-<g id="reference-axis">
-<line x1="249" y1="64" x2="249" y2="434" stroke="#CCCCCC" stroke-width="28" stroke-linecap="round"/>
-</g>
-<g id="continuous-chromatin">
-<path d="M 245 72 C 156 18 64 40 68 113 C 72 157 170 127 243 124 C 341 123 438 46 445 116 C 450 167 345 177 245 182 C 172 187 96 156 81 214 C 67 267 156 265 247 240 C 321 222 431 200 451 254 C 465 313 329 308 247 302 C 175 297 101 283 100 332 C 97 384 199 398 250 362 C 288 339 348 332 398 350 C 446 369 413 411 250 410 L 249 431" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 245 72 C 156 18 64 40 68 113 C 72 157 170 127 243 124 C 341 123 438 46 445 116 C 450 167 345 177 245 182 C 172 187 96 156 81 214 C 67 267 156 265 247 240 C 321 222 431 200 451 254 C 465 313 329 308 247 302 C 175 297 101 283 100 332 C 97 384 199 398 250 362 C 288 339 348 332 398 350 C 446 369 413 411 250 410 L 249 431" fill="none" stroke="#00775F" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="43" y="454" fill="#00775F" font-size="29" font-weight="700" text-anchor="start">Continuous chain</text>
-<path d="M 59 421 V 369 L 99 337" fill="none" stroke="#00775F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="337" y="451" fill="#333333" font-size="27" font-weight="700" text-anchor="start">Protein axis</text>
-<path d="M 331 425 H 282 L 257 393" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="535" height="567" viewBox="0 0 535 567" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Classic chromatin loop model</title>
+  <desc id="figure-description">One continuous chromatin chain loops in alternating directions, returning at each marked contact with the protein axis.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#677c8c"/>
+    </marker>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+    <text x="272" y="32" font-size="27" fill="#496173" text-anchor="middle" font-weight="700">Protein axis</text>
+    <path d="M265 62V488" fill="none" stroke="#d7e1e7" stroke-width="25" />
+    <path d="M265 76 C198 38 111 37 84 70 C47 116 130 156 265 154 C350 152 451 116 461 167 C473 231 356 240 265 237 C176 234 65 208 74 261 C86 330 178 323 265 319 C377 312 452 295 465 344 C477 399 363 409 265 407 C150 403 96 379 91 424 C87 460 157 475 265 476" fill="none" stroke="white" stroke-width="14" />
+    <path d="M265 76 C198 38 111 37 84 70 C47 116 130 156 265 154 C350 152 451 116 461 167 C473 231 356 240 265 237 C176 234 65 208 74 261 C86 330 178 323 265 319 C377 312 452 295 465 344 C477 399 363 409 265 407 C150 403 96 379 91 424 C87 460 157 475 265 476" fill="none" stroke="#087768" stroke-width="7" />
+    <text x="266" y="543" font-size="26" fill="#087768" text-anchor="middle" font-weight="700">Continuous chromatin chain</text>
+    <path d="M87 509V472L99 448" fill="none" stroke="#087768" stroke-width="2" />
+    <ellipse cx="265" cy="76" rx="5" ry="5" fill="white" stroke="#087768" stroke-width="2"/>
+    <ellipse cx="265" cy="154" rx="5" ry="5" fill="white" stroke="#087768" stroke-width="2"/>
+    <ellipse cx="265" cy="237" rx="5" ry="5" fill="white" stroke="#087768" stroke-width="2"/>
+    <ellipse cx="265" cy="319" rx="5" ry="5" fill="white" stroke="#087768" stroke-width="2"/>
+    <ellipse cx="265" cy="407" rx="5" ry="5" fill="white" stroke="#087768" stroke-width="2"/>
+    <ellipse cx="265" cy="476" rx="5" ry="5" fill="white" stroke="#087768" stroke-width="2"/>
+  </g>
 </svg>

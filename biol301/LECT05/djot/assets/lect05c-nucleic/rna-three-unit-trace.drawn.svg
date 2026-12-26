@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="558" height="510" viewBox="-5 47 558 510" role="img" aria-labelledby="rna-trace-title rna-trace-description">
   <title id="rna-trace-title">Three linked units with bases A, G, and C</title>
-  <desc id="rna-trace-description">Three matching five-membered rings descend diagonally from A to G to C. Each ring has an O at the top and a base at the upper right. On each ring, the lower right corner bears OH and the upper left corner branches to CH₂. A P at the upper left connects by O to the A ring’s CH₂. From A and G, each lower left corner connects through O, P, and O to the next ring’s CH₂. The C ring’s lower left corner bears a second OH.</desc>
+  <desc id="rna-trace-description">Three matching five-membered rings descend diagonally from A to G to C. Each ring has an O at the top and a base at the upper right. On each ring, the lower right corner bears OH and the upper left corner branches to CH&#8322;. A P at the upper left connects by O to the A ring&#8217;s CH&#8322;. From A and G, each lower left corner connects through O, P, and O to the next ring&#8217;s CH&#8322;. The C ring&#8217;s lower left corner bears a second OH.</desc>
   <metadata>Original schematic for BIOL 301, slide 05C21. See provenance.md for conventions and conceptual sources.</metadata>
   <style>
     .bond { fill: none; stroke: #26394b; stroke-width: 3.6; stroke-linecap: round; stroke-linejoin: round; }
@@ -24,7 +24,7 @@
     <path class="bond" d="M156 108 L141 98 M264 108 L294 91 M247 161 L258 183"/>
     <rect class="base" x="294" y="70" width="40" height="38" rx="5"/>
     <text x="314" y="97">A</text>
-    <text x="114" y="89">CH₂</text>
+    <text x="114" y="89">CH&#8322;</text>
     <text x="210" y="90">O</text>
     <text x="264" y="206">OH</text>
   </g>
@@ -43,7 +43,7 @@
     <path class="bond" d="M156 108 L141 98 M264 108 L294 91 M247 161 L258 183"/>
     <rect class="base" x="294" y="70" width="40" height="38" rx="5"/>
     <text x="314" y="97">G</text>
-    <text x="114" y="89">CH₂</text>
+    <text x="114" y="89">CH&#8322;</text>
     <text x="210" y="90">O</text>
     <text x="264" y="206">OH</text>
   </g>
@@ -62,7 +62,7 @@
     <path class="bond" d="M156 108 L141 98 M264 108 L294 91 M247 161 L258 183 M177 161 L157 184"/>
     <rect class="base" x="294" y="70" width="40" height="38" rx="5"/>
     <text x="314" y="97">C</text>
-    <text x="114" y="89">CH₂</text>
+    <text x="114" y="89">CH&#8322;</text>
     <text x="210" y="90">O</text>
     <text x="264" y="206">OH</text>
     <text x="149" y="206">HO</text>

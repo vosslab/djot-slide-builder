@@ -1,1 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560"><desc>Qualitative free-energy staircase for cellular respiration. Energy is captured in ATP and reduced electron carriers; the graph is not to scale.</desc><defs><marker id="dark" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#1e293b"/></marker></defs><rect x="45" y="35" width="910" height="490" rx="20" fill="white" stroke="#176b68" stroke-width="3"/><line x1="140" y1="375" x2="900" y2="375" stroke="#1e293b" stroke-width="3" marker-end="url(#dark)"/><line x1="140" y1="375" x2="140" y2="80" stroke="#1e293b" stroke-width="3" marker-end="url(#dark)"/><text x="84" y="230" text-anchor="middle" font-size="18" font-family="Arial" fill="#1e293b">free energy</text><path d="M175 105H310V155H445V205H580V255H715V305H850" fill="none" stroke="#176b68" stroke-width="7"/><text x="525" y="405" text-anchor="middle" font-size="16" font-weight="600" font-family="Arial" fill="#1e293b">Progress of glucose oxidation (qualitative; not to scale)</text><rect x="145" y="430" width="145" height="68" rx="8" fill="#f3f6f8" stroke="#9aa8b5" stroke-width="1.5"/><text x="217" y="455" text-anchor="middle" font-size="14" font-weight="700" font-family="Arial" fill="#1e293b">Glucose</text><rect x="300" y="430" width="145" height="68" rx="8" fill="#f3f6f8" stroke="#9aa8b5" stroke-width="1.5"/><text x="372" y="455" text-anchor="middle" font-size="14" font-weight="700" font-family="Arial" fill="#1e293b">Glycolysis</text><text x="372" y="480" text-anchor="middle" font-size="11" font-weight="600" font-family="Arial" fill="#176b68">ATP &#8226; NADH</text><rect x="455" y="430" width="145" height="68" rx="8" fill="#f3f6f8" stroke="#9aa8b5" stroke-width="1.5"/><text x="527" y="455" text-anchor="middle" font-size="14" font-weight="700" font-family="Arial" fill="#1e293b">Pyruvate oxidation</text><text x="527" y="480" text-anchor="middle" font-size="11" font-weight="600" font-family="Arial" fill="#176b68">NADH &#8226; CO&#8322;</text><rect x="610" y="430" width="145" height="68" rx="8" fill="#f3f6f8" stroke="#9aa8b5" stroke-width="1.5"/><text x="682" y="455" text-anchor="middle" font-size="14" font-weight="700" font-family="Arial" fill="#1e293b">Citric acid cycle</text><text x="682" y="480" text-anchor="middle" font-size="11" font-weight="600" font-family="Arial" fill="#176b68">ATP/GTP &#8226; NADH &#8226; FADH&#8322;</text><rect x="765" y="430" width="145" height="68" rx="8" fill="#f3f6f8" stroke="#9aa8b5" stroke-width="1.5"/><text x="837" y="455" text-anchor="middle" font-size="14" font-weight="700" font-family="Arial" fill="#1e293b">Electron transport</text><text x="837" y="480" text-anchor="middle" font-size="11" font-weight="600" font-family="Arial" fill="#176b68">H&#8322;O &#8226; H&#8314; gradient</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" role="img" aria-labelledby="title desc">
+  <title id="title">Qualitative free-energy staircase for cellular respiration</title>
+  <desc id="desc">Free energy falls across glucose oxidation in multiple stages. Glycolysis and the citric acid cycle make ATP or GTP and reduced carriers. Pyruvate oxidation produces NADH and carbon dioxide. Electron transport builds a proton gradient.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#172e39"/>
+    </marker>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#176ba1"/>
+    </marker>
+    <marker id="red-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#a04424"/>
+    </marker>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
+    <g id="axes">
+      <path d="M89 385 V49" fill="none" stroke="#172e39" stroke-width="2.9" marker-end="url(#arrow)"/>
+      <path d="M90 385 H1071" fill="none" stroke="#172e39" stroke-width="2.9" marker-end="url(#arrow)"/>
+      <g transform="translate(38 230) rotate(-90)"><text x="0" y="0" font-size="26" text-anchor="middle" font-weight="normal" fill="#172e39">Free energy</text></g>
+      <text x="578" y="528" font-size="24" text-anchor="middle" font-weight="normal" fill="#172e39">Progress of glucose oxidation</text>
+      <text x="1063" y="82" font-size="20" text-anchor="end" font-weight="normal" fill="#172e39">Qualitative model</text>
+    </g>
+    <g id="stages">
+      <path d="M123 96 H236 V161 H432 V221 H629 V282 H826 V337 H1054" fill="none" stroke="#146d67" stroke-width="5"/>
+      <path d="M236 161 V399" fill="none" stroke="#8ea2a6" stroke-width="1.5" stroke-dasharray="6 5"/>
+      <path d="M432 221 V399" fill="none" stroke="#8ea2a6" stroke-width="1.5" stroke-dasharray="6 5"/>
+      <path d="M629 282 V399" fill="none" stroke="#8ea2a6" stroke-width="1.5" stroke-dasharray="6 5"/>
+      <path d="M826 337 V399" fill="none" stroke="#8ea2a6" stroke-width="1.5" stroke-dasharray="6 5"/>
+      <text x="172" y="78" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">Glucose</text>
+      <text x="333" y="434" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">Glycolysis</text>
+      <text x="333" y="465" font-size="20" text-anchor="middle" font-weight="normal" fill="#146d67">ATP · NADH</text>
+      <text x="530" y="434" font-size="20" text-anchor="middle" font-weight="bold" fill="#172e39">Pyruvate oxidation</text>
+      <text x="530" y="465" font-size="20" text-anchor="middle" font-weight="normal" fill="#146d67">NADH · CO&#8322;</text>
+      <text x="726" y="434" font-size="20" text-anchor="middle" font-weight="bold" fill="#172e39">Citric acid cycle</text>
+      <text x="726" y="465" font-size="16" text-anchor="middle" font-weight="normal" fill="#146d67">ATP/GTP · NADH · FADH&#8322;</text>
+      <text x="930" y="434" font-size="20" text-anchor="middle" font-weight="bold" fill="#172e39">Electron transport</text>
+      <text x="930" y="465" font-size="18" text-anchor="middle" font-weight="normal" fill="#146d67">H&#8322;O · H&#8314; gradient</text>
+    </g>
+  </g>
+</svg>

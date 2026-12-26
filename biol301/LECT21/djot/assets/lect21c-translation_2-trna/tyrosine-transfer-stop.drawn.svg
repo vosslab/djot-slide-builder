@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="451" height="390" viewBox="9 16 451 390" role="img" aria-labelledby="tyr-stop-title tyr-stop-description">
   <title id="tyr-stop-title">Tyrosine transfer blocked in tyrosyl-tRNA synthetase</title>
-  <desc id="tyr-stop-description">ATP and tyrosine approach the pocket of tyrosyl-tRNA synthetase. The bound tRNA has its 3′ CCA tail in the pocket and its anticodon at the opposite tip. The enzyme pocket is labeled Transfer blocked.</desc>
+  <desc id="tyr-stop-description">ATP and tyrosine approach the pocket of tyrosyl-tRNA synthetase. The bound tRNA has its 3&#8242; CCA tail in the pocket and its anticodon at the opposite tip. The enzyme pocket is labeled Transfer blocked.</desc>
   <metadata>Original BIOL 301 schematic. Concept reference: Berg et al., Biochemistry, 10th ed., sections 30.1 and 30.2.</metadata>
 
   <g id="tyrosyl-trna-synthetase" stroke-linejoin="round">
@@ -40,7 +40,7 @@
         <text x="302" y="180">C</text>
         <text x="330" y="176">A</text>
       </g>
-      <text x="368" y="173">3′</text>
+      <text x="368" y="173">3&#8242;</text>
     </g>
     <g id="blocked-transfer" fill="#660000">
       <circle cx="207" cy="262" r="12" fill="#FFCCCC" stroke="#660000" stroke-width="2.5"/>

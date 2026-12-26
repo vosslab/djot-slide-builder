@@ -6,7 +6,7 @@
     <path id="acetyl-carbon" d="M0 -21 21 0 0 21 -21 0Z" fill="#FFDFCC" stroke="#B74300" stroke-width="3" stroke-linejoin="round"/>
   </defs>
   <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#333333" text-anchor="middle">
-    <text x="524" y="35" font-size="25" fill="#666666">First turn · One mark per carbon</text>
+    <text x="524" y="35" font-size="25" fill="#666666">First turn &#183; One mark per carbon</text>
 
     <g id="acetyl-input">
       <use xlink:href="#acetyl-carbon" x="79" y="112"/>
@@ -41,7 +41,7 @@
     <g id="carbon-dioxide-release">
       <use xlink:href="#acceptor-carbon" x="550" y="204"/>
       <use xlink:href="#acceptor-carbon" x="599" y="204"/>
-      <text x="574.5" y="261" font-size="31" font-weight="700">2 CO₂</text>
+      <text x="574.5" y="261" font-size="31" font-weight="700">2 CO&#8322;</text>
     </g>
 
     <g id="regenerated-acceptor">

@@ -1,0 +1,183 @@
+# Sugar codes encode Fischer configurations. Ring and anomer select a cyclic form.
+# Source structures independently verify each identity. Oligosaccharide entries specify whole molecules.
+# The two source code tables swap the L-psicose and L-tagatose names.
+# Biology-problems also swaps the D pair. Codes below follow the verified Fischer configurations.
+d_allose_open:
+  name: 'Open-chain D-allose'
+  smiles: 'O=C[C@H](O)[C@H](O)[C@H](O)[C@H](O)CO'
+  source: 'CHEBI:40822'
+  sugar_code: 'ARRRDM'
+d_altrose_open:
+  name: 'Open-chain D-altrose'
+  smiles: 'O=C[C@@H](O)[C@H](O)[C@H](O)[C@H](O)CO'
+  source: 'CHEBI:229244'
+  sugar_code: 'ALRRDM'
+d_glucose_open:
+  name: 'Open-chain D-glucose'
+  smiles: 'O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO'
+  source: 'CHEBI:42758'
+  sugar_code: 'ARLRDM'
+d_mannose_open:
+  name: 'Open-chain D-mannose'
+  smiles: 'O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO'
+  source: 'CHEBI:37675'
+  sugar_code: 'ALLRDM'
+d_gulose_open:
+  name: 'Open-chain D-gulose'
+  smiles: 'O=C[C@H](O)[C@H](O)[C@@H](O)[C@H](O)CO'
+  source: 'CHEBI:37695'
+  sugar_code: 'ARRLDM'
+d_idose_open:
+  name: 'Open-chain D-idose'
+  smiles: 'O=C[C@@H](O)[C@H](O)[C@@H](O)[C@H](O)CO'
+  source: 'CHEBI:188986'
+  sugar_code: 'ALRLDM'
+d_galactose_open:
+  name: 'Open-chain D-galactose'
+  smiles: 'O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO'
+  source: 'CHEBI:17118'
+  sugar_code: 'ARLLDM'
+d_talose_open:
+  name: 'Open-chain D-talose'
+  smiles: 'O=C[C@@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO'
+  source: 'CHEBI:68461'
+  sugar_code: 'ALLLDM'
+d_psicose_open:
+  name: 'Open-chain D-psicose'
+  smiles: 'O=C(CO)[C@H](O)[C@H](O)[C@H](O)CO'
+  source: 'CHEBI:27605'
+  sugar_code: 'MKRRDM'
+d_fructose_open:
+  name: 'Open-chain D-fructose'
+  smiles: 'O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO'
+  source: 'CHEBI:48095'
+  sugar_code: 'MKLRDM'
+d_sorbose_open:
+  name: 'Open-chain D-sorbose'
+  smiles: 'O=C(CO)[C@H](O)[C@@H](O)[C@H](O)CO'
+  source: 'CHEBI:13022'
+  sugar_code: 'MKRLDM'
+d_tagatose_open:
+  name: 'Open-chain D-tagatose'
+  smiles: 'O=C(CO)[C@@H](O)[C@@H](O)[C@H](O)CO'
+  source: 'CHEBI:47693'
+  sugar_code: 'MKLLDM'
+l_psicose_open:
+  name: 'Open-chain L-psicose'
+  smiles: 'O=C(CO)[C@@H](O)[C@@H](O)[C@@H](O)CO'
+  source: 'CHEBI:145026'
+  sugar_code: 'MKLLLM'
+l_fructose_open:
+  name: 'Open-chain L-fructose'
+  smiles: 'O=C(CO)[C@H](O)[C@@H](O)[C@@H](O)CO'
+  source: 'CHEBI:37724'
+  sugar_code: 'MKRLLM'
+l_sorbose_open:
+  name: 'Open-chain L-sorbose'
+  smiles: 'O=C(CO)[C@@H](O)[C@H](O)[C@@H](O)CO'
+  source: 'CHEBI:13172'
+  sugar_code: 'MKLRLM'
+l_tagatose_open:
+  name: 'Open-chain L-tagatose'
+  smiles: 'O=C(CO)[C@H](O)[C@H](O)[C@@H](O)CO'
+  source: 'CHEBI:134275'
+  sugar_code: 'MKRRLM'
+d_glyceraldehyde:
+  name: 'D-glyceraldehyde'
+  smiles: 'O=C[C@H](O)CO'
+  source: 'CHEBI:17378'
+  sugar_code: 'ADM'
+dihydroxyacetone:
+  name: 'Dihydroxyacetone'
+  smiles: 'O=C(CO)CO'
+  source: 'CHEBI:16016'
+  sugar_code: 'MKM'
+d_ribose_open:
+  name: 'Open-chain D-ribose'
+  smiles: 'O=C[C@H](O)[C@H](O)[C@H](O)CO'
+  source: 'CHEBI:47014'
+  sugar_code: 'ARRDM'
+alpha_d_glucopyranose:
+  name: 'alpha-D-glucopyranose'
+  smiles: 'OC[C@H]1O[C@H](O)[C@H](O)[C@@H](O)[C@@H]1O'
+  source: 'CHEBI:17925'
+  sugar_code: 'ARLRDM'
+  ring: 'pyranose'
+  anomer: 'alpha'
+beta_d_glucopyranose:
+  name: 'beta-D-glucopyranose'
+  smiles: 'OC[C@H]1O[C@@H](O)[C@H](O)[C@@H](O)[C@@H]1O'
+  source: 'CHEBI:15903'
+  sugar_code: 'ARLRDM'
+  ring: 'pyranose'
+  anomer: 'beta'
+beta_d_galactopyranose:
+  name: 'beta-D-galactopyranose'
+  smiles: 'OC[C@H]1O[C@@H](O)[C@H](O)[C@@H](O)[C@H]1O'
+  source: 'CHEBI:27667'
+  sugar_code: 'ARLLDM'
+  ring: 'pyranose'
+  anomer: 'beta'
+alpha_d_fructofuranose:
+  name: 'alpha-D-fructofuranose'
+  smiles: 'OC[C@H]1O[C@@](O)(CO)[C@@H](O)[C@@H]1O'
+  source: 'CHEBI:37720'
+  sugar_code: 'MKLRDM'
+  ring: 'furanose'
+  anomer: 'alpha'
+beta_d_fructofuranose:
+  name: 'beta-D-fructofuranose'
+  smiles: 'OC[C@H]1O[C@](O)(CO)[C@@H](O)[C@@H]1O'
+  source: 'CHEBI:28645'
+  sugar_code: 'MKLRDM'
+  ring: 'furanose'
+  anomer: 'beta'
+beta_d_ribofuranose:
+  name: 'beta-D-ribofuranose'
+  smiles: 'OC[C@H]1O[C@@H](O)[C@H](O)[C@@H]1O'
+  source: 'CHEBI:47002'
+  sugar_code: 'ARRDM'
+  ring: 'furanose'
+  anomer: 'beta'
+beta_d_2_deoxyribofuranose:
+  name: '2-deoxy-beta-D-ribofuranose'
+  smiles: 'OC[C@H]1O[C@@H](O)C[C@@H]1O'
+  source: 'PubChem:439576'
+  ring: 'furanose'
+  anomer: 'beta'
+beta_maltose:
+  name: 'beta-maltose'
+  smiles: 'OC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O'
+  source: 'CHEBI:18147'
+beta_lactose:
+  name: 'beta-lactose'
+  smiles: 'OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O'
+  source: 'CHEBI:36218'
+sucrose:
+  name: 'sucrose'
+  smiles: 'OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O'
+  source: 'CHEBI:17992'
+alpha_maltotriose:
+  name: 'alpha-Maltotriose'
+  smiles: 'OC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O[C@H]3[C@H](O)[C@@H](O)[C@@H](O)O[C@@H]3CO)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O'
+  source: 'CHEBI:27931'
+glycogen_branch_trisaccharide:
+  name: 'alpha-D-Glcp-(1->4)-[alpha-D-Glcp-(1->6)]-beta-D-Glcp'
+  smiles: 'OC[C@H]1O[C@H](OC[C@H]2O[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H](O)[C@@H](O)[C@@H]1O'
+  source: 'CHEBI:147798'
+cellotetraose:
+  name: 'Cellotetraose (reducing anomer unspecified)'
+  smiles: 'OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O[C@H]3[C@H](O)[C@@H](O)[C@H](O[C@H]4[C@H](O)[C@@H](O)C(O)O[C@@H]4CO)O[C@@H]3CO)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O'
+  source: 'CHEBI:62974'
+aldopentose_open:
+  name: 'Open-chain aldopentose (stereochemistry unspecified)'
+  smiles: 'O=CC(O)C(O)C(O)CO'
+  source: 'CHEBI:33916'
+ketohexose_open:
+  name: 'Open-chain 2-ketohexose (stereochemistry unspecified)'
+  smiles: 'O=C(CO)C(O)C(O)C(O)CO'
+  source: 'CHEBI:24973'
+glyceraldehyde_unspecified:
+  name: 'Glyceraldehyde (stereochemistry unspecified)'
+  smiles: 'O=CC(O)CO'
+  source: 'PubChem:751'

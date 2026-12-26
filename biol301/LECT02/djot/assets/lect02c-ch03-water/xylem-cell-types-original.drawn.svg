@@ -1,15 +1,46 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="628.948" height="400.247" viewBox="135.691 78.826 628.948 400.247">
-<title>Two water-conducting cell types</title>
-<desc>Original schematic compares a narrow tracheid with a wider vessel element. Both conduct water through xylem; the drawing is not to scale.</desc>
-<rect width="900" height="560" fill="none" />
-<g font-family="sans-serif" fill="#172b45" stroke="#315a70">
- <text x="245" y="105" text-anchor="middle" font-size="27" font-weight="700" stroke="none">Tracheid</text>
- <path d="M170 150L310 150L335 410L240 470L145 410Z" fill="#e8f3f6" stroke-width="5" />
- <path d="M181 168L298 168L320 396L240 445L160 396Z" fill="none" stroke-width="3" />
- <g fill="#5598b1" stroke="none"><circle cx="206" cy="222" r="6" /><circle cx="277" cy="270" r="6" /><circle cx="207" cy="326" r="6" /><circle cx="269" cy="382" r="6" /></g>
- <text x="655" y="105" text-anchor="middle" font-size="27" font-weight="700" stroke="none">Vessel elements</text>
- <rect x="560" y="150" width="190" height="130" rx="18" fill="#e8f3f6" stroke-width="5" /><rect x="560" y="290" width="190" height="130" rx="18" fill="#e8f3f6" stroke-width="5" />
- <path d="M655 400V170" fill="none" stroke="#267d9d" stroke-width="6" /><path d="M640 190L655 160L670 190" fill="#267d9d" stroke="none" />
- <g fill="#5598b1" stroke="none"><circle cx="592" cy="220" r="6" /><circle cx="720" cy="250" r="6" /><circle cx="592" cy="350" r="6" /><circle cx="720" cy="380" r="6" /></g>
- </g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="755" height="475" viewBox="0 0 755 475" role="img" aria-labelledby="title desc">
+  <title id="title">Xylem water-conducting cells</title>
+  <desc id="desc">Two tapered tracheids overlap. Water crosses between the cells through paired wall pits. In a vessel, wider vessel elements join end to end, and water travels through the opening in the perforation plate. Schematic and not to scale.</desc>
+  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <marker id="flow" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+        <path d="M0 0 10 4.5 0 9Z" fill="#246e83"/>
+      </marker>
+    </defs>
+    <!-- Anatomy reference: OpenStax Biology 2e, section 30.2, Stems. -->
+    <path d="M371 60v340" stroke="#cbd7db" stroke-width="2"/>
+    <g text-anchor="middle" font-size="28" font-weight="600">
+      <text x="186" y="36">Tracheids</text><text x="555" y="36">Vessel elements</text>
+    </g>
+    <g id="tracheids" stroke="#6e5939" stroke-width="3">
+      <path d="M179 71q34 58 42 102v153q-8 44-42 83-15-43-16-83V173q0-60 16-102Z" fill="#e7c997"/>
+      <path d="M181 101q24 46 29 76v144q-6 27-26 61-10-31-10-56V176q0-43 7-75Z" fill="#dbedf1"/>
+      <path d="M155 155q18 37 19 73v105q-4 59-24 89-29-36-39-81V240q4-43 44-85Z" fill="#e7c997"/>
+      <path d="M152 179q10 31 11 53v100q-3 40-13 65-20-31-28-61v-96q3-29 30-61Z" fill="#dbedf1"/>
+      <g fill="#8ec4d0" stroke-width="2">
+        <ellipse cx="171" cy="226" rx="8" ry="5"/><ellipse cx="172" cy="252" rx="8" ry="5"/>
+        <ellipse cx="172" cy="278" rx="8" ry="5"/><ellipse cx="172" cy="304" rx="8" ry="5"/>
+        <ellipse cx="171" cy="330" rx="8" ry="5"/>
+      </g>
+      <path d="M144 353V279H193V150" fill="none" stroke="#246e83" stroke-width="4" marker-end="url(#flow)"/>
+      <path d="M174 252 245 224h63" fill="none" stroke="#4e5559" stroke-width="2"/>
+    </g>
+    <text x="246" y="210" font-size="22" font-weight="600">Wall pits</text>
+    <g id="vessel">
+      <path d="M475 99Q531 70 587 99V373Q531 405 475 373Z" fill="#e7c997" stroke="#6e5939" stroke-width="3"/>
+      <path d="M488 101Q531 79 574 101V365Q531 389 488 365Z" fill="#dbedf1" stroke="#9a825c" stroke-width="2"/>
+      <ellipse cx="531" cy="104" rx="56" ry="16" fill="#f4dfbd" stroke="#6e5939" stroke-width="3"/>
+      <ellipse cx="531" cy="104" rx="43" ry="10" fill="#bddee8" stroke="#9a825c" stroke-width="2"/>
+      <ellipse cx="531" cy="234" rx="56" ry="16" fill="#ead0a3" stroke="#6e5939" stroke-width="3"/>
+      <ellipse cx="531" cy="234" rx="40" ry="9" fill="#9dcbd9" stroke="#9a825c" stroke-width="2"/>
+      <path d="M532 351V128" stroke="#246e83" stroke-width="4" marker-end="url(#flow)"/>
+      <path d="M582 225 624 199h100" fill="none" stroke="#4e5559" stroke-width="2"/>
+      <text x="614" y="167" font-size="22" font-weight="600">Perforation</text>
+      <text x="614" y="190" font-size="22" font-weight="600">plate</text>
+    </g>
+    <g text-anchor="middle" font-size="20">
+      <text x="187" y="456">Water crosses at the overlap</text>
+      <text x="553" y="456">Water passes through open ends</text>
+    </g>
+  </g>
+</svg>

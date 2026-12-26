@@ -1,0 +1,106 @@
+# wwPDB CCD stereochemistry; ionized amines and carboxylates for the class comparisons.
+aa-ala:
+  name: Alanine
+  smiles: C[C@H]([NH3+])C(=O)[O-]
+  source: https://www.rcsb.org/ligand/ALA
+aa-arg:
+  name: Arginine
+  smiles: NC(=[NH2+])NCCC[C@H]([NH3+])C(=O)[O-]
+  source: https://www.rcsb.org/ligand/ARG
+aa-asn:
+  name: Asparagine
+  smiles: NC(=O)C[C@H]([NH3+])C(=O)[O-]
+  source: https://www.rcsb.org/ligand/ASN
+aa-asp:
+  name: Aspartate
+  smiles: '[NH3+][C@@H](CC(=O)[O-])C(=O)[O-]'
+  source: https://www.rcsb.org/ligand/ASP
+aa-cys:
+  name: Cysteine
+  smiles: '[NH3+][C@@H](CS)C(=O)[O-]'
+  source: https://www.rcsb.org/ligand/CYS
+aa-gln:
+  name: Glutamine
+  smiles: NC(=O)CC[C@H]([NH3+])C(=O)[O-]
+  source: https://www.rcsb.org/ligand/GLN
+aa-glu:
+  name: Glutamate
+  smiles: '[NH3+][C@@H](CCC(=O)[O-])C(=O)[O-]'
+  source: https://www.rcsb.org/ligand/GLU
+aa-his:
+  name: Histidine (protonated imidazole)
+  smiles: '[NH3+][C@@H](Cc1c[nH]c[nH+]1)C(=O)[O-]'
+  source: https://www.rcsb.org/ligand/HIS
+aa-ile:
+  name: Isoleucine
+  smiles: CC[C@H](C)[C@H]([NH3+])C(=O)[O-]
+  source: https://www.rcsb.org/ligand/ILE
+aa-leu:
+  name: Leucine
+  smiles: CC(C)C[C@H]([NH3+])C(=O)[O-]
+  source: https://www.rcsb.org/ligand/LEU
+aa-lys:
+  name: Lysine
+  smiles: '[NH3+]CCCC[C@H]([NH3+])C(=O)[O-]'
+  source: https://www.rcsb.org/ligand/LYS
+aa-met:
+  name: Methionine
+  smiles: CSCC[C@H]([NH3+])C(=O)[O-]
+  source: https://www.rcsb.org/ligand/MET
+aa-phe:
+  name: Phenylalanine
+  smiles: '[NH3+][C@@H](Cc1ccccc1)C(=O)[O-]'
+  source: https://www.rcsb.org/ligand/PHE
+aa-pro:
+  name: Proline
+  smiles: O=C([O-])[C@@H]1CCC[NH2+]1
+  source: https://www.rcsb.org/ligand/PRO
+aa-ser:
+  name: Serine
+  smiles: '[NH3+][C@@H](CO)C(=O)[O-]'
+  source: https://www.rcsb.org/ligand/SER
+aa-thr:
+  name: Threonine
+  smiles: C[C@@H](O)[C@H]([NH3+])C(=O)[O-]
+  source: https://www.rcsb.org/ligand/THR
+aa-trp:
+  name: Tryptophan
+  smiles: '[NH3+][C@@H](Cc1c[nH]c2ccccc12)C(=O)[O-]'
+  source: https://www.rcsb.org/ligand/TRP
+aa-tyr:
+  name: Tyrosine
+  smiles: '[NH3+][C@@H](Cc1ccc(O)cc1)C(=O)[O-]'
+  source: https://www.rcsb.org/ligand/TYR
+aa-val:
+  name: Valine
+  smiles: CC(C)[C@H]([NH3+])C(=O)[O-]
+  source: https://www.rcsb.org/ligand/VAL
+alanine-alpha-h:
+  name: L-Alanine with explicit alpha H
+  smiles: C[C@@](N)([H])C(=O)O
+  source: https://www.rcsb.org/ligand/ALA
+peptide-ga:
+  name: GA
+  smiles: '[H]N([H])CC(=O)N([H])[C@@H](C)C(=O)O'
+  source: RDKit MolFromSequence(GA), standard L-residue sequence from BIOL 301
+peptide-asv:
+  name: ASV
+  smiles: CC(C)[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](C)N)C(=O)O
+  source: RDKit MolFromSequence(ASV), standard L-residue sequence from BIOL 301
+peptide-gpsqp:
+  name: GPSQP
+  smiles: NCC(=O)N1CCC[C@H]1C(=O)N[C@@H](CO)C(=O)N[C@@H](CCC(N)=O)C(=O)N1CCC[C@H]1C(=O)O
+  source: RDKit MolFromSequence(GPSQP), standard L-residue sequence from BIOL 301
+gly76-lys48-model:
+  name: Capped Gly76 to Lys48 local linkage
+  smiles: CC(=O)NCC(=O)NCCCC[C@@H](C(=O)NC)NC(=O)C
+  source: https://www.rcsb.org/structure/1AAR (Lys48-Gly76 linkage); acetyl and methylamide
+    caps terminate the fragment
+glycine-condensation:
+  name: Glycine with explicit carboxyl hydrogen
+  smiles: '[H]N([H])CC(=O)O[H]'
+  source: https://www.rcsb.org/ligand/GLY
+alanine-condensation:
+  name: L-Alanine with one explicit amino hydrogen
+  smiles: '[H]N[C@@H](C)C(=O)O'
+  source: https://www.rcsb.org/ligand/ALA

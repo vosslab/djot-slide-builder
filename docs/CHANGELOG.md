@@ -2,6 +2,11 @@
 
 ### Additions and New Features
 
+- Review BIOL 301 artwork across 99 masters. Correct misleading scientific diagrams, generate
+  supported 2D structures with Ferrum, and keep chemistry recipes with their lectures. The
+  [illustration review](active_plans/audits/biol301_illustration_review.md) records outstanding
+  chemistry. The [scientific illustration standard](slide-specs/SCIENTIFIC_ILLUSTRATION_STANDARD.md)
+  specifies source records, sugar codes, and visual checks.
 - Revise the BIOL 301 microscopy, enzyme inhibition, ATP and telomere lessons for a general
   biology audience. Introduce terms through the figures and keep specialist detail in notes.
 - Teach contrast and resolution in BIOL 301 Lecture 06C. Students justify two choices before

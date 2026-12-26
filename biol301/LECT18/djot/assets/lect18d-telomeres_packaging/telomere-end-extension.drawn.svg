@@ -20,8 +20,8 @@
     <path id="old-pairs" class="pair" d="M82 0v34 M110 0v34 M138 0v34 M166 0v34 M194 0v34 M222 0v34"/>
     <path id="fill-pairs" class="pair" d="M250 0v34 M278 0v34 M306 0v34 M334 0v34 M362 0v34 M390 0v34"/>
     <g id="left-ends" class="end" text-anchor="end">
-      <text x="48" y="7">5′</text>
-      <text x="48" y="41">3′</text>
+      <text x="48" y="7">5&#8242;</text>
+      <text x="48" y="41">3&#8242;</text>
     </g>
   </defs>
 
@@ -36,11 +36,11 @@
     <use href="#left-ends" y="105"/>
     <path class="g" d="M62 105H356"/>
     <path class="c" d="M62 139H240"/>
-    <text class="end" x="372" y="112">3′</text>
-    <text class="end" x="256" y="146">5′</text>
+    <text class="end" x="372" y="112">3&#8242;</text>
+    <text class="end" x="256" y="146">5&#8242;</text>
     <text class="label" x="62" y="178" fill="#603C00">C-rich DNA</text>
     <path d="M247 92v-8h109v8" fill="none" stroke="#043E62" stroke-width="2"/>
-    <text class="label" x="301" y="74" text-anchor="middle">3′ overhang</text>
+    <text class="label" x="301" y="74" text-anchor="middle">3&#8242; overhang</text>
   </g>
 
   <g id="B-telomerase" transform="translate(592 0)">
@@ -55,10 +55,10 @@
     <path class="g-added" d="M358 105H487"/>
     <path class="c" d="M62 139H240"/>
     <path class="rna" d="M316 139H497"/>
-    <text class="end" x="506" y="112">3′</text>
-    <text class="end" x="256" y="146">5′</text>
-    <text class="end" x="303" y="146" text-anchor="end" fill="#660044">3′</text>
-    <text class="end" x="507" y="146" fill="#660044">5′</text>
+    <text class="end" x="506" y="112">3&#8242;</text>
+    <text class="end" x="256" y="146">5&#8242;</text>
+    <text class="end" x="303" y="146" text-anchor="end" fill="#660044">3&#8242;</text>
+    <text class="end" x="507" y="146" fill="#660044">5&#8242;</text>
     <text class="label" x="419" y="174" text-anchor="middle" fill="#660044">RNA template</text>
     <text class="label" x="421" y="88" text-anchor="middle" fill="#043E62">Added repeats</text>
   </g>
@@ -66,7 +66,7 @@
   <g id="C-fill-in" transform="translate(0 236)">
     <use href="#stage-badge"/>
     <text class="letter" x="29.5" y="32" text-anchor="middle">C</text>
-    <text class="heading" x="63" y="34">CST + Pol α–Primase</text>
+    <text class="heading" x="63" y="34">CST + Pol &#945;&#8211;Primase</text>
     <use href="#old-pairs" y="105"/>
     <path class="pair" d="M278 105v34 M306 105v34 M334 105v34 M362 105v34 M390 105v34 M418 105v34 M446 105v34"/>
     <use href="#left-ends" y="105"/>
@@ -75,10 +75,10 @@
     <path class="c" d="M62 139H240 M265 139H409"/>
     <path class="c-added" d="M265 139H406"/>
     <path class="rna" d="M409 139H453"/>
-    <text class="end" x="506" y="112">3′</text>
-    <text class="end" x="238" y="169" text-anchor="middle">5′</text>
-    <text class="end" x="266" y="169" text-anchor="middle">3′</text>
-    <text class="end" x="468" y="146" fill="#660044">5′</text>
+    <text class="end" x="506" y="112">3&#8242;</text>
+    <text class="end" x="238" y="169" text-anchor="middle">5&#8242;</text>
+    <text class="end" x="266" y="169" text-anchor="middle">3&#8242;</text>
+    <text class="end" x="468" y="146" fill="#660044">5&#8242;</text>
     <text class="label" x="301" y="196" text-anchor="middle" fill="#603C00">New C-rich DNA</text>
     <path d="M314 173l17-25 M465 176l-34-29" fill="none" stroke="#666666" stroke-width="2"/>
     <text class="label" x="478" y="196" text-anchor="middle" fill="#660044">RNA primer</text>
@@ -95,10 +95,10 @@
     <path class="g-added" d="M358 105H487"/>
     <path class="c" d="M62 139H409"/>
     <path class="c-added" d="M240 139H406"/>
-    <text class="end" x="506" y="112">3′</text>
-    <text class="end" x="425" y="146">5′</text>
+    <text class="end" x="506" y="112">3&#8242;</text>
+    <text class="end" x="425" y="146">5&#8242;</text>
     <path d="M413 92v-8h77v8" fill="none" stroke="#043E62" stroke-width="2"/>
-    <text class="label" x="533" y="74" text-anchor="end">3′ overhang remains</text>
+    <text class="label" x="533" y="74" text-anchor="end">3&#8242; overhang remains</text>
     <text class="label" x="62" y="196" fill="#666666">Schematic right ends</text>
   </g>
 </svg>

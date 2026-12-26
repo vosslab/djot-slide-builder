@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1038" height="427" viewBox="1 12 1038 427" role="img" aria-labelledby="binding-sites-title binding-sites-description" font-family="Atkinson Hyperlegible Next, sans-serif">
-  <title id="binding-sites-title">Na⁺ and K⁺ bound to the sodium-potassium pump</title>
-  <desc id="binding-sites-description">The left structure shows blue Na⁺ circles at transport sites I, II and III. The right structure shows teal K⁺ squares at sites I and II. Ion centers are projected from pig PDB 3WGU and shark PDB 2ZXE. Warm shapes show the corresponding local protein. Na⁺ is carried out of the cell and K⁺ is carried into the cell over the pump cycle.</desc>
+  <title id="binding-sites-title">Na&#8314; and K&#8314; bound to the sodium-potassium pump</title>
+  <desc id="binding-sites-description">The left structure shows blue Na&#8314; circles at transport sites I, II and III. The right structure shows teal K&#8314; squares at sites I and II. Ion centers are projected from pig PDB 3WGU and shark PDB 2ZXE. Warm shapes show the corresponding local protein. Na&#8314; is carried out of the cell and K&#8314; is carried into the cell over the pump cycle.</desc>
   <metadata>Ion centers and protein context derived from model 1, author chain A in 3WGU and 2ZXE (PDB coordinate data, CC0 1.0). Same orthographic camera and scale after local fit. Ion badges are enlarged symbols.</metadata>
   <defs>
     <clipPath id="na-crop"><rect x="12" y="77" width="496" height="351" rx="28"/></clipPath>
     <clipPath id="k-crop"><rect x="532" y="77" width="496" height="351" rx="28"/></clipPath>
   </defs>
   <g id="na-bound-pump">
-    <text id="na-transport-direction" x="260" y="52" text-anchor="middle" fill="#043E62" font-size="40" font-weight="700">Na⁺ carried out</text>
+    <text id="na-transport-direction" x="260" y="52" text-anchor="middle" fill="#043E62" font-size="40" font-weight="700">Na&#8314; carried out</text>
     <rect x="12" y="77" width="496" height="351" rx="28" fill="#FFECCC" fill-opacity=".24"/>
     <g id="na-protein-context" clip-path="url(#na-crop)">
       <g id="3wgu-m6" fill="#FFD080" stroke="#935D00" stroke-opacity=".43" stroke-width="2.6" stroke-linejoin="round">
@@ -26,22 +26,22 @@
     <rect x="12" y="77" width="496" height="351" rx="28" fill="none" stroke="#935D00" stroke-opacity=".27" stroke-width="2"/>
     <g id="na-site-i">
       <circle id="na-site-i-ion" cx="272.57" cy="249.88" r="30.5" fill="#CEEBFD" stroke="#043E62" stroke-width="3.4"/>
-      <text x="272.57" y="259.88" text-anchor="middle" fill="#043E62" font-size="29" font-weight="750">Na⁺</text>
+      <text x="272.57" y="259.88" text-anchor="middle" fill="#043E62" font-size="29" font-weight="750">Na&#8314;</text>
       <text x="272.57" y="198.88" text-anchor="middle" fill="#662500" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" paint-order="stroke fill" font-size="33" font-weight="750">I</text>
     </g>
     <g id="na-site-ii">
       <circle id="na-site-ii-ion" cx="347.62" cy="258.96" r="30.5" fill="#CEEBFD" stroke="#043E62" stroke-width="3.4"/>
-      <text x="347.62" y="268.96" text-anchor="middle" fill="#043E62" font-size="29" font-weight="750">Na⁺</text>
+      <text x="347.62" y="268.96" text-anchor="middle" fill="#043E62" font-size="29" font-weight="750">Na&#8314;</text>
       <text x="395.62" y="271.96" text-anchor="start" fill="#662500" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" paint-order="stroke fill" font-size="33" font-weight="750">II</text>
     </g>
     <g id="na-site-iii">
       <circle id="na-site-iii-ion" cx="133.58" cy="260.44" r="30.5" fill="#CEEBFD" stroke="#043E62" stroke-width="3.4"/>
-      <text x="133.58" y="270.44" text-anchor="middle" fill="#043E62" font-size="29" font-weight="750">Na⁺</text>
+      <text x="133.58" y="270.44" text-anchor="middle" fill="#043E62" font-size="29" font-weight="750">Na&#8314;</text>
       <text x="84.58" y="273.44" text-anchor="end" fill="#662500" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" paint-order="stroke fill" font-size="33" font-weight="750">III</text>
     </g>
   </g>
   <g id="k-bound-pump">
-    <text id="k-transport-direction" x="780" y="52" text-anchor="middle" fill="#004D3E" font-size="40" font-weight="700">K⁺ carried in</text>
+    <text id="k-transport-direction" x="780" y="52" text-anchor="middle" fill="#004D3E" font-size="40" font-weight="700">K&#8314; carried in</text>
     <rect x="532" y="77" width="496" height="351" rx="28" fill="#FFECCC" fill-opacity=".24"/>
     <g id="k-protein-context" clip-path="url(#k-crop)">
       <g id="2zxe-m6" fill="#FFD080" stroke="#935D00" stroke-opacity=".43" stroke-width="2.6" stroke-linejoin="round">
@@ -60,12 +60,12 @@
     <rect x="532" y="77" width="496" height="351" rx="28" fill="none" stroke="#935D00" stroke-opacity=".27" stroke-width="2"/>
     <g id="k-site-i">
       <rect id="k-site-i-ion" x="743.30" y="238.04" width="58" height="58" rx="12" fill="#CCFFF5" stroke="#004D3E" stroke-width="3.4"/>
-      <text x="772.30" y="277.04" text-anchor="middle" fill="#004D3E" font-size="29" font-weight="750">K⁺</text>
+      <text x="772.30" y="277.04" text-anchor="middle" fill="#004D3E" font-size="29" font-weight="750">K&#8314;</text>
       <text x="772.30" y="216.04" text-anchor="middle" fill="#662500" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" paint-order="stroke fill" font-size="33" font-weight="750">I</text>
     </g>
     <g id="k-site-ii">
       <rect id="k-site-ii-ion" x="830.51" y="247.12" width="58" height="58" rx="12" fill="#CCFFF5" stroke="#004D3E" stroke-width="3.4"/>
-      <text x="859.51" y="286.12" text-anchor="middle" fill="#004D3E" font-size="29" font-weight="750">K⁺</text>
+      <text x="859.51" y="286.12" text-anchor="middle" fill="#004D3E" font-size="29" font-weight="750">K&#8314;</text>
       <text x="906.51" y="289.12" text-anchor="start" fill="#662500" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" paint-order="stroke fill" font-size="33" font-weight="750">II</text>
     </g>
   </g>

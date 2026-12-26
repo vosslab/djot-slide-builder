@@ -1,4 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="577" viewBox="236 63 760 577">
-<title>Chitin structure and roles</title><desc>Original schematic of repeating N-acetylglucosamine units and chitin's structural roles.</desc>
-<style>text{font-family:Atkinson Hyperlegible Next, sans-serif;fill:#17324D}.label{font-size:30px;font-weight:600}.small{font-size:24px}.head{font-size:36px;font-weight:700}.line{fill:none;stroke:#17324D;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}</style>
-<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17324D"/></marker><marker id="arrg" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2D8063"/></marker></defs><circle cx="290" cy="280" r="42" fill="#F6E7C4" stroke="#D3952C" stroke-width="4"/><text x="290" y="290" text-anchor="middle" class="small">GlcNAc</text><path d="M332 280 H372" class="line"/><circle cx="414" cy="280" r="42" fill="#F6E7C4" stroke="#D3952C" stroke-width="4"/><text x="414" y="290" text-anchor="middle" class="small">GlcNAc</text><path d="M456 280 H496" class="line"/><circle cx="538" cy="280" r="42" fill="#F6E7C4" stroke="#D3952C" stroke-width="4"/><text x="538" y="290" text-anchor="middle" class="small">GlcNAc</text><path d="M580 280 H620" class="line"/><circle cx="662" cy="280" r="42" fill="#F6E7C4" stroke="#D3952C" stroke-width="4"/><text x="662" y="290" text-anchor="middle" class="small">GlcNAc</text><path d="M704 280 H744" class="line"/><circle cx="786" cy="280" r="42" fill="#F6E7C4" stroke="#D3952C" stroke-width="4"/><text x="786" y="290" text-anchor="middle" class="small">GlcNAc</text><path d="M828 280 H868" class="line"/><circle cx="910" cy="280" r="42" fill="#F6E7C4" stroke="#D3952C" stroke-width="4"/><text x="910" y="290" text-anchor="middle" class="small">GlcNAc</text><text x="600" y="400" text-anchor="middle" class="small" fill="#D3952C">repeating N-acetylglucosamine units</text><path d="M300 530 Q385 440 470 530 T640 530 T810 530 T980 530" fill="none" stroke="#3977A8" stroke-width="12" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="429" viewBox="0 0 850 429" role="img" aria-labelledby="title desc">
+  <title id="title">Chitin supports exoskeletons and fungal walls</title>
+  <desc id="desc">A beetle&#8217;s outer covering and the outer wall of a fungal hypha are marked as places where chitin contributes support. A chain of symbols shows repeated N-acetylglucosamine units.</desc>
+  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
+
+    <g id="beetle" transform="translate(216 149)">
+      <g stroke="#67452f" stroke-width="8" fill="none">
+        <path d="M-20-60-48-94-67-98M19-60l30-34 20-4M-39-38l-49-17-30 22m156-5 50-17 30 22M-46-1l-53 10-22 35M46-1 99 9l22 35M-43 33l-47 31-13 36m146-67 47 31 13 36"/>
+      </g>
+      <path d="M-33-46Q-33-76 0-76t33 30Z" fill="#83513e" stroke="#67452f" stroke-width="3"/>
+      <path d="M-45-28q1-32 45-32t45 32Z" fill="#b87359" stroke="#67452f" stroke-width="3"/>
+      <path d="M0-43c-57 0-60 46-43 90C-28 90 28 90 43 47 60 3 57-43 0-43Z" fill="#cf8a63" stroke="#67452f" stroke-width="4"/>
+      <path d="M0-41V77M-17-33Q-45-8-28 36M17-33Q45-8 28 36" fill="none" stroke="#8f513b" stroke-width="3"/>
+      <path d="M-35-23q-16 24-5 53" fill="none" stroke="#eab18b" stroke-width="4"/>
+      <path d="M44 41 105 69" stroke="#6f513a" stroke-width="2"/>
+    </g>
+    <g id="hypha">
+      <path d="M464 175h109q33 0 54-24l40-45q30-33 65-8l48 34-21 30-44-30q-18-12-31 3l-38 44q-29 34-73 34H464Z" fill="#c2d9cf" stroke="#3f6c61" stroke-width="4"/>
+      <path d="M464 187h109q40 0 63-28l37-42q22-26 53-5l46 33M464 202h109q39 0 65-30l39-45q18-20 42-4l45 32" fill="none" stroke="#4a8273" stroke-width="2"/>
+      <path d="M548 179v30m73-47 25 24m27-65 26 18" fill="none" stroke="#678f83" stroke-width="3"/>
+      <path d="M735 110 756 82h31" fill="none" stroke="#3f6c61" stroke-width="2"/>
+    </g>
+    <g text-anchor="middle" font-size="26" font-weight="600">
+      <text x="206" y="286">Beetle exoskeleton</text>
+      <text x="626" y="286">Fungal hypha wall</text>
+    </g>
+    <g id="chitin-repeat" stroke="#795c32" stroke-width="2.5">
+      <path d="M199 353H652"/>
+<rect x="193" y="333" width="82" height="40" rx="20" fill="#f5e1b3"/>
+<rect x="288" y="333" width="82" height="40" rx="20" fill="#f5e1b3"/>
+<rect x="383" y="333" width="82" height="40" rx="20" fill="#f5e1b3"/>
+<rect x="478" y="333" width="82" height="40" rx="20" fill="#f5e1b3"/>
+<rect x="573" y="333" width="82" height="40" rx="20" fill="#f5e1b3"/>
+    </g>
+    <g text-anchor="middle" font-size="19" font-weight="600">
+      <text x="234" y="360">GlcNAc</text><text x="329" y="360">GlcNAc</text>
+      <text x="424" y="360">GlcNAc</text><text x="519" y="360">GlcNAc</text><text x="614" y="360">GlcNAc</text>
+      <text x="424" y="410" font-size="23">Chitin chain &#183; repeating N-acetylglucosamine</text>
+    </g>
+  </g>
+</svg>

@@ -1,24 +1,54 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="53 14 994 686" role="img" aria-labelledby="title desc" width="994" height="686">
-  <title id="title">C4 spatial carbon capture</title>
-  <desc id="desc">Mesophyll cells capture carbon dioxide in four-carbon compounds and deliver it to bundle-sheath cells, where released carbon dioxide enters the Calvin cycle. Pyruvate returns to mesophyll cells and ATP supports regeneration of PEP.</desc>
-  <rect x="65" y="82" width="420" height="565" rx="24" fill="#eef5f8" stroke="#246b8a" stroke-width="4" />
-  <rect x="615" y="82" width="420" height="565" rx="24" fill="#e1f2f1" stroke="#13847e" stroke-width="4" />
-  <text x="275" y="130" text-anchor="middle" fill="#15354b" font-family="Arial,sans-serif" font-size="27" font-weight="700">MESOPHYLL CELL</text>
-  <text x="825" y="130" text-anchor="middle" fill="#15354b" font-family="Arial,sans-serif" font-size="27" font-weight="700">BUNDLE-SHEATH CELL</text>
-  <rect x="115" y="175" width="320" height="82" rx="14" fill="#fff" stroke="#9bb3c2" stroke-width="3" />
-  <text x="275" y="210" text-anchor="middle" fill="#15354b" font-family="Arial,sans-serif" font-size="23" font-weight="700">PEP + CO&#8322; &#8594; 4-C acid</text>
-  <text x="275" y="240" text-anchor="middle" fill="#486173" font-family="Arial,sans-serif" font-size="18">PEP carboxylase captures CO&#8322;</text>
-  <path d="M485 294H615" stroke="#246b8a" stroke-width="7" /><path d="m592 277 25 17-25 17" fill="none" stroke="#246b8a" stroke-width="7" />
-  <text x="550" y="270" text-anchor="middle" fill="#15354b" font-family="Arial,sans-serif" font-size="18" font-weight="700">4-C acid</text>
-  <rect x="665" y="330" width="320" height="76" rx="14" fill="#fff" stroke="#80b9b4" stroke-width="3" />
-  <text x="825" y="362" text-anchor="middle" fill="#15354b" font-family="Arial,sans-serif" font-size="21" font-weight="700">CO&#8322; released near RuBisCO</text>
-  <path d="M825 407v35" stroke="#13847e" stroke-width="6" /><path d="m808 425 17 23 17-23" fill="none" stroke="#13847e" stroke-width="6" />
-  <circle cx="825" cy="515" r="60" fill="#fff4e7" stroke="#d67a24" stroke-width="4" />
-  <text x="825" y="510" text-anchor="middle" fill="#15354b" font-family="Arial,sans-serif" font-size="18" font-weight="700">CALVIN</text>
-  <text x="825" y="536" text-anchor="middle" fill="#15354b" font-family="Arial,sans-serif" font-size="18" font-weight="700">CYCLE</text>
-  <path d="M615 574H485" stroke="#486173" stroke-width="6" /><path d="m508 557-25 17 25 17" fill="none" stroke="#486173" stroke-width="6" />
-  <text x="550" y="609" text-anchor="middle" fill="#486173" font-family="Arial,sans-serif" font-size="18">3-C pyruvate returns</text>
-  <text x="275" y="360" text-anchor="middle" fill="#15354b" font-family="Arial,sans-serif" font-size="21" font-weight="700">PEP is regenerated</text>
-  <text x="275" y="394" text-anchor="middle" fill="#486173" font-family="Arial,sans-serif" font-size="18">ATP is used; ADP forms</text>
-  </svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 680" role="img" aria-labelledby="title desc">
+  <title id="title">Two-cell carbon shuttle in C&#8324; photosynthesis</title>
+  <desc id="desc">In this malate&#8211;pyruvate example, mesophyll PEP carboxylase uses bicarbonate to form a four-carbon acid. Malate moves into the bundle-sheath cell, where it releases carbon dioxide for the Calvin cycle. Pyruvate returns to the mesophyll to regenerate PEP at the expense of ATP.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#172e39"/>
+    </marker>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#176ba1"/>
+    </marker>
+    <marker id="red-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#a04424"/>
+    </marker>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
+    <g id="cell-compartments">
+      <rect x="35" y="67" width="454" height="536" rx="40" fill="#eaf4db" stroke="#55784c" stroke-width="3"/>
+      <rect x="560" y="67" width="454" height="536" rx="40" fill="#e5f1e3" stroke="#4d775f" stroke-width="3"/>
+      <text x="262" y="122" font-size="29" text-anchor="middle" font-weight="bold" fill="#172e39">Mesophyll cell</text>
+      <text x="787" y="122" font-size="29" text-anchor="middle" font-weight="bold" fill="#172e39">Bundle-sheath cell</text>
+    </g>
+    <g id="carbon-capture">
+      <text x="262" y="174" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">CO&#8322; enters</text>
+      <path d="M262 186 V221" fill="none" stroke="#172e39" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <text x="262" y="246" font-size="26" text-anchor="middle" font-weight="bold" fill="#146d67">HCO&#8323;&#8315;</text>
+      <path d="M262 257 V287" fill="none" stroke="#172e39" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <text x="247" y="280" font-size="22" text-anchor="end" font-weight="bold" fill="#172e39">PEP</text>
+      <text x="283" y="278" font-size="19" text-anchor="start" font-weight="normal" fill="#172e39">PEP carboxylase</text>
+      <text x="262" y="325" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">Oxaloacetate</text>
+      <path d="M262 336 V367" fill="none" stroke="#172e39" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <text x="262" y="396" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">Malate</text>
+    </g>
+    <g id="bundle-sheath-decarboxylation">
+      <path d="M314 389 H719" fill="none" stroke="#176ba1" stroke-width="3.6" marker-end="url(#blue-arrow)"/>
+      <text x="523" y="365" font-size="22" text-anchor="middle" font-weight="bold" fill="#176ba1">4 C</text>
+      <text x="771" y="396" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">Malate</text>
+      <path d="M809 383 Q874 369 876 297" fill="none" stroke="#a04424" stroke-width="3.1" marker-end="url(#red-arrow)"/>
+      <text x="874" y="275" font-size="24" text-anchor="middle" font-weight="bold" fill="#a04424">CO&#8322;</text>
+      <path d="M874 248 V212" fill="none" stroke="#a04424" stroke-width="3.1" marker-end="url(#red-arrow)"/>
+      <text x="874" y="188" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">Calvin cycle</text>
+      <path d="M771 407 V474" fill="none" stroke="#172e39" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <text x="771" y="506" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">Pyruvate</text>
+    </g>
+    <g id="carbon-shuttle-return">
+      <path d="M714 498 H311" fill="none" stroke="#a04424" stroke-width="3.2" marker-end="url(#red-arrow)"/>
+      <text x="525" y="530" font-size="22" text-anchor="middle" font-weight="bold" fill="#a04424">3 C</text>
+      <text x="241" y="506" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">Pyruvate</text>
+      <path d="M185 496 Q104 493 104 406 V286 Q104 274 130 274 L192 274" fill="none" stroke="#172e39" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <text x="84" y="535" font-size="20" text-anchor="start" font-weight="bold" fill="#172e39">PEP regenerated</text>
+      <text x="84" y="564" font-size="21" text-anchor="start" font-weight="normal" fill="#172e39">ATP used</text>
+      <text x="525" y="647" font-size="21" text-anchor="middle" font-weight="normal" fill="#172e39">Malate&#8211;pyruvate example</text>
+    </g>
+  </g>
+</svg>

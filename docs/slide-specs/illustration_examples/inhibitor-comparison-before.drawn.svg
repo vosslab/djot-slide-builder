@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="371" viewBox="0 0 1200 371"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Substrate binding and two inhibitor binding arrangements</title>
+  <desc id="desc">The triangular substrate occupies the enzyme's notched active site in the
+  first panel. In the second panel, an active-site competitor blocks the same pocket.
+  In the third, the substrate occupies the active site while an inhibitor binds at a separate
+  pocket beneath the enzyme.</desc>
+  <metadata>Original BIOL 301 course schematic. Binding locations are schematic.</metadata>
+  <defs>
+    <path id="enzyme" d="M19 84C19 44 55 23 96 23H222
+      C245 23 257 48 257 73V93L212 124L257 155V174
+      C257 201 234 224 201 224H152C152 201 129 201 129 224H89
+      C44 224 19 201 19 174Z"
+      fill="#CEEBFD" stroke="#076DAD" stroke-width="4.5" stroke-linejoin="round"/>
+    <path id="substrate" d="M218 124L267 91V157Z"
+      fill="#1AFFD1" stroke="#00775F" stroke-width="4.5" stroke-linejoin="round"/>
+  </defs>
+  <style>
+    text {font-family: "Atkinson Hyperlegible Next", sans-serif; fill: #222222;}
+    .title {font-size: 29px; font-weight: 700;}
+    .label {font-size: 26px; font-weight: 700;}
+    .leader {fill: none; stroke-width: 2.8; stroke-linecap: round;}
+  </style>
+  <g id="substrate-bound">
+    <text class="title" x="200" y="34" text-anchor="middle">Substrate binding</text>
+    <g transform="translate(37 57)">
+      <use xlink:href="#enzyme"/>
+      <use xlink:href="#substrate"/>
+      <path class="leader" d="M257 148l34 107" stroke="#00775F"/>
+    </g>
+    <text class="label" x="327" y="339" text-anchor="middle">Substrate</text>
+  </g>
+  <g id="active-site-competitor">
+    <text class="title" x="600" y="34" text-anchor="middle">Active-site competition</text>
+    <g transform="translate(437 57)">
+      <use xlink:href="#enzyme"/>
+      <path d="M218 124L256 98H279V150H256Z"
+        fill="#FFAE80" stroke="#B74300" stroke-width="4.5" stroke-linejoin="round"/>
+      <path class="leader" d="M271 150l20 105" stroke="#B74300"/>
+    </g>
+    <text class="label" x="727" y="339" text-anchor="middle">Inhibitor</text>
+  </g>
+  <g id="separate-site-inhibitor">
+    <text class="title" x="1000" y="34" text-anchor="middle">Separate-site inhibition</text>
+    <g transform="translate(837 57)">
+      <use xlink:href="#enzyme"/>
+      <use xlink:href="#substrate"/>
+      <path d="M127 223C128 202 153 202 154 223L163 238L140 252L118 238Z"
+        fill="#FFAE80" stroke="#B74300" stroke-width="4.5" stroke-linejoin="round"/>
+      <path class="leader" d="M141 251v20" stroke="#B74300"/>
+      <path class="leader" d="M257 148l34 107" stroke="#00775F"/>
+    </g>
+    <text class="label" x="978" y="355" text-anchor="middle">Inhibitor</text>
+    <text class="label" x="1127" y="339" text-anchor="middle">Substrate</text>
+  </g>
+</svg>

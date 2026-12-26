@@ -20,7 +20,7 @@
 
     <g id="conventional-fluorescence" transform="translate(16 0)">
       <text x="176" y="34" text-anchor="middle" font-size="32" font-weight="700" fill="#164779">Conventional Light</text>
-      <text x="176" y="70" text-anchor="middle" font-size="24">≈200 nm lateral resolution</text>
+      <text x="176" y="70" text-anchor="middle" font-size="24">&#8776;200 nm lateral resolution</text>
       <text x="24" y="109" font-size="20">Signal</text>
       <path id="conventional-profile" d="M24 248.5C80 227 105 192 138 157C157 139 195 139 214 157C247 192 272 227 328 248.5V264H24Z" fill="#D8E7F7"/>
       <use xlink:href="#shared-label-positions" fill="#164779" stroke="#164779"/>
@@ -71,7 +71,7 @@
       <path d="M99 194v70m154-70v70" fill="none" stroke="#633A7B" stroke-width="1.5" stroke-dasharray="4 6" opacity=".58"/>
       <path d="M99 265v21m154-21v21M99 280h154" fill="none" stroke="#525D68" stroke-width="2"/>
       <text x="176" y="317" text-anchor="middle" font-size="23">6 nm between labels</text>
-      <text x="176" y="379" text-anchor="middle" font-size="28" font-weight="700" fill="#633A7B">≈1 nm position precision</text>
+      <text x="176" y="379" text-anchor="middle" font-size="28" font-weight="700" fill="#633A7B">&#8776;1 nm position precision</text>
     </g>
   </g>
 </svg>

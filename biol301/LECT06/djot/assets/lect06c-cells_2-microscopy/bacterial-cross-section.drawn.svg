@@ -1,4 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
-<title id="title">Bacterial cell cross-section model</title><desc id="desc">Original unlabelled model of a bacterium in cross-section. The DNA occupies a nucleoid within the cytoplasm, ribosomes are scattered through it, and the plasma membrane and wall form the boundary.</desc>
-<defs><style>.wall{fill:#efd5b2;stroke:#9e6133;stroke-width:10}.mem{fill:#c7e7e7;stroke:#147d87;stroke-width:9}.dna{fill:none;stroke:#71539d;stroke-width:13;stroke-linecap:round}.rib{fill:#32536a}</style></defs><rect width="1200" height="620" fill="#fff"/><rect x="110" y="135" width="850" height="350" rx="175" class="wall"/><rect x="146" y="171" width="778" height="278" rx="139" class="mem"/><path d="M325 307c48-80 84 82 135 0s85 82 137 0 84 82 135 0-43-70-68 3-85-78-137 0-86-78-136-3-85 82-134 0" class="dna"/><g class="rib"><circle cx="223" cy="245" r="10"/><circle cx="279" cy="365" r="10"/><circle cx="456" cy="215" r="10"/><circle cx="532" cy="390" r="10"/><circle cx="701" cy="231" r="10"/><circle cx="815" cy="358" r="10"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="536" height="212" viewBox="0 0 536 212" role="img" aria-labelledby="title description">
+<title id="title">Longitudinal section of a rod-shaped bacterium</title>
+<desc id="description">A continuous folded chromosome occupies a nucleoid without an enclosing membrane. Small dark particles represent ribosomes. The plasma membrane lines the cell wall.</desc>
+<metadata>Original BIOL 301 teaching illustration. Orthographic section, dimensions schematic. Concept reference: OpenStax Biology 2e, section 4.2, https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells.</metadata>
+<style>
+text { font-family: "Atkinson Hyperlegible Next",Arial,sans-serif; font-size: 25px; font-weight: 650; fill: #183644 }
+.leader { fill: none; stroke: #354e58; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round }
+</style>
+<g transform="translate(-100 -124)">
+<g id="envelope">
+  <rect id="cell-wall" x="124" y="146" width="488" height="168" rx="84" fill="#e8bd82" stroke="#996432" stroke-width="3"/>
+  <rect id="membrane" x="139" y="161" width="458" height="138" rx="69" fill="#eff7f5" stroke="#196c70" stroke-width="7"/>
+</g>
+<g id="ribosomes" fill="#304957">
+<circle cx="165" cy="223" r="4.8"/>
+<circle cx="198" cy="187" r="4.8"/>
+<circle cx="200" cy="255" r="4.8"/>
+<circle cx="238" cy="275" r="4.8"/>
+<circle cx="259" cy="186" r="4.8"/>
+<circle cx="298" cy="266" r="4.8"/>
+<circle cx="323" cy="181" r="4.8"/>
+<circle cx="382" cy="275" r="4.8"/>
+<circle cx="399" cy="182" r="4.8"/>
+<circle cx="448" cy="181" r="4.8"/>
+<circle cx="474" cy="269" r="4.8"/>
+<circle cx="512" cy="185" r="4.8"/>
+<circle cx="527" cy="251" r="4.8"/>
+<circle cx="546" cy="206" r="4.8"/>
+<circle cx="571" cy="232" r="4.8"/>
+<circle cx="216" cy="217" r="4.8"/>
+<circle cx="563" cy="261" r="4.8"/>
+</g>
+<path id="chromosomal-dna" d="M246 232
+ C225 214 250 195 265 205 S279 248 292 244 S307 201 292 205
+ S293 238 316 234 S343 188 358 199 S350 235 336 227
+ S354 206 376 219 S394 258 408 247 S402 204 419 199
+ S428 225 447 231 S480 205 473 199 S446 216 464 238
+ S504 245 501 220 S480 212 478 230 S456 258 437 248
+ S422 217 406 225 S392 259 370 251 S349 227 338 239
+ S312 259 293 246 S271 222 267 230 S264 249 251 243 Q247 240 246 232 Z"
+ fill="none" stroke="#76508c" stroke-width="5.3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
 </svg>

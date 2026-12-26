@@ -1,4 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400px" height="760px" viewBox="0 0 1400 760">
-<title>Circular and linear chromosome organization</title><desc>Original comparison of chromosome topology and associated packaging proteins.</desc>
-<style>text{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#243441}.small{font-size:23px}.mid{font-size:28px}.large{font-size:36px;font-weight:700}.label{font-size:25px;font-weight:600}.muted{fill:#6C7E89}.blue{fill:#1668A8}.red{fill:#D45258}.green{fill:#3B8F78}.gold{fill:#A66A00}</style>
-<text x="350" y="100" class="large" text-anchor="middle">Bacterial chromosome</text><text x="1050" y="100" class="large" text-anchor="middle">Eukaryotic nuclear chromosomes</text><ellipse cx="350" cy="365" rx="230" ry="170" fill="none" stroke="#1668A8" stroke-width="18"/><path d="M 205 375 C 230 190 480 180 500 365 C 520 540 275 540 205 375" fill="none" stroke="#1668A8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="260" cy="250" rx="25" ry="15" fill="#E6AD42" stroke="none" stroke-width="0"/><ellipse cx="420" cy="260" rx="25" ry="15" fill="#E6AD42" stroke="none" stroke-width="0"/><ellipse cx="455" cy="435" rx="25" ry="15" fill="#E6AD42" stroke="none" stroke-width="0"/><ellipse cx="275" cy="455" rx="25" ry="15" fill="#E6AD42" stroke="none" stroke-width="0"/><ellipse cx="1050" cy="350" rx="285" ry="220" fill="#F4F8FA" stroke="#6C7E89" stroke-width="4"/><path d="M 912 122 Q 988 240 912 358 M 988 122 Q 912 240 988 358" fill="none" stroke="#1668A8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="950" cy="240" rx="28" ry="19" fill="#E6AD42" stroke="none" stroke-width="0"/><path d="M 1048 100 Q 1132 230 1048 360 M 1132 100 Q 1048 230 1132 360" fill="none" stroke="#1668A8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="1090" cy="230" rx="28" ry="19" fill="#E6AD42" stroke="none" stroke-width="0"/><path d="M 967 315 Q 1063 450 967 585 M 1063 315 Q 967 450 1063 585" fill="none" stroke="#1668A8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="1015" cy="450" rx="28" ry="19" fill="#E6AD42" stroke="none" stroke-width="0"/><path d="M 1121 314 Q 1199 430 1121 546 M 1199 314 Q 1121 430 1199 546" fill="none" stroke="#1668A8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="1160" cy="430" rx="28" ry="19" fill="#E6AD42" stroke="none" stroke-width="0"/><text x="350" y="600" class="mid" text-anchor="middle">One circular DNA molecule</text><text x="1050" y="600" class="mid" text-anchor="middle">Multiple linear DNA molecules</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="795" height="337" viewBox="0 0 795 337" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Circular versus linear chromosomes</title>
+  <desc id="figure-description">Each line represents one double-stranded DNA molecule. A typical bacterial chromosome is a closed loop. Eukaryotic nuclear chromosomes are shown as separate, unreplicated linear DNA molecules. Gold ovals represent associated proteins.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#677c8c"/>
+    </marker>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+    <text x="195" y="35" font-size="21" fill="#24384b" text-anchor="middle" font-weight="700">Typical bacterial chromosome</text>
+    <text x="594" y="35" font-size="21" fill="#24384b" text-anchor="middle" font-weight="700">Eukaryotic nuclear chromosomes</text>
+    <path d="M395 54 L395 273" fill="none" stroke="#d7e1e7" stroke-width="1.5" />
+    <path d="M74 164 C55 102 124 71 188 79 C261 72 318 103 315 157 C323 216 251 234 194 225 C130 241 72 212 74 164 Z" fill="none" stroke="#0c638f" stroke-width="7" />
+    <path d="M468 112 C517 72 535 144 586 106 M608 98 C656 71 664 131 727 98 M460 182 C514 199 543 139 586 182 M616 197 C667 169 688 197 738 165" fill="none" stroke="#0c638f" stroke-width="7" />
+    <text x="195" y="270" font-size="26" fill="#24384b" text-anchor="middle" font-weight="700">One closed DNA molecule</text>
+    <text x="594" y="270" font-size="23" fill="#24384b" text-anchor="middle" font-weight="700">Several linear DNA molecules</text>
+    <text x="395" y="316" font-size="22" fill="#496173" text-anchor="middle">One line per double-stranded DNA molecule</text>
+    <ellipse cx="77" cy="148" rx="8" ry="6" fill="#f6c86b" stroke="#aa6310" stroke-width="1.2"/>
+    <ellipse cx="190" cy="79" rx="8" ry="6" fill="#f6c86b" stroke="#aa6310" stroke-width="1.2"/>
+    <ellipse cx="313" cy="158" rx="8" ry="6" fill="#f6c86b" stroke="#aa6310" stroke-width="1.2"/>
+    <ellipse cx="192" cy="225" rx="8" ry="6" fill="#f6c86b" stroke="#aa6310" stroke-width="1.2"/>
+    <ellipse cx="531" cy="107" rx="8" ry="6" fill="#f6c86b" stroke="#aa6310" stroke-width="1.2"/>
+    <ellipse cx="674" cy="105" rx="8" ry="6" fill="#f6c86b" stroke="#aa6310" stroke-width="1.2"/>
+    <ellipse cx="535" cy="176" rx="8" ry="6" fill="#f6c86b" stroke="#aa6310" stroke-width="1.2"/>
+    <ellipse cx="669" cy="181" rx="8" ry="6" fill="#f6c86b" stroke="#aa6310" stroke-width="1.2"/>
+  </g>
+</svg>

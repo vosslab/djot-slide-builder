@@ -38,7 +38,7 @@ OpenStax, _Biology 2e_, section 3.5.
 
 @top-right
 
-![A nucleotide with a phosphate group linked through oxygen to a five-carbon sugar, which is bonded to a nitrogenous base](assets/lect05c-nucleic/nucleotide-components.drawn.svg)
+![A nucleotide with a phosphate group linked through oxygen to a five-carbon sugar, which is bonded to a nitrogenous base](assets/lect05c-nucleic/nucleotide-components-ferrum.drawn.svg)
 
 @bottom-left
 
@@ -52,7 +52,7 @@ Write or type a prediction. Which other parts would you check?
 
 @citation
 
-Original course artwork.
+Course artwork. Nucleotide structure from [PubChem CID 7058169](https://pubchem.ncbi.nlm.nih.gov/compound/7058169).
 
 @speaker-notes
 
@@ -145,19 +145,19 @@ Return to the opening pictures. Both have phosphate. Use the base and sugar on t
 
 @left
 
-![Haworth projection of free β-D-ribofuranose. Carbon 1′ is marked at the right vertex beside the ring oxygen. The CH₂ carbon outside the ring is at the upper left. Hydroxyls extend from the right vertex, both front vertices, and the carbon outside the ring.](assets/lect05c-nucleic/ribofuranose-numbering.drawn.svg)
+![Haworth projection of free &beta;-D-ribofuranose. Carbon 1&prime; is marked at the right vertex beside the ring oxygen. The CH&#x2082; carbon outside the ring is at the upper left. Hydroxyls extend from the right vertex, both front vertices, and the carbon outside the ring.](assets/lect05c-nucleic/ribofuranose-numbering.drawn.svg)
 
 @right
 
 *Free &beta;-D-ribofuranose*
 
-- Start at 1′. Number the carbons (15 s).
+- Start at 1&prime;. Number the carbons (15 s).
 - Follow the ring's C-C bonds, then find the outside carbon.
 - Which carbons carry OH groups?
 
 => appear
 
-OH groups at *1′, 2′, 3′, and 5′*.
+OH groups at *1&prime;, 2&prime;, 3&prime;, and 5&prime;*.
 
 @citation
 
@@ -165,7 +165,7 @@ BIOL 301 course artwork. See OpenStax, *Biology 2e*, §3.5 for reading.
 
 @speaker-notes
 
-Ask everyone to write the numbers before revealing the answer. Starting at the marked 1′ carbon, trace the carbon-carbon bonds through 2′ and 3′ at the front edge and then to 4′ above them. The CH&#x2082; attached to 4′ is carbon 5′. Point out the ring oxygen as students check their numbering.
+Ask everyone to write the numbers before revealing the answer. Starting at the marked 1&prime; carbon, trace the carbon-carbon bonds through 2&prime; and 3&prime; at the front edge and then to 4&prime; above them. The CH&#x2082; attached to 4&prime; is carbon 5&prime;. Point out the ring oxygen as students check their numbering.
 
 === layout: multiple-choice
 
@@ -188,7 +188,7 @@ How does RNA differ from DNA?
 
 @left
 
-![Structures of adenine, guanine, cytosine, thymine, and uracil.](assets/lect05c-nucleic/five-bases-rdkit-repaired.drawn.svg)
+![Structures of adenine, guanine, cytosine, thymine, and uracil.](assets/lect05c-nucleic/five-bases-ferrum.drawn.svg)
 
 @right
 
@@ -197,7 +197,7 @@ How does RNA differ from DNA?
 
 @citation
 
-Structure reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Course renderings from [PubChem compound records](https://pubchem.ncbi.nlm.nih.gov/) and [MetaNetX](https://www.metanetx.org/chem_info/MNXM761).
 
 === layout: two-panels
 
@@ -205,7 +205,7 @@ Structure reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free a
 
 @left
 
-![Adenine and guanine each have two fused rings.](assets/lect05c-nucleic/purines-rdkit-repaired.drawn.svg)
+![Adenine and guanine each have two fused rings.](assets/lect05c-nucleic/purines-ferrum.drawn.svg)
 
 @right
 
@@ -213,7 +213,7 @@ Structure reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free a
 
 @citation
 
-Structure reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Course renderings from [PubChem compound records](https://pubchem.ncbi.nlm.nih.gov/).
 
 === layout: two-panels
 
@@ -221,7 +221,7 @@ Structure reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free a
 
 @left
 
-![Cytosine, thymine, and uracil each have one ring.](assets/lect05c-nucleic/pyrimidines-rdkit-repaired.drawn.svg)
+![Cytosine, thymine, and uracil each have one ring.](assets/lect05c-nucleic/pyrimidines-ferrum.drawn.svg)
 
 @right
 
@@ -229,7 +229,7 @@ Structure reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free a
 
 @citation
 
-Structure reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Course renderings from [PubChem compound records](https://pubchem.ncbi.nlm.nih.gov/) and [MetaNetX](https://www.metanetx.org/chem_info/MNXM761).
 
 === layout: two-panels
 
@@ -241,13 +241,13 @@ Structure reference: OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free a
 
 @right
 
-- *DNA* -> 2-deoxyribose, 2′ H
-- *RNA* -> ribose, 2′ OH (one extra O)
-- Free sugars shown. A nucleoside has a base at 1′.
+- *DNA* -> 2-deoxyribose, 2&prime; H
+- *RNA* -> ribose, 2&prime; OH (one extra O)
+- Free sugars shown. A nucleoside has a base at 1&prime;.
 
 === layout: two-panels
 
-# File the A–G–C Strand
+# File the A-G-C Strand
 
 @left
 
@@ -273,16 +273,16 @@ The sugars switched sides. Give 35 seconds to count the difference, classify the
 
 @right
 
-*10 riboses -> 10 extra O atoms* (one per 2′ OH)
+*10 riboses -> 10 extra O atoms* (one per 2&prime; OH)
 
-- *DNA* -> 2-deoxyribose (2′ H) + A, C, G, T
-- *RNA* -> ribose (2′ OH) + A, C, G, U
+- *DNA* -> 2-deoxyribose (2&prime; H) + A, C, G, T
+- *RNA* -> ribose (2&prime; OH) + A, C, G, U
 
 *File as RNA.* Ribose settles it. Both use A, G, and C.
 
 @speaker-notes
 
-Use 20 seconds to point to 2′ in both sugars and check the two lists. Read out adenine, cytosine, guanine, thymine, and uracil as needed. Ask why a three-base sample might show neither T nor U. Give 10 seconds to correct the filing decision or circle the letter that differs in the two lists. Keep this strand for the next section.
+Use 20 seconds to point to 2&prime; in both sugars and check the two lists. Read out adenine, cytosine, guanine, thymine, and uracil as needed. Ask why a three-base sample might show neither T nor U. Give 10 seconds to correct the filing decision or circle the letter that differs in the two lists. Keep this strand for the next section.
 
 === layout: one-panel
 
@@ -318,15 +318,15 @@ Adenine and guanine are purines. Cytosine, thymine, and uracil are pyrimidines. 
 
 @top-right
 
-![Magenta groups mark changes at adenine N6, guanine N2, and cytosine C5](assets/lect05c-nucleic/modified-bases.drawn.svg)
+![Magenta groups mark changes at adenine N6, guanine N2, and cytosine C5](assets/lect05c-nucleic/modified-bases-ferrum.drawn.svg)
 
 @bottom-right
 
-![ATP has adenine attached to ribose and three phosphate groups labeled alpha, beta and gamma.](assets/lect05c-nucleic/openstax-atp-figure-6-13.jpg)
+![ATP has adenine attached to ribose and three phosphate groups labeled alpha, beta and gamma.](assets/lect05c-nucleic/atp-ferrum.drawn.svg)
 
 @citation
 
-ATP: OpenStax, Biology 2e (CC BY-NC-SA 4.0). Access for free at openstax.org.
+Course renderings from [PubChem](https://pubchem.ncbi.nlm.nih.gov/), [ChEBI](https://www.ebi.ac.uk/chebi/), and the [NIST Chemistry WebBook](https://webbook.nist.gov/cgi/cbook.cgi?ID=554-01-8).
 
 @speaker-notes
 
@@ -340,11 +340,11 @@ Modified bases vary by phylum. Compare what is attached at carbon 5. Find the me
 
 === layout: two-panels
 
-# Take Apart the A–G–C Strand
+# Take Apart the A-G-C Strand
 
 @left
 
-![Three five-membered sugar rings descend from A to G to C. Each ring has O at the top, a base at upper right, an OH at lower right, and a CH₂ branch at upper left. A P circle connects through O to A’s CH₂. The lower left corners of A and G connect through O, P, and O to the next ring’s CH₂. The lower left corner of C bears HO.](assets/lect05c-nucleic/rna-three-unit-trace.drawn.svg)
+![Three five-membered sugar rings descend from A to G to C. Each ring has O at the top, a base at upper right, an OH at lower right, and a CH&#x2082; branch at upper left. A P circle connects through O to A's CH&#x2082;. The lower left corners of A and G connect through O, P, and O to the next ring's CH&#x2082;. The lower left corner of C bears HO.](assets/lect05c-nucleic/rna-three-unit-trace.drawn.svg)
 
 @right
 
@@ -360,7 +360,7 @@ Label both ends. Name the strand and each product. Give a clue from each structu
 
 @speaker-notes
 
-Point out that each P circle stands for a phosphate group. Give 35 seconds to write the ends and labels, then 15 seconds to compare. Imagine breaking the bridge to G to leave a 3′ OH on A. Keep A's original end phosphate. Have students name what stays attached after each cut. Take 20 seconds to reveal and trace. On A, follow the end phosphate through O to the CH&#x2082; at C5′. On C, the lower-left HO marks C3′. The lower-right OH is on C2′, as it is on all three sugars. The whole strand has linked nucleotide units. The freed unit has adenine, ribose, and phosphate. Losing phosphate leaves adenosine. Losing the sugar leaves adenine. Give 10 seconds to fix any label by circling the part or connection that earns it.
+Point out that each P circle stands for a phosphate group. Give 35 seconds to write the ends and labels, then 15 seconds to compare. Imagine breaking the bridge to G to leave a 3&prime; OH on A. Keep A's original end phosphate. Have students name what stays attached after each cut. Take 20 seconds to reveal and trace. On A, follow the end phosphate through O to the CH&#x2082; at C5&prime;. On C, the lower-left HO marks C3&prime;. The lower-right OH is on C2&prime;, as it is on all three sugars. The whole strand has linked nucleotide units. The freed unit has adenine, ribose, and phosphate. Losing phosphate leaves adenosine. Losing the sugar leaves adenine. Give 10 seconds to fix any label by circling the part or connection that earns it.
 
 === layout: big-image
 
@@ -370,7 +370,7 @@ Point out that each P circle stands for a phosphate group. Give 35 seconds to wr
 
 @caption
 
-Previous strand -> 3′ OH end, 5′ phosphate end. This nucleotide -> base at 1′, phosphate at 5′.
+Previous strand -> 3&prime; OH end, 5&prime; phosphate end. This nucleotide -> base at 1&prime;, phosphate at 5&prime;.
 
 @citation
 
@@ -401,13 +401,13 @@ Point to two neighboring nucleotides and trace the backbone between their sugars
 
 @body
 
-![Two RNA sugars with bases attached at 1′. Both lower right carbons, labeled 2′, have a branch ending in OH. The lower left carbon of the first sugar has a branch through O, P, and O to the CH₂ outside the second ring. A terminal phosphate marks the left 5′ end, and an OH marks the right 3′ end.](assets/lect05c-nucleic/rna-phosphodiester-trace.drawn.svg)
+![Two RNA sugars with bases attached at 1&prime;. Both lower right carbons, labeled 2&prime;, have a branch ending in OH. The lower left carbon of the first sugar has a branch through O, P, and O to the CH&#x2082; outside the second ring. A terminal phosphate marks the left 5&prime; end, and an OH marks the right 3&prime; end.](assets/lect05c-nucleic/rna-phosphodiester-trace.drawn.svg)
 
-From the left sugar, write atom paths to its base, end phosphate, and next sugar. Bridge from 2′ or 3′?
+From the left sugar, write atom paths to its base, end phosphate, and next sugar. Bridge from 2&prime; or 3&prime;?
 
 => appear
 
-*C1′-base · C5′-O-P · C3′-O-P-O-C5′.* Both 2′ OH groups stay free.
+*C1&prime;-base * C5&prime;-O-P * C3&prime;-O-P-O-C5&prime;.* Both 2&prime; OH groups stay free.
 
 @citation
 
@@ -415,7 +415,7 @@ BIOL 301 course artwork.
 
 @speaker-notes
 
-Use this two-sugar model for the first A-G link. The two "Base" labels mark the attached nitrogenous bases. The model ends after G and shows its 3′ OH. Give 30 seconds to write the three paths and 10 seconds to compare which carbon starts each path. Take 20 seconds to trace the reveal, pointing to the oxygen between the sugar and the terminal phosphate. Follow the bridge out of C3′ and into C5′ of the next sugar. The C2′-OH branch stops before the bridge. Give 10 seconds to correct one path by following each line with a finger.
+Use this two-sugar model for the first A-G link. The two "Base" labels mark the attached nitrogenous bases. The model ends after G and shows its 3&prime; OH. Give 30 seconds to write the three paths and 10 seconds to compare which carbon starts each path. Take 20 seconds to trace the reveal, pointing to the oxygen between the sugar and the terminal phosphate. Follow the bridge out of C3&prime; and into C5&prime; of the next sugar. The C2&prime;-OH branch stops before the bridge. Give 10 seconds to correct one path by following each line with a finger.
 
 === layout: two-panels
 
@@ -433,7 +433,7 @@ Use this two-sugar model for the first A-G link. The two "Base" labels mark the 
 
 => appear
 
-- Sugar 1′-base bond on each strand
+- Sugar 1&prime;-base bond on each strand
 - Hydrogen bonds between paired bases inside the helix
 
 @citation
@@ -451,7 +451,7 @@ Pause and ask where the two strands meet. Complementary bases pair inside the he
 @body
 
 - Two DNA strands wind into a *double helix*.
-- *Antiparallel* means opposite 5′ to 3′ directions.
+- *Antiparallel* means opposite 5&prime; to 3&prime; directions.
 - One DNA molecule can contain many genes.
 
 === layout: one-panel
@@ -460,7 +460,7 @@ Pause and ask where the two strands meet. Complementary bases pair inside the he
 
 @body
 
-*5′-A T G C-3′* (A pairs with T, G with C)
+*5&prime;-A T G C-3&prime;* (A pairs with T, G with C)
 
 Write or type its complementary DNA strand below it (30 s).
 
@@ -476,10 +476,10 @@ In class, give partners 30 seconds to compare and revise. Pause the recording be
 
 @body
 
-- Given strand -> *5′-A T G C-3′*
-- Partner strand -> *3′-T A C G-5′*
+- Given strand -> *5&prime;-A T G C-3&prime;*
+- Partner strand -> *3&prime;-T A C G-5&prime;*
 
-Complementary bases pair. Opposite directions put 5′ across from 3′.
+Complementary bases pair. Opposite directions put 5&prime; across from 3&prime;.
 
 === layout: two-panels
 
@@ -491,9 +491,9 @@ Complementary bases pair. Opposite directions put 5′ across from 3′.
 
 @right
 
-- Follow each backbone 5′ to 3′.
+- Follow each backbone 5&prime; to 3&prime;.
 - Backbone -> alternating sugar and phosphate (P)
-- Solid bond -> base to sugar 1′
+- Solid bond -> base to sugar 1&prime;
 - Hydrogen bonds -> A-T (2), G-C (3)
 
 === layout: one-panel
@@ -515,7 +515,7 @@ Complementary bases pair. Opposite directions put 5′ across from 3′.
 
 ![The DNA rails have opposite directions. The tRNA trace starts at 5-prime, runs around the left, lower, and right arms in order, then ends at a 3-prime CCA tail. Dotted lines indicate base pairs. A highlighted rung joins A and U near the top.](assets/lect05c-nucleic/dna-duplex-and-trna-backbone.drawn.svg)
 
-Trace tRNA 5′ to 3′. Do you pass both highlighted A-U bases?
+Trace tRNA 5&prime; to 3&prime;. Do you pass both highlighted A-U bases?
 
 => appear
 
@@ -639,7 +639,7 @@ Both are nucleotide polymers with phosphodiester-linked sugar-phosphate backbone
 
 - Nucleoside = base + pentose sugar. Nucleotide = nucleoside + one or more phosphates.
 - DNA and RNA are nucleotide polymers. Phosphodiester bonds link sugars through phosphate.
-- The sugar-phosphate backbone runs from 5′ to 3′.
+- The sugar-phosphate backbone runs from 5&prime; to 3&prime;.
 - DNA uses deoxyribose and thymine. RNA uses ribose and uracil.
 - DNA stores genetic information. DNA templates mRNA, which ribosomes read to make proteins.
 

@@ -225,9 +225,9 @@ show the keys. Give about a minute each to work through B, C and D. Use the fina
 revise all three answers. Keep the topic figures for follow-up.
 
 - **B. Fermentation.** Trace glycolysis to ATP by direct phosphate transfer and glucose-derived
-  electrons to NADH. Pyruvate accepts the electrons and becomes lactate, restoring the NAD⁺
-  that glycolysis needs. The model uses lactate formation as the route for NAD⁺ regeneration.
-  [Lecture 12C, Glycolysis Needs NAD⁺ and Lactate During Muscle Work](../../LECT12/djot/lect12c-fermentation.djot)
+  electrons to NADH. Pyruvate accepts the electrons and becomes lactate, restoring the NAD&#x207A;
+  that glycolysis needs. The model uses lactate formation as the route for NAD&#x207A; regeneration.
+  [Lecture 12C, Glycolysis Needs NAD&#x207A; and Lactate During Muscle Work](../../LECT12/djot/lect12c-fermentation.djot)
   states the chemistry and per-glucose accounting. See also the review's glycolysis and lactate
   figures at 16C20 and 16C26.
 - **C. Photosynthesis.** Locate light reactions at the thylakoid membrane and the Calvin cycle in

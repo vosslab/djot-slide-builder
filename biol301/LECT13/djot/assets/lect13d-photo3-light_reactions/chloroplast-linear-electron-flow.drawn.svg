@@ -1,2 +1,72 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1513" height="807" viewBox="45 24 1513 807"><defs><marker id="e" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0 0L14 7L0 14Z" fill="#17324d" /></marker><marker id="h" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0 0L14 7L0 14Z" fill="#2877a5" /></marker><marker id="l" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0 0L14 7L0 14Z" fill="#e6b844" /></marker></defs><g font-family="Arial,sans-serif" fill="#17324d"><rect x="55" y="155" width="1490" height="115" rx="18" fill="#d9ece6" /><rect x="55" y="570" width="1490" height="155" rx="18" fill="#dcebf3" /><rect x="55" y="355" width="1490" height="170" fill="#f5e5bc" /><text x="80" y="140" font-size="30" font-weight="700">Stroma</text><text x="80" y="775" font-size="30" font-weight="700">Thylakoid lumen</text><text x="1250" y="552" font-size="26" fill="#725c2f">thylakoid membrane</text><rect x="205" y="310" width="205" height="260" rx="34" fill="#6c9d89" stroke="#17324d" stroke-width="5" /><text x="265" y="420" font-size="38" font-weight="700" fill="white">PS II</text><text x="235" y="465" font-size="25" fill="white">P680</text><rect x="555" y="325" width="205" height="230" rx="34" fill="#628c9a" stroke="#17324d" stroke-width="5" /><text x="590" y="420" font-size="31" font-weight="700" fill="white">Cytochrome</text><text x="610" y="460" font-size="31" font-weight="700" fill="white">b6f</text><rect x="905" y="310" width="205" height="260" rx="34" fill="#6c9d89" stroke="#17324d" stroke-width="5" /><text x="965" y="420" font-size="38" font-weight="700" fill="white">PS I</text><text x="938" y="465" font-size="25" fill="white">P700</text><rect x="1200" y="305" width="345" height="185" rx="30" fill="#f3c969" stroke="#17324d" stroke-width="5" /><text x="1275" y="370" font-size="28" font-weight="700">NADP+ reductase</text><text x="1308" y="430" font-size="29">NADP+ -&gt; NADPH</text><path d="M175 430H195" stroke="#17324d" stroke-width="8" marker-end="url(#e)" /><text x="80" y="405" font-size="27">H2O, e-</text><path d="M420 430H535M770 430H885M1120 430H1185" stroke="#17324d" stroke-width="9" marker-end="url(#e)" /><text x="435" y="395" font-size="24">e-</text><text x="790" y="395" font-size="24">e-</text><text x="1140" y="395" font-size="24">e-</text><path d="M290 130l20 28 20-28 20 28 20-28" fill="none" stroke="#e6b844" stroke-width="8" /><path d="M330 160V285" stroke="#e6b844" stroke-width="7" marker-end="url(#l)" /><text x="250" y="115" font-size="28" fill="#8a6512">light</text><path d="M985 130l20 28 20-28 20 28 20-28" fill="none" stroke="#e6b844" stroke-width="8" /><path d="M1025 160V285" stroke="#e6b844" stroke-width="7" marker-end="url(#l)" /><text x="945" y="115" font-size="28" fill="#8a6512">light</text><path d="M650 280V610" stroke="#2877a5" stroke-width="8" marker-end="url(#h)" /><text x="775" y="305" font-size="24" fill="#205f83">H+ pumped</text><text x="775" y="338" font-size="24" fill="#205f83">to lumen</text><path d="M330 500V615" stroke="#2877a5" stroke-width="6" marker-end="url(#h)" /></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 424" role="img" aria-labelledby="title desc">
+  <title id="title">Linear electron flow and proton movement</title>
+  <desc id="desc">In the thylakoid membrane, light drives electron transfer from water at photosystem II through plastoquinone, cytochrome b6f, plastocyanin and photosystem I. Ferredoxin donates electrons to NADP reductase. Protons accumulate in the lumen and return to the stroma through ATP synthase.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#172e39"/>
+    </marker>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#176ba1"/>
+    </marker>
+    <marker id="red-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#a04424"/>
+    </marker>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
+    <g id="compartments">
+      <rect x="31" y="24" width="1238" height="151" rx="14" fill="#eef6ed" stroke="none" stroke-width="2"/>
+      <rect x="31" y="177" width="1238" height="65" rx="1" fill="#e4e3bd" stroke="none" stroke-width="2"/>
+      <rect x="31" y="243" width="1238" height="117" rx="14" fill="#eff4fa" stroke="none" stroke-width="2"/>
+      <path d="M31 177 H1269 M31 242 H1269" fill="none" stroke="#929963" stroke-width="2.3"/>
+      <text x="54" y="63" font-size="24" text-anchor="start" font-weight="bold" fill="#172e39">Stroma</text>
+      <text x="54" y="347" font-size="24" text-anchor="start" font-weight="bold" fill="#172e39">Thylakoid lumen</text>
+    </g>
+    <g id="electron-transfer">
+      <rect x="156" y="155" width="139" height="111" rx="14" fill="#b2d8bb" stroke="#335c54" stroke-width="2.7"/><text x="225.5" y="189" font-size="22" text-anchor="middle" font-weight="bold" fill="#172e39">PS II</text><text x="225.5" y="212" font-size="17" text-anchor="middle" font-weight="normal" fill="#172e39">P680</text>
+      <rect x="439" y="151" width="138" height="109" rx="14" fill="#b6d5dc" stroke="#335c54" stroke-width="2.7"/><text x="508.0" y="185" font-size="22" text-anchor="middle" font-weight="bold" fill="#172e39">Cytochrome</text><text x="508.0" y="208" font-size="17" text-anchor="middle" font-weight="normal" fill="#172e39">b&#8326;f</text>
+      <rect x="722" y="155" width="143" height="111" rx="14" fill="#b2d8bb" stroke="#335c54" stroke-width="2.7"/><text x="793.5" y="189" font-size="22" text-anchor="middle" font-weight="bold" fill="#172e39">PS I</text><text x="793.5" y="212" font-size="17" text-anchor="middle" font-weight="normal" fill="#172e39">P700</text>
+      <rect x="929" y="87" width="153" height="73" rx="14" fill="#e3d9b5" stroke="#335c54" stroke-width="2.7"/><text x="1005.5" y="121" font-size="22" text-anchor="middle" font-weight="bold" fill="#172e39">NADP&#8314;</text><text x="1005.5" y="144" font-size="17" text-anchor="middle" font-weight="normal" fill="#172e39">reductase</text>
+      <text x="353" y="203" font-size="21" text-anchor="middle" font-weight="bold" fill="#a04424">PQ</text>
+      <text x="647" y="283" font-size="22" text-anchor="middle" font-weight="bold" fill="#a04424">PC</text>
+      <text x="903" y="126" font-size="22" text-anchor="middle" font-weight="bold" fill="#a04424">Fd</text>
+      <path d="M294 209 H329" fill="none" stroke="#a04424" stroke-width="3" marker-end="url(#red-arrow)"/>
+      <path d="M376 208 H436" fill="none" stroke="#a04424" stroke-width="3" marker-end="url(#red-arrow)"/>
+      <path d="M577 217 Q597 277 622 274" fill="none" stroke="#a04424" stroke-width="3" marker-end="url(#red-arrow)"/>
+      <path d="M671 272 Q712 266 722 223" fill="none" stroke="#a04424" stroke-width="3" marker-end="url(#red-arrow)"/>
+      <path d="M846 155 L880 128" fill="none" stroke="#a04424" stroke-width="3" marker-end="url(#red-arrow)"/>
+      <path d="M917 133 H926" fill="none" stroke="#a04424" stroke-width="3" marker-end="url(#red-arrow)"/>
+      <path d="M1005 86 V65" fill="none" stroke="#a04424" stroke-width="3" marker-end="url(#red-arrow)"/>
+      <text x="1005" y="55" font-size="21" text-anchor="middle" font-weight="bold" fill="#a04424">NADPH</text>
+      <text x="122" y="289" font-size="21" text-anchor="end" font-weight="bold" fill="#a04424">H&#8322;O</text>
+      <path d="M132 280 L181 254" fill="none" stroke="#a04424" stroke-width="3" marker-end="url(#red-arrow)"/>
+      <text x="188" y="289" font-size="20" text-anchor="start" font-weight="bold" fill="#a04424">O&#8322;</text>
+      <path d="M225 86 L209 101 225 101 210 118 233 104 219 104 234 86Z" fill="#e8ae4e" stroke="#a77223" stroke-width="1"/>
+      <path d="M793 86 L777 101 793 101 778 118 801 104 787 104 802 86Z" fill="#e8ae4e" stroke="#a77223" stroke-width="1"/>
+      <text x="222" y="72" font-size="19" text-anchor="middle" font-weight="bold" fill="#172e39">Light</text>
+      <text x="789" y="72" font-size="19" text-anchor="middle" font-weight="bold" fill="#172e39">Light</text>
+      <path d="M219 121 V151" fill="none" stroke="#ad791e" stroke-width="2.6"/>
+      <path d="M786 121 V151" fill="none" stroke="#ad791e" stroke-width="2.6"/>
+    </g>
+    <g id="proton-transfer-and-atp-synthesis">
+      <path d="M259 265 V299" fill="none" stroke="#176ba1" stroke-width="3" marker-end="url(#blue-arrow)" stroke-dasharray="6 5"/>
+      <path d="M530 125 Q554 139 555 151 V265 Q555 292 530 304" fill="none" stroke="#176ba1" stroke-width="3" marker-end="url(#blue-arrow)" stroke-dasharray="6 5"/>
+      <text x="530" y="117" font-size="22" text-anchor="middle" font-weight="bold" fill="#176ba1">H&#8314;</text>
+      <text x="259" y="327" font-size="19" text-anchor="middle" font-weight="bold" fill="#176ba1">H&#8314; released</text>
+      <text x="505" y="332" font-size="19" text-anchor="middle" font-weight="bold" fill="#176ba1">H&#8314; moved to lumen</text>
+      <rect x="1164" y="178" width="55" height="65" rx="10" fill="#94b9ce" stroke="#315d77" stroke-width="2.3"/>
+      <rect x="1184" y="142" width="15" height="42" rx="6" fill="#8fb8cb" stroke="#315d77" stroke-width="2.3"/>
+      <ellipse cx="1191" cy="132" rx="52" ry="25" fill="#bbd9e5" stroke="#315d77" stroke-width="2.5"/>
+      <text x="1191" y="79" font-size="20" text-anchor="middle" font-weight="bold" fill="#172e39">ATP synthase</text>
+      <text x="1191" y="103" font-size="18" text-anchor="middle" font-weight="bold" fill="#176ba1">ATP forms</text>
+      <path d="M1190 308 V163" fill="none" stroke="#176ba1" stroke-width="3" marker-end="url(#blue-arrow)" stroke-dasharray="6 5"/>
+      <text x="1191" y="335" font-size="19" text-anchor="middle" font-weight="bold" fill="#176ba1">H&#8314; returns</text>
+    </g>
+    <g id="line-key">
+      <path d="M73 394 H122" fill="none" stroke="#a04424" stroke-width="3" marker-end="url(#red-arrow)"/>
+      <text x="136" y="401" font-size="20" text-anchor="start" font-weight="normal" fill="#172e39">Electron transfer</text>
+      <path d="M375 394 H424" fill="none" stroke="#176ba1" stroke-width="3" marker-end="url(#blue-arrow)" stroke-dasharray="6 5"/>
+      <text x="437" y="401" font-size="20" text-anchor="start" font-weight="normal" fill="#172e39">Proton movement</text>
+      <text x="1256" y="401" font-size="19" text-anchor="end" font-weight="normal" fill="#172e39">PQ  Plastoquinone     PC  Plastocyanin     Fd  Ferredoxin</text>
+    </g>
+  </g>
+</svg>

@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="372" height="340" viewBox="58 30 372 340"><title>hydrocortisone-course-icon</title><desc>Generic original course drawing of a topical cream tube.</desc><rect x="80" y="45" width="250" height="250" rx="24" fill="#e8f2f5" stroke="#244c67" stroke-width="5"/><path d="M145 95 H265 L285 150 H125 Z M135 150 H275 V245 H135 Z" fill="#fff" stroke="#244c67" stroke-width="5"/><text x="158" y="208" font-family="Arial,sans-serif" font-size="30" fill="#213547">cream</text><text x="70" y="350" font-family="Arial,sans-serif" font-size="34" font-weight="600" fill="#213547">topical hydrocortisone</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="391" height="211" viewBox="0 0 391 211" role="img" aria-labelledby="title desc">
+  <title id="title">Topical hydrocortisone cream</title>
+  <desc id="desc">A labeled, capped tube of topical hydrocortisone cream.</desc>
+  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
+
+    <g id="cream-tube" transform="translate(53 9)">
+      <path d="M55 38 273 59 263 130 54 164 33 148 36 52Z" fill="#dbe8e9" stroke="#3c6573" stroke-width="3"/>
+      <path d="M36 52 257 66 249 119 34 148Z" fill="#f4f9f8"/>
+      <path d="M39 54 36 148m19-106-3 116m222-92 10 8-6 43-15 10" fill="none" stroke="#79929b" stroke-width="3"/>
+      <path d="M280 71l22 3q11 2 10 10l-4 27q0 6-7 7l-26 2Z" fill="#f5f7f6" stroke="#3c6573" stroke-width="3"/>
+      <path d="m291 79-4 33m13-31-4 30" stroke="#b8c8cb" stroke-width="2"/>
+      <text x="149" y="99" font-size="22" font-weight="600" text-anchor="middle">Hydrocortisone</text>
+      <text x="149" y="123" font-size="19" text-anchor="middle">Cream</text>
+    </g>
+  </g>
+</svg>

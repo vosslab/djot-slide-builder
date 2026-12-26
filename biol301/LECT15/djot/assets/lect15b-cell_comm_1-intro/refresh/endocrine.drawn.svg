@@ -1,1 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1196" height="370" viewBox="2 171 1196 370"><circle cx="145" cy="330" r="115" fill="#dcecf4" stroke="#28536b" stroke-width="7"/><text x="145" y="510" font-family="Arial, sans-serif" font-size="31" font-weight="bold" text-anchor="middle" fill="#172b3a">Endocrine cell</text><rect x="330" y="250" width="560" height="160" rx="75" fill="#f7c7b2" stroke="#934d44" stroke-width="8"/><rect x="360" y="285" width="500" height="90" rx="40" fill="#fff5ed" stroke="#934d44" stroke-width="3"/><text x="610" y="220" font-family="Arial, sans-serif" font-size="34" font-weight="bold" text-anchor="middle" fill="#172b3a">Blood vessel</text><circle cx="390" cy="330" r="13" fill="#d8742c" stroke="#d8742c" stroke-width="1"/><circle cx="465" cy="330" r="13" fill="#d8742c" stroke="#d8742c" stroke-width="1"/><circle cx="540" cy="330" r="13" fill="#d8742c" stroke="#d8742c" stroke-width="1"/><circle cx="615" cy="330" r="13" fill="#d8742c" stroke="#d8742c" stroke-width="1"/><circle cx="690" cy="330" r="13" fill="#d8742c" stroke="#d8742c" stroke-width="1"/><circle cx="765" cy="330" r="13" fill="#d8742c" stroke="#d8742c" stroke-width="1"/><circle cx="825" cy="330" r="13" fill="#d8742c" stroke="#d8742c" stroke-width="1"/><line x1="330" y1="330" x2="920.0" y2="330.0" stroke="#d8742c" stroke-width="6"/><polygon points="940,330 920.0,318.0 920.0,342.0" fill="#d8742c"/><circle cx="1050" cy="330" r="120" fill="#dcecf4" stroke="#28536b" stroke-width="7"/><text x="1050" y="510" font-family="Arial, sans-serif" font-size="31" font-weight="bold" text-anchor="middle" fill="#172b3a">Distant target</text><rect x="934" y="272" width="28" height="26" rx="8" fill="#7745a5" stroke="#172b3a" stroke-width="2"/><rect x="934" y="317" width="28" height="26" rx="8" fill="#7745a5" stroke="#172b3a" stroke-width="2"/><rect x="934" y="362" width="28" height="26" rx="8" fill="#7745a5" stroke="#172b3a" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 405" role="img" aria-labelledby="title desc">
+  <title id="title">Endocrine signaling through a blood vessel</title>
+  <desc id="desc">An endocrine cell secretes a hormone. The hormone enters a blood vessel, moves with blood flow, leaves near a distant target and binds its membrane receptor.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#172e39"/>
+    </marker>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#176ba1"/>
+    </marker>
+    <marker id="red-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#a04424"/>
+    </marker>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
+    <g id="vessel">
+      <rect x="46" y="182" width="908" height="106" rx="34" fill="#e8aca5" stroke="#904a45" stroke-width="2.5"/>
+      <rect x="48" y="197" width="904" height="75" rx="23" fill="#f8ddcf" stroke="none" stroke-width="2"/>
+      <path d="M85 183 Q103 189 106 197 M113 273 Q105 281 103 287" fill="none" stroke="#b77468" stroke-width="1.4"/>
+      <path d="M161 183 Q179 189 182 197 M189 273 Q181 281 179 287" fill="none" stroke="#b77468" stroke-width="1.4"/>
+      <path d="M237 183 Q255 189 258 197 M265 273 Q257 281 255 287" fill="none" stroke="#b77468" stroke-width="1.4"/>
+      <path d="M313 183 Q331 189 334 197 M341 273 Q333 281 331 287" fill="none" stroke="#b77468" stroke-width="1.4"/>
+      <path d="M389 183 Q407 189 410 197 M417 273 Q409 281 407 287" fill="none" stroke="#b77468" stroke-width="1.4"/>
+      <path d="M465 183 Q483 189 486 197 M493 273 Q485 281 483 287" fill="none" stroke="#b77468" stroke-width="1.4"/>
+      <path d="M541 183 Q559 189 562 197 M569 273 Q561 281 559 287" fill="none" stroke="#b77468" stroke-width="1.4"/>
+      <path d="M617 183 Q635 189 638 197 M645 273 Q637 281 635 287" fill="none" stroke="#b77468" stroke-width="1.4"/>
+      <path d="M693 183 Q711 189 714 197 M721 273 Q713 281 711 287" fill="none" stroke="#b77468" stroke-width="1.4"/>
+      <path d="M769 183 Q787 189 790 197 M797 273 Q789 281 787 287" fill="none" stroke="#b77468" stroke-width="1.4"/>
+      <path d="M845 183 Q863 189 866 197 M873 273 Q865 281 863 287" fill="none" stroke="#b77468" stroke-width="1.4"/>
+      <path d="M921 183 Q939 189 942 197 M949 273 Q941 281 939 287" fill="none" stroke="#b77468" stroke-width="1.4"/>
+      <ellipse cx="107" cy="244" rx="15" ry="6" fill="#d67f72" stroke="#ab5b53" stroke-width="1.4"/>
+      <ellipse cx="284" cy="225" rx="15" ry="6" fill="#d67f72" stroke="#ab5b53" stroke-width="1.4"/>
+      <ellipse cx="399" cy="247" rx="15" ry="6" fill="#d67f72" stroke="#ab5b53" stroke-width="1.4"/>
+      <ellipse cx="555" cy="223" rx="15" ry="6" fill="#d67f72" stroke="#ab5b53" stroke-width="1.4"/>
+      <ellipse cx="680" cy="247" rx="15" ry="6" fill="#d67f72" stroke="#ab5b53" stroke-width="1.4"/>
+      <ellipse cx="826" cy="221" rx="15" ry="6" fill="#d67f72" stroke="#ab5b53" stroke-width="1.4"/>
+      <ellipse cx="903" cy="251" rx="15" ry="6" fill="#d67f72" stroke="#ab5b53" stroke-width="1.4"/>
+      <text x="509" y="155" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">Blood vessel</text>
+      <path d="M509 161 V181" fill="none" stroke="#172e39" stroke-width="2"/>
+      <text x="540" y="262" font-size="19" text-anchor="middle" font-weight="bold" fill="#a04424">Blood flow</text>
+    </g>
+    <g id="endocrine-and-target-cells">
+      <ellipse cx="180" cy="93" rx="68" ry="57" fill="#e3edd6" stroke="#4d765c" stroke-width="2.8"/>
+      <ellipse cx="164" cy="83" rx="20" ry="15" fill="#abbbc3" stroke="#5d7880" stroke-width="1.8"/>
+      <ellipse cx="818" cy="347" rx="69" ry="47" fill="#dcecf2" stroke="#436b7d" stroke-width="2.8"/>
+      <ellipse cx="829" cy="353" rx="22" ry="14" fill="#a8bbc8" stroke="#618092" stroke-width="1.8"/>
+      <path d="M792 295 H804 V312 H792 L785 305Z" fill="#9167a4" stroke="#5b4166" stroke-width="2"/>
+      <path d="M829 297 H840 V312 H829 L823 304Z" fill="#9167a4" stroke="#5b4166" stroke-width="2"/>
+      <text x="52" y="35" font-size="23" text-anchor="start" font-weight="bold" fill="#172e39">Endocrine cell</text>
+      <path d="M101 43 L123 67" fill="none" stroke="#172e39" stroke-width="2"/>
+      <text x="724" y="373" font-size="23" text-anchor="end" font-weight="bold" fill="#172e39">Distant target cell</text>
+      <path d="M733 365 L753 355" fill="none" stroke="#172e39" stroke-width="2"/>
+    </g>
+    <g id="hormone-path">
+      <path d="M182 126 C187 162 189 195 212 215 C255 253 528 240 657 234 C731 230 760 259 785 303" fill="none" stroke="#a04424" stroke-width="3.2" marker-end="url(#red-arrow)"/>
+      <ellipse cx="159" cy="117" rx="5" ry="5" fill="#d17b30" stroke="#7c431c" stroke-width="1.25"/>
+      <ellipse cx="183" cy="140" rx="5" ry="5" fill="#d17b30" stroke="#7c431c" stroke-width="1.25"/>
+      <ellipse cx="190" cy="169" rx="5" ry="5" fill="#d17b30" stroke="#7c431c" stroke-width="1.25"/>
+      <ellipse cx="227" cy="223" rx="5" ry="5" fill="#d17b30" stroke="#7c431c" stroke-width="1.25"/>
+      <ellipse cx="377" cy="242" rx="5" ry="5" fill="#d17b30" stroke="#7c431c" stroke-width="1.25"/>
+      <ellipse cx="514" cy="241" rx="5" ry="5" fill="#d17b30" stroke="#7c431c" stroke-width="1.25"/>
+      <ellipse cx="645" cy="235" rx="5" ry="5" fill="#d17b30" stroke="#7c431c" stroke-width="1.25"/>
+      <ellipse cx="735" cy="250" rx="5" ry="5" fill="#d17b30" stroke="#7c431c" stroke-width="1.25"/>
+      <ellipse cx="769" cy="278" rx="5" ry="5" fill="#d17b30" stroke="#7c431c" stroke-width="1.25"/>
+      <ellipse cx="790" cy="305" rx="5" ry="5" fill="#d17b30" stroke="#7c431c" stroke-width="1.25"/>
+      <text x="314" y="149" font-size="21" text-anchor="middle" font-weight="bold" fill="#a04424">Hormone</text>
+      <path d="M290 154 C251 163 216 168 197 169" fill="none" stroke="#a04424" stroke-width="1.7"/>
+    </g>
+  </g>
+</svg>
