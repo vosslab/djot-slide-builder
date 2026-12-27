@@ -2,192 +2,163 @@
 
 ## Overview
 
-This repository turns extended-Djot lecture decks into editable ODP and PDF presentations. The
-authored source is a `.djot` deck; generated presentations are products of that source. Trusted ODP
-enters only through the one-time import workflow.
+The Python application compiles an extended-Djot deck into editable LibreOffice slides.
+Djot holds the teaching content. The compiler decides where each object fits. The ODP writer
+uses those decisions, and LibreOffice produces the classroom PDF from the ODP.
 
-## Major components
-
-- The builder reads finished SVGs as local assets. Authors generate scientific figures in
-  [SVG Creative Tools](https://github.com/vosslab/svg-creative-tools).
-
-- Physical text and font metrics remain in
-  [../slide_lib/layout_measurement.py](../slide_lib/layout_measurement.py).
-  [../slide_lib/layout_size_selection.py](../slide_lib/layout_size_selection.py) owns fitting policy,
-  and [../slide_lib/layout_table_measurement.py](../slide_lib/layout_table_measurement.py) owns
-  table measurement and compile-scoped table-group preparation.
-  [../slide_lib/layout_flow_measurement.py](../slide_lib/layout_flow_measurement.py) combines
-  those metrics with image dimensions for mixed-content allocation;
-  [../slide_lib/layout_source_facts.py](../slide_lib/layout_source_facts.py) inspects unsupported
-  source facts independently of physical measurement.
-- Import responsibilities have dedicated owners:
-  [../slide_lib/importers/odp_media.py](../slide_lib/importers/odp_media.py) validates media,
-  [../slide_lib/importers/odp_tables.py](../slide_lib/importers/odp_tables.py) reconstructs ODF tables,
-  [../slide_lib/importers/source_regions.py](../slide_lib/importers/source_regions.py) describes source regions,
-  and [../slide_lib/importers/source_tables.py](../slide_lib/importers/source_tables.py) plans table geometry.
-  [../slide_lib/importers/emission_flow.py](../slide_lib/importers/emission_flow.py) groups emitted components
-  into reading flows; the reader, slide planner, and emitter retain pipeline orchestration.
-- Within those pipeline stages,
-  [../slide_lib/importers/odp_geometry.py](../slide_lib/importers/odp_geometry.py) reads source geometry,
-  [../slide_lib/importers/odp_page_objects.py](../slide_lib/importers/odp_page_objects.py) extracts page objects,
-  [../slide_lib/importers/figure_regions.py](../slide_lib/importers/figure_regions.py) recognizes figures,
-  [../slide_lib/importers/multiple_choice_plan.py](../slide_lib/importers/multiple_choice_plan.py) recognizes
-  multiple-choice content, and
-  [../slide_lib/importers/emission_topology.py](../slide_lib/importers/emission_topology.py) selects emitted
-  component topology. Each stage imports these owners directly without compatibility re-exports.
-
-- [../deck_tools.py](../deck_tools.py) is the user-facing application entry point for builds,
-  capacity checks, imports, linting, audits, deck statistics, and ODP visibility.
-- [../slide_lib/cli.py](../slide_lib/cli.py) parses command arguments and dispatches each operation
-  without making format-specific decisions at the entry point.
-- [../slide_lib/djot_parser.py](../slide_lib/djot_parser.py),
-  [../slide_lib/djot_blocks.py](../slide_lib/djot_blocks.py), and
-  [../slide_lib/djot_inline.py](../slide_lib/djot_inline.py) parse extended-Djot into the typed
-  records in [../slide_lib/native_model.py](../slide_lib/native_model.py). Table formatting uses
-  the validated CSS named-property registry in
-  [../slide_lib/table_styles.yaml](../slide_lib/table_styles.yaml) and
-  [../slide_lib/table_styles.py](../slide_lib/table_styles.py), with seven built-in styles and
-  local cell overrides represented by `CellOverrides`, `CellFormatting`, and `Border` in
-  [../slide_lib/table_formatting.py](../slide_lib/table_formatting.py). Semantic table cells own
-  their formatting directly. The measurement session loads the registry and caches each resolved
-  table once; table geometry uses actual
-  padding, borders, bold text, spans, and equation placements. ODP cells receive concrete fills
-  and borders, preserving native editable cells and merges without table-style objects or
-  fill-role indirection. The document-scoped ODF registry interns equivalent table-cell,
-  paragraph, text, and dimension styles without changing object identity.
-- [../slide_lib/djot_grammar.py](../slide_lib/djot_grammar.py) derives directive and action
-  spellings from the layout registry. [../slide_lib/djot_lint.py](../slide_lib/djot_lint.py)
-  uses the project parser and layout rules to check deck sources and includes. It also checks
-  image references, hyperlink syntax, and local link targets.
-- [../slide_lib/native_export.py](../slide_lib/native_export.py) discovers decks, drives export,
-  and selects output paths. [../slide_lib/terminal_output.py](../slide_lib/terminal_output.py)
-  presents build progress and expected failures in the terminal.
-- [../slide_lib/layout_registry.py](../slide_lib/layout_registry.py),
-  [../slide_lib/layout_measurement.py](../slide_lib/layout_measurement.py), and
-  [../slide_lib/layout_builders.py](../slide_lib/layout_builders.py) own declarative layout
-  contracts, distinct LibreOffice classifier signatures, font-backed capacity, and format-neutral
-  physical object construction. [../slide_lib/multiple_choice_layout.py](../slide_lib/multiple_choice_layout.py)
-  isolates the context, stem, choice, and answer measurement policy for the adaptive teaching layout.
-  The builders also own the `prompt` layout's question/examples card, the occasional `question-ask`
-  hexagon with one centered question, and the framed/banded/inset three-level dividers. Required
-  prompt examples are enforced in the shared layout validator.
-  [../slide_lib/layout_object_builders.py](../slide_lib/layout_object_builders.py) maps semantic text
-  colors and image-relative annotations into resolved text runs, explicit line endpoints, and
-  transparent shapes. [../slide_lib/layout_specialty_builders.py](../slide_lib/layout_specialty_builders.py)
-  owns their placement against the aspect-preserving displayed rectangle in `big-image`.
-  [../slide_lib/layout_engine.py](../slide_lib/layout_engine.py) is their public compiler boundary.
-  At that boundary, title slides and sections use master-backed frames; title-only keeps its native
-  title placeholder and emits following root content as ordinary editable body objects. See
-  [slide-specs/DJOT_SLIDE_SYNTAX.md](slide-specs/DJOT_SLIDE_SYNTAX.md) for author-facing layout rules.
-- [../slide_lib/presentation_theme.py](../slide_lib/presentation_theme.py) validates and reads the
-  format-neutral theme from `genetics/xlect99-template_2023.otp`.
-  [../slide_lib/odp_export.py](../slide_lib/odp_export.py) writes native ODF page layouts and
-  presentation frames, while [../slide_lib/odp_text.py](../slide_lib/odp_text.py) owns editable
-  paragraphs, styled spans, links, lists, and tables. Imported tables retain source cells, spans,
-  blank cells, widths, scripts, and inherited formatting; exact-frame previews are suppressed
-  only when the native table is emitted. Standard-layout inference tokens remain
-  separate from occupied editable frame roles.
-- [../slide_lib/math_render.py](../slide_lib/math_render.py) validates equation-only content
-  and invokes local MathJax to produce measured SVG. [../slide_lib/math_layout.py](../slide_lib/math_layout.py)
-  places whole equations beside intact native paragraph blocks; [../slide_lib/odp_math.py](../slide_lib/odp_math.py)
-  projects those blocks through the existing ODP writers.
-- [../slide_lib/layout_validation.py](../slide_lib/layout_validation.py) is the semantic gate
-  between typed authored blocks and a layout: it rejects unsupported or unplaceable source with
-  its canonical source location before native objects are constructed.
-- [../slide_lib/editable_text.py](../slide_lib/editable_text.py) projects supported text into
-  renderer-neutral editable paragraphs and source-owned reveal ranges. ODF/SMIL retains supported
-  on-click reveals; LibreOffice remains the separate PDF conversion boundary.
-- [../slide_lib/odf_package.py](../slide_lib/odf_package.py) validates bounded ODF ZIP packages and
-  publishes them atomically. [../slide_lib/libreoffice.py](../slide_lib/libreoffice.py) preflights
-  and drives direct sequential headless ODP-to-PDF conversion. Folder PDF work stages all generated
-  ODPs, verifies every converted PDF, then publishes the full result set.
-- [../slide_lib/importers/](../slide_lib/importers/) imports trusted ODP decks. The
-  readers retain raw source facts, planners validate and normalize geometry before selecting
-  semantic layouts, and the emitter publishes validated Djot plus local assets. Recognized text
-  colors, arrow-ended lines, and transparent rectangles survive import only when the closed native
-  source vocabulary can represent them; annotations require one unambiguous owning image.
-- [../slide_lib/importers/slide_plan.py](../slide_lib/importers/slide_plan.py) owns the
-  deterministic, geometry-first `SlidePlan` and final semantic-layout decisions.
-  [../slide_lib/importers/source_regions.py](../slide_lib/importers/source_regions.py) owns
-  normalized text and visual source-region facts, and
-  [../slide_lib/importers/source_tables.py](../slide_lib/importers/source_tables.py) owns source
-  table geometry and table plans. The planner uses
-  [../slide_lib/importers/visual_relations.py](../slide_lib/importers/visual_relations.py) only for
-  conservative visual-relation evidence. The emitter normalizes difficult spatial compositions into
-  standard native source-order panels and records review reasons; it never renders source layout as
-  substitute content.
-- [../slide_lib/importers/import_report.py](../slide_lib/importers/import_report.py) retains raw
-  text runs, safe links, source order, normalized geometry, and presenter-note text when migration
-  limitations need later reconstruction.
-- [../build_slides.sh](../build_slides.sh) is a thin convenience wrapper that builds every Djot
-  deck below one supplied folder.
-- Reusable instructor utilities live in [../slide_lib/](../slide_lib/):
-  [../slide_lib/make_youtube_slide.py](../slide_lib/make_youtube_slide.py),
-  [../slide_lib/refresh_weather.py](../slide_lib/refresh_weather.py),
-  and [../slide_lib/refresh_podcast.py](../slide_lib/refresh_podcast.py). Each module owns
-  its command-line interface and reusable implementation.
+Use [FILE_STRUCTURE.md](FILE_STRUCTURE.md) to locate course materials and [PIPELINE.md](PIPELINE.md)
+for the detailed
+conversion workflow.
 
 ## Data flow
 
-The normal build path is:
-
 ```text
-.djot source
-  -> deck_tools.py build
-  -> slide_lib.cli and slide_lib.terminal_output
-  -> slide_lib.native_export
-  -> slide_lib.djot_parser and slide_lib.native_model
-  -> slide_lib.layout_engine and the format-neutral OTP theme
-  -> native editable ODP -> LibreOffice PDF
+.djot master and includes
+  -> Deck (typed slides with source locations)
+  -> CompilationResult (LayoutDeck and capacity diagnostics)
+  -> editable ODP
+  -> optional LibreOffice conversion and PDF bookmarks
 ```
 
-The one-time import path is separate:
+1. **Select the decks.** [../deck_tools.py](../deck_tools.py) delegates to
+   [../slide_lib/cli.py](../slide_lib/cli.py). For a folder build,
+   [../slide_lib/native_export.py](../slide_lib/native_export.py) discovers sources and
+   [../slide_lib/djot_sources.py](../slide_lib/djot_sources.py) excludes files already included by
+   other decks. [../build_slides.sh](../build_slides.sh) calls the same build command with
+   `--format all`.
+2. **Read the lesson.** [../slide_lib/djot_parser.py](../slide_lib/djot_parser.py) assembles the
+   included slides in order, preserving source locations, hidden state, citations, and
+   `@speaker-notes`. [../slide_lib/course_links.py](../slide_lib/course_links.py) expands private
+   course URLs only when referenced.
+3. **Compile once per deck.** [../slide_lib/layout_engine.py](../slide_lib/layout_engine.py) measures
+   and places the slides against the course theme.
+   [../slide_lib/compilation_result.py](../slide_lib/compilation_result.py) keeps the physical plan
+   and fitting diagnostics together. The `capacity` command can inspect this result without writing
+   slides.
+4. **Write the ODP.** [../slide_lib/odp_export.py](../slide_lib/odp_export.py) serializes the plan,
+   including native speaker notes. Even `--format pdf` writes the editable ODP first.
+5. **Produce PDFs when requested.** [../slide_lib/terminal_output.py](../slide_lib/terminal_output.py)
+   finishes the ODP batch before starting PDF conversion.
+   [../slide_lib/libreoffice.py](../slide_lib/libreoffice.py) runs the converter.
+   [../slide_lib/pdf_outline.py](../slide_lib/pdf_outline.py) checks the page count against visible
+   slides and uses `pypdf` to rebuild section and subsection bookmarks. The exporter stages the batch
+   before replacing the published PDFs.
 
-```text
-trusted ODP
-  -> odp_reader, odp_media, and odp_tables raw facts
-  -> source_model records, source_regions/source_tables, and geometry-first SlidePlan
-  -> djot_emitter and emission_flow
-  -> validated .djot source and local assets
-```
+## Major components
 
-The detailed ownership and conversion boundary are documented in [PIPELINE.md](PIPELINE.md).
-Imported source figures remain ordinary image assets, while surrounding text and structure become
-native Djot. Unsupported relationships remain visible in source or diagnostics rather than becoming
-full-slide or composite raster fallbacks.
+### Source and layout contracts
+
+- [../slide_lib/djot_blocks.py](../slide_lib/djot_blocks.py) and
+  [../slide_lib/djot_inline.py](../slide_lib/djot_inline.py) parse content into the typed records in
+  [../slide_lib/native_model.py](../slide_lib/native_model.py). The source model describes what the
+  author wrote. [../slide_lib/layout_model.py](../slide_lib/layout_model.py) describes the positioned
+  objects the exporter will write.
+- [../slide_lib/layout_registry.py](../slide_lib/layout_registry.py) declares layouts and slots.
+  [../slide_lib/djot_grammar.py](../slide_lib/djot_grammar.py) derives accepted spellings from the
+  registry. [../slide_lib/layout_validation.py](../slide_lib/layout_validation.py) reports unsupported
+  content at its source location.
+- [../slide_lib/layout_builders.py](../slide_lib/layout_builders.py) selects the physical layout. For
+  example, Learning Objectives and Key Takeaways both use `bookend`.
+  [../slide_lib/layout_specialty_builders.py](../slide_lib/layout_specialty_builders.py) draws the
+  shared frame. The author supplies the title and bullets. Definitions also use the frame, with term
+  formatting applied by [../slide_lib/teaching_layouts.py](../slide_lib/teaching_layouts.py).
+- [../slide_lib/layout_object_builders.py](../slide_lib/layout_object_builders.py) constructs text,
+  images, and annotations. [../slide_lib/image_covers.py](../slide_lib/image_covers.py) places
+  click-to-remove covers on images and
+  [../slide_lib/citation_layout.py](../slide_lib/citation_layout.py) places citations.
+  [../slide_lib/multiple_choice_layout.py](../slide_lib/multiple_choice_layout.py) measures questions
+  and answer choices.
+
+### Measurement and fitting
+
+- [../slide_lib/presentation_theme.py](../slide_lib/presentation_theme.py) reads
+  [../genetics/xlect99-template_2023.otp](../genetics/xlect99-template_2023.otp) and applies the
+  selected course colors. [../slide_lib/layout_measurement.py](../slide_lib/layout_measurement.py)
+  uses font metrics from [../assets/fonts/](../assets/fonts/).
+  [../slide_lib/layout_size_selection.py](../slide_lib/layout_size_selection.py) chooses sizes and
+  [../slide_lib/layout_flow_measurement.py](../slide_lib/layout_flow_measurement.py) allocates mixed
+  text and image space.
+- [../slide_lib/table_styles.py](../slide_lib/table_styles.py) resolves presets from
+  [../slide_lib/table_styles.yaml](../slide_lib/table_styles.yaml) and local cell overrides.
+  [../slide_lib/layout_table_measurement.py](../slide_lib/layout_table_measurement.py) prepares shared
+  table groups and measures cells, including padding, spans, and equations.
+- [../slide_lib/math_render.py](../slide_lib/math_render.py) sends equations to the local Node and
+  MathJax helper [../slide_lib/math_render.mjs](../slide_lib/math_render.mjs).
+  [../slide_lib/math_layout.py](../slide_lib/math_layout.py) positions the measured SVGs alongside
+  editable text. [../slide_lib/odp_math.py](../slide_lib/odp_math.py) writes the resulting objects.
+
+### Editable objects and media
+
+- [../slide_lib/editable_text.py](../slide_lib/editable_text.py) builds editable paragraphs and reveal
+  ranges. [../slide_lib/odp_text.py](../slide_lib/odp_text.py) writes paragraphs, links, lists, and
+  native tables. [../slide_lib/odp_animation.py](../slide_lib/odp_animation.py) writes reveal timing.
+  [../slide_lib/odf_package.py](../slide_lib/odf_package.py) validates and publishes the ODF package.
+- The builder reads finished figures from local assets. Keep vector sources free of raster images.
+  [../slide_lib/svg_images.py](../slide_lib/svg_images.py) checks SVG dimensions and rejects image
+  elements in `.drawn.svg` files. The ODP writer converts selected large or gradient-heavy SVGs to
+  standalone WebP media inside the package. The source SVG stays unchanged.
+- When a referenced GIF is absent, the loader can use a sibling animated WebP.
+  [../slide_lib/animated_webp.py](../slide_lib/animated_webp.py) prepares the GIF for ODP. For
+  animated WebP media stored directly in the ODP, PDF conversion substitutes the first frame in a
+  temporary copy.
+
+### Trusted ODP import
+
+Import is a one-time migration. Maintain the resulting Djot deck after conversion.
+
+1. [../slide_lib/importers/odp_to_djot.py](../slide_lib/importers/odp_to_djot.py) coordinates the
+   import. [../slide_lib/importers/odp_reader.py](../slide_lib/importers/odp_reader.py) reads the
+   package, [../slide_lib/importers/odp_page_objects.py](../slide_lib/importers/odp_page_objects.py)
+   extracts objects and notes,
+   [../slide_lib/importers/odp_media.py](../slide_lib/importers/odp_media.py) validates media, and
+   [../slide_lib/importers/odp_tables.py](../slide_lib/importers/odp_tables.py) reconstructs tables.
+2. [../slide_lib/importers/source_regions.py](../slide_lib/importers/source_regions.py) and
+   [../slide_lib/importers/source_tables.py](../slide_lib/importers/source_tables.py) describe source
+   geometry. [../slide_lib/importers/slide_plan.py](../slide_lib/importers/slide_plan.py) uses those
+   facts to select a supported layout. Difficult compositions become standard panels in source order
+   with review reasons.
+3. [../slide_lib/importers/emission_flow.py](../slide_lib/importers/emission_flow.py) groups
+   components for [../slide_lib/importers/djot_emitter.py](../slide_lib/importers/djot_emitter.py).
+   The importer validates the staged Djot and keeps only referenced media before publishing.
+   [../slide_lib/importers/import_report.py](../slide_lib/importers/import_report.py) records source
+   evidence, including original presenter notes. Those notes remain available in the report for
+   authors writing `@speaker-notes`.
+
+### Separate course workflows
+
+- [../slide_lib/concept_maps.py](../slide_lib/concept_maps.py) calls a local Concept Map Maker
+  checkout for BIOL 301 worked examples.
+- [../slide_lib/artwork_sources.py](../slide_lib/artwork_sources.py) reads course evidence for the
+  inventory and figure-credit tools. [../devel/figure_credits.py](../devel/figure_credits.py)
+  separates public attribution from the local placement audit.
+- BIOL 301 chemistry recipes use Ferrum before deck compilation. The shared helper and lecture
+  catalogs are described in [../biol301/chemistry/README.md](../biol301/chemistry/README.md).
 
 ## Testing and verification
 
-- [../tests/](../tests/) contains the permanent fast pytest suite for CLI routing, parser and
-  grammar behavior, layouts, native export, import boundaries, and repository hygiene.
-- [../tests/e2e/e2e_djot_native_layouts.py](../tests/e2e/e2e_djot_native_layouts.py) checks
-  editable ODP content after a LibreOffice resave and caption fit in the exported PDF.
-  Run it separately from pytest. Failed runs retain diagnostic files in `_temp/` and `output/`.
-- Run the fast suite with `source source_me.sh && python3 -m pytest tests/`.
-- Run source validation through `source source_me.sh && python3 deck_tools.py lint SOURCES...`.
-- Inspect fitting concerns through `source source_me.sh && python3 deck_tools.py capacity PATH`.
-  This compile-only command writes no ODP or PDF and invokes no LibreOffice process.
-- Verify native output with the LibreOffice checks in [PIPELINE.md](PIPELINE.md) and
-  [E2E_TESTS.md](E2E_TESTS.md).
+- `lint` checks syntax, layout rules, links, and local image references through
+  [../slide_lib/djot_lint.py](../slide_lib/djot_lint.py). `stats` counts slides, layouts, and visuals.
+  `capacity` reports fitting concerns. `audit` checks title wraps and short final lines.
+- For migrations, `visibility` reports which ODP slides are hidden. `image-audit` compares image area
+  in the source ODP and compiled Djot deck. See [USAGE.md](USAGE.md) for arguments.
+- Run the offline suite with `source source_me.sh && python3 -m pytest tests/`.
+  [../tests/e2e/](../tests/e2e/) contains separate runners. See [E2E_TESTS.md](E2E_TESTS.md).
+- [../tests/e2e/e2e_djot_native_layouts.py](../tests/e2e/e2e_djot_native_layouts.py) checks editable
+  objects after a LibreOffice resave, PDF list markers, and selectable captions.
+- [../tests/e2e/e2e_figure_credits.py](../tests/e2e/e2e_figure_credits.py) checks that hidden slides,
+  unresolved composite credits, and private notes stay out of public credits.
 
 ## Extension points
 
-- Add a supported presentation layout to
-  [../slide_lib/layout_registry.py](../slide_lib/layout_registry.py), then implement its physical
-  allocation in the compiler-side layout modules before the ODP serializer projects it.
-- Add a typed source construct in [../slide_lib/native_model.py](../slide_lib/native_model.py),
-  its parser support, and a native layout owner before accepting it in authored source.
-- Add trusted-import extraction or planning behavior under
-  [../slide_lib/importers/](../slide_lib/importers/). Keep normalized source-region facts in
-  `source_regions.py`, table planning in `source_tables.py`, and emitted reading-flow grouping in
-  `emission_flow.py`; keep final semantic planning in `slide_plan.py` and output syntax in
-  `djot_emitter.py`.
-- Add permanent behavior-focused coverage under [../tests/](../tests/); reserve complete native
-  application runs for [../tests/e2e/](../tests/e2e/).
+- For new syntax, add typed records, parser support, and source validation together. Document the
+  author-facing form in [slide-specs/DJOT_SLIDE_SYNTAX.md](slide-specs/DJOT_SLIDE_SYNTAX.md).
+- For a new layout, declare the contract, implement measurement and placement, and test the resulting
+  objects. Change the exporter only when the plan needs a new ODF representation.
+- For a new import case, keep extraction, layout selection, and Djot emission separate in
+  [../slide_lib/importers/](../slide_lib/importers/). Check the emitted source and any review reasons
+  in [../tests/](../tests/).
 
 ## Known gaps
 
-- Verify attended LibreOffice Impress click playback before claiming final reveal playback support;
-  [ROADMAP.md](ROADMAP.md) tracks that acceptance task.
-- Decide whether presenter notes need authored Djot syntax before promoting their losslessly
-  retained import-report text into rebuilt native note objects.
+- Verify object and list reveals during an Impress slideshow. The round-trip and PDF checks cannot
+  establish the sequence of clicks during playback. See [ROADMAP.md](ROADMAP.md).

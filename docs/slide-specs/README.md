@@ -11,6 +11,8 @@ See the [animation gallery](../ANIMATION_GALLERY.md) for motion examples.
 - [VOICE_GUIDE.md](VOICE_GUIDE.md): wording, notation, humor, and preservation of teaching voice.
 - [VOICE_SOURCE_EVIDENCE.md](VOICE_SOURCE_EVIDENCE.md): original-slide quotations and limits behind the voice guide.
 - [PEDAGOGY_GUIDE.md](PEDAGOGY_GUIDE.md): teaching sequences, worked examples, questions, and study use.
+- [LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md](LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md)
+  gives the short format, paired Djot examples, and a wording checklist for lecture decks.
 - [QUESTION_LAYOUTS.md](QUESTION_LAYOUTS.md): questions to ponder, icebreakers, and choice/answer layouts.
 - [DJOT_SLIDE_SYNTAX.md](DJOT_SLIDE_SYNTAX.md): deck structure, includes, layouts, slots, and notes.
 - [DJOT_SLIDE_CONTENT.md](DJOT_SLIDE_CONTENT.md): content blocks, text formatting, tables, equations,

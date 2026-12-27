@@ -100,6 +100,9 @@ authoring practical when presentation archives are expensive to save.
 
 ### Write useful objectives
 
+Use [LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md](LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md)
+for the short format and a paired example of the opening and closing slides.
+
 Put objectives on slide 2 of each content deck, not only the first deck of a multi-deck lecture.
 Preserve existing objectives when present. Write specific, student-centered objectives from the
 deck's existing content. Useful verbs include identify, describe, compare, explain, trace,

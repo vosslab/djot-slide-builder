@@ -2,123 +2,147 @@
 
 ## Top-level layout
 
-```text
-deck_tools.py        application CLI for build, capacity, import, lint, and visibility
-slide_lib/           reusable Djot, native-export, and importer package
-genetics/            example and lecture Djot corpus
-biotech/             lecture-organized Biotechnology Djot corpus
-evergreen/           reusable slides, prompt collections, and assets across courses
-shared/              dated slides and assets used across courses
-tests/               fast tests and explicitly separate native E2E runners
-docs/                durable project documentation and working plans
-devel/               maintainer and repository-engineering helpers
-output/              generated presentation products
-build_slides.sh      convenience folder-build wrapper
-source_me.sh         required local Python environment setup
-pip_requirements.txt runtime Python dependencies
-Brewfile             declared macOS command-line and desktop dependencies
-```
+- [../deck_tools.py](../deck_tools.py) is the application entry point.
+  [../build_slides.sh](../build_slides.sh) builds a folder of decks in both ODP and PDF formats.
+- [../slide_lib/](../slide_lib/) contains the Python compiler, exporters, command handlers, and course
+  utilities. [../slide_lib/importers/](../slide_lib/importers/) handles one-time migration from
+  trusted ODP files. See [CODE_ARCHITECTURE.md](CODE_ARCHITECTURE.md) for the path from source to
+  presentation.
+- The five course trees are [../biol301/](../biol301/), [../biochem/](../biochem/),
+  [../biostats/](../biostats/), [../biotech/](../biotech/), and [../genetics/](../genetics/). Each
+  groups decks by lecture.
+- [../evergreen/](../evergreen/) and [../shared/](../shared/) hold material used across courses.
+  [../assets/fonts/](../assets/fonts/) contains the layout fonts and their licenses.
+- [../exemplars/README.md](../exemplars/README.md) indexes teaching examples.
+  [../prototype/README.md](../prototype/README.md) identifies material collected for review.
+- [../tests/](../tests/) holds the offline pytest suite. [../tests/e2e/](../tests/e2e/) holds
+  separately run checks for native presentations and figure credits.
+- [../launchers/](../launchers/) provides thin wrappers for refresh commands. [../tools/](../tools/)
+  holds standalone utilities. [../devel/](../devel/) holds maintenance scripts and artwork reports.
+
+### Environment and dependencies
+
+- [../source_me.sh](../source_me.sh) sets up the local Python environment. [../Brewfile](../Brewfile)
+  lists the macOS tools, including Python 3.12, Node, librsvg, Poppler, and LibreOffice.
+- [../pip_requirements.txt](../pip_requirements.txt) lists runtime dependencies.
+  [../pip_requirements-dev.txt](../pip_requirements-dev.txt) adds testing, maintenance, and figure
+  preparation tools.
+- [../package.json](../package.json) and [../package-lock.json](../package-lock.json) define the local
+  MathJax installation used by [../slide_lib/math_render.mjs](../slide_lib/math_render.mjs).
 
 ## Key subtrees
 
-- Scientific SVG generators live in [SVG Creative Tools](https://github.com/vosslab/svg-creative-tools).
-  This checkout stores finished figures referenced by Djot decks.
+### Lecture sources and assets
 
-- [../slide_lib/](../slide_lib/) contains the application package. Its top-level modules cover the
-  command interface, Djot syntax and semantic validation, typed native model, layouts, export,
-  LibreOffice conversion, and terminal reporting.
-- [../slide_lib/importers/](../slide_lib/importers/) contains the trusted existing-presentation
-  import pipeline: ODP reader, source records, geometry and topology analysis, slide
-  planning, native normalization, Djot emission, and lossless migration reports.
-  `odp_media.py` owns bounded imported-media validation, `odp_tables.py` reconstructs ODF tables,
-  `source_regions.py` owns normalized text and visual regions, `source_tables.py` owns source-table
-  plans, and `emission_flow.py` owns reading-flow grouping before Djot emission.
-  `odp_geometry.py` and `odp_page_objects.py` separate document geometry from page extraction;
-  `figure_regions.py`, `multiple_choice_plan.py`, and `emission_topology.py` isolate recognition
-  policies from planner and emitter orchestration.
-  `image_annotations.py` owns the bounded image-overlay import projection, while `odf_styles.py`
-  resolves inherited properties from already-admitted ODF XML.
-- Physical measurement is divided among `layout_measurement.py` for text/font metrics,
-  `layout_size_selection.py` for fitting, `layout_table_measurement.py` for tables, and
-  `layout_flow_measurement.py` for mixed image/text allocation. `table_styles.yaml`,
-  `table_styles.py`, and `table_formatting.py` define the validated named-style registry, format
-  resolution, and shared cell-formatting records; `odp_text.py` interns equivalent native ODF
-  table styles for the document.
-- [../slide_lib/make_youtube_slide.py](../slide_lib/make_youtube_slide.py),
-  [../slide_lib/refresh_weather.py](../slide_lib/refresh_weather.py),
-  and [../slide_lib/refresh_podcast.py](../slide_lib/refresh_podcast.py) are reusable
-  instructor utility implementations and their supported module command-line interfaces.
-- [../genetics/](../genetics/) contains lecture-organized Djot sources. Each `LECT##/` folder owns
-  `djot/` canonical sources and adjacent assets plus `old/` original ODP/PDF/ODS evidence. The
-  top-level [genetics README](../genetics/README.md) records the corpus inventory.
-- [../biotech/](../biotech/) follows the same lecture layout: each `LECT##/` folder owns `djot/`
-  sources and assets plus `old/` original decks, PDFs, and course source material. The
-  [Lecture 04 review](../biotech/LECT04/djot/LECT04_REVIEW.md) records its conversion scope.
-- [../evergreen/](../evergreen/) owns reusable announcement groups, the
-  [icebreaker catalog](../evergreen/icebreakers.yaml), and their assets, including the recording
-  reminder graphic. Fonts remain under `assets/fonts/`. Course-specific
-  reusable groups remain in folders such as `genetics/evergreen/`.
-- [../shared/](../shared/) owns dated material used by multiple courses, including one
-  Stump the Vibe Coder slide and thumbnail per episode and new Chicago weather snapshots
-  in `assets/weather_story/`.
-- `genetics/xlect99-template_2023.otp` is the sole master-slide theme authority.
-  `presentation_theme.py` validates and reads it; `odp_export.py` projects the compiled physical
-  plan directly to editable ODP, and `odp_text.py` writes its editable text objects.
-- [../tests/](../tests/) holds permanent offline pytest coverage. The
-  [../tests/e2e/](../tests/e2e/) subtree holds non-browser whole-system runners that pytest does
-  not collect; [../tests/TESTS_README.md](../tests/TESTS_README.md) explains the test lanes.
-- [active_plans/](active_plans/) holds in-flight planning, audit, report, decision,
-  and workstream records. It currently retains two Biotechnology Lecture 03 review reports with
-  unresolved teaching-content follow-up, tracked in [TODO.md](TODO.md). Completed implementation
-  plans and historical evidence live in [archive/](archive/); archived snapshots retain their
-  original status text beneath an archive notice. Durable slide specifications live in
-  `docs/slide-specs/`; other durable reference docs remain directly under `docs/`.
-- [../devel/](../devel/) contains maintainer scripts for cleanup, versioning, changelog work,
-  release preparation, and repository mapping. See [../devel/DEVEL_README.md](../devel/DEVEL_README.md).
+Start with the course, then the lecture number. For example, [../biol301/LECT04/](../biol301/LECT04/)
+separates the decks students see from the recipes that produce chemical structures.
 
-## Generated artifacts
+```text
+biol301/LECT04/
++- chemistry/
+|  +- lipids.py
+|  +- lipids.yaml
+|  `- sugars.yaml
+`- djot/
+   +- lect04a-2027_biol301_announcements.djot
+   +- lect04c-carbs.djot
+   +- lect04d-lipid.djot
+   +- SLIDE_DEVELOPMENT_NOTES.md
+   `- assets/
+      +- lect04c-carbs/
+      `- lect04d-lipid/
+```
 
-- `output/` contains generated `odp` and `pdf` presentation products.
-  The directory is ignored by Git and is not an authored source. Folder PDF conversion stages a
-  complete set below it before replacing published PDFs.
-- Imported decks may include genuine source-image assets under an adjacent `assets/` directory. The
-  importer validates and publishes only reachable assets with the Djot source. Local deck assets
-  may be ignored rather than Git-tracked, including copyrighted images: the Djot lint validates
-  their local existence and safe containment, not Git index membership.
-- `graphify-out/` contains repository-local Graphify mapping output and is
-  ignored by Git.
+- Edit the lecture master or its included fragments in
+  [../biol301/LECT04/djot/](../biol301/LECT04/djot/). The `a` deck contains announcements. Lettered
+  content decks such as
+  [../biol301/LECT04/djot/lect04d-lipid.djot](../biol301/LECT04/djot/lect04d-lipid.djot) use the
+  lecture bookends.
+- Put finished figures in the deck's folder under
+  [../biol301/LECT04/djot/assets/](../biol301/LECT04/djot/assets/). Keep SVG artwork vector-only.
+  Store original or owned raster images as separate WebP files.
+- Keep research and production notes in
+  [../biol301/LECT04/djot/SLIDE_DEVELOPMENT_NOTES.md](../biol301/LECT04/djot/SLIDE_DEVELOPMENT_NOTES.md).
+  Put speaking prompts in `@speaker-notes` in the Djot source.
+- Keep original presentation evidence in the course or lecture's existing `old/` directory when
+  available. [../genetics/README.md](../genetics/README.md) records the Genetics import inventory.
+
+### Shared and dated slides
+
+- [../evergreen/README.md](../evergreen/README.md) describes reusable slides.
+  [../evergreen/icebreakers.yaml](../evergreen/icebreakers.yaml) and
+  [../evergreen/cool_days.csv](../evergreen/cool_days.csv) hold prompt and calendar data.
+  Course-specific fragments stay with the course, for example
+  [../genetics/evergreen/](../genetics/evergreen/).
+- [../shared/README.md](../shared/README.md) explains dated observances, weather graphics, and podcast
+  slides. An explicit `repo:` include selects the shared slide for a particular announcement deck.
+- [../slide_lib/refresh_weather.py](../slide_lib/refresh_weather.py),
+  [../slide_lib/refresh_podcast.py](../slide_lib/refresh_podcast.py), and
+  [../slide_lib/refresh_niltc_show.py](../slide_lib/refresh_niltc_show.py) own the refresh commands.
+  [../slide_lib/make_youtube_slide.py](../slide_lib/make_youtube_slide.py) prepares a video slide.
+
+### BIOL 301 supporting material
+
+- [../biol301/chemistry/README.md](../biol301/chemistry/README.md) indexes lecture recipes.
+  [../biol301/chemistry/ferrum.py](../biol301/chemistry/ferrum.py) is the shared Ferrum helper.
+  Lecture-specific recipes and molecule catalogs live together, for example in
+  [../biol301/LECT04/chemistry/](../biol301/LECT04/chemistry/).
+- [../biol301/artwork_evidence.tsv](../biol301/artwork_evidence.tsv) records sources and licenses for
+  the artwork inventory and credits.
+  [../devel/biol301_artwork_inventory.py](../devel/biol301_artwork_inventory.py) inventories
+  placements and checks SVGs for embedded images.
+  [../devel/figure_credits.py](../devel/figure_credits.py) generates credits and a local audit.
+- [../biol301/WRITING_ASSIGN/djot/](../biol301/WRITING_ASSIGN/djot/) holds writing decks. The concept
+  map inputs and worked examples are described in
+  [../biol301/WRITING_ASSIGN/djot/concept_maps/README.md](../biol301/WRITING_ASSIGN/djot/concept_maps/README.md).
+- [../biol301/OBJECTIVE_REVIEW.md](../biol301/OBJECTIVE_REVIEW.md) links learning objectives to
+  practice and feedback. [../biol301/practice/](../biol301/practice/) holds supporting activities.
+
+## Generated artifacts and local files
+
+[../.gitignore](../.gitignore) lists generated and machine-local files. Some ignored files are
+required
+inputs, so check their purpose before cleaning a working directory.
+
+- Builds write `output/odp/<stem>.odp` and, when requested, `output/pdf/<stem>.pdf`. Output names use
+  the source filename without its extension. Decks with the same stem share a destination even when
+  their course folders differ.
+- Concept map products go to `output/concept_maps/`. Figure credits default to
+  `output/<course>_credits/` and `output/<course>_image_credits.html`.
+- Import writes a new Djot deck and the media it references. The generated report lives beside those
+  assets at `assets/<stem>/import_report.json`. The deck and its referenced media become source inputs
+  for future builds.
+- `course_links.local.yaml` supplies private URLs. Some lecture images also exist only locally. The
+  presentation template [../genetics/xlect99-template_2023.otp](../genetics/xlect99-template_2023.otp)
+  is an explicit exception to the general ignore rules for presentation files.
+- Use `_temp/` at the repository root for scratch work. `node_modules/` holds installed packages.
+  `graphify-out/` holds generated repository maps.
 
 ## Documentation map
 
-- [slide-specs/README.md](slide-specs/README.md) indexes the slide authoring specifications,
-  announcement structure, diagram contract, supported syntax, and visual review criteria.
-- [slide-specs/COLOR_GUIDE.md](slide-specs/COLOR_GUIDE.md), [slide-specs/VOICE_GUIDE.md](slide-specs/VOICE_GUIDE.md), and
-  [slide-specs/PEDAGOGY_GUIDE.md](slide-specs/PEDAGOGY_GUIDE.md) own authoritative slide guidance.
-  [slide-specs/AUTHORING_GUIDE.md](slide-specs/AUTHORING_GUIDE.md) is the authoring overview.
-- [INSTALL.md](INSTALL.md) states platform requirements and installation commands.
-- [USAGE.md](USAGE.md) covers build, import, lint, and authoring workflows.
-- [TALKING_POINT_DECK_RECIPE.md](TALKING_POINT_DECK_RECIPE.md) covers recurring annual-source
-  Biotechnology study-deck merges, inputs, organization, assets, tools, and review.
-- [PIPELINE.md](PIPELINE.md) is the detailed conversion flow and component-ownership reference.
-- [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) records settled architecture choices.
-- [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md) records durable instructor guidance and links to
-  [HUMAN_SLIDE_GUIDANCE.md](HUMAN_SLIDE_GUIDANCE.md) for slide writing, conversion, and teaching voice.
-- [PYTEST_STYLE.md](PYTEST_STYLE.md) defines permanent-test boundaries and test commands.
-- [ROADMAP.md](ROADMAP.md) and [TODO.md](TODO.md) track remaining work.
+- [../README.md](../README.md) introduces the project. [../AGENTS.md](../AGENTS.md) describes the
+  local workflow. [INSTALL.md](INSTALL.md) covers setup and [USAGE.md](USAGE.md) covers commands.
+- [slide-specs/README.md](slide-specs/README.md) indexes slide specifications. Start with
+  [slide-specs/AUTHORING_GUIDE.md](slide-specs/AUTHORING_GUIDE.md). For short opening and closing
+  slides, use
+  [slide-specs/LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md](slide-specs/LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md).
+- [slide-specs/SCIENTIFIC_ILLUSTRATION_STANDARD.md](slide-specs/SCIENTIFIC_ILLUSTRATION_STANDARD.md)
+  covers scientific artwork and review.
+  [slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md](slide-specs/BIOCHEMISTRY_IMAGE_TOOLS.md) covers figure
+  preparation.
+- [PIPELINE.md](PIPELINE.md) describes conversion. [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) records
+  design choices. [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md) records instructor preferences.
+- [ROADMAP.md](ROADMAP.md) and [TODO.md](TODO.md) track open work. [active_plans/](active_plans/)
+  holds current plans, audits, and reports. [archive/](archive/) holds historical records.
 
 ## Where to add work
 
-- Add reusable presentation behavior under [../slide_lib/](../slide_lib/), grouping import-specific
-  code under [../slide_lib/importers/](../slide_lib/importers/). Put reusable utility logic and
-  its supported module command-line interface in `slide_lib/`.
-- Add lecture source and associated local assets under the matching lecture folder, such as
-  [../genetics/LECT04/djot/](../genetics/LECT04/djot/) or
-  [../biotech/LECT04/djot/](../biotech/LECT04/djot/). Keep original presentation evidence in that
-  lecture's `old/` folder.
-- Add durable behavior tests under [../tests/](../tests/) and whole-system acceptance runners under
-  [../tests/e2e/](../tests/e2e/).
-- Add user and maintainer reference documentation under `docs/`, using the owning
-  document's established scope. Add temporary planning material only in the appropriate
-  [active_plans/](active_plans/) subtree.
-- Add repository-engineering helpers under [../devel/](../devel/) and keep primary user workflows
-  behind [../deck_tools.py](../deck_tools.py).
+- Put new slides and figures in the relevant lecture. Move reusable material into the appropriate
+  course or cross-course collection when a second deck needs it.
+- Add application behavior in [../slide_lib/](../slide_lib/) and behavior tests in
+  [../tests/](../tests/). Use [../tests/e2e/](../tests/e2e/) for checks that need the complete
+  application workflow.
+- Follow [../tools/TOOLS_README.md](../tools/TOOLS_README.md) for standalone utilities and
+  [../devel/DEVEL_README.md](../devel/DEVEL_README.md) for repository maintenance.
+- Put slide authoring rules in [slide-specs/](slide-specs/) and project references in
+  [../docs/](../docs/). Record user-facing changes in [CHANGELOG.md](CHANGELOG.md).

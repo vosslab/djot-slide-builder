@@ -1,3 +1,16 @@
+## 2026-12-27
+
+### Additions and New Features
+
+- Document the short format for Learning Objectives and Key Takeaways with a microscopy
+  example and a humanizer checklist in
+  [LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md](slide-specs/LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md).
+
+### Fixes and Maintenance
+
+- Refresh [CODE_ARCHITECTURE.md](CODE_ARCHITECTURE.md) and [FILE_STRUCTURE.md](FILE_STRUCTURE.md)
+  with the speaker notes and PDF export paths, course directories, and lecture artwork recipes.
+
 ## 2026-12-26
 
 ### Additions and New Features
