@@ -41,8 +41,8 @@ To build Ferrum for new chemistry work, follow that repository's `docs/INSTALL.m
 `FERRUM` is the shell variable for the executable path.
 
 For ordinary 2D structures, use the [BIOL 301 Ferrum helper](../../biol301/chemistry/ferrum.py).
-It places the verified IsoSMILES with Ferrum's native Rust insertion API, checks the native stereo
-records, and uses the Rust CLI to validate and render the document. Inspect the final SVG for all
+It places the verified IsoSMILES with Ferrum's native Rust insertion API, checks the native atom
+order, and uses the Rust CLI to validate and render the document. Inspect the final SVG for all
 expected bonds, including bonds to carbons shown without labels. The helper locates
 `build/bin/ferrum` and the matching `ferrum_chem` Python module under
 `$HOME/nsh/RUST/ferrum-chemical-forge`. Set `FERRUM_ROOT` to use a different Ferrum
@@ -50,11 +50,12 @@ repository root.
 Keep lecture recipes and compound catalogs in the owning lecture's `chemistry/` folder. Shared
 rendering and composition use the [BIOL 301 chemistry guide](../../biol301/chemistry/README.md).
 
-The installed Ferrum 26.12.0 CLI accepts configured isomeric SMILES for standalone sugars.
-Use `fischer` for open-chain forms, `haworth` for cyclic forms, and `chair` for pyranose
-chair views. Check each molecule's output against the requested projection and stereochemistry.
-Keep known sugar codes such as `ARLRDM` for D-glucose alongside the verified IsoSMILES and
-record ring size and anomer for cyclic forms.
+Use `ferrum haworth --sugar-code ARLRDM --ring pyranose --anomer alpha` for
+alpha-D-glucopyranose. Record the three inputs alongside the verified IsoSMILES.
+For linked sugars, pass the complete configured IsoSMILES to `haworth`. The command's
+`--cdml` option retains editable projection and stereo records. Compare the exported
+SMILES and V2000 structures with the source. Use `fischer` for open chains and
+`chair` for pyranose chair views. Inspect each projection before placing it.
 [Sugar catalog](../../biol301/LECT04/chemistry/sugars.yaml)
 [Glucose projection conventions](SCIENTIFIC_ILLUSTRATION_STANDARD.md#generate-explicit-2d-chemistry)
 

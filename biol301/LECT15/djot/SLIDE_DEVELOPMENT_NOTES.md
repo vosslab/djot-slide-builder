@@ -213,17 +213,18 @@ partner, or check their own written evidence. The question sequence follows Bark
   Jenness et al., and Hagen et al. [a-factor production](https://pubmed.ncbi.nlm.nih.gov/6353246/),
   [&alpha;-factor binding](https://pubmed.ncbi.nlm.nih.gov/6360378/),
   [a-factor reception](https://pubmed.ncbi.nlm.nih.gov/6436496/).
-- **15C, Eicosanoid Structures, Steroid Structures, Routes From Cholesterol, Trenbolone.** Use the
-  reviewed repair under `assets/lect15c-cell_comm_2-reception/recording/`. The existing structures
-  and proportions are unchanged in the eicosanoid, steroid overview and trenbolone acetate
-  pictures. Nested RDKit SVG viewports became transformed groups in a single SVG namespace for
-  export compatibility. The progesterone pathway uses the distinct `structures` repair with a
+- **15C, Eicosanoid Structures, Steroid Structures, Routes From Cholesterol, Trenbolone.**
+  The [lipid recipe](../../LECT04/chemistry/lipids.py) draws all five eicosanoids in Ferrum from
+  the [molecule catalog](../../LECT04/chemistry/lipids.yaml). Green marks bonds in rings. Compare
+  the three ring structures with the two open-chain leukotrienes. The original RDKit
+  drawings and viewport repairs below describe the earlier course pass.
+  The progesterone pathway uses the distinct `structures` repair with a
   normalized viewport and visible junction and arrowheads. It shows selected multistep routes.
   Original Codex course layouts and RDKit draws from PubChem isomeric SMILES are documented in
   `_temp/biol301_refresh/public/full/15Csteroids/notes.md`. The eicosanoid CIDs are 5280723,
   5280497, 5280492, 5282411 and 5280879. Steroid example CIDs are 5997, 5754, 5839, 6013
   and 5757. The pathway's drawn compounds are 5997, 8955 and 5994. Trenbolone acetate is
-  CID 66359. Production recipes and review evidence are in `_temp/recording/chemistry/` and
+  CID 66359. Earlier review files were in `_temp/recording/chemistry/` and
   `_temp/recording/structures/`. [KEGG pathway reference](https://www.kegg.jp/pathway/map00140).
 - **15C, Predict the Receptor's First Move through What Changed First?** Preserve the 90-second
   individual response and 60-second check. Use these for three receptor matches and an early

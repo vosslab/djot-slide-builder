@@ -6,6 +6,65 @@ The [review deck](chromosome_review.djot) and [four-figure mini deck](chromosome
 share the [chromosome source records](chromosome_review_sources.md). Those records link the
 original slide inventory, replacement recipes, review feedback, and the evidence behind C18.
 
+## Glycolysis motion trial
+
+The [four-slide trial](glycolysis_motion.djot) explores steps 4 and 5 from
+[BIOL 301 lecture 11C](../biol301/LECT11/djot/lect11c-glycolysis.djot). The lecture stays
+unchanged. The two opening stills let students predict the split and find the carbonyl
+before the loop runs on slide 3. The last slide connects two GAP molecules to ATP yield.
+
+The [reaction script](assets/glycolysis_motion/glycolysis.json) uses Ferrum 26.12 V2.
+The [starting drawing](assets/glycolysis_motion/fructose-1-6-bisphosphate.cdml) uses
+the heavy-atom layout from the course helper with `direction=(6, 3)`, enlarged uniformly.
+The CDML names the six carbons in substrate order and gives the hydrogens separate
+positions and identities. The [product drawing](assets/glycolysis_motion/two-gap.cdml)
+keeps those identities. Ferrum draws all frames and highlights.
+
+| Time | Reading the drawing |
+| --- | --- |
+| 0 to 3.2 s | Gold marks carbons 1 through 3 and teal marks 4 through 6. Red marks the bond between the two groups. |
+| 3.2 to 5 s | Aldolase splits the chain. Each product keeps one phosphate. |
+| 5 to 8 s | The left sugar (DHAP) has a middle C=O. The right sugar (GAP) has a terminal C=O. |
+| 8 to 10 s | Triose phosphate isomerase converts DHAP to GAP. The left C=O is now at the end. |
+| 10 to 15 s | Turning the right GAP by 180 degrees brings both structures into the same orientation. No bonds change during the turn. |
+
+Ferrum's planar reaction profile omits stereochemistry. The drawing tracks connectivity
+and net changes. The moving hydrogen accounts for the atoms, without depicting enzyme
+intermediates or a measured proton path. Continuous interpolation for step 5 brought a
+hydrogen too close to a carbon label. Ferrum refused the short transition bond. The
+`instant` endpoint change keeps both states readable. Explicit terminal hydrogens let
+the right product rotate without a condensed CH2 label colliding with its bonds.
+
+The [lecture catalog](../biol301/LECT11/chemistry/respiration.yaml) supplies
+`open-fructose-1-6-bisphosphate`, `dihydroxyacetone-phosphate` and
+`glyceraldehyde-3-phosphate`. RDKit comparisons of Ferrum's inspected frames at 0,
+6500, 8500 and 13000 ms matched the corresponding planar graphs. All 30 atom identities
+and the total charge of -4 persisted. The WebP and embedded GIF both decoded as
+15-second loops. Live presentation playback remains unverified.
+
+### Regenerate the trial
+
+From the slide repository root, use a fresh review directory for each run. Ferrum
+requires new output paths. The three SVGs remain separate from the WebP.
+
+```bash
+ferrum="${FERRUM_ROOT:-$HOME/nsh/RUST/ferrum-chemical-forge}/build/bin/ferrum"
+src=prototype/assets/glycolysis_motion
+mkdir -p _temp
+out=$(mktemp -d _temp/glycolysis.XXXXXX)
+"$ferrum" reaction validate "$src/glycolysis.json"
+"$ferrum" reaction inspect "$src/glycolysis.json"
+"$ferrum" reaction render "$src/glycolysis.json" --at-ms 0 -o "$out/fructose.drawn.svg"
+"$ferrum" reaction render "$src/glycolysis.json" --at-ms 6500 -o "$out/split.drawn.svg"
+"$ferrum" reaction render "$src/glycolysis.json" --at-ms 13000 -o "$out/two-gap.drawn.svg"
+"$ferrum" reaction animate "$src/glycolysis.json" -o "$out/glycolysis.animated.webp"
+```
+
+After checking the reaction and final alignment, copy the four outputs into `$src`.
+Build with `source source_me.sh && python3 deck_tools.py build -f odp prototype/glycolysis_motion.djot`.
+The [GIF fallback](../docs/slide-specs/RASTER_IMAGE_GUIDE.md#animated-images) comes from
+the sibling WebP at build time.
+
 ## Biochemical reaction motion trial
 
 The four-slide [trial deck](biochem_reaction_motion.djot) pairs still images with animated

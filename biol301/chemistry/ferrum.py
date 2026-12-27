@@ -1,13 +1,13 @@
 """Build editable CDML and cropped Ferrum SVGs for BIOL 301 figure recipes."""
 
 import functools
+import math
 import os
 import pathlib
 import subprocess
 import sys
 
 import lxml.etree as etree
-import numpy
 import yaml
 from fontTools.pens.boundsPen import ControlBoundsPen
 from fontTools.svgLib.path import parse_path
@@ -40,57 +40,8 @@ def _catalog() -> dict[str, dict[str, str]]:
 	return entries
 
 
-def _restore_aromatic_stereo(molecule: etree._Element, native: ferrum.SmilesMoleculeV1) -> None:
-	"""Carry Ferrum's pre-kekulization stereo records across its aromatic writer."""
-	atoms = molecule.findall(f"{CDML}atom")
-	bonds = molecule.findall(f"{CDML}bond")
-	centers = [(i, a) for i, a in enumerate(native.atoms)
-		if a.chirality != ferrum.SmilesAtomChiralityV1.unspecified]
-	if len(centers) == len(molecule.findall(f"{CDML}stereoSemantics/{CDML}tetrahedral")):
-		return
-	if molecule.find(f"{CDML}stereoSemantics") is not None or any(
-		b.stereo != ferrum.SmilesBondStereoV1.none for b in native.bonds):
-		raise ValueError("Partial or mixed native stereochemistry needs independent qualification")
-	# Only transfer between the same indexed atoms, edges and XY depiction.
-	# Ferrum places its y-up chemistry coordinates into y-down CDML.
-	src = numpy.array([(p.x, -p.y) for p in native.coordinates])
-	dst = numpy.array([(float(p.get("x")), float(p.get("y"))) for p in molecule.iter(f"{CDML}point")])
-	src = src - src.mean(axis=0)
-	dst = dst - dst.mean(axis=0)
-	scale = numpy.sum(src * dst) / numpy.sum(src * src)
-	if scale <= 0 or not numpy.allclose(src * scale, dst, rtol=0, atol=1e-7):
-		raise ValueError("Native stereo and document coordinates differ")
-	semantics = etree.SubElement(molecule, CDML + "stereoSemantics")
-	depictions = etree.SubElement(molecule, CDML + "stereoDepictions")
-	neighbors = [[] for atom in atoms]
-	for i, (bond, original) in enumerate(zip(bonds, native.bonds, strict=True)):
-		a, b = original.start, original.end
-		start, end = atoms[a].attrib["id"], atoms[b].attrib["id"]
-		if {start, end} != {bond.get("start"), bond.get("end")}:
-			raise ValueError("Native stereo and document bond endpoints differ")
-		neighbors[a].append(b)
-		neighbors[b].append(a)
-		if original.direction == ferrum.SmilesBondDirectionV1.begin_wedge:
-			style = "w1"
-		elif original.direction == ferrum.SmilesBondDirectionV1.begin_dash:
-			style = "h1"
-		else:
-			continue
-		bond.attrib.update({"start": start, "end": end, "type": style})
-		etree.SubElement(depictions, CDML + "tetrahedralDirectedBond", bondIndex=str(i),
-			start=str(a), end=str(b), presentation=style)
-	for i, atom in centers:
-		ligands = [str(j) for j in sorted(neighbors[i])]
-		if atom.explicit_hydrogens == 1:
-			ligands.append("H")
-		if len(ligands) != 4:
-			raise ValueError("Native tetrahedral center requires four ligands")
-		parity = "clockwise" if atom.chirality == ferrum.SmilesAtomChiralityV1.tetrahedral_cw else "counterClockwise"
-		etree.SubElement(semantics, CDML + "tetrahedral", center=str(i), ligands=",".join(ligands), parity=parity)
-
-
 @functools.cache
-def molecule_cdml(key: str, *, expanded: bool = False, skeletal: bool = False) -> str:
+def molecule_cdml(key: str, *, expanded: bool = False, direction: tuple[int, int] | None = None) -> str:
 	"""Return native editable CDML with the catalog's stereo and protonation."""
 	smiles = _catalog()[key]["smiles"]
 	# Ferrum coalesces ordinary [H] into its neighbor before layout. Protium
@@ -104,27 +55,27 @@ def molecule_cdml(key: str, *, expanded: bool = False, skeletal: bool = False) -
 	prepared = ferrum.prepare_smiles_molecule_v1(layout_smiles, placement)
 	operation = ferrum.DocumentOperationV1.insert_molecule_v1(prepared)
 	result = session.apply_document_operation_v1(0, operation)
-	root = etree.fromstring(result.observation.snapshot.cdml.encode())
-	if "@" in layout_smiles and any(atom.GetIsAromatic() for atom in graph.GetAtoms()):
-		_restore_aromatic_stereo(root.find(CDML + "molecule"), ferrum.parse_smiles(layout_smiles))
-	# Native hashed wedge strokes rely on the document font size. Preserve
-	# the ordinary presentation for tetrahedral compounds.
-	skeletal = skeletal and not expanded and not any(
-		bond.get("type") in ("h1", "w1") for bond in root.iter(CDML + "bond"))
-	if skeletal:
-		root.insert(0, etree.Element(CDML + "standard", font_size="0.001"))
+	observation = result.observation
+	if direction:
+		# Rotate the whole graph before rendering. Keep Ferrum's bond angles,
+		# stereochemistry and relative lengths while aligning the two endpoints.
+		mol, = observation.projection.molecules
+		start, end = (mol.atoms[i].position for i in direction)
+		angle = math.atan2(end.y - start.y, end.x - start.x)
+		c, s = math.cos(angle), math.sin(angle)
+		offsets = [(a.position.x - start.x, a.position.y - start.y) for a in mol.atoms]
+		points = tuple((start.x + c*x + s*y, start.y - s*x + c*y) for x, y in offsets)
+		update = ferrum.prepare_mapped_coordinates_v1(observation, mol.document_object_id, points)
+		observation = session.apply_molecule_coordinates_v1(observation.snapshot.revision, update).observation
+	root = etree.fromstring(observation.snapshot.cdml.encode())
 	atoms = root.findall(f".//{CDML}atom")
 	for atom, reference in zip(atoms, graph.GetAtoms(), strict=True):
 		element = atom.get("name")
 		if element != reference.GetSymbol():
 			raise ValueError(f"{key}: native placement changed atom order")
 		atom.set("show", "yes")
-		atom.set("hydrogens", "on" if element != "C" or expanded else "off")
-		if skeletal:
-			marked = reference.GetFormalCharge() or reference.GetIsotope()
-			explicit_h = any(neighbor.GetSymbol() == "H" for neighbor in reference.GetNeighbors())
-			unmarked_carbon = element == "C" and reference.GetDegree() and not marked and not explicit_h
-			etree.SubElement(atom, CDML + "font", size="0.001" if unmarked_carbon else "12")
+		show_h = element != "C" or expanded
+		atom.set("hydrogens", "on" if show_h else "off")
 		count = reference.GetTotalNumHs()
 		if count:
 			atom.set("explicit_hydrogens", str(count))
@@ -136,11 +87,14 @@ def molecule_cdml(key: str, *, expanded: bool = False, skeletal: bool = False) -
 def _bounds(svg: etree._Element) -> tuple[float, float, float, float]:
 	"""Measure the translated native glyph outlines and strokes in document units."""
 	boxes = []
-	for node in svg.xpath('//*[local-name()="path" or local-name()="line"]'):
+	for node in svg.xpath('//*[local-name()="path" or local-name()="line" or local-name()="ellipse"]'):
 		if etree.QName(node).localname == "path":
 			pen = ControlBoundsPen(None)
 			parse_path(node.attrib["d"], pen)
 			x0, y0, x1, y1 = pen.bounds
+		elif etree.QName(node).localname == "ellipse":
+			x, y, rx, ry = (float(node.get(k)) for k in ("cx", "cy", "rx", "ry"))
+			x0, x1, y0, y1 = x - rx, x + rx, y - ry, y + ry
 		else:
 			x0, x1 = sorted(float(node.attrib[name]) for name in ("x1", "x2"))
 			y0, y1 = sorted(float(node.attrib[name]) for name in ("y1", "y2"))
@@ -158,15 +112,47 @@ def _bounds(svg: etree._Element) -> tuple[float, float, float, float]:
 	return min(left) - 2, min(top) - 2, max(right) - min(left) + 4, max(bottom) - min(top) + 4
 
 
+CLI = str(FERRUM / "build/bin/ferrum")
+
+
+def molecule(
+	key: str, *, expanded: bool = False, skeletal: bool = False,
+	direction: tuple[int, int] | None = None, standard: dict[str, str] | None = None,
+	atoms: tuple[tuple[int, str], ...] = (), bonds: tuple[tuple[int, int, str], ...] = (),
+) -> str:
+	"""Select emphasis by source atom index and let Ferrum draw the complete molecule."""
+	cdml = molecule_cdml(key, expanded=expanded, direction=direction)
+	if standard:
+		root = etree.fromstring(cdml.encode())
+		root.insert(0, etree.Element(CDML + "standard", **standard))
+		cdml = etree.tostring(root, encoding="unicode")
+	return render(cdml, skeletal=skeletal, atoms=atoms, bonds=bonds)
+
+
 @functools.cache
-def molecule(key: str, *, expanded: bool = False, skeletal: bool = False) -> str:
-	"""Validate the CDML and return a tightly bounded standalone SVG."""
-	cdml = molecule_cdml(key, expanded=expanded, skeletal=skeletal)
-	cli = str(FERRUM / "build/bin/ferrum")
-	subprocess.run([cli, "validate", "-"], input=cdml, text=True, check=True, stdout=subprocess.PIPE)
-	render = subprocess.run([cli, "render", "-", "--to", "svg", "-o", "-"], input=cdml,
-		text=True, check=True, stdout=subprocess.PIPE)
-	svg = etree.fromstring(render.stdout.encode())
+def render(
+	cdml: str, *, skeletal: bool = False,
+	atoms: tuple[tuple[int, str], ...] = (), bonds: tuple[tuple[int, int, str], ...] = (),
+) -> str:
+	"""Resolve atom and bond IDs in the actual document, including projected sugars."""
+	root = etree.fromstring(cdml.encode())
+	ids = [a.attrib["id"] for a in root.iter(CDML + "atom")]
+	edges = {frozenset((b.get("start"), b.get("end"))): b.attrib["id"] for b in root.iter(CDML + "bond")}
+	args = ["--skeletal"] if skeletal else []
+	for i, color in atoms:
+		args.extend(["--highlight-atom", f"{ids[i]}={color.removeprefix('#')}"])
+	for i, j, color in bonds:
+		edge = edges[frozenset((ids[i], ids[j]))]
+		args.extend(["--highlight-bond", f"{edge}={color.removeprefix('#')}"])
+	subprocess.run([CLI, "validate", "-"], input=cdml, text=True, check=True, stdout=subprocess.PIPE)
+	result = subprocess.run([CLI, "render", "-", *args, "--to", "svg", "-o", "-"],
+		input=cdml, text=True, check=True, stdout=subprocess.PIPE)
+	svg = etree.fromstring(result.stdout.encode())
+	return cropped(svg)
+
+
+def cropped(svg: etree._Element) -> str:
+	"""Crop native ink with padding for strokes and labels."""
 	left, top, width, height = _bounds(svg)
 	svg.set("viewBox", f"{left} {top} {width} {height}")
 	svg.set("width", str(width))

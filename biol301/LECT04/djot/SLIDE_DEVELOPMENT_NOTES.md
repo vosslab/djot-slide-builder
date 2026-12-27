@@ -252,12 +252,13 @@ Download each coordinate entry in CIF format and run `illustrate <entry>.cif --a
 notes record that the scene renders are transparent.
 [Goodsell, Autin and Olson (2019), *Structure* 27, 1716-1720.e1](https://doi.org/10.1016/j.str.2019.08.011).
 
-The 04C glucose anomers use `glucose-anomers-repaired.drawn.svg`: a targeted repair of the
-original course Ferrum output, retained as `glucose-anomers.drawn.svg`. Both panels use the
-original alpha Haworth geometry; beta exchanges the C1 H and OH positions and bond endpoints.
-The nested viewports are flattened. C1 OH is down in alpha and up in beta; other substituents
-are unchanged. Production record: `_temp/recording/structures/repair.py` and report, reviewed
-against OpenStax section 3.2; no fresh Ferrum render was available. The historical 258-billion-ton
+The 04C glucose anomers in `glucose-anomers-repaired.drawn.svg` now come from
+[the projection recipe](../chemistry/sugars.py). Ferrum renders both pyranose rings
+from `ARLRDM` with separate anomers. The C1 OH points down in alpha and up in beta.
+The other substituents keep their orientation. In the reaction models, green marks the
+glycosidic oxygen and gold marks the oxygen in water.
+
+The historical 258-billion-ton
 estimate has unresolved source and gross/net meaning and is excluded from narration. Slide 9
 instead uses Field et al. (1998) Table 1 historical annual NPP estimates, not gross fixation.
 

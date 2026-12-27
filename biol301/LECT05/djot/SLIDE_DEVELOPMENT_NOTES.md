@@ -37,7 +37,7 @@ The BIOL 301 course team drew three structural models for 05C.
   pentose drawings on 05C:15-17 extend the comparison to deoxyribose.
   [OpenStax, *Biology 2e*, section 3.5](https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids).
 - **05C:24.1** uses `rna-phosphodiester-trace.drawn.svg`, a Ferrum bond drawing of two RNA
-  residues in the same sugar orientation. Students trace the base bond at C1', the terminal
+  residues with the first sugar numbered. Students trace the base bond at C1', the terminal
   C5'-O-P path, and the C3'-O-P-O-C5' bridge. The free 2'-OH branches and terminal 3'-OH
   remain visible. The Spring 2024 05C diagram on p. 21 gives the strand polarity context.
 - **05C:31.1** uses `dna-duplex-and-trna-backbone.drawn.svg`. The flattened course drawing
@@ -48,8 +48,8 @@ The BIOL 301 course team drew three structural models for 05C.
   simplifies spatial geometry. [PDB 1BNA](https://doi.org/10.2210/pdb1bna/pdb),
   [PDB 1EHZ](https://doi.org/10.2210/pdb1ehz/pdb).
 
-The former 05C:10.1 placement of `openstax-3-31.jpg` is retired. Figure 3.31 remains at 05C:22.1
-with its textbook attribution and CC BY-NC-SA 4.0 terms. The original course drawings
+Both 05C placements of `openstax-3-31.jpg` have been retired. Slide 10 uses ribose and
+slide 22 uses a Ferrum rendering of dCMP. The original course drawings
 `phosphodiester-linkage.drawn.svg` and `dna-and-trna.drawn.svg` remain as records of the former
 05C:24.1 and 05C:31.1 placements.
 
@@ -82,8 +82,8 @@ chain's 3' hydroxyl with two phosphates released as pyrophosphate.
 ### December 23, 2026 nucleotide and pentose artwork
 
 The BIOL 301 course team created `free-pentoses.drawn.svg` and `free-pentoses-reversed.drawn.svg`
-with coordinate-authored Haworth projections rendered in Ferrum 26.9.0 and composed by
-`illustrations/biol301/pentose_and_nucleotide.py` in the sibling `svg-creative-tools` checkout.
+with [Ferrum sugar codes](../../LECT04/chemistry/sugars.yaml) and the
+[projection recipe](../../LECT04/chemistry/sugars.py).
 The structures show free beta-D-2-deoxyribofuranose and beta-D-ribofuranose. The C1 hydroxyl and
 C4 hydroxymethyl are on the same face, the C3 hydroxyl points down, and the C2 group is H or OH.
 PubChem [439576](https://pubchem.ncbi.nlm.nih.gov/compound/439576) and
@@ -93,28 +93,20 @@ structures swap positions between the explanation and the written prediction, th
 view repeats on the adjacent feedback slide. The previous base-attached figures were retired from
 slide use. The archived 05C PDF p. 16 and OpenStax *Biology 2e* §3.5 provide course context.
 
-The same recipe created `nucleotide-components.drawn.svg` as an original compact drawing of
-2'-deoxycytidine 5'-monophosphate for `Two Samples, One Shared Clue`. The covalent connections
+The [nucleic acid recipe](../chemistry/nucleic.py) renders `nucleotide-components-ferrum.drawn.svg`
+from 2'-deoxycytidine 5'-monophosphate for the opening comparison and slide 22. The covalent connections
 run from C5' through oxygen to phosphate and from C1' to N1 of cytosine. See the [ChEBI dCMP
 record](https://www.ebi.ac.uk/chebi/CHEBI:15918) and [dCMP dianion
-record](https://www.ebi.ac.uk/chebi/CHEBI:57566). The adjacent phospholipid schematic is unchanged
-course art from LECT04D. Its local copy has SHA-256
-`62b944643b5f5cb97787c2dd08a47dceff0e6506d1e46adeddc70d7348692d56`.
+record](https://www.ebi.ac.uk/chebi/CHEBI:57566). The adjacent phospholipid illustration is course art from LECT04D.
 
 The editable four-column nomenclature table preserves its facts. Synonyms are in
 teacher notes.
 
-`Other Uses For Nucleotides` uses `modified-bases.drawn.svg` for manually laid-out molecular
-graphs derived from Ferrum: N6-methyladenine, N2-methylguanine, 5-methylcytosine, and
-5-hydroxymethylcytosine. Magenta groups mark modification sites. The structures were checked
-against the previous archive.
+The modified base comparison uses `modified-bases-ferrum.drawn.svg`. Native highlights
+mark methyl and hydroxymethyl groups on the four structures.
 
-The OpenStax Figure 3.31 image on slide 22, previously also used on slide 10, uses the exact
-`word/media/rId28.so` member from `biol301/old/OpenStax/biology-2e/3-5-nucleic-acids.docx`,
-sourced from [OpenStax, *Biology 2e*, Section 3.5](https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids).
-Its CC BY-NC-SA 4.0 license includes the NonCommercial term. The visible credit is OpenStax,
-*Biology 2e* (CC BY-NC-SA 4.0); the figure number is recorded here for provenance, not on the
-slides.
+The retired Figure 3.31 came from [OpenStax, *Biology 2e*, Section 3.5](https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids)
+under CC BY-NC-SA 4.0.
 
 The gene-expression overview uses `central-dogma.drawn.svg`, `transcription-nucleus.drawn.svg`,
 `mrna-export.drawn.svg` and `translation-ribosome.drawn.svg`, conceptually based on archived
@@ -203,12 +195,10 @@ sugar. Removing the phosphate leaves adenosine, and removing the sugar leaves ad
 24 the two-sugar model ends at G and lets students trace the base and phosphate attachments
 and the first bridge. Slide 25 then shows contacts between paired bases.
 
-Slide 21 uses `rna-three-unit-trace.drawn.svg`, an original editable BIOL 301 drawing. Its
-three connected rings use the orientation from slide 10 and the A-G-C sequence from the
-previous strand schematic. The explicit ester oxygens and CH&#x2082; branches follow the slide 24
-model. P circles abbreviate phosphates. Follow the terminal phosphate through O to A's C5&prime;
-CH&#x2082;. On C, lower-left HO marks C3&prime; and lower-right OH marks C2&prime;. Students use these
-connections to place the strand-end labels. The rings schematize connectivity.
+Slide 21 uses `rna-three-unit-trace.drawn.svg`. Ferrum draws the A-G-C RNA strand
+from the complete graph in [nucleic.yaml](../chemistry/nucleic.yaml). Gold marks each
+phosphorus. Slide 24 isolates A-G, with the first sugar numbered and its O-P-O bridge
+highlighted in green.
 
 The three checks take 80, 80, and 70 seconds within the 28-minute block. They extend the oxygen,
 strand-end, and bridge checks and use time from the nomenclature table walkthrough and repeated

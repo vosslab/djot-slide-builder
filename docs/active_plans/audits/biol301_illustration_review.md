@@ -1,6 +1,6 @@
 # BIOL 301 illustration review
 
-The review covers 99 Djot masters and 1,572 image placements, including 19 hidden placements.
+The review covers 99 Djot masters and 1,573 image placements, including 19 hidden placements.
 Use [biol301_artwork.tsv](biol301_artwork.tsv) to locate each image, its panel, and its repeated
 or hidden uses. Use
 [artwork_evidence.tsv](../../../biol301/artwork_evidence.tsv) to trace source and license evidence
@@ -59,7 +59,7 @@ molecules and redox cofactors, and the nucleotide bases. The drawings preserve t
 stereocenters (02B30, 70),
 the terminal &gamma; phosphate of ATP (03C, 10B), tryptophan's five- and six-membered indole rings
 (22B56), and the Gly76 carbonyl to the Lys48 side-chain nitrogen in the ubiquitin linkage (25B21).
-In 05D14, the star traces the same glycerol oxygen into glyceryl 1-monopropionate. The 05D18-21
+In 05D14, a teal highlight traces the same glycerol oxygen into glyceryl 1-monopropionate. The 05D18-21
 quiz and feedback now use verified Ferrum structures for B (hydrocortisone acetate), E
 (tripalmitin), F ((9Z,12Z)-linoleic acid), and G (propanoic acid).
 
@@ -78,55 +78,56 @@ Separated or replaced 19 SVG raster wrappers on 23 slides in 14 decks. The affec
   spectra, alongside a Ferrum all-trans &beta;-carotene drawing. 22B:17 gives the measured
   diffraction plot a larger panel.
 
-## Remaining sugar drawings
+## Ferrum 26.12 chemistry refresh
 
-[sugars.yaml](../../../biol301/LECT04/chemistry/sugars.yaml) records source-checked IsoSMILES and the
-projection inputs. The open-chain codes were checked against Fischer OH directions, and cyclic
-configurations were checked by tracing the ring substituents and glycosidic bridges. A sugar code
-identifies a supported monosaccharide configuration. Record ring size and anomer separately.
-The verified input still needs a qualified drawing route and visual review in the placement.
+The December 27 rebuild started with CLI payload `56a6f1b2dbb6`. The final pass used
+`43521feb5940` with its matching Python runtime. The [lecture recipes](../../../biol301/chemistry/README.md) regenerated 163
+SVGs used in 215 placements. The [sugar catalog](../../../biol301/LECT04/chemistry/sugars.yaml)
+records isomeric SMILES, sugar codes and configurations. RDKit recovered the expected
+stereochemistry from both SMILES and V2000 exports for all seven configured single rings
+and seven linked sugars. The generic cellotetraose record leaves one center unspecified.
+The cellulose figure uses the separate entry with a beta reducing end.
 
-| Placement and asset | Required drawing |
+| Placement | Current treatment |
 | --- | --- |
-| 02C51 `glucose-fischer-original` | Existing Ferrum reference for `ARLRDM`, open D-glucose. CHO at top, CH<sub>2</sub>OH at bottom, and C2-C5 OH right, left, right, right. |
-| 03C43 `d-aldohexoses` | `ARRRDM`, `ALRRDM`, `ARLRDM`, `ALLRDM`, `ARRLDM`, `ALRLDM`, `ARLLDM`, `ALLLDM` for allose, altrose, glucose, mannose, gulose, idose, galactose, and talose. |
-| 03C44 `ketohexoses` | D codes `MKRRDM`, `MKLRDM`, `MKRLDM`, `MKLLDM` above L mirrors `MKLLLM`, `MKRLLM`, `MKLRLM`, `MKRRLM`, in psicose, fructose, sorbose, tagatose order. |
-| 03C45 `glucose-anomers-vector`, 04C11 and 05D15 `glucose-anomers-repaired` | `ARLRDM`, pyranose, &alpha; and &beta;. C1 OH down and up, respectively. |
-| 04C5 `classify-two-sugars` | Preserve unspecified configuration in the aldopentose and ketohexose. The separate 03C47 carbonyl comparison now shows verified D-glyceraldehyde (`ADM`) and dihydroxyacetone (`MKM`) in Ferrum. |
-| 04B15-16 `maltose-formation-atom-map`, `maltose-hydrolysis-atom-map` | Left &alpha;- and right &beta;-D-glucopyranose (`ARLRDM`), &beta;-maltose and water. Preserve the atom trace and reducing-end anomer. |
-| 04C27-29 `openstax-3.4`, `glucose-isomer-evidence`, `openstax-3.6` | Open-chain `ADM` twice, `MKM`, `ARRDM`, `ARLRDM` in 3.4. Compare open `ARLRDM`, `ARLLDM`, `MKLRDM` at 04C28. In 3.6 show open `ARLRDM` and both glucose pyranose anomers above &beta;-ribofuranose (`ARRDM`) and &alpha;-fructofuranose (`MKLRDM`). |
-| 04C12, 30-33, 37 `openstax-3.7` and `openstax-3.8-*` | In 3.7 combine &alpha;-glucopyranose (`ARLRDM`) and &beta;-fructofuranose (`MKLRDM`) to form sucrose and water. The free fructose anomeric OH and C6 both point down in that view. In the 3.8 crops use connected &beta;-maltose, &beta;-lactose, and sucrose. The free reducing-end glucose OH in the first two points up. |
-| 04C15, 35, 38 `openstax-3.9-amylose`, `openstax-3.9-glycogen`, `openstax-3-10` | Use &alpha;-maltotriose with a repeat bracket inside the amylose schematic. Verify the full six-residue glycogen graph with its &alpha;(1-4) and &alpha;(1-6) bonds. Use cellotetraose for four alternating &beta;(1-4) residues and keep interchain hydrogen bonds and the fiber hierarchy. |
-| 04D20-21 `quiz-A/C/D-glucose*` and 05D18, 20 `glucose-chair/haworth/fischer` | `ARLRDM`. A still needs the &beta;-D-glucopyranose <sup>4</sup>C<sub>1</sub> chair with equatorial nonhydrogen substituents. C shares the existing 05D &beta; Haworth, rendered from authored CDML coordinates. D needs open D-glucose with a terminal CH<sub>2</sub>OH label legible on the 04D card. |
-| 05C10, 15-17 `ribofuranose-numbering`, `free-pentoses*` | &beta;-D-ribofuranose (`ARRDM`) and 2-deoxy-&beta;-D-ribofuranose (verified IsoSMILES). Preserve numbering and order, with C2 and C3 OH down for ribose and C2 as CH<sub>2</sub> for deoxyribose. |
-| 03C and 05C nucleotide and nucleic-acid figures | Use the nucleotide or polymer graph where a base or phosphate is attached. Keep the 3&prime; and 5&prime; labels and phosphodiester endpoints. |
+| 02C, 03C, 04C, 04D, 05D | Ferrum produces open-chain Fischer projections, both glucose anomers, the beta chair and quiz views. The classification question keeps the two unspecified configurations. |
+| 03C29, 05C19, 10B16 | The ATP views share one orientation. The alpha, beta and gamma labels sit beside the highlighted phosphorus atoms. The base stays unnamed in the 05C identification prompt. |
+| 04E | Gly-Ala and Ala-Ser-Val run from the amino end on the left toward the carboxyl end on the right. Ferrum marks the peptide bonds in gold. |
+| 04B, 04C, 22B | Complete Haworth graphs show the glycosidic oxygen of maltose, lactose and sucrose. The reaction models distinguish the oxygen in water from the oxygen in the bridge. |
+| 04C15, 35, 38 | Maltotriose models a short stretch of amylose. A six-residue glycogen fragment marks the 1-6 bridge. The cellulose projection sits beside a model of hydrogen bonds between chains. |
+| 05C, 05D | The free pentoses use `ARRDM` and `AdRDM`. The A-G detail numbers the first ribose. Names sit beside each base in the A-G-C strand. Free sugars and bases have separate comparisons. The ester question tracks one oxygen in teal. |
+| 11C, 12B | Ferrum draws all ten glycolysis steps and both phase overviews. Ordinary open-chain structures keep the phosphate groups that the Fischer command cannot place. Consistent chain orientation makes the C3-C4 split visible in step 4. The cofactor details highlight C4 of NAD and N1 and N5 of FAD before and after reduction. |
+| 13C, 13D, 16C | Ferrum's coordination example places Mg in the chlorin ring. The absorption spectra retain their original credit. |
+| 15C, 15D | Green ring bonds distinguish three cyclic eicosanoids from two open-chain leukotrienes. Ferrum's matched PIP2, DAG and IP3 views preserve the acyl chains and highlight phosphorus. |
+| 19C | Alpha-amanitin and rifampicin use the verified molecular inputs. The photograph and bound structure remain separate evidence. |
 
-Both external code tables swap L-psicose (`MKLLLM`) and L-tagatose (`MKRRLM`). The verified
+The final pass changed 77 SVGs across 99 placements and 10 editable CDML files.
+All ten recipes ran. All 186 ordinary catalog entries retained their isomeric graphs
+through CDML and SMILES export. Every input bond appeared in both the ordinary and
+skeletal SVG checks. This allowed removal of explicit hydrogen workarounds from 11
+entries. Hydrogen atoms used in the lesson remain explicit.
+
+Review covered contact sheets of the changed figures and enlarged views of ATP, RNA,
+peptide bonds, cofactors, Calvin cycle intermediates and eicosanoids. Ferrum draws the
+atom and bond highlights. The slide recipes supply the teaching labels and arrange
+whole structures. The overview panels give context for the detailed reaction slides.
+
+The 05C antiparallel strand and 25B ABH figures are connectivity diagrams with symbols for
+whole residues. The 18B Watson-Crick contacts use the measured 1BNA coordinate frame.
+Preserve that geometry when comparing the two base pairs.
+
+Two external code tables swap L-psicose (`MKLLLM`) and L-tagatose (`MKRRLM`). The verified
 L-psicose OH sequence is left, left, left. The L-tagatose sequence is right, right, left.
-The projection, catalog, skeletal label, and stereo failures reproduced in
-[ferrum_26_12_handoff.md](ferrum_26_12_handoff.md) describe an earlier build.
-
-## Other chemistry follow-up
-
-| Placement | Requirement for a replacement |
-| --- | --- |
-| 05C21-22, 24, 29 | Keep matched ribose orientations, 2&prime; substituents, and fixed 3&prime;-O-P-O-5&prime; landmarks through the RNA traces and antiparallel DNA comparison. Preserve the surrounding content of OpenStax 3.31. [nucleic.yaml](../../../biol301/LECT05/chemistry/nucleic.yaml) |
-| 11C reaction panels and phase overviews | Preserve the Fischer relationships, highlighted bonds, and split into the C1-C3 and C4-C6 carbon sets. Reproduce the existing Ferrum-derived reaction geometry from verified inputs, and qualify the enolase panel and both published phase overviews. [respiration.yaml](../../../biol301/LECT11/chemistry/respiration.yaml) |
-| 13C5, 13D17-18, 16C33 chlorophyll | The earlier build rendered Mg outside the chlorin ring with disconnected inputs and rejected the dative-bond inputs. Qualify Mg-N coordination and configured ligand and tail centers while preserving the measured spectra and methyl/formyl detail. [light.yaml](../../../biol301/LECT13/chemistry/light.yaml) |
-| 15C38 eicosanoids | Earlier native insertion tests rejected the verified prostaglandin E<sub>1</sub>, thromboxane A<sub>2</sub>, and prostacyclin graphs with mixed tetrahedral and alkene stereochemistry. The two leukotrienes have Ferrum replacements. [lipids.yaml](../../../biol301/LECT04/chemistry/lipids.yaml) |
-| 15D14 PIP<sub>2</sub> cleavage | Use the verified PIP<sub>2</sub>, DAG, and IP<sub>3</sub> graphs. Qualify a readable skeletal layout with matched glycerol and phosphate positions and retained stereobonds. The published figure still supplies the cleavage comparison. [light.yaml](../../../biol301/LECT13/chemistry/light.yaml) |
-| 18B16 Watson-Crick contacts | Preserve the common frame and scale of the two 1BNA projections, modeled donor hydrogens, and C1&prime; attachment markers. Independently laid-out molecules change the contact geometry. |
-| 19C34, 37 &alpha;-amanitin and rifampicin | The earlier renderer rejected both verified structures. Keep the original structure panels and associated photographic and PDB evidence until the structures render. [nucleic.yaml](../../../biol301/LECT05/chemistry/nucleic.yaml) |
-| 25B19 ABH terminal sugars | Preserve the fucose-bearing H scaffold and the C2 acetamido versus hydroxyl distinction. The other residue symbols represent glycan topology. |
+The [original handoff](ferrum_26_12_handoff.md) describes an earlier build.
 
 ## Verification and limits
 
-Lint passed for 99 masters and 3,363 source slides. The inventory recorded 1,572 placements,
-979 distinct SVG paths, and zero asset problems. The credit check covered 1,442 placements
+Lint passed for 99 masters and 3,363 source slides. The inventory recorded 1,573 placements,
+996 distinct SVG paths, and zero asset problems. The credit check covered 1,443 placements
 in 73 academic and writing masters, with zero pending placements and zero stale records.
 The 130 placements in shared announcement masters were outside the credit check.
 
-Rebuilt the 14 affected ODP and PDF pairs. Independent scientific and visual reviews checked
+Before the chemistry refresh, the course team rebuilt 14 affected ODP and PDF pairs. Independent scientific and visual reviews checked
 all 23 affected pages in the rebuilt PDFs. The static review proof is
 `output/biol301_artwork_review.pdf`.
 

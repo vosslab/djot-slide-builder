@@ -50,3 +50,11 @@ x-gal:
   name: X-gal
   smiles: C1=CC(=C(C2=C1NC=C2O[C@H]3[C@@H]([C@H]([C@H]([C@H](O3)CO)O)O)O)Cl)Br
   source: https://pubchem.ncbi.nlm.nih.gov/compound/65181
+rna-ag:
+  name: 5'-phosphorylated AG RNA with a free 3'-OH
+  smiles: 'Nc1nc2c(ncn2[C@@H]2O[C@H](COP(=O)([O-])O[C@H]3[C@@H](O)[C@H](n4cnc5c(N)ncnc54)O[C@@H]3COP(=O)([O-])[O-])[C@@H](O)[C@H]2O)c(=O)[nH]1'
+  source: 'RDKit MolFromFASTA AG, flavor 3 (RNA, 5-prime phosphate), deprotonated phosphates'
+rna-agc:
+  name: 5'-phosphorylated AGC RNA with a free 3'-OH
+  smiles: 'Nc1ccn([C@@H]2O[C@H](COP(=O)([O-])O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)([O-])O[C@H]3[C@@H](O)[C@H](n4cnc5c(N)ncnc54)O[C@@H]3COP(=O)([O-])[O-])[C@@H](O)[C@H]2O)c(=O)n1'
+  source: 'RDKit MolFromFASTA AGC, flavor 3 (RNA, 5-prime phosphate), deprotonated phosphates'

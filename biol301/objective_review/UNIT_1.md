@@ -841,7 +841,7 @@ before seeing the keys.
    fatty acids with named structural evidence.
 2. Explain how dehydration forms bonds.
    **Checked.** Slide 14 has students assign water's OH and H, count ester bonds and waters, and
-   trace the starred oxygen; its reveal keys fatty-acid OH, glycerol H, and ester retention.
+   trace the oxygen highlighted in teal. The reveal identifies which atoms form water and which stay in the ester.
 3. Use starch and cellulose to explain how bond type affects molecular properties.
    **Checked.** At slide 15 students locate C1, sketch both chains, explain fiber alignment, and
    choose an answer before the key connects beta(1&#8594;4) cellulose to extended fibers and

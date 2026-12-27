@@ -2,11 +2,25 @@
 
 ### Additions and New Features
 
+- Add a [four-slide glycolysis trial](../prototype/glycolysis_motion.djot) using Ferrum 26.12
+  to track six carbons through steps 4 and 5. The [animation gallery](ANIMATION_GALLERY.md#glycolysis-steps-4-and-5)
+  links the loop and its editable reaction source.
+
 - Document the short format for Learning Objectives and Key Takeaways with a microscopy
   example and a humanizer checklist in
   [LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md](slide-specs/LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md).
 
 ### Fixes and Maintenance
+
+- Place ATP labels beside the highlighted phosphates, align glycolysis and peptide
+  structures, and use Ferrum highlights for hydrogen uptake in NAD and FAD and ring
+  bonds in eicosanoids. Label the three RNA bases directly. Retire the explicit hydrogen
+  workarounds for crowded labels and update the [drawing guide](../biol301/chemistry/README.md).
+
+- Regenerate BIOL 301 chemistry figures with Ferrum 26.12, including Haworth projections,
+  ATP, glycolysis, RNA, chlorophyll and phospholipase C. Use native highlights, check ordinary
+  renders for missing bonds, and refresh the [figure audit](active_plans/audits/biol301_illustration_review.md)
+  and course credits.
 
 - Refresh [CODE_ARCHITECTURE.md](CODE_ARCHITECTURE.md) and [FILE_STRUCTURE.md](FILE_STRUCTURE.md)
   with the speaker notes and PDF export paths, course directories, and lecture artwork recipes.

@@ -4,13 +4,13 @@ Run from the repository root with python3 -m biol301.LECT05.chemistry.nucleic.
 """
 
 import collections.abc
-import math
 import pathlib
 import xml.sax.saxutils
 
 from lxml import etree
 
 from biol301.chemistry import ferrum
+from biol301.LECT03.chemistry.carbon import atp_parts
 
 
 BIOL301 = pathlib.Path(__file__).resolve().parents[2]
@@ -64,30 +64,9 @@ def save(name: str, title: str, description: str, width: int, height: int, body:
 	)
 
 
-def atom_points(key: str) -> list[tuple[float, float]]:
-	"""Read the native atom locations in source atom order."""
-	cdml = etree.fromstring(ferrum.molecule_cdml(key))
-	points = cdml.findall(f".//{ferrum.CDML}atom/{ferrum.CDML}point")
-	result = [(float(point.attrib["x"]), float(point.attrib["y"])) for point in points]
-	return result
-
-
-def halo(x: float, y: float, radius: float, color: str) -> str:
-	"""Mark a region while keeping the native molecule intact."""
-	return f'<circle cx="{x}" cy="{y}" r="{radius}" fill="{color}"/>'
-
-
 def diagram(key: str, atom_indexes: tuple[int, ...]) -> etree._Element:
-	"""Mark substituent atoms without adjusting the Ferrum bond geometry."""
-	root = etree.fromstring(ferrum.molecule(key, skeletal=not atom_indexes))
-	if atom_indexes:
-		points = atom_points(key)
-		underlay = etree.Element(f"{SVG}g")
-		for index in atom_indexes:
-			x, y = points[index]
-			underlay.append(etree.fromstring(halo(x, y, 9, "#ECB6D1")))
-		root.insert(0, underlay)
-	return root
+	marks = tuple((index, "#ECB6D1") for index in atom_indexes)
+	return etree.fromstring(ferrum.molecule(key, skeletal=not atom_indexes, atoms=marks))
 
 
 def matched_panels(roots: list[etree._Element]) -> collections.abc.Iterator[str]:
@@ -122,48 +101,49 @@ def grid(name: str, title: str, description: str, rows: tuple[tuple[Card, ...], 
 	save(name, title, description, width, height, body)
 
 
-def molecule_with_halos(key: str, marks: list[str]) -> str:
-	"""Compose the selected molecular regions behind the native bond strokes."""
-	root = etree.fromstring(ferrum.molecule(key))
-	underlay = etree.fromstring(f'<g xmlns="{SVG[1:-1]}">{"".join(marks)}</g>')
-	root.insert(0, underlay)
-	svg = etree.tostring(root, encoding="unicode")
-	return svg
-
-
 def nucleotide_components() -> None:
 	"""Keep the three color-coded nucleotide components in the comparison prompt."""
-	points = atom_points("dcmp")
-	marks = []
-	for indexes, color in (
+	groups = (
 		((15, 16, 17, 18), "#FFECCC"),
-		((0, 1, 2, 3, 4), "#CCFFF5"),
-		((5, 6, 7, 8, 9, 10), "#CEEBFD"),
-	):
-		x = sum(points[i][0] for i in indexes) / len(indexes)
-		y = sum(points[i][1] for i in indexes) / len(indexes)
-		radius = max(math.hypot(points[i][0] - x, points[i][1] - y) for i in indexes) + 5
-		marks.append(halo(x, y, radius, color))
-	svg = molecule_with_halos("dcmp", marks)
+		((0, 1, 2, 3, 4, 13, 14, 19), "#CCFFF5"),
+		((5, 6, 7, 8, 9, 10, 11, 12), "#CEEBFD"),
+	)
+	marks = tuple((index, color) for indexes, color in groups for index in indexes)
+	svg = ferrum.molecule("dcmp", atoms=marks)
 	save("nucleotide-components-ferrum", "A nucleotide with one phosphate",
 		"2-Deoxycytidine 5-prime monophosphate. Gold marks phosphate, green marks "
 		"deoxyribose and blue marks cytosine.", 780, 399,
 		[ferrum.panel(svg, 27, 20, 726, 359)])
 
 
+def rna_traces() -> None:
+	"""Show the complete strand and then its first phosphodiester bond."""
+	gold, teal = "#ffd580", "#86e0ca"
+	strand = ferrum.molecule("rna-agc", skeletal=True, direction=(42, 5),
+		standard={"line_width": "1.85", "font_size": "18", "bond_width": "7"},
+		atoms=tuple((i, gold) for i in (10, 33, 55)))
+	save("rna-three-unit-trace", "Three linked RNA nucleotides",
+		"Adenine, guanine and cytosine from left to right. Gold marks each phosphorus.", 790, 580,
+		[ferrum.panel(strand, 9, 7, 772, 565), label(126, 560, "Adenine", 31, 600),
+			label(515, 59, "Guanine", 31, 600), label(667, 560, "Cytosine", 31, 600)])
+	bridge = ferrum.molecule("rna-ag", atoms=((35, gold), (40, gold), (16, teal), (13, teal), (12, teal)))
+	root = etree.fromstring(bridge.encode())
+	# Positions are offsets from the five sugar carbons in the native layout.
+	atoms = etree.fromstring(ferrum.molecule_cdml("rna-ag").encode()).findall(".//{*}atom/{*}point")
+	for n, (index, dx, dy) in enumerate(((20, -16, 12), (18, 6, 19), (17, -4, -11),
+		(32, -17, 10), (33, 0, -10)), 1):
+		x, y = (float(atoms[index].get(axis)) for axis in ("x", "y"))
+		root.append(etree.fromstring(label(x+dx, y+dy, f"{n}\u2032", 12, 700).encode()))
+	save("rna-phosphodiester-trace", "Trace the A-G linkage",
+		"Gold marks the terminal phosphate and free hydroxyl. Green marks the O-P-O bridge.", 840, 520,
+		[ferrum.panel(etree.tostring(root, encoding="unicode"), 5, 5, 830, 510)])
+
+
 def atp_reference() -> None:
 	"""Mark the three ATP phosphates in order from the ribose attachment."""
-	points = atom_points("atp")
-	colors = ("#A7D9DE", "#F8C77D", "#CDACE1")
-	marks = [halo(*points[index], 10, color) for index, color in zip((16, 20, 24), colors, strict=True)]
-	svg = molecule_with_halos("atp", marks)
-	body = [ferrum.panel(svg, 12, 52, 776, 309), label(325, 35, "Ribose", 26, 700)]
-	for center, color, name in zip((133, 400, 667), colors,
-		("\u03b1  Alpha", "\u03b2  Beta", "\u03b3  Gamma"), strict=True):
-		body.extend((halo(center - 76, 391, 11, color), label(center + 7, 399, name, 27, 700)))
 	save("atp-ferrum", "Adenosine triphosphate",
 		"The alpha, beta and gamma phosphates are marked in order from the ribose attachment.",
-		800, 424, body)
+		910, 386, atp_parts(identify_base=False))
 
 
 def x_gal() -> None:
@@ -187,8 +167,13 @@ def main() -> None:
 		"Magenta marks the N6 and N2 methyl groups of adenine and guanine, "
 		"and the C5 methyl and hydroxymethyl groups of cytosine.", MODIFICATIONS, cell=330)
 	nucleotide_components()
+	rna_traces()
 	atp_reference()
 	x_gal()
+	transcription = BIOL301 / "LECT19/djot/assets/lect19c-rna_transcription"
+	for key in ("alpha-amanitin", "rifampicin"):
+		(transcription / f"{key}.drawn.svg").write_text(ferrum.molecule(key, skeletal=True))
+
 
 
 if __name__ == "__main__":

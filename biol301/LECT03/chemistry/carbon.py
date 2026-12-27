@@ -53,11 +53,8 @@ def grid(
 		top, bottom = 56 if header else 10, 55 if footer else 12
 		if header:
 			parts.append(label(x + cell_w / 2, y + 36, header, bold=True))
-		mol = molecule(key, expanded=expanded, skeletal=not expanded)
-		if marks:
-			points = atom_points(key)
-			ink = "".join(disc(points[index], 12, "#fadd91") for index in marks[key])
-			mol = with_highlights(key, ink, expanded=expanded)
+		atoms = tuple((index, "#fadd91") for index in marks[key]) if marks else ()
+		mol = molecule(key, expanded=expanded, skeletal=not expanded, atoms=atoms)
 		parts.append(
 			panel(
 				mol,
@@ -243,37 +240,36 @@ def notebook() -> None:
 	)
 
 
-def with_highlights(key: str, underlay: str, *, expanded: bool = False) -> str:
-
-	svg = etree.fromstring(molecule(key, expanded=expanded, skeletal=not expanded).encode())
-	marks = etree.fromstring(f'<g xmlns="http://www.w3.org/2000/svg">{underlay}</g>'.encode())
-	svg.insert(0, marks)
-	return etree.tostring(svg, encoding="unicode")
-
-
 def atom_points(key: str) -> list[tuple[float, float]]:
 
 	root = etree.fromstring(molecule_cdml(key).encode())
 	return [(float(p.get("x")), float(p.get("y"))) for p in root.findall(f".//{CDML}atom/{CDML}point")]
 
 
-def disc(xy: tuple[float, float], radius: float, color: str) -> str:
-	return f'<circle cx="{xy[0]}" cy="{xy[1]}" r="{radius}" fill="{color}"/>'
+def atp_parts(*, identify_base: bool) -> list[str]:
+	"""Keep ribose level and put each phosphate name beside its highlighted P."""
+	svg = molecule("atp", skeletal=True, direction=(6, 14),
+		standard={"line_width": "1.6", "font_size": "16", "bond_width": "7"},
+		atoms=((16, "#a7d9de"), (20, "#f8c77d"), (24, "#cdace1")))
+	parts = [panel(svg, 12, 10, 696, 365), label(342, 169, "Ribose", 29)]
+	if identify_base:
+		parts.append(label(133, 315, "Adenine", 29))
+	for y, symbol, name, position, color in (
+		(70, "\u03b3", "Gamma", "Terminal", "#653c82"),
+		(174, "\u03b2", "Beta", "Middle", "#874500"),
+		(268, "\u03b1", "Alpha", "First", "#005968"),
+	):
+		word = position if identify_base else name
+		parts.append(label(808, y+9, f"{symbol}   {word}", 29, color, bold=True))
+	return parts
 
 
 def teaching_details() -> None:
 
-	points = atom_points("glycine-condensation")
-
-	def group_background(indices: list[int], color: str) -> str:
-		route = " ".join(f"{points[i][0]},{points[i][1]}" for i in indices)
-		return (
-			f'<polyline points="{route}" fill="none" stroke="{color}" stroke-width="23" '
-			'stroke-linecap="round" stroke-linejoin="round"/>'
-		)
-
-	highlight = group_background([0, 1, 2], "#f8ab9a") + group_background([5, 4, 6, 7], "#ffdb75")
-	svg = with_highlights("glycine-condensation", highlight, expanded=True)
+	amino = ((0, 1), (1, 2))
+	carboxyl = ((4, 5), (4, 6), (6, 7))
+	marks = tuple((i, j, "#f8ab9a") for i, j in amino) + tuple((i, j, "#ffdb75") for i, j in carboxyl)
+	svg = molecule("glycine-condensation", expanded=True, bonds=marks)
 	save(
 		"amino-acid-groups",
 		"Two groups in glycine",
@@ -312,23 +308,12 @@ def teaching_details() -> None:
 		parts,
 	)
 
-	points = atom_points("atp")
-	cdml = etree.fromstring(molecule_cdml("atp").encode())
-	phos = [i for i, a in enumerate(cdml.findall(f".//{CDML}atom")) if a.get("name") == "P"]
-	colors = ["#a7d9de", "#f8c77d", "#cdace1"]
-	highlight = "".join(disc(points[i], 11, c) for i, c in zip(phos, colors))
-	svg = with_highlights("atp", highlight)
-	parts = [panel(svg, 12, 50, 876, 350), label(110, 434, "Adenine", 27), label(365, 45, "Ribose", 27)]
-	for x, c, word in zip(
-		[174, 443, 712], colors, ["\u03b1  First", "\u03b2  Middle", "\u03b3  Terminal"]
-	):
-		parts.extend([disc((x - 92, 482), 13, c), label(x, 491, word, 27)])
 	save(
 		"atp-structure",
 		"Adenosine triphosphate, ATP\u2074\u207b",
 		"Adenine joins ribose. From ribose outward, alpha, beta and gamma are the three phosphates.",
-		(900, 515),
-		parts,
+		(910, 386),
+		atp_parts(identify_base=True),
 	)
 
 

@@ -1,6 +1,6 @@
 # Sugar codes encode Fischer configurations. Ring and anomer select a cyclic form.
 # Source structures independently verify each identity. Oligosaccharide entries specify whole molecules.
-# The two source code tables swap the L-psicose and L-tagatose names.
+# Use the Fischer stereocenters to distinguish the L-psicose and L-tagatose codes.
 # Biology-problems also swaps the D pair. Codes below follow the verified Fischer configurations.
 d_allose_open:
   name: 'Open-chain D-allose'
@@ -143,6 +143,7 @@ beta_d_2_deoxyribofuranose:
   name: '2-deoxy-beta-D-ribofuranose'
   smiles: 'OC[C@H]1O[C@@H](O)C[C@@H]1O'
   source: 'PubChem:439576'
+  sugar_code: 'AdRDM'
   ring: 'furanose'
   anomer: 'beta'
 beta_maltose:
@@ -181,3 +182,13 @@ glyceraldehyde_unspecified:
   name: 'Glyceraldehyde (stereochemistry unspecified)'
   smiles: 'O=CC(O)CO'
   source: 'PubChem:751'
+
+glycogen_six:
+  name: Six glucose residues with an alpha(1-6) branch
+  source: 'Ferrum 26.12 examples/structures/glycogen_branch.smi'
+  smiles: 'OC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O[C@H]3[C@H](O)[C@@H](O)[C@@H](OC[C@H]4O[C@H](O[C@H]5[C@H](O)[C@@H](O)[C@@H](O)O[C@@H]5CO)[C@H](O)[C@@H](O)[C@@H]4O[C@H]6O[C@H](CO)[C@@H](O)[C@H](O)[C@H]6O)O[C@@H]3CO)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O'
+
+beta_cellotetraose:
+  name: Cellotetraose with the reducing end shown as beta
+  source: 'CHEBI:62974, beta reducing end selected for this illustration'
+  smiles: 'OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O[C@H]3[C@H](O)[C@@H](O)[C@H](O[C@H]4[C@H](O)[C@@H](O)[C@H](O)O[C@@H]4CO)O[C@@H]3CO)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O'

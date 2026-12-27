@@ -1,7 +1,6 @@
 """Rebuild lipid and odorant figures from verified whole-molecule Ferrum exports."""
 
 import pathlib
-import subprocess
 import xml.sax.saxutils
 
 import lxml.etree as etree
@@ -70,12 +69,8 @@ def labelled_molecule(key: str, marks: list[tuple[list[int] | tuple[int, ...], s
 	for indices, text in marks:
 		x = sum(points[i][0] for i in indices) / len(indices)
 		y = sum(points[i][1] for i in indices) / len(indices)
-		if text:
-			annotation = label(x, y + 5, text, 16, '#176568')
-			svg.append(etree.fromstring(annotation.encode()))
-		else:
-			circle = etree.Element(f'{SVG}circle', cx=str(x), cy=str(y), r='12', fill='#bde8dc')
-			svg.insert(0, circle)
+		annotation = label(x, y + 5, text, 16, '#176568')
+		svg.append(etree.fromstring(annotation.encode()))
 	return etree.tostring(svg, encoding='unicode')
 
 
@@ -126,7 +121,7 @@ def fatty_acids() -> None:
 		('oleic-acid', 'Oleic acid   \u00b7   cis'),
 		('elaidic-acid', 'Elaidic acid   \u00b7   trans')])
 	key = 'alpha-linolenic-acid'
-	svg = labelled_molecule(key, [([i], '') for i in range(4)])
+	svg = ferrum.molecule(key, skeletal=True, atoms=tuple((i, '#86e4ce') for i in range(4)))
 	save(LIPIDS / 'omega3-end-clear.drawn.svg', 'Count from the omega end of alpha-linolenic acid', 870, 465,
 		[ferrum.panel(svg, 35, 18, 800, 355), label(435, 411, 'Count the four marked carbons from the methyl end.'),
 		label(435, 447, 'The first double bond joins carbons 3 and 4.', 25, '#176568')])
@@ -141,11 +136,7 @@ def ester_connections(esters: tuple[tuple[int, ...], ...]) -> None:
 	y = [float(point.get('y')) for point in region]
 	left, top = min(x) - 36, min(y) - 30
 	width, height = max(x) - left + 36, max(y) - top + 30
-	overview = etree.fromstring(summary.tripalmitin().encode())
-	for oxygen, _, _ in esters:
-		point = points[oxygen]
-		circle = etree.Element(SVG + 'circle', cx=point.get('x'), cy=point.get('y'), r='14', fill='#bde8dc')
-		overview.insert(0, circle)
+	overview = etree.fromstring(summary.tripalmitin(tuple(e[0] for e in esters)).encode())
 	detail = etree.fromstring(etree.tostring(overview))
 	etree.SubElement(overview, SVG + 'rect', x=str(left), y=str(top), width=str(width), height=str(height),
 		fill='none', stroke='#176568', attrib={'stroke-width': '5'})
@@ -169,8 +160,7 @@ def triglycerides() -> None:
 	smiles = CATALOG['tripalmitin']['smiles']
 	graph = Chem.MolFromSmiles(smiles)
 	esters = graph.GetSubstructMatches(Chem.MolFromSmarts('[O;X2]-C(=O)'))
-	marks = [([oxygen], '') for oxygen, _, _ in esters]
-	tripalmitin = labelled_molecule('tripalmitin', marks)
+	tripalmitin = summary.tripalmitin(tuple(e[0] for e in esters))
 	ester_connections(esters)
 	parts = [structure('glycerol', 36, 18, 258, 140), label(165, 194, 'Glycerol'),
 		label(165, 244, '+', 42), structure('palmitic-acid', 14, 267, 310, 88), label(170, 398, '3 palmitic acids'),
@@ -206,24 +196,10 @@ def phospholipid() -> None:
 	graph = Chem.MolFromSmiles(smiles)
 	phosphate = next(atom.GetIdx() for atom in graph.GetAtoms() if atom.GetSymbol() == 'P')
 	cis = next(bond for bond in graph.GetBonds() if bond.GetStereo() == Chem.BondStereo.STEREOZ)
-	cdml = etree.fromstring(ferrum.molecule_cdml('popc').encode())
-	atoms = list(cdml.iter(ferrum.CDML + 'atom'))
-	ends = {atoms[i].attrib['id'] for i in (cis.GetBeginAtomIdx(), cis.GetEndAtomIdx())}
-	cis_id = next(bond.attrib['id'] for bond in cdml.iter(ferrum.CDML + 'bond')
-		if {bond.get('start'), bond.get('end')} == ends)
-	phosphate_id = atoms[phosphate].attrib['id']
-	# The insertion keeps the two tails spread wide. Set ink for its slide scale.
-	cdml.insert(0, etree.Element(ferrum.CDML + 'standard', font_size='23',
-		line_width='4', bond_width='8', wedge_width='12'))
-	cli = str(ferrum.FERRUM / 'build/bin/ferrum')
-	document = etree.tostring(cdml)
-	subprocess.run([cli, 'validate', '-'], input=document, check=True, stdout=subprocess.PIPE)
-	result = subprocess.run([cli, 'render', '-', '--skeletal',
-		'--highlight-atom', f'{phosphate_id}=B5E8DF', '--highlight-bond', f'{cis_id}=FFDEA1',
-		'--to', 'svg', '-o', '-'], input=document, check=True, stdout=subprocess.PIPE)
-	svg = etree.fromstring(result.stdout)
-	left, top, width, height = ferrum._bounds(svg)
-	svg.attrib.update({'viewBox': f'{left} {top} {width} {height}', 'width': str(width), 'height': str(height)})
+	result = ferrum.molecule('popc', skeletal=True,
+		standard={'font_size': '23', 'line_width': '4', 'bond_width': '8', 'wedge_width': '12'},
+		atoms=((phosphate, 'B5E8DF'),), bonds=((cis.GetBeginAtomIdx(), cis.GetEndAtomIdx(), 'FFDEA1'),))
+	svg = etree.fromstring(result.encode())
 	title = etree.Element(SVG + 'title')
 	title.text = 'Phosphatidylcholine with phosphate and the cis double bond highlighted'
 	svg.insert(0, title)
@@ -265,14 +241,25 @@ def reception() -> None:
 			root.replace(old, native)
 		path.write_bytes(etree.tostring(root, encoding='ascii'))
 
-	# Keep the other three authored structures while native mixed-stereo
-	# insertion for their lipid side chains is under review.
-	path = SIGNALS / 'recording/steroid-13-eicosanoids.drawn.svg'
-	root = etree.parse(str(path)).getroot()
-	molecules = root.findall(SVG + 'g')
-	for index, key, x, y in [(2, 'ltb4', 763, 31), (4, 'lte4', 403, 250)]:
-		root.replace(molecules[index], etree.fromstring(structure(key, x, y, 304, 139).encode()))
-	path.write_bytes(etree.tostring(root, encoding='ascii'))
+
+def eicosanoids() -> None:
+	"""Compare three ring-containing lipids with two open-chain leukotrienes."""
+	parts = []
+	for row, compounds in enumerate((
+		(('pge1', 'Prostaglandin E\u2081'), ('txa2', 'Thromboxane A\u2082'), ('pgi2', 'Prostacyclin')),
+		(('ltb4', 'Leukotriene B\u2084'), ('lte4', 'Leukotriene E\u2084')),
+	)):
+		width = 1200 / len(compounds)
+		for col, (key, name) in enumerate(compounds):
+			x, y = col * width, row * 266
+			graph = Chem.MolFromSmiles(CATALOG[key]['smiles'])
+			rings = tuple((b.GetBeginAtomIdx(), b.GetEndAtomIdx(), '#91dfcf')
+				for b in graph.GetBonds() if b.IsInRing())
+			svg = ferrum.molecule(key, skeletal=True, bonds=rings,
+				standard={'line_width': '2.7', 'font_size': '20', 'bond_width': '8'})
+			parts.extend([ferrum.panel(svg, x+16, y+7, width-32, 202), label(x+width/2, y+247, name, 29)])
+	save(SIGNALS / 'recording/steroid-13-eicosanoids.drawn.svg',
+		'Ring bonds in green above two open-chain leukotrienes', 1200, 529, parts)
 
 
 if __name__ == '__main__':
@@ -282,4 +269,5 @@ if __name__ == '__main__':
 	triglycerides()
 	phospholipid()
 	reception()
+	eicosanoids()
 	odorants()

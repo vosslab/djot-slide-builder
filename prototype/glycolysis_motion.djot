@@ -1,0 +1,59 @@
+color-theme: genetics
+
+=== layout: one-panel
+
+# Where Does Aldolase Cut?
+
+@body
+
+![Fructose 1,6-bisphosphate has six carbons in a chain, with a phosphate at each end.](assets/glycolysis_motion/fructose.drawn.svg)
+
+Mark one bond to make two three-carbon sugars. Predict how many phosphates each will keep.
+
+@speaker-notes
+
+Count the carbons from left to right. Give everyone time to mark the cut and write a phosphate count for each product. Ask for a reason before showing the split.
+
+=== layout: one-panel
+
+# Which Sugar Has a C=O in the Middle?
+
+@body
+
+![The left sugar has a C=O on its middle carbon. The right sugar has a C=O at one end. Each has one phosphate.](assets/glycolysis_motion/split.drawn.svg)
+
+Step 4 gives DHAP on the left and GAP on the right. Trace each chain from its phosphate.
+
+@speaker-notes
+
+Aldolase cuts between carbons 3 and 4. The first three carbons form dihydroxyacetone phosphate (DHAP). The other three form glyceraldehyde 3-phosphate (GAP). Ask students to locate each carbonyl, the carbon double-bonded to oxygen. Which sugar needs to change before both can enter step 6?
+
+=== layout: one-panel
+
+# Follow the Double Bond to Oxygen
+
+@body
+
+![Aldolase splits the six-carbon sugar. The C=O in DHAP shifts from the middle to the end. The other GAP turns to match it.](assets/glycolysis_motion/glycolysis.animated.gif)
+
+Watch the left sugar after the split. Which carbon now has the C=O?
+
+@speaker-notes
+
+Gold tracks carbons 1 through 3. Teal tracks carbons 4 through 6. In step 5, triose phosphate isomerase changes DHAP into GAP. The C=O shifts from the middle to the end farthest from phosphate. The right molecule turns only to help compare the products.
+
+This loop shows net bond changes. The enzyme, intermediate steps and three-dimensional arrangement are omitted. The hydrogen motion accounts for atoms across the reaction. It does not show how the enzyme transfers protons.
+
+=== layout: one-panel
+
+# Two GAP Molecules Enter Step 6
+
+@body
+
+![Both GAP structures face the same way. Each has three carbons, a phosphate at one end and a C=O at the other.](assets/glycolysis_motion/two-gap.drawn.svg)
+
+One GAP yields 2 ATP in the payoff phase. How many ATP does one glucose yield before and after subtracting the 2 ATP invested?
+
+@speaker-notes
+
+Have students write both numbers. Two GAP molecules produce 4 ATP in the payoff phase. Subtract the 2 ATP used earlier for a net gain of 2 ATP per glucose in glycolysis.

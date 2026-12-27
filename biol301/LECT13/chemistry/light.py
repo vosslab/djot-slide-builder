@@ -1,9 +1,14 @@
 """Rebuild Ferrum structures in BIOL 301 photosynthesis and signaling figures."""
 
+import os
 import pathlib
+import subprocess
+import sys
+import tempfile
 
 import lxml.etree as etree
 import PIL.Image
+import yaml
 
 from biol301.chemistry import ferrum
 
@@ -26,21 +31,21 @@ def atom_positions(key: str, *, expanded: bool = False) -> list[tuple[float, flo
 def highlighted(
 	key: str, indices: tuple[int, ...], fill: str, *, expanded: bool = False, numbers: bool = False,
 ) -> str:
-	"""Place teaching callouts behind the original atom glyphs."""
+	"""Use native highlights. Add carbon numbers only for the Calvin cycle comparison."""
+	marks = tuple((i, fill) for i in indices)
+	svg = ferrum.molecule(key, expanded=expanded, atoms=marks)
+	if not numbers:
+		return svg
 	positions = atom_positions(key, expanded=expanded)
-	root = etree.fromstring(ferrum.molecule(key, expanded=expanded).encode())
-	markers = etree.Element(f'{SVG}g')
-	root.insert(0, markers)
+	root = etree.fromstring(svg.encode())
 	for number, index in enumerate(indices, 1):
 		x, y = positions[index]
-		etree.SubElement(markers, f'{SVG}circle', cx=str(x), cy=str(y), r='8', fill=fill)
-		if numbers:
-			dx = 14 if number == 1 else -3
-			label = etree.SubElement(
-				markers, f'{SVG}text', x=str(x + dx), y=str(y + 17),
-				**{'text-anchor': 'middle', 'font-size': '10', 'font-weight': '700', 'fill': '#003366'},
-			)
-			label.text = f'C{number}'
+		dx = 14 if number == 1 else -3
+		label = etree.SubElement(
+			root, f'{SVG}text', x=str(x + dx), y=str(y + 17),
+			**{'text-anchor': 'middle', 'font-size': '10', 'font-weight': '700', 'fill': '#003366'},
+		)
+		label.text = f'C{number}'
 	return etree.tostring(root, encoding='unicode')
 
 
@@ -66,11 +71,8 @@ def pigment_spectra() -> None:
 		'Cropped from the original figure. CC BY-NC-SA 4.0. Access for free at openstax.org.'
 	)
 	with PIL.Image.open(source) as original:
-		for name, box in (
-			('openstax-8-14-chlorophyll-ab.jpg', (8, 104, 568, 553)),
-			('openstax-8-14-spectra-panel.jpg', (584, 12, 1170, 859)),
-		):
-			original.crop(box).save(PIGMENTS / name, quality=95, subsampling=0, comment=credit.encode())
+		plot = original.crop((584, 12, 1170, 859))
+		plot.save(PIGMENTS / 'openstax-8-14-spectra-panel.jpg', quality=95, subsampling=0, comment=credit.encode())
 
 	structure = ferrum.molecule('beta-carotene', skeletal=True)
 	content = (
@@ -131,7 +133,57 @@ def routes() -> None:
 	tree.write(str(path), encoding='ascii')
 
 
+def chlorophyll(output: pathlib.Path) -> None:
+	"""Ferrum's coordination example places Mg and draws the four dashed Mg-N contacts."""
+	subprocess.run(["cargo", "run", "--release", "--locked", "-p", "ferrum-api", "--example",
+		"coordination_chlorophyll", "--", str(ferrum.FERRUM / "build/runtime/python/.dylibs/libferrum_chem.dylib"),
+		str(output)], cwd=ferrum.FERRUM / "packages/ferrum-rust", check=True)
+	rows = []
+	for index, (species, group) in enumerate((("a", "CH&#8323;"), ("b", "CHO"))):
+		svg = ferrum.cropped(etree.parse(output / f"chlorophyll_{species}.svg").getroot())
+		if species == "a":
+			(PIGMENTS / "chlorophyll-a.drawn.svg").write_text(svg)
+		y = index * 350
+		rows.append(ferrum.panel(svg, 24, y + 54, 562, 286))
+		rows.append(f'<text x="10" y="{y+35}" fill="#17374b" font-size="29" font-weight="bold">'
+			f'{species.upper()}   Chlorophyll {species}   &#183;   {group}</text>')
+	(PIGMENTS / "chlorophyll-ab.drawn.svg").write_text(
+		figure(612, 700, "Chlorophyll a and b with coordinated magnesium", "".join(rows)))
+
+
+def phosphoinositides(output: pathlib.Path) -> None:
+	"""Keep every shared atom in Ferrum's matched parent and product geometries."""
+	example = ferrum.FERRUM / "examples/structures/phosphoinositide"
+	source = yaml.safe_load((example / "source.yaml").read_text())["structures"]
+	catalog = yaml.safe_load(pathlib.Path(__file__).with_suffix(".yaml").read_text())
+	subprocess.run([sys.executable, str(example / "generate_matched_views.py"), "--output-dir", str(output)],
+		env={**os.environ, "PYTHONPATH": str(ferrum.FERRUM / "build/runtime/python")}, check=True)
+	parts = []
+	for name, key, title, x, width, marks in (
+		("pip2_18_0_20_4", "pip2-18-0-20-4", "PIP&#8322;", 0, 480, (24, 36, 41)),
+		("dag_18_0_20_4", "dag-18-0-20-4", "DAG", 596, 480, ()),
+		("ip3_145", "inositol-145-trisphosphate", "IP&#8323;", 1135, 254, (7, 13, 18)),
+	):
+		if catalog[key]["smiles"] != source[name]["smiles"]:
+			raise ValueError(f"Check Ferrum's matched molecule against the catalog for {key}")
+		doc = (output / f"{name}.cdml").read_text()
+		svg = ferrum.render(doc, skeletal=True, atoms=tuple((i, "ffd079") for i in marks))
+		parts.append(ferrum.panel(svg, x+4, 64, width-8, 500))
+		parts.append(f'<text x="{x+width/2}" y="44">{title}</text>')
+	parts.extend(['<text x="536" y="273">PLC</text><text x="536" y="332" font-size="72">&#8594;</text>',
+		'<text x="1104" y="318" font-size="55">+</text>',
+		'<text x="830" y="620">Stays in the membrane</text><text x="1260" y="620">Enters cytosol</text>'])
+	content = '<g fill="#17374b" text-anchor="middle" font-size="33">' + "".join(parts) + '</g>'
+	(SIGNALING / "pip2-cleavage.drawn.svg").write_text(
+		figure(1410, 638, "Phospholipase C cleaves PIP2. Gold marks the phosphorus atoms.", content))
+
+
 def main() -> None:
+	scratch = COURSE.parent / "_temp"
+	scratch.mkdir(exist_ok=True)
+	with tempfile.TemporaryDirectory(dir=scratch) as directory:
+		phosphoinositides(pathlib.Path(directory))
+		chlorophyll(pathlib.Path(directory))
 	reduction()
 	routes()
 	nucleotides()

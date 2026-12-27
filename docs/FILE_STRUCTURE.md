@@ -42,6 +42,7 @@ biol301/LECT04/
 +- chemistry/
 |  +- lipids.py
 |  +- lipids.yaml
+|  +- sugars.py
 |  `- sugars.yaml
 `- djot/
    +- lect04a-2027_biol301_announcements.djot
@@ -145,4 +146,4 @@ inputs, so check their purpose before cleaning a working directory.
 - Follow [../tools/TOOLS_README.md](../tools/TOOLS_README.md) for standalone utilities and
   [../devel/DEVEL_README.md](../devel/DEVEL_README.md) for repository maintenance.
 - Put slide authoring rules in [slide-specs/](slide-specs/) and project references in
-  [../docs/](../docs/). Record user-facing changes in [CHANGELOG.md](CHANGELOG.md).
+  [docs/](.). Record user-facing changes in [CHANGELOG.md](CHANGELOG.md).

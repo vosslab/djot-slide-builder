@@ -3,10 +3,9 @@
 Use the [scientific illustration standard](../../docs/slide-specs/SCIENTIFIC_ILLUSTRATION_STANDARD.md)
 when drawing or reviewing figures.
 
-Lecture 04's phosphatidylcholine figure uses Ferrum's skeletal render and static atom and bond
-highlights for phosphate and the cis double bond. The ATP recipe still overlays circles on the
-three phosphorus atoms and explains their colors in the legend. Verify the native atom highlights
-and legend at slide size before replacing those circles.
+Ferrum owns the chemical drawing, including highlights. Use the recipe for each
+lecture to arrange whole structures, captions, legends and reaction arrows. For
+example, the ATP labels sit beside the phosphorus atoms that Ferrum highlights.
 
 Each YAML entry gives a unique key, molecule name, isomeric SMILES and identity source.
 The SMILES specifies the protonation state, anomer and stereoisomer used in the figure.
@@ -19,7 +18,7 @@ Run figure recipes from the slide repository root with its Python environment.
 The local Ferrum 26.12 build supplies `build/bin/ferrum` and the matching
 `build/runtime/python/ferrum_chem` extension. Set `FERRUM_ROOT` for a build outside
 `~/nsh/RUST/ferrum-chemical-forge`. The Python version must match the extension.
-The figure environment also uses PyYAML, RDKit, NumPy, fontTools and lxml.
+The figure environment also uses PyYAML, RDKit, Pillow, fontTools and lxml.
 
 ```python
 from biol301.chemistry.ferrum import molecule, molecule_cdml, panel
@@ -32,11 +31,29 @@ editable = molecule_cdml("acetic-acid")
 - `molecule` returns a standalone SVG with intrinsic width, height and a padded ink crop.
 - `panel` places this SVG's contents inside a rectangle using translation and uniform scale.
 - Ordinary structures label carbons and show heteroatom hydrogens. `expanded=True` also
-  shows carbon hydrogen counts. Literal hydrogen atoms in the source get their own bonds.
-- `skeletal=True` uses a small native CDML carbon font at unmarked vertices. It retains
-  full labels on charged and isotopic carbons and carbons bonded to a drawn H. Molecules with
-  directed stereobonds retain the ordinary presentation to preserve native wedge and hash
-  strokes. Check junctions and multiple bonds at final display size.
+  shows hydrogen counts on internal and terminal carbons.
+  Use a bonded `[H]` when the hydrogen itself is part of the lesson.
+- `skeletal=True` requests Ferrum's `--skeletal` mode. Use `atoms` and `bonds` for native
+  highlights. The helper resolves zero-based positions in the input document to Ferrum IDs
+  for `render --highlight-atom` and `--highlight-bond`.
+- For a reaction, use `direction=(start, end)` to orient two atoms from left to right.
+  The helper rotates the full Ferrum layout before rendering. Use `standard` for CDML
+  settings such as `line_width`, `bond_width` and `font_size`. Check the assembled figure
+  at teaching size, especially the gaps between glyphs and bonds.
+
+## Sugar projections
+
+Run `source source_me.sh && python3 -m biol301.LECT04.chemistry.sugars`.
+For a single ring, pass the sugar code, ring and anomer separately. For example,
+`ferrum haworth --sugar-code ARLRDM --ring pyranose --anomer beta --cdml` gives
+editable beta-D-glucopyranose. The code for 2-deoxy-D-ribose is `AdRDM`.
+For a linked sugar use one complete stereochemical graph. Specify the reducing
+end when the projection requires it. Use `fischer` for the open chain and
+`chair` for the chair view. Keep the drawing in its native projection.
+
+To check an editable ring, export the CDML with `ferrum convert ring.cdml --to smiles -o -`
+and again with `--to sdf_v2000`. Compare the two molecular graphs to the catalog, including
+each stereocenter. Inspect the front edge, substituent orientations and bridge positions.
 
 ## Lecture recipes and molecule catalogs
 
@@ -49,7 +66,7 @@ The shared helper reads all lecture catalogs, so the same molecule key works acr
 | --- | --- |
 | [LECT02](../LECT02/chemistry/) | Elements and bonding |
 | [LECT03](../LECT03/chemistry/) | Carbon chemistry and functional groups |
-| [LECT04](../LECT04/chemistry/) | Sugar catalog, lipids and amino acids |
+| [LECT04](../LECT04/chemistry/) | Sugar projections, lipids and amino acids |
 | [LECT05](../LECT05/chemistry/) | Macromolecule summary and nucleic acids |
 | [LECT11](../LECT11/chemistry/) | Enzymes, glycolysis and respiration |
 | [LECT13](../LECT13/chemistry/) | Photosynthesis and signaling |
@@ -61,9 +78,12 @@ RDKit reads hydrogen counts for the native CDML atom labels. Ferrum's typed vali
 and CLI renderer produce the drawing. The bounding box includes native glyph paths,
 wedge outlines and bond strokes.
 
-Ferrum 26.12 can lose tetrahedral records when its document writer resolves aromatic
-bonds. For affected graphs the helper copies Ferrum's own pre-conversion directed bonds
-and tetrahedral descriptors. It checks native atom ordering, endpoints and every coordinate
-under the uniform document placement before transferring the records. Partial or mixed
-stereo records that require interpretation raise an error. Compare stereocenters,
-protonation and label placement against the catalog source.
+Use the Ferrum 26.12 build with complete export checks. Earlier builds could omit
+bonds at crowded NH and CH labels. When changing a catalog entry, check the highlighted
+atoms against the new atom order. Review sugar projections against their configurations,
+including the anomer and bridge positions.
+
+Lecture 13 uses Ferrum's matched phosphoinositide example and the Rust
+`coordination_chlorophyll` example. The latter requires Cargo and Ferrum's local macOS
+runtime. Its four Mg-N contacts come from Ferrum. The lecture keeps the measured
+absorption spectra in their separate source image.

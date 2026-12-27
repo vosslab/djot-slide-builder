@@ -101,38 +101,24 @@ def classification() -> None:
 
 
 def amine_inset(key: str, atom_index: int, x: float, y: float, width: float, height: float, color: str) -> str:
-	"""Circle the teaching target at Ferrum's native atom position."""
-	svg = ferrum.molecule(key, skeletal=True)
-	cdml = etree.fromstring(ferrum.molecule_cdml(key, skeletal=True).encode())
-	atom, = cdml.xpath("//*[local-name()='atom' and @id=$name]", name=f"ferrum-atom-v1-{atom_index}")
-	if atom.get("name") != "N":
-		raise ValueError(f"{key}: expected an amine nitrogen at position {atom_index}")
-	point, = atom.xpath("./*[local-name()='point']")
-	root = etree.fromstring(svg.encode())
-	children = "".join(etree.tostring(child, encoding="unicode") for child in root)
-	container = (
-		f'<svg xmlns="{SVG_NS}" viewBox="{root.attrib["viewBox"]}">{children}'
-		f'<circle cx="{point.attrib["x"]}" cy="{point.attrib["y"]}" r="9" fill="none" '
-		f'stroke="{color}" stroke-width="2.8"/></svg>'
-	)
-	return ferrum.panel(container, x, y, width, height)
+	"""Highlight the amine nitrogen with Ferrum's native atom marker."""
+	svg = ferrum.molecule(key, skeletal=True, atoms=((atom_index, color),))
+	return ferrum.panel(svg, x, y, width, height)
 
 
 def opioid_figures() -> None:
 	write_figure(
 		"morphine-fentanyl.drawn.svg", 920, 370, "Morphine and fentanyl",
-		"The tertiary amine nitrogen is circled in each molecule.",
-		amine_inset("morphine", 1, 35, 15, 350, 300, "#236089"),
-		amine_inset("fentanyl", 8, 420, 15, 465, 300, "#236089"),
+		"The tertiary amine nitrogen is highlighted in each molecule.",
+		amine_inset("morphine", 1, 35, 15, 350, 300, "#92d6f5"),
+		amine_inset("fentanyl", 8, 420, 15, 465, 300, "#92d6f5"),
 		label(210, 355, "Morphine", 31, True),
 		label(650, 355, "Fentanyl", 31, True),
 	)
 	replace_insets(
 		"endorphin-morphine-receptor",
 		ferrum_morphine=(
-			amine_inset("morphine", 1, 558, 100, 270, 145, "#c8383c")
-			+ '<path d="M703 211 L733 225" fill="none" stroke="#c8383c" stroke-width="1.5"/>'
-			+ label(739, 232, "Amine", 15, True, "start")
+			amine_inset("morphine", 1, 558, 100, 270, 145, "#f7ac9f")
 		),
 	)
 

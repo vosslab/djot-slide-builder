@@ -130,6 +130,17 @@ The [chromosome review](../prototype/README.md#chromosome-animations) has the re
 for these clips. For slide placement and generated GIF fallbacks, see the
 [raster image guide](slide-specs/RASTER_IMAGE_GUIDE.md).
 
+## Glycolysis steps 4 and 5
+
+[Watch the 15-second loop](../prototype/assets/glycolysis_motion/glycolysis.animated.webp) |
+[Djot trial](../prototype/glycolysis_motion.djot) |
+[Ferrum reaction](../prototype/assets/glycolysis_motion/glycolysis.json) |
+[Build and review notes](../prototype/SLIDE_DEVELOPMENT_NOTES.md#glycolysis-motion-trial)
+
+Predict where the six-carbon chain will split. After the split, follow the double bond to
+oxygen in the left sugar. The right sugar turns at the end so you can compare the two GAP
+molecules. The colors track carbon origins through the loop.
+
 ## Biochemistry motion studies
 
 The reaction animations and equilibrium plot are optional classroom trials, and the GroEL turn is
