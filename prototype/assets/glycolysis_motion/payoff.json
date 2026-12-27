@@ -1,0 +1,284 @@
+{
+  "schema": "ferrum-reaction-v2",
+  "initial": {
+    "cdml_file": "2pg-adp.cdml"
+  },
+  "canvas": {
+    "width": 1740,
+    "height": 680,
+    "background": "#ffffff"
+  },
+  "timing": {
+    "fps": 20,
+    "end_hold_ms": 1000
+  },
+  "highlights": [
+    {
+      "kind": "atom",
+      "atom": "net/p",
+      "color": "#ffd580"
+    }
+  ],
+  "steps": [
+    {
+      "duration_ms": 1400
+    },
+    {
+      "duration_ms": 1800,
+      "highlights": [
+        {
+          "kind": "atom",
+          "atom": "net/h",
+          "color": "#a4ddf6"
+        },
+        {
+          "kind": "atom",
+          "atom": "net/ho",
+          "color": "#a4ddf6"
+        },
+        {
+          "kind": "atom",
+          "atom": "net/oh",
+          "color": "#a4ddf6"
+        },
+        {
+          "kind": "bond",
+          "bond": {
+            "a": "net/c2",
+            "b": "net/h"
+          },
+          "color": "#a4ddf6"
+        },
+        {
+          "kind": "bond",
+          "bond": {
+            "a": "net/c3",
+            "b": "net/oh"
+          },
+          "color": "#a4ddf6"
+        }
+      ]
+    },
+    {
+      "duration_ms": 1600,
+      "highlights": [
+        {
+          "kind": "atom",
+          "atom": "net/h",
+          "color": "#a4ddf6"
+        },
+        {
+          "kind": "atom",
+          "atom": "net/ho",
+          "color": "#a4ddf6"
+        },
+        {
+          "kind": "atom",
+          "atom": "net/oh",
+          "color": "#a4ddf6"
+        }
+      ],
+      "edits": [
+        {
+          "kind": "break_bond",
+          "bond": {
+            "a": "net/c2",
+            "b": "net/h"
+          }
+        },
+        {
+          "kind": "break_bond",
+          "bond": {
+            "a": "net/c3",
+            "b": "net/oh"
+          }
+        },
+        {
+          "kind": "form_bond",
+          "bond": {
+            "a": "net/oh",
+            "b": "net/h"
+          },
+          "order": 1
+        },
+        {
+          "kind": "set_bond_order",
+          "bond": {
+            "a": "net/c2",
+            "b": "net/c3"
+          },
+          "order": 2
+        }
+      ],
+      "motions": [
+        {
+          "kind": "move_atom",
+          "atom": "net/h",
+          "to": {
+            "x": 1368.4,
+            "y": 499.43
+          }
+        }
+      ],
+      "animation": {
+        "style": "smooth",
+        "intensity": 0
+      }
+    },
+    {
+      "duration_ms": 1200,
+      "highlights": [
+        {
+          "kind": "atom",
+          "atom": "net/h",
+          "color": "#a4ddf6"
+        },
+        {
+          "kind": "atom",
+          "atom": "net/ho",
+          "color": "#a4ddf6"
+        },
+        {
+          "kind": "atom",
+          "atom": "net/oh",
+          "color": "#a4ddf6"
+        },
+        {
+          "kind": "bond",
+          "bond": {
+            "a": "net/c2",
+            "b": "net/c3"
+          },
+          "color": "#86e0ca"
+        }
+      ],
+      "motions": [
+        {
+          "kind": "translate_group",
+          "atoms": [
+            "net/oh",
+            "net/ho",
+            "net/h"
+          ],
+          "by": {
+            "x": -290.0,
+            "y": 35.37
+          },
+          "control": {
+            "x": -154.0,
+            "y": 82.0
+          }
+        }
+      ]
+    },
+    {
+      "duration_ms": 2600,
+      "highlights": [
+        {
+          "kind": "bond",
+          "bond": {
+            "a": "net/c2",
+            "b": "net/c3"
+          },
+          "color": "#86e0ca"
+        },
+        {
+          "kind": "atom",
+          "atom": "net/h",
+          "color": "#a4ddf6"
+        },
+        {
+          "kind": "atom",
+          "atom": "net/ho",
+          "color": "#a4ddf6"
+        },
+        {
+          "kind": "atom",
+          "atom": "net/oh",
+          "color": "#a4ddf6"
+        }
+      ]
+    },
+    {
+      "duration_ms": 1600,
+      "highlights": [
+        {
+          "kind": "atom",
+          "atom": "net/alpha",
+          "color": "#86e0ca"
+        },
+        {
+          "kind": "atom",
+          "atom": "net/beta",
+          "color": "#86e0ca"
+        },
+        {
+          "kind": "bond",
+          "bond": {
+            "a": "net/bridge",
+            "b": "net/p"
+          },
+          "color": "#ffd580"
+        },
+        {
+          "kind": "atom",
+          "atom": "net/acceptor",
+          "color": "#86e0ca"
+        }
+      ]
+    },
+    {
+      "duration_ms": 2400,
+      "to": {
+        "cdml_file": "products.cdml"
+      },
+      "animation": {
+        "style": "smooth",
+        "intensity": 0
+      },
+      "highlights": [
+        {
+          "kind": "atom",
+          "atom": "net/alpha",
+          "color": "#86e0ca"
+        },
+        {
+          "kind": "atom",
+          "atom": "net/beta",
+          "color": "#86e0ca"
+        }
+      ]
+    },
+    {
+      "duration_ms": 2400,
+      "highlights": [
+        {
+          "kind": "atom",
+          "atom": "net/alpha",
+          "color": "#86e0ca"
+        },
+        {
+          "kind": "atom",
+          "atom": "net/beta",
+          "color": "#86e0ca"
+        },
+        {
+          "kind": "bond",
+          "bond": {
+            "a": "net/acceptor",
+            "b": "net/p"
+          },
+          "color": "#ffd580"
+        },
+        {
+          "kind": "bond",
+          "bond": {
+            "a": "net/bridge",
+            "b": "net/c2"
+          },
+          "color": "#86e0ca"
+        }
+      ]
+    }
+  ]
+}

@@ -141,6 +141,17 @@ Predict where the six-carbon chain will split. After the split, follow the doubl
 oxygen in the left sugar. The right sugar turns at the end so you can compare the two GAP
 molecules. The colors track carbon origins through the loop.
 
+## Glycolysis steps 9 and 10
+
+[Watch the 16-second loop](../prototype/assets/glycolysis_motion/payoff.animated.webp) |
+[Djot trial](../prototype/glycolysis_motion.djot) |
+[Ferrum reaction](../prototype/assets/glycolysis_motion/payoff.json) |
+[Build and review notes](../prototype/SLIDE_DEVELOPMENT_NOTES.md#phosphate-transfer)
+
+Follow the gold phosphorus. It stays with PEP as water leaves in step 9. In step 10
+it becomes the third phosphorus in ATP. The oxygen that linked it to the carbon chain
+stays with pyruvate.
+
 ## Biochemistry motion studies
 
 The reaction animations and equilibrium plot are optional classroom trials, and the GroEL turn is

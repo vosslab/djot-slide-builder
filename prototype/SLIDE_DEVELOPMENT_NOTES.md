@@ -8,10 +8,10 @@ original slide inventory, replacement recipes, review feedback, and the evidence
 
 ## Glycolysis motion trial
 
-The [four-slide trial](glycolysis_motion.djot) explores steps 4 and 5 from
+The [eight-slide trial](glycolysis_motion.djot) explores steps 4, 5, 9 and 10 from
 [BIOL 301 lecture 11C](../biol301/LECT11/djot/lect11c-glycolysis.djot). The lecture stays
 unchanged. The two opening stills let students predict the split and find the carbonyl
-before the loop runs on slide 3. The last slide connects two GAP molecules to ATP yield.
+before the loop runs on slide 3. Slide 4 connects two GAP molecules to ATP yield.
 
 The [reaction script](assets/glycolysis_motion/glycolysis.json) uses Ferrum 26.12 V2.
 The [starting drawing](assets/glycolysis_motion/fructose-1-6-bisphosphate.cdml) uses
@@ -42,10 +42,36 @@ The [lecture catalog](../biol301/LECT11/chemistry/respiration.yaml) supplies
 and the total charge of -4 persisted. The WebP and embedded GIF both decoded as
 15-second loops. Live presentation playback remains unverified.
 
+### Phosphate transfer
+
+Slides 5 through 8 follow the same phosphorus through two reactions. The
+[second script](assets/glycolysis_motion/payoff.json) combines the
+[starting structures](assets/glycolysis_motion/2pg-adp.cdml) and
+[products](assets/glycolysis_motion/products.cdml) in one 16-second loop.
+
+- In step 9, blue marks the atoms of water. Gold stays on the phosphorus in
+  2-phosphoglycerate and then PEP. ADP and the proton wait for step 10.
+- At 8.6 seconds, teal marks the two phosphorus atoms in ADP and the oxygen that
+  will link to the incoming phosphate. The gold phosphorus becomes the third
+  phosphorus in ATP. The oxygen that connected it to the carbon chain stays on
+  carbon 2 and forms the carbonyl in pyruvate.
+
+Ferrum placed the heavy atoms using the [respiration catalog](../biol301/LECT11/chemistry/respiration.yaml)
+and the [ATP entry](../biol301/LECT03/chemistry/carbon.yaml). Removing the terminal
+phosphoryl group from ATP and giving the newly terminal oxygen a negative charge
+provided the ADP input. The planar drawings preserve the single and double bonds of
+adenine. Hydrogen positions and the water path are authored reaction inputs. The
+animation illustrates net changes and omits enzyme intermediates and stereochemistry.
+
+At 0, 7.2 and 13.7 seconds the inspected graphs matched the expected reactants,
+PEP and water, and final products. All 41 mapped atoms persisted with a total charge
+of -5. The 20 fps WebP leaves time to inspect PEP after water departs and fits the
+builder's decoded GIF budget at full resolution.
+
 ### Regenerate the trial
 
 From the slide repository root, use a fresh review directory for each run. Ferrum
-requires new output paths. The three SVGs remain separate from the WebP.
+requires new output paths. The SVG stills remain separate from the two WebPs.
 
 ```bash
 ferrum="${FERRUM_ROOT:-$HOME/nsh/RUST/ferrum-chemical-forge}/build/bin/ferrum"
@@ -58,9 +84,15 @@ out=$(mktemp -d _temp/glycolysis.XXXXXX)
 "$ferrum" reaction render "$src/glycolysis.json" --at-ms 6500 -o "$out/split.drawn.svg"
 "$ferrum" reaction render "$src/glycolysis.json" --at-ms 13000 -o "$out/two-gap.drawn.svg"
 "$ferrum" reaction animate "$src/glycolysis.json" -o "$out/glycolysis.animated.webp"
+"$ferrum" reaction validate "$src/payoff.json"
+"$ferrum" reaction inspect "$src/payoff.json"
+"$ferrum" reaction render "$src/payoff.json" --at-ms 0 -o "$out/2pg-adp.drawn.svg"
+"$ferrum" reaction render "$src/payoff.json" --at-ms 7300 -o "$out/pep-water.drawn.svg"
+"$ferrum" reaction render "$src/payoff.json" --at-ms 13800 -o "$out/atp-pyruvate.drawn.svg"
+"$ferrum" reaction animate "$src/payoff.json" -o "$out/payoff.animated.webp"
 ```
 
-After checking the reaction and final alignment, copy the four outputs into `$src`.
+After checking both reactions and their final frames, copy the outputs into `$src`.
 Build with `source source_me.sh && python3 deck_tools.py build -f odp prototype/glycolysis_motion.djot`.
 The [GIF fallback](../docs/slide-specs/RASTER_IMAGE_GUIDE.md#animated-images) comes from
 the sibling WebP at build time.

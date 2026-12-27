@@ -1,0 +1,168 @@
+<cdml xmlns="urn:ferrum:cdml" version="26.07">
+  <molecule id="net">
+    <atom id="a0" name="C" explicit_hydrogens="1">
+      <point x="333.66" y="171.54"/>
+    </atom>
+    <atom id="a1" name="N" explicit_hydrogens="0">
+      <point x="245.66" y="171.54"/>
+    </atom>
+    <atom id="a2" name="C" explicit_hydrogens="0">
+      <point x="201.66" y="247.75"/>
+    </atom>
+    <atom id="a3" name="C" explicit_hydrogens="0">
+      <point x="245.66" y="323.96"/>
+    </atom>
+    <atom id="a4" name="C" explicit_hydrogens="0">
+      <point x="333.66" y="323.96"/>
+    </atom>
+    <atom id="a5" name="N" explicit_hydrogens="0">
+      <point x="377.66" y="247.75"/>
+    </atom>
+    <atom id="a6" name="N" explicit_hydrogens="0">
+      <point x="360.85" y="407.66"/>
+    </atom>
+    <atom id="a7" name="C" explicit_hydrogens="1">
+      <point x="289.66" y="459.38"/>
+    </atom>
+    <atom id="a8" name="N" explicit_hydrogens="0">
+      <point x="218.46" y="407.66"/>
+    </atom>
+    <atom id="a9" name="C" explicit_hydrogens="1">
+      <point x="444.54" y="434.85"/>
+    </atom>
+    <atom id="a10" name="C" explicit_hydrogens="1">
+      <point x="471.74" y="518.54"/>
+    </atom>
+    <atom id="a11" name="C" explicit_hydrogens="1">
+      <point x="559.74" y="518.54"/>
+    </atom>
+    <atom id="a12" name="C" explicit_hydrogens="1">
+      <point x="586.93" y="434.85"/>
+    </atom>
+    <atom id="a13" name="O" explicit_hydrogens="0">
+      <point x="515.74" y="383.13"/>
+    </atom>
+    <atom id="a14" name="C" explicit_hydrogens="2">
+      <point x="670.62" y="407.66"/>
+    </atom>
+    <atom id="a15" name="O" explicit_hydrogens="0">
+      <point x="736.02" y="466.54"/>
+    </atom>
+    <atom id="alpha" name="P" explicit_hydrogens="0">
+      <point x="819.71" y="439.35"/>
+    </atom>
+    <atom id="a17" name="O" explicit_hydrogens="0">
+      <point x="792.52" y="355.65"/>
+    </atom>
+    <atom id="a18" name="O" explicit_hydrogens="0" charge="-1">
+      <point x="846.91" y="523.04"/>
+    </atom>
+    <atom id="a19" name="O" explicit_hydrogens="0">
+      <point x="903.41" y="412.15"/>
+    </atom>
+    <atom id="beta" name="P" explicit_hydrogens="0">
+      <point x="921.7" y="326.08"/>
+    </atom>
+    <atom id="a21" name="O" explicit_hydrogens="0">
+      <point x="1007.78" y="344.37"/>
+    </atom>
+    <atom id="a22" name="O" explicit_hydrogens="0" charge="-1">
+      <point x="835.63" y="307.78"/>
+    </atom>
+    <atom id="acceptor" name="O" explicit_hydrogens="0">
+      <point x="940.0" y="240.0"/>
+    </atom>
+    <atom id="a24" name="O" explicit_hydrogens="1">
+      <point x="611.46" y="589.74"/>
+    </atom>
+    <atom id="a25" name="O" explicit_hydrogens="1">
+      <point x="420.01" y="589.74"/>
+    </atom>
+    <atom id="a26" name="N" explicit_hydrogens="2">
+      <point x="113.66" y="247.75"/>
+    </atom>
+    <atom id="c3" name="C" explicit_hydrogens="2">
+      <point x="1496.0" y="414.42"/>
+    </atom>
+    <atom id="c2" name="C" explicit_hydrogens="0">
+      <point x="1452.0" y="338.21"/>
+    </atom>
+    <atom id="c1" name="C" explicit_hydrogens="0">
+      <point x="1496.0" y="262.0"/>
+    </atom>
+    <atom id="ox1" name="O" explicit_hydrogens="0">
+      <point x="1584.0" y="262.0"/>
+    </atom>
+    <atom id="oa1" name="O" explicit_hydrogens="0" charge="-1">
+      <point x="1452.0" y="185.79"/>
+    </atom>
+    <atom id="bridge" name="O" explicit_hydrogens="0">
+      <point x="1364.0" y="338.21"/>
+    </atom>
+    <atom id="p" name="P" explicit_hydrogens="0">
+      <point x="1016.21" y="196.0"/>
+    </atom>
+    <atom id="oxy" name="O" explicit_hydrogens="0">
+      <point x="972.21" y="119.79"/>
+    </atom>
+    <atom id="oa" name="O" explicit_hydrogens="0" charge="-1">
+      <point x="1060.21" y="272.21"/>
+    </atom>
+    <atom id="ob" name="O" explicit_hydrogens="0" charge="-1">
+      <point x="1092.42" y="152.0"/>
+    </atom>
+    <atom id="proton" name="H" explicit_hydrogens="0">
+      <point x="1572.21" y="458.42"/>
+    </atom>
+    <atom id="oh" name="O" explicit_hydrogens="0">
+      <point x="1162.0" y="526.0"/>
+    </atom>
+    <atom id="h" name="H" explicit_hydrogens="0">
+      <point x="1078.4" y="534.8"/>
+    </atom>
+    <atom id="ho" name="H" explicit_hydrogens="0">
+      <point x="1190.6" y="605.2"/>
+    </atom>
+    <bond id="a0_a1" start="a0" end="a1" type="n2"/>
+    <bond id="a1_a2" start="a1" end="a2" type="n1"/>
+    <bond id="a2_a3" start="a2" end="a3" type="n2"/>
+    <bond id="a3_a4" start="a3" end="a4" type="n1"/>
+    <bond id="a4_a5" start="a4" end="a5" type="n2"/>
+    <bond id="a4_a6" start="a4" end="a6" type="n1"/>
+    <bond id="a6_a7" start="a6" end="a7" type="n1"/>
+    <bond id="a7_a8" start="a7" end="a8" type="n2"/>
+    <bond id="a9_a6" start="a9" end="a6" type="n1"/>
+    <bond id="a9_a10" start="a9" end="a10" type="n1"/>
+    <bond id="a10_a11" start="a10" end="a11" type="n1"/>
+    <bond id="a11_a12" start="a11" end="a12" type="n1"/>
+    <bond id="a12_a13" start="a12" end="a13" type="n1"/>
+    <bond id="a12_a14" start="a12" end="a14" type="n1"/>
+    <bond id="a14_a15" start="a14" end="a15" type="n1"/>
+    <bond id="a15_alpha" start="a15" end="alpha" type="n1"/>
+    <bond id="alpha_a17" start="alpha" end="a17" type="n2"/>
+    <bond id="alpha_a18" start="alpha" end="a18" type="n1"/>
+    <bond id="alpha_a19" start="alpha" end="a19" type="n1"/>
+    <bond id="a19_beta" start="a19" end="beta" type="n1"/>
+    <bond id="beta_a21" start="beta" end="a21" type="n2"/>
+    <bond id="beta_a22" start="beta" end="a22" type="n1"/>
+    <bond id="beta_acceptor" start="beta" end="acceptor" type="n1"/>
+    <bond id="a11_a24" start="a11" end="a24" type="n1"/>
+    <bond id="a10_a25" start="a10" end="a25" type="n1"/>
+    <bond id="a2_a26" start="a2" end="a26" type="n1"/>
+    <bond id="a5_a0" start="a5" end="a0" type="n1"/>
+    <bond id="a8_a3" start="a8" end="a3" type="n1"/>
+    <bond id="a13_a9" start="a13" end="a9" type="n1"/>
+    <bond id="c3_c2" start="c3" end="c2" type="n1"/>
+    <bond id="c2_c1" start="c2" end="c1" type="n1"/>
+    <bond id="c1_ox1" start="c1" end="ox1" type="n2"/>
+    <bond id="c1_oa1" start="c1" end="oa1" type="n1"/>
+    <bond id="c2_bridge" start="c2" end="bridge" type="n2"/>
+    <bond id="p_oxy" start="p" end="oxy" type="n2"/>
+    <bond id="p_oa" start="p" end="oa" type="n1"/>
+    <bond id="p_ob" start="p" end="ob" type="n1"/>
+    <bond id="acceptor_p" start="acceptor" end="p" type="n1"/>
+    <bond id="c3_proton" start="c3" end="proton" type="n1"/>
+    <bond id="oh_h" start="oh" end="h" type="n1"/>
+    <bond id="oh_ho" start="oh" end="ho" type="n1"/>
+  </molecule>
+</cdml>

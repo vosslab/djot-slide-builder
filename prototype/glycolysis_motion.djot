@@ -57,3 +57,63 @@ One GAP yields 2 ATP in the payoff phase. How many ATP does one glucose yield be
 @speaker-notes
 
 Have students write both numbers. Two GAP molecules produce 4 ATP in the payoff phase. Subtract the 2 ATP used earlier for a net gain of 2 ATP per glucose in glycolysis.
+
+=== layout: one-panel
+
+# When Does ADP Gain a Phosphate?
+
+@body
+
+![ADP on the left has two phosphorus atoms. The gold phosphorus on the right belongs to 2-phosphoglycerate.](assets/glycolysis_motion/2pg-adp.drawn.svg)
+
+Enolase removes water in step 9. Pyruvate kinase acts in step 10. Draw where you expect the gold phosphorus to be after each step.
+
+@speaker-notes
+
+Jump ahead to the last two steps of glycolysis. Give everyone time to sketch two predictions. Ask what would have to change in ADP for it to become ATP.
+
+ADP and the proton are already on screen so students can follow the next reaction. Both wait until step 10.
+
+=== layout: one-panel
+
+# Step 9. What Did Enolase Change?
+
+@body
+
+![Water separates. The gold phosphorus stays on phosphoenolpyruvate, which has a new carbon-carbon double bond. ADP still has two phosphorus atoms.](assets/glycolysis_motion/pep-water.drawn.svg)
+
+Find the water and the new C=C bond. How many phosphates does ADP have now?
+
+@speaker-notes
+
+Enolase converts 2-phosphoglycerate to phosphoenolpyruvate (PEP). The blue atoms form water. The gold phosphorus stays on PEP. ADP still has two phosphates. This step produces no ATP.
+
+=== layout: one-panel
+
+# Follow the Gold Phosphorus
+
+@body
+
+![Water leaves first. Then PEP transfers its phosphate to ADP, forming ATP and pyruvate.](assets/glycolysis_motion/payoff.animated.gif)
+
+Watch the oxygen that links the gold phosphorus to carbon. Which product keeps that oxygen?
+
+@speaker-notes
+
+The oxygen stays on the three-carbon molecule and forms a double bond to the middle carbon of pyruvate. A different oxygen on ADP forms a bond to the gold phosphorus.
+
+The loop shows the net changes in steps 9 and 10. The paths show where atoms end up. They omit the enzymes, intermediate steps and three-dimensional geometry.
+
+=== layout: one-panel
+
+# Step 10. How Many ATP per Glucose?
+
+@body
+
+![The gold phosphorus is now the third phosphorus in ATP. Pyruvate on the right has a C=O at its middle carbon.](assets/glycolysis_motion/atp-pyruvate.drawn.svg)
+
+One PEP gives one ATP. How many times does pyruvate kinase run per glucose? Where did the other payoff ATP come from?
+
+@speaker-notes
+
+Each glucose gives two PEP, so step 10 produces two ATP. Phosphoglycerate kinase produced two more in step 7. Glycolysis makes four ATP and uses two, for a net gain of two ATP per glucose.

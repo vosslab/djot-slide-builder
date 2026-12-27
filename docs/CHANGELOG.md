@@ -2,9 +2,10 @@
 
 ### Additions and New Features
 
-- Add a [four-slide glycolysis trial](../prototype/glycolysis_motion.djot) using Ferrum 26.12
-  to track six carbons through steps 4 and 5. The [animation gallery](ANIMATION_GALLERY.md#glycolysis-steps-4-and-5)
-  links the loop and its editable reaction source.
+- Add an [eight-slide glycolysis trial](../prototype/glycolysis_motion.djot) using Ferrum 26.12.
+  Track carbon through steps 4 and 5 and phosphate through steps 9 and 10. The
+  [animation gallery](ANIMATION_GALLERY.md#glycolysis-steps-4-and-5) links both loops and
+  their editable reaction sources.
 
 - Document the short format for Learning Objectives and Key Takeaways with a microscopy
   example and a humanizer checklist in
