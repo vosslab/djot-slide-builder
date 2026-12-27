@@ -2,17 +2,26 @@
 
 ### Additions and New Features
 
+- Keep raster artwork in standalone files and SVG artwork vector-only, including repairs to
+  active BIOL 301 raster wrappers. Use standalone WebP for the two Ferrum handoff screenshots.
 - Review BIOL 301 artwork across 99 masters. Correct misleading scientific diagrams, generate
   supported 2D structures with Ferrum, and keep chemistry recipes with their lectures. The
   [illustration review](active_plans/audits/biol301_illustration_review.md) records outstanding
   chemistry. The [scientific illustration standard](slide-specs/SCIENTIFIC_ILLUSTRATION_STANDARD.md)
-  specifies source records, sugar codes, and visual checks.
+  specifies source records, sugar codes, and visual checks. Use independent scientific and visual
+  reviews of slide-size proofs to confirm repairs and document any remaining local limitations.
+  [Illustration verification plan](active_plans/active/biol301_scientific_illustration_plan.md#verification-and-completion)
 - Revise the BIOL 301 microscopy, enzyme inhibition, ATP and telomere lessons for a general
   biology audience. Introduce terms through the figures and keep specialist detail in notes.
 - Teach contrast and resolution in BIOL 301 Lecture 06C. Students justify two choices before
   the slide demonstrates each comparison. They correct a pollen claim and use new measurements
   to compare two microscopes. Add a lab caption exercise and key in
   [READ_CONTRAST.md](../biol301/practice/READ_CONTRAST.md).
+
+### Fixes and Maintenance
+
+- Prune duplicate ODP import and export checks. Verify answer reveals in the exported slide
+  and keep raster examples out of the successful vector export test.
 
 ## 2026-12-25
 

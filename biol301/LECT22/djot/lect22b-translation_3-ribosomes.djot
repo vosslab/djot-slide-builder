@@ -270,17 +270,19 @@ Smoothed teaching model from [Watson et al. (2020), PDB 7K00](https://www.rcsb.o
 
 @left
 
-![Schematic crystal linked to a plot of one plane of later 1FFK measured X-ray reflections](assets/lect22b-historical-structures/22b-crystal-diffraction.image.svg)
+![Schematic of a faceted ribosome crystal](assets/lect22b-historical-structures/22b-ribosome-crystal.drawn.svg)
+
+*First bacterial 50S crystals* (schematic)
 
 @right
 
-- Yonath's team &nbsp; first bacterial 50S crystals
-- Crystal &rarr; X-ray diffraction spots
-- Plot &nbsp; later 1FFK data from _Haloarcula marismortui_ 50S
+![Measured X-ray reflections in one reciprocal-space plane from the later Haloarcula marismortui 50S data set (1FFK). The scale bar marks 0.05 inverse angstroms.](assets/lect22b-historical-structures/22b-1ffk-measured-reflections.webp)
+
+*Later archaeal 50S X-ray data* (1FFK). Bar = 0.05 &#197;&#8315;&#185;.
 
 @citation
 
-[Yonath et al. (1980)](https://www.nobelprize.org/uploads/2018/06/ramakrishnan_lecture.pdf). Schematic and plot from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0. Bar 0.05 inverse A.
+[Yonath et al. (1980)](https://www.nobelprize.org/uploads/2018/06/ramakrishnan_lecture.pdf). Plot from [Ban et al. (2000), PDB 1FFK](https://www.rcsb.org/structure/1FFK), data CC0.
 
 @speaker-notes
 
@@ -640,15 +642,25 @@ Salt crystals: [Stanislav.nevyhosteny](https://commons.wikimedia.org/wiki/File:S
 Each nearest neighbor has the opposite charge.
 
 
-=== layout: one-panel
+=== layout: four-panels
 
 # *Table Sugar*
 
-@body
+@top-left
 
-![Sugar-cube and rock-sugar photos with a sucrose structure](repo:biol301/LECT22/djot/assets/lect22b-intro-crystallography/lattice22-sucrose.image.svg)
+![White sugar cubes](assets/lect22b-intro-crystallography/intro22-sugar-cubes.jpg)
 
-Sucrose links glucose and fructose through an &#945;(1&#8594;2)&#946; glycosidic bond.
+@top-right
+
+![Single rock-sugar crystal](assets/lect22b-intro-crystallography/intro22-rock-sugar.jpg)
+
+@bottom-left
+
+![Haworth projection of sucrose. A bridging oxygen connects glucose C1 on the left to fructose C2 on the right.](assets/lect22b-intro-crystallography/lattice22-sucrose-haworth.drawn.svg)
+
+@bottom-right
+
+Sucrose links glucose (left ring) and fructose (right ring) through an &#945;(1&#8594;2)&#946; glycosidic bond.
 
 @citation
 
@@ -916,7 +928,7 @@ BIOL 301 sections from the wwPDB [1FFK model-weighted validation coefficients](h
 
 @speaker-notes
 
-Give students time to compare the center of each view. The 2.5 Å map shows two bands of electron density with a gap between them. At the 5.0 Å cutoff, the map merges the two into one continuous region, so the shape gives less support for placing two separate bases. A smaller resolution cutoff retains finer detail.
+Give students time to compare the center of each view. The 2.5 A map shows two bands of electron density with a gap between them. At the 5.0 A cutoff, the map merges the two into one continuous region, so the shape gives less support for placing two separate bases. A smaller resolution cutoff retains finer detail.
 
 These sections cut through the same stacked adenines, A766 and A767 of 23S rRNA (chain 0 in [1FFK](https://www.rcsb.org/structure/1FFK)). Both views use the same scale and contour at 1.5 times the RMS variation of each whole map. Both maps come from the same model-weighted validation coefficients. Their resolution cutoffs differ because the calculation excludes reflections with smaller spacings than the labeled cutoff.
 

@@ -1,9 +1,9 @@
 """Rebuild Ferrum structures in BIOL 301 photosynthesis and signaling figures."""
 
-import base64
 import pathlib
 
 import lxml.etree as etree
+import PIL.Image
 
 from biol301.chemistry import ferrum
 
@@ -59,22 +59,30 @@ def figure(width: int, height: int, title: str, content: str) -> str:
 
 
 def pigment_spectra() -> None:
-	# Panel C occupies the lower-left white rectangle. Keep the original graph, labels,
-	# and chlorophyll panels embedded from the source JPEG.
+	"""Prepare the OpenStax evidence and Ferrum structure as separate slide objects."""
 	source = PIGMENTS / 'openstax-8-14-absorption-spectra.jpg'
-	data = base64.b64encode(source.read_bytes()).decode('ascii')
-	content = (
-		'<metadata>OpenStax Biology 2e, Fig. 8.14, Rao, Ryan, Tag, Fletcher and Hawkins, '
-		'Texas A&amp;M, CC BY-NC-SA 4.0. Panel C structure redrawn with Ferrum from PubChem CID 5280489. '
-		'Access for free at openstax.org.</metadata>'
-		f'<image xmlns:xlink="http://www.w3.org/1999/xlink" x="0" y="0" width="1200" height="878" '
-		f'xlink:href="data:image/jpeg;base64,{data}"/>'
-		'<rect x="19" y="618" width="526" height="124" fill="white"/>'
-		+ ferrum.panel(ferrum.molecule('beta-carotene', skeletal=True), 30, 618, 505, 124)
+	credit = (
+		'OpenStax Biology 2e, Fig. 8.14, Rao, Ryan, Tag, Fletcher and Hawkins, Texas A&M. '
+		'Cropped from the original figure. CC BY-NC-SA 4.0. Access for free at openstax.org.'
 	)
-	title = 'Chlorophyll and beta-carotene structures with pigment absorption spectra'
-	(PIGMENTS / 'pigment-spectra.image.svg').write_text(
-		figure(1200, 878, title, content), encoding='ascii', errors='xmlcharrefreplace',
+	with PIL.Image.open(source) as original:
+		for name, box in (
+			('openstax-8-14-chlorophyll-ab.jpg', (8, 104, 568, 553)),
+			('openstax-8-14-spectra-panel.jpg', (584, 12, 1170, 859)),
+		):
+			original.crop(box).save(PIGMENTS / name, quality=95, subsampling=0, comment=credit.encode())
+
+	structure = ferrum.molecule('beta-carotene', skeletal=True)
+	content = (
+		'<metadata>Drawn with Ferrum from PubChem CID 5280489.</metadata>'
+		'<circle cx="24" cy="24" r="21" fill="black"/>'
+		'<text x="24" y="35" text-anchor="middle" font-size="31" font-weight="700" fill="white">C</text>'
+		'<text x="58" y="35" font-size="34" font-weight="700">&#946;-Carotene</text>'
+		+ ferrum.panel(structure, 0, 52, 700, 120)
+	)
+	title = 'Panel C. All-trans-beta-carotene, PubChem CID 5280489'
+	(PIGMENTS / 'beta-carotene.drawn.svg').write_text(
+		figure(700, 172, title, content), encoding='ascii', errors='xmlcharrefreplace',
 	)
 
 

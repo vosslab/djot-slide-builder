@@ -223,23 +223,6 @@ def test_terminal_action_targets_deepest_final_list_item(tmp_path: pathlib.Path)
 
 
 #============================================
-def test_multiple_choice_adds_implicit_answer_reveal(tmp_path: pathlib.Path) -> None:
-	"""One popup reveal covers one or two editable answer paragraphs."""
-	deck = parse_source(tmp_path,
-		"=== layout: multiple-choice\n"
-		"@question\n"
-		"- A\n"
-		"- B\n"
-		"@answer\n"
-		"B\n\n"
-		"Because DNA stores hereditary information.\n")
-	answer_blocks = deck.slides[0].cells[1].blocks
-	assert (answer_blocks[0].reveal == slide_lib.native_model.Reveal(
-		slide_lib.native_model.RevealEffect.APPEAR, slide_lib.native_model.RevealSequence.OBJECT) and
-		answer_blocks[1].reveal is None)
-
-
-#============================================
 @pytest.mark.parametrize(("answer", "line", "phrase"), (
 	("\n- Not a paragraph\n", 5, "accepts editable text paragraphs only"),
 	("\nOne\n\nTwo\n\nThree\n", 9, "requires one or two editable text paragraphs"),

@@ -49,7 +49,7 @@ def main() -> None:
 	for tick in [left, end]:
 		draw.line((tick, bottom - 8, tick, bottom + 8), fill='#e3ebf3', width=5)
 	image.resize((800, 800), PIL.Image.Resampling.LANCZOS).save(
-		args.output_dir / '22b-1ffk-measured-reflections.webp', quality=90, method=6)
+		args.output_dir / '22b-1ffk-measured-reflections.webp', lossless=True, method=6)
 
 
 if __name__ == '__main__':

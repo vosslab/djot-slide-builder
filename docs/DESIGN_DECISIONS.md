@@ -170,18 +170,17 @@ equation rendering, and conversion of imported media.
 **Owner.** [slide-specs/SVG_DIAGRAMS.md](slide-specs/SVG_DIAGRAMS.md) and
 [SVG Creative Tools usage](https://github.com/vosslab/svg-creative-tools/blob/main/docs/USAGE.md).
 
-### Distinguish drawings from SVG image wrappers
+### Store vector and raster separately
 
-**Decision.** Track reviewed SVG assets by filename suffix. Use `.drawn.svg` for image-free
-drawings and `.image.svg` for figures with embedded images. Git ignores ordinary `.svg` files.
+**Decision.** Use `.drawn.svg` for reviewed original vector drawings and keep raster artwork
+in standalone image files. Git ignores ordinary `.svg` files.
 
-**Why.** A filename shows which figures are ready to track without a per-file ignore entry.
+**Why.** Separate files keep drawings editable and let slides place each component directly.
 Review provenance and redistribution rights before choosing a tracked suffix.
 
-**Consequence.** Lint and builds validate both suffixes as static, self-contained SVGs.
-The shared validator rejects `image` and `feImage` elements anywhere in `.drawn.svg`
-(ASVS 2.2.1). The reviewed image-containing figures formerly listed as exact-file exceptions
-use `.image.svg`.
+**Consequence.** The validator rejects `image` and `feImage` elements anywhere in `.drawn.svg`.
+Existing `.image.svg` wrappers remain readable as legacy assets. Use separate raster files
+when revising those assets.
 
 **Owner.** [.gitignore](../.gitignore), [svg_images.py](../slide_lib/svg_images.py),
 and [slide-specs/SVG_DIAGRAMS.md](slide-specs/SVG_DIAGRAMS.md).

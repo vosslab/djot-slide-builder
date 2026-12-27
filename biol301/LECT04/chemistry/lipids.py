@@ -1,7 +1,5 @@
 """Rebuild lipid and odorant figures from verified whole-molecule Ferrum exports."""
 
-import base64
-import io
 import pathlib
 import subprocess
 import xml.sax.saxutils
@@ -182,7 +180,7 @@ def triglycerides() -> None:
 		1110, 430, parts)
 
 
-def phospholipid() -> None:
+def phospholipid_models() -> None:
 	# Clip the original model at its silhouette to remove leaders from the formula panel.
 	source = PIL.Image.open(LIPIDS / 'openstax-3-19.png').convert('RGBA')
 	scale = source.width / 760
@@ -194,58 +192,42 @@ def phospholipid() -> None:
 	model = PIL.Image.new('RGBA', source.size)
 	model.paste(source, mask=mask)
 	model = model.crop(mask.getbbox())
-	parts = []
-	for picture, x, y, w, h in [(model, 722, 18, 190, 400),
-		(source.crop(tuple(round(v * scale) for v in (580, 280, 760, 450))), 943, 108, 245, 238)]:
-		buffer = io.BytesIO()
-		picture.save(buffer, format='PNG')
-		data = base64.b64encode(buffer.getvalue()).decode('ascii')
-		parts.append(f'<image xmlns:xlink="http://www.w3.org/1999/xlink" x="{x}" y="{y}" width="{w}" '
-			f'height="{h}" xlink:href="data:image/png;base64,{data}"/>')
+	symbol = source.crop(tuple(round(value * scale) for value in (580, 280, 760, 450)))
+	gap = round(25 * scale)
+	models = PIL.Image.new('RGBA', (model.width + gap + symbol.width, model.height))
+	models.paste(model, (0, 0))
+	models.paste(symbol, (model.width + gap, (model.height - symbol.height) // 2))
+	models.save(LIPIDS / 'openstax-3-19-model-and-symbol.png', optimize=True)
+
+
+def phospholipid() -> None:
+	phospholipid_models()
 	smiles = CATALOG['popc']['smiles']
 	graph = Chem.MolFromSmiles(smiles)
 	phosphate = next(atom.GetIdx() for atom in graph.GetAtoms() if atom.GetSymbol() == 'P')
 	cis = next(bond for bond in graph.GetBonds() if bond.GetStereo() == Chem.BondStereo.STEREOZ)
-	cdml = etree.fromstring(ferrum.molecule_cdml('popc', skeletal=True).encode())
+	cdml = etree.fromstring(ferrum.molecule_cdml('popc').encode())
 	atoms = list(cdml.iter(ferrum.CDML + 'atom'))
-	stereo_ends = {bond.get(end) for bond in cdml.iter(ferrum.CDML + 'bond')
-		if bond.get('type') in ('w1', 'h1') for end in ('start', 'end')}
-	for atom in atoms:
-		if atom.get('name') in ('P', 'O', 'N'):
-			etree.SubElement(atom, ferrum.CDML + 'font', size='17')
-		elif atom.get('name') == 'C' and atom.get('id') not in stereo_ends:
-			etree.SubElement(atom, ferrum.CDML + 'font', size='0.05')
+	ends = {atoms[i].attrib['id'] for i in (cis.GetBeginAtomIdx(), cis.GetEndAtomIdx())}
+	cis_id = next(bond.attrib['id'] for bond in cdml.iter(ferrum.CDML + 'bond')
+		if {bond.get('start'), bond.get('end')} == ends)
+	phosphate_id = atoms[phosphate].attrib['id']
+	# The insertion keeps the two tails spread wide. Set ink for its slide scale.
+	cdml.insert(0, etree.Element(ferrum.CDML + 'standard', font_size='23',
+		line_width='4', bond_width='8', wedge_width='12'))
 	cli = str(ferrum.FERRUM / 'build/bin/ferrum')
 	document = etree.tostring(cdml)
 	subprocess.run([cli, 'validate', '-'], input=document, check=True, stdout=subprocess.PIPE)
-	result = subprocess.run([cli, 'render', '-', '--to', 'svg', '-o', '-'], input=document,
-		check=True, stdout=subprocess.PIPE)
+	result = subprocess.run([cli, 'render', '-', '--skeletal',
+		'--highlight-atom', f'{phosphate_id}=B5E8DF', '--highlight-bond', f'{cis_id}=FFDEA1',
+		'--to', 'svg', '-o', '-'], input=document, check=True, stdout=subprocess.PIPE)
 	svg = etree.fromstring(result.stdout)
-	# Keep the native hash spacing at the glycerol stereocenter.
-	for group in svg.iter(SVG + 'g'):
-		lines = group.findall(SVG + 'line')
-		if len(lines) in (1, 2):
-			for line in lines:
-				line.set('stroke-width', '4' if len(lines) == 1 else '2')
-	svg.set('viewBox', ' '.join(map(str, ferrum._bounds(svg))))
-	for indices, caption, dx, dy, color in [
-		([phosphate], 'Phosphate', -150, -34, '#00676a'),
-		([cis.GetBeginAtomIdx(), cis.GetEndAtomIdx()], 'cis C=C', 72, -88, '#754200'),
-	]:
-		points = [atoms[i].find(ferrum.CDML + 'point') for i in indices]
-		x = sum(float(p.get('x')) for p in points) / len(points)
-		y = sum(float(p.get('y')) for p in points) / len(points)
-		svg.insert(0, etree.Element(SVG + 'circle', cx=str(x), cy=str(y), r='31',
-			fill='#b5e8df' if len(indices) == 1 else '#ffdea1'))
-		etree.SubElement(svg, SVG + 'path', d=f'M{x+dx*0.72},{y+dy*0.72} L{x+dx*0.26},{y+dy*0.26}',
-			stroke=color, fill='none', attrib={'stroke-width': '3'})
-		svg.append(etree.fromstring(label(x+dx, y+dy, caption, 39, color).encode()))
-	parts.extend([ferrum.panel(etree.tostring(svg, encoding='unicode'), 15, 22, 680, 377),
-		label(355, 446, 'Phosphatidylcholine'),
-		label(817, 446, 'Space-filling model', 23), label(1065, 446, 'Membrane symbol', 23)])
-	save(LIPIDS / 'phospholipid-three-views.image.svg',
-		'Phosphatidylcholine structure, space-filling model, and membrane symbol',
-		1200, 472, parts)
+	left, top, width, height = ferrum._bounds(svg)
+	svg.attrib.update({'viewBox': f'{left} {top} {width} {height}', 'width': str(width), 'height': str(height)})
+	title = etree.Element(SVG + 'title')
+	title.text = 'Phosphatidylcholine with phosphate and the cis double bond highlighted'
+	svg.insert(0, title)
+	(LIPIDS / 'phosphatidylcholine.drawn.svg').write_bytes(etree.tostring(svg, encoding='ascii'))
 
 
 def odorants() -> None:

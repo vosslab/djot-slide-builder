@@ -1,12 +1,9 @@
 """Rebuild Lecture 02B molecular figures with the Ferrum renderer."""
 
-import base64
-import io
 import pathlib
 import xml.sax.saxutils
 
 import lxml.etree as etree
-from PIL import Image
 
 from biol301.chemistry import ferrum
 
@@ -156,35 +153,87 @@ def original_model_insets() -> None:
 	)
 
 
-def cropped_image(filename: str, box: tuple[int, int, int, int], x: int, y: int) -> str:
-	"""Keep the supplied OpenStax shell image as raster pixels in the composite."""
-	with Image.open(ASSETS / filename) as original:
-		image = original.crop(box)
-		buffer = io.BytesIO()
-		image.save(buffer, format="PNG")
-	encoded = base64.b64encode(buffer.getvalue()).decode("ascii")
-	return (
-		f'<image x="{x}" y="{y}" width="{image.width}" height="{image.height}" '
-		f'href="data:image/png;base64,{encoded}"/>'
+def valence_shell(x: int, y: int, element: str) -> str:
+	"""Draw one outer shell in a schematic model of electron counting."""
+	radius = {"O": 75, "H": 43}[element]
+	result = (
+		f'<circle cx="{x}" cy="{y}" r="{radius}" fill="none" stroke="#628098" stroke-width="3"/>'
+		f'<circle cx="{x}" cy="{y}" r="21" fill="#edf3f7" stroke="#628098" stroke-width="2"/>'
+		+ label(x, y + 8, element, 24, True)
+	)
+	return result
+
+
+def electron_dots(*points: tuple[int, int]) -> str:
+	result = "".join(
+		f'<circle cx="{x}" cy="{y}" r="7" fill="#215c80" stroke="white" stroke-width="1.5"/>'
+		for x, y in points
+	)
+	return result
+
+
+def shared_pair(x: int, y: int, angle: int = 0) -> str:
+	result = (
+		f'<g transform="translate({x} {y}) rotate({angle})">'
+		'<rect x="-19" y="-10" width="38" height="20" rx="10" fill="#fae6b9" stroke="#9a5513"/>'
+		+ electron_dots((-8, 0), (8, 0))
+		+ '</g>'
+	)
+	return result
+
+
+def shell_comparison(key: str, title: str, source_figure: str, description: str,
+	pairs: str, separate: str, shared: str) -> None:
+	write_figure(
+		f"{key}-electron-sharing.drawn.svg", 706, 337, title,
+		f"{description} Only valence electrons are shown. The shell diagram is redrawn from "
+		f"OpenStax, Biology 2e, Figure {source_figure} (CC BY-NC-SA 4.0). "
+		"The structural formula is rendered with Ferrum.",
+		label(173, 29, "Separate atoms", 28, True),
+		label(530, 29, "Shared electrons", 28, True),
+		f'<g id="separate-atoms">{separate}</g>',
+		'<path d="M338 152h30m-10-10 10 10-10 10" fill="none" stroke="#20354a" '
+		'stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>',
+		f'<g id="shared-electrons">{shared}</g>',
+		label(173, 273, "Valence electrons only", 23),
+		label(530, 273, pairs, 23),
+		molecule(key, 464, 281, 132, 53),
 	)
 
 
-def openstax_insets() -> None:
-	source = "OpenStax, Biology 2e"
-	license_name = "CC BY-NC-SA 4.0"
-	write_figure(
-		"openstax-figure-2-9-with-ferrum.svg", 800, 381, "Electron sharing in water",
-		f"Adapted from {source}, Figure 2.9, {license_name}. Shell model with a Ferrum formula.",
-		cropped_image("openstax-figure-2-9.jpg", (0, 0, 800, 309), 0, 0),
-		cropped_image("openstax-figure-2-9.jpg", (0, 309, 500, 381), 0, 309),
-		molecule("water", 628, 314, 145, 60),
+def electron_sharing_figures() -> None:
+	separate_water = (
+		valence_shell(173, 119, "O") + valence_shell(78, 205, "H") + valence_shell(268, 205, "H")
+		+ electron_dots((132, 59), (149, 49), (197, 49), (214, 59), (119, 171), (227, 171),
+			(68, 163), (278, 163))
 	)
-	write_figure(
-		"openstax-figure-2-10-with-ferrum.svg", 1538, 389, "Electron sharing in oxygen",
-		f"Adapted from {source}, Figure 2.10, {license_name}. Shell model with a Ferrum formula.",
-		cropped_image("openstax-figure-2-10.png", (0, 0, 1538, 327), 0, 0),
-		cropped_image("openstax-figure-2-10.png", (0, 327, 865, 389), 0, 327),
-		molecule("oxygen", 1159, 331, 144, 56),
+	shared_water = (
+		valence_shell(530, 119, "O") + valence_shell(452, 180, "H") + valence_shell(608, 180, "H")
+		+ electron_dots((489, 59), (506, 49), (554, 49), (571, 59))
+		+ shared_pair(477, 159, 52) + shared_pair(583, 159, -52)
+	)
+	shell_comparison(
+		"water", "Electron sharing in water", "2.9",
+		"Each hydrogen shares one pair with oxygen, and oxygen keeps two lone pairs.",
+		"One shared pair per O-H bond", separate_water, shared_water,
+	)
+
+	separate_oxygen = (
+		valence_shell(88, 144, "O") + valence_shell(250, 144, "O")
+		+ electron_dots((79, 70), (97, 70), (14, 135), (14, 153), (158, 118), (158, 170),
+			(241, 70), (259, 70), (324, 135), (324, 153), (180, 118), (180, 170))
+	)
+	shared_oxygen = (
+		valence_shell(467, 144, "O") + valence_shell(593, 144, "O")
+		+ electron_dots((458, 70), (476, 70), (393, 135), (393, 153),
+			(584, 70), (602, 70), (667, 135), (667, 153))
+		+ shared_pair(530, 132) + shared_pair(530, 156)
+	)
+	shell_comparison(
+		"oxygen", "Electron sharing in molecular oxygen", "2.10",
+		"Two oxygen atoms share two pairs, and each oxygen keeps two lone pairs. "
+		"The shell model shows the formal double bond.",
+		"Two shared pairs in O=O", separate_oxygen, shared_oxygen,
 	)
 
 
@@ -193,7 +242,7 @@ def main() -> None:
 	classification()
 	opioid_figures()
 	original_model_insets()
-	openstax_insets()
+	electron_sharing_figures()
 
 
 if __name__ == "__main__":

@@ -100,15 +100,27 @@ C resolves the pair. A or B can show detectable motion across live frames.
 
 Ask students to revise using the distance between the features and how each image was made. The 100 nm gap is smaller than A and B's 200 nm limit and larger than C's 10 nm limit. Enlarging A or a whole series of its frames in B adds no detail. A series of live frames can show detectable motion. C gives a structural image of a fixed specimen. Contrast helps a feature stand out against its background. Resolution tells you whether two nearby features can be distinguished. The resolution values are for this model. Actual instrument performance can vary.
 
-=== layout: big-image
+=== layout: two-over-one-panels
 
-@image
+# Yeast width: 0.7, 7, or 70 &micro;m? Show your work.
 
-![Calibrated yeast, rat neurons, Arabidopsis leaf cells, and Chlamydomonas. In the yeast panel, a dark-rimmed cell below tick 6 is about six small ruler spaces wide.](assets/lect06c-cells_2-microscopy/emlab-eukaryotic-comparison.image.svg)
+@top-left
 
-@caption
+![In the yeast micrograph, the large dark-rimmed cell below tick 6 is about six small spaces wide.](assets/lect06c-cells_2-microscopy/emlab-yeast-blaylock-ruler.jpg)
 
-*Large, round, dark-rimmed cell below tick 6* is about 6 spaces wide. Ticks 6-7 span 10 spaces (11 &micro;m). Width (0.7, 7, or 70 &micro;m)? Show your work.
+@top-right
+
+![Branching processes connect rat neurons.](assets/lect06c-cells_2-microscopy/emlab-animal-weston.jpg)
+
+![Arabidopsis leaf cells containing chloroplasts.](assets/lect06c-cells_2-microscopy/emlab-plant-federici.jpg)
+
+![Chlamydomonas cells with the source's 10 micrometer scale bar.](assets/lect06c-cells_2-microscopy/emlab-protist-chlamy.png)
+
+@bottom
+
+*Fungus* · _Saccharomyces cerevisiae_. Ticks 6-7 span 10 spaces (11 &micro;m). The large, dark-rimmed cell below 6 spans about 6 spaces.
+
+*Other fields, left to right* · Animal: rat neurons (39 &micro;m wide). Plant: _Arabidopsis_ leaf (200 &micro;m wide). Protist: _Chlamydomonas_ (10 &micro;m bar).
 
 @citation
 
@@ -625,15 +637,23 @@ Haycraft et al. (2005), Fig. 1A-C, public domain; cropped. https://doi.org/10.13
 
 Use the two specimens to compare a surface view and a section. Ask what the students can see directly. Which features need a source label or model to identify them? Leave the TEM panels unscaled.
 
-=== layout: two-panels
+=== layout: two-over-one-panels
 
 # The Cilia Are Still There. Are They Still Beating?
 
-@left
+@top-left
 
-![Two electron micrographs of mouse tracheal cilia. A shows round profiles with fine internal patterns and red lines, with a 250 nanometre scale bar. B shows clusters of pale, curving strands among rounded forms, with a 2 micrometre scale bar.](assets/lect06c-cells_2-microscopy/tracheal-cilia-comparison.image.svg)
+![Round profiles with fine internal patterns, straight red marks and a 250 nanometer scale bar.](assets/lect06c-cells_2-microscopy/tracheal-cilia-panel-a.png)
 
-@right
+*A* · 250 nm scale bar
+
+@top-right
+
+![Pale curving strands among rounded forms, with a 2 micrometer scale bar.](assets/lect06c-cells_2-microscopy/tracheal-cilia-panel-b.png)
+
+*B* · 2 &micro;m scale bar
+
+@bottom
 
 Tufts look unchanged after treatment. What would you record and compare to test beating? Match A and B to SEM or TEM. One clue each.
 
@@ -921,7 +941,7 @@ Greek roots of _eukaryote_\: _eu-_ means good or true, and _karyon_ means nut or
 
 @left
 
-![Freeze-fracture TEM of ridges on a yeast plasma membrane. The scale bar is 1 micrometer.](assets/lect06c-cells_2-microscopy/emlab-membrane-tem.image.svg)
+![Freeze-fracture TEM of ridges on a yeast plasma membrane. The scale bar is 1 micrometer.](assets/lect06c-cells_2-microscopy/emlab-membrane-wellcome-scaled.jpg)
 
 @right
 

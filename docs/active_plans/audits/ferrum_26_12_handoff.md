@@ -1,12 +1,16 @@
 # Ferrum 26.12.0 handoff
 
-Reproduced on December 26, 2026 with Ferrum Chemical Forge's installed `build/bin/ferrum`
-on macOS. Start with the CLI paths that silently omit tetrahedral stereo and the catalog
-templates that draw the wrong stereochemistry. The BIOL 301 priority cases are the glucose
-anomer comparisons on 03C45 and 04C11, followed by the projection comparisons on 04D20-21
-and 05D18/20. Slide numbers refer to the current Djot decks.
+These reproduction cases and slide references document an earlier Ferrum Chemical Forge 26.12.0
+build tested on December 26, 2026 on macOS. They preserve the observed behavior and expected
+chemistry from that snapshot.
 
-![The catalog alpha-glucose drawing crosses a ring bond. The SDF import drawings are identical. Native SMILES insertion shows distinct C1 wedge and hash bonds.](ferrum_26_12_evidence/glucose-stereo.image.svg)
+The currently installed 26.12.0 build exposes `render --skeletal`, static atom and bond highlights
+on `render`, and `haworth`, `fischer`, and `chair` commands for configured carbohydrate SMILES.
+Review these routes per molecule for the required projection, stereochemistry, and slide-size
+readability. Record independently confirmed limitations and local dispositions using the current
+[illustration plan](../active/biol301_scientific_illustration_plan.md#verification-and-completion).
+
+![The catalog alpha-glucose drawing crosses a ring bond. The SDF import drawings are identical. Native SMILES insertion shows distinct C1 wedge and hash bonds.](ferrum_26_12_evidence/glucose-stereo.webp)
 
 ## Tetrahedral stereo in the CLI
 
@@ -79,7 +83,7 @@ against the top and left edges. The SDF-open route places the same atom skeleton
 page with 40-unit bonds. Generate coordinates in the output document's drawing space so the
 molecule and its labels are visible at normal bond scale.
 
-![The top-left crop of the CLI SVG shows only a small clipped fragment of glucose.](ferrum_26_12_evidence/coordinate-clipping.image.svg)
+![The top-left crop of the CLI SVG shows only a small clipped fragment of glucose.](ferrum_26_12_evidence/coordinate-clipping.webp)
 
 ## Glucopyranose catalog templates
 
@@ -203,6 +207,32 @@ Generate native CDML for `morphine` from
 remain in CDML, but their strokes disappear in the SVG, even with 12-point fonts on
 each atom. The BIOL 301 helper retains full labels on molecules with `w1` or `h1`
 bonds to preserve Ferrum's ordinary stereobond rendering.
+
+## Atom highlights on static ATP
+
+03C29 and 10B16 use the same ATP figure. Ferrum 26.12.0 supports atom and bond
+highlights in `ferrum-reaction-v2`. A single step rendered all three colors on
+glycerol. The ordinary `ferrum render` command lacks this option.
+
+To reproduce, save `molecule_cdml("atp", skeletal=True)` from the
+[slide helper](../../../biol301/chemistry/ferrum.py) as `slide.cdml`. Use it as the
+initial drawing in a one-step reaction with a 1,000 ms duration. Highlight phosphorus
+atoms 16, 20 and 24 by their CDML IDs. Run
+`ferrum reaction render slide.json --at-ms 500 --to svg -o -`.
+The reaction reader rejects `stereoSemantics`. In a diagnostic copy without stereo
+metadata it still rejects the `w1` wedge. This is a reaction input limitation.
+
+For static illustrations, expose atom and bond highlights on the ordinary document
+renderer while retaining stereochemistry, label placement and bond clipping. The
+current slide recipe puts colored circles behind the three phosphorus labels.
+
+## Bond weights at slide size
+
+04D13 shows phosphatidylcholine beside a space-filling model and a membrane symbol.
+The [lipid recipe](../../../biol301/LECT04/chemistry/lipids.py) currently thickens single
+and double bond strokes after export. Check whether Ferrum's drawing settings can keep
+the long tails legible at that size while separating the two lines of the cis double bond
+and preserving the hashed bond at glycerol. If needed, extend those settings in Ferrum.
 
 ## Additional course cases
 

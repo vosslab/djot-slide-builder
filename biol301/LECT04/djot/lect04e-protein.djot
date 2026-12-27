@@ -66,18 +66,37 @@ Take one answer before naming the structure levels. Keep two ideas on the board.
 
 *Sucrase* splits sucrose into glucose and fructose using water.
 
-=== layout: one-panel
+=== layout: six-panels
 
 # Trypsin Models
 
-@body
+@top-left
 
-![Three views of bovine trypsin from PDB 3PTB: ribbon, space-filling surface, and wireframe with benzamidine bound at the active site in pink](assets/lect04e-protein/trypsin-models.image.svg)
+![Ribbon view of bovine trypsin, PDB 3PTB](assets/lect04e-protein/pdb04d-trypsin-ribbon-tight.webp)
 
+@top-center
 
-*Ribbon* &mdash; fold. *Surface* &mdash; pocket. *Wireframe* &mdash; atomic connections.
+![Space-filling surface of the same bovine trypsin chain](assets/lect04e-protein/pdb04e-trypsin-spacefill-tight.webp)
 
-Which view lets you trace the backbone? Find benzamidine in the active site.
+@top-right
+
+![Wireframe of trypsin with bound benzamidine in pink](assets/lect04e-protein/pdb04f-trypsin-wire-ligand-tight.webp)
+
+@bottom-left
+
+*Ribbon* &mdash; fold.
+
+Which view lets you trace the backbone?
+
+@bottom-center
+
+*Space-filling surface* &mdash; pocket.
+
+@bottom-right
+
+*Wireframe + ligand* &mdash; atomic connections.
+
+Find benzamidine in the active site.
 
 @citation
 
@@ -981,15 +1000,25 @@ Point to the teal cap and its contact with the ring. Suppose an AlphaFold model 
 
 Cryo-EM is my research field.
 
-=== layout: big-image
+=== layout: image-comparison
 
-@image
+# What does the detector measure about each spot?
 
-![In a schematic, an X-ray beam hits a protein crystal and diffracted rays reach different points on a detector. The adjacent lysozyme diffraction image shows spots in different positions and shades.](assets/lect04e-protein/xray-beamline.image.svg)
+@top-left
 
-@caption
+![An incident X-ray beam hits a protein crystal and diffracted rays reach different points on the detector.](assets/lect04e-protein/xray-beamline.drawn.svg)
 
-X-rays scatter from a protein crystal. What does the detector measure about each spot?
+@top-right
+
+![Lysozyme diffraction image showing spots in different positions and shades.](repo:biol301/LECT22/djot/assets/lect22b-diff22/diff22-lysozyme-diffraction.png)
+
+@bottom-left
+
+X-rays scatter from a protein crystal.
+
+@bottom-right
+
+Lysozyme diffraction image
 
 @citation
 

@@ -27,14 +27,16 @@ centers on apoptosis in 9.3 and includes supplemental autophagy and necrosis.
   illustration based on the fictional review observations. Compare the boundaries of the
   sealed fragments and ruptured cell, then use cargo recycling and survival in the third
   sample. The native prompts ask students to match processes and identify leakage before 16C6.
-- **16B5:2.1 and 16B5:3.1** use `interdigital-marked-foot-model.image.svg`. The micrograph is
-  OpenStax *Biology 2e* Figure 9.15, adapted from Michal Manas, CC BY-NC-SA 4.0. The resized
-  image preserves the payload and 500 &micro;m scale bar from the earlier course composite.
-  The BIOL 301 course team overlaid a landmark at the tissue bridge below the notch and
-  drew three explanatory states showing local cell death and a deeper gap. The micrograph
-  supplies one observed stage. Students compare it with the model and propose a time series
-  that could distinguish cells dying in place from their moving elsewhere. The earlier composite
-  `interdigital-evidence-model.svg` served 16B5:2.1.
+- **16B5:2.1 and 16B5:3.1** use the standalone `openstax-mouse-embryo-foot-marked.png`.
+  The micrograph is OpenStax *Biology 2e* Figure 9.15, adapted from Michal Mañas,
+  CC BY-NC-SA 4.0. The marked copy adds the BIOL 301 team's landmark A at the tissue bridge
+  below the notch. Its dimensions and 500 &micro;m scale bar match
+  `openstax-mouse-embryo-foot.png`, the unchanged source photograph.
+- **16B5:2.2 and 16B5:3.2** use the original BIOL 301 `interdigital-webbing-model.drawn.svg`.
+  Its three vector stages show local cell death and a deeper gap. The micrograph supplies one
+  observed stage. Students compare it with the model and propose a time series that could
+  distinguish cells dying in place from their moving elsewhere. The former
+  `interdigital-marked-foot-model.image.svg` combined both panels.
   [OpenStax Figure 9.15](https://openstax.org/books/biology-2e/pages/9-3-response-to-the-signal),
   [interdigital apoptosis evidence](https://pubmed.ncbi.nlm.nih.gov/7604973/).
 - **16C:30.1** uses the original BIOL 301 `photosynthesis-atom-routes.drawn.svg` by Codex,

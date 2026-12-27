@@ -21,7 +21,8 @@ generated or placed artwork.
 | Servier biology icons | `OTHER_REPOS/bioicons/static/icons/cc-by-3.0/` | Normalize locally and credit the source, such as LECT04E |
 
 Use plain `.svg` for licensed third-party artwork adapted locally, `.drawn.svg` for original
-vector artwork, and `.image.svg` when the SVG embeds raster artwork.
+vector artwork, and standalone WebP for original or instructor-owned raster artwork. Keep
+third-party raster photos or plots local in their original PNG or JPEG format.
 
 ## Ferrum chemistry and sugars
 
@@ -49,16 +50,18 @@ repository root.
 Keep lecture recipes and compound catalogs in the owning lecture's `chemistry/` folder. Shared
 rendering and composition use the [BIOL 301 chemistry guide](../../biol301/chemistry/README.md).
 
-Ferrum 26.12.0's generic `convert`, `coords`, and `render` workflow overlapped atom labels and
-clipped an ethanol drawing. It also collapsed tested tetrahedral epimers to identical layouts.
-The CLI has no general Fischer route. Its `haworth` command accepts restricted syntax for
-directly linked glycosidic rings. For standalone Haworth sugars, record verified IsoSMILES plus
-the sugar code, ring size, and anomer for the requested projection. For example, `ARLRDM`
-identifies D-glucose. The standalone sugar workflow awaits Ferrum support. Keep the intended
-molecular forms in [sugars.yaml](../../biol301/LECT04/chemistry/sugars.yaml) and check the requested view
-against the [glucose projection conventions](SCIENTIFIC_ILLUSTRATION_STANDARD.md#generate-explicit-2d-chemistry).
-See [ferrum_26_12_handoff.md](../active_plans/audits/ferrum_26_12_handoff.md) for reproducible
-CLI tests, expected stereochemistry, and priority course examples.
+The installed Ferrum 26.12.0 CLI accepts configured isomeric SMILES for standalone sugars.
+Use `fischer` for open-chain forms, `haworth` for cyclic forms, and `chair` for pyranose
+chair views. Check each molecule's output against the requested projection and stereochemistry.
+Keep known sugar codes such as `ARLRDM` for D-glucose alongside the verified IsoSMILES and
+record ring size and anomer for cyclic forms.
+[Sugar catalog](../../biol301/LECT04/chemistry/sugars.yaml)
+[Glucose projection conventions](SCIENTIFIC_ILLUSTRATION_STANDARD.md#generate-explicit-2d-chemistry)
+
+The earlier Ferrum snapshot documented clipping, overlapping labels, and lost stereochemistry
+in the generic `convert`, `coords`, and `render` workflow. Use the handoff reproduction cases
+when checking those routes on a current build.
+[Ferrum 26.12 snapshot](../active_plans/audits/ferrum_26_12_handoff.md)
 
 Before rendering a reaction, name the net transformation and check the atom balance. For example,
 in phosphoglucose isomerase, glucose-6-phosphate and fructose-6-phosphate have the same formula.
@@ -273,18 +276,21 @@ Embed an accepted vector with a relative Djot path and useful alt text, for exam
 ![Enzyme binding](assets/lect05b-enzymes/lock_key.drawn.svg)
 ```
 
-Use `.drawn.svg` for vector-only artwork and
-`.image.svg` when the SVG embeds raster artwork. Keep the editable source (IsoSMILES and
-generation command, drawing recipe, scene, or coordinate file) and provenance beside the asset
-or in the lecture development notes.
+Place raster artwork as a separate image. Keep the editable source (IsoSMILES and generation
+command, drawing recipe, scene, or coordinate file) and provenance beside the asset or in the
+lecture development notes.
 Use the tool's natural output for images. In ODP, keep authored slide text editable above
 transparent objects and slide objects movable; labels integral to a figure can remain in its image.
 
-Check scientific evidence and the final crop at classroom size. Build the ODP and its PDF, then
-inspect both, including a static PDF view of any animated asset. Keep generated previews and
-intermediates in `_temp/`. Follow the
-[slide authoring guide](AUTHORING_GUIDE.md), [raster image guide](RASTER_IMAGE_GUIDE.md), and
-[slide conversion checklist](../SLIDE_CONVERSION_CHECKLIST.md) for placement and output review.
+Review the scientific evidence and the final placement at classroom size using the
+[illustration rubric](SCIENTIFIC_ILLUSTRATION_STANDARD.md#review-at-slide-size). Rebuild affected
+decks with repository scripts and inspect the available ODP and PDF outputs, including a static
+view of any animated asset. Run LibreOffice-capable commands with required escalation. For hidden
+slides or when fresh PDFs are unavailable, use Pillow and `rsvg-convert` to compose proofs in
+`_temp/` from the compiled slide's canvas, palette, picture rectangles, and adjacent text.
+Include each distinct placement context and record any unverified export checks. Have independent
+reviewers check the scientific evidence and visual quality in those proofs.
+[Slide-size proof and review procedure](../active_plans/active/biol301_scientific_illustration_plan.md#verification-and-completion)
 
 ### Reaction motion trials
 

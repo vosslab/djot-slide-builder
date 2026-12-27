@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+	viewBox="20 15 780 415" role="img" aria-labelledby="title description">
+	<title id="title">X-ray beamline schematic</title>
+	<desc id="description">An incident beam strikes a protein crystal. Diffracted rays hit a flat detector at different positions. The beam stop blocks the straight-through beam.</desc>
+	<metadata>BIOL 301 course beamline schematic.</metadata>
+	<g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#333333">
+		<text x="38" y="49" font-size="30" font-weight="700">Beamline schematic</text>
+		<g id="detector">
+			<path d="M 638,137 L 770,71 L 785,79 L 785,357 L 770,349 L 638,415 Z" fill="#043E62"/>
+			<path id="detector-face" d="M 638,137 L 770,71 L 770,349 L 638,415 Z"
+				fill="#C0D5E2" stroke="#043E62" stroke-width="4" stroke-linejoin="round"/>
+			<path d="M 650,142 L 758,88 L 758,342 L 650,396 Z"
+				fill="#CEEBFD" stroke="#076DAD" stroke-width="2"/>
+			<path d="M 650,269 L 758,215 M 704,115 V 369" fill="none"
+				stroke="#076DAD" stroke-width="2" opacity=".25"/>
+		</g>
+		<g id="crystal-holder">
+			<path d="M 330,258 V 334" fill="none" stroke="#666666" stroke-width="7"/>
+			<path d="M 306,336 H 354" stroke="#666666" stroke-linecap="round" stroke-width="7"/>
+		</g>
+		<g id="incident-rays" fill="#B74300" stroke="#B74300">
+			<path d="M 47,243 H 330" fill="none" stroke="#FFD080" stroke-width="15"
+				stroke-linecap="round" opacity=".65"/>
+			<path d="M 47,243 H 330" fill="none" stroke-width="5" stroke-linecap="round"/>
+			<path d="M 186,233 L 205,243 L 186,253 Z" stroke="none"/>
+			<path id="straight-through-beam" d="M 330,243 H 670" fill="none"
+				stroke-width="2.75" opacity=".68"/>
+		</g>
+		<g id="diffracted-rays" fill="none" stroke="#935D00" stroke-width="3.45" stroke-linecap="round">
+			<path d="M 330,243 L 666,158"/>
+			<path d="M 330,243 L 745,118"/>
+			<path d="M 330,243 L 719,171"/>
+			<path d="M 330,243 L 738,217"/>
+			<path d="M 330,243 L 656,279"/>
+			<path d="M 330,243 L 716,308"/>
+			<path d="M 330,243 L 753,330"/>
+			<path d="M 330,243 L 674,374"/>
+		</g>
+		<g id="detector-intersections" fill="#B74300" stroke="#FFFFFF" stroke-width="1.7">
+			<circle cx="666" cy="158" r="6.6"/>
+			<circle cx="745" cy="118" r="6.6"/>
+			<circle cx="719" cy="171" r="6.6"/>
+			<circle cx="738" cy="217" r="6.6"/>
+			<circle cx="656" cy="279" r="6.6"/>
+			<circle cx="716" cy="308" r="6.6"/>
+			<circle cx="753" cy="330" r="6.6"/>
+			<circle cx="674" cy="374" r="6.6"/>
+		</g>
+		<g id="beam-stop">
+			<ellipse cx="672" cy="243" rx="7" ry="11" fill="#333333" stroke="#FFFFFF" stroke-width="2"/>
+		</g>
+		<g id="crystal" stroke="#004D3E" stroke-width="3" stroke-linejoin="round">
+			<path d="M 307,238 L 319,222 L 340,219 L 354,235 L 344,257 L 320,265 L 307,251 Z"
+				fill="#BFE3DC"/>
+			<path d="M 307,238 L 326,238 L 319,222 M 326,238 L 340,219
+				M 326,238 L 354,235 M 326,238 L 344,257 L 320,265 Z"
+				fill="#80FFE5"/>
+		</g>
+		<g id="annotation-strokes" stroke="#666666" stroke-width="2.5" stroke-linecap="round" fill="none">
+			<path d="M 121,209 V 232"/>
+			<path d="M 246,305 L 305,260"/>
+			<path d="M 479,131 L 539,180"/>
+			<path d="M 670,91 L 690,107"/>
+		</g>
+		<g id="apparatus-labels" font-size="26" font-weight="650">
+			<text x="48" y="199">Incident X-ray beam</text>
+			<text x="96" y="326">Protein crystal</text>
+			<text x="388" y="118">Diffracted X-rays</text>
+			<text x="577" y="87">Detector</text>
+		</g>
+	</g>
+</svg>

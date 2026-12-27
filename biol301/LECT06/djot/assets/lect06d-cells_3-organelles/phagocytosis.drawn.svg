@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="426" height="266" viewBox="48 80 426 266" role="img" aria-labelledby="title desc">
+  <title id="title">Phagocytosis</title>
+  <desc id="desc">A pigment particle enters a membrane-bound phagosome.</desc>
+  <style>text{font:500 21px sans-serif;fill:#17324d}</style>
+  <text x="62" y="110">Pigment particle</text>
+  <circle cx="145" cy="205" r="28" fill="#9d6658"/>
+  <path d="M180 205H278 M264 191L278 205L264 219" fill="none" stroke="#d24b43" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M310 145C350 95 430 110 450 165C470 220 425 270 365 265C300 260 280 205 310 145Z" fill="#d9eeec" stroke="#28799a" stroke-width="9"/>
+  <circle cx="370" cy="180" r="26" fill="#9d6658"/>
+  <text x="294" y="325">phagosome</text>
+</svg>

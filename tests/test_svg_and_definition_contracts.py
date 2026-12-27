@@ -31,8 +31,6 @@ def test_imported_djot_text_uses_character_references() -> None:
 def test_svg_payload_and_aspect_survive_comparison_export(tmp_path: pathlib.Path) -> None:
 	"""A figure stays SVG while unequal captions share an aligned native text row."""
 	svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100">'
-		'<image width="200" height="100" href="data:image/webp;base64,'
-		'UklGRiYAAABXRUJQVlA4IBoAAAAwAQCdASoBAAEAAMASJaQAA3AA/v7deAAAAA=="/>'
 		'<text x="10" y="50">Editable label</text></svg>')
 	(tmp_path / "figure.svg").write_text(svg)
 	source = tmp_path / "comparison.djot"
@@ -60,12 +58,6 @@ def test_svg_payload_and_aspect_survive_comparison_export(tmp_path: pathlib.Path
 			assert member.endswith(".svg")
 			packaged_svg = parse_test_xml(archive.read(member))
 			assert "Editable label" in packaged_svg.itertext()
-			embedded_image = packaged_svg.find(".//{http://www.w3.org/2000/svg}image")
-			assert embedded_image is not None
-			image_uri = embedded_image.get("href") or embedded_image.get(
-				f"{{{slide_lib.odp_export.XLINK_NS}}}href", "")
-			uri_header, _, payload = image_uri.partition(",")
-			assert uri_header.startswith("data:image/") and payload.strip()
 			x, y, width, height = (float(image.getparent().attrib[f"{{{svg_ns}}}{name}"].removesuffix("cm"))
 				for name in ("x", "y", "width", "height"))
 			display = figure.content.placement.displayed_rectangle
@@ -177,22 +169,26 @@ def test_svg_dimensions_require_local_static_positive_viewport(tmp_path: pathlib
 
 #============================================
 @pytest.mark.parametrize("tag", ["image", "feImage"])
-def test_drawn_svg_rejects_nested_images_without_blocking_image_wrappers(
-		tmp_path: pathlib.Path, tag: str) -> None:
-	"""An image wrapper cannot claim the trackable image-free drawing filename."""
-	path = tmp_path / "figure.drawn.svg"
-	path.write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 10">'
-		'<rect width="20" height="10"/></svg>')
-	assert slide_lib.svg_images.dimensions(path) == (20, 10)
-	image = f'<{tag} href="data:image/webp;base64,UklGRiYAAABXRUJQVlA4IBoAAAAwAQCdASoBAAEAAMASJaQAA3AA/v7deAAAAA=="/>'
-	if tag == "feImage":
-		image = '<defs><filter id="photo">' + image + '</filter></defs>'
+def test_image_free_svg_rejects_nested_images_regardless_of_suffix(tag: str) -> None:
+	"""Explicit image-free validation also applies to historical SVG filenames."""
 	wrapped = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 10">'
-		'<g><svg>' + image + '</svg></g></svg>')
-	path.write_text(wrapped)
-	with pytest.raises(ValueError, match=r"\.drawn\.svg cannot contain image elements"):
-		slide_lib.svg_images.dimensions(path)
-	assert slide_lib.svg_images.dimensions_blob(wrapped.encode(), "figure.image.svg") == (20, 10)
+		f'<g><{tag} href="data:image/webp;base64,YQ=="/></g></svg>').encode()
+	with pytest.raises(ValueError, match="cannot contain image elements"):
+		slide_lib.svg_images.dimensions_blob(wrapped, "figure.drawn.svg")
+	with pytest.raises(ValueError, match="cannot contain image elements"):
+		slide_lib.svg_images.dimensions_blob(wrapped, "figure.image.svg", image_free=True)
+
+
+#============================================
+def test_image_free_svg_allows_fragment_references() -> None:
+	"""Strict sizing accepts reusable vector shapes and paint in the same document."""
+	svg = (b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 10">'
+		b'<defs><linearGradient id="color"/><rect id="shape" width="20" height="10"/></defs>'
+		b'<use href="#shape" fill="url(#color)"/></svg>')
+	assert slide_lib.svg_images.dimensions_blob(svg, "figure.svg", image_free=True) == (20, 10)
+	inline = svg.replace(b'#shape', b'data:image/png;base64,YQ==')
+	with pytest.raises(ValueError, match="references must be local fragments"):
+		slide_lib.svg_images.dimensions_blob(inline, "figure.svg", image_free=True)
 
 
 #============================================

@@ -13,9 +13,10 @@ image content.
 
 - Prepare each image from the best authorized original and keep that original recoverable.
   Preserve the proportions, orientation, color, and details students need to see.
-- Reserve WebP for instructor-owned images. Keep all PNG files and all third-party assets local
-  and ignored by Git. Reference third-party JPEG or PNG files in their original format from
-  Djot so local builds can read them directly.
+- Keep raster artwork in standalone files and reference it directly. Use WebP for original or
+  instructor-owned raster artwork. Keep all PNG files and all third-party assets local and
+  ignored by Git. Reference third-party JPEG or PNG files in their original format from Djot.
+  Add any new labels in native Djot text boxes.
 - Reuse one prepared asset when slides differ only in display size. Save separate crops when
   they help students inspect different details.
 - Choose resolution for the largest intended slide placement. Keep small originals at their

@@ -46,13 +46,13 @@ surrounding prose stay native. Source ODP animation targets distinguish static m
 Marker removal depends on restored content/behavior and sound rendering; attended playback is
 reported separately when native target/order and static evidence already verify the conversion.
 
-LECT08's reviewed labeled figures use one embedded quality-90 WebP and live SVG text at
-source-derived coordinates. The WebP includes the selected artwork and reviewed diagram marks;
-marks are rasterized, labels remain editable in the SVG. Titles/captions and surrounding prose
-remain native. Crop to the image group, not the slide, and inspect actual LibreOffice output.
-This is an explicit asset repair, not automatic importer grouping. Multi-image overlaps,
-native tables, and unresolved masks retain their own repair paths. Static fidelity does not
-clear an interaction warning. Inventory: `genetics/LECT08/djot/assets/labeled_figures.json`.
+The original LECT08 repair used legacy SVG wrappers containing WebP artwork and live SVG labels
+at source-derived coordinates. The inventory is `genetics/LECT08/djot/assets/labeled_figures.json`.
+For new repairs, place raster artwork directly on the slide and use native Djot for added
+labels, titles, captions, and surrounding prose. Crop to the figure bounds and inspect actual
+LibreOffice output. Multi-image overlaps, native tables, and unresolved masks retain their own
+repair paths. Verify interaction separately from static fidelity.
+[SVG diagram components](slide-specs/SVG_DIAGRAMS.md)
 
 ### Image-owned click-to-remove covers
 

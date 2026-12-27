@@ -78,7 +78,9 @@ These instructor preferences continue [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md).
 - Preserve glyphs when converting EMF and WMF figures to SVG. Convert StarView Metafiles (SVM)
   to PNG and check label readability at slide size.
 
-- For labeled diagrams, build SVG files containing embedded images and legible labels.  - Put the two M-checkpoint diagrams in separate SVG files, with their explanatory sentences in
+- Keep SVG diagrams vector-only and place raster images directly with any added labels in
+  native Djot text boxes. [SVG diagram components](slide-specs/SVG_DIAGRAMS.md)
+- Put the two M-checkpoint diagrams in separate SVG files, with their explanatory sentences in
   regular text boxes beneath them in a 2 by 2 layout. Give the diagrams the larger row.
 - Make defined words stand out with bold and underline; some selective color is welcome.  - Embed SVG directly in ODP. Apply suitable diagram repairs throughout Lecture 06 and retain
   `@replaceme` wherever conversion cannot preserve the pedagogical intent.

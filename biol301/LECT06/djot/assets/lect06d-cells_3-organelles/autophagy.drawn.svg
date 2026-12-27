@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="476" height="265" viewBox="0 0 476 265" role="img" aria-labelledby="title desc">
+  <title id="title">A damaged mitochondrion is enclosed in an autophagosome</title>
+  <desc id="desc">The same amber mitochondrion with folded cristae appears first in the cytosol and then inside two separate teal membranes.</desc>
+  <defs>
+    <g id="mitochondrion" stroke="#764917" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-50 -1 C-48 -24 -26 -35 -5 -25 C11 -18 17 -21 32 -17 C52 -12 57 9 44 21 C29 36 14 22 0 21 C-24 22 -52 25 -50 -1Z" fill="#efbe72" stroke-width="4"/>
+      <path d="M-41 5 C-43 -7 -36 -18 -28 -19 L-27 4 Q-25 11 -22 3 L-17 -18 Q-10 -20 -4 -15 L-6 3 Q-6 10 -1 5 L6 -11 Q11 -10 17 -10 L15 8 Q16 16 20 8 L27 -9 Q38 -10 42 1" fill="none" stroke-width="3.5"/>
+    </g>
+  </defs>
+  <ellipse cx="353" cy="102" rx="102" ry="82" fill="#c1e2d7" stroke="#146d67" stroke-width="5"/>
+  <ellipse cx="353" cy="102" rx="90" ry="70" fill="#f6fcf8" stroke="#146d67" stroke-width="4"/>
+  <use xlink:href="#mitochondrion" x="99" y="102"/>
+  <use xlink:href="#mitochondrion" x="353" y="102"/>
+  <path d="M169 102 H230 M218 90 L230 102 L218 114" fill="none" stroke="#273e48" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#17324d" text-anchor="middle">
+    <text x="99" y="215">Damaged</text>
+    <text x="99" y="244">mitochondrion</text>
+    <text x="353" y="215">Autophagosome</text>
+    <text x="353" y="244" font-weight="normal">Double membrane</text>
+  </g>
+</svg>

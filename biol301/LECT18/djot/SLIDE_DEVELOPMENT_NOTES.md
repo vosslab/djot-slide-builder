@@ -452,8 +452,9 @@ The other active third-party figures are:
 - *Where Are the Telomere Signals?* uses the telomere FISH image by Hesed Padilla-Nash and Thomas Ried, NCI, [NIGMS Image Gallery](https://www.nigms.nih.gov/image-gallery/2626), under the gallery-wide [CC BY-NC-SA 3.0 terms](https://creativecommons.org/licenses/by-nc-sa/3.0/). Used unaltered for noncommercial teaching. The image shows bright signals at chromosome ends and has no scale bar.
 - *Lymphocyte Telomere Length Across Ages* uses Aubert et al. (2012), Figure 2A,
   [doi:10.1371/journal.pgen.1002696.g002](https://doi.org/10.1371/journal.pgen.1002696.g002),
-  CC BY 4.0. The SVG embeds the publisher's unmodified Figure 2 raster and crops to the full
-  lymphocyte data panel with its tick values and n=835. The slide supplies the shared axis
+  CC BY 4.0. The standalone `chrom18-lymphocyte-panel.png` uses the same 830 × 810 crop as the
+  former SVG viewport, starting at (110, 0) in the publisher's Figure 2 raster. The crop keeps
+  the full lymphocyte data panel with its tick values and n=835. The slide supplies the shared axis
   titles and units as editable text. Its cross-sectional age association does not establish a person's age or a
   within-person rate.
 - `DNA Wraps Around Histones` uses the original animator view of PDB 1AOI documented below.

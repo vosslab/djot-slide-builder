@@ -1,12 +1,11 @@
 # SVG diagram components
 
 In ODP, keep authored slide text editable above transparent objects and slide objects movable;
-labels integral to a figure can remain in its image. A figure may be a single image object. For a
-labeled diagram, use a self-contained SVG with original artwork and vector leaders or arrows.
-Labels may be SVG text, vector paths, or part of the image, as appropriate. Compose one artwork
-image with its associated labels; labels may extend beyond the image rectangle. Size the SVG
-viewport to include those labels and leaders. Keep slide titles, captions, and explanatory prose
-in native Djot text boxes. Do not convert a complete slide into a bitmap to preserve its layout.
+labels integral to a figure can remain in its image. For a labeled vector diagram, use a
+self-contained SVG with vector artwork, leaders, and arrows. Labels may be SVG text or vector
+paths and may extend beyond the artwork. Size the SVG viewport to include them. Place raster
+artwork directly on the slide with any added labels in native Djot text boxes. Keep slide titles,
+captions, and explanatory prose in native Djot text boxes. Build the slide layout in Djot.
 Use the [image replacement checklist](IMAGE_REPLACEMENT_CHECKLIST.md) when selecting or replacing
 figure artwork.
 
@@ -16,8 +15,10 @@ figure artwork.
 - Supply positive absolute width/height or a finite, positive-size `viewBox`.
 - Use a transparent canvas so the slide background shows through. Crop unused outer space while
   keeping labels, strokes and arrowheads clear of the viewport edge. Preserve white fills that
-  belong to biological structures, annotation panels or embedded source images.
-- Embed PNG/JPEG component artwork with data URIs. Preserve transparency and source geometry.
+  belong to biological structures or annotation panels.
+- Never embed raster images in vector artwork. Place original or instructor-owned raster assets
+  as standalone WebP files and local third-party raster assets in their original PNG or JPEG
+  format. [Raster image guide](RASTER_IMAGE_GUIDE.md)
 - When labels are text, use explicit coordinates, fonts, sizes, and subscript positioning.
 - Apply the font roles in [HUMAN_GUIDANCE.md](../HUMAN_GUIDANCE.md): Atkinson Hyperlegible Next for
   ordinary SVG text, Atkinson Hyperlegible Mono for monospace and IBM Plex Sans Condensed for
@@ -33,21 +34,16 @@ figure artwork.
 - SVG sizing reads the viewport directly. LibreOffice produces the PDF with image resolution
   reduced to 80 dpi. The pypdf bookmark pass merges duplicate PDF objects.
 
-An embedded bitmap retains its original resolution; wrapping it in SVG does not add detail.
-
-## Drawing and image-wrapper filenames
+## SVG filenames
 
 - Use `name.drawn.svg` for a reviewed original drawing composed of vector shapes and text.
   Lint and builds reject `image` and `feImage` elements anywhere inside it, including nested
   SVGs and filter definitions.
-- Use `name.image.svg` for a reviewed SVG with embedded images. Examples include original
-  generator captures and the C31 chromosome staining figure.
 - Use ordinary `name.svg` for licensed source artwork and for SVGs awaiting provenance review.
   Confirm each item's ownership and redistribution rights before including it in a deck.
 
-If validation finds an image inside `.drawn.svg`, use an ordinary `.svg` filename until the
-artwork is reviewed for provenance. Do not remove source or copyright information to pass this
-check.
+Existing `.image.svg` files are legacy assets and may still import. When updating one, keep
+any raster component in a separate file and preserve its attribution.
 
 ODP import selects an original metafile or SVG before an alternate raster preview when both are
 present. SVM imports as PNG. EMF and WMF import as SVG. Failed conversions and converted SVGs
@@ -56,9 +52,9 @@ A failure alone does not show what unseen content needs reconstruction. The meas
 and LibreOffice compatibility corrections are recorded in
 [../archive/metafile_vector_followup.md](../archive/metafile_vector_followup.md).
 
-Existing labels already baked into source artwork remain part of the image. Newly reconstructed
-labels may use text, paths, or image content. Review labels at presentation scale, particularly
-after changing crops or fonts.
+Existing labels already baked into source artwork remain part of the image. Use SVG text or paths
+for labels in vector drawings and native Djot labels for standalone raster images. Review labels
+at presentation scale, particularly after changing crops or fonts.
 
 ### Normalize a drawn SVG
 
@@ -112,9 +108,9 @@ rsvg-convert --width 1200 --background-color white \
   --output "$scratch/specific-activity-composed.png" "$composed"
 ```
 
-The `.drawn.svg` working copy is for this normalizer's input contract. Preserve the reviewed
-asset suffix that fits the final artwork, whether ordinary `.svg`, `.drawn.svg`, or
-`.image.svg`. This source icon already fits its painted bounds, so the report says `no changes`.
+The `.drawn.svg` working copy is for this normalizer's input contract. Keep the reviewed asset
+suffix that fits the vector artwork, either ordinary `.svg` or `.drawn.svg`. This source icon
+already fits its painted bounds, so the report says `no changes`.
 Keep slide text in native Djot text boxes and ordinary ODP text. Follow the
 [master image replacement checklist](IMAGE_REPLACEMENT_CHECKLIST.md) when selecting or replacing
 figure artwork.

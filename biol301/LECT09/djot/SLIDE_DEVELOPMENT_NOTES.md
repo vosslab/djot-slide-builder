@@ -123,14 +123,17 @@ Source evidence is the original 84-page 2024 PDF, four old-view sheets, imported
 - 09B:4.1 and 6.1 reuse the 04D course drawing `bilayer-clear.drawn.svg` via its canonical
   `repo:` path to connect the phospholipid orientation explanation to permeability feedback.
   OpenStax *Biology 2e* section 5.1 remains the assigned reading.
-- `&beta;-Barrel Bacterial Pore`, in the 09B study block, uses `porin-endon.image.svg` (SHA-256
-  `945f03ffae59a658e5bad929c29e0fbcfef143115f758a4341297add8c053725`). The right-hand view is the
+- `&beta;-Barrel Bacterial Pore`, in the 09B study block, uses the lossless WebP
+  `porin-endon.webp`. The right-hand view is the
   end-on molecular rendering of [PDB 1PRN, chain A](https://www.rcsb.org/structure/1PRN), deposited
   by Andreas Kreusch and Georg E. Schulz. The extracted chain input's SHA-256 is
   `2bea893ad2aba42c148b68db539a7cb78ab84274553234668f053873587978c4`. The course production
-  embedded the generated PNG in a labeled SVG wrapper. The [wwPDB usage policy](https://www.rcsb.org/pages/usage-policy)
-  applies CC0 1.0 to the source data. The view and wrapper are course work. The production
-  record identifies the course and rendering tool. Individual wrapper authorship is unresolved.
+  originally embedded the generated PNG in an SVG wrapper (SHA-256
+  `945f03ffae59a658e5bad929c29e0fbcfef143115f758a4341297add8c053725`). The WebP preserves its
+  562 × 648 rendering pixel for pixel, and the label is editable slide text. The
+  [wwPDB usage policy](https://www.rcsb.org/pages/usage-policy) applies CC0 1.0 to the source data.
+  The view and original wrapper are course work. The production record identifies the course
+  and rendering tool. Individual wrapper authorship is unresolved.
 - 09C opens with dynamic equilibrium and then the exact Barfooz photo at `Why Does a Pond
   Cell Need a Water Outlet?`. That placement keeps its visible Commons attribution and adds
   no scale. A still photo shows the positions of the vacuoles. Their water-expulsion function

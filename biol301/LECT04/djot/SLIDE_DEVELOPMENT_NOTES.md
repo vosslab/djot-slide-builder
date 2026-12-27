@@ -220,13 +220,13 @@ The deposited coordinates cited below are CC0 1.0 under the [RCSB PDB usage poli
 The images are course-created renderings. RCSB's [citation policy](https://www.rcsb.org/pages/policies)
 gives credit guidance for renders made with PDB data.
 
-- *Trypsin Models* uses `trypsin-models.image.svg`, a panel of three course-created
+- *Trypsin Models* presents three course-created
   [Mol* views](https://doi.org/10.1093/nar/gkab314) of bovine beta-trypsin chain A with
   benzamidine from [RCSB PDB 3PTB](https://www.rcsb.org/structure/3PTB), deposited by
   W. Bode, P. Schwager and J. Walter. The views share an orientation and show ribbon,
   space-filling and wireframe representations. For the wireframe, the bound ligand was shown
   in pink and drawn slightly larger for visibility. Its coordinates were kept. The course
-  tightened the three PNG frames and embedded them in one SVG.
+  tightened the three PNG frames. The slide displays lossless WebP copies of those cropped frames in three native image slots.
   [Marquart et al. (1983), *Acta Crystallographica B* 39, 480-490](https://doi.org/10.1107/S010876818300275X).
 - Previously, *Quaternary Structure Examples* used `quaternary-examples.image.svg`, which embeds two
   course Goodsell Oxillustrate WebP renderings of biological assembly 1. The left image,
@@ -468,11 +468,11 @@ respectively. Browser comparison played both; simultaneous Impress GIF playback 
   The previous course files were `chaperonin-entry.svg`, `chaperonin-closed.svg`, and
   `chaperonin-release.svg`. [PDB 1AON, CC0 coordinates](https://www.rcsb.org/structure/1AON)
   and [Xu, Horwich, and Sigler](https://doi.org/10.1038/41944).
-- **04E:69.1.** `xray-beamline.image.svg` pairs a BIOL 301 beamline schematic with
+- **04E:69.1.** Separate slide panels pair the BIOL 301 schematic `xray-beamline.drawn.svg` with
   Del45's real lysozyme diffraction image. The schematic connects the crystal to detector
   positions and shows the beam stop. Students identify the measured spot positions and
   intensities before discussing estimated phases, electron density, and model fitting.
-  The embedded public-domain PNG is uncropped and is reused from
+  The slide references the uncropped public-domain PNG
   `diff22-lysozyme-diffraction.png` at 22B:52.1 and 93.1. The previous course drawing
   was `xray-workflow.svg`. Page 65 of the archived 2024 lecture provides apparatus
   context. [Del45's image and public-domain dedication](https://commons.wikimedia.org/wiki/File:Lysozym_diffraction.png).

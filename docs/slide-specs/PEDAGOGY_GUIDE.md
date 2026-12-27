@@ -181,7 +181,7 @@ show contrast, sequence, examples, or alternate views.
 
 Make the main object, key comparison, and direction obvious through size, placement, labels,
 arrows, and spacing. Label figure parts directly when useful. Keep figures large enough to read
-and preserve their proportions, including artwork embedded within SVGs.
+and preserve their proportions.
 
 The earlier guide's suggestion of two to four visuals is a planning aid, not a maximum enforced
 on every slide. Galleries, time series, and alternate views can justify more. A clear purpose

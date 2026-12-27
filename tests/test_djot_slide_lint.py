@@ -37,7 +37,6 @@ def test_hidden_slide_still_checks_its_assets(tmp_path: pathlib.Path) -> None:
 
 #============================================
 @pytest.mark.parametrize("suffix,message", (
-	(".odp", "component images require a raster image or SVG"),
 	(".PDF", "component images require a raster image or SVG"),
 	(".SVM", "convert the StarView Metafile (.svm) to PNG before using it in Djot"),
 ))

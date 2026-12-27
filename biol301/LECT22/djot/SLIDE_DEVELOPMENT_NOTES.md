@@ -559,11 +559,10 @@ recipe=biol301/LECT22/djot/artwork_recipes/ribosome_history
 source source_me.sh && python3 -B "$recipe/render_maps.py" _temp/ribosome-input _temp/ribosome-output
 source source_me.sh && python3 -B "$recipe/render_model.py" _temp/ribosome-input _temp/ribosome-output
 source source_me.sh && python3 -B "$recipe/render_diffraction.py" _temp/ribosome-input _temp/ribosome-output
-source source_me.sh && python3 -B "$recipe/make_figure.py" _temp/ribosome-output _temp/ribosome-output
+source source_me.sh && python3 -B "$recipe/make_figure.py" _temp/ribosome-output
 ```
 
-Each script takes `input_dir output_dir`. `make_figure.py` reads the diffraction script's
-`22b-1ffk-measured-reflections.webp` from its input directory and writes the combined SVG. The
+The diffraction recipe produces the standalone 1FFK reflection plot. The schematic recipe takes only an output directory and writes the separate crystal SVG. The
 article images are extracted separately; the method and page numbers are recorded in the artwork
 integration notes above and `_temp/recording/ribohistory/report.md`.
 
@@ -606,3 +605,18 @@ The opening asks for a written prediction before the next page supplies feedback
 choice for this self-study extension, that sequence adapts Barkley and Major, *Interactive
 Lecturing* (2018), "Linked Lecturettes," step 3, which suggests a question or quick write between
 short explanatory segments. Projected fit and export behavior require assembled-deck review.
+
+
+### Table sugar molecular diagram
+
+The standalone sucrose Haworth diagram uses the stereochemical SMILES from
+[ChEBI:17992](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17992).
+Ferrum renders the six-membered glucose ring at left and the five-membered fructose ring
+at right, joined by the glycosidic oxygen. Generate the native artwork with:
+
+```bash
+"$HOME/nsh/RUST/ferrum-chemical-forge/build/bin/ferrum" haworth 'OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O' -o _temp/sucrose-haworth.svg
+```
+
+The slide SVG crops the page to the rendered ink using the bounds helper in
+`biol301/chemistry/ferrum.py`. Native slide text identifies the rings and linkage.

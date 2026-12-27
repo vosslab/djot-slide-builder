@@ -9,12 +9,14 @@ import pathlib
 import subprocess
 
 # PIP3 modules
+import lxml.etree
 import PIL.Image
 import PIL.ImageDraw
 import PIL.ImageFont
 import PIL.ImageOps
 
 # Local Modules
+import slide_lib.svg_images
 import slide_lib.djot_parser
 import slide_lib.djot_sources
 import slide_lib.native_model
@@ -40,8 +42,20 @@ def deck_paths(course: pathlib.Path) -> list[pathlib.Path]:
 
 
 #============================================
+def svg_asset_problem(root: pathlib.Path, asset: str) -> str:
+	"""Check course artwork without rendering and report the validation error in the inventory."""
+	try:
+		blob = (root / asset).read_bytes()
+		slide_lib.svg_images.dimensions_blob(blob, asset, image_free=True)
+	except (OSError, ValueError, lxml.etree.XMLSyntaxError) as error:
+		return str(error)
+	return ""
+
+
+#============================================
 def deck_rows(path: pathlib.Path, digests: dict[pathlib.Path, tuple[str, str]],
-		evidence: dict[str, list[slide_lib.artwork_sources.Evidence]]) -> list[dict]:
+		evidence: dict[str, list[slide_lib.artwork_sources.Evidence]],
+		svg_problems: dict[str, str]) -> list[dict]:
 	"""Record both authored positions and visible ranks in the expanded deck."""
 	deck = slide_lib.djot_parser.parse_deck(path, expand_course_links=False)
 	group = path.parent.parent.name
@@ -59,6 +73,10 @@ def deck_rows(path: pathlib.Path, digests: dict[pathlib.Path, tuple[str, str]],
 		slide_id = f"{deck_id}:{number}"
 		for index, (image, slot) in enumerate(images, 1):
 			asset, fallback, digest, problem = slide_lib.artwork_sources.resolve_image(deck, image, digests)
+			if not problem and asset.lower().endswith(".svg"):
+				if asset not in svg_problems:
+					svg_problems[asset] = svg_asset_problem(deck.repo_root, asset)
+				problem = svg_problems[asset]
 			credits = evidence.get(digest, [])
 			# The native big-image layout attaches every overlay in this slot to its single image.
 			overlays = [str(block.location.line) for block, block_slot in blocks if block_slot == slot
@@ -166,10 +184,11 @@ def main() -> None:
 	course = root / "biol301"
 	evidence = slide_lib.artwork_sources.read_evidence(course / "artwork_evidence.tsv")
 	digests = {}
+	svg_problems = {}
 	decks = deck_paths(course)
 	by_group = {path.parent.parent.name: [] for path in decks}
 	for path in decks:
-		by_group[path.parent.parent.name].extend(deck_rows(path, digests, evidence))
+		by_group[path.parent.parent.name].extend(deck_rows(path, digests, evidence, svg_problems))
 	if unknown := set(args.groups) - by_group.keys():
 		raise ValueError(f"Unknown review groups: {', '.join(sorted(unknown))}")
 	output = root / "docs/active_plans/audits/biol301_artwork.tsv"

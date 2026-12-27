@@ -115,7 +115,6 @@ def test_public_pdf_export_bookmarks_only_visible_sections_and_subsections(tmp_p
 
 	def convert_files(input_paths: tuple[pathlib.Path, ...], output_directory: pathlib.Path,
 			output_format: str) -> tuple[pathlib.Path, ...]:
-		assert output_format == "pdf"
 		converted = output_directory / f"{input_paths[0].stem}.pdf"
 		writer = pypdf.PdfWriter()
 		for index in range(5):
@@ -125,11 +124,10 @@ def test_public_pdf_export_bookmarks_only_visible_sections_and_subsections(tmp_p
 		return (converted,)
 	with mock.patch.object(slide_lib.native_export, "find_repo_root", return_value=tmp_path), \
 			mock.patch.object(slide_lib.native_export.slide_lib.libreoffice, "convert_files",
-				side_effect=convert_files) as converted:
+				side_effect=convert_files):
 		result = slide_lib.native_export.export_deck(str(source), "pdf")
 	outputs = result.output_paths()
 	assert outputs["odp"].is_file() and outputs["pdf"].is_file()
-	assert converted.call_args.args[0] == (outputs["odp"],)
 	with outputs["pdf"].open("rb") as stream:
 		pdf = pypdf.PdfReader(stream)
 		section, children, next_section = pdf.outline

@@ -93,7 +93,8 @@ separately. Teach through Key Takeaways. The same decks then provide the named S
   14, 5576 (2023), [article and Figure 6a](https://doi.org/10.1038/s41467-023-41285-8),
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The source is the upper-left
   **T cell only** scanning electron micrograph in the [publisher's full Figure 6 PNG](https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-023-41285-8/MediaObjects/41467_2023_41285_Fig6_HTML.png).
-  `chen-fig6a-t-cell-only.image.svg` displays native source pixels from the 327 x 289 window
+  `chen-fig6a-t-cell-only.png` preserves the former SVG wrapper's embedded PNG byte for byte.
+  It displays native source pixels from the 327 x 289 window
   with top-left coordinate (174, 60) in the 2003 x 2385 source. The display contains the whole
   CD8+ cell and original white 1 µm bar, with no recoloring or retouching. The article's caption
   supplies the scale. The approximate horizontal width and bar length are 260 and 43 source

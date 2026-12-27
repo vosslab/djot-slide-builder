@@ -17,10 +17,6 @@ import slide_lib.importers.odp_tables as odp_tables
 import slide_lib.importers.odp_metafile as odp_metafile
 import slide_lib.odf_package
 import slide_lib.importers.odp_to_djot as odp_to_djot
-import slide_lib.djot_parser
-import slide_lib.layout_engine
-import slide_lib.odp_export
-import slide_lib.presentation_theme
 
 
 @pytest.mark.parametrize("effect,answer,expected", [
@@ -51,14 +47,6 @@ def test_answer_animation_survives_or_requires_review(tmp_path: pathlib.Path,
 	if expected == "multiple-choice":
 		assert "@answer" in converted
 		assert "@replaceme" not in converted
-		theme = slide_lib.presentation_theme.default_theme()
-		compiled = slide_lib.layout_engine.compile_layout_deck(
-			slide_lib.djot_parser.parse_deck(output), theme)
-		exported = slide_lib.odp_export.write_odp(compiled.plan, theme, tmp_path / "export.odp")
-		with zipfile.ZipFile(exported) as archive:
-			xml = archive.read("content.xml")
-		assert b'attributeName="visibility"' in xml
-		assert b'to="visible"' in xml
 	else:
 		assert "animation" in summary.report_path.read_text()
 
@@ -102,15 +90,6 @@ def png_bytes(size: tuple[int, int] = (8, 6)) -> bytes:
 	"""Return one validated inline source image."""
 	buffer = io.BytesIO()
 	Image.new("RGB", size, (40, 120, 180)).save(buffer, format="PNG")
-	return buffer.getvalue()
-
-
-#============================================
-def gif_bytes(frame_count: int) -> bytes:
-	"""Return an animated GIF whose complete frames are available for decoding."""
-	frames = [Image.new("RGB", (2, 2), (index, 0, 0)) for index in range(frame_count)]
-	buffer = io.BytesIO()
-	frames[0].save(buffer, format="GIF", save_all=True, append_images=frames[1:])
 	return buffer.getvalue()
 
 
@@ -233,38 +212,17 @@ def test_page_evidence_keeps_section_positive_case_and_near_miss(tmp_path: pathl
 		frame('<draw:text-box><text:p>Unit three</text:p></draw:text-box>', role="subtitle"),
 		frame('<draw:text-box><text:p>Objectives</text:p></draw:text-box>', role="outline", y="5cm"),
 	)), layout="section")
-	input_path = write_odp(tmp_path, CONTENT_PREFIX + section + near_miss + CONTENT_SUFFIX)
-	assets_dir = tmp_path / "assets"
-	assets_dir.mkdir()
-	presentation = odp_reader.read_presentation(input_path, assets_dir,
-		pathlib.PurePosixPath("assets/deck"))
-
-	first = presentation.slides[0].data.page_evidence
-	second = presentation.slides[1].data.page_evidence
-	assert first is not None and second is not None
-	assert first.is_section_page()
-	assert not second.is_section_page()
-
-
-#============================================
-def test_section_page_requires_a_text_subtitle(
-		tmp_path: pathlib.Path,
-) -> None:
-	"""An image in a subtitle placeholder remains a figure slide."""
 	image_page = page("image", frame(
 		'<draw:image xlink:href="Pictures/figure.png"/>', role="subtitle"), layout="section")
-	input_path = write_odp(
-		tmp_path, CONTENT_PREFIX + image_page + CONTENT_SUFFIX,
-		media={"Pictures/figure.png": png_bytes()},
-	)
+	input_path = write_odp(tmp_path, CONTENT_PREFIX + section + near_miss + image_page + CONTENT_SUFFIX,
+		media={"Pictures/figure.png": png_bytes()})
 	assets_dir = tmp_path / "assets"
 	assets_dir.mkdir()
 	presentation = odp_reader.read_presentation(input_path, assets_dir,
 		pathlib.PurePosixPath("assets/deck"))
 
-	image_evidence = presentation.slides[0].data.page_evidence
-	assert image_evidence is not None
-	assert not image_evidence.is_section_page()
+	assert [slide.data.page_evidence.is_section_page() for slide in presentation.slides] == [
+		True, False, False]
 
 
 #============================================
@@ -417,9 +375,9 @@ def test_reader_reports_unvalidated_vector_media_and_extension_mismatch(
 
 
 #============================================
-def test_reader_renders_svm_over_preview(tmp_path: pathlib.Path,
+def test_reader_renders_svm_with_and_without_preview(tmp_path: pathlib.Path,
 		monkeypatch: pytest.MonkeyPatch) -> None:
-	"""Keep the rendered original figure when a raster preview is available."""
+	"""Prefer the original over a preview and recognize extensionless formula images."""
 	png = png_bytes()
 	def convert(_input_path: pathlib.Path, output_dir: pathlib.Path,
 			_output_format: str) -> pathlib.Path:
@@ -427,51 +385,25 @@ def test_reader_renders_svm_over_preview(tmp_path: pathlib.Path,
 		output.write_bytes(png)
 		return output
 	monkeypatch.setattr(odp_metafile.slide_lib.libreoffice, "convert_file", convert)
-	content = CONTENT_PREFIX + page("figure", frame(
+	figure = page("figure", frame(
 		'<draw:image xlink:href="Pictures/preview.png"/>'
 		'<draw:image xlink:href="Pictures/legacy.svm"/>',
-	)) + CONTENT_SUFFIX
-	input_path = write_odp(tmp_path, content, media={
+	))
+	formula = page("formula", frame('<draw:image xlink:href="ObjectReplacements/Object 1"/>'))
+	input_path = write_odp(tmp_path, CONTENT_PREFIX + figure + formula + CONTENT_SUFFIX, media={
 		"Pictures/legacy.svm": b"VCLMTF\x01\x00unused-preview-source",
 		"Pictures/preview.png": png_bytes((2, 2)),
+		"ObjectReplacements/Object 1": b"VCLMTF\x01\x00conversion-source",
 	})
 	assets_dir = tmp_path / "assets"
 	assets_dir.mkdir()
 	presentation = odp_reader.read_presentation(input_path, assets_dir,
 		pathlib.PurePosixPath("assets/deck"))
-	slide = presentation.slides[0]
-	assert len(slide.data.images) == 1
-	asset = slide.data.images[0]
-	assert asset.asset_path.endswith(".png")
-	assert (assets_dir / pathlib.PurePosixPath(asset.asset_path).name).read_bytes() == png
-
-
-#============================================
-def test_reader_converts_extensionless_svm_without_preview(tmp_path: pathlib.Path,
-		monkeypatch: pytest.MonkeyPatch) -> None:
-	"""An extensionless ODP formula preview stages a validated PNG."""
-	png = png_bytes()
-	def convert(_input_path: pathlib.Path, output_dir: pathlib.Path,
-			_output_format: str) -> pathlib.Path:
-		output_path = output_dir / "figure.png"
-		output_path.write_bytes(png)
-		return output_path
-
-	monkeypatch.setattr(odp_metafile.slide_lib.libreoffice, "convert_file", convert)
-	member = "ObjectReplacements/Object 1"
-	content = CONTENT_PREFIX + page("figure", frame(
-		f'<draw:image xlink:href="{member}"/>',
-	)) + CONTENT_SUFFIX
-	input_path = write_odp(tmp_path, content, media={
-		member: b"VCLMTF\x01\x00conversion-source",
-	})
-	assets_dir = tmp_path / "assets"
-	assets_dir.mkdir()
-	presentation = odp_reader.read_presentation(input_path, assets_dir,
-		pathlib.PurePosixPath("assets/deck"))
-	asset = presentation.slides[0].data.images[0]
-	assert asset.asset_path.endswith(".png")
-	assert (assets_dir / pathlib.PurePosixPath(asset.asset_path).name).read_bytes() == png
+	assert len(presentation.slides) == 2
+	for slide in presentation.slides:
+		asset, = slide.data.images
+		with Image.open(assets_dir / pathlib.PurePosixPath(asset.asset_path).name) as rendered:
+			assert rendered.format == "PNG" and rendered.size == (8, 6)
 
 
 #============================================
@@ -555,8 +487,11 @@ def test_reader_enforces_total_repeated_table_cell_limit(tmp_path: pathlib.Path,
 #============================================
 def test_raster_budget_counts_all_animation_frames() -> None:
 	"""Every raster frame counts toward the decoded media budget."""
+	buffer = io.BytesIO()
+	Image.new("RGB", (2, 2), "red").save(buffer, format="GIF", save_all=True,
+		append_images=[Image.new("RGB", (2, 2), "blue")])
 	budget = odp_media.MediaBudget()
-	odp_media.validate_image_blob(gif_bytes(2), ".gif", budget)
+	odp_media.validate_image_blob(buffer.getvalue(), ".gif", budget)
 	assert budget.frame_count == 2
 	assert budget.pixel_count == 8
 

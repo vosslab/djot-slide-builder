@@ -47,7 +47,7 @@ def test_equation_bullets_keep_native_prose_and_reveals(
 			for paragraph in paragraphs)
 		for image in images:
 			member = image.attrib[f"{{{slide_lib.odp_export.XLINK_NS}}}href"]
-			assert member.endswith(".svg") and archive.read(member).startswith(b"<svg")
+			assert lxml.etree.fromstring(archive.read(member)).tag == "{http://www.w3.org/2000/svg}svg"
 		ids = {element.get(f"{{{slide_lib.odp_export.XML_NS}}}id") for element in root.iter()}
 		targets = [value for element in root.iter() for name, value in element.attrib.items()
 			if name.endswith("}targetElement")]

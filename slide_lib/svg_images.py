@@ -29,33 +29,36 @@ def should_rasterize(blob: bytes) -> bool:
 		active_markup) is not None
 
 
-def dimensions(path: pathlib.Path) -> tuple[float, float]:
+def dimensions(path: pathlib.Path, *, image_free: bool = False) -> tuple[float, float]:
 	"""Read an SVG viewport without rasterizing or resolving external resources."""
-	return dimensions_blob(path.read_bytes(), str(path))
+	return dimensions_blob(path.read_bytes(), str(path), image_free=image_free)
 
 
-def dimensions_blob(blob: bytes, source: str) -> tuple[float, float]:
-	"""Validate self-contained SVG bytes and return their intrinsic dimensions."""
+def dimensions_blob(blob: bytes, source: str, *, image_free: bool = False) -> tuple[float, float]:
+	"""Validate self-contained SVG bytes, optionally requiring image-free artwork."""
 	path = source
 	root = slide_lib.odf_package.parse_xml(blob, source)
 	slide_lib.odf_package.validate_xml_tree(root, source)
 	if root.tag != "{http://www.w3.org/2000/svg}svg":
 		raise ValueError(f"{path}: expected an SVG root")
+	image_free = image_free or source.endswith(".drawn.svg")
+	href_prefixes = ("#",)
+	if not image_free:
+		href_prefixes += ("data:image/png;base64,", "data:image/jpeg;base64,", "data:image/webp;base64,")
 	for element in root.iter():
-		# ASVS 2.2.1: enforce the declared image-free drawing format.
-		if source.endswith(".drawn.svg") and element.tag in {
+		if image_free and element.tag in {
 				"{http://www.w3.org/2000/svg}image", "{http://www.w3.org/2000/svg}feImage"}:
-			raise ValueError(f"{path}: .drawn.svg cannot contain image elements. "
-				"Use .image.svg for reviewed embedded images or .svg while reviewing the source.")
+			raise ValueError(f"{path}: vector artwork cannot contain image elements. "
+				"Use a standalone raster asset.")
 		if element.tag in {"{http://www.w3.org/2000/svg}script",
 				"{http://www.w3.org/2000/svg}foreignObject"}:
 			raise ValueError(f"{path}: SVG components must be static")
 		for name, value in element.attrib.items():
 			if name.rsplit("}", 1)[-1].lower().startswith("on"):
 				raise ValueError(f"{path}: SVG components must be static")
-			if name.rsplit("}", 1)[-1] == "href" and not value.startswith((
-					"#", "data:image/png;base64,", "data:image/jpeg;base64,",
-					"data:image/webp;base64,")):
+			if name.rsplit("}", 1)[-1] == "href" and not value.startswith(href_prefixes):
+				if image_free:
+					raise ValueError(f"{path}: SVG references must be local fragments")
 				raise ValueError(f"{path}: SVG resources must be embedded")
 			_check_css_resources(value, path)
 		if element.tag == "{http://www.w3.org/2000/svg}style":

@@ -67,6 +67,8 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Use the Ferrum Rust CLI with verified isomeric SMILES and the requested projection for every
   explicit 2D chemical structure, including structures inside published textbook figures.
   [Scientific illustration standard](slide-specs/SCIENTIFIC_ILLUSTRATION_STANDARD.md)
+- I prefer expanding Ferrum when a molecular drawing feature is missing. Keep atom and bond
+  highlights, label spacing, and bond styling in Ferrum (December 26, 2026).
 - For Haworth drawings, I prefer a verified sugar code alongside the isomeric SMILES when a code
   exists. Record the ring size and anomer for each cyclic form (December 26, 2026).
 - I prefer smaller animated WebPs and aim to keep them clear of the 50 MiB warning, without treating
@@ -128,9 +130,11 @@ Working specifications: [slide-specs/COLOR_GUIDE.md](slide-specs/COLOR_GUIDE.md)
 - Git and GitHub are always outside manager scope. I handle all version-control operations,
   including staging and unstaging. Managers build slides directly from the working tree.
 
+- Never embed raster images in vector art. Keep original or owned raster images in separate WebP files.
+
 - I only track content I own. Reserve WebP for images I own and keep PNG files out of Git.
-  Keep third-party JPEG and PNG files local in their original format. For images I own,
-  I prefer quality-90 WebP for its smaller size and similar quality.
+  Keep third-party JPEG and PNG files local in their original format. I prefer quality-90 WebP
+  for its smaller size and similar quality.
 
 - For my classroom lecture slides, keep the supplied third-party visuals in local builds.
   I consider the teaching purpose and keeping copies untracked and unpublished part of my
@@ -225,9 +229,8 @@ Working specifications: [slide-specs/COLOR_GUIDE.md](slide-specs/COLOR_GUIDE.md)
 - Avoid single-word final lines in generated learning objectives; aim for final lines at least
   one-third of the text width. Generated objective wording may be shortened or lengthened for this purpose. Preserve instructor-authored wording unless changes are separately authorized.
 
-- Go through LECT08 and use a labeled image with a quality-90 WebP embedded in SVG where
-  it makes sense. Limit each figure to one image and its associated labels; labels can sit
-  outside the image. Keep slide titles, captions, and surrounding text native.
+- In LECT08, place raster figures directly and use native Djot for any added labels. Labels
+  can sit outside the image. Keep slide titles, captions, and surrounding text native.
 
 - Managers must follow the [slide conversion checklist](SLIDE_CONVERSION_CHECKLIST.md).
   Keep its items concrete actions with verifiable results; keep broader content policies here.
@@ -290,16 +293,15 @@ inform [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) once it is settled, and an ent
   Check 09F and 09G for the same presentation issues as 09E.
 - We do cover unlinked tetrads, even when the example comes later in the deck.
 
-- Stretched images are a pet peeve; I cannot tolerate them. Preserve image proportions,
-  including artwork embedded inside SVGs. Use the generator's ascus artwork in 09D.
+- Stretched images are a pet peeve; I cannot tolerate them. Preserve image proportions.
+  Use the generator's ascus artwork in 09D.
 
 - Use the ordered-centromere problem generator's existing ordered-tetrad artwork in the slides.
 
 - When the export path cannot put SVG tetrads in table cells, use a whole-table SVG builder.
 
-- Use the artwork-plus-labels SVG pipeline only for labeled images, not whole-slide conversion.
-  A figure contains one image and its associated labels, including labels outside the image.
-  Keep slide titles, captions, ordinary prose, and layout outside that figure in native Djot.
+- For a vector figure, keep its artwork and associated labels in the SVG. Keep slide titles,
+  captions, ordinary prose, and surrounding layout in native Djot.
 
 - Implement the LECT08B source-6 Punnett-square cover relative to its image content, so the
   box follows the image and disappears on click.

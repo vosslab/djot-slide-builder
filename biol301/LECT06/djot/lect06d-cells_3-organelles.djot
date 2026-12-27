@@ -607,20 +607,27 @@ Show the vesicle fusing with the plasma membrane in exocytosis. Have students in
 
 Ke Li et al., PLOS ONE (2018), Figs. 5A and 3A, https://doi.org/10.1371/journal.pone.0200405 (CC BY; 1 &micro;m and 2 &micro;m scale bars retained).
 
-=== layout: two-panels
+=== layout: four-panels
 
 # *Rough ER and Smooth ER Are Connected*
 
-@left
+@top-left
 
-![Rough and smooth ER comparison with labeled electron micrographs](assets/lect06d-cells_3-organelles/rough-smooth-er-evidence.svg)
+![Rough ER and Golgi stacks labeled g in an electron micrograph with a 1 micrometer scale bar.](assets/lect06d-cells_3-organelles/ccorg43-rer.png)
 
-@right
+@top-right
+
+![Smooth ER tubules in an electron micrograph with a 2 micrometer scale bar.](assets/lect06d-cells_3-organelles/ccorg43-ser.png)
+
+@bottom-left
+
+![Course schematic of continuous rough and smooth ER regions with and without attached ribosomes.](assets/lect06d-cells_3-organelles/rough-smooth-er.drawn.svg)
+
+@bottom-right
 
 - ER continues into the nuclear envelope.
 - Rough ER &nbsp; *Bound ribosomes*
 - Smooth ER &nbsp; *Bare tubules*
-- Find Golgi stacks labeled g.
 
 @citation
 
@@ -648,13 +655,17 @@ Ke Li et al., PLOS ONE (2018), Figs. 5A and 3A, https://doi.org/10.1371/journal.
   - Membrane factory for the cell
 
 
-=== layout: one-panel
+=== layout: gallery
 
-# *Rough and Smooth ER*
+# *Find the Golgi stacks (g) in the rough ER micrograph*
 
-@body
+@gallery
 
-![Rough and smooth ER comparison with labeled electron micrographs](assets/lect06d-cells_3-organelles/rough-smooth-er-evidence.svg)
+![Course schematic of rough ER with attached ribosomes and smooth ER without them.](assets/lect06d-cells_3-organelles/rough-smooth-er.drawn.svg)
+
+![Rough ER and Golgi stacks labeled g in an electron micrograph with a 1 micrometer scale bar.](assets/lect06d-cells_3-organelles/ccorg43-rer.png)
+
+![Smooth ER tubules in an electron micrograph with a 2 micrometer scale bar.](assets/lect06d-cells_3-organelles/ccorg43-ser.png)
 
 @citation
 
@@ -745,27 +756,45 @@ OpenStax, _Biology 2e_ (CC BY-NC-SA 4.0). Access for free at openstax.org. Figur
 The pump moves protons in. The membrane keeps the digestive enzymes in their own compartment. These enzymes work best at acidic pH. Return to the pump and a proton leak on slide 96.
 
 
-=== layout: one-panel
+=== layout: two-panels
 
-# Phagocytosis: Uptake and Lysosomal Digestion
+# Pigment Uptake by Phagocytosis
 
-@body
+@left
 
-![Phagocytosis schematic with a micrograph of pigment uptake in a human trabecular meshwork cell](assets/lect06d-cells_3-organelles/phagocytosis-evidence.svg)
+![Course schematic of a pigment particle entering a phagosome.](assets/lect06d-cells_3-organelles/phagocytosis.drawn.svg)
 
-This human cell takes up pigment by phagocytosis.
+The cell encloses a pigment particle in a phagosome.
+
+@right
+
+TEM evidence
+
+![Pigment uptake in a human trabecular meshwork cell with a 1 micrometer scale bar.](assets/lect06d-cells_3-organelles/ccorg56-phagocytosis.png)
+
+Dark pigment particles inside a human trabecular meshwork cell
 
 @citation
 
 K. M. Porter et al., PLOS ONE (2012), Fig. 1C, CC BY. https://doi.org/10.1371/journal.pone.0034792.g001
 
-=== layout: one-panel
+=== layout: two-panels
 
-# *Lysosome Digestion by Autophagy*
+# *How does autophagy recycle a damaged organelle?*
 
-@body
+@left
 
-![Autophagy schematic with an autophagosome micrograph](assets/lect06d-cells_3-organelles/autophagy-evidence.svg)
+![The same damaged mitochondrion appears free in the cytosol and then enclosed in the double membrane of an autophagosome.](assets/lect06d-cells_3-organelles/autophagy.drawn.svg)
+
+The autophagosome fuses with a lysosome. Lysosomal enzymes digest the cargo.
+
+@right
+
+TEM evidence
+
+![Electron micrograph of an autophagic structure marked au with a 1 micrometer scale bar.](assets/lect06d-cells_3-organelles/ccorg57-autophagy.png)
+
+au = autophagic structure
 
 @citation
 

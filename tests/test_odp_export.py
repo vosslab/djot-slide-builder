@@ -188,18 +188,21 @@ def test_linked_text_keeps_its_destination_and_measured_typography(tmp_path: pat
 
 
 #============================================
+def exported_content(tmp_path: pathlib.Path, source: str) -> lxml.etree._Element:
+	"""Read the editable content from the ODP generated for one Djot specimen."""
+	plan = layout_test_helpers.compile_source(tmp_path, source).plan
+	output = exporter.write_odp(plan, slide_lib.presentation_theme.default_theme(), tmp_path / "deck.odp")
+	with zipfile.ZipFile(output) as archive:
+		return package.parse_xml(archive.read("content.xml"), "content.xml")
+
+
+#============================================
 def test_djot_inline_formatting_survives_editable_export(tmp_path: pathlib.Path) -> None:
 	"""Standard Djot marks must style editable text instead of leaking delimiter characters."""
-	source_path = tmp_path / "formatting.djot"
-	source_path.write_text("=== layout: one-panel\n# Formatting\n@body\n\n"
+	root = exported_content(tmp_path, "=== layout: one-panel\n# Formatting\n@body\n\n"
 		"_italic_ *bold* `code` H~2~O 20^th^\n\n"
 		"{+insert+} {-delete-}\n\n"
-		"{=*bold highlight* and {+underlined+}=}\n", encoding="utf-8")
-	theme = slide_lib.presentation_theme.default_theme()
-	plan = slide_lib.layout_engine.compile_layout_deck(
-		slide_lib.djot_parser.parse_deck(source_path), theme).plan
-	root = package.parse_xml(exporter._content_xml(
-		plan, theme, exporter._layout_names(plan), {}), "content.xml")
+		"{=*bold highlight* and {+underlined+}=}\n")
 	styles = {element.attrib[f"{{{exporter.STYLE_NS}}}name"]:
 		element.find(f"{{{exporter.STYLE_NS}}}text-properties").attrib
 		for element in root.findall(f".//{{{exporter.STYLE_NS}}}style")
@@ -297,15 +300,8 @@ def test_icebreaker_prompt_uses_separate_readable_cards(tmp_path: pathlib.Path, 
 #============================================
 def test_cascade_reveal_targets_resolve_to_native_paragraph_ids(tmp_path: pathlib.Path) -> None:
 	"""Every native ODF timing step targets an emitted editable paragraph identity."""
-	source_path = tmp_path / "cascade.djot"
-	source_path.write_text("=== layout: one-panel\n\n@body\n\n=> cascade appear\n"
-		"- Parent\n\n  - Child\n- Second\n", encoding="utf-8")
-	theme = slide_lib.presentation_theme.default_theme()
-	plan = slide_lib.layout_engine.compile_layout_deck(
-		slide_lib.djot_parser.parse_deck(source_path), theme).plan
-	output = exporter.write_odp(plan, theme, tmp_path / "cascade.odp")
-	with zipfile.ZipFile(output) as archive:
-		root = package.parse_xml(archive.read("content.xml"), "content.xml")
+	root = exported_content(tmp_path, "=== layout: one-panel\n\n@body\n\n=> cascade appear\n"
+		"- Parent\n\n  - Child\n- Second\n")
 	target_attribute = f"{{{slide_lib.odp_animation.SMIL_NS}}}targetElement"
 	xml_id = "{http://www.w3.org/XML/1998/namespace}id"
 	targets = [element.attrib[target_attribute] for element in root.findall(
@@ -321,16 +317,9 @@ def test_cascade_reveal_targets_resolve_to_native_paragraph_ids(tmp_path: pathli
 #============================================
 def test_one_panel_appear_targets_only_the_answer_list(tmp_path: pathlib.Path) -> None:
 	"""A text-only frame must not hide its prompt and choices with an answer reveal."""
-	source_path = tmp_path / "one_panel_answer.djot"
-	source_path.write_text("=== layout: one-panel\n\n@body\n\n"
+	root = exported_content(tmp_path, "=== layout: one-panel\n\n@body\n\n"
 		"What is the answer?\n\n- Choice A\n- Choice B\n\n=> appear\n"
-		"- Answer C\n- Explanation for answer C.\n", encoding="utf-8")
-	theme = slide_lib.presentation_theme.default_theme()
-	plan = slide_lib.layout_engine.compile_layout_deck(
-		slide_lib.djot_parser.parse_deck(source_path), theme).plan
-	output = exporter.write_odp(plan, theme, tmp_path / "one_panel_answer.odp")
-	with zipfile.ZipFile(output) as archive:
-		root = package.parse_xml(archive.read("content.xml"), "content.xml")
+		"- Answer C\n- Explanation for answer C.\n")
 	target_attribute = f"{{{slide_lib.odp_animation.SMIL_NS}}}targetElement"
 	sets = root.findall(".//{urn:oasis:names:tc:opendocument:xmlns:animation:1.0}set")
 	assert len(sets) == 1
@@ -347,40 +336,27 @@ def test_one_panel_appear_targets_only_the_answer_list(tmp_path: pathlib.Path) -
 #============================================
 def test_object_reveal_target_is_a_native_rounded_answer_popup(tmp_path: pathlib.Path) -> None:
 	"""The answer retains its reveal identity and native editable popup styling."""
-	source_path = tmp_path / "multiple_choice.djot"
-	source_path.write_text("=== layout: multiple-choice\n\n@question\n\nQuestion?\n\n"
-		"- Choice A\n- Choice B\n\n@answer\n\nAnswer.\n", encoding="utf-8")
-	theme = slide_lib.presentation_theme.default_theme()
-	plan = slide_lib.layout_engine.compile_layout_deck(
-		slide_lib.djot_parser.parse_deck(source_path), theme).plan
-	output = exporter.write_odp(plan, theme, tmp_path / "multiple_choice.odp")
-	with zipfile.ZipFile(output) as archive:
-		root = package.parse_xml(archive.read("content.xml"), "content.xml")
+	root = exported_content(tmp_path, "=== layout: multiple-choice\n\n@question\n\nQuestion?\n\n"
+		"- Choice A\n- Choice B\n\n@answer\n\nAnswer.\n\nExplanation.\n")
 	target_attribute = f"{{{slide_lib.odp_animation.SMIL_NS}}}targetElement"
-	target = root.find(".//{urn:oasis:names:tc:opendocument:xmlns:animation:1.0}set").attrib[target_attribute]
+	effect, = root.findall(".//{urn:oasis:names:tc:opendocument:xmlns:animation:1.0}set")
+	target = effect.attrib[target_attribute]
 	xml_id = "{http://www.w3.org/XML/1998/namespace}id"
 	answer = next(item for item in root.iter() if item.attrib.get(xml_id) == target)
 	assert answer.tag == f"{{{exporter.DRAW_NS}}}rect"
 	radius = answer.attrib[f"{{{exporter.DRAW_NS}}}corner-radius"]
 	assert float(radius.removesuffix("pt")) > 0
-	paragraph = answer.find(f"{{{exporter.TEXT_NS}}}p")
-	assert "".join(paragraph.itertext()) == "Answer."
+	paragraphs = answer.findall(f"{{{exporter.TEXT_NS}}}p")
+	assert ["".join(p.itertext()) for p in paragraphs] == ["Answer.", "Explanation."]
 
 
 #============================================
 def test_native_table_exports_explicit_cell_fills_over_theme_defaults(tmp_path: pathlib.Path) -> None:
 	"""Explicit fills reach editable ODP cell styles, including empty and total cells."""
-	path = tmp_path / "fills.djot"
-	path.write_text("=== layout: one-panel\n\n@body\n\n"
+	root = exported_content(tmp_path, "=== layout: one-panel\n\n@body\n\n"
 		"| [Gene]{background-color=#123456} | Count |\n| --- | --- |\n"
 		"| []{background-color=#E6E6E6} | [350]{background-color=#E6F2E6} |\n"
-		"| Total | [350]{background-color=#F6E8FB} |\n", encoding="utf-8")
-	theme = slide_lib.presentation_theme.default_theme()
-	plan = slide_lib.layout_engine.compile_layout_deck(
-		slide_lib.djot_parser.parse_deck(path), theme).plan
-	output = exporter.write_odp(plan, theme, tmp_path / "fills.odp")
-	with zipfile.ZipFile(output) as archive:
-		root = package.parse_xml(archive.read("content.xml"), "content.xml")
+		"| Total | [350]{background-color=#F6E8FB} |\n")
 	backgrounds = [properties[f"{{{exporter.FO_NS}}}background-color"]
 		for properties in table_cell_properties(root)]
 	assert [backgrounds[index] for index in (0, 2, 3)] == ["#123456", "#E6E6E6", "#E6F2E6"]
@@ -390,15 +366,9 @@ def test_native_table_exports_explicit_cell_fills_over_theme_defaults(tmp_path: 
 #============================================
 def test_authored_colspan_exports_native_merge_and_covered_cells(tmp_path: pathlib.Path) -> None:
 	"""A source colspan becomes one native merged cell and real covered grid positions."""
-	path = tmp_path / "merge.djot"
-	path.write_text("=== layout: one-panel\n\n@body\n\n"
+	root = exported_content(tmp_path, "=== layout: one-panel\n\n@body\n\n"
 		"| C | D | H | Count |\n| --- | --- | --- | --- |\n"
-		"| [Total]{colspan=3 background-color=#80BD80} | 1,400 |\n", encoding="utf-8")
-	theme = slide_lib.presentation_theme.default_theme()
-	plan = slide_lib.layout_engine.compile_layout_deck(slide_lib.djot_parser.parse_deck(path), theme).plan
-	output = exporter.write_odp(plan, theme, tmp_path / "merge.odp")
-	with zipfile.ZipFile(output) as archive:
-		root = package.parse_xml(archive.read("content.xml"), "content.xml")
+		"| [Total]{colspan=3 background-color=#80BD80} | 1,400 |\n")
 	ns = {"table": "urn:oasis:names:tc:opendocument:xmlns:table:1.0"}
 	row = root.findall(".//table:table-row", ns)[-1]
 	assert row[0].get(f"{{{ns['table']}}}number-columns-spanned") == "3"

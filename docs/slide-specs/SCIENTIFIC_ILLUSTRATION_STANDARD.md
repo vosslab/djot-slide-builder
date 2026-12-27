@@ -38,6 +38,10 @@ lets students point to the evidence for their answer.
 - Keep the source vector editable and preserve the artwork's proportions. Crop unused space
   while retaining labels and arrowheads. Use a transparent canvas and the repository's type
   and palette conventions. [SVG diagram components](SVG_DIAGRAMS.md)
+- Keep raster evidence and vector artwork in separate files and compose them on the slide.
+  Use standalone WebP for original or instructor-owned raster artwork. Keep third-party
+  photos and plots local in their original PNG or JPEG format.
+  [Raster image guide](RASTER_IMAGE_GUIDE.md)
 
 ## Generate explicit 2D chemistry
 
@@ -51,12 +55,16 @@ fit their representation.
 1. Verify the structure's isomeric SMILES (IsoSMILES) against an authoritative record or the
    cited source. Check connectivity, bond order, charges, protonation, and stereochemistry.
    For reactions, verify the participants and intended atom and charge balance.
-2. Generate the requested projection with a qualified Ferrum workflow and use the Rust CLI
-   to validate and render it. Check the exported molecule itself. If the workflow cannot
-   produce the required form, record the blocker and leave that work open.
-3. Compose the intact SVG with canvas, uniform scale, placement, and separate annotations.
-   Preserve the generated atom, bond, ring, and stereochemical geometry. Retain the verified
-   IsoSMILES, its source, the Ferrum version, and the generation command as the editable recipe.
+2. Use Ferrum for the projection, atom and bond highlights, labels, bond weights, and spacing.
+   Validate and render with the Rust CLI. Inspect the exported molecule and try other verified
+   Ferrum routes if the first fails. When independent review confirms a limitation, record
+   the affected placement, verified input, reproduction command, expected and actual results,
+   and local disposition. Preserve the supported lesson and original evidence where its terms
+   permit, then continue with other figures.
+   [Illustration verification and completion](../active_plans/active/biol301_scientific_illustration_plan.md#verification-and-completion)
+3. Place the intact SVG with uniform scaling. Compose the surrounding panels, captions,
+   and legends in the slide recipe. Preserve the generated atom, bond, ring, and stereochemical
+   geometry. Save the verified IsoSMILES, source, Ferrum version, and generation command.
    Keep hand-entered atom and bond coordinates out of the recipe.
    [Biochemistry image tools](BIOCHEMISTRY_IMAGE_TOOLS.md#ferrum-chemistry-and-sugars)
 
@@ -72,7 +80,6 @@ For a Haworth drawing, also record the ring size and anomer so the recipe identi
 cyclic form.
 [IUPAC carbohydrate nomenclature, 2-Carb-5](https://iupac.qmul.ac.uk/2carb/05.html)
 [IUPAC Blue Book, Chapter 10](https://iupac.qmul.ac.uk/BlueBook/P10.html)
-[ferrum_26_12_handoff.md](../active_plans/audits/ferrum_26_12_handoff.md)
 
 ## Review at slide size
 

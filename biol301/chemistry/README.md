@@ -3,6 +3,11 @@
 Use the [scientific illustration standard](../../docs/slide-specs/SCIENTIFIC_ILLUSTRATION_STANDARD.md)
 when drawing or reviewing figures.
 
+Lecture 04's phosphatidylcholine figure uses Ferrum's skeletal render and static atom and bond
+highlights for phosphate and the cis double bond. The ATP recipe still overlays circles on the
+three phosphorus atoms and explains their colors in the legend. Verify the native atom highlights
+and legend at slide size before replacing those circles.
+
 Each YAML entry gives a unique key, molecule name, isomeric SMILES and identity source.
 The SMILES specifies the protonation state, anomer and stereoisomer used in the figure.
 Keep a literal `[H]` in the source when students need to see a particular covalent bond
