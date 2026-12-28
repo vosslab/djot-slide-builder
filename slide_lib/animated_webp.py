@@ -38,13 +38,12 @@ def to_gif(content: bytes) -> bytes:
 			transparent = rgba.getchannel("A").point([255] + [0]*255)
 			frame.paste(255, mask=transparent)
 			frames.append(frame)
-			# Keep each delay positive and within GIF's 16-bit centisecond field.
-			delay_ms = max(10, min(source.info["duration"], 655_350))
-			# Round cumulative time to GIF's 10 ms units to avoid timing drift.
-			elapsed_ms += delay_ms
-			gif_end_ms = (elapsed_ms + 5)//10*10
-			durations.append(gif_end_ms - gif_elapsed_ms)
-			gif_elapsed_ms = gif_end_ms
+			# Track source time before rounding so short accents do not delay later frames.
+			elapsed_ms += min(source.info["duration"], 655_350)
+			target_ms = (elapsed_ms + 5)//10*10
+			delay_ms = max(10, target_ms - gif_elapsed_ms)
+			durations.append(delay_ms)
+			gif_elapsed_ms += delay_ms
 	with io.BytesIO() as output:
 		frames[0].save(output, format="GIF", save_all=True, append_images=frames[1:],
 			duration=durations, loop=loop, transparency=255, background=255,

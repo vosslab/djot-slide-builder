@@ -1,3 +1,14 @@
+## 2026-12-28
+
+### Fixes and Maintenance
+
+- Keep short WebP frames visible in the ODP's GIF fallback without adding their
+  rounding delays to the rest of the animation.
+
+- Refresh [enolase on 05B slide 28](../biochem/LECT05/djot/assets/lect05b-enzymes/enolase.animated.webp)
+  with Ferrum's bond accents. The hashed C2-H wedge stays visible during compression.
+  Orange marks the breaks and a blue spiral follows the new O-H bond in water.
+
 ## 2026-12-27
 
 ### Additions and New Features
@@ -13,9 +24,9 @@
 
 ### Fixes and Maintenance
 
-- Enlarge [enolase on 05B slide 28](../biochem/LECT05/djot/assets/lect05b-enzymes/enolase.animated.webp)
-  and show the starting stereochemistry. Keep the carbon skeleton still while the double
-  bond forms and water glides away. This removes the shake from overlapping recoil effects.
+- Use Ferrum's pose-to-pose animation for [enolase on 05B slide 28](../biochem/LECT05/djot/assets/lect05b-enzymes/enolase.animated.webp).
+  The two orange bonds shorten together before they break. The carbon skeleton stays
+  still as the double bond forms and water moves away.
 
 - Redraw the sulfur and side-chain comparisons in [Biochemistry 02E](../biochem/LECT02/djot/lect02e-ch3-amino_acids.djot)
   with Ferrum 26.12. Animate water loss by enolase and show the two-carbon glyoxylate product

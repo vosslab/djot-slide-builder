@@ -36,11 +36,13 @@ def write_deck(tmp_path: pathlib.Path, source: str) -> pathlib.Path:
 def test_native_odp_generates_a_playable_gif_from_the_webp_source(tmp_path: pathlib.Path) -> None:
 	"""Both slides build from one asset, and the fallback preserves motion and alpha."""
 	start = PIL.Image.new("RGBA", (24, 16), (0, 0, 0, 0))
+	flash = start.copy()
 	end = start.copy()
 	start.paste((0, 0, 255, 160), (2, 2, 8, 8))
+	flash.paste((255, 160, 0, 255), (8, 2, 14, 8))
 	end.paste((255, 0, 0, 160), (14, 2, 20, 8))
 	webp = tmp_path / "motion.animated.webp"
-	start.save(webp, save_all=True, append_images=[end], duration=[94, 174], loop=2, lossless=True)
+	start.save(webp, save_all=True, append_images=[flash, end], duration=[94, 1, 173], loop=2, lossless=True)
 	source = write_deck(tmp_path, "=== layout: one-panel\n\n@body\n\n![Motion](motion.animated.webp)\n\n"
 		"=== layout: one-panel\n\n@body\n\n![Motion](motion.animated.gif)\n")
 	deck = slide_lib.native_export.parse_deck(source)
@@ -52,10 +54,10 @@ def test_native_odp_generates_a_playable_gif_from_the_webp_source(tmp_path: path
 		assert archive.read(first.attrib[href]) == webp.read_bytes()
 		gif = archive.read(fallback.attrib[href])
 	with PIL.Image.open(io.BytesIO(gif)) as animation:
-		assert animation.format == "GIF" and animation.n_frames == 2
+		assert animation.format == "GIF" and animation.n_frames == 3
 		assert animation.info["loop"] == 2
-		# Round cumulative frame times to GIF's 10 ms resolution.
-		for index, (image, delay) in enumerate(((start, 90), (end, 180))):
+		# Keep the 1 ms accent visible without pushing back the end of the loop.
+		for index, (image, delay) in enumerate(((start, 90), (flash, 10), (end, 170))):
 			animation.seek(index)
 			assert animation.convert("RGBA").getchannel("A").getbbox() == image.getbbox()
 			assert animation.info["duration"] == delay

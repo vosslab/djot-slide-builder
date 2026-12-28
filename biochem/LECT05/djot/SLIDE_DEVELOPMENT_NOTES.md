@@ -25,15 +25,17 @@ whose photographic or detailed chemical context is useful.
   The [reaction](../chemistry/enolase.json) and [starting structure](../chemistry/2pg.cdml)
   use the [glycolysis catalog](../../../biol301/LECT11/chemistry/respiration.yaml) entries
   for (2R)-2-phosphoglycerate and PEP. The hashed C2-H wedge shows the starting configuration.
-  Orange marks the two bonds that break. During a 320 ms yellow pulse, the C2-C3 bond
-  becomes a double bond and the second O-H bond forms. Water moves away as a unit with
-  a 104.5-degree H-O-H angle. The timing emphasizes net changes and conveys no kinetic data.
-  Keep the carbon skeleton fixed. Combining Ferrum recoil with whole-molecule movement
-  made the structure shake. The 50 fps loop moves only the atoms that form water.
+  Ferrum's `energetic` style shortens the orange bonds together, holds them intact,
+  then releases H and OH. The carbon skeleton stays fixed as the C2-C3 bond doubles.
+  The O-H pair moves as one fragment and the second H joins it at a 104.5-degree angle.
+  Ferrum adds orange bursts at cleavage and a blue spiral as the new O-H bond
+  forms. Reserve yellow for the C2-C3 bond and its carbons. The effects illustrate
+  changes in bonding and convey no energy or kinetic data.
   The earlier heat-flow study remains in the prototype deck.
 
-Rebuild with Ferrum 26.12 from the slide repository root. Render to a fresh directory and
-compare the loop with the lecture asset before replacing it.
+Use a Ferrum 26.12 build with bond accents. Check that the hashed wedge stays
+visible during compression and the bursts clear before the final hold. Earlier
+builds share the version number. Render from the slide repository root.
 
 ```bash
 source source_me.sh && python3 -m biochem.LECT05.chemistry.transferase
