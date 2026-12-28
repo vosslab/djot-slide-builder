@@ -43,12 +43,16 @@ def _catalog() -> dict[str, dict[str, str]]:
 @functools.cache
 def molecule_cdml(key: str, *, expanded: bool = False, direction: tuple[int, int] | None = None) -> str:
 	"""Return native editable CDML with the catalog's stereo and protonation."""
-	smiles = _catalog()[key]["smiles"]
+	return smiles_cdml(_catalog()[key]["smiles"], expanded=expanded, direction=direction)
+
+
+def smiles_cdml(smiles: str, *, expanded: bool = False, direction: tuple[int, int] | None = None) -> str:
+	"""Place a verified structure from any course with Ferrum's native layout."""
 	# Ferrum coalesces ordinary [H] into its neighbor before layout. Protium
 	# keeps an explicitly requested bond during placement; restore its label below.
 	layout_smiles = smiles.replace("[H]", "[1H]")
 	if "[1H]" in smiles and "[H]" in smiles:
-		raise ValueError(f"{key}: mixed protium and unlabeled hydrogen requires separate isotope tracking")
+		raise ValueError(f"{smiles}: mixed protium and unlabeled hydrogen requires separate isotope tracking")
 	graph = Chem.MolFromSmiles(layout_smiles)
 	session = ferrum.DocumentSession.load('<cdml xmlns="urn:ferrum:cdml"/>')
 	placement = ferrum.validate_insertion_placement_v1(40, 200, 150)
@@ -72,7 +76,7 @@ def molecule_cdml(key: str, *, expanded: bool = False, direction: tuple[int, int
 	for atom, reference in zip(atoms, graph.GetAtoms(), strict=True):
 		element = atom.get("name")
 		if element != reference.GetSymbol():
-			raise ValueError(f"{key}: native placement changed atom order")
+			raise ValueError(f"{smiles}: native placement changed atom order")
 		atom.set("show", "yes")
 		show_h = element != "C" or expanded
 		atom.set("hydrogens", "on" if show_h else "off")

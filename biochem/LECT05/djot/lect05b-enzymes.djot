@@ -249,22 +249,26 @@ $$A-B + H_2O \longrightarrow A-H + B-OH$$
 
 $$\overset{X}{A}-\overset{Y}{B} \rightleftharpoons X-Y + A=B$$
 
-- A lyase can remove functional groups to form double bonds.
-  - Lyases cleave C=C, C=O, C=N, and C=S double bonds by means other than hydrolysis or oxidation.
-- A lyases can add functional groups to break a double bond.
-  - Non-hydrolytic addition of groups from substrates at a double bond location.
+- A lyase can remove groups from adjacent carbons to form a double bond.
+- In reverse, the groups add across the double bond.
+- If one carbon loses H and the other loses OH, what small molecule forms?
+
 === layout: one-panel
 
-# *(4) Lyases*
+# Where Does the Double Bond Form?
 
 @body
 
-$$\overset{OH}{A}-\overset{H}{B} \rightleftharpoons H_2O + A=B$$
+![Enolase removes H and OH from adjacent carbons. Water separates and a carbon-carbon double bond forms.](assets/lect05b-enzymes/enolase.animated.gif)
 
-- A lyase can remove functional groups to form double bonds.
-  - Lyases cleave C=C, C=O, C=N, and C=S double bonds by means other than hydrolysis or oxidation.
-- A lyases can add functional groups to break a double bond.
-  - Non-hydrolytic addition of groups from substrates at a double bond location.
+Enolase converts *2-phosphoglycerate* to *phosphoenolpyruvate* (PEP) and water.
+
+@speaker-notes
+
+Enolase catalyzes step 9 of glycolysis. Count from the carboxylate carbon at the top. C2 loses H and C3 loses OH. The new C2=C3 bond is teal. Ask whether the phosphate leaves. The gold phosphorus stays on PEP.
+
+The hashed wedge points away from us. Blue marks the atoms that account for water. Watch the yellow highlight on C2 and C3 as the second bond appears. The loop omits the enzyme, proton exchanges and intermediate steps.
+
 === layout: one-panel
 
 # *(5) Isomerases*
@@ -453,8 +457,7 @@ $$A + B + ATP \longrightarrow A-B + ADP + P_i$$
 
 @question
 
-![Slide image 10](assets/lect05b-enzymes/image_010.drawn.svg)
-
+![Glycine and pyruvate interconvert with glyoxylate and L-alanine. Gold marks the amino nitrogen on each side.](assets/lect05b-enzymes/amino-transfer.drawn.svg)
 
 *Classify the Reaction*
 
@@ -467,11 +470,11 @@ $$A + B + ATP \longrightarrow A-B + ADP + P_i$$
 
 @answer
 
-[Answer: (2) Transferase; EC 2.6.1]{color=red}
+[Answer: (2) Transferase, EC 2.6.1.44]{color=red}
 
 @speaker-notes
 
-The original figure labels the species glycine, pyruvate, formate, and alanine. The lower-left product appears to contain two carbons, which conflicts with the label "formate" when R~1~ = H.
+Follow the nitrogen from glycine to L-alanine. The two-carbon skeleton of glycine becomes glyoxylate. The three-carbon skeleton of pyruvate becomes L-alanine. The enzyme passes the amino group through a cofactor.
 
 === layout: multiple-choice
 

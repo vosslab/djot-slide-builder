@@ -13,13 +13,36 @@ whose photographic or detailed chemical context is useful.
 
 ### Approved reaction redraws
 
-- Slides 37-43 replace reaction figures with Ferrum CDML redraws and companion graphs
-  (`image_006` through `image_012`); the original PNGs and editable CDML files remain alongside
-  the SVGs. The native multiple-choice question and answer states are retained. Slide 41's speaker
-  notes record that the original labels glycine, pyruvate, formate, and alanine conflict with the
-  apparent two-carbon lower-left product if R1 = H. The redraw uses generic R1/R2 labels and does
-  not resolve that source ambiguity. See `../../../output/biochem_reactions.tsv`.
-- The enolase motion study is a separate prototype; it is not a production slide animation.
+- Slides 37-43 retain the reaction classification questions and the click reveals. The original
+  PNGs and earlier CDML redraws (`image_006` through `image_012`) remain in the asset folder.
+- Slide 41 uses [amino-transfer.drawn.svg](assets/lect05b-enzymes/amino-transfer.drawn.svg).
+  The [EC 2.6.1.44 reaction](https://enzyme.expasy.org/EC/2.6.1.44) identifies the two-carbon
+  product as glyoxylate. Formate would lose a carbon. Ferrum highlights the amino nitrogen
+  in glycine and L-alanine. The [recipe](../chemistry/transferase.py) records the isomeric
+  SMILES. Both sides have five carbons and net charge -1.
+- Slide 28 uses a Ferrum loop for [enolase](https://enzyme.expasy.org/EC/4.2.1.11).
+  Slide 27 asks for a prediction. Slide 39 retains the static comparison for classification.
+  The [reaction](../chemistry/enolase.json) and [starting structure](../chemistry/2pg.cdml)
+  use the [glycolysis catalog](../../../biol301/LECT11/chemistry/respiration.yaml) entries
+  for (2R)-2-phosphoglycerate and PEP. The hashed C2-H wedge shows the starting configuration.
+  Orange marks the two bonds that break. During a 320 ms yellow pulse, the C2-C3 bond
+  becomes a double bond and the second O-H bond forms. Water moves away as a unit with
+  a 104.5-degree H-O-H angle. The timing emphasizes net changes and conveys no kinetic data.
+  Keep the carbon skeleton fixed. Combining Ferrum recoil with whole-molecule movement
+  made the structure shake. The 50 fps loop moves only the atoms that form water.
+  The earlier heat-flow study remains in the prototype deck.
+
+Rebuild with Ferrum 26.12 from the slide repository root. Render to a fresh directory and
+compare the loop with the lecture asset before replacing it.
+
+```bash
+source source_me.sh && python3 -m biochem.LECT05.chemistry.transferase
+ferrum="$HOME/nsh/RUST/ferrum-chemical-forge/build/bin/ferrum"
+reaction=biochem/LECT05/chemistry/enolase.json
+out=$(mktemp -d _temp/enolase.XXXXXX)
+"$ferrum" reaction validate "$reaction"
+"$ferrum" reaction animate "$reaction" -o "$out/enolase.animated.webp"
+```
 
 ## `lect05c-thermo.djot`
 

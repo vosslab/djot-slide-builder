@@ -13,6 +13,14 @@
 
 ### Fixes and Maintenance
 
+- Enlarge [enolase on 05B slide 28](../biochem/LECT05/djot/assets/lect05b-enzymes/enolase.animated.webp)
+  and show the starting stereochemistry. Keep the carbon skeleton still while the double
+  bond forms and water glides away. This removes the shake from overlapping recoil effects.
+
+- Redraw the sulfur and side-chain comparisons in [Biochemistry 02E](../biochem/LECT02/djot/lect02e-ch3-amino_acids.djot)
+  with Ferrum 26.12. Animate water loss by enolase and show the two-carbon glyoxylate product
+  in the [05B transferase question](../biochem/LECT05/djot/lect05b-enzymes.djot).
+
 - Place ATP labels beside the highlighted phosphates, align glycolysis and peptide
   structures, and use Ferrum highlights for hydrogen uptake in NAD and FAD and ring
   bonds in eicosanoids. Label the three RNA bases directly. Retire the explicit hydrogen

@@ -152,6 +152,13 @@ Follow the gold phosphorus. It stays with PEP as water leaves in step 9. In step
 it becomes the third phosphorus in ATP. The oxygen that linked it to the carbon chain
 stays with pyruvate.
 
+## Biochemistry lecture 05B
+
+[Watch enolase remove water](../biochem/LECT05/djot/assets/lect05b-enzymes/enolase.animated.webp)
+in [slide 28](../biochem/LECT05/djot/lect05b-enzymes.djot). Follow the blue atoms into
+water and find the new double bond in teal. The gold phosphorus stays on the carbon chain.
+[Ferrum reaction source](../biochem/LECT05/chemistry/enolase.json)
+
 ## Biochemistry motion studies
 
 The reaction animations and equilibrium plot are optional classroom trials, and the GroEL turn is

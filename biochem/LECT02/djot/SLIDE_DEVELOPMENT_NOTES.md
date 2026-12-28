@@ -71,6 +71,22 @@ Import record: `assets/lect02d-ch2-buffers/import_report.json` (source slide 27 
 - For normalized visual comparison, render the local icon and live composite at 900 px on white
   with `rsvg-convert --width 900 --background-color white`.
 
+## `lect02e-ch3-amino_acids.djot`
+
+Slide 46 replaces `image_045.png` and `image_046.png` with L-methionine and L-cysteine
+at the same bond scale. Gold marks the sulfur in each. On slides 51-55, the same three
+structures replace `image_048.png` through `image_050.png` in their original positions.
+Gold marks the side-chain NH2, OH or negatively charged oxygen. The common NH3+ and COO-
+backbone isolates the side-chain comparison. The aspartic acid and aspartate examples differ
+by one proton. The original PNGs remain with the deck.
+
+The [Ferrum 26.12 recipe](../chemistry/amino.py) contains the isomeric SMILES. Check the
+L configurations against [MET](https://www.rcsb.org/ligand/MET),
+[CYS](https://www.rcsb.org/ligand/CYS), [ASN](https://www.rcsb.org/ligand/ASN) and
+[ASP](https://www.rcsb.org/ligand/ASP). L-cysteine has the R configuration.
+Rebuild from the slide repository root with
+`source source_me.sh && python3 -m biochem.LECT02.chemistry.amino`.
+
 ## Earlier reaction redraw records
 
 These entries record reaction conversions; they do not describe the current Servier illustrations
