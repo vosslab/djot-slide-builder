@@ -2,6 +2,10 @@
 
 ### Fixes and Maintenance
 
+- Label 2-phosphoglycerate, PEP and water in the [enolase loop](../biochem/LECT05/djot/assets/lect05b-enzymes/enolase.animated.webp)
+  with Ferrum's `molecule_names`. The product names appear after the atoms settle.
+  Tighten the Ferrum canvas around the full motion and labels on slide 28.
+
 - Keep short WebP frames visible in the ODP's GIF fallback without adding their
   rounding delays to the rest of the animation.
 

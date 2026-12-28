@@ -31,9 +31,11 @@ whose photographic or detailed chemical context is useful.
   Ferrum adds orange bursts at cleavage and a blue spiral as the new O-H bond
   forms. Reserve yellow for the C2-C3 bond and its carbons. The effects illustrate
   changes in bonding and convey no energy or kinetic data.
+  Ferrum clears the substrate name at cleavage. The final hold names PEP and water
+  under their structures. Keep the full reaction in the slide caption for print.
   The earlier heat-flow study remains in the prototype deck.
 
-Use a Ferrum 26.12 build with bond accents. Check that the hashed wedge stays
+Use a Ferrum 26.12 build with `molecule_names` and bond accents. Check that the hashed wedge stays
 visible during compression and the bursts clear before the final hold. Earlier
 builds share the version number. Render from the slide repository root.
 
