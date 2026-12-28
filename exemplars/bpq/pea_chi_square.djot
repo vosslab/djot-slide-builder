@@ -1,0 +1,100 @@
+=== layout: two-panels
+
+# Do These Peas Fit the Model?
+
+@left
+
+Two heterozygous plants: YyRr &times; YyRr
+
+Yellow and round are dominant. Assume independent assortment and complete dominance.
+
+Write the expected ratio. How many of the 160 seeds should be green and wrinkled?
+
+@right
+
+{table-group="pea-counts"}
+| Seed | Observed | Expected |
+| --- | --- | --- |
+| Yellow round | 100 | [?]{text-align=right} |
+| Yellow wrinkled | 20 | [?]{text-align=right} |
+| Green round | 24 | [?]{text-align=right} |
+| Green wrinkled | 16 | [?]{text-align=right} |
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems, dihybrid chi-square chain &#183; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+@speaker-notes
+
+Give everyone 30 seconds. Compare with a partner. If someone predicts equal numbers, ask what cross would give that ratio. Each recessive phenotype has probability 1/4, so both together have probability 1/16.
+
+=== layout: two-panels
+
+# Which Difference Matters More?
+
+@left
+
+For a 9:3:3:1 ratio, divide 160 by 16 to get 10 seeds per ratio unit.
+
+Use O for observed and E for expected. Calculate (O &minus; E)^2^ / E.
+
+Which contributes more to &chi;^2^, the first or last row? Vote and explain.
+
+@right
+
+{table-group="pea-counts"}
+| Seed | Observed | Expected |
+| --- | --- | --- |
+| Yellow round | 100 | 90 |
+| Yellow wrinkled | 20 | 30 |
+| Green round | 24 | 30 |
+| Green wrinkled | 16 | 10 |
+
+@speaker-notes
+
+Ask whether the largest raw difference must contribute the most. Give partners 45 seconds to calculate one row each and compare denominators. Repoll before advancing.
+
+=== layout: two-panels
+
+# Check the Contributions
+
+@left
+
+=> cascade appear
+- Yellow round: 100/90 &asymp; 1.11
+- Green wrinkled: 36/10 = 3.60
+- The smaller expected count gives the last row more weight.
+
+@right
+
+{table-group="pea-counts"}
+| Seed | Observed | Expected |
+| --- | --- | --- |
+| Yellow round | 100 | 90 |
+| Yellow wrinkled | 20 | 30 |
+| Green round | 24 | 30 |
+| Green wrinkled | 16 | 10 |
+
+@speaker-notes
+
+Ask for the squared differences before each click. Have students compute the other two contributions and sum all four before advancing.
+
+=== layout: multiple-choice
+
+@question
+
+&chi;^2^ = 1.11 + 3.33 + 1.20 + 3.60 &asymp; 9.24.
+
+With 3 degrees of freedom, the critical value at &alpha; = 0.05 is 7.81. What can we conclude?
+
+- A. The counts differ significantly from 9:3:3:1.
+- B. The counts fit because the total is 160.
+- C. This proves that the genes are linked.
+
+@answer
+
+*A.* 9.24 exceeds 7.81. Reject the expected ratio.
+
+@speaker-notes
+
+Ask for a vote and a reason before clicking. Four counts with a fixed total leave three degrees of freedom. The right-tail p-value is between 0.01 and 0.05. Ask why linkage is only one possible explanation. What if some seeds failed to survive?

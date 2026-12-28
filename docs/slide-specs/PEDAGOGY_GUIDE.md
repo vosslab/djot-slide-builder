@@ -356,6 +356,8 @@ These are inherited teaching patterns, not authority to reorder a conversion.
 
 ## Ask questions with a purpose
 
+See [Teaching with Biology Problems](BPQ_PROBLEMS.md) for examples of staged reasoning and feedback.
+
 ### Choose the question type
 
 Use questions to activate prior knowledge, create curiosity, check a concept, or slow down before

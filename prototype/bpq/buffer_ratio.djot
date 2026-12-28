@@ -1,0 +1,38 @@
+{% BPQ problems/biochemistry-problems/buffers/Henderson-Hasselbalch.py (equation) | deck_tools.py bpq-refresh prototype/bpq/buffer_ratio.djot NEW.txt %}
+=== layout: multiple-choice
+
+@question
+
+Which one of the following equations is the correct form of the Henderson-Hasselbalch equation?
+
+- A. pH = pK~a~ + log~10~(\[A^&#8722;^\] / \[HA\])
+- B. pH = pK~a~ + log~10~(\[HA\] / \[A^&#8722;^\])
+
+@answer
+
+A. pH = pK~a~ + log~10~(\[A^&#8722;^\] / \[HA\])
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems &#183; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+@speaker-notes
+
+Vote before clicking. Test both expressions with ten times as much base as acid. Compare predictions with a partner. Why would equal concentrations fail to distinguish the formulas?
+
+=== layout: one-panel
+
+# Try Ten Times as Much Base
+
+@body
+
+The buffer contains 0.10 M conjugate base and 0.010 M acid. Should the pH be above or below pK~a~?
+
+=> cascade appear
+- Base divided by acid gives 10. Its logarithm is +1.
+- Acid divided by base gives 0.1. Its logarithm is &minus;1.
+- Add the first logarithm or subtract the second. Both put pH one unit above pK~a~.
+
+@speaker-notes
+
+Reverse the concentrations. Ask everyone to predict the new pH relative to pKa.

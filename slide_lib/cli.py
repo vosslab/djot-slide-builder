@@ -2,12 +2,16 @@
 
 # Standard Library
 import sys
+import subprocess
 import pathlib
 import argparse
 import json
 import collections.abc
 
 # Local Modules
+import slide_lib.bpq.content
+import slide_lib.bpq.figure
+import slide_lib.bpq.refresh
 import slide_lib.djot_lint
 import slide_lib.djot_audit
 import slide_lib.deck_stats
@@ -45,6 +49,23 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 	"""Parse one presentation application command."""
 	parser = argparse.ArgumentParser(description=__doc__)
 	subparsers = parser.add_subparsers(dest="command", required=True)
+
+	text_parser = subparsers.add_parser("bpq-text", help="print editable Djot for a BPQ HTML field")
+	text_parser.add_argument("source", type=pathlib.Path, help="UTF-8 HTML fragment")
+	figure = subparsers.add_parser("bpq-figure", help="render one element of trusted BPQ HTML")
+	figure.add_argument("source", type=pathlib.Path, help="trusted local HTML (scripts execute)")
+	figure.add_argument("-s", "--selector", required=True, help="CSS selector matching one visual")
+	figure.add_argument("-o", "--output", required=True, type=pathlib.Path, help="new SVG or WebP")
+	refresh = subparsers.add_parser("bpq-refresh", help="preview a vote from trusted BPQ output")
+	refresh.add_argument("deck", type=pathlib.Path, help="one bpq/<name>.djot subdeck")
+	refresh.add_argument("bank", type=pathlib.Path, nargs="?",
+		help="trusted BBQ file, defaults to sibling .bbq.txt (drawing scripts execute)")
+	refresh.add_argument("-n", "--item", type=int, default=1, help="one-based record number")
+	refresh.add_argument("-w", "--write", action="store_true", help="install question, key and evidence")
+	for command in (figure, refresh):
+		command.add_argument("-e", "--exam-tools", type=pathlib.Path,
+			default=pathlib.Path.home() / "nsh/PROBLEMS/exam-formatting-tools",
+			help="Exam Formatting Tools checkout (default: %(default)s)")
 
 	maps_parser = subparsers.add_parser("concept-maps",
 		help="render BIOL 301 abstract CSVs with Concept Map Maker")
@@ -93,6 +114,19 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 def main(argv: list[str] | None = None) -> int:
 	"""Dispatch one parsed command to its reusable application operation."""
 	args = parse_args(argv)
+	if args.command in ("bpq-text", "bpq-figure", "bpq-refresh"):
+		try:
+			if args.command == "bpq-refresh":
+				bank = args.bank if args.bank is not None else args.deck.with_suffix(".bbq.txt")
+				slide_lib.bpq.refresh.refresh(args.deck, bank, args.item, args.write, args.exam_tools)
+			elif args.command == "bpq-text":
+				print(slide_lib.bpq.content.convert(args.source.read_text(encoding="utf-8")))
+			else:
+				slide_lib.bpq.figure.capture(args.source, args.selector, args.output, args.exam_tools)
+		except (ValueError, OSError, subprocess.SubprocessError) as error:
+			print(f"{args.command} failed: {error}", file=sys.stderr)
+			return 1
+		return 0
 	if args.command == "concept-maps":
 		try:
 			return slide_lib.concept_maps.build_maps(args.cmm.expanduser().resolve(), args.output_format)

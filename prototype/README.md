@@ -1,5 +1,8 @@
 # Prototype collections for instructor critique
 
+Review the [three BPQ biochemistry activities](bpq_biochemistry.djot) and their
+[conversion findings](SLIDE_DEVELOPMENT_NOTES.md#three-bpq-biochemistry-trials).
+
 The [temporary-file rescue index](temp_cleanup/README.md) identifies material worth keeping
 before clearing `_temp/`, including a browsable SVG sample gallery and a compact source archive.
 

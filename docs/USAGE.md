@@ -101,6 +101,18 @@ supplies meaningful alt text. See [SVG_DIAGRAMS.md](slide-specs/SVG_DIAGRAMS.md)
 placement, provenance, and rendered checks. Use the [image replacement checklist](slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 when deciding whether existing artwork needs replacement.
 
+## Prepare a BPQ activity
+
+Preview a saved vote with `python3 deck_tools.py bpq-refresh prototype/bpq/half_maximum.djot`.
+For updated BPQ wording, styling or a new draw, supply the new trusted MC bank after
+the subdeck path. [Review before writing](slide-specs/BPQ_PROBLEMS.md#refresh-an-existing-vote).
+For other layouts, [update the activity in place](slide-specs/BPQ_PROBLEMS.md#update-a-hand-authored-activity).
+
+Use `deck_tools.py bpq-text` for editable HTML fields and `deck_tools.py bpq-figure` for
+individual visuals in trusted HTML. The latter runs scripts in Chromium using Exam Formatting
+Tools. See [Teaching with Biology Problems](slide-specs/BPQ_PROBLEMS.md) for prerequisites,
+examples and lecture placement. Both operations are optional during authoring.
+
 ## Core commands
 
 ```bash

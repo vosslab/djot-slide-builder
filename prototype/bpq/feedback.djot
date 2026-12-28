@@ -1,0 +1,59 @@
+{% BPQ problems/biochemistry-problems/enzymes/feedback_splitting_pathway.py -p C (high end product) | deck_tools.py bpq-refresh prototype/bpq/feedback.djot NEW.txt %}
+=== layout: one-panel
+
+# Find the First Step Unique to Each Branch
+
+@body
+
+![A common sequence splits into upper and lower branches with an enzyme number above each arrow.](assets/bpq/feedback/pathway.drawn.svg)
+
+Each end product inhibits entry into its branch. Input continues. The other branch can use extra substrate and its product removal stays constant.
+
+@speaker-notes
+
+Trace both paths. Assume each end product inhibits the first step unique to its branch. Input continues. The other branch can use extra substrate and its product removal stays constant.
+
+=== layout: multiple-choice
+
+@question
+
+![A common sequence splits into upper and lower branches with an enzyme number above each arrow.](assets/bpq/feedback/pathway.drawn.svg)
+
+If the concentration of *[Y]{color=#785800}* becomes *very high*, how would this most likely affect the pathway?
+
+- A. metabolite *[W]{color=#9b3255}* increases; metabolite *[V]{color=#813b96}* decreases
+- B. all metabolites downstream of *[S]{color=#006b71}* decrease equally
+- C. metabolite *[S]{color=#006b71}* accumulates; metabolite *[V]{color=#813b96}* increases
+- D. metabolite *[S]{color=#006b71}* decreases; metabolite *[V]{color=#813b96}* increases
+- E. metabolite *[S]{color=#006b71}* decreases; metabolite *[Y]{color=#785800}* continues to increase
+
+@answer
+
+C. metabolite *[S]{color=#006b71}* accumulates; metabolite *[V]{color=#813b96}* increases
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems &#183; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+@speaker-notes
+
+Vote and compare reasons with a neighbor before revealing the answer. Ask what assumptions the prediction depends on.
+
+=== layout: two-panels
+
+# Trace the Feedback
+
+@left
+
+![A common sequence splits into upper and lower branches with an enzyme number above each arrow.](assets/bpq/feedback/pathway.drawn.svg)
+
+@right
+
+=> cascade appear
+- The abundant product slows entry into its own branch.
+- Substrate builds up at the branch point.
+- More substrate can enter the other branch, raising its output.
+
+@speaker-notes
+
+Ask students to name each metabolite and enzyme before the corresponding click. What would change if both branches shared the inhibited step?

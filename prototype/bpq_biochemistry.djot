@@ -1,0 +1,19 @@
+color-theme: biochemistry
+
+=== layout: one-panel
+
+# Three Biochemistry Predictions
+
+@body
+
+- Which way does the buffer ratio go?
+- What substrate concentration gives half the maximum rate?
+- Where does a pathway slow down when a product builds up?
+
+Choose an answer on your own. Compare reasons with a partner, then vote again.
+
+=== include: bpq/buffer_ratio.djot
+
+=== include: bpq/half_maximum.djot
+
+=== include: bpq/feedback.djot

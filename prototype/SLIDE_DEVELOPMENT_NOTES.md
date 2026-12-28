@@ -1,5 +1,51 @@
 # Slide development notes
 
+## Three BPQ biochemistry trials
+
+Build [the nine-slide review master](bpq_biochemistry.djot). These are trial activities for
+buffers, enzyme kinetics and regulation. Each vote uses the built-in question and answer
+reveal. The paired `.bbq.txt` file beside each subdeck is the current instructor record.
+The original samples in `assets/bpq/source/` are baselines for the checks below.
+
+### Replace one activity
+
+Use [the refresh workflow](../docs/slide-specs/BPQ_PROBLEMS.md#refresh-an-existing-vote).
+For example, to draw a new kinetics problem from the repository root:
+
+```bash
+source source_me.sh
+mkdir -p _temp
+out=$(mktemp -d "$PWD/_temp/kinetics-XXXXXXXX")
+(
+  cd ~/nsh/PROBLEMS/biology-problems && source source_me.sh &&
+  generator="$PWD/problems/biochemistry-problems/enzymes/michaelis_menten_table-Km.py" &&
+  cd "$out" && python3 "$generator" -d 1
+)
+python3 deck_tools.py bpq-refresh prototype/bpq/half_maximum.djot "$out"/bbq-*.txt
+```
+
+Repeat the last command with `--write` to install that exact draw. All three generators
+below are under BPQ's `problems/biochemistry-problems/` (Neil R. Voss, CC BY 4.0).
+Keep the question family aligned with the teaching slides.
+
+### Findings by activity
+
+- [Buffer ratio](bpq/buffer_ratio.djot), `buffers/Henderson-Hasselbalch.py`, equation
+  mode. Use several rows for distinct formulas. The original 1fd6_e110 has answer A.
+  The text helper now linearizes simple MathML fractions. A second draw (1fd6_5011)
+  switched to a minus sign and the reciprocal ratio. Check both by setting base to
+  ten times acid. The correct expression puts pH one unit above pKa.
+- [Half maximum](bpq/half_maximum.djot), `enzymes/michaelis_menten_table-Km.py`.
+  The styled data table now fills two editable panels. Original c403_8028 has 15 rows,
+  a plateau near 140 and answer C, 0.020 mM at 70. The generator rounds velocities
+  upward to tenths. Replacement c9d5_a81c has 12 rows and answer B, 0.002 mM at 60.
+- [Feedback](bpq/feedback.djot), `enzymes/feedback_splitting_pathway.py -p C`.
+  Choose a high-product question, since part C also generates mutations. The
+  [drawing](assets/bpq/feedback/pathway.drawn.svg) is captured once and appears on
+  all three slides. Original 7866_84fb has answer C, Y inhibits E6 and S builds up.
+  Replacement f19e_3551 has answer A, K inhibits E7 and D builds up. State the
+  assumptions on the full-width diagram before asking for a prediction.
+
 ## Chromosome review
 
 The [review deck](chromosome_review.djot) and [four-figure mini deck](chromosome_engine_mini.djot)

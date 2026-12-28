@@ -17,6 +17,11 @@ Import record: `assets/lect04b-purification/import_report.json`.
 
 ## `lect04c-electrophoresis.djot`
 
+Edit the [ladder estimate](bpq/kaleidoscope_unknown_band.djot),
+[GFP identification](bpq/two_dimensional_gel_spots.djot) and
+[gel classification](bpq/protein_dna_gel_matching.djot) in their individual subdecks.
+Build the lecture master to resolve the shared gel worksheet images and course theme.
+
 Import record: `assets/lect04c-electrophoresis/import_report.json`.
 
 - C38 adapts the BPQ unknown-band item from

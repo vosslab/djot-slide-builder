@@ -14,6 +14,7 @@ See the [animation gallery](../ANIMATION_GALLERY.md) for motion examples.
 - [LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md](LEARNING_OBJECTIVES_AND_KEY_TAKEAWAYS.md)
   gives the short format, paired Djot examples, and a wording checklist for lecture decks.
 - [QUESTION_LAYOUTS.md](QUESTION_LAYOUTS.md): questions to ponder, icebreakers, and choice/answer layouts.
+- [BPQ_PROBLEMS.md](BPQ_PROBLEMS.md) covers lecture-local problems, HTML conversion and worked activities.
 - [DJOT_SLIDE_SYNTAX.md](DJOT_SLIDE_SYNTAX.md): deck structure, includes, layouts, slots, and notes.
 - [DJOT_SLIDE_CONTENT.md](DJOT_SLIDE_CONTENT.md): content blocks, text formatting, tables, equations,
   and reveals.

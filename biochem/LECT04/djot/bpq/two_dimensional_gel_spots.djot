@@ -1,0 +1,33 @@
+=== layout: two-panels
+
+# Which Spot Is GFP?
+
+@left
+
+![Two-dimensional gel with six lettered protein spots separated by isoelectric focusing and SDS-PAGE](assets/gel_worksheet/bpq_six_spots.drawn.svg)
+
+@right
+
+{table-style=standard}
+| Protein | pI | MW (kDa) |
+| --- | --- | --- |
+| Cytochrome c | 10.2 | 13 |
+| Elastase II | 8.5 | 26.5 |
+| GFP | 6.2 | 28 |
+| Lipase | 4.7 | 40 |
+| PK | 6.2 | 60 |
+| Xylosidase | 4.2 | 100 |
+
+Use both axes.
+
+=> appear
+
+D. Below B at the same pI.
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems (BPQ) &#183; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+@speaker-notes
+
+Key: D is GFP (pI 6.2, 28 kDa). B is PK (pyruvate kinase); it has the same pI (6.2) but a larger mass (60 kDa), so it is higher on the gel. The first dimension separates by pI horizontally; the SDS-PAGE dimension separates by mass vertically, with lower-mass proteins migrating farther down. Other references: A Xylosidase, 4.2, 100 kDa; C Lipase, 4.7, 40 kDa; E Elastase II, 8.5, 26.5 kDa; F Cytochrome c, 10.2, 13 kDa.

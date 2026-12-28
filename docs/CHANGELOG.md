@@ -1,5 +1,22 @@
 ## 2026-12-28
 
+- Clarify [BPQ updates](slide-specs/BPQ_PROBLEMS.md#refresh-an-existing-vote) for new
+  wording, artwork and draws, including backup recovery and shared worksheet figures.
+
+### Features
+
+- Refresh a [BPQ question and answer](slide-specs/BPQ_PROBLEMS.md#refresh-an-existing-vote)
+  from a saved MC record with `bpq-refresh`. Preview before writing. Keep instructor notes
+  and follow-up slides when changing the variant, data or diagram.
+
+- Trial three [BPQ biochemistry problems](../prototype/bpq_biochemistry.djot) and record
+  [conversion gaps](../prototype/SLIDE_DEVELOPMENT_NOTES.md#three-bpq-biochemistry-trials)
+  for MathML, styled data tables and pathway readability.
+
+- Add [BPQ authoring guidance](slide-specs/BPQ_PROBLEMS.md), editable HTML conversion with
+  `bpq-text` and selected HTML artwork capture with `bpq-figure`. Split three Lecture 04C
+  gel activities into local includes and add a [worked pea chain](../exemplars/bpq_activity.djot).
+
 ### Fixes and Maintenance
 
 - Label 2-phosphoglycerate, PEP and water in the [enolase loop](../biochem/LECT05/djot/assets/lect05b-enzymes/enolase.animated.webp)

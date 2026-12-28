@@ -1,0 +1,76 @@
+{% BPQ problems/biochemistry-problems/enzymes/michaelis_menten_table-Km.py | deck_tools.py bpq-refresh prototype/bpq/half_maximum.djot NEW.txt %}
+=== layout: two-panels
+
+# Enzyme Rates: Record the Half-Maximum Row
+
+@left
+
+{padding="1pt 6pt" table-group="bpq-left"}
+| \[S\] (mM) | V~0~ |
+| --- | --- |
+| 0.001 | 6.7 |
+| 0.002 | 12.8 |
+| 0.005 | 28.0 |
+| 0.010 | 46.7 |
+| 0.020 | 70.0 |
+| 0.050 | 100.0 |
+| 0.100 | 116.7 |
+| 0.200 | 127.3 |
+
+@right
+
+{padding="1pt 6pt" table-group="bpq-right"}
+| \[S\] (mM) | V~0~ |
+| --- | --- |
+| 0.500 | 134.7 |
+| 1.000 | 137.3 |
+| 2.000 | 138.7 |
+| 5.000 | 139.5 |
+| 10.000 | 139.8 |
+| 20.000 | 139.9 |
+| 50.000 | 140.0 |
+
+@speaker-notes
+
+Read down the left panel, then the right. Substrate concentration is in mM. Ask for the plateau, then its half, then the corresponding concentration. Have students keep their estimate for the vote.
+
+=== layout: multiple-choice
+
+@question
+
+Using the preceding table, calculate the value for the Michaelis-Menten constant, K~M~.
+
+- A. K~M~ = 0.001 mM
+- B. K~M~ = 0.005 mM
+- C. K~M~ = 0.020 mM
+- D. K~M~ = 0.050 mM
+- E. K~M~ = 0.100 mM
+
+@answer
+
+C. K~M~ = 0.020 mM
+
+@citation
+
+Adapted from Neil R. Voss, Biology Problems &#183; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+@speaker-notes
+
+Use the preceding data. Give everyone time to compare estimates before revealing the answer.
+
+=== layout: one-panel
+
+# Why Use Half the Maximum?
+
+@body
+
+What would happen if we doubled the enzyme concentration?
+
+=> cascade appear
+- Twice as much enzyme doubles the maximum rate.
+- Half of that new maximum is twice the old half-rate.
+- The substrate concentration at half maximum stays the same.
+
+@speaker-notes
+
+Assume the same Michaelis-Menten conditions. Return to the table and have students demonstrate this by doubling the rates in one row.

@@ -49,6 +49,8 @@ annual-source merge.
 
 ## Source organization
 
+Keep [Biology Problems activities](BPQ_PROBLEMS.md) in the lecture's `djot/bpq/` directory.
+
 Maintain canonical Djot with reachable local assets. ODP and PDF are generated delivery artifacts.
 Keep large lectures divided into their established decks and cohesive chapter files; use includes
 instead of duplicate shared slides. Do not merge decks solely for tidiness.

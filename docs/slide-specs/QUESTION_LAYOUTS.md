@@ -1,5 +1,10 @@
 # Question layouts
 
+For a worked sequence across slides, see [Teaching with Biology Problems](BPQ_PROBLEMS.md).
+For a [refreshable BPQ vote](BPQ_PROBLEMS.md#refresh-an-existing-vote), keep one
+`multiple-choice` slide per problem subdeck. Put lasting teaching cues in speaker notes
+or adjacent slides because refresh replaces the question and answer slots.
+
 Choose the layout for the teaching task. Keep Djot editable. In ODP, keep authored slide text
 editable above transparent objects and slide objects movable; labels integral to a figure can
 remain in its image.
