@@ -205,6 +205,9 @@ is one bacterial route. The comparison holds the shared direction of RNA synthes
   supports the haploid segregation model. Slides 5-7 use the simplified arginine findings from
   [Srb and Horowitz (1944)](https://authors.library.caltech.edu/records/p0r1d-b3g19). The cross
   combines those ideas as a fictional example.
+  The [course-authored comparison](assets/lect19b-genes/gene19-punnett-cross.drawn.svg) pairs the
+  diploid pea Punnett square with a set of eight haploid mold spores after one meiosis and one
+  mitosis. The spore positions represent an unordered count.
 - **19B19-20, Ribosomes on an Unfinished Message.** Pair each machine with its product on slides
   17-18 in one quick pass. Students have 40 seconds to trace DNA to a polypeptide in both cells
   and explain the ribosome observation, 10 to compare or check the places, and 25 to revise from

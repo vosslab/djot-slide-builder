@@ -1,43 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="620" height="620" viewBox="0 0 620 620" role="img" aria-labelledby="title desc">
-  <title id="title">Leucine tRNA anticodon paired with the CUC mRNA codon</title>
-  <desc id="desc">A simplified tRNA cloverleaf shows leucine attached at the 3-prime end of the acceptor stem at upper left. The T loop is on the left and the D loop on the right. Below, the tRNA anticodon reads 3-prime G A G 5-prime from left to right, antiparallel to the mRNA codon 5-prime C U C 3-prime. Each base is paired with its complement.</desc>
-  <rect width="620" height="620" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="655" height="527" viewBox="0 0 655 527" role="img" aria-labelledby="title desc">
+<title id="title">Leu tRNA pairs with mRNA</title>
+<desc id="desc">A tRNA carries Leu at the terminal A of its 3&#8242; CCA tail. Anticodon 3&#8242;-GAG-5&#8242; in the lower loop pairs with mRNA codon 5&#8242;-CUC-3&#8242;.</desc>
+<style>text{font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#18354a}</style>
 
-  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#15232e">
-    <rect x="226" y="18" width="88" height="48" rx="24" fill="#f2d5a5" stroke="#80541e" stroke-width="3"/>
-    <text x="270" y="51" font-size="29" font-weight="700">Leu</text>
-    <text x="420" y="48" font-size="23" font-weight="700">amino acid</text>
-    <text x="232" y="101" font-size="25" font-weight="700">3&#8242;</text>
-    <text x="388" y="125" font-size="25" font-weight="700">5&#8242;</text>
-    <text x="452" y="149" font-size="30" font-weight="700" fill="#087f72">tRNA</text>
-
-    <text x="82" y="239" font-size="20" font-weight="700">T loop</text>
-    <text x="538" y="239" font-size="20" font-weight="700">D loop</text>
-
-    <text x="310" y="405" font-size="24" font-weight="700" fill="#087f72">tRNA anticodon</text>
-    <text x="136" y="475" font-size="24" font-weight="700">3&#8242;</text>
-    <text x="484" y="475" font-size="24" font-weight="700">5&#8242;</text>
-    <text x="222" y="475" font-size="34" font-weight="700" fill="#087f72">G</text>
-    <text x="310" y="475" font-size="34" font-weight="700" fill="#087f72">A</text>
-    <text x="398" y="475" font-size="34" font-weight="700" fill="#087f72">G</text>
-    <text x="222" y="548" font-size="34" font-weight="700" fill="#245b9e">C</text>
-    <text x="310" y="548" font-size="34" font-weight="700" fill="#245b9e">U</text>
-    <text x="398" y="548" font-size="34" font-weight="700" fill="#245b9e">C</text>
-    <text x="136" y="548" font-size="24" font-weight="700">5&#8242;</text>
-    <text x="484" y="548" font-size="24" font-weight="700">3&#8242;</text>
-    <text x="310" y="608" font-size="24" font-weight="700" fill="#245b9e">mRNA codon</text>
-  </g>
-
-  <g fill="none" stroke="#087f72" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
-    <!-- One backbone runs from the 5&#8242; end through the D and anticodon arms, then the T arm to the attached 3&#8242; end. -->
-    <path d="M347 116 V190 C375 188 391 188 405 204 C423 224 415 253 393 264 C379 271 363 263 347 252 V320 C347 350 333 365 310 372 C287 365 273 350 273 320 V252 C257 263 241 271 227 264 C205 253 197 224 215 204 C229 188 245 188 273 190 V66"/>
-  </g>
-  <g fill="none" stroke="#8fd3c8" stroke-width="2.5" stroke-linecap="round">
-    <path d="M280 136 H340 M280 152 H340 M280 168 H340"/>
-    <path d="M280 270 H340 M280 287 H340 M280 304 H340"/>
-  </g>
-  <g fill="none" stroke="#15232e" stroke-width="3" stroke-dasharray="3 8" stroke-linecap="round">
-    <path d="M222 487 V518 M310 487 V518 M398 487 V518"/>
-  </g>
-  <path d="M175 562 H445" stroke="#245b9e" stroke-width="8" stroke-linecap="round"/>
+<g transform="translate(81 2)"><path d="M318 135V180Q318 202 340 202H385C395 189 421 185 439 197C464 214 461 246 439 260C421 272 396 267 385 248H345Q321 248 321 272V313C337 335 331 361 316 371Q290 389 262 371C247 360 242 336 258 313V272Q258 248 234 248H193C182 267 157 272 139 260C117 246 114 214 139 197C157 185 183 189 193 202H237Q260 202 260 180V135L229 115L194 100H155" fill="none" stroke="#0d766b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M263 137H315 M263 153H315 M263 169H315 M263 185H315 M205 204V246 M222 204V246 M240 204V246 M339 204V246 M356 204V246 M373 204V246 M261 272H318 M261 289H318 M261 307H318" fill="none" stroke="#4b8e85" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 7"/><circle cx="155" cy="100" r="15" fill="#e1f1ed" stroke="#0d766b" stroke-width="2"/><text x="155" y="107" font-size="21" font-weight="700" text-anchor="middle">A</text><circle cx="194" cy="100" r="15" fill="#e1f1ed" stroke="#0d766b" stroke-width="2"/><text x="194" y="107" font-size="21" font-weight="700" text-anchor="middle">C</text><circle cx="229" cy="115" r="15" fill="#e1f1ed" stroke="#0d766b" stroke-width="2"/><text x="229" y="122" font-size="21" font-weight="700" text-anchor="middle">C</text><circle cx="250" cy="351" r="15" fill="#e1f1ed" stroke="#0d766b" stroke-width="2"/><text x="250" y="358" font-size="21" font-weight="700" text-anchor="middle">G</text><path d="M250 368V425" fill="none" stroke="#0d766b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 7"/><circle cx="289" cy="378" r="15" fill="#e1f1ed" stroke="#0d766b" stroke-width="2"/><text x="289" y="385" font-size="21" font-weight="700" text-anchor="middle">A</text><path d="M289 395V425" fill="none" stroke="#0d766b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 7"/><circle cx="328" cy="351" r="15" fill="#e1f1ed" stroke="#0d766b" stroke-width="2"/><text x="328" y="358" font-size="21" font-weight="700" text-anchor="middle">G</text><path d="M328 368V425" fill="none" stroke="#0d766b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 7"/><path d="M153 85L144 63" fill="none" stroke="#956123" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="100" y="23" width="82" height="41" rx="20" fill="#ffecbd" stroke="#aa731f" stroke-width="2"/><text x="141" y="51" font-size="24" font-weight="700" text-anchor="middle">Leu</text><text x="120" y="109" font-size="21" font-weight="700" text-anchor="middle" style="fill:#0d766b">3&#8242;</text><text x="318" y="119" font-size="22" font-weight="700" text-anchor="middle" style="fill:#0d766b">5&#8242;</text><text x="112" y="232" font-size="23" font-weight="600" text-anchor="end">T loop</text><text x="469" y="232" font-size="23" font-weight="600" text-anchor="start">D loop</text><path d="M206 476H374" fill="none" stroke="#276084" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="250" y="457" font-size="27" font-weight="700" text-anchor="middle" style="fill:#276084">C</text><text x="289" y="457" font-size="27" font-weight="700" text-anchor="middle" style="fill:#276084">U</text><text x="328" y="457" font-size="27" font-weight="700" text-anchor="middle" style="fill:#276084">C</text><text x="207" y="455" font-size="20" font-weight="700" text-anchor="middle" style="fill:#276084">5&#8242;</text><text x="373" y="455" font-size="20" font-weight="700" text-anchor="middle" style="fill:#276084">3&#8242;</text><text x="289" y="509" font-size="24" font-weight="700" text-anchor="middle" style="fill:#276084">mRNA codon</text><path d="M336 362L369 381H408" fill="none" stroke="#4f7d86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="419" y="388" font-size="22" font-weight="700" text-anchor="start">Anticodon</text></g>
 </svg>

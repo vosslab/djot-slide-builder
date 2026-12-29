@@ -1,29 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="630" height="266" viewBox="0 0 630 266" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="734" height="257" viewBox="0 0 734 257" role="img" aria-labelledby="title desc">
   <title id="title">Butter and vegetable-oil spread</title>
-  <desc id="desc">A cut block of butter beside a tub of soft vegetable-oil spread.</desc>
-  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
-
-    <g transform="translate(-14 44) scale(.91)">
-    <g id="butter">
-      <path d="M41 129 108 167 333 113 269 87Z" fill="#293e40" opacity=".12"/>
-      <path d="M35 77 105 115 105 158 35 120Z" fill="#d1a853" stroke="#785324" stroke-width="3"/>
-      <path d="M105 115 321 63 321 106 105 158Z" fill="#edc971" stroke="#785324" stroke-width="3"/>
-      <path d="M35 77 250 25 321 63 105 115Z" fill="#f9e2a1" stroke="#785324" stroke-width="3"/>
-      <path d="m45 78 61 32 203-48M114 145l192-45" fill="none" stroke="#fff1c8" stroke-width="3"/>
-      <path d="M155 103 85 65M155 145v-42" fill="none" stroke="#ac8038" stroke-width="2"/>
-    </g>
-    </g>
+  <desc id="desc">An unwrapped solid butter block and a cut pat sit beside an open tub holding soft vegetable-oil spread.</desc>
+  <g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, DejaVu Sans, sans-serif" fill="#17324d" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(0 6)"><g id="butter">
+      <path d="M15 158 95 195 350 126 283 86Z" fill="#20394a" opacity=".12"/>
+      <path d="M16 145 69 121 91 104 311 57 361 87l-18 17 5 23-254 65-41-29-19 5Z" fill="#f0f4ef" stroke="#8f9c91" stroke-width="2.5"/>
+      <path d="M44 153 94 174 338 112m-262 36 22 22m222-90 22 16" fill="none" stroke="#b5bfb4" stroke-width="2"/>
+      <path d="M37 100q-4-2-4-7l3-26 59 27 2 63-55-28q-5-2-5-7Z" fill="#d4a64d" stroke="#77552a" stroke-width="3"/>
+      <path d="m95 94 199-53v56q0 6-6 8L97 157Z" fill="#edc76c" stroke="#77552a" stroke-width="3"/>
+      <path d="m36 67 193-54q4-1 8 1l57 27L95 94Z" fill="#ffe8a4" stroke="#77552a" stroke-width="3"/>
+      <path d="m50 65 177-48m-124 130 170-45" fill="none" stroke="#fff0b1" stroke-width="3"/>
+      <path d="M233 133l57 24 59-16v-14l-58 13-58-23Z" fill="#d9ad57" stroke="#77552a" stroke-width="3"/>
+      <path d="m233 117 59-17 57 27-58 13Z" fill="#ffe498" stroke="#77552a" stroke-width="3"/>
+      <path d="m292 142-1 13m-45-36 44-14" fill="none" stroke="#fff0b1" stroke-width="2.5"/>
+    </g></g>
     <g id="spread-tub">
-      <ellipse cx="470" cy="195" rx="122" ry="12" fill="#293e40" opacity=".12"/>
-      <path d="M367 99 385 176c4 19 42 28 86 28s83-9 87-28l17-77Z" fill="#dbe7dc" stroke="#44614d" stroke-width="3"/>
-      <path d="m382 119 13 52c3 12 26 20 63 22" fill="none" stroke="#f8fcf7" stroke-width="5"/>
-      <ellipse cx="471" cy="99" rx="104" ry="34" fill="#f1f5ec" stroke="#44614d" stroke-width="3"/>
-      <ellipse cx="471" cy="98" rx="93" ry="26" fill="#f8de9a" stroke="#c39b4a" stroke-width="2"/>
-      <path d="M410 104c15-19 43-27 82-25-23 3-43 9-48 17-6 9 29 11 60 4 10-2 21-7 27-12-11 13-36 23-65 24-31 2-44-4-56-8Z" fill="#e9bf66"/>
-      <path d="M416 100c15-11 34-16 56-17M477 110c22-2 38-6 51-14" fill="none" stroke="#fff0c1" stroke-width="3"/>
+      <ellipse cx="553" cy="192" rx="135" ry="17" fill="#20394a" opacity=".12"/>
+      <path d="M421 94l25 74q10 24 106 24t106-24l25-74Z" fill="#dce8dd" stroke="#416054" stroke-width="4"/>
+      <ellipse cx="552" cy="95" rx="132" ry="44" fill="#f6f8ee" stroke="#416054" stroke-width="4"/>
+      <ellipse cx="552" cy="95" rx="118" ry="34" fill="#ffdd91" stroke="#9d7834" stroke-width="2.5"/>
+      <path d="M467 111c30-28 63-37 115-33-16 12-38 14-57 17-16 3-9 10 17 13                31 5 62-3 86-12-4 14-41 25-78 26-42 1-64-5-83-11Z" fill="#f6be5e" stroke="#b88a39" stroke-width="2.5"/>
+      <path d="M450 141c15 14 35 20 63 21m27 2q65 1 99-17" fill="none" stroke="#f8fbf0" stroke-width="4"/>
+      <path d="M511 149q40 8 82 0l-3 30q-38 7-75-1Z" fill="#99b99e" stroke="#5a7d62" stroke-width="2.3"/>
     </g>
-    <g text-anchor="middle" font-size="26" font-weight="600">
-      <text x="150" y="248">Butter</text><text x="471" y="248">Vegetable-oil spread</text>
+    <g text-anchor="middle" font-size="34" font-weight="700">
+      <text x="191" y="238">Butter</text><text x="552" y="238">Vegetable-oil spread</text>
     </g>
   </g>
 </svg>

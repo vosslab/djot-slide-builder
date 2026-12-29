@@ -1,36 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="399" viewBox="0 0 760 399" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="345" viewBox="0 0 760 345" role="img" aria-labelledby="title desc">
   <title id="title">Cellulose chains form a microfibril</title>
-  <desc id="desc">Three parallel cellulose chains lie side by side. Solid lines indicate covalent links along each chain. Dashes indicate hydrogen bonds between chains. Alternating shapes show the alternating projection of glucose residues.</desc>
-  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
-
+  <desc id="desc">Three parallel unbranched cellulose chains associate. Each residue faces the opposite way from its neighbor. Solid lines indicate covalent links and purple dashes represent hydrogen bonds between chains. Residues and bonds are schematic.</desc>
+  <g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, DejaVu Sans, sans-serif" fill="#17324d" stroke-linecap="round" stroke-linejoin="round">
     <defs>
-      <g id="chain">
-        <path d="M53 0h634" stroke="#275c6c" stroke-width="4"/>
-        <g fill="#dbe9ed" stroke="#275c6c" stroke-width="3">
-          <path d="M68-14h47l12 14-12 14H68L56 0Z"/>
-          <path d="M145-14h47l12 14-12 14h-47L133 0Z"/>
-          <path d="M222-14h47l12 14-12 14h-47L210 0Z"/>
-          <path d="M299-14h47l12 14-12 14h-47L287 0Z"/>
-          <path d="M376-14h47l12 14-12 14h-47L364 0Z"/>
-          <path d="M453-14h47l12 14-12 14h-47L441 0Z"/>
-          <path d="M530-14h47l12 14-12 14h-47L518 0Z"/>
-          <path d="M607-14h47l12 14-12 14h-47L595 0Z"/>
-        </g>
-        <path d="M79-14v-11m77 39v11m77-39v-11m77 39v11m77-39v-11m77 39v11m77-39v-11m77 39v11" stroke="#275c6c" stroke-width="3"/>
+      <g id="glucose-residue" fill="#dbe9ed" stroke="#275c6c" stroke-width="3.5">
+        <path d="M-28 0-16-15H15L28 0 16 15H-15Z"/>
+        <path d="M9-15v-11" fill="none"/>
+        <circle cx="9" cy="-5" r="3.2" fill="#275c6c" stroke="none"/>
+      </g>
+      <g id="cellobiose-model">
+        <use href="#glucose-residue"/>
+        <use href="#glucose-residue" transform="translate(82) rotate(180)"/>
+      </g>
+      <g id="cellulose-chain">
+        <path d="M-42 0H616" stroke="#275c6c" stroke-width="4"/>
+        <use href="#cellobiose-model"/><use href="#cellobiose-model" x="164"/>
+        <use href="#cellobiose-model" x="328"/><use href="#cellobiose-model" x="492"/>
       </g>
     </defs>
-    <g id="interchain-hydrogen-bonds" stroke="#7b6397" stroke-width="4" stroke-dasharray="4 7">
-      <path d="M91 97v54m77-54v54m77-54v54m77-54v54m77-54v54m77-54v54m77-54v54m77-54v54"/>
-      <path d="M91 180v57m77-57v57m77-57v57m77-57v57m77-57v57m77-57v57m77-57v57m77-57v57"/>
+    <g stroke="#785794" stroke-width="4" stroke-dasharray="3 8">
+      <path d="M152 80v28m164-28v28m164-28v28m164-28v28"/>
+      <path d="M88 160v28m164-28v28m164-28v28m164-28v28"/>
     </g>
-    <g id="parallel-chains">
-      <use href="#chain" y="83"/><use href="#chain" y="166"/><use href="#chain" y="249"/>
-    </g>
-    <g font-size="23" font-weight="600">
-      <path d="M73 312h52" stroke="#275c6c" stroke-width="4"/>
-      <text x="141" y="320">Covalent link within a chain</text>
-      <path d="M73 364h52" stroke="#7b6397" stroke-width="4" stroke-dasharray="4 7"/>
-      <text x="141" y="372">Hydrogen bond between chains</text>
+    <use href="#cellulose-chain" transform="translate(79 54)"/>
+    <use href="#cellulose-chain" transform="translate(79 134) scale(1 -1)"/>
+    <use href="#cellulose-chain" transform="translate(79 214)"/>
+    <g font-size="26" font-weight="700">
+      <path d="M65 278h52" stroke="#275c6c" stroke-width="4"/>
+      <text x="134" y="287">Covalent link within a chain</text>
+      <path d="M65 321h52" stroke="#785794" stroke-width="4" stroke-dasharray="3 8"/>
+      <text x="134" y="330">Hydrogen bond between chains</text>
     </g>
   </g>
 </svg>

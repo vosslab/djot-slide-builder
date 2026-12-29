@@ -1,17 +1,179 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
-<title>Proton gradients in mitochondria and chloroplasts</title>
-<desc>In mitochondria, electron transport moves protons from matrix to intermembrane space and ATP synthase returns them to the matrix. In chloroplasts, electron transport moves protons from stroma to thylakoid lumen and ATP synthase returns them to the stroma.</desc>
-<rect width="1200" height="700" fill="#ffffff" />
-<g font-family="Arial,sans-serif" fill="#17324a" text-anchor="middle"><text x="320" y="94" font-size="27" font-weight="700">MITOCHONDRION</text><text x="320" y="124" font-size="18" font-weight="700">INNER MEMBRANE</text><text x="880" y="94" font-size="27" font-weight="700">CHLOROPLAST</text><text x="880" y="124" font-size="18" font-weight="700">THYLAKOID MEMBRANE</text></g>
-<g fill="#d9eee9"><rect x="70" y="140" width="500" height="120" rx="18" /><rect x="630" y="140" width="500" height="120" rx="18" /></g>
-<g fill="#e9e3f3"><rect x="70" y="415" width="500" height="155" rx="18" /><rect x="630" y="415" width="500" height="155" rx="18" /></g>
-<g font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#17324a" text-anchor="middle"><text x="320" y="190">INTERMEMBRANE SPACE</text><text x="320" y="230">higher H+</text><text x="880" y="190">THYLAKOID LUMEN</text><text x="880" y="230">higher H+</text><text x="320" y="480">MATRIX</text><text x="320" y="520">lower H+</text><text x="880" y="480">STROMA</text><text x="880" y="520">lower H+</text></g>
-<rect x="70" y="300" width="500" height="82" fill="#b7c7cb" stroke="#17324a" stroke-width="3" /><rect x="630" y="300" width="500" height="82" fill="#b7c7cb" stroke="#17324a" stroke-width="3" />
-<g fill="#ffffff" stroke="#245f86" stroke-width="4"><rect x="150" y="282" width="140" height="118" rx="16" /><rect x="385" y="278" width="125" height="126" rx="30" /><rect x="710" y="282" width="140" height="118" rx="16" /><rect x="945" y="278" width="125" height="126" rx="30" /></g>
-<g font-family="Arial,sans-serif" fill="#17324a" text-anchor="middle" font-size="20" font-weight="700"><text x="220" y="330">electron</text><text x="220" y="355">transport</text><text x="447" y="330">ATP</text><text x="447" y="355">synthase</text><text x="780" y="330">electron</text><text x="780" y="355">transport</text><text x="1007" y="330">ATP</text><text x="1007" y="355">synthase</text></g>
-<g stroke="#167d8d" stroke-width="6" fill="none"><path d="M220 285V220" /><path d="M780 285V220" /></g><g fill="#167d8d"><path d="M208 225l12-24 12 24z" /><path d="M768 225l12-24 12 24z" /></g>
-<g stroke="#b74432" stroke-width="7" fill="none"><path d="M447 245V420" /><path d="M1007 245V420" /></g><g fill="#b74432"><path d="M435 408l12 24 12-24z" /><path d="M995 408l12 24 12-24z" /></g>
-<g font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#17324a" text-anchor="middle"><text x="447" y="605">ATP forms in the matrix</text><text x="1007" y="605">ATP forms in the stroma</text></g>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1062" height="431" viewBox="0 0 1062 431" role="img" aria-labelledby="title description" font-family="Atkinson Hyperlegible Next, sans-serif">
+  <title id="title">Matched proton gradients in mitochondria and chloroplasts</title>
+  <desc id="description">Matched membrane sections show higher proton concentration above and lower concentration below. Electron transport sends protons up to the intermembrane space or lumen. Protons return down through ATP synthase, whose head projects into the mitochondrial matrix or chloroplast stroma, where ATP forms.</desc>
+  <defs>
+    <marker id="h" viewBox="0 0 12 12" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" refX="11" refY="6" orient="auto">
+      <path d="M1 1L11 6L1 11Z" fill="#903976"/>
+    </marker>
+  </defs>
+  <g transform="translate(14 0)">
+    <rect x="0" y="77" width="503" height="140" rx="12" fill="#e9f4f2" stroke="none" stroke-width="2"/>
+    <rect x="0" y="264" width="503" height="148" rx="12" fill="#eef1e8" stroke="none" stroke-width="2"/>
+    <text font-weight="700" x="252" y="51" font-size="36" fill="#175a54" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Mitochondrion</text>
+    <text font-weight="700" x="22" y="113" font-size="30" fill="#175a54" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Intermembrane space</text>
+    <text font-weight="700" x="22" y="146" font-size="30" fill="#175a54" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Higher H&#8314;</text>
+    <text font-weight="700" x="22" y="365" font-size="30" fill="#175a54" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Matrix</text>
+    <text font-weight="700" x="22" y="396" font-size="30" fill="#175a54" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Lower H&#8314;</text>
+    <g transform="translate(-13 0)">
+      <rect x="13" y="217" width="503" height="47" rx="6" fill="#e3ecd2" stroke="#91aa75" stroke-width="1.3"/>
+      <circle cx="25" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="42" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="59" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="76" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="93" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="110" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="127" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="144" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="161" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="178" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="195" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="212" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="229" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="246" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="263" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="280" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="297" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="314" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="331" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="348" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="365" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="382" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="399" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="416" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="433" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="450" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="467" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="484" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="501" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="25" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="42" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="59" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="76" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="93" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="110" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="127" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="144" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="161" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="178" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="195" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="212" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="229" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="246" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="263" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="280" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="297" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="314" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="331" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="348" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="365" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="382" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="399" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="416" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="433" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="450" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="467" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="484" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="501" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+    </g>
+    <text font-weight="700" x="251" y="159" font-size="30" fill="#175a54" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Inner</text>
+    <path d="M106 268C89 259 93 243 100 230C92 219 109 204 122 205C135 194 150 205 157 208C164 217 157 232 163 241C174 255 153 280 139 274C129 283 110 279 106 268Z" fill="#c5deec" stroke="#246488" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text font-weight="700" x="142" y="320" font-size="30" fill="#246488" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Electron transport</text>
+    <path d="M132 287V168" fill="none" stroke="#903976" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#h)" stroke-dasharray="8 6"/>
+    <g transform="translate(377 240)">
+      <path d="M-22 -24Q0 -32 22 -24L22 25Q0 34 -22 25Z" fill="#dbc9eb" stroke="#654485" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-7 21V63H8V21Q0 18 -7 21Z" fill="#bd9dd1" stroke="#654485" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-36 69C-38 52 -20 47 0 49C18 45 35 56 36 68C36 85 22 91 1 93C-22 92 -37 81 -36 69Z" fill="#d9bfec" stroke="#654485" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-13 56Q-7 72 -11 86M13 56Q7 71 11 85" fill="none" stroke="#8c6fa1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M377 156V318" fill="none" stroke="#903976" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#h)" stroke-dasharray="8 6"/>
+    <text font-weight="700" x="377" y="360" font-size="30" fill="#903976" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">ATP synthase</text>
+    <text font-weight="700" x="377" y="390" font-size="30" fill="#903976" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">ATP forms</text>
+    <text x="251" y="191" font-size="30" font-weight="700" fill="#175a54" text-anchor="middle">membrane</text>
+    <path d="M252 196V215" fill="none" stroke="#486b5c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(543 0)">
+    <rect x="0" y="77" width="503" height="140" rx="12" fill="#e9f4f2" stroke="none" stroke-width="2"/>
+    <rect x="0" y="264" width="503" height="148" rx="12" fill="#eef1e8" stroke="none" stroke-width="2"/>
+    <text font-weight="700" x="252" y="51" font-size="36" fill="#175a54" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Chloroplast</text>
+    <text font-weight="700" x="22" y="113" font-size="30" fill="#175a54" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Thylakoid lumen</text>
+    <text font-weight="700" x="22" y="146" font-size="30" fill="#175a54" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Higher H&#8314;</text>
+    <text font-weight="700" x="22" y="365" font-size="30" fill="#175a54" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Stroma</text>
+    <text font-weight="700" x="22" y="396" font-size="30" fill="#175a54" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Lower H&#8314;</text>
+    <g transform="translate(-13 0)">
+      <rect x="13" y="217" width="503" height="47" rx="6" fill="#e3ecd2" stroke="#91aa75" stroke-width="1.3"/>
+      <circle cx="25" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="42" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="59" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="76" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="93" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="110" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="127" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="144" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="161" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="178" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="195" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="212" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="229" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="246" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="263" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="280" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="297" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="314" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="331" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="348" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="365" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="382" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="399" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="416" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="433" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="450" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="467" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="484" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="501" cy="224" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="25" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="42" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="59" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="76" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="93" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="110" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="127" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="144" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="161" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="178" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="195" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="212" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="229" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="246" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="263" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="280" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="297" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="314" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="331" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="348" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="365" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="382" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="399" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="416" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="433" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="450" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="467" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="484" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+      <circle cx="501" cy="257" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+    </g>
+    <text font-weight="700" x="251" y="159" font-size="30" fill="#175a54" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Thylakoid</text>
+    <path d="M106 268C89 259 93 243 100 230C92 219 109 204 122 205C135 194 150 205 157 208C164 217 157 232 163 241C174 255 153 280 139 274C129 283 110 279 106 268Z" fill="#c5deec" stroke="#246488" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text font-weight="700" x="142" y="320" font-size="30" fill="#246488" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Electron transport</text>
+    <path d="M132 287V168" fill="none" stroke="#903976" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#h)" stroke-dasharray="8 6"/>
+    <g transform="translate(377 240)">
+      <path d="M-22 -24Q0 -32 22 -24L22 25Q0 34 -22 25Z" fill="#dbc9eb" stroke="#654485" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-7 21V63H8V21Q0 18 -7 21Z" fill="#bd9dd1" stroke="#654485" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-36 69C-38 52 -20 47 0 49C18 45 35 56 36 68C36 85 22 91 1 93C-22 92 -37 81 -36 69Z" fill="#d9bfec" stroke="#654485" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-13 56Q-7 72 -11 86M13 56Q7 71 11 85" fill="none" stroke="#8c6fa1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M377 156V318" fill="none" stroke="#903976" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#h)" stroke-dasharray="8 6"/>
+    <text font-weight="700" x="377" y="360" font-size="30" fill="#903976" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">ATP synthase</text>
+    <text font-weight="700" x="377" y="390" font-size="30" fill="#903976" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">ATP forms</text>
+    <text x="251" y="191" font-size="30" font-weight="700" fill="#175a54" text-anchor="middle">membrane</text>
+    <path d="M252 196V215" fill="none" stroke="#486b5c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
 </svg>

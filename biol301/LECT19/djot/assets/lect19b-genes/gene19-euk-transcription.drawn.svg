@@ -1,1 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="994" height="414" viewBox="103 113 994 414"><title>Eukaryotic transcription and compartment</title><desc>Original BIOL 301 schematic, not a historical image.</desc><g font-family="Atkinson Hyperlegible Next, sans-serif"><rect x="115" y="125" width="490" height="390" rx="80" fill="#e8f1fa" stroke="#168aad" stroke-width="4"/><text x="360" y="175" text-anchor="middle" font-size="24" font-weight="700" fill="#16324f" stroke="none">nucleus</text><path d="M205 260 L500 260" fill="none" stroke="#168aad" stroke-width="8" stroke-linecap="round"/><rect x="290" y="210" width="145" height="95" rx="22" fill="#e6f3f3" stroke="#2a9d8f" stroke-width="3"/><text x="362" y="265" text-anchor="middle" font-size="18" font-weight="700" fill="#16324f" stroke="none">polymerase</text><path d="M310 325 L490 325" fill="none" stroke="#2a9d8f" stroke-width="6" stroke-linecap="round"/><text x="400" y="365" text-anchor="middle" font-size="19" font-weight="700" fill="#2a9d8f" stroke="none">primary RNA</text><rect x="655" y="125" width="430" height="390" rx="26" fill="#f1f7f3" stroke="#4d8b62" stroke-width="4"/><text x="870" y="175" text-anchor="middle" font-size="24" font-weight="700" fill="#16324f" stroke="none">cytoplasm</text><path d="M520 390 L730 390" fill="none" stroke="#e9a23b" stroke-width="5" stroke-linecap="round"/><path d="M715 380 L730 390 L715 400" fill="none" stroke="#e9a23b" stroke-width="5"/><text x="625" y="350" text-anchor="middle" font-size="20" font-weight="700" fill="#e9a23b" stroke="none">export</text><text x="870" y="420" text-anchor="middle" font-size="22" font-weight="700" fill="#16324f" stroke="none">ribosomes</text><text x="870" y="455" text-anchor="middle" font-size="20" font-weight="500" fill="#243746" stroke="none">translation</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="449" viewBox="0 0 1060 449" role="img" aria-labelledby="title desc">
+  <title id="title">Transcription and RNA export</title>
+  <desc id="desc">Transcription and processing occur in the nucleus. The mature transcript traverses a nuclear pore.</desc>
+  <rect x="12" y="10" width="1034" height="428" rx="24" fill="#eef6fb" stroke="#7398b1" stroke-width="2.8"/>
+  <rect x="644" y="13" width="399" height="422" rx="23" fill="#f0f7f1" stroke="none" stroke-width="2"/>
+  <path d="M619 16 V302 Q619 314 633 314 Q643 314 643 302 V16" fill="#dbebf6" stroke="#547c97" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M619 432 V354 Q619 342 633 342 Q643 342 643 354 V432" fill="#dbebf6" stroke="#547c97" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text font-weight="700" x="315" y="47" font-size="33" fill="#15587f" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Nucleus</text>
+  <text font-weight="700" x="842" y="47" font-size="33" fill="#365d48" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Cytoplasm</text>
+  <g id="rna-polymerase" transform="translate(191 126) scale(1)">
+    <path d="M-61 14 C-66 -11 -44 -31 -20 -28 C-3 -48 29 -45 46 -22 C72 -25 88 -2 82 21 C96 45 74 68 51 68 C40 83 16 85 2 74 C-13 66 -33 75 -49 62 C-67 51 -72 31 -61 14 Z" fill="#f7e6bc" stroke="#896111" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-52 29 C-28 9 37 6 71 25 C71 42 53 63 26 62 H1 C-22 61 -44 52 -52 29 Z" fill="#fff7e3" stroke="#c8a65c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-47 4 C-36 -12 -21 -17 -5 -17 M17 -31 Q32 -28 40 -18" fill="none" stroke="#fff8e6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M55 149 V169" fill="none" stroke="#637d8b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M73 149 V169" fill="none" stroke="#637d8b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M91 149 V169" fill="none" stroke="#637d8b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M109 149 V169" fill="none" stroke="#637d8b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M289 149 V169" fill="none" stroke="#637d8b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M307 149 V169" fill="none" stroke="#637d8b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M43 149 H115 Q133 149 144 138 C167 113 234 113 251 137 Q266 149 280 149 H313" fill="none" stroke="#15587f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M43 169 H115 Q137 169 149 184 Q156 192 171 192 H227 Q246 192 256 179 Q264 169 280 169 H313" fill="none" stroke="#246a60" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M182 182 V189" fill="none" stroke="#246a60" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M194 182 V189" fill="none" stroke="#246a60" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M206 182 V189" fill="none" stroke="#246a60" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M218 182 V189" fill="none" stroke="#246a60" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 243 Q125 242 143 213 Q163 181 184 181 H227" fill="none" stroke="#902568" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="82" y="235" width="16" height="16" rx="6" fill="#f6d785" stroke="#896111" stroke-width="2"/>
+  <text font-weight="700" x="181" y="78" font-size="29" fill="#896111" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">RNA polymerase</text>
+  <text font-weight="700" x="63" y="129" font-size="25" fill="#15587f" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">DNA</text>
+  <text font-weight="700" x="166" y="281" font-size="27" fill="#902568" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Growing pre-mRNA</text>
+  <path d="M305 198 H349" fill="none" stroke="#415f71" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M349 192 L361 198 L349 204 Z" fill="#415f71" stroke="#415f71" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M384 179 H422 Q450 215 490 179 H553" fill="none" stroke="#902568" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M386 179 H420 M492 179 H551" fill="none" stroke="#902568" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="376" y="171" width="16" height="16" rx="6" fill="#f6d785" stroke="#896111" stroke-width="2"/>
+  <text font-weight="700" x="466" y="148" font-size="28" fill="#902568" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Released pre-mRNA</text>
+  <path d="M407 212 V273" fill="none" stroke="#415f71" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M401 273 L407 285 L413 273 Z" fill="#415f71" stroke="#415f71" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text font-weight="700" x="430" y="237" font-size="29" fill="#183044" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Processing</text>
+  <text x="430" y="268" font-size="26" fill="#415f71" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Splice &#183; add tail</text>
+  <path d="M337 328 q6 -8 12 0 t12 0 t12 0 t12 0 M385 328 H748" fill="none" stroke="#902568" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="746" y="319" width="18" height="18" rx="7" fill="#f6d785" stroke="#896111" stroke-width="2"/>
+  <text font-weight="700" x="453" y="380" font-size="28" fill="#902568" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Mature mRNA</text>
+  <text x="343" y="307" font-size="23" fill="#902568" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">3&#8242;</text>
+  <text x="762" y="365" font-size="24" fill="#902568" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">5&#8242; cap</text>
+  <text font-weight="700" x="745" y="417" font-size="28" fill="#183044" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Nuclear pore</text>
+  <path d="M700 394 L641 344" fill="none" stroke="#415f71" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M654 298 H702" fill="none" stroke="#415f71" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M702 292 L714 298 L702 304 Z" fill="#415f71" stroke="#415f71" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text font-weight="700" x="689" y="278" font-size="28" fill="#415f71" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Export</text>
+  <g id="ribosome" transform="translate(862 164) scale(1)">
+    <path d="M-55 -5 C-69 -22 -54 -43 -30 -44 C-22 -59 11 -61 27 -49 C47 -51 66 -34 65 -19 Q64 -11 55 -5 Z" fill="#e9d7ef" stroke="#674375" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-51 5 H56 C65 19 44 37 18 37 C8 46 -28 41 -34 30 C-56 24 -59 12 -51 5 Z" fill="#d8bee2" stroke="#674375" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-51 -23 C-67 -24 -63 -40 -78 -41 C-96 -43 -79 -59 -95 -62 C-108 -65 -103 -76 -116 -78" fill="none" stroke="#984c22" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-54" cy="-24" r="4.3" fill="#e7ab78" stroke="#984c22" stroke-width="1.5"/>
+    <circle cx="-64" cy="-31" r="4.3" fill="#e7ab78" stroke="#984c22" stroke-width="1.5"/>
+    <circle cx="-74" cy="-40" r="4.3" fill="#e7ab78" stroke="#984c22" stroke-width="1.5"/>
+    <circle cx="-85" cy="-48" r="4.3" fill="#e7ab78" stroke="#984c22" stroke-width="1.5"/>
+    <circle cx="-91" cy="-61" r="4.3" fill="#e7ab78" stroke="#984c22" stroke-width="1.5"/>
+    <circle cx="-103" cy="-68" r="4.3" fill="#e7ab78" stroke="#984c22" stroke-width="1.5"/>
+    <circle cx="-116" cy="-78" r="4.3" fill="#e7ab78" stroke="#984c22" stroke-width="1.5"/>
+  </g>
+  <path d="M686 164 q6 -8 12 0 t12 0 t12 0 t12 0 M734 164 H996" fill="none" stroke="#902568" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="994" y="155" width="18" height="18" rx="7" fill="#f6d785" stroke="#896111" stroke-width="2"/>
+  <text x="746" y="75" font-size="27" fill="#984c22" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Polypeptide</text>
+  <text font-weight="700" x="868" y="235" font-size="28" fill="#674375" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Ribosome</text>
+  <path d="M824 326 V264" fill="none" stroke="#415f71" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M818 264 L824 252 L830 264 Z" fill="#415f71" stroke="#415f71" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text font-weight="700" x="840" y="282" font-size="25" fill="#415f71" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Then</text>
+  <text font-weight="700" x="840" y="313" font-size="27" fill="#415f71" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">translation</text>
+</svg>

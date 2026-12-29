@@ -334,16 +334,16 @@ BIOL 301 drawing with Ferrum Chemical Forge from [PubChem CID 12085802](https://
 
 Compare the four nitrogen atoms around Mg with the four around iron in heme.
 
-=== layout: two-plus-one-panels
+=== layout: two-panels
 
 
 # Pigments Broaden Light Capture
 
-@top-left
+@left
+
+## Pigment Structures
 
 ![Chlorophyll a (A) and chlorophyll b (B), with methyl and formyl groups, respectively](repo:biol301/LECT13/djot/assets/lect13c-photo2-light/chlorophyll-ab.drawn.svg)
-
-@bottom-left
 
 ![All-trans beta-carotene (C), with conjugated double bonds along its carbon chain](repo:biol301/LECT13/djot/assets/lect13c-photo2-light/beta-carotene.drawn.svg)
 
@@ -383,7 +383,7 @@ Ferrum rendered A, B and C. Chlorophyll a and b are PubChem CIDs 12085802 and 11
 
 ![Original schematic shows blue light exciting a pigment and lower-energy green fluorescence leaving it](assets/lect13d-photo3-light_reactions/blue-green-fluorescence.drawn.svg)
 
-Lower-energy light comes out. Wavelengths vary by pigment.
+This pigment fluoresces green. Isolated chlorophyll fluoresces red.
 
 === layout: one-panel
 

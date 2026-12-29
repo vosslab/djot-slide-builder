@@ -1,1 +1,228 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="671" height="450" viewBox="112 34 671 450"><title>Lateral and transbilayer phospholipid motion</title><desc>Arrows show lateral diffusion and rare spontaneous flip-flop.</desc><style>text{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#19324a}.small{font-size:20px}.label{font-size:24px;font-weight:600}.title{font-size:28px;font-weight:700}.mem{fill:#d9edf5;stroke:#236b88;stroke-width:2}.head{fill:#e7a941;stroke:#754d15;stroke-width:2}.tail{stroke:#795323;stroke-width:5;stroke-linecap:round}.prot{fill:#bd6573;stroke:#693641;stroke-width:3}.outer{fill:#dceff3}.inner{fill:#fff2d9}.arrow{stroke:#316c88;stroke-width:4;fill:none;marker-end:url(#a)}.line{stroke:#405b6d;stroke-width:3;fill:none}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#316c88" /></marker></defs><circle class="head" cx="140" cy="180" r="17" /><path class="tail" d="M133 195l-5 42m18-42 5 42" /><circle class="head" cx="140" cy="350" r="17" /><path class="tail" d="M133 335l-5-42m18 42 5-42" /><circle class="head" cx="235" cy="180" r="17" /><path class="tail" d="M228 195l-5 42m18-42 5 42" /><circle class="head" cx="235" cy="350" r="17" /><path class="tail" d="M228 335l-5-42m18 42 5-42" /><circle class="head" cx="330" cy="180" r="17" /><path class="tail" d="M323 195l-5 42m18-42 5 42" /><circle class="head" cx="330" cy="350" r="17" /><path class="tail" d="M323 335l-5-42m18 42 5-42" /><circle class="head" cx="425" cy="180" r="17" /><path class="tail" d="M418 195l-5 42m18-42 5 42" /><circle class="head" cx="425" cy="350" r="17" /><path class="tail" d="M418 335l-5-42m18 42 5-42" /><circle class="head" cx="520" cy="180" r="17" /><path class="tail" d="M513 195l-5 42m18-42 5 42" /><circle class="head" cx="520" cy="350" r="17" /><path class="tail" d="M513 335l-5-42m18 42 5-42" /><circle class="head" cx="615" cy="180" r="17" /><path class="tail" d="M608 195l-5 42m18-42 5 42" /><circle class="head" cx="615" cy="350" r="17" /><path class="tail" d="M608 335l-5-42m18 42 5-42" /><circle class="head" cx="710" cy="180" r="17" /><path class="tail" d="M703 195l-5 42m18-42 5 42" /><circle class="head" cx="710" cy="350" r="17" /><path class="tail" d="M703 335l-5-42m18 42 5-42" /><path class="arrow" d="M185 110h150M385 420h160M565 110h130" /><path class="arrow" d="M450 205v110" /><text class="title" x="135" y="65">within a leaflet: frequent lateral diffusion</text><text class="label" x="518" y="258">between leaflets</text><text class="small" x="518" y="283">rare spontaneous flip-flop</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="754" height="277" viewBox="0 0 754 277" role="img" aria-labelledby="title desc">
+<title id="title">Lateral and transbilayer phospholipid motion</title>
+<desc id="desc">A continuous arrow follows one highlighted lipid along the same leaflet. A dashed arrow shows rare spontaneous relocation to the opposite leaflet through the hydrophobic core.</desc>
+<defs>
+<marker id="blue-arrow" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 0 0 L 12 6 L 0 12 Z" fill="#205e88"/>
+</marker>
+<marker id="rust-arrow" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 0 0 L 12 6 L 0 12 Z" fill="#963d25"/>
+</marker>
+</defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(56 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(60 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(89 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(93 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(122 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(126 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(155 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(159 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(188 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(192 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(221 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#084954" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#084954" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#9ed7d8" stroke="#084954" stroke-width="2.4"/>
+</g>
+<g transform="translate(225 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(254 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(258 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(287 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(291 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(320 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(324 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(353 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(357 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(386 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(390 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(419 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(423 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(452 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(456 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(485 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(489 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(518 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#084954" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#084954" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#9ed7d8" stroke="#084954" stroke-width="2.4"/>
+</g>
+<g transform="translate(522 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#084954" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#084954" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#9ed7d8" stroke="#084954" stroke-width="2.4"/>
+</g>
+<g transform="translate(551 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(555 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(584 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(588 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(617 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(621 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(650 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(654 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(683 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(687 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(716 106) rotate(0)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(720 205) rotate(180)">
+<path d="M -3 0 C -4 14.35 -6 27.470000000000002 -6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 14.35 6 27.470000000000002 6 41" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="8.5" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<path d="M 224 81 H 406" fill="none" stroke="#205e88" stroke-width="5" marker-end="url(#blue-arrow)"/>
+<path d="M 518 92 C 557 104 560 181 523 198" fill="none" stroke="#963d25" stroke-width="4.5" marker-end="url(#rust-arrow)" stroke-dasharray="9 8"/>
+<text x="314" y="43" text-anchor="middle" font-size="28" font-weight="700" fill="#205e88">Rapid lateral diffusion</text>
+<text x="539" y="256" text-anchor="middle" font-size="27" font-weight="700" fill="#963d25">Slow spontaneous flip-flop</text>
+</g>
+</svg>

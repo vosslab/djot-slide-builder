@@ -52,7 +52,7 @@ color-theme: biochemistry
 
 @left
 
-![Slide image 2](assets/lect07xd-irrev_inhib/image_002.drawn.svg)
+![An enzyme attaches a square modifier to a target protein. Below the arrow, the modified protein holds the square and has a different outline.](assets/lect07xd-irrev_inhib/image_002.drawn.svg)
 
 @right
 
@@ -112,7 +112,7 @@ color-theme: biochemistry
 
 - [_Lys48_]{color=#000080}
 
-=== layout: two-panels
+=== layout: one-plus-two-panels
 
 # *Target for Degradation*
 
@@ -122,9 +122,11 @@ color-theme: biochemistry
 - Protein is then targeted for degradation
 - The C-terminus attaches to the lysine of the previous ubiquitin
 
-@right
+@top-right
 
-![Slide image 5](assets/lect07xd-irrev_inhib/image_005.drawn.svg)
+![The substrate's lysine side chain connects through an isopeptide bond to a chain of four ubiquitin units.](assets/lect07xd-irrev_inhib/image_005.drawn.svg)
+
+@bottom-right
 
 ![Slide image 6](assets/lect07xd-irrev_inhib/image_006.png)
 
@@ -231,13 +233,13 @@ color-theme: biochemistry
 
 @left
 
-- Two subunits: regulatory (R) and catalytic (C)
-- Inactive enzyme: hetero-tetramer R~2~C~2~; cAMP molecules bind to each R subunit
-- Active enzyme: R subunits dissociate from C subunits; free C subunit is enzymatically active
+- Inactive PKA is an R~2~C~2~ heterotetramer with two regulatory (R) and two catalytic (C) subunits.
+- Two cAMP molecules bind to each R subunit.
+- The R pair stays together. Both C subunits dissociate and become active.
 
 @right
 
-![Slide image 9](assets/lect07xd-irrev_inhib/image_009.drawn.svg)
+![Inactive PKA has two regulatory and two catalytic subunits in one complex. Binding of four cAMP molecules to the regulatory pair releases the two catalytic subunits.](assets/lect07xd-irrev_inhib/image_009.drawn.svg)
 
 === layout: two-panels
 @replaceme
@@ -319,7 +321,7 @@ color-theme: biochemistry
 
 @right
 
-![Slide image 17](assets/lect07xd-irrev_inhib/image_017.drawn.svg)
+![Protein kinase A transfers a phosphate group from ATP to the target protein. ADP leaves, and the modified target bears the phosphate.](assets/lect07xd-irrev_inhib/image_017.drawn.svg)
 
 === layout: one-panel
 

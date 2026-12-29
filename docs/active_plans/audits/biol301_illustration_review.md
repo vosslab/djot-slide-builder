@@ -1,6 +1,9 @@
 # BIOL 301 illustration review
 
-The review covers 99 Djot masters and 1,573 image placements, including 19 hidden placements.
+For current drawn SVG artwork and independent review evidence across both courses, see
+[drawn_svg_review.md](drawn_svg_review.md).
+
+The earlier BIOL 301 review covered 99 Djot masters and 1,573 image placements, including 19 hidden placements.
 Use [biol301_artwork.tsv](biol301_artwork.tsv) to locate each image, its panel, and its repeated
 or hidden uses. Use
 [artwork_evidence.tsv](../../../biol301/artwork_evidence.tsv) to trace source and license evidence

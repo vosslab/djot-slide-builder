@@ -50,12 +50,17 @@
   <g id="labels" font-family="Atkinson Hyperlegible Next, sans-serif" font-weight="700" fill="#203548">
     <text x="414" y="127" font-size="32" text-anchor="middle">50S large subunit</text>
     <text x="439" y="543" font-size="30" text-anchor="middle">30S small<tspan x="439" dy="32">subunit</tspan></text>
-    <g id="trna-site-labels" font-size="34" text-anchor="middle" stroke-linejoin="round" paint-order="stroke" stroke="white" stroke-width="6">
-      <text x="321" y="369" fill="#24536c">E</text>
-      <text x="415" y="369" fill="#125c50">P</text>
-      <text x="476" y="369" fill="#543d77">A</text>
+    <g id="trna-site-labels" font-size="39" text-anchor="middle">
+      <rect x="300" y="337" width="42" height="37" rx="7" fill="#eaf4fa"/>
+      <rect x="394" y="337" width="42" height="37" rx="7" fill="#e9f8f2"/>
+      <rect x="455" y="337" width="42" height="37" rx="7" fill="#f6eef9"/>
+      <text x="321" y="369" fill="#043e62">E</text>
+      <text x="415" y="369" fill="#004d3e">P</text>
+      <text x="476" y="369" fill="#460a5c">A</text>
     </g>
-    <g id="mrna-direction-labels" fill="#8e2957" font-size="28" paint-order="stroke" stroke="white" stroke-width="2.5">
+    <g id="mrna-direction-labels" fill="#5e1b3a" font-size="31">
+      <rect x="302" y="403" width="48" height="32" rx="6" fill="#fff3f8"/>
+      <rect x="536" y="499" width="48" height="32" rx="6" fill="#fff3f8"/>
       <text x="344" y="430" text-anchor="end">5&#8242;</text>
       <text x="542" y="526">3&#8242;</text>
     </g>

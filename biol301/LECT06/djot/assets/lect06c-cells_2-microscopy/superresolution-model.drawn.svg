@@ -1,4 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-labelledby="title desc">
-<title id="title">Optical resolution comparison model</title><desc id="desc">Original conceptual model compares overlapping blurred fluorescent spots with separated spots. It does not represent experimental data or a scale.</desc>
-<defs><filter id="glow"><feGaussianBlur stdDeviation="13"/></filter><style>.small{font:19px sans-serif;fill:#3b596d}</style></defs><rect width="1100" height="520" fill="#18263c"/><rect x="28" y="36" width="500" height="448" rx="18" fill="#24354e" stroke="#7890a2" stroke-width="3"/><rect x="572" y="36" width="500" height="448" rx="18" fill="#24354e" stroke="#7890a2" stroke-width="3"/>
-<g fill="#61f1b2" opacity=".8" filter="url(#glow)"><circle cx="195" cy="260" r="54"/><circle cx="257" cy="260" r="54"/><circle cx="319" cy="260" r="54"/></g><g fill="#61f1b2" stroke="#c8ffe9" stroke-width="3"><circle cx="700" cy="260" r="20"/><circle cx="822" cy="260" r="20"/><circle cx="944" cy="260" r="20"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="372" viewBox="0 0 854 372" role="img" aria-labelledby="title desc">
+<title id="title">Conceptual image comparison for three fluorescent features</title>
+<desc id="desc">The same three neighboring fluorescent features blur together in the conventional image. In the super-resolution example, the three spots can be counted separately. The diagrams do not show experimental data and are not to scale.</desc>
+<metadata>Original BIOL 301 course schematic. </metadata>
+<defs><radialGradient id="glow"><stop stop-color="#79e5ba" stop-opacity=".75"/><stop offset=".55" stop-color="#5ecfa7" stop-opacity=".66"/><stop offset="1" stop-color="#5ecfa7" stop-opacity="0"/></radialGradient></defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="217" y="51" font-size="30" text-anchor="middle" fill="#183341" font-weight="700">Conventional fluorescence</text>
+<rect x="18" y="72" width="398" height="186" fill="#213545" stroke="#344f5f" stroke-width="3" rx="16"/>
+<text x="217" y="299" font-size="29" text-anchor="middle" fill="#197477" font-weight="700">Overlapping spots</text>
+<circle cx="146" cy="164" r="76" fill="url(#glow)" stroke="none" stroke-width="2"/>
+<circle cx="217" cy="164" r="76" fill="url(#glow)" stroke="none" stroke-width="2"/>
+<circle cx="288" cy="164" r="76" fill="url(#glow)" stroke="none" stroke-width="2"/>
+<text x="637" y="51" font-size="30" text-anchor="middle" fill="#183341" font-weight="700">Super-resolution image</text>
+<rect x="438" y="72" width="398" height="186" fill="#213545" stroke="#344f5f" stroke-width="3" rx="16"/>
+<text x="637" y="299" font-size="29" text-anchor="middle" fill="#197477" font-weight="700">Three separate spots</text>
+<circle cx="566" cy="164" r="18" fill="#7ae6bd" stroke="#e2fff1" stroke-width="2"/>
+<circle cx="637" cy="164" r="18" fill="#7ae6bd" stroke="#e2fff1" stroke-width="2"/>
+<circle cx="708" cy="164" r="18" fill="#7ae6bd" stroke="#e2fff1" stroke-width="2"/>
+<text x="426" y="352" font-size="26" text-anchor="middle" fill="#4a626a" font-weight="400">Same three fluorescent features · Conceptual model</text>
+</g>
+</svg>

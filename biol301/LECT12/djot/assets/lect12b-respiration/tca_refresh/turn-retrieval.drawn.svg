@@ -1,1 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650"><title>Citric acid cycle one-turn retrieval</title><desc>A student prompt to predict carrier and ATP or GTP yields for a turn without showing those answers.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#087f80"/></marker></defs><text x="600" y="75" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="700" fill="#087f80" text-anchor="middle"></text><rect x="115" y="180" width="270" height="130" rx="22" fill="#fff0d0" stroke="#d95f36" stroke-width="3"/><text x="250" y="230" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="32" font-weight="700" fill="#183247" text-anchor="middle">6C enters</text><text x="250" y="270" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="17" font-weight="600" fill="#d95f36" text-anchor="middle">acetyl group joins 4C acceptor</text><rect x="465" y="180" width="270" height="130" rx="22" fill="#fff0d0" stroke="#d95f36" stroke-width="3"/><text x="600" y="230" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="32" font-weight="700" fill="#183247" text-anchor="middle">2 CO&#8322;</text><text x="600" y="270" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="17" font-weight="600" fill="#d95f36" text-anchor="middle">carbon leaves</text><rect x="815" y="180" width="270" height="130" rx="22" fill="#d9f1ed" stroke="#087f80" stroke-width="3"/><text x="950" y="230" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="32" font-weight="700" fill="#183247" text-anchor="middle">4C returns</text><text x="950" y="270" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="17" font-weight="600" fill="#087f80" text-anchor="middle">acceptor regenerated</text><path d="M385 245H445 M735 245H795" stroke="#087f80" stroke-width="5" marker-end="url(#arrow)"/><text x="600" y="400" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="700" fill="#183b62" text-anchor="middle"></text><text x="600" y="530" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="600" fill="#087f80" text-anchor="middle"></text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1020" height="254" viewBox="0 0 1020 254" role="img" aria-labelledby="title description">
+<title id="title">Citric acid cycle one-turn retrieval</title><desc id="description">A two-carbon acetyl group joins a four-carbon acceptor. Two carbon dioxide leave and the four-carbon acceptor is regenerated. The carrier and ATP or GTP yields are left blank.</desc>
+<defs>
+<marker id="cycle-arrow" markerUnits="userSpaceOnUse" viewBox="0 0 12 14" markerWidth="12" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 1L12 7L0 13Z" fill="#00775f"/></marker>
+<marker id="output-arrow" markerUnits="userSpaceOnUse" viewBox="0 0 12 14" markerWidth="12" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 1L12 7L0 13Z" fill="#a13f18"/></marker>
+<circle id="carbon-marker" r="19" fill="#d9f1ed" stroke="#00775f" stroke-width="3"/>
+</defs>
+<g font-family="Atkinson Hyperlegible Next, Arial, Liberation Sans, sans-serif">
+<text x="510" y="41" fill="#193449" font-size="31" font-weight="800" text-anchor="middle">One turn of the citric acid cycle</text>
+<rect x="28" y="68" width="260" height="118" rx="17" fill="#fff3d9" stroke="#ceaa65" stroke-width="2"/>
+<text x="158" y="111" fill="#193449" font-size="31" font-weight="800" text-anchor="middle">2C + 4C &#8594; 6C</text>
+<text x="158" y="155" fill="#193449" font-size="20" font-weight="600" text-anchor="middle">Acetyl joins acceptor</text>
+<rect x="383" y="68" width="252" height="118" rx="17" fill="#fff0e8" stroke="#d5a593" stroke-width="2"/>
+<text x="509" y="112" fill="#a13f18" font-size="31" font-weight="800" text-anchor="middle">2 CO&#8322; released</text>
+<text x="509" y="155" fill="#193449" font-size="22" font-weight="600" text-anchor="middle">Two carbons leave</text>
+<rect x="733" y="68" width="260" height="118" rx="17" fill="#ecf8f5" stroke="#8cb7aa" stroke-width="2"/>
+<text x="863" y="111" fill="#193449" font-size="31" font-weight="800" text-anchor="middle">4C returns</text>
+<text x="863" y="155" fill="#193449" font-size="22" font-weight="600" text-anchor="middle">Acceptor regenerated</text>
+<path d="M295 127H375" fill="none" stroke="#00775f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cycle-arrow)"/>
+<path d="M644 127H726" fill="none" stroke="#00775f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cycle-arrow)"/>
+<text x="510" y="229" fill="#00775f" font-size="24" font-weight="600" text-anchor="middle">NADH ___     FADH&#8322; ___     ATP or GTP ___</text>
+</g>
+</svg>

@@ -11,20 +11,44 @@ ASSETS = pathlib.Path(__file__).resolve().parents[1] / "djot/assets/lect02e-ch3-
 # wwPDB CCD MET, CYS, ASN and ASP with a common NH3+ / COO- backbone.
 # Keep the same atom order across the three side-chain choices.
 STRUCTURES = {
-	"methionine": ("CSCC[C@H]([NH3+])C(=O)[O-]", (0, 6), 1),
-	"cysteine": ("SC[C@H]([NH3+])C(=O)[O-]", (0, 4), 0),
-	"asparagine": ("NC(=O)C[C@H]([NH3+])C(=O)[O-]", (1, 6), 0),
-	"aspartic-acid": ("OC(=O)C[C@H]([NH3+])C(=O)[O-]", (1, 6), 0),
-	"aspartate": ("[O-]C(=O)C[C@H]([NH3+])C(=O)[O-]", (1, 6), 0),
+	"methionine": (
+		"CSCC[C@H]([NH3+])C(=O)[O-]", (0, 6), 1, "Methionine structure",
+		"An amino acid with a protonated amino group and carboxylate; the sulfur in its side chain is highlighted.",
+	),
+	"cysteine": (
+		"SC[C@H]([NH3+])C(=O)[O-]", (0, 4), 0, "Cysteine structure",
+		"An amino acid with a protonated amino group and carboxylate; its side-chain SH group is highlighted.",
+	),
+	"asparagine": (
+		"NC(=O)C[C@H]([NH3+])C(=O)[O-]", (1, 6), 0, "Amino acid with a terminal C(=O)NH\u2082 side chain",
+		"The backbone has NH\u2083\u207a and COO\u207b groups. The highlighted nitrogen is on the side-chain "
+		"C(=O)NH\u2082 group.",
+	),
+	"aspartic-acid": (
+		"OC(=O)C[C@H]([NH3+])C(=O)[O-]", (1, 6), 0, "Amino acid with a terminal C(=O)OH side chain",
+		"The backbone has NH\u2083\u207a and COO\u207b groups. The highlighted OH is on the side-chain C(=O)OH group.",
+	),
+	"aspartate": (
+		"[O-]C(=O)C[C@H]([NH3+])C(=O)[O-]", (1, 6), 0, "Amino acid with a terminal C(=O)O\u207b side chain",
+		"The backbone has NH\u2083\u207a and COO\u207b groups. The highlight marks the negatively charged oxygen of the "
+		"side-chain C(=O)O\u207b group.",
+	),
 }
 
 
 def main() -> None:
 	drawings = {}
-	for name, (smiles, direction, index) in STRUCTURES.items():
+	for name, (smiles, direction, index, title, description) in STRUCTURES.items():
 		cdml = ferrum.smiles_cdml(smiles, expanded=True, direction=direction)
 		svg = ferrum.render(cdml, atoms=((index, "#ffd580"),))
-		drawings[name] = lxml.etree.fromstring(svg.encode())
+		root = lxml.etree.fromstring(svg.encode())
+		root.set("role", "img")
+		namespace = lxml.etree.QName(root).namespace
+		for i, (tag, text) in enumerate((("title", title), ("desc", description))):
+			node = lxml.etree.Element(f"{{{namespace}}}{tag}")
+			node.text = text
+			root.insert(i, node)
+		drawings[name] = root
 
 	# Equal canvases keep the bond scale and caption baselines matched in the two panels.
 	pair = (drawings["methionine"], drawings["cysteine"])

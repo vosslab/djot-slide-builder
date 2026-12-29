@@ -1,2 +1,43 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="846.347" height="395.225" viewBox="74.592 74.242 846.347 395.225"><title>Radioactive tracer measurement workflow</title><desc>Original conceptual workflow using a pipette, separation column, scintillation vial, and scintillation counter; not a photo or operating protocol.</desc><style>text{font-family:Arial,sans-serif;fill:#20212B}.h{font-size:28px;font-weight:bold}.l{font-size:21px;font-weight:bold}.s{font-size:16px}.line{stroke:#333;stroke-width:3;fill:none}.purple{fill:#7C4A9E}.orange{fill:#F4B183}.yellow{fill:#FFE982}</style><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7C4A9E" /></marker></defs><circle cx="145" cy="105" r="22" fill="#7C4A9E" /><text class="l" x="145" y="112" text-anchor="middle" fill="white">1</text><text class="l" x="145" y="155" text-anchor="middle">Prepare</text><circle cx="380" cy="105" r="22" fill="#7C4A9E" /><text class="l" x="380" y="112" text-anchor="middle" fill="white">2</text><text class="l" x="380" y="155" text-anchor="middle">Separate</text><circle cx="615" cy="105" r="22" fill="#7C4A9E" /><text class="l" x="615" y="112" text-anchor="middle" fill="white">3</text><text class="l" x="615" y="155" text-anchor="middle">Scintillation vial</text><circle cx="850" cy="105" r="22" fill="#7C4A9E" /><text class="l" x="850" y="112" text-anchor="middle" fill="white">4</text><text class="l" x="850" y="155" text-anchor="middle">Count</text><path d="M105 205l40 12-40 100-20-6z" fill="#D8E8F0" stroke="#333" stroke-width="3" /><path d="M98 315h100v145H98z" fill="#fff" stroke="#333" stroke-width="3" /><path d="M104 410h88v44h-88z" fill="#E6B7D2" /><rect x="350" y="210" width="60" height="240" rx="18" fill="#F5F3EC" stroke="#333" stroke-width="3" /><path d="M357 375h46v65h-46z" fill="#D6C9E3" /><path d="M585 220h60v30h-8v180q-22 22-44 0V250h-8z" fill="#fff" stroke="#333" stroke-width="3" /><path d="M595 370h40v55q-20 15-40 0z" fill="#A8D6B7" /><path d="M605 330l12-20 8 20 18-3-11 16 7 18-21-5-15 10 2-20-14-9z" fill="#EABF4B" /><rect x="800" y="220" width="110" height="220" rx="12" fill="#ECEAF0" stroke="#333" stroke-width="4" /><rect x="820" y="250" width="70" height="48" fill="#D9EACF" stroke="#555" /><text class="l" x="855" y="281" text-anchor="middle">cpm</text><circle cx="855" cy="365" r="32" fill="#fff" stroke="#555" stroke-width="3" /><path d="M855 365l18-18" class="line" /><path d="M235 330h42" stroke="#7C4A9E" stroke-width="5" marker-end="url(#a)" /><path d="M470 330h42" stroke="#7C4A9E" stroke-width="5" marker-end="url(#a)" /><path d="M705 330h42" stroke="#7C4A9E" stroke-width="5" marker-end="url(#a)" /></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="886" height="376" viewBox="0 0 886 376" role="img" aria-labelledby="title desc">
+<title id="title">Radioactive tracer measurement workflow</title>
+<desc id="desc">An original concept diagram shows sample preparation with a pipette, separation in a column, a capped scintillation vial, and a counter with a counts-per-minute readout.</desc>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#1c3448">
+<circle cx="112" cy="40" r="20" fill="#725793" stroke="none" stroke-width="1"/>
+<text x="112" y="47" font-size="22" font-weight="700" text-anchor="middle" fill="white">1</text>
+<text x="112" y="90" font-size="26" font-weight="700" text-anchor="middle" fill="#1c3448">Prepare</text>
+<circle cx="336" cy="40" r="20" fill="#725793" stroke="none" stroke-width="1"/>
+<text x="336" y="47" font-size="22" font-weight="700" text-anchor="middle" fill="white">2</text>
+<text x="336" y="90" font-size="26" font-weight="700" text-anchor="middle" fill="#1c3448">Separate</text>
+<circle cx="562" cy="40" r="20" fill="#725793" stroke="none" stroke-width="1"/>
+<text x="562" y="47" font-size="22" font-weight="700" text-anchor="middle" fill="white">3</text>
+<text x="562" y="90" font-size="26" font-weight="700" text-anchor="middle" fill="#1c3448">Scintillation vial</text>
+<circle cx="788" cy="40" r="20" fill="#725793" stroke="none" stroke-width="1"/>
+<text x="788" y="47" font-size="22" font-weight="700" text-anchor="middle" fill="white">4</text>
+<text x="788" y="90" font-size="26" font-weight="700" text-anchor="middle" fill="#1c3448">Count</text>
+<g transform="rotate(25 123 203)">
+<rect x="104" y="114" width="38" height="86" rx="9" fill="#b3ccdc" stroke="#3c5d73" stroke-width="3"/>
+<rect x="115" y="104" width="15" height="16" rx="3" fill="#55798f"/>
+<path d="M111 201h25l-4 37-8 13-7-13Z" fill="#e3edf2" stroke="#3c5d73" stroke-width="2.25"/>
+</g>
+<path d="M65 239v85q0 20 18 20h66q18 0 18-20v-85" fill="#edf7fa" stroke="#3c5d73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M69 282q50 6 94 0v44q0 14-15 14H84q-15 0-15-14Z" fill="#ddb5d0" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="116" cy="240" rx="51" ry="11" fill="none" stroke="#3c5d73" stroke-width="3"/>
+<path d="M107 247q-9 11-2 15q9 1 2-15Z" fill="#ae75a2" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M312 143h48v122l-12 25h-24l-12-25Z" fill="#edf4fa" stroke="#3c5d73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M317 187h38v75l-9 21h-20l-9-21Z" fill="#c8badd" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M335 290L335 311" fill="none" stroke="#3c5d73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M318 312h34v24q-17 16-34 0Z" fill="#ede2f3" stroke="#3c5d73" stroke-width="2.7"/>
+<rect x="512" y="156" width="94" height="36" rx="6" fill="#40566a" stroke="#2f4456" stroke-width="3"/>
+<path d="M521 192h77v128q0 23-27 23h-23q-27 0-27-23Z" fill="#edf7f8" stroke="#3c5d73" stroke-width="3"/>
+<path d="M525 275h69v46q-2 17-24 17h-22q-22 0-24-17Z" fill="#9fcab4"/>
+<path d="M559 221l5 14 15 1-11 10 3 15-12-8-13 8 3-15-11-10 15-1Z" fill="#bc8129"/>
+<path d="M718 166h108l33 33v129H718Z" fill="#d4e0e8" stroke="#3c5d73" stroke-width="3"/>
+<path d="M718 199h141v42H718Z" fill="#aebfcf" stroke="#3c5d73" stroke-width="3"/>
+<rect x="735" y="258" width="75" height="39" rx="4" fill="#e4f2e3" stroke="#597568" stroke-width="2"/>
+<text x="773" y="285" font-size="23" font-weight="700" text-anchor="middle" fill="#1c3448">cpm</text>
+<circle cx="830" cy="279" r="8" fill="#a06b40" stroke="none" stroke-width="1"/>
+<path d="M196 228L255 228" fill="none" stroke="#725793" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M243.742 221.5L255 228L243.742 234.5" fill="none" stroke="#725793" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M421 228L480 228" fill="none" stroke="#725793" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M468.742 221.5L480 228L468.742 234.5" fill="none" stroke="#725793" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M645 228L704 228" fill="none" stroke="#725793" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M692.742 221.5L704 228L692.742 234.5" fill="none" stroke="#725793" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</svg>

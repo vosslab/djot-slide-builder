@@ -1,5 +1,65 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
-<title id="title">Heating changes egg albumen</title><desc id="desc">Schematic before-and-after comparison shows clear fluid albumen becoming opaque and firm during cooking.</desc>
-<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="context-stroke"/></marker></defs>
-<g><path d="M110 325 Q310 365 500 325 L470 430 Q300 480 140 430 Z" fill="#f8fbfc" stroke="#668497" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M155 350 Q300 365 455 350 L437 412 Q300 445 170 412 Z" fill="#dff5fa" stroke="#a9dce7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="300" y="280" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="650" fill="#3d82b7">Before heating</text><text x="300" y="505" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="500" fill="#263238">clear, fluid albumen</text><path d="M510 365 L610 365" stroke="#d98032" stroke-width="5" fill="none" marker-end="url(#arrow)"/><text x="560" y="330" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="600" fill="#d98032">heat</text><path d="M620 325 Q810 365 940 325 L910 430 Q780 480 650 430 Z" fill="#f8fbfc" stroke="#668497" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M660 348 Q810 368 902 348 L886 410 Q785 445 675 410 Z" fill="#f1eee2" stroke="#f0e9c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="720" cy="370" r="10" fill="#d6d0b8" stroke="none" stroke-width="3"/><circle cx="770" cy="390" r="10" fill="#d6d0b8" stroke="none" stroke-width="3"/><circle cx="825" cy="365" r="10" fill="#d6d0b8" stroke="none" stroke-width="3"/><circle cx="860" cy="390" r="10" fill="#d6d0b8" stroke="none" stroke-width="3"/><circle cx="745" cy="408" r="10" fill="#d6d0b8" stroke="none" stroke-width="3"/><text x="780" y="280" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="650" fill="#d98032">After heating</text><text x="780" y="505" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="500" fill="#263238">opaque, firm protein</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="650" height="452" viewBox="24 4 650 452" role="img" aria-labelledby="title desc" font-family="Atkinson Hyperlegible Next, sans-serif">
+  <title id="title">How heating changes egg white</title>
+  <desc id="desc">Clear, fluid egg white pours from a cracked shell into an unheated skillet as the yolk stays in the shell. An arrow points to the same skillet over a burner, where the egg white has become opaque and firm.</desc>
+  <metadata>BIOL 301 course-authored schematic. Skillet and eggshell artwork from the companion albumen sequence.</metadata>
+  <defs>
+    <g id="skillet" stroke-linejoin="round">
+      <path d="M62 8 L91 31 Q99 37 94 44 Q90 49 83 45 L53 25Z" fill="#385063" stroke="#263e51" stroke-width="3"/>
+      <path d="M-73 0 Q-69 23 -56 33 Q0 55 56 33 Q69 23 73 0Z" fill="#456277" stroke="#263e51" stroke-width="3.5"/>
+      <path d="M-55 27 Q0 45 55 27" fill="none" stroke="#7791a3" stroke-width="3"/>
+      <ellipse rx="73" ry="34" fill="#263e51" stroke="#263e51" stroke-width="3.5"/>
+      <ellipse rx="66" ry="28" cy="1" fill="#536e7d"/>
+      <path d="M-64 0 Q-38 14 0 17 Q38 14 64 0" fill="none" stroke="#324d5e" stroke-width="2.6"/>
+    </g>
+    <path id="front-rim" d="M-71 5 C-65 22 -36 34 0 34 C36 34 65 22 71 5" fill="none" stroke="#263e51" stroke-width="3.5" stroke-linecap="round"/>
+    <g id="burner" stroke-linejoin="round">
+      <ellipse cy="76" rx="53" ry="10" fill="#dfe6ea"/>
+      <path d="M-44 70 H44 L41 79 H-41Z" fill="#485d6b" stroke="#344c5d" stroke-width="3"/>
+      <path d="M-34 63 H34 L40 70 H-40Z" fill="#8195a1" stroke="#344c5d" stroke-width="3"/>
+      <path d="M-29 63 C-42 57 -35 48 -38 38 Q-27 41 -23 53                C-24 44 -13 43 -13 33 Q-5 37 -4 46                C2 43 4 39 5 32 Q16 37 18 52 Q27 47 29 37                Q42 49 30 62 Q1 70 -29 63Z" fill="#e97a30" stroke="#9b3d23" stroke-width="2.5"/>
+      <path d="M-20 63 Q-27 56 -22 51 Q-12 54 -12 58 Q-7 52 -6 47                Q-1 49 0 57 Q8 52 10 46 Q17 52 17 59 Q23 56 26 50                Q29 58 23 64 Q0 69 -20 63Z" fill="#ffd178"/>
+    </g>
+    <path id="clear-pool" d="M-55 3 C-48 -9 -29 -13 -16 -12 C1 -17 15 -16 28 -13              C46 -14 61 -5 62 4 C59 15 38 24 18 25 C-10 31 -30 23 -43 20 Q-61 11 -55 3Z"/>
+  </defs>
+  <text x="405" y="125" fill="#18324b" text-anchor="middle" font-size="36" font-weight="700">Egg white (albumen)</text>
+  <g id="before-heating" transform="translate(33.2 -10.1) scale(1.3)">
+    <g id="unheated" transform="translate(96 197)" stroke-linejoin="round" stroke-linecap="round">
+      <ellipse cy="42" rx="57" ry="9" fill="#dfe6ea"/>
+      <use xlink:href="#skillet"/>
+      <use xlink:href="#clear-pool" fill="#a7d1d3" fill-opacity=".52" stroke="#b4dddd" stroke-width="2.5"/>
+      <path d="M-46 6 C-34 -3 -24 -1 -19 -3 M20 17 Q38 15 49 9" fill="none" stroke="#e2f8f8" stroke-width="2.5"/>
+      <use xlink:href="#front-rim"/>
+    </g>
+    <g id="egg-and-pour" stroke-linejoin="round" stroke-linecap="round">
+      <g id="detached-shell">
+        <path d="M116 59 C115 47 120 33 132 26 C144 18 157 22 164 29                C174 38 171 54 164 67 L156 73 L152 64 L141 69 L138 59 L126 64 L125 54Z" fill="#efc198" stroke="#814e3d" stroke-width="3.2"/>
+        <path d="M120 53 Q126 31 145 28 Q157 27 163 34" fill="none" stroke="#fbe7d3" stroke-width="4"/>
+        <path d="M124 55 L129 47 L139 51 L145 43 L151 52 L164 49 L164 67                L156 73 L152 64 L141 69 L138 59 L126 64Z" fill="#fff4e6" stroke="#9d654e" stroke-width="2.5"/>
+      </g>
+      <g id="yolk-in-shell">
+        <path d="M42 72 C47 56 67 51 83 61 Q104 73 118 103 L104 118 L83 120                L59 108 L45 94Z" fill="#fff0dc" stroke="#814e3d" stroke-width="3.2"/>
+        <path d="M59 91 C58 74 70 66 83 69 C96 73 105 90 101 102 Q87 115 59 91Z" fill="#efa926" stroke="#b46d16" stroke-width="2.4"/>
+        <path d="M68 81 Q74 73 84 76" fill="none" stroke="#ffdb76" stroke-width="4"/>
+        <path d="M41 72 L51 75 L54 85 L64 83 L70 94 L80 90 L88 103 L98 100 L108 110 L118 103                C117 124 101 137 82 137 C57 137 34 119 33 98 Q33 86 41 72Z" fill="#e4aa7d" stroke="#814e3d" stroke-width="3.2"/>
+        <path d="M42 91 C37 105 50 122 66 127 Q82 133 96 125" fill="none" stroke="#f6d3b0" stroke-width="4"/>
+      </g>
+      <path d="M109 111 Q120 109 119 119 Q117 139 109 152              C101 171 112 175 108 191 Q105 199 98 199              Q94 197 98 192 Q102 183 97 177 C89 162 103 140 105 130 Q109 117 109 111Z" fill="#c4e7e4" fill-opacity=".76" stroke="#5c969e" stroke-width="2.7"/>
+      <path d="M112 121 C112 142 97 154 100 172" fill="none" stroke="#effafa" stroke-width="2.5"/>
+      <path d="M86 198 Q97 191 110 194 Q121 198 113 203 M83 205 Q91 208 99 207" fill="none" stroke="#e2f8f8" stroke-width="2.6"/>
+    </g>
+  </g>
+  <g id="cooked" transform="translate(523 246) scale(1.3)" stroke-linejoin="round" stroke-linecap="round">
+    <use xlink:href="#burner"/>
+    <use xlink:href="#skillet"/>
+    <path d="M-54 3 Q-57 -9 -40 -11 Q-30 -11 -22 -17 Q-13 -22 2 -17              Q12 -21 21 -17 Q30 -12 40 -13 Q50 -11 54 -2 Q65 7 52 16              Q47 24 34 22 Q21 31 9 25 Q-2 30 -12 26 Q-26 29 -35 24 Q-61 22 -54 3Z" fill="#ced7d0" stroke="#9eafa8" stroke-width="2.4"/>
+    <path d="M-51 1 Q-54 -8 -40 -10 Q-29 -10 -21 -16 Q-11 -22 2 -17              Q13 -21 22 -16 Q31 -12 40 -12 Q49 -9 52 -2 Q54 6 47 9              Q36 11 31 17 Q23 22 11 17 Q-1 24 -15 19 Q-26 24 -36 18              Q-47 16 -52 10 Q-58 6 -51 1Z" fill="#fffdf1"/>
+    <path d="M-47 8 Q-39 1 -29 5 T-10 3 Q0 -3 10 1 Q24 5 31 -2 Q37 -6 45 -2              M-27 15 Q-19 13 -12 16 M4 12 Q19 14 28 8 M34 13 Q39 9 47 9" fill="none" stroke="#bccabf" stroke-width="2.5"/>
+    <use xlink:href="#front-rim"/>
+  </g>
+  <path d="M305 246 H381 M369 236 L381 246 L369 256" stroke="#9b3d23" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="343" y="225" fill="#9b3d23" text-anchor="middle" font-size="25" font-weight="700">Heat</text>
+  <text x="158" y="400" fill="#18324b" text-anchor="middle" font-size="34" font-weight="700">Before heating</text>
+  <text x="523" y="400" fill="#18324b" text-anchor="middle" font-size="34" font-weight="700">After heating</text>
+  <text x="158" y="437" fill="#18324b" text-anchor="middle" font-size="29" font-weight="400">Clear and fluid</text>
+  <text x="523" y="437" fill="#18324b" text-anchor="middle" font-size="29" font-weight="400">Opaque and firm</text>
+</svg>

@@ -23,7 +23,8 @@ figure artwork.
 - Apply the font roles in [HUMAN_GUIDANCE.md](../HUMAN_GUIDANCE.md): Atkinson Hyperlegible Next for
   ordinary SVG text, Atkinson Hyperlegible Mono for monospace and IBM Plex Sans Condensed for
   narrow text. Use the installed families by name; keep font files out of individual SVGs.
-- Use simple shapes and paths. Add a text outline only when it improves readability.
+- Use simple shapes and paths. Put solid dark labels on a clear field. If artwork runs behind a
+  label, use a separate light background shape to keep the text readable.
 - Keep leaders and arrows as vector paths. Use stable group and element IDs where useful.
 - Use static, self-contained content; external resources, scripts, and foreign objects are rejected.
 - Keep original SVG files in the deck assets. For a source SVG at least 128 KiB, or at least
@@ -33,6 +34,23 @@ figure artwork.
   their normal export path.
 - SVG sizing reads the viewport directly. LibreOffice produces the PDF with image resolution
   reduced to 80 dpi. The pypdf bookmark pass merges duplicate PDF objects.
+
+## PDF rendering
+
+- Declare `font-family`, `font-size`, and `font-weight` separately. LibreOffice can drop
+  fonts declared with the `font` shorthand. Use `600`, `700`, or `800` for bold labels.
+- Use six-digit hex colors with `fill-opacity` for translucent fills. Use supported digits and
+  signs on explicitly positioned subscript and superscript baselines. For negative charges,
+  check that the chosen font has the ordinary minus glyph.
+- Crop nested Ferrum drawings with an explicit `clipPath` on an untransformed wrapper group.
+  Put the content transform inside the wrapper. LibreOffice can ignore nested viewport overflow.
+- Validate path data. Each cubic segment needs both control points and an endpoint. Use the
+  file and line in the diagnostic to repair the SVG and its owning recipe, then rebuild and
+  inspect the exported page.
+- Compare actual exported pages with SVG previews at slide and thumbnail sizes. Check crops,
+  transparent fills, label weight, and the legibility of numerals, strand-end primes, and charges.
+  LibreOffice can paint a contrasting outline over live text despite its SVG `paint-order`.
+  Use the repository's headless export workflow and sandbox permissions. [AGENTS.md](../../AGENTS.md)
 
 ## SVG filenames
 

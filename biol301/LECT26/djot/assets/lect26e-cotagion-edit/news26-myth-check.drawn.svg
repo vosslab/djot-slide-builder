@@ -1,1 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="482" height="285" viewBox="98 64 482 285"><path d="M320 335V144" stroke="#527a54" stroke-width="8" stroke-linecap="round"/><g fill="#f5f0d9" stroke="#64805c" stroke-width="5"><path d="M320 197c-74 4-103-38-91-74 52-1 87 23 91 74z"/><path d="M319 227c71 7 102-28 96-65-50-4-83 18-96 65z"/><path d="M319 262c-64 5-89-23-86-56 43-4 74 14 86 56z"/><path d="M321 289c61 2 86-24 80-54-43-2-69 16-80 54z"/></g><path d="M289 335h62" stroke="#92774a" stroke-width="7" stroke-linecap="round"/><circle cx="478" cy="127" r="49" fill="#fff" stroke="#4f6f72" stroke-width="8"/><path d="M514 163l49 51" stroke="#4f6f72" stroke-width="13" stroke-linecap="round"/><path d="M451 128l17 17 37-40" fill="none" stroke="#477756" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M108 335h425" stroke="#b4bdaa" stroke-width="4"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="466" height="314" viewBox="0 0 466 314" role="img" aria-labelledby="title desc">
+<title id="title">Examining a botanical claim</title>
+<desc id="desc">A magnifying glass with a check mark indicates examining a claim about a flowering plant.</desc>
+<metadata>Original BIOL 301 course illustration.</metadata>
+<style>text{font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#233a42}.name{font-weight:700}</style>
+<g transform="translate(-65 -35) scale(.95)">
+<defs>
+  <g id="flower" stroke="#765012" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M-4 14Q-5 3-16-1Q-23-5-17-13Q-12-20-7-11L0-3Q-1-15 7-17Q15-18 14-11Q13-5 6 0Q17-5 20 2Q23 8 14 10L6 9Q10 16 5 19Q0 21-4 14Z" fill="#f3bd4c"/>
+    <path d="M0 5l-4-8m4 8l6-7m-6 7l8 2" stroke="#b27110" fill="none"/>
+  </g>
+  <g id="leaf" stroke="#346453" stroke-linejoin="round">
+    <path d="M0 0C12-11 30-16 49-13L61-14L57-9L65-9L59-5L69 0L59 4L65 8L57 8L60 13L47 13C27 18 9 9 0 0Z" fill="#90b593" stroke-width="1.6"/>
+    <path d="M3 0Q30 2 61 0M18 0L28-8M30 1L43 9M42 1L53-6" fill="none" stroke-width="1"/>
+  </g>
+</defs>
+<g id="forsythia-branch" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M120 325Q198 279 253 217Q298 166 336 64" fill="none" stroke="#6b5641" stroke-width="8"/>
+  <path d="M165 292Q162 231 125 177M224 245Q286 237 335 205M266 205Q250 147 237 113M298 157L347 133" fill="none" stroke="#587859" stroke-width="4"/>
+  <use href="#leaf" transform="translate(180 280) rotate(-159) scale(.86)"/>
+  <use href="#leaf" transform="translate(180 280) rotate(-21) scale(.9)"/>
+  <use href="#leaf" transform="translate(224 245) rotate(-170) scale(.7)"/>
+  <use href="#leaf" transform="translate(286 232) rotate(-49) scale(.63)"/>
+  <use href="#leaf" transform="translate(145 217) rotate(-177) scale(.65)"/>
+  <use href="#leaf" transform="translate(303 149) rotate(-133) scale(.55)"/>
+  <use href="#flower" transform="translate(125 174) rotate(-34) scale(1.12)"/>
+  <use href="#flower" transform="translate(167 218) rotate(49)"/>
+  <use href="#flower" transform="translate(235 112) rotate(-21) scale(.94)"/>
+  <use href="#flower" transform="translate(268 163) rotate(23)"/>
+  <use href="#flower" transform="translate(349 129) rotate(49)"/>
+  <use href="#flower" transform="translate(337 68) rotate(15) scale(.92)"/>
+  <use href="#flower" transform="translate(334 207) rotate(74) scale(1.05)"/>
+</g></g>
+<g id="magnifying-glass" stroke="#2f5d60" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M367 134l55 63" stroke-width="17"/>
+  <circle cx="336" cy="97" r="51" fill="#f7fcfa" stroke-width="7"/>
+  <path d="M311 98l17 17l31-36" stroke="#407755" stroke-width="7" fill="none"/>
+</g>
+</svg>

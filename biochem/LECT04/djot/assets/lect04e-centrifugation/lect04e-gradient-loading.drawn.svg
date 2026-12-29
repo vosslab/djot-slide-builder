@@ -18,19 +18,23 @@
       <stop offset="100%" stop-color="#3AB6F4"/>
     </linearGradient>
   </defs>
-  <path d="M 468 287 L 468 530.0 Q 468 653 590.0 653 Q 712 653 712 530.0 L 712 287 Z" fill="url(#sucrose-vertical)"/>
+  <path d="M 468 313 L 468 530.0 Q 468 653 590.0 653 Q 712 653 712 530.0 L 712 313 Z" fill="url(#sucrose-vertical)"/>
   <path d="M 455 270 L 455 530.0 Q 455 665 590.0 665 Q 725 665 725 530.0 L 725 270" fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M 466 272 L 466 530.0 Q 466 655 590.0 655 Q 714 655 714 530.0 L 714 272" fill="none" stroke="#161616" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 451 272 L 469 272 M 711 272 L 729 272" fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round"/>
-  <path d="M 470 298 L 710 298 L 710 327 Q 590.0 339 470 327 Z" fill="#161616"/>
-  <path d="M 163 111 L 180 83 L 518 286 L 501 314 Z" fill="#F7FBFD" stroke="#161616" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M 501 314 L 533 333 L 518 286 Z" fill="#F7FBFD" stroke="#161616" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M 525 337 C 519 346 519 351 525 356 C 531 351 531 346 525 337 Z" fill="#161616"/>
+  <ellipse cx="590.0" cy="272" rx="135.0" ry="8" fill="none" stroke="#161616" stroke-width="4"/>
+  <path d="M 470 298 L 710 298 L 710 319 Q 590.0 331 470 319 Z" fill="#161616"/>
+  <g id="pipette" transform="translate(135 61) rotate(30)" stroke="#161616" stroke-width="4" stroke-linejoin="round">
+    <path d="M 7 -15 H 28 V -6 H 62 V 6 H 28 V 15 H 7 Z" fill="#A7BAC4"/>
+    <path d="M 55 -20 Q 55 -28 64 -28 H 178 Q 211 -28 232 -12 H 286 V 12 H 232 Q 211 28 178 28 H 64 Q 55 28 55 20 Z" fill="#DCE7EB"/>
+    <path d="M 72 -17 H 168 M 260 -12 V 12" fill="none" stroke="#597482" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 286 -10 H 317 L 420 -2 V 2 L 317 10 H 286 Z" fill="#F7FBFD"/>
+  </g>
+  <path d="M 500 279 C 488 293 494 298 500 298 C 506 298 512 293 500 279 Z" fill="#161616"/>
   <text x="900" y="116" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="30" font-weight="bold" text-anchor="middle">Layer sample over</text>
   <text x="900" y="154" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="30" font-weight="bold" text-anchor="middle">sucrose gradient</text>
   <path d="M 835 174 C 790 214 724 268 650 306" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
   <text x="115" y="425" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="bold" text-anchor="start">Protein sample</text>
-  <path d="M 305 416 C 365 402 427 372 520 349" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 305 416 C 368 405 432 342 508 311" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
   <text x="820" y="510" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="bold" text-anchor="start">Sucrose gradient</text>
   <path d="M 815 520 C 785 518 735 506 660 492" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
 </svg>

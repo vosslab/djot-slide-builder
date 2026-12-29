@@ -3,8 +3,8 @@
   <title id="water-count-title">Atoms rearrange to form water</title>
   <desc id="water-count-description">Two hydrogen molecules and one oxygen molecule react to form two bent water molecules. Each atom is shown as a labeled circle. Hydrogen atoms are pale blue with dark labels; oxygen atoms are deep coral with white labels. A single arrow points from reactants to products.</desc>
   <defs>
-    <marker id="reaction-arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
-      <path d="M 0 0 L 12 6 L 0 12 z" fill="#17324D" />
+    <marker id="reaction-arrowhead" markerWidth="32" markerHeight="28" refX="21" refY="14" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 32 14 L 0 28 z" fill="#17324D" />
     </marker>
   </defs>
   <g id="hydrogen-molecule-one" aria-label="first hydrogen molecule">
@@ -30,7 +30,7 @@
     <text x="372" y="184" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">O</text>
     <text x="480" y="184" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">O</text>
   </g>
-  <line id="reaction-arrow" x1="554" y1="175" x2="690" y2="175" stroke="#17324D" stroke-width="9" stroke-linecap="round" marker-end="url(#reaction-arrowhead)" />
+  <line id="reaction-arrow" x1="554" y1="175" x2="697" y2="175" stroke="#17324D" stroke-width="9" stroke-linecap="round" marker-end="url(#reaction-arrowhead)" />
   <g id="water-molecule-one" aria-label="first bent water molecule">
     <line x1="890" y1="73" x2="850" y2="122" stroke="#17324D" stroke-width="8" stroke-linecap="round" />
     <line x1="890" y1="73" x2="930" y2="122" stroke="#17324D" stroke-width="8" stroke-linecap="round" />

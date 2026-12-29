@@ -4,7 +4,6 @@
   <defs>
     <marker id="axis-arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L10 6 L1 11 Z" fill="#263744"/></marker>
   </defs>
-  <rect width="900" height="520" fill="#ffffff"/>
   <g fill="none" stroke="#263744" stroke-linecap="round" stroke-linejoin="round">
     <path d="M105 426 V58" stroke-width="4" marker-end="url(#axis-arrow)"/>
     <path d="M105 426 H820" stroke-width="4" marker-end="url(#axis-arrow)"/>
@@ -15,7 +14,7 @@
     <path d="M675 270 V319" stroke-width="4"/>
     <path d="M667 319 L675 335 L683 319 Z" fill="#263744" stroke="#263744" stroke-width="1"/>
   </g>
-  <g fill="#17232d" font-family="Arial, Helvetica, sans-serif">
+  <g fill="#17232d" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">
     <text x="34" y="250" font-size="25" font-weight="700" transform="rotate(-90 34 250)">Free energy (G)</text>
     <text x="395" y="480" font-size="25" font-weight="700">Reaction progress</text>
     <text x="149" y="306" font-size="25" font-weight="700">Reactants</text>

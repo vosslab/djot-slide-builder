@@ -1,97 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="357" height="438" viewBox="25 0 357 438" role="img" aria-labelledby="title desc">
-  <title id="title">Side-entry transmission electron microscope</title>
-  <desc id="desc">A stepped vacuum column rises over a viewing chamber. A specimen holder enters the side of the column. Its supporting frame and console stand behind it.</desc>
-  <metadata>Original conventional TEM equipment illustration. Local reference image_016.jpg. https://ceto.cryoem.wisc.edu/transmission_electron_microscopy_demo/</metadata>
-  <defs>
-    <linearGradient id="metal">
-      <stop offset="0.00" stop-color="#7f929e"/>
-      <stop offset="0.33" stop-color="#e5eced"/>
-      <stop offset="0.67" stop-color="#bdcbd1"/>
-      <stop offset="1.00" stop-color="#728693"/>
-    </linearGradient>
-    <linearGradient id="porcelain">
-      <stop offset="0.00" stop-color="#bdcdd0"/>
-      <stop offset="0.33" stop-color="#faf7e8"/>
-      <stop offset="0.67" stop-color="#e2e4d8"/>
-      <stop offset="1.00" stop-color="#a8b9bd"/>
-    </linearGradient>
-    <linearGradient id="graphite">
-      <stop offset="0.00" stop-color="#445663"/>
-      <stop offset="0.33" stop-color="#6e7f87"/>
-      <stop offset="0.67" stop-color="#425462"/>
-      <stop offset="1.00" stop-color="#283d48"/>
-    </linearGradient>
-    <linearGradient id="gold">
-      <stop offset="0.00" stop-color="#d38c31"/>
-      <stop offset="0.50" stop-color="#ffe19a"/>
-      <stop offset="1.00" stop-color="#efb94f"/>
-    </linearGradient>
-  </defs>
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <g id="support-frame">
-      <path d="M166 45h52v310h-52z" fill="#c3d0d1" stroke="#243b49" stroke-width="3"/>
-      <path d="M218 45l22 -9v310l-22 9z" fill="#899da7" stroke="#243b49" stroke-width="3"/>
-      <path d="M166 45l22 -9h52l-22 9z" fill="#e7edeb" stroke="#243b49" stroke-width="3"/>
-      <path d="M167 88h-21v13h21m0 167h-21v13h21" fill="#738892" stroke="#243b49" stroke-width="3"/>
-    </g>
-    <g id="console-base">
-      <path d="M38 355h292v14h-292z" fill="#a2b3b9" stroke="#243b49" stroke-width="3"/>
-      <path d="M330 355l41 -19v14l-41 19z" fill="#728894" stroke="#243b49" stroke-width="3"/>
-      <path d="M38 355l41 -19h292l-41 19z" fill="#edf2ef" stroke="#243b49" stroke-width="3"/>
-      <path d="M61 371h34v57h-34z" fill="#c9d6d8" stroke="#243b49" stroke-width="3"/>
-      <path d="M95 371l16 -8v57l-16 8z" fill="#889ca5" stroke="#243b49" stroke-width="3"/>
-      <path d="M61 371l16 -8h34l-16 8z" fill="#ecf2ef" stroke="#243b49" stroke-width="3"/>
-      <path d="M282 371h31v57h-31z" fill="#c9d6d8" stroke="#243b49" stroke-width="3"/>
-      <path d="M313 371l15 -8v57l-15 8z" fill="#889ca5" stroke="#243b49" stroke-width="3"/>
-      <path d="M282 371l15 -8h31l-15 8z" fill="#ecf2ef" stroke="#243b49" stroke-width="3"/>
-    </g>
-    <g id="vacuum-column">
-      <path d="M69 339a51 9.7 0 0 1 102 0v14a51 9.7 0 0 1 -102 0z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="120" cy="339" rx="51" ry="9.7" fill="#7a8d97" stroke="#243b49" stroke-width="2"/>
-      <path d="M74 331Q76 302 93 290L148 290Q167 306 169 331Q129 348 74 331Z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="108" cy="311" rx="20" ry="13" fill="#19333e" stroke="#243b49" stroke-width="3"/>
-      <path d="M95 311q10-12 22-7" fill="none" stroke="#95b9bd" stroke-width="2"/>
-      <path d="M89 257a31 5.9 0 0 1 62 0v32a31 5.9 0 0 1 -62 0z" fill="url(#porcelain)" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="120" cy="257" rx="31" ry="5.9" fill="#f7f6e9" stroke="#243b49" stroke-width="2"/>
-      <path d="M85 241a35 6.7 0 0 1 70 0v16a35 6.7 0 0 1 -70 0z" fill="url(#metal)" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="120" cy="241" rx="35" ry="6.7" fill="#dbe6e8" stroke="#243b49" stroke-width="2"/>
-      <path d="M90 190a30 5.7 0 0 1 60 0v51a30 5.7 0 0 1 -60 0z" fill="url(#porcelain)" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="120" cy="190" rx="30" ry="5.7" fill="#f7f6e9" stroke="#243b49" stroke-width="2"/>
-      <path d="M83 165a37 7.0 0 0 1 74 0v28a37 7.0 0 0 1 -74 0z" fill="url(#metal)" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="120" cy="165" rx="37" ry="7.0" fill="#dbe6e8" stroke="#243b49" stroke-width="2"/>
-      <path d="M90 115a30 5.7 0 0 1 60 0v48a30 5.7 0 0 1 -60 0z" fill="url(#porcelain)" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="120" cy="115" rx="30" ry="5.7" fill="#f7f6e9" stroke="#243b49" stroke-width="2"/>
-      <path d="M86 95a34 6.5 0 0 1 68 0v22a34 6.5 0 0 1 -68 0z" fill="url(#metal)" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="120" cy="95" rx="34" ry="6.5" fill="#dbe6e8" stroke="#243b49" stroke-width="2"/>
-      <path d="M82 32a38 7.2 0 0 1 76 0v67a38 7.2 0 0 1 -76 0z" fill="url(#porcelain)" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="120" cy="32" rx="38" ry="7.2" fill="#f7f6e9" stroke="#243b49" stroke-width="2"/>
-      <ellipse cx="120" cy="29" rx="36" ry="10" fill="#e2e7df" stroke="#243b49" stroke-width="3"/>
-      <path d="M107 26q4-19 16-18l8 2" fill="none" stroke="#243b49" stroke-width="4"/>
-      <path d="M86 172l-18 5v9l20-3z" fill="#9aabb2" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="69" cy="181" rx="7" ry="11" fill="#718791" stroke="#243b49" stroke-width="3"/>
-      <path d="M68 177l-24 5v7l25-5z" fill="#aebfc4" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="45" cy="186" rx="6" ry="6" fill="#485f6a" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="145" cy="187" rx="13" ry="15" fill="#9fadb1" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="145" cy="187" rx="7" ry="8" fill="#435b66" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="120" cy="269" rx="16" ry="10" fill="#6d858e" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="120" cy="269" rx="8" ry="5" fill="#b3c5c8" stroke="#243b49" stroke-width="1.6"/>
-      <path d="M143 216l13-4v6l-13 4z" fill="#a2b0b5" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="156" cy="215" rx="4.5" ry="5" fill="#617883" stroke="#243b49" stroke-width="1.8"/>
-      <path d="M87 85q29 7 65 0M95 147q19 4 46 0" fill="none" stroke="#93a1a2" stroke-width="1.5"/>
-      <path d="M90 60h14v3H90z" fill="#597784" stroke="none" stroke-width="3"/>
-      <path d="M91 68h19" fill="none" stroke="#959e98" stroke-width="1.2"/>
-    </g>
-    <g id="monitor">
-      <path d="M267 307v29l-17 6h48l-17-9v-24z" fill="#8397a1" stroke="#243b49" stroke-width="3"/>
-      <path d="M229 250h90v63h-90z" fill="#4b626d" stroke="#243b49" stroke-width="3"/>
-      <path d="M319 250l7 -4v63l-7 4z" fill="#334954" stroke="#243b49" stroke-width="3"/>
-      <path d="M229 250l7 -4h90l-7 4z" fill="#9aadb3" stroke="#243b49" stroke-width="3"/>
-      <path d="M236 257h76v48h-76z" fill="#bdd4d4" stroke="#243b49" stroke-width="3"/>
-      <path d="M243 291q12-25 24-13t19-4 15-8" fill="none" stroke="#4e7e84" stroke-width="3"/>
-    </g>
-    <g id="controls">
-      <path d="M202 351l19-9h54l-16 9z" fill="#8198a2" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="292" cy="347" rx="10" ry="4" fill="#a3b4bb" stroke="#243b49" stroke-width="3"/>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="480" viewBox="0 0 534 480" role="img" aria-labelledby="title desc">
+<title id="title">Bench transmission electron microscope</title>
+<desc id="desc">A stacked metal vacuum column sits above a detector base. The specimen holder enters a side port on the column. To the right are a control display, keyboard and mouse.</desc>
+<metadata>Original BIOL 301 course schematic. Course equipment reference image_016.jpg.</metadata>
+<defs><linearGradient id="tem-metal"><stop stop-color="#7699a1"/><stop offset=".23" stop-color="#e4eeec"/><stop offset=".64" stop-color="#b9cdd0"/><stop offset="1" stop-color="#7d9aa1"/></linearGradient></defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<path d="M25 392H465L520 361H80Z" fill="#e6efee" stroke="#183341" stroke-width="3.8"/>
+<path d="M25 392H465V408H25Z" fill="#9ab3ba" stroke="#183341" stroke-width="3.8"/>
+<path d="M465 392L520 361V377L465 408Z" fill="#6c8b94" stroke="#183341" stroke-width="3.8"/>
+<path d="M52 408h29v59H52ZM437 408h28v59h-28Z" fill="#789ba5" stroke="#183341" stroke-width="3"/>
+<path d="M229 92L266 77V356L229 372Z" fill="#637d87" stroke="#183341" stroke-width="3.4"/>
+<path d="M229 92H191V372H229Z" fill="#9eb5bc" stroke="#183341" stroke-width="3.4"/>
+<path d="M191 92L228 77H266L229 92Z" fill="#d4e4e5" stroke="#183341" stroke-width="3.4"/>
+<path d="M128 321C102 324 77 344 70 377Q113 396 207 372Q198 341 164 325Z" fill="url(#tem-metal)" stroke="#183341" stroke-width="3.8"/>
+<ellipse cx="114" cy="356" rx="18" ry="11" fill="#435d65" stroke="#183341" stroke-width="3"/>
+<path d="M208 117C300 95 295 165 319 163Q343 164 377 246" fill="none" stroke="#384e57" stroke-width="6"/>
+<path d="M91 59V129a48 12.5 0 0 0 96 0V59Z" fill="url(#tem-metal)" stroke="#183341" stroke-width="2.8"/><ellipse cx="139" cy="59" rx="48" ry="12.5" fill="#d9e5e7" stroke="#183341" stroke-width="2.8"/>
+<path d="M97 130V145a42 10.9 0 0 0 84 0V130Z" fill="url(#tem-metal)" stroke="#183341" stroke-width="2.8"/><ellipse cx="139" cy="130" rx="42" ry="10.9" fill="#d9e5e7" stroke="#183341" stroke-width="2.8"/>
+<path d="M107 146V180a32 8.3 0 0 0 64 0V146Z" fill="url(#tem-metal)" stroke="#183341" stroke-width="2.8"/><ellipse cx="139" cy="146" rx="32" ry="8.3" fill="#d9e5e7" stroke="#183341" stroke-width="2.8"/>
+<path d="M100 182V195a39 10.1 0 0 0 78 0V182Z" fill="url(#tem-metal)" stroke="#183341" stroke-width="2.8"/><ellipse cx="139" cy="182" rx="39" ry="10.1" fill="#d9e5e7" stroke="#183341" stroke-width="2.8"/>
+<path d="M96 197V238a43 11.2 0 0 0 86 0V197Z" fill="url(#tem-metal)" stroke="#183341" stroke-width="2.8"/><ellipse cx="139" cy="197" rx="43" ry="11.2" fill="#d9e5e7" stroke="#183341" stroke-width="2.8"/>
+<path d="M109 242V261a30 7.8 0 0 0 60 0V242Z" fill="url(#tem-metal)" stroke="#183341" stroke-width="2.8"/><ellipse cx="139" cy="242" rx="30" ry="7.8" fill="#d9e5e7" stroke="#183341" stroke-width="2.8"/>
+<path d="M104 265V307a35 9.1 0 0 0 70 0V265Z" fill="url(#tem-metal)" stroke="#183341" stroke-width="2.8"/><ellipse cx="139" cy="265" rx="35" ry="9.1" fill="#d9e5e7" stroke="#183341" stroke-width="2.8"/>
+<path d="M110 309V329a29 7.5 0 0 0 58 0V309Z" fill="url(#tem-metal)" stroke="#183341" stroke-width="2.8"/><ellipse cx="139" cy="309" rx="29" ry="7.5" fill="#d9e5e7" stroke="#183341" stroke-width="2.8"/>
+<path d="M77 213H113V225H77Z" fill="#a8c0c5" stroke="#183341" stroke-width="2.8"/>
+<path d="M59 210V227a11 2.9 0 0 0 22 0V210Z" fill="#5c7a83" stroke="#183341" stroke-width="2.8"/><ellipse cx="70" cy="210" rx="11" ry="2.9" fill="#d9e5e7" stroke="#183341" stroke-width="2.8"/>
+<circle cx="60" cy="219" r="6" fill="#48636d" stroke="#183341" stroke-width="1.9"/>
+<ellipse cx="128" cy="216" rx="14" ry="17" fill="#6f8992" stroke="#183341" stroke-width="3"/>
+<ellipse cx="128" cy="216" rx="7" ry="9" fill="#c0d1d3" stroke="#183341" stroke-width="2"/>
+<ellipse cx="172" cy="278" rx="9" ry="7" fill="#c6d7da" stroke="#183341" stroke-width="2"/>
+<path d="M139 57Q139 34 156 33" fill="none" stroke="#183341" stroke-width="3.5"/>
+<path d="M331 248L443 238V313L331 323Z" fill="#344c55" stroke="#183341" stroke-width="3.4"/>
+<path d="M342 257L432 249V300L342 309Z" fill="#b9dcdb" stroke="#183341" stroke-width="2.7"/>
+<path d="M350 282C367 250 369 297 389 282S410 267 425 279" fill="none" stroke="#197477" stroke-width="3.6"/>
+<path d="M382 318v28m-19 7 48-5" fill="none" stroke="#183341" stroke-width="6"/>
+<path d="M315 365L386 363 408 351 339 353Z" fill="#fafbf9" stroke="#183341" stroke-width="2.8"/>
+<ellipse cx="438" cy="354" rx="12" ry="6" fill="#e6f0ed" stroke="#183341" stroke-width="2.5"/>
+</g>
 </svg>

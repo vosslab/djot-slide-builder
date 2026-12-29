@@ -1,68 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
-  <title>Mitochondrial electron transport</title>
-  <desc>NADH donates electrons at Complex I. Succinate donates electrons via bound FAD at Complex II. Both routes feed Q, then Complex III, cytochrome c, and Complex IV, where oxygen is reduced to water. Complexes I, III, and IV pump protons from the matrix into the intermembrane space.</desc>
-  <defs>
-    <marker id="teal" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="13" refX="14" refY="6.5" orient="auto">
-      <path d="M0 0L15 6.5L0 13Z" fill="#176b68"/>
-    </marker>
-    <marker id="orange" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="11" refX="11" refY="5.5" orient="auto">
-      <path d="M0 0L12 5.5L0 11Z" fill="#a44b26"/>
-    </marker>
-  </defs>
-
-  <g font-family="Arial" fill="#1e293b" text-anchor="middle">
-    <rect x="35" y="45" width="930" height="120" rx="18" fill="#eaf6f4" stroke="#176b68" stroke-width="3"/>
-    <text x="500" y="86" font-size="25" font-weight="700">INTERMEMBRANE SPACE</text>
-    <text x="500" y="118" font-size="20" fill="#176b68">H&#8314; accumulates here</text>
-    <rect x="35" y="205" width="930" height="115" fill="#d8c69b" stroke="#8d7855" stroke-width="3"/>
-    <rect x="35" y="340" width="930" height="130" rx="18" fill="#f3f6f8" stroke="#176b68" stroke-width="3"/>
-    <text x="615" y="423" font-size="24" font-weight="700">MITOCHONDRIAL MATRIX</text>
-
-    <g stroke="#176b68" stroke-width="3">
-      <rect x="135" y="188" width="100" height="148" rx="18" fill="#b9dce5"/>
-      <rect x="285" y="273" width="100" height="81" rx="18" fill="#d9e5ef"/>
-      <rect x="548" y="188" width="90" height="148" rx="18" fill="#cbe6d9"/>
-      <rect x="752" y="188" width="92" height="148" rx="18" fill="#f4c95d"/>
-      <rect x="438" y="224" width="62" height="61" rx="26" fill="white"/>
-      <rect x="662" y="176" width="66" height="40" rx="20" fill="white"/>
-    </g>
-    <g font-size="28" font-weight="700">
-      <text x="185" y="275">I</text>
-      <text x="335" y="323">II</text>
-      <text x="593" y="275">III</text>
-      <text x="798" y="275">IV</text>
-    </g>
-    <text x="469" y="262" font-size="20" font-weight="700">Q</text>
-    <text x="695" y="202" font-size="18" font-weight="700">cyt c</text>
-
-    <g fill="none" stroke="#a44b26" stroke-width="4" marker-end="url(#orange)">
-      <path d="M236 242H438"/>
-      <path d="M386 300L441 275"/>
-      <path d="M501 242H546"/>
-      <path d="M636 196H660"/>
-      <path d="M730 196H753"/>
-      <path d="M846 249H865"/>
-      <path d="M185 376V339"/>
-      <path d="M335 376V357"/>
-    </g>
-    <g fill="none" stroke="#176b68" stroke-width="5" marker-end="url(#teal)">
-      <path d="M185 187V144"/>
-      <path d="M593 187V144"/>
-      <path d="M798 187V144"/>
-    </g>
-    <g font-size="18" font-weight="700" fill="#b4532a">
-      <text x="185" y="402">NADH</text>
-      <text x="335" y="402">Succinate<tspan x="335" y="424">(via bound FAD)</tspan></text>
-    </g>
-    <text x="913" y="255" font-size="18" font-weight="700">O&#8322; &#8594; H&#8322;O</text>
-
-    <g fill="white" stroke="#8293a3" stroke-width="2">
-      <rect x="70" y="485" width="400" height="52" rx="8"/>
-      <rect x="530" y="485" width="400" height="52" rx="8"/>
-    </g>
-    <g font-size="16">
-      <text x="270" y="518">What goes in: ____________________</text>
-      <text x="730" y="518">What comes out: __________________</text>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="505" viewBox="0 0 1040 505" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Electron and proton routes at the inner mitochondrial membrane</title><desc id="figure-description">In this schematic, NADH donates electrons to Complex I and succinate donates via bound FAD in Complex II. Both routes lead to lipid-soluble coenzyme Q in the membrane, then to Complex III, cytochrome c on the intermembrane side, and Complex IV. Oxygen is reduced to water. Complexes I, III and IV pump protons. Two blank lines invite the reader to identify the electron transport inputs and outputs.</desc>
+<defs><marker id="electron-arrow" markerUnits="userSpaceOnUse" viewBox="0 0 12 14" markerWidth="12" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 1L12 7L0 13Z" fill="#a13f18" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></marker><marker id="proton-arrow" markerUnits="userSpaceOnUse" viewBox="0 0 12 14" markerWidth="12" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M1 1L11 7L1 13" fill="none" stroke="#155a7e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></marker><marker id="leak-arrow" markerUnits="userSpaceOnUse" viewBox="0 0 12 14" markerWidth="12" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M1 1L11 7L1 13" fill="none" stroke="#762e78" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></marker><marker id="black-arrow" markerUnits="userSpaceOnUse" viewBox="0 0 12 14" markerWidth="12" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 1L12 7L0 13Z" fill="#193449" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></marker><pattern id="lipid-leaflets" width="22" height="74" patternUnits="userSpaceOnUse" y="-37"><g fill="#8c7553" stroke="#8c7553" stroke-width="1.4" opacity=".64"><circle cx="11" cy="6" r="3.5"/><path d="M9 11v12m4-12v12m-4 28v12m4-12v12"/><circle cx="11" cy="68" r="3.5"/></g></pattern></defs><style>.proton path {stroke-dasharray: 8 6} .leak path {stroke-dasharray: 3 7}</style>
+<g font-family="Atkinson Hyperlegible Next, Arial, Liberation Sans, sans-serif" fill="#193449">
+<rect x="10" y="12" width="1020" height="172" rx="20" fill="#e5f3fa" stroke="none" stroke-width="2"/>
+<g transform="translate(10 195) scale(1)"><rect x="0" y="-37" width="1020.0" height="74" rx="0" fill="#e9dfca" stroke="none" stroke-width="2"/><rect x="0" y="-37" width="1020.0" height="74" rx="0" fill="url(#lipid-leaflets)" stroke="none" stroke-width="2"/></g>
+<text x="29" y="49" fill="#193449" font-size="35" font-weight="800" text-anchor="start">Intermembrane space</text>
+<text x="30" y="83" fill="#155a7e" font-size="22" font-weight="600" text-anchor="start">Higher H&#8314; concentration</text>
+<rect x="24" y="179" width="120" height="52" rx="7" fill="#e9dfca"/>
+<text x="30" y="201" fill="#193449" font-size="21" font-weight="800" text-anchor="start">Inner</text>
+<text x="30" y="226" fill="#193449" font-size="21" font-weight="800" text-anchor="start">membrane</text>
+<text x="29" y="374" fill="#193449" font-size="32" font-weight="800" text-anchor="start">Matrix</text>
+<text x="30" y="402" fill="#155a7e" font-size="21" font-weight="600" text-anchor="start">Lower H&#8314; concentration</text>
+<g transform="translate(218 195) scale(1)"><path d="M-68-25C-57-43-39-42-25-34Q-7-42 11-33Q29-44 46-31Q62-34 69-17L69 21Q59 35 40 34L-7 34Q-15 41-11 60Q-9 82-23 96Q-37 109-57 100C-74 94-80 76-78 59L-76-7Q-77-18-68-25Z" fill="#90bed9" stroke="#043E62" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M-66-3Q-57-21-41-22H37Q53-22 57-13M-63 31Q-48 22-33 30L-29 63Q-29 79-39 86" fill="none" stroke="#528bb3" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g transform="translate(370 195) scale(1)"><path d="M-26-2Q-16-16 0-8Q12-16 24-5L28 29C46 38 63 65 40 82Q21 97-1 87Q-24 96-45 83C-64 66-57 42-29 32Z" fill="#b9d8dc" stroke="#043E62" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M-32 51Q-25 39-14 40M7 23L8 37M-12 18L-13 35" fill="none" stroke="#6c9aa6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g transform="translate(613 195) scale(1)"><path d="M-51-28Q-48-49-25-48Q-10-59 5-43Q17-31 13-9L10 26Q12 49-13 51Q-39 54-47 38L-51 11Z" fill="#83c8c4" stroke="#00775f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M10-50Q31-56 42-42Q54-36 54-18L51 25Q47 49 29 50Q11 49 9 34L5-25Q3-39 10-50Z" fill="#b7e0d9" stroke="#00775f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M-42-18Q-31-26-20-23M29-40Q42-36 44-24M-37 31Q-29 39-19 39" fill="none" stroke="#4a9a94" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g transform="translate(879 195) scale(1)"><path d="M-43-40Q-29-55-15-50Q2-55 11-41Q29-47 41-31Q49-20 38-4L37 19Q37 33 24 45Q22 70 2 80Q-12 84-25 73Q-39 62-35 44Q-52 39-52 18L-50-16Q-51-31-43-40Z" fill="#afbbde" stroke="#394e7c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M-34-30Q-24-39-10-35M-37 1Q-29 10-35 23M7 36Q2 50 4 66" fill="none" stroke="#7384b0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<ellipse cx="491" cy="198" rx="50" ry="24" fill="#ffeccc" stroke="#a13f18" stroke-width="2.5"/>
+<ellipse cx="747" cy="135" rx="59" ry="24" fill="#ffeccc" stroke="#a13f18" stroke-width="2.5"/>
+<g class="electron"><path d="M188 342V302" fill="none" stroke="#a13f18" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#electron-arrow)"/></g>
+<g class="electron"><path d="M288 189Q363 166 440 189" fill="none" stroke="#a13f18" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#electron-arrow)"/></g>
+<g class="electron"><path d="M370 341V286" fill="none" stroke="#a13f18" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#electron-arrow)"/></g>
+<g class="electron"><path d="M414 238Q455 234 474 221" fill="none" stroke="#a13f18" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#electron-arrow)"/></g>
+<g class="electron"><path d="M542 196H562" fill="none" stroke="#a13f18" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#electron-arrow)"/></g>
+<g class="electron"><path d="M667 156L687 144" fill="none" stroke="#a13f18" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#electron-arrow)"/></g>
+<g class="electron"><path d="M805 138L837 153" fill="none" stroke="#a13f18" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#electron-arrow)"/></g>
+<g class="electron"><path d="M894 277V319" fill="none" stroke="#a13f18" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#electron-arrow)"/></g>
+<g class="proton"><path d="M240 257V111" fill="none" stroke="#155a7e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#proton-arrow)"/></g>
+<g class="proton"><path d="M584 260V111" fill="none" stroke="#155a7e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#proton-arrow)"/></g>
+<g class="proton"><path d="M854 258V111" fill="none" stroke="#155a7e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#proton-arrow)"/></g>
+<text x="268" y="208" fill="#193449" font-size="34" font-weight="800" text-anchor="middle">I</text>
+<text x="367" y="231" fill="#193449" font-size="31" font-weight="800" text-anchor="middle">II</text>
+<text x="642" y="211" fill="#193449" font-size="34" font-weight="800" text-anchor="middle">III</text>
+<text x="887" y="211" fill="#193449" font-size="34" font-weight="800" text-anchor="middle">IV</text>
+<text x="491" y="207" fill="#a13f18" font-size="27" font-weight="800" text-anchor="middle">Q</text>
+<text x="747" y="144" fill="#a13f18" font-size="25" font-weight="800" text-anchor="middle">cyt c</text>
+<text x="367" y="262" fill="#193449" font-size="17" font-weight="800" text-anchor="middle">bound FAD</text>
+<text x="186" y="370" fill="#a13f18" font-size="27" font-weight="800" text-anchor="middle">NADH</text>
+<text x="369" y="371" fill="#a13f18" font-size="26" font-weight="800" text-anchor="middle">Succinate</text>
+<text x="896" y="351" fill="#a13f18" font-size="27" font-weight="800" text-anchor="middle">O&#8322; &#8594; H&#8322;O</text>
+<g class="electron"><path d="M535 44h36" fill="none" stroke="#a13f18" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#electron-arrow)"/></g>
+<text x="582" y="52" fill="#a13f18" font-size="23" font-weight="600" text-anchor="start">Electron transfer</text>
+<g class="proton"><path d="M791 44h35" fill="none" stroke="#155a7e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#proton-arrow)"/></g>
+<text x="838" y="52" fill="#155a7e" font-size="23" font-weight="600" text-anchor="start">H&#8314; movement</text>
+<path d="M474 225L449 293" fill="none" stroke="#41586a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="462" y="318" fill="#a13f18" font-size="20" font-weight="600" text-anchor="start">Coenzyme Q</text>
+<rect x="47" y="432" width="454" height="58" rx="12" fill="#f6f9fa" stroke="#9aafbd" stroke-width="2"/>
+<rect x="541" y="432" width="454" height="58" rx="12" fill="#f6f9fa" stroke="#9aafbd" stroke-width="2"/>
+<text x="66" y="469" fill="#193449" font-size="23" font-weight="600" text-anchor="start">What goes in?</text>
+<text x="561" y="469" fill="#193449" font-size="23" font-weight="600" text-anchor="start">What comes out?</text>
+<path d="M231 468H477M762 468H970" fill="none" stroke="#41586a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
 </svg>

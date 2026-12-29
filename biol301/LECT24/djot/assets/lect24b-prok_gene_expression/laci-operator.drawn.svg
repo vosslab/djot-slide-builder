@@ -41,12 +41,12 @@
     <path id="laci-head-leader-B" d="M694 424 H657 L596 464"/>
     <path id="laci-operator-leader" d="M692 541 H654 L611 509"/>
   </g>
-  <g id="laci-labels" fill="#17324d" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="31" font-weight="650">
+  <g id="laci-labels" fill="#17324d" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="31" font-weight="600">
     <text id="laci-dimer-label" x="34" y="131">LacI dimer</text>
     <text id="laci-pocket-label" x="716" y="193" fill="#623985">Regulatory<tspan x="716" dy="35">pockets</tspan></text>
     <text id="laci-head-label-A" x="21" y="427">DNA-binding<tspan x="21" dy="35">head</tspan></text>
     <text id="laci-head-label-B" x="706" y="418">DNA-binding<tspan x="706" dy="35">head</tspan></text>
     <text id="laci-operator-label" x="705" y="550">Operator DNA</text>
-    <text id="laci-operator-glyph-label" x="705" y="582" font-size="26" font-weight="460">simplified helix</text>
+    <text id="laci-operator-glyph-label" x="705" y="582" font-size="26" font-weight="500">simplified helix</text>
   </g>
 </svg>

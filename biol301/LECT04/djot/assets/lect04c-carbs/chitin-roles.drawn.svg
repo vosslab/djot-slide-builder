@@ -1,41 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="850" height="429" viewBox="0 0 850 429" role="img" aria-labelledby="title desc">
-  <title id="title">Chitin supports exoskeletons and fungal walls</title>
-  <desc id="desc">A beetle&#8217;s outer covering and the outer wall of a fungal hypha are marked as places where chitin contributes support. A chain of symbols shows repeated N-acetylglucosamine units.</desc>
-  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
-
-    <g id="beetle" transform="translate(216 149)">
-      <g stroke="#67452f" stroke-width="8" fill="none">
-        <path d="M-20-60-48-94-67-98M19-60l30-34 20-4M-39-38l-49-17-30 22m156-5 50-17 30 22M-46-1l-53 10-22 35M46-1 99 9l22 35M-43 33l-47 31-13 36m146-67 47 31 13 36"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="850" height="449" viewBox="0 0 850 449" role="img" aria-labelledby="title desc">
+  <title id="title">Chitin supports beetle exoskeletons and fungal cell walls</title>
+  <desc id="desc">Leaders join a point on the hard wing cover of a seven-spotted lady beetle and a point in the wall of a branched fungal hypha to one schematic chitin chain. Each of its five linked symbols represents N-acetylglucosamine.</desc>
+  <defs>
+    <radialGradient id="left-shell" cx="45%" cy="32%" r="80%">
+      <stop stop-color="#ff925d"/><stop offset=".48" stop-color="#ec6543"/><stop offset="1" stop-color="#a83d32"/>
+    </radialGradient>
+    <radialGradient id="right-shell" cx="23%" cy="28%" r="84%">
+      <stop stop-color="#fb8656"/><stop offset=".55" stop-color="#df583d"/><stop offset="1" stop-color="#a13730"/>
+    </radialGradient>
+    <g id="beetle-legs" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-43 -39 Q-63 -40 -72 -56 M-55 -5 Q-72 -5 -87 3 M-48 23 Q-65 42 -73 57" stroke="#302b2c" stroke-width="8"/>
+      <path d="M-72 -56 L-84 -76 M-87 3 L-103 18 M-73 57 L-87 75" stroke="#533d34" stroke-width="5.5"/>
+      <path d="M-84 -76 l-10 -5 -5 1 M-103 18 l-11 4 -5 -2 M-87 75 l-10 3 -4 5" stroke="#463733" stroke-width="3.2"/>
+    </g>
+    <rect id="sugar-unit" width="94" height="48" rx="21" fill="#f7dda5" stroke="#876234" stroke-width="2.5"/>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, DejaVu Sans, sans-serif" fill="#20384a" stroke-linecap="round" stroke-linejoin="round">
+    <g text-anchor="middle" font-size="28" font-weight="700">
+      <text x="220" y="35">Beetle exoskeleton</text>
+      <text x="633" y="35">Fungal hypha wall</text>
+    </g>
+    <g id="lady-beetle" transform="translate(218 168) rotate(-14)">
+      <use xlink:href="#beetle-legs"/><use xlink:href="#beetle-legs" transform="scale(-1 1)"/>
+      <g fill="none" stroke="#413633" stroke-width="3.4">
+        <path d="M-15 -76 Q-29 -86 -35 -101 M15 -76 Q29 -86 35 -101"/>
+        <path d="M-35 -101 l-3 -5 M35 -101 l3 -5" stroke-width="6"/>
       </g>
-      <path d="M-33-46Q-33-76 0-76t33 30Z" fill="#83513e" stroke="#67452f" stroke-width="3"/>
-      <path d="M-45-28q1-32 45-32t45 32Z" fill="#b87359" stroke="#67452f" stroke-width="3"/>
-      <path d="M0-43c-57 0-60 46-43 90C-28 90 28 90 43 47 60 3 57-43 0-43Z" fill="#cf8a63" stroke="#67452f" stroke-width="4"/>
-      <path d="M0-41V77M-17-33Q-45-8-28 36M17-33Q45-8 28 36" fill="none" stroke="#8f513b" stroke-width="3"/>
-      <path d="M-35-23q-16 24-5 53" fill="none" stroke="#eab18b" stroke-width="4"/>
-      <path d="M44 41 105 69" stroke="#6f513a" stroke-width="2"/>
+      <path d="M-26 -67 C-25 -91 24 -92 26 -67 L21 -52 H-20Z" fill="#272c2c" stroke="#28292b" stroke-width="2.8"/>
+      <path d="M-17 -77 q3 -6 9 -5 M17 -77 q-3 -6 -9 -5" stroke="#d5c9a9" stroke-width="3.3" fill="none"/>
+      <path d="M-53 -34 C-51 -57 -39 -74 -23 -73 Q0 -64 23 -73 C39 -74 51 -57 53 -34 Q0 -13 -53 -34Z" fill="#343636" stroke="#28282a" stroke-width="3"/>
+      <path d="M-47 -45 Q-43 -62 -30 -67 Q-25 -68 -22 -63 L-28 -57 Q-34 -58 -34 -51 L-32 -45Z M47 -45 Q43 -62 30 -67 Q25 -68 22 -63 L28 -57 Q34 -58 34 -51 L32 -45Z" fill="#ffe9be"/>
+      <g stroke="#71392e" stroke-width="3">
+        <path d="M0 -35 C-11 -38 -40 -45 -53 -31 C-78 -4 -77 39 -56 65 C-42 82 -20 93 0 94 Q4 34 0 -35Z" fill="url(#left-shell)"/>
+        <path d="M0 -35 C11 -38 40 -45 53 -31 C78 -4 77 39 56 65 C42 82 20 93 0 94 Q4 34 0 -35Z" fill="url(#right-shell)"/>
+      </g>
+      <g fill="#302e30">
+        <path d="M-12 -33 Q0 -38 12 -33 Q11 -24 1 -21 Q-8 -23 -12 -33Z"/>
+        <ellipse cx="-36" cy="-12" rx="9" ry="11" transform="rotate(19 -36 -12)"/>
+        <ellipse cx="36" cy="-12" rx="9" ry="11" transform="rotate(-19 36 -12)"/>
+        <ellipse cx="-56" cy="23" rx="8" ry="13" transform="rotate(-8 -56 23)"/>
+        <ellipse cx="56" cy="23" rx="8" ry="13" transform="rotate(8 56 23)"/>
+        <ellipse cx="-28" cy="48" rx="12" ry="10" transform="rotate(20 -28 48)"/>
+        <ellipse cx="28" cy="48" rx="12" ry="10" transform="rotate(-20 28 48)"/>
+      </g>
+      <path d="M-52 -19 Q-61 -9 -63 3 M14 -25 Q22 -28 29 -27" fill="none" stroke="#ffd2aa" stroke-width="3.6"/>
     </g>
-    <g id="hypha">
-      <path d="M464 175h109q33 0 54-24l40-45q30-33 65-8l48 34-21 30-44-30q-18-12-31 3l-38 44q-29 34-73 34H464Z" fill="#c2d9cf" stroke="#3f6c61" stroke-width="4"/>
-      <path d="M464 187h109q40 0 63-28l37-42q22-26 53-5l46 33M464 202h109q39 0 65-30l39-45q18-20 42-4l45 32" fill="none" stroke="#4a8273" stroke-width="2"/>
-      <path d="M548 179v30m73-47 25 24m27-65 26 18" fill="none" stroke="#678f83" stroke-width="3"/>
-      <path d="M735 110 756 82h31" fill="none" stroke="#3f6c61" stroke-width="2"/>
+    <g id="branching-fungal-hypha">
+      <path d="M500 211 C544 210 574 185 599 158 C620 136 627 103 654 77 C666 65 681 55 693 62 C704 70 699 83 687 94 C672 107 666 120 660 134 C697 123 735 120 768 128 C786 133 797 142 793 153 C790 166 775 167 759 163 C699 151 651 172 624 200 C591 234 551 254 500 256Z" fill="#7cb5a7" stroke="#345f58" stroke-width="3.5"/>
+      <path d="M501 220 C550 218 583 189 606 165 C628 142 635 108 660 84 C675 69 685 66 690 69 C695 73 690 80 681 88 C660 106 651 129 645 148 C688 132 731 128 765 136 C781 140 788 146 786 151 C785 156 776 158 761 154 C696 142 646 165 618 193 C585 226 547 246 501 247Z" fill="#e3f1e9" stroke="#568b7e" stroke-width="1.8"/>
+      <path d="M553 209 Q558 213 561 218 M565 226 Q567 230 567 231 M655 89 Q658 94 660 95 M664 99 Q666 101 668 102 M712 133 Q710 137 710 141 M710 146 V151" fill="none" stroke="#649387" stroke-width="2.7"/>
+      <path d="M500 211 Q490 227 497 248 Q499 255 500 256 Q507 257 508 238 Q509 220 500 211Z" fill="#93c1b1" stroke="#345f58" stroke-width="2"/>
+      <path d="M501 222 Q497 233 501 245 Q504 238 501 222Z" fill="#e1eee5"/>
     </g>
-    <g text-anchor="middle" font-size="26" font-weight="600">
-      <text x="206" y="286">Beetle exoskeleton</text>
-      <text x="626" y="286">Fungal hypha wall</text>
+    <g id="shared-chitin-leaders" fill="none">
+      <path d="M267 232 L338 290 H510 L549 242 M425 290 V319" stroke="white" stroke-width="7"/>
+      <path d="M267 232 L338 290 H510 L549 242 M425 290 V319" stroke="#78552c" stroke-width="3"/>
+      <g fill="#78552c" stroke="white" stroke-width="2.2">
+        <circle cx="267" cy="232" r="5"/><circle cx="549" cy="242" r="4.5"/>
+      </g>
     </g>
-    <g id="chitin-repeat" stroke="#795c32" stroke-width="2.5">
-      <path d="M199 353H652"/>
-<rect x="193" y="333" width="82" height="40" rx="20" fill="#f5e1b3"/>
-<rect x="288" y="333" width="82" height="40" rx="20" fill="#f5e1b3"/>
-<rect x="383" y="333" width="82" height="40" rx="20" fill="#f5e1b3"/>
-<rect x="478" y="333" width="82" height="40" rx="20" fill="#f5e1b3"/>
-<rect x="573" y="333" width="82" height="40" rx="20" fill="#f5e1b3"/>
+    <g id="chitin-repeat">
+      <path d="M198 343 H652" stroke="#876234" stroke-width="7"/>
+      <use xlink:href="#sugar-unit" x="148" y="319"/><use xlink:href="#sugar-unit" x="263" y="319"/>
+      <use xlink:href="#sugar-unit" x="378" y="319"/><use xlink:href="#sugar-unit" x="493" y="319"/><use xlink:href="#sugar-unit" x="608" y="319"/>
+      <g text-anchor="middle" font-size="22" font-weight="700">
+        <text x="195" y="351">GlcNAc</text><text x="310" y="351">GlcNAc</text><text x="425" y="351">GlcNAc</text>
+        <text x="540" y="351">GlcNAc</text><text x="655" y="351">GlcNAc</text>
+      </g>
     </g>
-    <g text-anchor="middle" font-size="19" font-weight="600">
-      <text x="234" y="360">GlcNAc</text><text x="329" y="360">GlcNAc</text>
-      <text x="424" y="360">GlcNAc</text><text x="519" y="360">GlcNAc</text><text x="614" y="360">GlcNAc</text>
-      <text x="424" y="410" font-size="23">Chitin chain &#183; repeating N-acetylglucosamine</text>
-    </g>
+    <text x="425" y="415" text-anchor="middle" font-weight="700" font-size="28">Chitin chain &#183; repeating N-acetylglucosamine</text>
   </g>
 </svg>

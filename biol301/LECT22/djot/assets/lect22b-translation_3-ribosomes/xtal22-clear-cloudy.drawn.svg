@@ -1,1 +1,122 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="838" height="409" viewBox="58 79 838 409" role="img" aria-labelledby="title desc"><title id="title">Clear solution and cloudy suspension</title><desc id="desc">Two separate samples: a clear solution with dissolved protein symbols and a cloudy suspension with matching protein symbols and diffuse patches representing dispersed particles. Appearance alone does not establish a crystal.</desc><defs><path id="protein" d="M-29 -10 Q-28 -27 -12 -29 Q1 -31 8 -19 Q24 -22 29 -9 Q34 5 22 12 Q23 27 7 29 Q-5 30 -11 19 Q-28 22 -32 8 Q-34 -2 -29 -10Z" fill="#5b72a3" stroke="#344a76" stroke-width="3"/></defs><g fill="#e9f6f8" stroke="#48636b" stroke-width="6"><path d="M72 92H416L397 388Q244 414 91 388Z"/><path d="M538 92H882L863 388Q710 414 557 388Z"/></g><g fill="#cad8db" opacity=".72"><circle cx="596" cy="253" r="30"/><circle cx="665" cy="300" r="37"/><circle cx="738" cy="249" r="31"/><circle cx="797" cy="328" r="36"/><circle cx="615" cy="350" r="27"/><circle cx="748" cy="350" r="27"/></g><use href="#protein" transform="translate(126 219) scale(.31)"/><use href="#protein" transform="translate(195 263) scale(.31)"/><use href="#protein" transform="translate(285 211) scale(.31)"/><use href="#protein" transform="translate(348 280) scale(.31)"/><use href="#protein" transform="translate(155 320) scale(.31)"/><use href="#protein" transform="translate(251 346) scale(.31)"/><use href="#protein" transform="translate(367 345) scale(.31)"/><use href="#protein" transform="translate(209 183) scale(.31)"/><use href="#protein" transform="translate(592 217) scale(.31)"/><use href="#protein" transform="translate(661 263) scale(.31)"/><use href="#protein" transform="translate(751 211) scale(.31)"/><use href="#protein" transform="translate(814 280) scale(.31)"/><use href="#protein" transform="translate(621 320) scale(.31)"/><use href="#protein" transform="translate(717 346) scale(.31)"/><use href="#protein" transform="translate(833 345) scale(.31)"/><use href="#protein" transform="translate(675 183) scale(.31)"/><g font-family="sans-serif" font-size="31" fill="#20343b" text-anchor="middle"><text x="244" y="470">clear solution</text><text x="710" y="470">cloudy suspension</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:dc="http://purl.org/dc/elements/1.1/" width="838" height="409"
+     viewBox="58 79 838 409" role="img" aria-labelledby="title desc">
+  <title id="title">Clear solution and cloudy suspension</title>
+  <desc id="desc">Two separate samples have matching dissolved protein symbols. Diffuse patches represent dispersed particles in the cloudy suspension. The drawing is schematic. Appearance alone does not establish a crystal lattice.</desc>
+  <metadata>
+    <dc:creator>BIOL 301 course team</dc:creator>
+    <dc:source>Conceptual reference: McPherson and Gavira (2014), Introduction to protein crystallization, https://journals.iucr.org/f/issues/2014/01/00/en5545/.</dc:source>
+  </metadata>
+  <defs>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop stop-color="#7dabb5" stop-opacity=".32"/>
+      <stop offset=".14" stop-color="#d0e7eb" stop-opacity=".3"/>
+      <stop offset=".38" stop-color="#f4fafb" stop-opacity=".06"/>
+      <stop offset=".8" stop-color="#c2dce1" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#7dabb5" stop-opacity=".32"/>
+    </linearGradient>
+    <linearGradient id="clear-liquid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop stop-color="#a4cfdb" stop-opacity=".71"/>
+      <stop offset=".23" stop-color="#d4ebf0" stop-opacity=".67"/>
+      <stop offset=".63" stop-color="#dff2f5" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#a5cfd9" stop-opacity=".77"/>
+    </linearGradient>
+    <linearGradient id="cloudy-liquid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop stop-color="#96adb2" stop-opacity=".98"/>
+      <stop offset=".31" stop-color="#c3d2d4" stop-opacity=".98"/>
+      <stop offset=".72" stop-color="#cbd8da" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#9fb5ba" stop-opacity=".96"/>
+    </linearGradient>
+    <radialGradient id="particle-haze">
+      <stop stop-color="#567680" stop-opacity=".49"/>
+      <stop offset=".48" stop-color="#68878c" stop-opacity=".39"/>
+      <stop offset="1" stop-color="#718d93" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="contact-shadow">
+      <stop stop-color="#344e57" stop-opacity=".21"/>
+      <stop offset="1" stop-color="#344e57" stop-opacity="0"/>
+    </radialGradient>
+    <path id="liquid-volume" d="M-158 213 A158 35.32 0 0 1 158 213
+      C158 225 155 344 152 360 A152 33.98 0 0 1 -152 360
+      C-155 344 -158 225 -158 213Z"/>
+    <clipPath id="liquid-interior"><use xlink:href="#liquid-volume"/></clipPath>
+
+    <g id="vessel-back">
+      <ellipse cy="392" rx="171" ry="17" fill="url(#contact-shadow)"/>
+      <path d="M-170 126 A170 38 0 0 1 170 126
+        C170 199 162 342 162 365 A162 36.21 0 0 1 -162 365
+        C-162 342 -170 199 -170 126Z" fill="url(#glass)"/>
+      <path d="M-154 362 A154 34.42 0 0 1 154 362"
+            fill="none" stroke="#72939c" stroke-width="2.5"/>
+      <ellipse cy="126" rx="170" ry="38" fill="none" stroke="#546f79" stroke-width="4"/>
+      <ellipse cy="126" rx="161" ry="36" fill="none" stroke="#90acb4" stroke-width="2.5"/>
+    </g>
+    <path id="meniscus" d="M-158 213 A158 35.32 0 0 0 158 213"
+          fill="none" stroke="#547c88" stroke-width="3"/>
+    <g id="vessel-front" fill="none" stroke-linecap="round">
+      <path d="M-170 126 C-170 199 -162 342 -162 365
+        A162 36.21 0 0 0 162 365 C162 342 170 199 170 126"
+            stroke="#435f6a" stroke-width="5"/>
+      <path d="M-170 126 A170 38 0 0 0 170 126" stroke="#435f6a" stroke-width="5"/>
+      <path d="M-161 126 A161 36 0 0 0 161 126" stroke="#e4f3f5" stroke-width="3"/>
+      <path d="M-154 362 A154 34.42 0 0 0 154 362"
+            stroke="#72939c" stroke-width="2.7"/>
+      <path d="M-154 173 C-153 232 -149 308 -148 346"
+            stroke="#fcffff" stroke-width="7" opacity=".8"/>
+      <path d="M150 184 C148 236 146 319 144 349"
+            stroke="#f2fbfc" stroke-width="3" opacity=".71"/>
+      <path d="M-112 381 Q-61 397 22 394" stroke="#f5fcfd" stroke-width="3" opacity=".92"/>
+    </g>
+
+    <path id="protein" d="M-29 -10 Q-28 -27 -12 -29 Q1 -31 8 -19 Q24 -22 29 -9
+      Q34 5 22 12 Q23 27 7 29 Q-5 30 -11 19 Q-28 22 -32 8 Q-34 -2 -29 -10Z"
+          fill="#5b72a3" stroke="#344a76" stroke-width="3"/>
+    <g id="dissolved-protein">
+      <use xlink:href="#protein" transform="translate(-105 263) rotate(-18) scale(.34)"/>
+      <use xlink:href="#protein" transform="translate(-48 289) rotate(20) scale(.34)"/>
+      <use xlink:href="#protein" transform="translate(-3 261) rotate(-25) scale(.34)"/>
+      <use xlink:href="#protein" transform="translate(99 273) rotate(28) scale(.34)"/>
+      <use xlink:href="#protein" transform="translate(46 308) rotate(-18) scale(.34)"/>
+      <use xlink:href="#protein" transform="translate(-107 325) rotate(9) scale(.34)"/>
+      <use xlink:href="#protein" transform="translate(-15 357) rotate(12) scale(.34)"/>
+      <use xlink:href="#protein" transform="translate(103 350) rotate(-30) scale(.34)"/>
+    </g>
+  </defs>
+
+  <g id="clear-sample" transform="translate(244 0)">
+    <use xlink:href="#vessel-back"/>
+    <use xlink:href="#liquid-volume" fill="url(#clear-liquid)"/>
+    <ellipse cy="213" rx="158" ry="35.32" fill="#d8edf1" fill-opacity=".76"/>
+    <path d="M-158 213 A158 35.32 0 0 1 158 213" fill="none"
+          stroke="#7ca0a8" stroke-width="2.5"/>
+    <use xlink:href="#meniscus"/>
+    <use xlink:href="#dissolved-protein"/>
+    <use xlink:href="#vessel-front"/>
+  </g>
+  <g id="cloudy-sample" transform="translate(710 0)">
+    <use xlink:href="#vessel-back"/>
+    <use xlink:href="#liquid-volume" fill="url(#cloudy-liquid)"/>
+    <ellipse cy="213" rx="158" ry="35.32" fill="#c1d2d4"/>
+    <path d="M-158 213 A158 35.32 0 0 1 158 213" fill="none"
+          stroke="#7ca0a8" stroke-width="2.5"/>
+    <g id="dispersed-particles" clip-path="url(#liquid-interior)" fill="url(#particle-haze)">
+      <ellipse cx="-81" cy="279" rx="45" ry="27" transform="rotate(28 -81 279)"/>
+      <ellipse cx="-9" cy="310" rx="49" ry="29" transform="rotate(-16 -9 310)"/>
+      <ellipse cx="67" cy="263" rx="48" ry="25" transform="rotate(18 67 263)"/>
+      <ellipse cx="102" cy="319" rx="40" ry="23" transform="rotate(-29 102 319)"/>
+      <ellipse cx="-69" cy="352" rx="38" ry="24" transform="rotate(-23 -69 352)"/>
+      <ellipse cx="46" cy="350" rx="44" ry="27" transform="rotate(32 46 350)"/>
+      <ellipse cx="-78" cy="226" rx="29" ry="11" opacity=".6"/>
+      <ellipse cx="20" cy="211" rx="25" ry="9" opacity=".52"/>
+    </g>
+    <use xlink:href="#meniscus"/>
+    <use xlink:href="#dissolved-protein"/>
+    <use xlink:href="#vessel-front"/>
+  </g>
+
+  <g id="captions" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="34"
+     font-weight="600" fill="#20343b" text-anchor="middle">
+    <text x="244" y="470">clear solution</text>
+    <text x="710" y="470">cloudy suspension</text>
+  </g>
+</svg>

@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><rect width="900" height="520" rx="24" fill="white"/><style>text{font:600 21px Arial,Helvetica,sans-serif;fill:#243746}.s{font-size:17px;font-weight:400}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#17324d"/></marker></defs><circle cx="135" cy="240" r="62" fill="#7868a6" opacity=".18" stroke="#7868a6" stroke-width="5"/><text x="135" y="248" text-anchor="middle" class="">DNA</text><text x="135" y="345" text-anchor="middle" class="s">sequence</text><circle cx="345" cy="240" r="62" fill="#2878a5" opacity=".18" stroke="#2878a5" stroke-width="5"/><text x="345" y="248" text-anchor="middle" class="">RNA</text><text x="345" y="345" text-anchor="middle" class="s">expression</text><circle cx="555" cy="240" r="62" fill="#2a9d8f" opacity=".18" stroke="#2a9d8f" stroke-width="5"/><text x="555" y="248" text-anchor="middle" class="">protein</text><text x="555" y="345" text-anchor="middle" class="s">products</text><circle cx="765" cy="240" r="62" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><text x="765" y="248" text-anchor="middle" class="">context</text><text x="765" y="345" text-anchor="middle" class="s">patient</text><path d="M205 240L275 240" stroke="#17324d" stroke-width="5" fill="none" marker-end="url(#a)"/><path d="M415 240L485 240" stroke="#17324d" stroke-width="5" fill="none" marker-end="url(#a)"/><path d="M625 240L695 240" stroke="#17324d" stroke-width="5" fill="none" marker-end="url(#a)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Evidence sources for interpretation</title>
+  <desc id="figure-description">DNA sequence, RNA expression, protein products, and patient context each contribute to a shared interpretation.</desc>
+  <defs>
+    <marker id="a" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L14 7L0 14Z" fill="#17324d"/>
+    </marker>
+  </defs>
+  <g fill-opacity=".18" stroke-width="3">
+    <rect x="30" y="100" width="198" height="108" rx="18" fill="#7868a6" stroke="#7868a6"/>
+    <rect x="244" y="100" width="198" height="108" rx="18" fill="#2878a5" stroke="#2878a5"/>
+    <rect x="458" y="100" width="198" height="108" rx="18" fill="#2a9d8f" stroke="#2a9d8f"/>
+    <rect x="672" y="100" width="198" height="108" rx="18" fill="#e76f51" stroke="#e76f51"/>
+  </g>
+  <g font-family="'Atkinson Hyperlegible Next',Arial,sans-serif" fill="#243746" text-anchor="middle" font-size="32" font-weight="700">
+    <text x="129" y="145">DNA <tspan x="129" dy="39">sequence</tspan></text>
+    <text x="343" y="145">RNA <tspan x="343" dy="39">expression</tspan></text>
+    <text x="557" y="145">Protein <tspan x="557" dy="39">products</tspan></text>
+    <text x="771" y="145">Patient <tspan x="771" dy="39">context</tspan></text>
+    <rect x="265" y="327" width="370" height="93" rx="18" fill="#edf3f7" stroke="#17324d" stroke-width="3"/>
+    <text x="450" y="385" font-size="34">Interpretation</text>
+  </g>
+  <g fill="none" stroke="#17324d" stroke-width="3.5" stroke-linecap="round" marker-end="url(#a)">
+    <path d="M129 221L321 315"/>
+    <path d="M343 221L407 315"/>
+    <path d="M557 221L493 315"/>
+    <path d="M771 221L579 315"/>
+  </g>
+</svg>

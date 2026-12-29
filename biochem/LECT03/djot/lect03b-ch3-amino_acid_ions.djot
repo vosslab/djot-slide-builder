@@ -34,10 +34,10 @@ color-theme: biochemistry
 
 @right
 
-- [*COOH*]{color=red} &#8212; pK~a~ = 2.34
-- [remove H]{color=#1E6A39}
-- [*NH~2~*]{color=blue} &#8212; pK~a~ = 9.69
-- [add H^+^]{color=#EA7500}
+- [*COOH/COO^&#8722;^*]{color=red}, pK~a~&#8201;=&#8201;2.34
+- [remove H^+^ from COOH]{color=#1E6A39}
+- [*NH~3~^+^/NH~2~*]{color=blue}, pK~a~&#8201;=&#8201;9.69
+- [add H^+^ to NH~2~]{color=#9D4D00}
 
 === layout: one-panel
 
@@ -242,7 +242,7 @@ $$\frac{[\mathrm{COO}^-]}{[\mathrm{COOH}]} = 10^{4.8} \approx 63{,}096:1$$
 
 @left
 
-![Slide image 15](assets/lect03b-ch3-amino_acid_ions/image_015.drawn.svg)
+![Histidine is drawn with COOH, an NH&#x2082; group and an imidazole ring bearing one N-H. The three groups have no formal charge in this drawing.](assets/lect03b-ch3-amino_acid_ions/image_015.drawn.svg)
 
 @right
 
@@ -268,10 +268,10 @@ $$\frac{[\mathrm{COO}^-]}{[\mathrm{COOH}]} = 10^{4.8} \approx 63{,}096:1$$
 
 @right
 
-- [*COOH*]{color=red} &#8212; pK~a~ = 2.34
-- [remove H]{color=#1E6A39}
-- [*NH~2~*]{color=blue} &#8212; pK~a~ = 9.69
-- [add H^+^]{color=#EA7500}
+- [*COOH/COO^&#8722;^*]{color=red}, pK~a~&#8201;=&#8201;2.34
+- [remove H^+^ from COOH]{color=#1E6A39}
+- [*NH~3~^+^/NH~2~*]{color=blue}, pK~a~&#8201;=&#8201;9.69
+- [add H^+^ to NH~2~]{color=#9D4D00}
 
 === layout: one-panel
 
@@ -307,7 +307,7 @@ $$\frac{[\mathrm{COO}^-]}{[\mathrm{COOH}]} = 10^{4.8} \approx 63{,}096:1$$
 
 @left
 
-![Slide image 15](assets/lect03b-ch3-amino_acid_ions/image_015.drawn.svg)
+![Histidine is drawn with COOH, an NH&#x2082; group and an imidazole ring bearing one N-H. The three groups have no formal charge in this drawing.](assets/lect03b-ch3-amino_acid_ions/image_015.drawn.svg)
 
 @right
 
@@ -385,7 +385,7 @@ hidden: true
 # *Histidine Answer Slides*
 
 @body
-
+- Both exercises cover four pH ranges. Compare pH 1, 4, 7, and 10.
 - [https\://docs.google.com/presentation/d/1bR8ruGfU19e2uB7n6rRdh9ZuO8ZWyjlrW18Awxq4A4c/edit?usp=sharing](https://docs.google.com/presentation/d/1bR8ruGfU19e2uB7n6rRdh9ZuO8ZWyjlrW18Awxq4A4c/edit?usp=sharing)
 
 === layout: one-panel
@@ -394,7 +394,7 @@ hidden: true
 
 @body
 
-![Slide image 16](assets/lect03b-ch3-amino_acid_ions/image_016.drawn.svg)
+![Histidine at pH 1 has a neutral COOH group, a positive NH&#x2083;&#x207A; group and a positive imidazole ring. Net charge +2.](assets/lect03b-ch3-amino_acid_ions/image_016.drawn.svg)
 
 === layout: one-panel
 
@@ -402,7 +402,7 @@ hidden: true
 
 @body
 
-![Slide image 17](assets/lect03b-ch3-amino_acid_ions/image_017.drawn.svg)
+![Histidine at pH 4 has a negative carboxylate, a positive NH&#x2083;&#x207A; group and a positive imidazole ring. Net charge +1.](assets/lect03b-ch3-amino_acid_ions/image_017.drawn.svg)
 
 === layout: one-panel
 
@@ -410,7 +410,7 @@ hidden: true
 
 @body
 
-![Slide image 18](assets/lect03b-ch3-amino_acid_ions/image_018.drawn.svg)
+![Histidine at pH 7 has a negative carboxylate, a positive NH&#x2083;&#x207A; group and a neutral imidazole ring. Net charge 0.](assets/lect03b-ch3-amino_acid_ions/image_018.drawn.svg)
 
 === layout: one-panel
 
@@ -418,7 +418,7 @@ hidden: true
 
 @body
 
-![Slide image 19](assets/lect03b-ch3-amino_acid_ions/image_019.drawn.svg)
+![Histidine at pH 10 has a negative carboxylate, a neutral NH&#x2082; group and a neutral imidazole ring. Net charge -1.](assets/lect03b-ch3-amino_acid_ions/image_019.drawn.svg)
 
 === layout: one-panel
 

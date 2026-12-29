@@ -2,7 +2,7 @@
   <title id="title">Two reaction paths with equal endpoints</title>
   <desc id="desc">On the same axes, both paths start at the same reactant level and finish at the same lower product level. Path A crosses a higher peak than Path B.</desc>
   <style>
-    text { font-family: Arial, sans-serif; fill: #162a3c; font-size: 27px }
+    text { font-family: "Atkinson Hyperlegible Next", Arial, sans-serif; fill: #162a3c; font-size: 27px }
     .label { font-weight: bold }
     .axis { fill: none; stroke: #162a3c; stroke-width: 3 }
     .guide { fill: none; stroke: #718292; stroke-width: 2; stroke-dasharray: 6 6 }

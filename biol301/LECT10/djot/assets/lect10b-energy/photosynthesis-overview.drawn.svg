@@ -1,9 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 370" role="img" aria-labelledby="title desc"><title id="title">Light energy builds organic molecules</title><desc id="desc">Light reactions provide energy carriers used by carbon fixation to build sugars from carbon dioxide; the diagram is schematic.</desc><defs>
-<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#087f8c"/></marker>
-<marker id="heat" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#b84731"/></marker>
-<style>text{font-family:Arial,sans-serif;fill:#192b3a}.label{font-size:30px;font-weight:700}.body{font-size:25px}.small{font-size:21px}.center{text-anchor:middle}.line{fill:none;stroke:#263746;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.flow{fill:none;stroke:#087f8c;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arr)}.heat{fill:none;stroke:#b84731;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#heat)}.teal{fill:#d8f0ee;stroke:#087f8c;stroke-width:4}.gold{fill:#fff0c9;stroke:#bd7312;stroke-width:4}.blue{fill:#e0eafa;stroke:#496f9d;stroke-width:4}.coral{fill:#ffe1d8;stroke:#b84731;stroke-width:4}</style>
-</defs>
-<circle cx="115" cy="105" r="45" class="gold"/><path class="heat" d="M160 110H245"/><text class="label center" x="115" y="180">light</text>
-<rect class="blue" x="270" y="68" width="245" height="110" rx="20"/><text class="label center" x="392" y="112">light reactions</text><text class="body center" x="392" y="151">ATP + NADPH</text>
-<path class="flow" d="M525 123H625"/><rect class="teal" x="648" y="68" width="255" height="110" rx="20"/><text class="label center" x="775" y="112">carbon fixation</text><text class="body center" x="775" y="151">CO&#8322; &#8594; sugar</text>
-<text class="body center" x="392" y="264">H&#8322;O &#8594; O&#8322;</text><text class="body center" x="775" y="264">sugar stores energy</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="773" height="487" viewBox="0 0 773 487" role="img" aria-labelledby="title desc">
+  <title id="title">Light energy builds organic molecules</title>
+  <desc id="desc">Light enters the light reactions. Those reactions use water, release oxygen, and supply ATP and NADPH. Carbon fixation uses ATP and NADPH and converts carbon dioxide into products that can be used to make sugars.</desc>
+  <defs>
+<marker id="blue-tip" viewBox="0 0 14 14" markerWidth="18" markerHeight="18" orient="auto" refX="13" refY="7" markerUnits="userSpaceOnUse"><path d="M1 1L13 7L1 13Z" fill="#2e628c"/></marker>
+<marker id="teal-tip" viewBox="0 0 14 14" markerWidth="18" markerHeight="18" orient="auto" refX="13" refY="7" markerUnits="userSpaceOnUse"><path d="M1 1L13 7L1 13Z" fill="#087a76"/></marker>
+<marker id="gold-tip" viewBox="0 0 14 14" markerWidth="18" markerHeight="18" orient="auto" refX="13" refY="7" markerUnits="userSpaceOnUse"><path d="M1 1L13 7L1 13Z" fill="#985709"/></marker>
+  </defs>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#183249">
+  <g id="light-reactions">
+  <circle cx="111" cy="104" r="27" fill="#faecd4" stroke="#985709" stroke-width="3"/>
+  <path d="M111 63v-12m0 106v-12m41-41h12M58 104h12m70-29 9-9m-76 76 9-9m58 0 9 9m-76-76 9 9" fill="none" stroke="#985709" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="111" y="190" font-size="25" font-weight="700" text-anchor="middle" fill="#985709">Light</text>
+  <path d="M168 104H245" fill="none" stroke="#985709" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gold-tip)"/>
+  <rect x="247" y="67" width="265" height="74" rx="14" fill="#e9f4f8" stroke="#2e628c" stroke-width="2"/>
+  <text x="379.5" y="115.88" font-size="33" font-weight="700" text-anchor="middle" fill="#183249">Light reactions</text>
+  <text x="105" y="233" font-size="25" font-weight="700" text-anchor="middle" fill="#2e628c">H&#8322;O in</text>
+  <path d="M152 226H264Q279 226 279 210V143" fill="none" stroke="#2e628c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue-tip)"/>
+  <path d="M477 143v67q0 16 16 16h116" fill="none" stroke="#2e628c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue-tip)"/>
+  <text x="655" y="233" font-size="25" font-weight="700" text-anchor="middle" fill="#2e628c">O&#8322; out</text>
+  </g>
+  <g id="carbon-fixation">
+  <path d="M380 143v54" fill="none" stroke="#087a76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M380 264v52" fill="none" stroke="#087a76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-tip)"/>
+  <text x="380" y="236" font-size="27" font-weight="700" text-anchor="middle" fill="#087a76">ATP + NADPH</text>
+  <rect x="247" y="318" width="265" height="74" rx="14" fill="#dff0eb" stroke="#087a76" stroke-width="2"/>
+  <text x="379.5" y="366.88" font-size="33" font-weight="700" text-anchor="middle" fill="#183249">Carbon fixation</text>
+  <text x="118" y="364" font-size="25" font-weight="700" text-anchor="middle" fill="#2e628c">CO&#8322; in</text>
+  <path d="M160 355H245" fill="none" stroke="#2e628c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue-tip)"/>
+  <path d="M514 355H606" fill="none" stroke="#2e628c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue-tip)"/>
+  <text x="669" y="350" font-size="29" font-weight="700" text-anchor="middle" fill="#2e628c">Sugar</text>
+  <text x="669" y="382" font-size="22" font-weight="400" text-anchor="middle" fill="#2e628c">building blocks</text>
+  </g>
+</g>
+</svg>

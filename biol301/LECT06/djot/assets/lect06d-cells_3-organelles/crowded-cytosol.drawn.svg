@@ -145,16 +145,19 @@
 <g transform="translate(1103 638) rotate(-10) scale(0.96)" fill="#715b7c" stroke="#3e4558" stroke-width="1.5"><path d="M-15 1 C-16-8-9-14 0-13 C7-12 11-7 11 0 C8 6 2 8-5 7 C-10 7-14 5-15 1Z"/><path d="M-5 4 C-5-3 0-8 6-8 C13-8 18-3 17 4 C16 11 10 14 4 13 C-2 12-5 9-5 4Z"/></g>
 <g id="labels" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="34" font-weight="600" fill="#183247">
 <g id="label-leaders" fill="none" stroke="#183247" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-<path d="M183 169 L230 215"/>
+<path d="M122 170 V216"/>
+<circle cx="122" cy="216" r="4" fill="#183247"/>
 <path d="M604 245 L607 282"/>
-<path d="M386 385 L399 414"/>
-<path d="M777 500 L800 455"/>
+<path d="M473 369 L507 379"/>
+<circle cx="507" cy="379" r="4" fill="#183247"/>
+<path d="M787 493 L805 417"/>
+<circle cx="805" cy="417" r="4" fill="#183247"/>
 <path d="M1007 371 L1010 451"/>
 </g>
 <g id="label-backing" fill="#fffdf7" fill-opacity="0.97" stroke="#183247" stroke-opacity="0.2" stroke-width="2">
 <rect x="66" y="119" width="158" height="54" rx="16"/>
 <rect x="508" y="206" width="183" height="54" rx="16"/>
-<rect x="294" y="332" width="164" height="54" rx="16"/>
+<rect x="294" y="332" width="183" height="54" rx="16"/>
 <rect x="680" y="486" width="190" height="54" rx="16"/>
 <rect x="890" y="316" width="244" height="54" rx="16"/>
 </g>

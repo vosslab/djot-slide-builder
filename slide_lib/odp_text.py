@@ -263,9 +263,13 @@ def _write_inlines(parent: lxml.etree._Element,
 		paragraph: slide_lib.layout_content.TextParagraph, slide_index: int,
 		object_index: int, paragraph_index: int,
 		registry: TableStyleRegistry | None = None) -> None:
-	"""Write styled text, explicit line breaks, and hyperlink semantics."""
+	"""Write styled text, line breaks, and hyperlink semantics."""
 	for inline_index, inline in enumerate(paragraph.inlines):
 		if isinstance(inline, slide_lib.layout_content.LineBreak):
+			if inline.automatic:
+				# Impress can wrap terminal ASCII space spans before the generated break.
+				while len(parent) and parent[-1].text == " ":
+					parent.remove(parent[-1])
 			lxml.etree.SubElement(parent, _qname(TEXT_NS, "line-break"))
 			continue
 		style_name = (f"DjotText{slide_index + 1}_{object_index + 1}_"

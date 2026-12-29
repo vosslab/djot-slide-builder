@@ -1,1 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="699" height="412" viewBox="121 55 699 412" role="img" aria-labelledby="title desc"><title id="title">Junction classes across an epithelial cell</title><desc id="desc">A vertical section compares tight junctions, adherens junctions, desmosomes and gap junctions along the side of adjacent animal epithelial cells, plus a hemidesmosome anchoring the basal surface to extracellular matrix.</desc><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#28566b" /></marker></defs><g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#172B3A" stroke-linecap="round" stroke-linejoin="round"><rect x="134" y="66" width="256" height="330" rx="20" fill="#EDF4F5" stroke="#7893a0" stroke-width="3" /><rect x="430" y="66" width="256" height="330" rx="20" fill="#EDF4F5" stroke="#7893a0" stroke-width="3" /><path d="M390 83V396M430 83V396" stroke="#245B78" stroke-width="6" /><text x="262" y="94" text-anchor="middle" font-size="17" stroke="none">cell A</text><text x="558" y="94" text-anchor="middle" font-size="17" stroke="none">cell B</text><g stroke="#c65b49" stroke-width="8"><path d="M383 116h54M383 126h54" /></g><text x="650" y="123" font-size="16" stroke="none">tight junction</text><path d="M644 127L441 124" stroke="#28566b" stroke-width="1.7" marker-end="url(#a)" /><g fill="#d9b87c" stroke="#96682a" stroke-width="2"><rect x="383" y="170" width="54" height="15" rx="7" /></g><g stroke="#a56a33" stroke-width="4"><path d="M175 177H382M438 177H646" /></g><text x="650" y="177" font-size="16" stroke="none">adherens junction</text><path d="M644 181L442 178" stroke="#28566b" stroke-width="1.7" marker-end="url(#a)" /><g fill="#d4b9df" stroke="#75527f" stroke-width="3"><rect x="381" y="221" width="58" height="32" rx="8" /></g><g stroke="#a56a33" stroke-width="5" fill="none"><path d="M194 237C270 237 330 232 380 232M194 246C270 246 330 242 380 242M440 232C495 232 550 237 627 237M440 242C495 242 550 246 627 246" /></g><text x="650" y="241" font-size="16" stroke="none">desmosome</text><path d="M644 245L442 239" stroke="#28566b" stroke-width="1.7" marker-end="url(#a)" /><g fill="#d9eef0" stroke="#2f7892" stroke-width="3"><rect x="382" y="296" width="56" height="35" rx="14" /></g><path d="M391 313H429" stroke="#2f7892" stroke-width="8" /><text x="650" y="316" font-size="16" stroke="none">gap junction</text><path d="M644 319L441 313" stroke="#28566b" stroke-width="1.7" marker-end="url(#a)" /><path d="M133 416H687V454H133Z" fill="#e8ddc7" stroke="#a68a62" stroke-width="3" /><g fill="#d4b9df" stroke="#75527f" stroke-width="3"><path d="M256 397h36v28h-36z" /></g><path d="M274 425V442" stroke="#75527f" stroke-width="6" /><text x="650" y="438" font-size="16" stroke="none">hemidesmosome</text><path d="M644 435L297 416" stroke="#28566b" stroke-width="1.7" marker-end="url(#a)" /></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="559" height="329" viewBox="0 0 559 329" role="img" aria-labelledby="title desc">
+  <title id="title">Junction classes across an epithelial cell</title>
+  <desc id="desc">A vertical section compares tight junctions, adherens junctions, desmosomes and gap junctions along the side of adjacent animal epithelial cells, plus a hemidesmosome anchoring the basal surface to extracellular matrix. Schematic.</desc>
+  <g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" fill="#172b3a" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#edf4f5" stroke="#547184" stroke-width="2.4">
+      <path d="M20 32Q20 19 33 19H146Q159 19 159 32V38Q159 47 168 55Q159 65 159 77V274H20Z"/>
+      <path d="M335 32Q335 19 322 19H205Q192 19 192 32V38Q192 47 183 55Q192 65 192 77V274H335Z"/>
+    </g>
+    <g text-anchor="middle" font-size="18">
+      <text x="91" y="45">Cell A</text>
+      <text x="262" y="45">Cell B</text>
+    </g>
+    <path d="M162 52H189M162 58H189" stroke="#af493a" stroke-width="4.5"/>
+    <g fill="none" stroke="#9a622c" stroke-width="3.6">
+      <path d="M61 91Q102 106 150 106M201 106Q255 106 298 91"/>
+      <path d="M59 150C102 150 113 156 151 157M59 183C102 183 113 167 151 167"/>
+      <path d="M199 157C236 156 254 145 297 145M199 167C236 167 258 181 297 181"/>
+      <path d="M56 234Q76 259 94 270M112 239Q111 258 102 270"/>
+    </g>
+    <path d="M154 100H197V112H154Z" fill="#e8be7c" stroke="#9a622c" stroke-width="2.4"/>
+    <path d="M160 153H192M160 161H192M160 169H192" stroke="#75527f" stroke-width="2.5"/>
+    <g fill="#d4b9df" stroke="#75527f" stroke-width="2.4">
+      <rect x="149" y="148" width="12" height="27" rx="3"/>
+      <rect x="190" y="148" width="12" height="27" rx="3"/>
+    </g>
+    <path d="M148 212L159 207L175 211L192 207L203 212V225L192 230L175 226L159 230L148 225Z" fill="#a1d4dc" stroke="#2b697c" stroke-width="2.5"/>
+    <path d="M147 216H204V221H147Z" fill="#edf4f5"/>
+    <path d="M20 274H335V316H20Z" fill="#e8ddc7" stroke="#a68a62" stroke-width="2"/>
+    <path d="M97 274V296" stroke="#75527f" stroke-width="5"/>
+    <rect x="82" y="266" width="30" height="13" rx="3" fill="#d4b9df" stroke="#75527f" stroke-width="2.4"/>
+    <text x="239" y="310" text-anchor="middle" font-size="17">Extracellular matrix</text>
+    <path d="M190 56H359M198 111H359M203 161H359M205 219H359M113 279L125 285H359" fill="none" stroke="#4d687a" stroke-width="1.5"/>
+    <g font-size="21" font-weight="700">
+      <text x="369" y="63">Tight junction</text>
+      <text x="369" y="118">Adherens junction</text>
+      <text x="369" y="168">Desmosome</text>
+      <text x="369" y="226">Gap junction</text>
+      <text x="369" y="292">Hemidesmosome</text>
+    </g>
+  </g>
+</svg>

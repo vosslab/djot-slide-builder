@@ -1,44 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 360" role="img" aria-labelledby="title desc">
-  <title id="title">Summary of gene-expression regulation</title>
-  <desc id="desc">A schematic sequence links chromatin accessibility, transcription, RNA processing, mRNA degradation or translation, protein processing, and protein degradation.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="394" viewBox="0 0 1000 394" role="img" aria-labelledby="title desc">
+  <title id="title">Stages of gene-expression regulation</title>
+  <desc id="desc">Chromatin access affects transcription, and RNA processing yields mature mRNA. Two paths show the possible fates of mRNA. The decay path ends when the RNA is broken down. The translation path makes a protein that can be processed and later degraded. Translation and mRNA decay can both occur over the lifetime of a transcript.</desc>
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="14" viewBox="0 0 13 14" refX="11" refY="7" orient="auto">
+      <path d="M0 0L13 7L0 14Z" fill="#425763"/>
     </marker>
   </defs>
-  <rect width="1120" height="360" rx="22" fill="#ffffff"/>
-  <text x="560" y="42" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#172554">Gene-expression output can be regulated at several stages</text>
-  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#172554">
-    <rect x="22" y="92" width="158" height="170" rx="18" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
-    <text x="101" y="132" font-size="23" font-weight="700">Chromatin</text>
-    <text x="101" y="161" font-size="23" font-weight="700">access</text>
-    <text x="101" y="208" font-size="21" fill="#475569">DNA available?</text>
-    <rect x="207" y="92" width="158" height="170" rx="18" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
-    <text x="286" y="145" font-size="23" font-weight="700">Transcription</text>
-    <text x="286" y="224" font-size="21" fill="#475569">DNA to pre-mRNA</text>
-    <rect x="392" y="92" width="158" height="170" rx="18" fill="#ecfeff" stroke="#0891b2" stroke-width="3"/>
-    <text x="471" y="139" font-size="23" font-weight="700">RNA</text>
-    <text x="471" y="168" font-size="23" font-weight="700">processing</text>
-    <text x="471" y="224" font-size="21" fill="#475569">mature mRNA</text>
-    <rect x="577" y="92" width="158" height="170" rx="18" fill="#fff7ed" stroke="#ea580c" stroke-width="3"/>
-    <text x="656" y="139" font-size="23" font-weight="700">mRNA fate</text>
-    <text x="656" y="214" font-size="21" fill="#475569">translation</text>
-    <text x="656" y="241" font-size="21" fill="#475569">or decay</text>
-    <rect x="762" y="92" width="158" height="170" rx="18" fill="#f0fdf4" stroke="#16a34a" stroke-width="3"/>
-    <text x="841" y="139" font-size="23" font-weight="700">Protein</text>
-    <text x="841" y="168" font-size="23" font-weight="700">processing</text>
-    <text x="841" y="224" font-size="21" fill="#475569">activity / location</text>
-    <rect x="947" y="92" width="151" height="170" rx="18" fill="#f8fafc" stroke="#64748b" stroke-width="3"/>
-    <text x="1022" y="139" font-size="23" font-weight="700">Protein</text>
-    <text x="1022" y="168" font-size="23" font-weight="700">degradation</text>
-    <text x="1022" y="224" font-size="21" fill="#475569">protein amount</text>
+  <style>
+    text { font-family: "Atkinson Hyperlegible Next", Arial, sans-serif; text-anchor: middle; fill: #173343; }
+    .stage { font-size: 27px; font-weight: 700; }
+    .detail { font-size: 24px; }
+    .card { stroke-width: 2.4; }
+  </style>
+  <g id="chromatin-access">
+    <rect class="card" x="20" y="22" width="274" height="101" rx="14" fill="#e1ecf4" stroke="#246280"/>
+    <text class="stage" x="157" y="66" style="fill:#246280">Chromatin access</text>
+    <text class="detail" x="157" y="96">DNA available?</text>
   </g>
-  <g fill="none" stroke="#334155" stroke-width="5" marker-end="url(#arrow)">
-    <path d="M185 177 H197"/>
-    <path d="M370 177 H382"/>
-    <path d="M555 177 H567"/>
-    <path d="M740 177 H752"/>
-    <path d="M925 177 H937"/>
+  <g id="transcription">
+    <rect class="card" x="340" y="22" width="274" height="101" rx="14" fill="#ddecea" stroke="#176e70"/>
+    <text class="stage" x="477" y="66" style="fill:#176e70">Transcription</text>
+    <text class="detail" x="477" y="96">DNA &#8594; pre-mRNA</text>
   </g>
-  <text x="560" y="314" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#475569">A schematic overview: not every gene is regulated at every stage.</text>
+  <g id="rna-processing">
+    <rect class="card" x="660" y="22" width="274" height="101" rx="14" fill="#e9e0f1" stroke="#60407a"/>
+    <text class="stage" x="797" y="66" style="fill:#60407a">RNA processing</text>
+    <text class="detail" x="797" y="96">Mature mRNA</text>
+  </g>
+  <g id="mrna-fate">
+    <rect x="653" y="148" width="288" height="229" rx="17" fill="#f0f3f5"/>
+    <text class="stage" x="797" y="184">mRNA fate</text>
+    <g id="mrna-decay">
+      <rect class="card" x="660" y="198" width="274" height="72" rx="12" fill="#f1dcd7" stroke="#9b4947"/>
+      <text class="stage" x="797" y="228" style="fill:#9b4947">mRNA decay</text>
+      <text class="detail" x="797" y="254">RNA broken down</text>
+    </g>
+    <g id="translation">
+      <rect class="card" x="660" y="284" width="274" height="81" rx="12" fill="#f8ecd3" stroke="#986300"/>
+      <text class="stage" x="797" y="318" style="fill:#805300">Translation</text>
+      <text class="detail" x="797" y="347">mRNA &#8594; protein</text>
+    </g>
+  </g>
+  <g id="protein-processing">
+    <rect class="card" x="340" y="284" width="274" height="81" rx="12" fill="#dbece8" stroke="#176e70"/>
+    <text class="stage" x="477" y="318" style="fill:#176e70">Protein processing</text>
+    <text class="detail" x="477" y="347">Activity and location</text>
+  </g>
+  <g id="protein-degradation">
+    <rect class="card" x="20" y="284" width="274" height="81" rx="12" fill="#f1dcd7" stroke="#9b4947"/>
+    <text class="stage" x="157" y="318" style="fill:#9b4947">Protein degradation</text>
+    <text class="detail" x="157" y="347">Protein amount</text>
+  </g>
+  <g fill="none" stroke="#425763" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M298 72.5H336" marker-end="url(#arrow)"/>
+    <path d="M618 72.5H656" marker-end="url(#arrow)"/>
+    <path d="M938 72.5H972V324.5"/>
+    <path id="to-mrna-decay" d="M972 234H938" marker-end="url(#arrow)"/>
+    <path id="to-translation" d="M972 324.5H938" marker-end="url(#arrow)"/>
+    <circle cx="972" cy="234" r="4.5" fill="#425763" stroke="none"/>
+    <path id="to-protein-processing" d="M656 324.5H618" marker-end="url(#arrow)"/>
+    <path d="M336 324.5H298" marker-end="url(#arrow)"/>
+  </g>
 </svg>

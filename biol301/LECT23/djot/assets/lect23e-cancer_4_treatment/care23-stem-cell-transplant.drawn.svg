@@ -1,1 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="934" height="388" viewBox="135 172 934 388"><title>Blood-forming stem cell transplant process schematic</title><text x="230" y="545" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#243746" text-anchor="middle">donor cells</text><text x="600" y="545" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#243746" text-anchor="middle">infusion</text><text x="970" y="545" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#243746" text-anchor="middle">recipient marrow</text><circle cx="190" cy="220" r="23" fill="#c85b55" stroke="white" stroke-width="3"/><circle cx="250" cy="270" r="23" fill="#3978a8" stroke="white" stroke-width="3"/><circle cx="205" cy="335" r="23" fill="#168c91" stroke="white" stroke-width="3"/><circle cx="270" cy="390" r="23" fill="#df9a37" stroke="white" stroke-width="3"/><circle cx="170" cy="430" r="23" fill="#c85b55" stroke="white" stroke-width="3"/><circle cx="240" cy="460" r="23" fill="#3978a8" stroke="white" stroke-width="3"/><line x1="320" y1="330" x2="500" y2="330" stroke="#718493" stroke-width="6" stroke-linecap="round"/><path d="M485 316 l20 14 -20 14" fill="none" stroke="#718493" stroke-width="6"/><path d="M550 185 h100 v35 l24 27 v165 h-148 v-165 l24-27Z" fill="#eef5f6" stroke="#3978a8" stroke-width="6"/><path d="M545 330 h110 v82 h-110Z" fill="#82cbb9"/><path d="M600 412 v70" stroke="#168c91" stroke-width="7"/><line x1="700" y1="330" x2="850" y2="330" stroke="#718493" stroke-width="6" stroke-linecap="round"/><path d="M835 316 l20 14 -20 14" fill="none" stroke="#718493" stroke-width="6"/><circle cx="920" cy="230" r="20" fill="#c85b55" stroke="white" stroke-width="3"/><circle cx="1000" cy="270" r="20" fill="#3978a8" stroke="white" stroke-width="3"/><circle cx="940" cy="340" r="20" fill="#168c91" stroke="white" stroke-width="3"/><circle cx="1010" cy="400" r="20" fill="#df9a37" stroke="white" stroke-width="3"/><circle cx="920" cy="450" r="20" fill="#c85b55" stroke="white" stroke-width="3"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
+<title id="title">Blood stem cell infusion and engraftment</title>
+<desc id="desc">A seated adult receives donor blood-forming stem cells through an IV in the forearm. The enlarged cutaway of the upper femur shows donor cells settling in the red marrow.</desc>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+      <g id="donor-cell">
+        <circle r="8" fill="#c8f2f0" stroke="#216e75" stroke-width="1.8"/>
+        <path d="M-4 -2 Q-3 -6 1 -5 Q6 -4 5 1 Q4 5 0 5 Q-5 5 -4 -2Z" fill="#437b93"/>
+      </g>
+    </defs>
+    <g id="infusion-pole" stroke="#66828e" stroke-width="4" fill="none">
+      <path d="M132 302 V54 Q132 35 147 35 H181 Q192 35 191 42 Q191 49 185 49"/>
+      <path d="M132 296 L101 310 M132 296 L160 310 M132 296 V315"/>
+      <path d="M101 310 H106 M156 311 H161 M130 315 H135" stroke="#405563" stroke-width="7"/>
+    </g>
+    <g id="cell-bag" stroke="#527c80" stroke-width="2.6">
+      <path d="M178 55 Q178 45 185 45 Q192 45 193 55 L204 61 Q216 62 215 73 L212 120 Q210 128 200 132 L193 136 L190 145 H180 L178 136 Q160 130 157 123 L155 76 Q154 65 166 61Z" fill="#eef7f3"/>
+      <ellipse cx="185.5" cy="52" rx="3" ry="2.8" fill="#fff" stroke-width="1"/>
+      <path d="M159 86 Q173 84 185 86 Q199 88 211 85 L209 120 Q205 127 192 130 L177 130 Q169 128 161 122Z" fill="#eac5ad" stroke="none"/>
+      <use href="#donor-cell" x="172" y="99"/><use href="#donor-cell" x="197" y="102"/><use href="#donor-cell" x="183" y="118"/>
+      <path d="M179 145 H191 L190 158 Q188 163 185 163 Q181 163 180 159Z" fill="#dbece7"/>
+    </g>
+    <g id="chair" stroke="#475f6c" stroke-width="3">
+      <path d="M375 233 L389 291 H477 L465 234Z" fill="#b4c6cd"/>
+      <path d="M373 287 H486 Q494 287 496 295 L497 301 H366 L366 294 Q367 287 373 287Z" fill="#8ca6b0"/>
+      <circle cx="377" cy="304" r="8" fill="#536b77"/><circle cx="487" cy="304" r="8" fill="#536b77"/>
+      <path d="M347 204 Q345 198 352 195 L427 198 L483 76 Q486 69 497 71 L514 78 Q522 81 520 90 L478 216 Q473 234 460 239 L375 240 Q354 239 346 225Z" fill="#b1c9cf"/>
+      <path transform="translate(-6 0)" d="M480 76 Q485 65 496 70 L507 75 Q513 77 511 85 L473 185 Q469 194 461 190 L448 183 Q443 180 447 171Z" fill="#daeaeb"/>
+      <path d="M349 205 Q351 198 360 198 L447 203 Q461 205 462 215 Q462 223 449 225 H365 Q354 225 349 218Z" fill="#dbe8e7"/>
+      <path d="M245 289 L344 289 L365 294 L349 299 H245Z M272 309 L335 309 L358 302 L359 308 L337 315 H272Z" fill="#a9bdc6"/>
+      <path d="M337 309 L393 237" fill="none" stroke-width="6"/>
+    </g>
+    <g id="recipient" stroke-width="2.8">
+      <path d="M418 190 Q394 186 370 190 L339 195 Q327 197 319 207 L292 246 L270 275 Q274 282 288 285 L300 276 L327 244 L354 222 Q381 228 413 225 Q434 223 442 212 L444 201Z" fill="#526675" stroke="#344955"/>
+      <path d="M271 274 Q279 279 290 280 L283 288 L266 287 L259 282Z" fill="#dcc8ba" stroke="#765f57"/>
+      <path d="M265 280 Q268 284 281 284 L283 290 Q280 294 272 294 L245 293 Q239 291 242 287 L255 285Z" fill="#476575" stroke="#344955"/>
+      <path d="M405 184 Q421 183 443 192 Q453 199 448 209 Q441 220 423 222 L360 220 Q350 236 343 252 L327 290 L305 285 L318 242 Q322 222 332 201 Q335 191 349 189 L385 185Z" fill="#879aaa" stroke="#344955"/>
+      <path d="M359 205 L347 213 M315 279 L326 283" fill="none" stroke="#536b7a" stroke-width="1.7"/>
+      <path d="M308 285 L326 287 L321 299 L302 298Z" fill="#dfcbbd" stroke="#795f55"/>
+      <path d="M303 292 Q307 298 320 293 L323 302 Q322 306 316 308 H281 Q273 307 276 301 Q279 298 289 298Z" fill="#557587" stroke="#344955"/>
+      <path d="M275 305 Q284 308 320 305" fill="none" stroke="#d4e0dd" stroke-width="2"/>
+      <path d="M434 74 Q438 85 434 96 L422 106 L448 121 L468 98 Q452 94 454 78Z" fill="#bb8064" stroke="#704f43"/>
+      <path d="M425 44 Q440 34 455 43 Q470 51 466 66 Q464 76 455 83 Q450 91 441 92 L434 86 Q424 85 424 80 L423 76 L419 75 L420 70 L415 69 Q412 68 417 63 L421 57Z" fill="#d8a181" stroke="#735043"/>
+      <path d="M421 53 Q417 46 423 38 Q429 29 442 31 Q446 28 452 32 Q466 32 470 44 Q477 49 472 57 Q475 64 468 70 Q468 77 459 80 L454 77 Q459 74 458 68 Q457 62 452 65 L447 70 L445 57 Q442 52 440 48 Q432 53 421 53Z" fill="#50434a" stroke="#4c3c41"/>
+      <path d="M422 60 Q426 58 429 60 M423 62 L426 62 M421 73 L427 73 M453 69 Q456 67 455 72" fill="none" stroke="#744d41" stroke-width="1.6"/>
+      <path d="M439 94 Q444 101 451 101 L457 95 Q469 97 473 104 Q478 114 471 131 L449 183 L447 199 Q432 204 415 198 L390 193 Q400 179 402 160 L404 132 Q407 112 422 104Z" fill="#a4d2cb" stroke="#376466"/>
+      <path d="M433 100 Q438 112 450 107 M452 146 Q442 154 440 163 M404 181 Q411 184 416 185" fill="none" stroke="#6c9994" stroke-width="1.8"/>
+      <path d="M414 119 Q417 105 432 107 Q445 110 444 122 L435 146 L413 140Z" fill="#90beb6" stroke="#376466"/>
+      <path d="M415 139 L434 145 L424 166 Q421 174 410 176 L367 177 Q358 177 353 180 L337 179 Q332 179 333 176 L338 172 Q330 173 330 170 Q331 167 337 166 L349 162 Q354 161 363 164 L402 160Z" fill="#d8a181" stroke="#735043"/>
+      <path d="M337 173 L348 170 M354 171 L361 168" fill="none" stroke="#9e705a" stroke-width="1.5"/>
+    </g>
+    <g id="arm-support" stroke="#4b6674" stroke-width="2.8">
+      <path d="M387 188 V213 L401 215 L403 187Z" fill="#b7cbd0"/>
+      <path d="M328 180 Q328 177 333 177 L408 177 Q417 177 419 181 L416 188 L332 188 Q326 187 328 180Z" fill="#73929f"/>
+    </g>
+    <g id="infusion-line">
+      <path d="M185 162 V194 Q185 215 207 217 Q236 220 265 201 L329 163 Q338 158 349 162 L366 167" fill="none" stroke="#25787d" stroke-width="3.7"/>
+      <path d="M362 162 L376 164 L373 173 L359 171Z" fill="#edf5ec" stroke="#55908b" stroke-width="1.6"/>
+      <path d="M354 163 L369 168" fill="none" stroke="#216d75" stroke-width="3"/>
+    </g>
+    <circle cx="429" cy="207" r="8.5" fill="none" stroke="#f3f7ec" stroke-width="3.6"/>
+    <circle cx="429" cy="207" r="8.5" fill="none" stroke="#45687a" stroke-width="2"/>
+    <path d="M438 206 L555 179 L627.5 179" fill="none" stroke="#5f7989" stroke-width="2.6" stroke-dasharray="6 5"/>
+    <g id="marrow-section" stroke-width="3">
+      <circle cx="743" cy="169" r="116" fill="#faf6ef" stroke="#68828c"/>
+      <path d="M667 123 Q664 97 683 84 Q701 70 722 80 Q742 89 743 105 Q746 116 740 131 L760 141 Q766 141 770 129 Q774 111 789 109 Q806 107 812 124 Q816 136 807 154 Q796 171 796 189 L794 269 L778 263 L768 273 L756 268 L751 207 Q749 186 735 176 L713 158 Q704 156 694 155 Q672 151 667 123Z" fill="#f1d8a6" stroke="#89694e"/>
+      <path d="M677 112 Q678 95 694 88 Q713 80 726 94 Q737 108 729 124 L724 136 Q738 143 748 151 Q760 161 771 151 Q782 143 783 128 Q785 120 793 120 Q805 123 803 135 Q803 146 793 161 Q784 174 784 196 L782 243 L768 246 L766 208 Q765 182 754 170 L716 148 Q705 145 697 146 Q679 144 676 128Z" fill="#d19483" stroke="#a56a59" stroke-width="2"/>
+      <path d="M680 106 L693 110 L701 91 M689 141 L698 128 L685 119 M714 87 L709 103 L727 110 M718 142 L730 125 M748 154 L740 163 M772 163 L782 174 L791 162 M785 134 L795 138" fill="none" stroke="#f5d5a2" stroke-width="3"/>
+      <use href="#donor-cell" x="703" y="116"/><use href="#donor-cell" x="719" y="131"/><use href="#donor-cell" x="761" y="165"/>
+      <path d="M847 285 V251 L771 172" fill="none" stroke="#486d72" stroke-width="2.2"/>
+    </g>
+    <g font-size="29" font-weight="700" fill="#203a4a">
+      <text x="22" y="29">Donor cells</text>
+      <text x="298" y="346">IV infusion</text>
+      <text x="739" y="44" text-anchor="middle">Recipient marrow</text>
+      <text x="847" y="321" text-anchor="middle" fill="#286b70">Engraftment</text>
+    </g>
+</g>
+</svg>

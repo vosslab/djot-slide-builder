@@ -1,27 +1,127 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="980" height="562" viewBox="52 48 980 562" role="img" aria-labelledby="title desc">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="980" height="562" viewBox="52 48 980 562" role="img" aria-labelledby="title desc">
   <title id="title">Nuclear envelope and nuclear pore complex</title>
-  <desc id="desc">Schematic cross-section labels the outer and inner nuclear membranes, pore complex, cytoplasmic fibrils, nuclear basket, lamina, and rough ER.</desc>
-  <defs><style>.label{font:700 27px sans-serif;fill:#17324d}.small{font:500 23px sans-serif;fill:#17324d}.leader{fill:none;stroke:#17324d;stroke-width:3}.mem{fill:none;stroke:#d8aa55;stroke-width:18;stroke-linecap:round}</style></defs>
-  <text class="label" x="72" y="87">Cytoplasm</text>
-  <text class="label" x="290" y="585">Nucleoplasm</text>
-  <path class="mem" d="M82 268C185 249 282 282 382 266M578 266C654 280 701 263 760 269" />
-  <path class="mem" d="M82 357C185 338 282 371 382 355M578 355C654 369 701 352 760 358" />
-  <path d="M85 290C184 272 282 304 382 288M578 288C654 302 701 285 760 291M85 379C184 361 282 393 382 377M578 377C654 391 701 374 760 380" fill="none" stroke="#9ac3c8" stroke-width="5" />
-  <rect x="384" y="244" width="194" height="152" rx="52" fill="#94d0d0" stroke="#28799a" stroke-width="8" />
-  <rect x="425" y="252" width="112" height="136" rx="38" fill="#f7fbfc" stroke="#28799a" stroke-width="5" />
-  <ellipse cx="480" cy="257" rx="86" ry="27" fill="#6c6792" stroke="#4f4b78" stroke-width="6" />
-  <ellipse cx="480" cy="385" rx="86" ry="27" fill="#6c6792" stroke="#4f4b78" stroke-width="6" />
-  <path d="M450 244C432 207 412 194 394 171M470 241C456 203 451 183 449 156M491 241C491 201 501 180 517 151M511 244C532 208 550 193 569 177" fill="none" stroke="#d28b47" stroke-width="9" stroke-linecap="round" />
-  <path d="M446 397C437 430 419 449 400 465M465 410C461 443 453 466 440 485M493 410C499 444 510 466 528 486M514 397C528 430 546 448 568 461" fill="none" stroke="#6c6792" stroke-width="9" stroke-linecap="round" />
-  <path d="M126 431C176 394 203 458 252 420S328 447 366 418M123 469C174 432 207 493 258 458S328 482 369 453" fill="none" stroke="#596b93" stroke-width="7" />
-  <path d="M760 269C814 249 839 286 884 268S950 250 1005 271M760 291C814 271 839 308 884 290S950 272 1005 293" class="mem" />
-  <path d="M760 358C814 338 839 375 884 357S950 339 1005 360M760 380C814 360 839 397 884 379S950 361 1005 382" fill="none" stroke="#9ac3c8" stroke-width="5" />
-  <path d="M628 169L554 227" class="leader" /><text class="label" x="638" y="159">Nuclear pore complex</text>
-  <path d="M639 210L547 203" class="leader" /><text class="small" x="650" y="218">Cytoplasmic fibrils</text>
-  <path d="M645 438L555 461" class="leader" /><text class="label" x="657" y="448">Nuclear basket</text>
-  <path d="M157 204L181 262" class="leader" /><text class="small" x="70" y="190">Outer membrane</text>
-  <path d="M180 414L199 375" class="leader" /><text class="small" x="70" y="438">Inner membrane</text>
-  <path d="M191 514L236 473" class="leader" /><text class="label" x="72" y="540">Nuclear lamina</text>
-  <path d="M844 452L839 387" class="leader" /><text class="label" x="802" y="484">Rough ER</text>
+  <desc id="desc">Cutaway, not to scale. Orange cytoplasmic fibrils and a blue nuclear basket flank a central transport channel. The outer and inner membranes meet at the pore. The outer membrane extends into rough ER, with purple ribosomes on its cytoplasmic face. The space between the membranes continues into the ER lumen. A mesh of nuclear lamina lines the inner membrane on the nucleoplasmic side.</desc>
+  <defs>
+    <style>
+      .leader { fill:none; stroke:#354b57; stroke-width:3; stroke-linecap:round; stroke-linejoin:round }
+      .membrane { fill:none; stroke:#005f63; stroke-width:10 }
+      .bilayer { fill:none; stroke:#83c8bc; stroke-width:4 }
+    </style>
+    <path id="left-boundary" d="M18 248 C110 237 208 244 301 246 C345 246 362 261 362 286 C362 310 346 328 304 329 C202 331 106 320 18 327"/>
+    <path id="right-boundary" d="M962 130 C904 118 844 119 806 150 C759 188 755 233 696 245 C668 251 622 248 602 247 C561 246 542 260 542 286 C542 312 561 327 602 328 C705 329 848 335 962 325"/>
+    <path id="er-return" d="M962 169 C911 159 875 157 842 180 C821 195 808 216 792 232 C781 243 786 251 810 251 C870 251 912 241 962 242"/>
+    <g id="ribosome" fill="#65478e" stroke="#49336c" stroke-width="1.8">
+      <path d="M-9 -3 C-11 -9 -7 -13 -1 -14 C4 -15 10 -11 10 -6 C11 -2 7 0 1 0 C-3 0 -7 0 -9 -3 Z"/>
+    </g>
+    <g id="pore-half" stroke="#244b70" stroke-linejoin="round">
+      <path d="M350 247 C365 255 372 271 371 284 C372 299 365 315 352 328 L385 335
+               C398 322 405 309 405 293 L405 276 C405 263 400 250 388 239 Z"
+            fill="#90bfce" stroke-width="4"/>
+      <path d="M370 281 C380 272 390 269 404 271 M371 295 C384 301 393 303 404 301"
+            fill="none" stroke="#51849a" stroke-width="3"/>
+      <!-- Each sectioned collar tapers around the channel; its cut faces leave the axial passage clear. -->
+      <path d="M421 212 C375 212 335 218 323 230 C309 244 330 256 379 259 L407 259
+               L407 245 C375 245 354 242 353 237 C352 231 382 225 421 225 Z"
+            fill="#577da5" stroke-width="4"/>
+      <path d="M413 217 C376 217 342 223 331 232" fill="none" stroke="#bed8e6" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M421 311 C382 311 344 316 328 325 C307 337 323 351 364 355 Q384 358 407 358
+               L407 345 C375 344 354 339 353 335 C352 330 383 325 421 325 Z"
+            fill="#52769f" stroke-width="4"/>
+      <path d="M413 316 C375 317 344 323 332 329" fill="none" stroke="#bed8e6" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <path id="fibrils" d="M339 232 C329 197 294 194 291 165
+          M365 225 C354 203 356 186 340 165 C329 152 330 142 332 135
+          M390 222 C391 195 377 177 380 153 C383 139 377 130 373 123
+          M514 222 C519 197 512 179 526 157 C535 140 531 129 533 122
+          M538 225 C548 205 548 192 562 176 C577 160 579 151 579 142
+          M565 232 C575 212 598 202 610 187 C619 176 620 163 628 157"/>
+  </defs>
+  <g transform="translate(52 48)">
+    <g id="envelope">
+      <!-- The filled lumen is continuous with the ER cisterna at right. -->
+      <path d="M18 248 C110 237 208 244 301 246 C345 246 362 261 362 286 C362 310 346 328 304 329 C202 331 106 320 18 327 Z
+               M962 130 C904 118 844 119 806 150 C759 188 755 233 696 245 C668 251 622 248 602 247
+               C561 246 542 260 542 286 C542 312 561 327 602 328 C705 329 848 335 962 325 L962 242
+               C912 241 870 251 810 251 C786 251 781 243 792 232 C808 216 821 195 842 180 C875 157 911 159 962 169 Z" fill="#e5f3ef"/>
+      <g class="membrane">
+        <use xlink:href="#left-boundary"/><use xlink:href="#right-boundary"/><use xlink:href="#er-return"/>
+      </g>
+      <g class="bilayer">
+        <use xlink:href="#left-boundary"/><use xlink:href="#right-boundary"/><use xlink:href="#er-return"/>
+      </g>
+    </g>
+
+    <g id="er-bound-ribosomes">
+      <use xlink:href="#ribosome" transform="translate(55 240) rotate(-4)"/>
+      <use xlink:href="#ribosome" transform="translate(104 237)"/>
+      <use xlink:href="#ribosome" transform="translate(235 239) rotate(3)"/>
+      <use xlink:href="#ribosome" transform="translate(275 241) rotate(3)"/>
+      <use xlink:href="#ribosome" transform="translate(668 244)"/>
+      <use xlink:href="#ribosome" transform="translate(721 231) rotate(-28)"/>
+      <use xlink:href="#ribosome" transform="translate(753 205) rotate(-50)"/>
+      <use xlink:href="#ribosome" transform="translate(783 166) rotate(-50)"/>
+      <use xlink:href="#ribosome" transform="translate(816 138) rotate(-33)"/>
+      <use xlink:href="#ribosome" transform="translate(860 122) rotate(-12)"/>
+      <use xlink:href="#ribosome" transform="translate(915 120) rotate(4)"/>
+      <use xlink:href="#ribosome" transform="translate(947 123) rotate(8)"/>
+      <use xlink:href="#ribosome" transform="translate(934 169) rotate(184)"/>
+      <use xlink:href="#ribosome" transform="translate(889 168) rotate(176)"/>
+      <use xlink:href="#ribosome" transform="translate(849 180) rotate(150)"/>
+    </g>
+
+    <g id="nuclear-lamina" fill="none" stroke="#59597c" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 342 L37 335 L58 339 L77 335 L95 342 L121 333 L141 337 L164 336 L187 344 L211 338 L232 337 L251 345 L274 338 L299 340 L318 336
+               M20 350 L44 348 L64 354 L89 348 L113 353 L136 346 L156 351 L176 350 L201 355 L225 347 L248 352 L265 354 L287 348 L312 353 L327 347
+               M37 335 L44 348 M58 339 L64 354 M95 342 L89 348 M121 333 L113 353 M141 337 L136 346 M164 336 L176 350 M187 344 L201 355 M211 338 L225 347 M251 345 L248 352 M274 338 L287 348 M299 340 L312 353"/>
+      <path d="M578 341 L599 337 L625 345 L646 339 L669 343 L689 337 L712 346 L735 340 L759 344 L779 340 L802 346 L825 339 L847 345 L870 340 L891 344 L915 335 L938 339 L959 332
+               M578 350 L603 351 L621 357 L644 349 L665 355 L691 352 L711 357 L735 352 L757 358 L782 352 L804 358 L828 351 L850 354 L872 350 L895 353 L915 345 L939 349 L959 343
+               M599 337 L603 351 M625 345 L621 357 M646 339 L644 349 M669 343 L665 355 M689 337 L691 352 M712 346 L711 357 M735 340 L735 352 M759 344 L757 358 M779 340 L782 352 M802 346 L804 358 M825 339 L828 351 M847 345 L850 354 M870 340 L872 350 M891 344 L895 353 M915 335 L915 345 M938 339 L939 349"/>
+    </g>
+
+    <g id="cytoplasmic-fibrils" fill="none" stroke-linecap="round">
+      <use xlink:href="#fibrils" stroke="#9d4b1c" stroke-width="8.5"/>
+      <use xlink:href="#fibrils" stroke="#df8c43" stroke-width="4.5"/>
+    </g>
+
+    <!-- Cutaway removes the center of the rims facing the viewer to expose the axial route. -->
+    <g id="nuclear-basket" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M374 349 C378 387 393 424 419 448 M530 349 C526 387 511 424 485 448"
+            stroke="#7798b9" stroke-width="6"/>
+      <path d="M341 340 C340 386 364 432 399 458 M393 348 C393 384 405 432 432 470
+               M511 348 C511 384 499 432 472 470 M563 340 C564 386 540 432 505 458"
+            stroke="#365b83" stroke-width="7.5"/>
+      <path d="M397 458 C397 450 419 446 452 446 C485 446 507 450 507 458"
+            stroke="#7191b3" stroke-width="5"/>
+      <path d="M397 458 C397 465 420 472 452 472 C484 472 507 465 507 458"
+            stroke="#294f77" stroke-width="7"/>
+    </g>
+    <g id="pore-scaffold">
+      <use xlink:href="#pore-half"/>
+      <use xlink:href="#pore-half" transform="translate(904 0) scale(-1 1)"/>
+    </g>
+    <g id="leaders" class="leader">
+      <path d="M132 185 L164 233"/>
+      <path d="M278 289 L297 320"/>
+      <path d="M471 65 L523 65 L533 112"/>
+      <path d="M868 70 L887 113"/>
+      <path d="M622 398 L606 398 L557 353"/>
+      <path d="M203 401 L230 358"/>
+      <path d="M630 470 L573 470 L536 433"/>
+    </g>
+    <g id="labels" font-family="Atkinson Hyperlegible Next, Arial, sans-serif"
+       font-size="31" font-weight="600" fill="#172e42">
+      <text x="17" y="42" font-size="35" font-weight="750">Cytoplasm</text>
+      <text x="17" y="537" font-size="35" font-weight="750">Nucleoplasm</text>
+      <text x="18" y="172">Outer membrane</text>
+      <text x="18" y="297">Inner membrane</text>
+      <text x="333" y="51">Cytoplasmic fibrils</text>
+      <text x="759" y="57">Rough ER</text>
+      <text x="642" y="300" fill="#204d4c">Perinuclear space</text>
+      <text x="634" y="407">Nuclear pore complex</text>
+      <text x="18" y="431">Nuclear lamina</text>
+      <text x="644" y="480">Nuclear basket</text>
+    </g>
+  </g>
 </svg>

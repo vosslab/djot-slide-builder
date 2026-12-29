@@ -1,32 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="430" viewBox="0 0 860 430" role="img" aria-labelledby="title desc">
   <title id="title">Illustrative basal-layer cell fates</title>
-  <desc id="desc">A basal cell divides into one daughter that remains able to divide and another that moves upward and differentiates. The drawing is schematic.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#35566F"/></marker>
-  </defs>
-  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#17324A">
-    <text x="550" y="48" text-anchor="middle" font-size="30" font-weight="700">Basal-layer renewal</text>
-    <text x="550" y="82" text-anchor="middle" font-size="19" fill="#526575">Illustrative model · daughter fates are simplified</text>
-    <rect x="70" y="415" width="960" height="74" rx="8" fill="#F2C38B"/>
-    <text x="550" y="461" text-anchor="middle" font-size="23" font-weight="600">supporting tissue</text>
-    <rect x="70" y="365" width="960" height="42" rx="7" fill="#E99B43"/>
-    <text x="84" y="392" font-size="18" font-weight="700">basal layer</text>
-    <g stroke="#294A62" stroke-width="3">
-      <rect x="185" y="352" width="94" height="67" rx="15" fill="#FFF2D8"/><ellipse cx="232" cy="384" rx="15" ry="20" fill="#597A9A" stroke="none"/>
-      <rect x="479" y="352" width="94" height="67" rx="15" fill="#EAF2F5"/><ellipse cx="526" cy="384" rx="15" ry="20" fill="#597A9A" stroke="none"/>
-      <rect x="821" y="352" width="94" height="67" rx="15" fill="#FFF2D8"/><ellipse cx="868" cy="384" rx="15" ry="20" fill="#597A9A" stroke="none"/>
-      <rect x="479" y="232" width="94" height="67" rx="15" fill="#EAF2F5"/><ellipse cx="526" cy="264" rx="15" ry="20" fill="#597A9A" stroke="none"/>
-      <rect x="479" y="112" width="94" height="67" rx="15" fill="#EAF2F5"/><ellipse cx="526" cy="144" rx="15" ry="20" fill="#597A9A" stroke="none"/>
+  <desc id="desc">A basal cell divides. One daughter stays in the basal layer in contact with its supporting boundary, where it can divide again. The other moves upward and differentiates. The drawing is schematic.</desc>
+  <g font-family="'Atkinson Hyperlegible Next', Arial, sans-serif" fill="#17324A">
+    <defs>
+      <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto">
+        <path d="M0 0L10 5L0 10Z" fill="#35566F"/>
+      </marker>
+      <g id="basal-cell">
+        <path d="M4 62V22Q4 2 30 2H66Q92 2 92 22V62Z" stroke="#A65F31" stroke-width="2.6"/>
+        <ellipse cx="48" cy="32" rx="13" ry="18" fill="#526A86"/>
+      </g>
+      <g id="daughter">
+        <path d="M4 48Q0 32 5 16Q10 3 30 3H58Q78 3 83 16Q88 32 84 48Q80 60 61 60H27Q8 60 4 48Z" fill="#E6F1F4" stroke="#426B83" stroke-width="2.8"/>
+        <ellipse cx="44" cy="31" rx="13" ry="17" fill="#526A86"/>
+      </g>
+    </defs>
+    <text x="430" y="43" text-anchor="middle" font-size="32" font-weight="700">Basal-layer renewal</text>
+    <text x="430" y="71" text-anchor="middle" font-size="20" fill="#42596A">Illustrative model</text>
+    <g id="tissue">
+      <path d="M49 358H818V397Q804 413 782 410H78Q58 410 49 397Z" fill="#F3D0A3"/>
+      <path d="M64 384q28-16 62 2m47 9q25-14 58-5m394 1q32-12 62-2m41-10q28 8 57-1" fill="none" stroke="#DCAF81" stroke-width="2" stroke-linecap="round"/>
+      <path d="M50 351H819V361H50Z" fill="#D0864F"/>
+      <text x="434" y="391" text-anchor="middle" font-weight="600" font-size="24">Supporting tissue</text>
+      <g fill="#FFF2D8">
+        <use href="#basal-cell" x="50" y="289"/><use href="#basal-cell" x="146" y="289"/>
+        <use href="#basal-cell" x="338" y="289"/>
+        <use href="#basal-cell" x="530" y="289"/><use href="#basal-cell" x="626" y="289"/>
+        <use href="#basal-cell" x="722" y="289"/>
+      </g>
+      <use href="#basal-cell" x="242" y="289" fill="#F4B561"/>
+      <use href="#basal-cell" x="434" y="289" fill="#CDE4EA"/>
+      <text x="56" y="275" font-size="21" font-weight="700">Basal layer</text>
     </g>
-    <path d="M526 345V310" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)"/>
-    <path d="M526 226V190" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)"/>
-    <text x="610" y="273" font-size="22" font-weight="600">daughter moves upward</text>
-    <text x="610" y="305" font-size="20">differentiates</text>
-    <path d="M469 345C421 315 342 269 270 226" fill="none" stroke="#35566F" stroke-width="4" marker-end="url(#arrow)"/>
-    <rect x="170" y="176" width="94" height="67" rx="15" fill="#FFF2D8" stroke="#294A62" stroke-width="3"/>
-    <ellipse cx="217" cy="208" rx="15" ry="20" fill="#597A9A"/>
-    <text x="121" y="139" font-size="22" font-weight="600">daughter stays in pool</text>
-    <text x="145" y="273" font-size="20">can divide again</text>
-    <text x="550" y="525" text-anchor="middle" font-size="20" fill="#526575">A balanced tissue renews cells while keeping the dividing pool controlled.</text>
+    <g id="fates">
+      <use href="#daughter" x="453" y="186"/>
+      <path d="M462 112C464 102 481 97 507 96C534 95 555 101 562 110C569 122 546 137 516 140C490 142 461 128 462 112Z" fill="#E6F1F4" stroke="#426B83" stroke-width="2.8"/>
+      <ellipse cx="514" cy="118" rx="18" ry="10" fill="#526A86"/>
+      <g fill="none" stroke="#35566F" stroke-width="3.8" stroke-linecap="round" marker-end="url(#arrow)">
+        <path d="M462 285C437 229 335 227 296 283"/>
+        <path d="M489 282L495 254"/>
+        <path d="M506 180L510 148"/>
+      </g>
+      <text x="54" y="174" font-size="24" font-weight="700">Daughter stays in basal pool</text>
+      <text x="54" y="205" font-size="23" fill="#42596A">Can divide again</text>
+      <text x="567" y="206" font-size="24" font-weight="700">Daughter moves up</text>
+      <text x="567" y="237" font-size="23" fill="#42596A">Differentiates</text>
+    </g>
   </g>
 </svg>

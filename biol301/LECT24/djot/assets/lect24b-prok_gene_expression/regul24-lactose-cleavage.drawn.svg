@@ -1,14 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1025.0" height="328.0" viewBox="157.0 120.0 1025.0 328.0" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1074" height="287" viewBox="0 0 1074 287" role="img" aria-labelledby="title desc">
 <title id="title">Beta-galactosidase splits lactose</title>
-<desc id="desc">Lactose is a linked pair of galactose and glucose units. Beta-galactosidase breaks the link.</desc>
-<defs><marker id="arrow" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M1 1 L13 7 L1 13 Z" fill="#21845b"/></marker></defs>
-<g font-family="sans-serif" fill="#17324d" text-anchor="middle">
-
-<text x="250" y="160" font-size="22" font-weight="700">lactose</text>
-<path d="M170 300 l50 -80 95 0 50 80 -50 80 -95 0z" fill="#dcebf5" stroke="#3c78a8" stroke-width="5"/><path d="M370 300 l50 -80 95 0 50 80 -50 80 -95 0z" fill="#fbf0cf" stroke="#d59620" stroke-width="5"/>
-<text x="285" y="307" font-size="18" font-weight="700">galactose</text><text x="485" y="307" font-size="18" font-weight="700">glucose</text><line x1="364" y1="300" x2="372" y2="300" stroke="#17324d" stroke-width="6"/><text x="365" y="420" font-size="16">glycosidic link</text>
-<line x1="590" y1="300" x2="730" y2="300" stroke="#21845b" stroke-width="6" marker-end="url(#arrow)"/><rect x="610" y="205" width="145" height="54" rx="15" fill="#d9efdc" stroke="#21845b" stroke-width="3"/><text x="682" y="239" font-size="18" font-weight="700">&#946;-galactosidase</text>
-<path d="M760 300 l50 -80 95 0 50 80 -50 80 -95 0z" fill="#dcebf5" stroke="#3c78a8" stroke-width="5"/><path d="M960 300 l50 -80 95 0 50 80 -50 80 -95 0z" fill="#fbf0cf" stroke="#d59620" stroke-width="5"/>
-<text x="857.5" y="307" font-size="18" font-weight="700">galactose</text><text x="1057.5" y="307" font-size="18" font-weight="700">glucose</text>
-
-</g></svg>
+<desc id="desc">Lactose is represented by linked galactose and glucose units. Hydrolysis cleaves the connection and the two products are separated by a visible gap. Shapes are schematic.</desc>
+<g font-family="Atkinson Hyperlegible Next,Atkinson Hyperlegible,Arial,sans-serif">
+<defs><marker id="arrow" viewBox="0 0 11 12" refX="10" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#425763"/></marker></defs>
+<text x="238" y="39" text-anchor="middle" fill="#173343" font-size="32" font-weight="700">Lactose</text>
+<g transform="translate(133 154)">
+<path d="M-92 0 L-50 -66 H50 L92 0 L50 66 H-50Z" fill="#D5E9F3" stroke="#246280" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="0" y="9" text-anchor="middle" fill="#173343" font-size="27" font-weight="700">Galactose</text>
+</g>
+<g transform="translate(337 154)">
+<path d="M-92 0 L-50 -66 H50 L92 0 L50 66 H-50Z" fill="#F8E8BB" stroke="#986300" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="0" y="9" text-anchor="middle" fill="#173343" font-size="27" font-weight="700">Glucose</text>
+</g>
+<path d="M225 154 H245" fill="none" stroke="#173343" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M235 161V231" fill="none" stroke="#425763" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="235" y="263" text-anchor="middle" fill="#425763" font-size="25">Glycosidic link</text>
+<path d="M451 154 H626" fill="none" stroke="#425763" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<text x="537" y="127" text-anchor="middle" fill="#176E70" font-size="24" font-weight="700">&#946;-galactosidase</text>
+<text x="539" y="189" text-anchor="middle" fill="#425763" font-size="23">hydrolysis</text>
+<g transform="translate(742 154)">
+<path d="M-92 0 L-50 -66 H50 L92 0 L50 66 H-50Z" fill="#D5E9F3" stroke="#246280" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="0" y="9" text-anchor="middle" fill="#173343" font-size="27" font-weight="700">Galactose</text>
+</g>
+<g transform="translate(963 154)">
+<path d="M-92 0 L-50 -66 H50 L92 0 L50 66 H-50Z" fill="#F8E8BB" stroke="#986300" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="0" y="9" text-anchor="middle" fill="#173343" font-size="27" font-weight="700">Glucose</text>
+</g>
+<text x="853" y="39" text-anchor="middle" fill="#173343" font-size="32" font-weight="700">Separate products</text>
+</g>
+</svg>

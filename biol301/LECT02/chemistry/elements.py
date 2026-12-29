@@ -15,7 +15,7 @@ SVG_NS = "http://www.w3.org/2000/svg"
 def label(x: float, y: float, value: str, size: int = 24, bold: bool = False, anchor: str = "middle") -> str:
 	weight = "bold" if bold else "normal"
 	return (
-		f'<text x="{x}" y="{y}" fill="#20354a" font-family="Arial,sans-serif" '
+		f'<text x="{x}" y="{y}" fill="#20354a" font-family="Atkinson Hyperlegible Next, Arial,sans-serif" '
 		f'font-size="{size}" font-weight="{weight}" text-anchor="{anchor}">'
 		f'{xml.sax.saxutils.escape(value)}</text>'
 	)
@@ -100,20 +100,22 @@ def classification() -> None:
 	)
 
 
-def amine_inset(key: str, atom_index: int, x: float, y: float, width: float, height: float, color: str) -> str:
+def amine_inset(key: str, atom_index: int, x: float, y: float, width: float, height: float, color: str,
+	*, standard: dict[str, str] | None = None) -> str:
 	"""Highlight the amine nitrogen with Ferrum's native atom marker."""
-	svg = ferrum.molecule(key, skeletal=True, atoms=((atom_index, color),))
+	svg = ferrum.molecule(key, skeletal=True, standard=standard, atoms=((atom_index, color),))
 	return ferrum.panel(svg, x, y, width, height)
 
 
 def opioid_figures() -> None:
+	standard = {"font_size": "20", "line_width": "2", "bond_width": "4.5"}
 	write_figure(
-		"morphine-fentanyl.drawn.svg", 920, 370, "Morphine and fentanyl",
+		"morphine-fentanyl.drawn.svg", 920, 420, "Morphine and fentanyl",
 		"The tertiary amine nitrogen is highlighted in each molecule.",
-		amine_inset("morphine", 1, 35, 15, 350, 300, "#92d6f5"),
-		amine_inset("fentanyl", 8, 420, 15, 465, 300, "#92d6f5"),
-		label(210, 355, "Morphine", 31, True),
-		label(650, 355, "Fentanyl", 31, True),
+		amine_inset("morphine", 1, 14, 12, 395, 350, "#92d6f5", standard=standard),
+		amine_inset("fentanyl", 8, 431, 12, 475, 350, "#92d6f5", standard=standard),
+		label(212, 403, "Morphine", 34, True),
+		label(669, 403, "Fentanyl", 34, True),
 	)
 	replace_insets(
 		"endorphin-morphine-receptor",

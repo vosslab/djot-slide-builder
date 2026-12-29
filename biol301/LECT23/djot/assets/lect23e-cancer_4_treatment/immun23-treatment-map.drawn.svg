@@ -1,1 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><rect width="900" height="520" rx="24" fill="white"/><style>text{font:600 21px Arial,Helvetica,sans-serif;fill:#243746}.s{font-size:17px;font-weight:400}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#17324d"/></marker></defs><rect x="50" y="85" width="230" height="330" rx="20" fill="#e76f51" opacity=".12" stroke="#e76f51" stroke-width="4"/><text x="165" y="132" text-anchor="middle" class="">local site</text><circle cx="165" cy="245" r="54" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><circle cx="165" cy="245" r="13.5" fill="#e76f51"/><text x="165" y="355" text-anchor="middle" class="s">surgery / radiation</text><rect x="335" y="85" width="230" height="330" rx="20" fill="#2878a5" opacity=".12" stroke="#2878a5" stroke-width="4"/><text x="450" y="132" text-anchor="middle" class="">body-wide reach</text><circle cx="450" cy="245" r="54" fill="#2878a5" opacity=".18" stroke="#2878a5" stroke-width="5"/><circle cx="450" cy="245" r="13.5" fill="#2878a5"/><text x="450" y="355" text-anchor="middle" class="s">systemic therapy</text><rect x="620" y="85" width="230" height="330" rx="20" fill="#2a9d8f" opacity=".12" stroke="#2a9d8f" stroke-width="4"/><text x="735" y="132" text-anchor="middle" class="">immune response</text><path d="M682 245q8 -53 53 -53q53 0 53 53q0 53 -53 53q-53 0 -53 -53q-53 -53 0 -53z" fill="#d5eaf3" stroke="#2878a5" stroke-width="5"/><circle cx="735" cy="245" r="12" fill="#2878a5"/><text x="735" y="355" text-anchor="middle" class="s">immune therapy</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="288" viewBox="0 0 1000 288" role="img" aria-labelledby="title desc">
+<title id="title">Local, systemic and immune treatment examples</title>
+<desc id="desc">A beam at a local tumor, a branching blood vessel, and T-cell contact with a target illustrate the three treatment categories.</desc>
+<g font-family="Atkinson Hyperlegible Next,Atkinson Hyperlegible,Arial,sans-serif">
+<defs><marker id="arrow" viewBox="0 0 11 12" refX="10" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#425763"/></marker></defs>
+<path d="M336 27V266 M670 27V266" fill="none" stroke="#BFCDD3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="163" y="42" text-anchor="middle" fill="#173343" font-size="31" font-weight="700">Local site</text>
+<path d="M103 134 H224 V204 H103Z" fill="#F5DDD3" stroke="#9B4947" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M109 134 Q136 126 162 134 Q194 143 217 134" fill="none" stroke="#9B4947" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(165 167) scale(0.35 0.35)">
+<path d="M60 0 C57 17 62 27 47 45 C33 62 12 51 -5 54 C-25 57 -33 45 -45 37 C-62 24 -55 12 -59 -2 C-64 -18 -49 -29 -43 -40 C-32 -55 -17 -47 -3 -53 C14 -59 35 -53 44 -39 C55 -25 64 -17 60 0Z" fill="#F4D7CE" stroke="#9B4947" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-44 -14 Q-40 -35 -18 -44 M26 42 Q42 36 49 25" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M7 -28 C26 -29 35 -14 36 0 C37 17 22 31 5 32 C-9 31 -26 23 -26 8 C-30 -8 -17 -32 7 -28Z" fill="#D99C99" stroke="#9B4947" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="3" cy="2" rx="5.5" ry="4" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="-38" cy="-20" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="41" cy="-21" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="48" cy="20" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="-32" cy="33" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="-40" cy="12" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+</g>
+<path d="M146 96 H184 L205 191 H120Z" fill="#F5BD49" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".45"/>
+<path d="M143 94 H187 L182 100 H148Z" fill="#AACDD9" stroke="#246280" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="163" y="259" text-anchor="middle" fill="#9B4947" font-size="26" font-weight="700">Surgery or radiation</text>
+<text x="502" y="42" text-anchor="middle" fill="#173343" font-size="31" font-weight="700">Body-wide reach</text>
+<path d="M392 177 H605 M461 176 L435 124 M526 179 L559 223" fill="none" stroke="#9B4947" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M392 177 H605 M461 176 L435 124 M526 179 L559 223" fill="none" stroke="#EDB9AC" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="434" cy="126" rx="7" ry="5" fill="#8A4C48" stroke="none" stroke-width="2" />
+<ellipse cx="478" cy="176" rx="7" ry="5" fill="#8A4C48" stroke="none" stroke-width="2" />
+<ellipse cx="563" cy="176" rx="7" ry="5" fill="#8A4C48" stroke="none" stroke-width="2" />
+<text x="503" y="259" text-anchor="middle" fill="#9B4947" font-size="26" font-weight="700">Systemic therapy</text>
+<text x="835" y="42" text-anchor="middle" fill="#173343" font-size="31" font-weight="700">Immune response</text>
+<g transform="translate(763 172) scale(0.73 0.73)">
+<path d="M55 0 C55 12 50 20 47 28 C38 51 16 58 -7 54 C-32 51 -50 36 -54 13 C-61 -10 -46 -37 -23 -49 C1 -61 23 -53 38 -37 C48 -27 55 -15 55 0Z" fill="#D5EAEE" stroke="#246280" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-44 -14 Q-40 -35 -18 -44 M26 42 Q42 36 49 25" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-8 -30 C12 -34 32 -22 32 1 C33 23 17 36 -5 34 C-24 34 -38 18 -37 -2 C-36 -15 -24 -28 -8 -30Z" fill="#9EC8D8" stroke="#246280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="3" cy="2" rx="5.5" ry="4" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="-38" cy="-21" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="38" cy="-19" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="42" cy="19" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="29" cy="36" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="-30" cy="29" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+</g>
+<g transform="translate(905 172) scale(-0.73 0.73)">
+<path d="M60 0 C57 17 62 27 47 45 C33 62 12 51 -5 54 C-25 57 -33 45 -45 37 C-62 24 -55 12 -59 -2 C-64 -18 -49 -29 -43 -40 C-32 -55 -17 -47 -3 -53 C14 -59 35 -53 44 -39 C55 -25 64 -17 60 0Z" fill="#F4D7CE" stroke="#9B4947" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-44 -14 Q-40 -35 -18 -44 M26 42 Q42 36 49 25" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M7 -28 C26 -29 35 -14 36 0 C37 17 22 31 5 32 C-9 31 -26 23 -26 8 C-30 -8 -17 -32 7 -28Z" fill="#D99C99" stroke="#9B4947" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="3" cy="2" rx="5.5" ry="4" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="-38" cy="-20" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="41" cy="-21" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="48" cy="20" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="-32" cy="33" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="-40" cy="12" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+</g>
+<g transform="translate(835 172) scale(1.1)">
+<path d="M-29 -4 H-14 L-6 -15 Q4 -19 11 -11 L7 -4 L2 -5 L-2 0 L2 4 L7 3 L11 9 Q4 17 -6 14 L-14 6 H-29Z" fill="#BDE2DF" stroke="#176E70" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M7 -3 L15 -11 L23 -7 L26 -3 H34 V5 H24 L17 10 L7 3 L3 0Z" fill="#F8D889" stroke="#986300" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="835" y="259" text-anchor="middle" fill="#176E70" font-size="26" font-weight="700">Immune therapy</text>
+</g>
+</svg>

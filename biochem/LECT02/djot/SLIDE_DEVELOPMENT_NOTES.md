@@ -25,6 +25,8 @@ Import record: `assets/lect02c-ch2-pH/import_report.json`.
 - Historical conversion record: ordinals 24 and 25 replaced `image_013.png` with
   `../ph_buffers/naoh-dissociation.drawn.svg`, preserving the equal-NaOH comparison and ion-count
   question. The live replacement is now `../ph_buffers/naoh-dissociation-servier.svg`.
+  The `ph_buffers` recipe below regenerates the archived drawing with dark red oxygen
+  (`#a83d3b`) behind the white O labels on the formula unit and hydroxide particles.
 - Slides 29, 55, 56, and 69 replace `image_016.png` with `image_016.drawn.svg` for the acetic
   acid/acetate equilibrium. Slide 55 displays both answer choices together, without a click reveal;
   slide 56 provides the explanation. Slide 56 slot 2 and slide 60 slot 2 replace `image_026.png`
@@ -53,6 +55,12 @@ Import record: `assets/lect02d-ch2-buffers/import_report.json` (source slide 27 
   `../ph_buffers/buffer-mixing.drawn.svg`. The live replacement is now
   `../ph_buffers/buffer-mixing-servier.svg`. Ordinals 10 and 24: `image_010.png` ->
   `../ph_buffers/phosphate-dissociations.drawn.svg`; preserves all three phosphate dissociations and pKa values.
+- Ordinals 10 and 24 also retain `image_009.png`. Its K<sub>a</sub> values of
+  7.25 &times; 10<sup>&minus;3</sup> M, 1.38 &times; 10<sup>&minus;7</sup> M, and
+  3.98 &times; 10<sup>&minus;13</sup> M give pK<sub>a</sub> values of 2.14, 6.86, and 12.40,
+  consistent with `image_012.jpg` on the quiz slide. The course diagram and `image_010.png`
+  give 2.12, 7.21, and 12.67. Both sets identify the same most abundant species at pH 7.4,
+  H<sub>2</sub>PO<sub>4</sub><sup>&minus;</sup> and HPO<sub>4</sub><sup>2&minus;</sup> (answer B).
 - The listed redraws replace the source figures at these placements; other source figures and
   repeated placements remain for continuity with the buffer lesson and worked examples.
 - The buffer table compares pK~a~, effective range, temperature coefficient, and molecular mass

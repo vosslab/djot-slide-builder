@@ -6,7 +6,7 @@
       <path d="M0 0 9 4 0 8Z" fill="#19374a"/>
     </marker>
   </defs>
-  <g font-family="Liberation Sans, Arial, sans-serif" fill="#19374a" stroke-linecap="round" stroke-linejoin="round">
+  <g font-family="'Atkinson Hyperlegible Next',Arial,sans-serif" fill="#19374a" stroke-linecap="round" stroke-linejoin="round">
     <g transform="translate(10 16)">
     <rect x="0" y="0" width="446" height="344" rx="12" fill="#f8fbfc" stroke="#c8dde4"/>
     <text x="223" y="36" text-anchor="middle" font-size="23" font-weight="700">Checkpoint engaged</text>
@@ -15,17 +15,17 @@
     <path d="M76 128 C37 133 39 193 82 199 C121 207 135 159 110 137Z" stroke="#77a0af" stroke-width="1.5" fill="#b9d8e4" />
     <path d="M363 129 C402 138 406 188 370 201 C329 208 309 165 337 139Z" stroke="#bf8979" stroke-width="1.5" fill="#efc7b7" />
     <text x="82" y="100" text-anchor="middle" font-size="18" font-weight="700">T cell</text>
-    <text x="362" y="100" text-anchor="middle" font-size="18" font-weight="700">Tumor cell</text>
+    <text x="350" y="100" text-anchor="middle" font-size="18" font-weight="700">Tumor cell</text>
     <path d="M174 126 H206 L224 114 242 126 H274" stroke="#236b66" stroke-width="5" fill="none" />
     <circle cx="224" cy="115" r="5" fill="#d79034" stroke="none" stroke-width="2"/>
     <text x="224" y="71" text-anchor="middle" font-size="17" >Tumor target</text>
     <path d="M224 81 V103" stroke="#526c78" stroke-width="1.5" fill="none" />
     <path d="M174 188 H209 Q229 187 228 173" stroke="#913f72" stroke-width="4" fill="none" />
     <path d="M270 188 H251 Q241 188 235 176" stroke="#913f72" stroke-width="4" fill="none" />
-    <text x="165" y="229" text-anchor="middle" font-size="17" >PD-1</text>
-    <path d="M182 215 L202 191" stroke="#526c78" stroke-width="1.4" fill="none" />
-    <text x="285" y="229" text-anchor="middle" font-size="17" >PD-L1</text>
-    <path d="M266 215 L251 191" stroke="#526c78" stroke-width="1.4" fill="none" />
+    <text x="145" y="229" text-anchor="middle" font-size="17" >PD-1</text>
+    <path d="M168 215 L202 191" stroke="#526c78" stroke-width="1.4" fill="none" />
+    <text x="314" y="229" text-anchor="middle" font-size="17" >PD-L1</text>
+    <path d="M284 215 L251 191" stroke="#526c78" stroke-width="1.4" fill="none" />
     <path d="M229 174 H235" stroke="#913f72" stroke-width="4" fill="none" />
     <path d="M174 188 H121 M121 181 V195" stroke="#913f72" stroke-width="3" fill="none" />
     <text x="223" y="313" text-anchor="middle" font-size="21" font-weight="700">Inhibitory signal</text>
@@ -38,17 +38,17 @@
     <path d="M76 128 C37 133 39 193 82 199 C121 207 135 159 110 137Z" stroke="#77a0af" stroke-width="1.5" fill="#b9d8e4" />
     <path d="M363 129 C402 138 406 188 370 201 C329 208 309 165 337 139Z" stroke="#bf8979" stroke-width="1.5" fill="#efc7b7" />
     <text x="82" y="100" text-anchor="middle" font-size="18" font-weight="700">T cell</text>
-    <text x="362" y="100" text-anchor="middle" font-size="18" font-weight="700">Tumor cell</text>
+    <text x="350" y="100" text-anchor="middle" font-size="18" font-weight="700">Tumor cell</text>
     <path d="M174 126 H206 L224 114 242 126 H274" stroke="#236b66" stroke-width="5" fill="none" />
     <circle cx="224" cy="115" r="5" fill="#d79034" stroke="none" stroke-width="2"/>
     <text x="224" y="71" text-anchor="middle" font-size="17" >Tumor target</text>
     <path d="M224 81 V103" stroke="#526c78" stroke-width="1.5" fill="none" />
     <path d="M174 188 H209 Q229 187 228 173" stroke="#913f72" stroke-width="4" fill="none" />
     <path d="M270 188 H251 Q241 188 235 176" stroke="#913f72" stroke-width="4" fill="none" />
-    <text x="165" y="229" text-anchor="middle" font-size="17" >PD-1</text>
-    <path d="M182 215 L202 191" stroke="#526c78" stroke-width="1.4" fill="none" />
-    <text x="285" y="229" text-anchor="middle" font-size="17" >PD-L1</text>
-    <path d="M266 215 L251 191" stroke="#526c78" stroke-width="1.4" fill="none" />
+    <text x="145" y="229" text-anchor="middle" font-size="17" >PD-1</text>
+    <path d="M168 215 L202 191" stroke="#526c78" stroke-width="1.4" fill="none" />
+    <text x="314" y="229" text-anchor="middle" font-size="17" >PD-L1</text>
+    <path d="M284 215 L251 191" stroke="#526c78" stroke-width="1.4" fill="none" />
     <path d="M222 150 L229 161 238 152 M229 161 L224 175" stroke="#a04a12" stroke-width="5" fill="none" />
     <text x="225" y="270" text-anchor="middle" font-size="16" fill="#a04a12">Anti&#8211;PD-1 antibody</text>
     <path d="M225 250 V204 M225 202 V182" stroke="#a04a12" stroke-width="1.3" fill="none" stroke-dasharray="3 4"/>

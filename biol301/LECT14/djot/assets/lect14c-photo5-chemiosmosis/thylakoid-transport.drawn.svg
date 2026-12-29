@@ -1,14 +1,205 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
-<title>Electron transport builds the thylakoid proton gradient</title>
-<desc>Water oxidation at PSII adds protons to the lumen. Electrons pass through plastoquinone, cytochrome b6f, and plastocyanin to PSI. Cytochrome b6f contributes proton transfer from stroma to lumen. PSI electrons reach NADP reductase. Protons return through ATP synthase to make ATP in the stroma.</desc>
-<rect width="1200" height="720" fill="#ffffff" />
-<rect x="45" y="86" width="1110" height="140" rx="22" fill="#d9eee9" /><rect x="45" y="226" width="1110" height="92" fill="#b7c7cb" stroke="#17324a" stroke-width="3" /><rect x="45" y="318" width="1110" height="310" rx="22" fill="#e9e3f3" />
-<g font-family="Arial,sans-serif" fill="#17324a"><text x="70" y="130" font-size="28" font-weight="700">STROMA - lower H+</text><text x="70" y="365" font-size="28" font-weight="700">THYLAKOID LUMEN - higher H+</text></g>
-<g fill="#ffffff" stroke="#245f86" stroke-width="4"><rect x="105" y="202" width="120" height="120" rx="18" /><rect x="285" y="234" width="92" height="66" rx="14" /><rect x="420" y="215" width="145" height="105" rx="18" /><rect x="610" y="234" width="92" height="66" rx="14" /><rect x="750" y="202" width="120" height="120" rx="18" /><rect x="915" y="92" width="205" height="80" rx="14" /><rect x="915" y="205" width="150" height="160" rx="30" /></g>
-<g font-family="Arial,sans-serif" fill="#17324a" text-anchor="middle" font-weight="700"><text x="165" y="253" font-size="25">PSII</text><text x="165" y="287" font-size="21">P680</text><text x="331" y="275" font-size="20">Pq</text><text x="492" y="258" font-size="22">cytochrome</text><text x="492" y="287" font-size="22">b6f</text><text x="656" y="275" font-size="20">Pc</text><text x="810" y="253" font-size="25">PSI</text><text x="810" y="287" font-size="21">P700</text><text x="1017" y="126" font-size="20">NADP+ reductase</text><text x="1017" y="154" font-size="19">NADPH</text><text x="990" y="272" font-size="22">ATP</text><text x="990" y="302" font-size="22">synthase</text></g>
-<g stroke="#b74432" stroke-width="7" fill="none"><path d="M225 265H280M377 267H414M565 267H603M702 267H744M870 240L908 178" /></g><g fill="#b74432"><path d="M270 253l22 14-22 14z" /><path d="M404 253l22 14-22 14z" /><path d="M593 253l22 14-22 14z" /><path d="M734 253l22 14-22 14z" /><path d="M900 180l20-10-3 23z" /></g>
-<g stroke="#bd7900" stroke-width="6" fill="none"><path d="M165 190V202M810 190V202" /></g><g fill="#bd7900"><path d="M153 198l12 24 12-24z" /><path d="M798 198l12 24 12-24z" /></g><g font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#bd7900"><text x="127" y="180">light</text><text x="772" y="180">light</text></g>
-<g stroke="#167d8d" stroke-width="6" fill="none"><path d="M165 340V420M492 330V410M990 500V194" /></g><g fill="#167d8d"><path d="M153 408l12 24 12-24z" /><path d="M480 398l12 24 12-24z" /><path d="M978 205l12-24 12 24z" /></g>
-<text x="165" y="455" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#17324a">H+ enters lumen</text><text x="492" y="454" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#17324a">H+ moved into lumen</text><text x="1090" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#17324a">ATP</text><text x="165" y="500" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#17324a">water split; O2 released</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1086" height="526" viewBox="0 0 1086 526" role="img" aria-labelledby="title description" font-family="Atkinson Hyperlegible Next, sans-serif">
+  <title id="title">Linear electron and proton routes in the thylakoid membrane</title>
+  <desc id="description">Stroma lies above and lumen below. Water oxidation on the lumen side of PSII supplies electrons and releases oxygen and protons. Electrons move from PSII to PQ, cytochrome b6f, plastocyanin, PSI, ferredoxin and stromal NADP plus reductase. Plastoquinone and cytochrome b6f move protons into the lumen. ATP synthase returns protons and makes ATP on the stromal side.</desc>
+  <defs>
+    <marker id="e" viewBox="0 0 12 12" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" refX="11" refY="6" orient="auto">
+      <path d="M1 1L11 6L1 11Z" fill="#246488"/>
+    </marker>
+    <marker id="h" viewBox="0 0 12 12" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" refX="11" refY="6" orient="auto">
+      <path d="M1 1L11 6L1 11Z" fill="#903976"/>
+    </marker>
+    <marker id="sun" viewBox="0 0 12 12" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" refX="11" refY="6" orient="auto">
+      <path d="M1 1L11 6L1 11Z" fill="#9a6609"/>
+    </marker>
+    <marker id="a" viewBox="0 0 12 12" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" refX="11" refY="6" orient="auto">
+      <path d="M1 1L11 6L1 11Z" fill="#17374b"/>
+    </marker>
+  </defs>
+  <rect x="13" y="28" width="1060" height="183" rx="12" fill="#eff6ed" stroke="none" stroke-width="2"/>
+  <rect x="13" y="261" width="1060" height="178" rx="12" fill="#e9f5f5" stroke="none" stroke-width="2"/>
+  <rect x="13" y="212" width="1060" height="47" rx="6" fill="#e3ecd2" stroke="#91aa75" stroke-width="1.3"/>
+  <circle cx="25" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="42" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="59" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="76" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="93" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="110" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="127" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="144" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="161" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="178" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="195" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="212" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="229" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="246" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="263" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="280" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="297" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="314" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="331" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="348" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="365" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="382" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="399" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="416" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="433" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="450" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="467" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="484" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="501" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="518" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="535" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="552" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="569" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="586" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="603" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="620" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="637" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="654" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="671" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="688" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="705" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="722" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="739" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="756" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="773" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="790" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="807" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="824" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="841" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="858" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="875" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="892" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="909" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="926" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="943" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="960" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="977" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="994" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="1011" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="1028" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="1045" cy="219" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="25" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="42" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="59" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="76" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="93" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="110" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="127" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="144" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="161" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="178" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="195" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="212" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="229" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="246" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="263" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="280" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="297" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="314" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="331" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="348" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="365" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="382" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="399" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="416" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="433" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="450" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="467" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="484" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="501" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="518" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="535" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="552" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="569" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="586" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="603" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="620" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="637" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="654" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="671" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="688" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="705" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="722" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="739" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="756" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="773" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="790" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="807" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="824" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="841" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="858" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="875" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="892" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="909" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="926" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="943" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="960" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="977" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="994" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="1011" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="1028" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <circle cx="1045" cy="252" r="3.3" fill="#7d9e6e" stroke="none" stroke-width="2"/>
+  <text font-weight="700" x="31" y="63" font-size="34" fill="#175a54" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Stroma &#183; lower H&#8314;</text>
+  <text font-weight="700" x="31" y="423" font-size="34" fill="#175a54" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Thylakoid lumen &#183; higher H&#8314;</text>
+  <text font-weight="700" x="823" y="247" font-size="32" fill="#175a54" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Membrane</text>
+  <g transform="translate(162 236)">
+    <path d="M-47 43C-55 29 -44 15 -49 1C-53 -13 -41 -28 -31 -30C-19 -46 7 -41 19 -37C32 -40 40 -31 43 -15C52 -4 49 21 42 30C42 43 28 49 15 45C-6 53 -34 49 -47 43Z" fill="#b6d99b" stroke="#416d41" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-29 -18Q-12 -33 10 -26" fill="none" stroke="#416d41" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text font-weight="700" x="0" y="10" font-size="32" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">PSII</text>
+  </g>
+  <g transform="translate(396 236)">
+    <path d="M-37 30C-45 23 -48 4 -42 -14L-31 -39C-22 -48 -11 -49 -2 -42Q10 -47 22 -40L36 -30C48 -19 43 -8 46 7C51 32 29 46 17 39Q5 46 -6 42C-24 48 -37 39 -37 30Z" fill="#e8d9a8" stroke="#8a6b36" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-4 -37C-12 -24 -5 -11 -8 4C-13 16 -4 21 -5 34" fill="none" stroke="#aa8c50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text font-weight="700" x="6" y="10" font-size="33" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">b&#8326;f</text>
+  </g>
+  <g transform="translate(657 236)">
+    <path d="M-41 40C-53 31 -49 9 -44 1C-51 -16 -37 -23 -29 -30C-21 -44 11 -43 24 -35C43 -36 50 -21 46 -5C58 13 50 34 39 40C22 51 -20 53 -41 40Z" fill="#b4d7e4" stroke="#3d6d85" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-29 -18Q-12 -33 10 -26" fill="none" stroke="#3d6d85" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text font-weight="700" x="0" y="10" font-size="32" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">PSI</text>
+  </g>
+  <g transform="translate(982 236) scale(1 -1)">
+    <path d="M-22 -24Q0 -32 22 -24L22 25Q0 34 -22 25Z" fill="#dbc9eb" stroke="#654485" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-7 21V63H8V21Q0 18 -7 21Z" fill="#bd9dd1" stroke="#654485" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-36 69C-38 52 -20 47 0 49C18 45 35 56 36 68C36 85 22 91 1 93C-22 92 -37 81 -36 69Z" fill="#d9bfec" stroke="#654485" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-13 56Q-7 72 -11 86M13 56Q7 71 11 85" fill="none" stroke="#8c6fa1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="232" y="216" width="68" height="40" rx="16" fill="#fff2cd" stroke="#9a6609" stroke-width="2"/>
+  <text font-weight="700" x="266" y="247" font-size="34" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">PQ</text>
+  <rect x="481" y="295" width="71" height="40" rx="18" fill="#e1ecf6" stroke="#246488" stroke-width="2"/>
+  <text font-weight="700" x="516" y="327" font-size="34" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">PC</text>
+  <rect x="700" y="133" width="64" height="40" rx="18" fill="#e1ecf6" stroke="#246488" stroke-width="2"/>
+  <text font-weight="700" x="732" y="165" font-size="34" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Fd</text>
+  <rect x="641" y="64" width="172" height="62" rx="12" fill="#d9eed7" stroke="#175a54" stroke-width="2"/>
+  <text font-weight="700" x="727" y="90" font-size="32" fill="#175a54" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">NADP&#8314;</text>
+  <text font-weight="700" x="727" y="117" font-size="32" fill="#175a54" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">reductase</text>
+  <path d="M210 236H230" fill="none" stroke="#246488" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#e)"/>
+  <path d="M301 236H348" fill="none" stroke="#246488" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#e)"/>
+  <path d="M439 259L480 315" fill="none" stroke="#246488" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#e)"/>
+  <path d="M552 315L613 265" fill="none" stroke="#246488" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#e)"/>
+  <path d="M686 205L722 171" fill="none" stroke="#246488" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#e)"/>
+  <path d="M764 153Q778 153 778 126" fill="none" stroke="#246488" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#e)"/>
+  <text font-weight="700" x="108" y="371" font-size="32" fill="#246488" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">H&#8322;O</text>
+  <text font-weight="700" x="245" y="371" font-size="32" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">O&#8322; + H&#8314;</text>
+  <path d="M126 337Q142 309 153 279" fill="none" stroke="#246488" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#e)"/>
+  <path d="M188 278Q189 320 226 347" fill="none" stroke="#17374b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+  <path d="M340 136C337 192 366 204 368 236S410 277 412 346" fill="none" stroke="#903976" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#h)" stroke-dasharray="9 7"/>
+  <text font-weight="700" x="348" y="134" font-size="32" fill="#903976" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">H&#8314;</text>
+  <text font-weight="700" x="408" y="375" font-size="32" fill="#903976" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">H&#8314;</text>
+  <path d="M982 333V142" fill="none" stroke="#903976" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#h)" stroke-dasharray="9 7"/>
+  <text font-weight="700" x="982" y="357" font-size="32" fill="#903976" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">H&#8314;</text>
+  <text font-weight="700" x="950" y="119" font-size="32" fill="#903976" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">ATP synthase</text>
+  <text font-weight="700" x="950" y="81" font-size="32" fill="#903976" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">ADP + P&#7522; &#8594; ATP</text>
+  <text font-weight="700" x="727" y="55" font-size="32" fill="#175a54" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">NADPH</text>
+  <text font-weight="700" x="118" y="149" font-size="32" fill="#815409" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Light</text>
+  <path d="M144 154l11 12 10 -5 10 20" fill="none" stroke="#9a6609" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#sun)"/>
+  <text font-weight="700" x="593" y="149" font-size="32" fill="#815409" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Light</text>
+  <path d="M639 154l11 12 10 -5 10 20" fill="none" stroke="#9a6609" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#sun)"/>
+  <path d="M27 459h54" fill="none" stroke="#246488" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#e)"/>
+  <text font-weight="700" x="96" y="471" font-size="33" fill="#246488" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Electron transfer</text>
+  <path d="M551 459h54" fill="none" stroke="#903976" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#h)" stroke-dasharray="9 7"/>
+  <text font-weight="700" x="622" y="471" font-size="33" fill="#903976" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Proton movement</text>
+  <text x="27" y="509" font-size="33" font-weight="700" fill="#246488" text-anchor="start">PQ &#183; plastoquinone</text>
+  <text x="407" y="509" font-size="33" font-weight="700" fill="#246488" text-anchor="start">PC &#183; plastocyanin</text>
+  <text x="789" y="509" font-size="33" font-weight="700" fill="#246488" text-anchor="start">Fd &#183; ferredoxin</text>
 </svg>

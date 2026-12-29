@@ -1,1 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="t d"><title id="t">Representative human metabolic pathways</title><desc id="d">Human glycolysis makes pyruvate; pyruvate oxidation makes acetyl-CoA for the TCA cycle. Fatty-acid beta oxidation supplies acetyl-CoA, amino-acid carbon skeletons can enter at multiple points, and reduced carriers support oxidative ATP synthesis.</desc><metadata>BIOL 301 course-authored schematic.</metadata><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#52687b"/></marker><marker id="r" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bd4a49"/></marker><marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#168b82"/></marker></defs><rect x="35" y="210" width="145" height="95" rx="16" fill="#fff1cf" stroke="#d68b12" stroke-width="3"/><text x="107.5" y="244" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="700" fill="#18324b">Glucose</text><text x="107.5" y="273" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">glycogen / blood</text><rect x="215" y="210" width="160" height="95" rx="16" fill="#e5f2fb" stroke="#327bb3" stroke-width="3"/><text x="295.0" y="244" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="700" fill="#18324b">Glycolysis</text><text x="295.0" y="273" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">cytosol</text><rect x="415" y="210" width="145" height="95" rx="16" fill="#e4f3ef" stroke="#168b82" stroke-width="3"/><text x="487.5" y="244" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="700" fill="#18324b">Pyruvate</text><text x="487.5" y="273" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">3-carbon node</text><rect x="600" y="210" width="165" height="95" rx="16" fill="#e4f3ef" stroke="#168b82" stroke-width="3"/><text x="682.5" y="244" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="700" fill="#18324b">Acetyl-CoA</text><text x="682.5" y="273" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">mitochondria</text><rect x="805" y="210" width="155" height="95" rx="16" fill="#e5f2fb" stroke="#327bb3" stroke-width="3"/><text x="882.5" y="244" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="700" fill="#18324b">TCA cycle</text><text x="882.5" y="273" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">CO&#8322; + carriers</text><path d="M180 255L215 255" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#a)"/><path d="M375 255L415 255" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#a)"/><path d="M560 255L600 255" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#a)"/><path d="M765 255L805 255" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#a)"/><rect x="215" y="405" width="180" height="90" rx="16" fill="#fbe8e5" stroke="#bd4a49" stroke-width="3"/><text x="305.0" y="439" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="19" font-weight="700" fill="#18324b">Amino acids</text><text x="305.0" y="468" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">carbon skeletons</text><path d="M305 405L470 305" fill="none" stroke="#bd4a49" stroke-width="4" marker-end="url(#r)"/><rect x="590" y="405" width="175" height="90" rx="16" fill="#fbe8e5" stroke="#bd4a49" stroke-width="3"/><text x="677.5" y="439" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="19" font-weight="700" fill="#18324b">Fatty acids</text><text x="677.5" y="468" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">&#946;-oxidation</text><path d="M677 405L677 315" fill="none" stroke="#bd4a49" stroke-width="4" marker-end="url(#r)"/><rect x="825" y="405" width="165" height="90" rx="16" fill="#f3f7fa" stroke="#327bb3" stroke-width="3"/><text x="907.5" y="439" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="17" font-weight="700" fill="#18324b">NADH + FADH&#8322;</text><text x="907.5" y="468" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">electron carriers</text><path d="M882 305L907 395" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#a)"/><rect x="1015" y="405" width="145" height="90" rx="16" fill="#fff1cf" stroke="#d68b12" stroke-width="3"/><text x="1087.5" y="439" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="700" fill="#18324b">ATP</text><text x="1087.5" y="468" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">oxidative phosphorylation</text><path d="M907 485L907 525L1087 525L1087 485" fill="none" stroke="#168b82" stroke-width="4" marker-end="url(#g)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680"
+     role="img" aria-labelledby="human-title human-desc">
+  <title id="human-title">Representative human metabolic pathways</title>
+  <desc id="human-desc">In this human metabolism schematic, glucose from blood and glucose-6-phosphate
+    from glycogen feed glycolysis in the cytosol. Glycolysis makes pyruvate, and mitochondrial
+    pyruvate oxidation supplies acetyl-CoA to the TCA cycle. Some amino acids also yield
+    pyruvate, and fatty acid beta-oxidation supplies acetyl-CoA. The TCA cycle releases
+    carbon dioxide and supplies NADH and FADH2. These carriers donate electrons to support
+    ATP production through oxidative phosphorylation.</desc>
+  <metadata>BIOL 301 course-authored schematic.</metadata>
+  <defs>
+    <marker id="human-arrow" viewBox="0 0 17 15" markerWidth="17" markerHeight="15"
+            markerUnits="userSpaceOnUse" refX="12" refY="7.5" orient="auto">
+      <path d="M0 0 17 7.5 0 15Z" fill="#425b70"/>
+    </marker>
+    <marker id="human-input-arrow" viewBox="0 0 17 15" markerWidth="17" markerHeight="15"
+            markerUnits="userSpaceOnUse" refX="12" refY="7.5" orient="auto">
+      <path d="M0 0 17 7.5 0 15Z" fill="#a13f3d"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke-linejoin="round" stroke-width="4.5">
+    <g stroke="#425b70" marker-end="url(#human-arrow)">
+      <path id="glucose-to-glycolysis" d="M190 103H223"/>
+      <path id="glycolysis-to-pyruvate" d="M422 103H455"/>
+      <path id="pyruvate-to-acetyl-coa" d="M646 103H679"/>
+      <path id="acetyl-coa-to-tca-cycle" d="M882 103H915"/>
+      <path id="tca-cycle-to-reduced-carriers" d="M1032 162V260"/>
+      <path id="reduced-carriers-to-atp" d="M1032 391V477H680V515"/>
+    </g>
+    <g stroke="#a13f3d" marker-end="url(#human-input-arrow)">
+      <path id="glycogen-to-glycolysis" d="M332 279V181"/>
+      <path id="amino-acids-to-pyruvate" d="M560 279V181"/>
+      <path id="fatty-acids-to-acetyl-coa" d="M790 279V181"/>
+    </g>
+  </g>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" text-anchor="middle"
+     font-size="29" font-weight="700" fill="#18324b">
+    <g id="glucose">
+      <rect x="28" y="44" width="162" height="118" rx="16" fill="#fff1cf" stroke="#8b570d" stroke-width="3"/>
+      <text x="109" y="99">Glucose</text>
+      <text x="109" y="130" font-size="24" font-weight="500" fill="#425b70">from blood</text>
+    </g>
+    <g id="glycolysis">
+      <rect x="242" y="44" width="180" height="118" rx="16" fill="#e5f2fb" stroke="#225f91" stroke-width="3"/>
+      <text x="332" y="99">Glycolysis</text>
+      <text x="332" y="130" font-size="24" font-weight="500" fill="#425b70">cytosol</text>
+    </g>
+    <g id="pyruvate">
+      <rect x="474" y="44" width="172" height="118" rx="16" fill="#e4f3ef" stroke="#136d63" stroke-width="3"/>
+      <text x="560" y="99">Pyruvate</text>
+      <text x="560" y="130" font-size="24" font-weight="500" fill="#425b70">3 carbons</text>
+    </g>
+    <g id="acetyl-coa">
+      <rect x="698" y="44" width="184" height="118" rx="16" fill="#e4f3ef" stroke="#136d63" stroke-width="3"/>
+      <text x="790" y="99">Acetyl-CoA</text>
+      <text x="790" y="130" font-size="24" font-weight="500" fill="#425b70">mitochondria</text>
+    </g>
+    <g id="tca-cycle">
+      <rect x="934" y="44" width="196" height="118" rx="16" fill="#e5f2fb" stroke="#225f91" stroke-width="3"/>
+      <text x="1032" y="99">TCA cycle</text>
+      <text x="1032" y="130" font-size="24" font-weight="500" fill="#425b70">releases CO<tspan font-size="18" dy="5">2</tspan></text>
+    </g>
+    <g id="glycogen">
+      <rect x="233" y="279" width="198" height="112" rx="16" fill="#fbe8e5" stroke="#a13f3d" stroke-width="3"/>
+      <text x="332" y="345">Glycogen</text>
+    </g>
+    <g id="amino-acids">
+      <rect x="466" y="279" width="188" height="112" rx="16" fill="#fbe8e5" stroke="#a13f3d" stroke-width="3"/>
+      <text x="560" y="329">Some</text>
+      <text x="560" y="363">amino acids</text>
+    </g>
+    <g id="fatty-acids">
+      <rect x="688" y="279" width="204" height="112" rx="16" fill="#fbe8e5" stroke="#a13f3d" stroke-width="3"/>
+      <text x="790" y="345">Fatty acids</text>
+    </g>
+    <g id="reduced-carriers">
+      <rect x="915" y="279" width="234" height="112" rx="16" fill="#e5f2fb" stroke="#225f91" stroke-width="3"/>
+      <text x="1032" y="331">Carriers</text>
+      <text x="1032" y="362" font-size="24" font-weight="500" fill="#425b70">NADH and FADH<tspan font-size="18" dy="5">2</tspan></text>
+    </g>
+    <g id="atp">
+      <rect x="585" y="534" width="190" height="110" rx="16" fill="#fff1cf" stroke="#8b570d" stroke-width="3"/>
+      <text x="680" y="599">ATP</text>
+    </g>
+    <g fill="#7f3432" font-size="24" font-weight="500" text-anchor="start">
+      <text id="glycogen-path-label" x="351" y="229">via glucose-6-P</text>
+      <text id="amino-acid-path-label" x="579" y="229">carbon skeletons</text>
+      <text id="fatty-acid-path-label" x="809" y="229">&#946;-oxidation</text>
+    </g>
+    <text id="atp-process-label" x="857" y="458" font-size="24" font-weight="500"
+          fill="#425b70">oxidative phosphorylation</text>
+  </g>
+</svg>

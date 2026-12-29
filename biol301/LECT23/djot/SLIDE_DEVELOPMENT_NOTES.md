@@ -101,12 +101,14 @@ separately. Teach through Key Takeaways. The same decks then provide the named S
   pixels, giving about 6 µm in this SEM projection. Keep that answer on the next slide. The old
   OpenStax SEM stays in the source assets. Independent NCI original and scale calibration were
   unresolved for that image, and the active deck uses the verified licensed Chen panel.
-- **23E, Which Tissues Can a Drug Reach?** `care23-systemic-chemotherapy-circulation.drawn.svg`
-  adapts the preexisting BIOL 301 course SVG created with Codex during the public lecture refresh.
-  Move the four blue connections behind the opaque center node and darken its secondary label.
-  The original source SVG is preserved. The normalized viewport preserves the four same tissue
-  labels and relationships. The [NCI chemotherapy page](https://www.cancer.gov/about-cancer/treatment/types/chemotherapy)
-  supports the concept. The figure is course artwork.
+- **23E, Which Tissues Can a Drug Reach?** The slide uses
+  `care23-systemic-chemotherapy-circulation.drawn.svg`. The companion file
+  `care23-systemic-chemotherapy.drawn.svg` contains the same original BIOL 301 artwork by
+  Codex. Follow the branching vessel to the small-intestinal lining, hair follicle, tumor
+  cells, or blood-forming marrow. The tissue sections use different magnifications. The
+  detail beside the cut bone shows nucleated marrow cells next to a blood channel. Use the
+  diagram to establish which tissues the drug can reach before asking students to predict
+  a response. [NCI, Chemotherapy](https://www.cancer.gov/about-cancer/treatment/types/chemotherapy)
 - **23B, Why Telomeres Matter, and 22E and 18D reuse.** The unchanged photo is by Hesed
   Padilla-Nash and Thomas Ried, NCI, [gallery item 2626](https://www.nigms.nih.gov/image-gallery/2626).
   The [NIGMS gallery](https://www.nigms.nih.gov/image-gallery) assigns [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).

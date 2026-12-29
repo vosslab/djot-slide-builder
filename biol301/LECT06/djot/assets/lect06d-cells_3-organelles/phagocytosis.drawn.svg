@@ -1,11 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="426" height="266" viewBox="48 80 426 266" role="img" aria-labelledby="title desc">
-  <title id="title">Phagocytosis</title>
-  <desc id="desc">A pigment particle enters a membrane-bound phagosome.</desc>
-  <style>text{font:500 21px sans-serif;fill:#17324d}</style>
-  <text x="62" y="110">Pigment particle</text>
-  <circle cx="145" cy="205" r="28" fill="#9d6658"/>
-  <path d="M180 205H278 M264 191L278 205L264 219" fill="none" stroke="#d24b43" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M310 145C350 95 430 110 450 165C470 220 425 270 365 265C300 260 280 205 310 145Z" fill="#d9eeec" stroke="#28799a" stroke-width="9"/>
-  <circle cx="370" cy="180" r="26" fill="#9d6658"/>
-  <text x="294" y="325">phagosome</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="325" viewBox="0 0 850 325" role="img" aria-labelledby="title desc">
+<title id="title">A cell encloses a pigment particle by phagocytosis</title>
+<desc id="desc">In a cell-section schematic, a pigment granule first lies outside the cell. The continuous membrane extends pseudopods and curves around the particle. It closes around it to form a separate single-membrane phagosome in the cytosol.</desc>
+<metadata>Original BIOL 301 course schematic. </metadata>
+<defs><marker id="arrow-197477" markerWidth="4" markerHeight="4" refX="3.4" refY="2" orient="auto"><path d="M0 0L4 2 0 4 1 2Z" fill="#197477"/></marker></defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="71" y="40" font-size="25" text-anchor="start" fill="#4a626a" font-weight="700">Outside the cell</text>
+<g transform="translate(16 0)">
+<path d="M0 139C49 131 86 140 130 140S212 130 250 139L250 275H0Z" fill="#d8f0ee" stroke="none" stroke-width="3"/><path d="M0 139C49 131 86 140 130 140S212 130 250 139" fill="none" stroke="#197477" stroke-width="5.5"/>
+</g>
+<g transform="translate(142 97)">
+<path d="M-17 1C-24-12-16-22-5-21C4-26 11-17 16-13C23-8 22 4 15 9C11 20-4 18-9 13C-18 12-20 6-17 1Z" fill="#855443" stroke="#51352a" stroke-width="3"/><path d="M-12-7q5-9 15-8" fill="none" stroke="#c18f76" stroke-width="2.8"/>
+</g>
+<text x="141" y="311" font-size="29" text-anchor="middle" fill="#183341" font-weight="700">Particle outside</text>
+<g transform="translate(300 0)">
+<path d="M0 139C29 138 60 153 72 122C81 99 85 76 107 72C119 71 120 79 112 85C78 118 97 172 126 177C154 181 179 127 150 89C137 72 146 67 158 75C179 91 177 131 198 138Q212 145 250 139L250 275H0Z" fill="#d8f0ee" stroke="none" stroke-width="3"/><path d="M0 139C29 138 60 153 72 122C81 99 85 76 107 72C119 71 120 79 112 85C78 118 97 172 126 177C154 181 179 127 150 89C137 72 146 67 158 75C179 91 177 131 198 138Q212 145 250 139" fill="none" stroke="#197477" stroke-width="5.5"/>
+</g>
+<g transform="translate(426 125)">
+<path d="M-17 1C-24-12-16-22-5-21C4-26 11-17 16-13C23-8 22 4 15 9C11 20-4 18-9 13C-18 12-20 6-17 1Z" fill="#855443" stroke="#51352a" stroke-width="3"/><path d="M-12-7q5-9 15-8" fill="none" stroke="#c18f76" stroke-width="2.8"/>
+</g>
+<text x="425" y="311" font-size="29" text-anchor="middle" fill="#183341" font-weight="700">Membrane wraps</text>
+<g transform="translate(584 0)">
+<path d="M0 139Q51 130 83 138Q123 147 156 139Q198 130 250 139L250 275H0Z" fill="#d8f0ee" stroke="none" stroke-width="3"/><path d="M0 139Q51 130 83 138Q123 147 156 139Q198 130 250 139" fill="none" stroke="#197477" stroke-width="5.5"/>
+</g>
+<ellipse cx="710" cy="202" rx="48" ry="40" fill="#f8f0e5" stroke="#197477" stroke-width="5"/>
+<g transform="translate(710 201)">
+<path d="M-17 1C-24-12-16-22-5-21C4-26 11-17 16-13C23-8 22 4 15 9C11 20-4 18-9 13C-18 12-20 6-17 1Z" fill="#855443" stroke="#51352a" stroke-width="3"/><path d="M-12-7q5-9 15-8" fill="none" stroke="#c18f76" stroke-width="2.8"/>
+</g>
+<text x="709" y="311" font-size="29" text-anchor="middle" fill="#183341" font-weight="700">Phagosome closes</text>
+<line x1="271" y1="144" x2="292" y2="144" stroke="#197477" stroke-width="4" marker-end="url(#arrow-197477)"/>
+<line x1="555" y1="144" x2="576" y2="144" stroke="#197477" stroke-width="4" marker-end="url(#arrow-197477)"/>
+<text x="43" y="244" font-size="25" text-anchor="start" fill="#197477" font-weight="700">Cytosol</text>
+</g>
 </svg>

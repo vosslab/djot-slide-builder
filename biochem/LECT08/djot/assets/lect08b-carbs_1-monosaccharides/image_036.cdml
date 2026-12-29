@@ -3,7 +3,7 @@
   <standard font_family="Atkinson Hyperlegible Next" font_size="38" line_color="#111111" line_width="3.2px" area_color="none" />
   <paper type="custom" orientation="landscape" size_x="292.806" size_y="486.833" crop_svg="1" crop_margin="28" />
   <rect id="792-blue-frame" x1="72.0" y1="100.0" x2="1320.0" y2="790.0" width="7.0" line_color="#83C0F2" />
-  <rect id="792-d-highlight-oh" x1="409.0" y1="527.0" x2="477.0" y2="581.0" width="0.1" area_color="#FFF200" line_color="#FFF200" />
+  <rect id="792-d-highlight-oh" x1="421" y1="531" x2="490" y2="577" width="0.1" area_color="#FFF200" line_color="#FFF200" />
   <molecule id="792-d">
     <atom id="792-d-c1" name="C" show="yes">
       <point x="365.0" y="202.0" z="0" />
@@ -20,9 +20,10 @@
     <atom id="792-d-c5" name="C" show="yes">
       <point x="365.0" y="554.0" z="0" />
     </atom>
-    <compact-group id="792-d-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+    <atom id="792-d-ch2oh-6" name="C" explicit_hydrogens="2" hydrogens="on">
       <point x="365.0" y="642.0" />
-    </compact-group>
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
     <atom id="792-d-o-carbonyl" name="O" show="yes">
       <point x="420.0" y="154.0" z="0" />
     </atom>
@@ -68,13 +69,19 @@
     <bond id="792-d-b12" start="792-d-c4" end="792-d-h4" type="n1" />
     <bond id="792-d-b13" start="792-d-c5" end="792-d-o5" type="n1" />
     <bond id="792-d-b14" start="792-d-c5" end="792-d-h5" type="n1" />
+    <atom id="792-d-ch2oh-6-oxygen" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="447.0" y="642.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="792-d-ch2oh-6-condensed" start="792-d-ch2oh-6" end="792-d-ch2oh-6-oxygen" type="n1" condensed="hydroxymethyl" />
   </molecule>
-  <text id="792-d-caption" background-color="#FFF200">
+  <rect id="792-d-caption-highlight" x1="260" y1="702" x2="452" y2="756" width="0.1" area_color="#FFF200" line_color="#FFF200" />
+  <text id="792-d-caption">
     <font family="Atkinson Hyperlegible Next" size="40" color="#111111" />
     <point x="267.8" y="700.0" z="0" />
     <ftext>D-glucose</ftext>
   </text>
-  <rect id="792-l-highlight-oh" x1="903.0" y1="527.0" x2="971.0" y2="581.0" width="0.1" area_color="#FFF200" line_color="#FFF200" />
+  <rect id="792-l-highlight-oh" x1="893" y1="531" x2="959" y2="577" width="0.1" area_color="#FFF200" line_color="#FFF200" />
   <molecule id="792-l">
     <atom id="792-l-c1" name="C" show="yes">
       <point x="1015.0" y="202.0" z="0" />
@@ -91,9 +98,10 @@
     <atom id="792-l-c5" name="C" show="yes">
       <point x="1015.0" y="554.0" z="0" />
     </atom>
-    <compact-group id="792-l-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+    <atom id="792-l-ch2oh-6" name="C" explicit_hydrogens="2" hydrogens="on">
       <point x="1015.0" y="642.0" />
-    </compact-group>
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
     <atom id="792-l-o-carbonyl" name="O" show="yes">
       <point x="1070.0" y="154.0" z="0" />
     </atom>
@@ -139,8 +147,14 @@
     <bond id="792-l-b12" start="792-l-c4" end="792-l-h4" type="n1" />
     <bond id="792-l-b13" start="792-l-c5" end="792-l-o5" type="n1" />
     <bond id="792-l-b14" start="792-l-c5" end="792-l-h5" type="n1" />
+    <atom id="792-l-ch2oh-6-oxygen" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="1097.0" y="642.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="792-l-ch2oh-6-condensed" start="792-l-ch2oh-6" end="792-l-ch2oh-6-oxygen" type="n1" condensed="hydroxymethyl" />
   </molecule>
-  <text id="792-l-caption" background-color="#FFF200">
+  <rect id="792-l-caption-highlight" x1="910" y1="702" x2="1097" y2="756" width="0.1" area_color="#FFF200" line_color="#FFF200" />
+  <text id="792-l-caption">
     <font family="Atkinson Hyperlegible Next" size="40" color="#111111" />
     <point x="917.8" y="700.0" z="0" />
     <ftext>L-glucose</ftext>

@@ -9,15 +9,15 @@
 </g>
 <g id="proton">
   <circle r="17" fill="#FFECCC" stroke="#603C00" stroke-width="2.5"/>
-  <text x="0" y="7" fill="#603C00" font-size="22" font-weight="750" text-anchor="middle">H&#8314;</text>
+  <text x="0" y="7" fill="#603C00" font-size="22" font-weight="700" text-anchor="middle">H&#8314;</text>
 </g>
 <g id="sucrose" stroke="#004D3E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
   <path d="M-23 0 L-17 -10 H-5 L1 0 L-5 10 H-17 Z M7 0 L15 -10 L25 -5 L25 6 L14 10 Z M1 0 H7" fill="#BFE3DC"/>
 </g>
 </defs>
 <g font-family="Atkinson Hyperlegible Next, sans-serif">
-<text x="153" y="35" fill="#333333" font-size="29" font-weight="750" text-anchor="middle">Outside cell</text>
-<text x="574" y="35" fill="#333333" font-size="29" font-weight="750" text-anchor="middle">Plant cytoplasm</text>
+<text x="153" y="35" fill="#333333" font-size="29" font-weight="700" text-anchor="middle">Outside cell</text>
+<text x="574" y="35" fill="#333333" font-size="29" font-weight="700" text-anchor="middle">Plant cytoplasm</text>
 <path d="M310 51 H25 Q9 51 9 67 V464 Q9 480 25 480 H310 Z" fill="#CEEBFD" fill-opacity=".38"/>
 <path d="M398 51 H735 Q751 51 751 67 V464 Q751 480 735 480 H398 Z" fill="#FFECCC" fill-opacity=".32"/>
 <rect x="311" y="51" width="86" height="429" fill="#EEEEEE"/>
@@ -52,14 +52,14 @@
 <g fill="none" stroke="#460A5C" stroke-width="29" stroke-linejoin="round" transform="translate(237 277) translate(0.000000,174.000000) scale(0.100000,-0.100000)"><path d="M503 1710 c-17 -45 -70 -64 -160 -57 -105 8 -128 -11 -119 -99 7 -66 -11 -104 -49 -104 -129 0 -98 -123 40 -160 58 -15 60 -17 68 -55 22 -104 27 -115 67 -140 42 -26 56 -58 46 -100 -7 -28 -24 -37 -106 -55 -159 -35 -202 -81 -210 -221 -5 -104 -22 -139 -66 -139 -54 0 -13 -78 49 -90 104 -22 122 -49 97 -147 -18 -75 -4 -184 31 -236 16 -23 31 -57 35 -75 9 -44 97 -50 108 -7 14 55 99 58 119 5 18 -47 249 -47 265 -1 7 21 19 31 42 36 40 9 155 61 195 89 86 60 371 55 494 -8 18 -10 55 -16 92 -16 33 0 88 -7 122 -16 94 -24 112 -7 112 112 0 114 52 232 117 265 51 26 65 51 77 139 12 90 37 120 100 120 76 0 112 77 68 144 -17 25 -113 76 -145 76 -43 0 -62 33 -62 110 0 83 25 120 80 120 36 0 101 55 161 137 21 28 48 54 59 58 39 12 28 81 -15 89 -27 5 -44 19 -74 59 -86 115 -92 117 -202 76 -89 -32 -207 -43 -277 -26 -31 8 -36 6 -73 -35 -41 -43 -41 -43 -123 -43 -82 0 -83 0 -126 -39 -60 -54 -196 -41 -327 30 -44 25 -74 34 -107 34 -73 0 -113 22 -136 74 -21 51 -43 66 -94 66 -35 0 -76 27 -76 50 0 28 -86 10 -97 -20z"/></g>
 </g>
 <path d="M590 85 H576 L557 118" fill="none" stroke="#043E62" stroke-width="2" stroke-linecap="round"/>
-<text x="502" y="72" fill="#043E62" font-size="25" font-weight="750" text-anchor="start">AHA2 proton pump</text>
+<text x="502" y="72" fill="#043E62" font-size="25" font-weight="700" text-anchor="start">AHA2 proton pump</text>
 <path d="M630 192 H606 L528 181" fill="none" stroke="#043E62" stroke-width="2" stroke-linecap="round"/>
 <circle cx="528" cy="181" r="4" fill="#043E62"/>
 <rect x="626" y="167" width="114" height="58" rx="10" fill="#FFFFFF" stroke="#043E62" stroke-width="2"/>
-<text x="683" y="191" fill="#043E62" font-size="20" font-weight="750" text-anchor="middle">ATP used</text>
-<text x="683" y="214" fill="#043E62" font-size="19" font-weight="650" text-anchor="middle">ADP + P&#7522;</text>
+<text x="683" y="191" fill="#043E62" font-size="20" font-weight="700" text-anchor="middle">ATP used</text>
+<text x="683" y="214" fill="#043E62" font-size="19" font-weight="600" text-anchor="middle">ADP + P&#7522;</text>
 <path d="M480 298 H462 L442 312" fill="none" stroke="#460A5C" stroke-width="2" stroke-linecap="round"/>
-<text x="487" y="305" fill="#460A5C" font-size="25" font-weight="750" text-anchor="start">SUC1 cotransporter</text>
+<text x="487" y="305" fill="#460A5C" font-size="25" font-weight="700" text-anchor="start">SUC1 cotransporter</text>
 <g id="relative-abundance"><use href="#proton" xlink:href="#proton" x="64" y="106"/>
 <use href="#proton" xlink:href="#proton" x="143" y="142"/>
 <use href="#proton" xlink:href="#proton" x="229" y="101"/>
@@ -73,16 +73,16 @@
 <use href="#sucrose" xlink:href="#sucrose" x="606" y="423"/>
 <use href="#sucrose" xlink:href="#sucrose" x="703" y="416"/>
 <use href="#sucrose" xlink:href="#sucrose" x="680" y="461"/></g>
-<text x="106" y="457" fill="#004D3E" font-size="23" font-weight="650" text-anchor="middle">Sucrose</text>
+<text x="106" y="457" fill="#004D3E" font-size="23" font-weight="600" text-anchor="middle">Sucrose</text>
 <g id="proton-export" stroke-linejoin="round" stroke-linecap="round">
 <path d="M 432 260 C 398 257 400 205 362 205 H 201" stroke="#FFFFFF" stroke-width="14" fill="none"/>
 <path d="M 181 205 L 205 193 V 217 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="7"/>
 <path d="M 432 260 C 398 257 400 205 362 205 H 201" stroke="#603C00" stroke-width="7" fill="none"/>
 <path d="M 181 205 L 205 193 V 217 Z" fill="#603C00"/>
 </g>
-<text x="221" y="188" fill="#603C00" font-size="23" font-weight="650" text-anchor="middle">H&#8314; out</text>
+<text x="221" y="188" fill="#603C00" font-size="23" font-weight="600" text-anchor="middle">H&#8314; out</text>
 
-<text x="354" y="505" fill="#333333" font-size="22" font-weight="750" text-anchor="middle">Plasma membrane</text>
-<text x="380" y="530" fill="#333333" font-size="19" font-weight="550" text-anchor="middle">Symbols show relative abundance. Arrows show net movement.</text>
+<text x="354" y="505" fill="#333333" font-size="22" font-weight="700" text-anchor="middle">Plasma membrane</text>
+<text x="380" y="530" fill="#333333" font-size="19" font-weight="600" text-anchor="middle">Symbols show relative abundance. Arrows show net movement.</text>
 </g>
 </svg>

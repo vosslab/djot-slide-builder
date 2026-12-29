@@ -123,11 +123,11 @@
       <g id="binding-sites" fill="none" stroke-linecap="round" stroke-linejoin="round">
         <g id="binding-site-i" transform="translate(461 184)">
           <path id="recess-i" d="M-24 12L-28-6C-28-20-15-27-1-27C15-28 24-20 26-9" stroke="#A76C34" stroke-width="5" />
-          <text x="48" y="-33" text-anchor="middle" fill="#662500" stroke="#FFEFDE" stroke-width="2.5" paint-order="stroke" font-size="24">I</text>
+          <text x="48" y="-33" text-anchor="middle" fill="#662500" font-size="24">I</text>
         </g>
         <g id="binding-site-ii" transform="translate(507 210)">
           <path id="recess-ii" d="M6-25C24-25 30-15 30-2L29 10C26 24 10 28-11 24" stroke="#A76C34" stroke-width="5" />
-          <text x="51" y="34" text-anchor="middle" fill="#662500" stroke="#FFEFDE" stroke-width="2.5" paint-order="stroke" font-size="24">II</text>
+          <text x="51" y="34" text-anchor="middle" fill="#662500" font-size="24">II</text>
         </g>
       </g>
     </g>

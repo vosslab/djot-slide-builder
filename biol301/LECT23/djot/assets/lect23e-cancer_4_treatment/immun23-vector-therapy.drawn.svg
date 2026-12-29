@@ -1,1 +1,150 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><rect width="900" height="520" rx="24" fill="white"/><style>text{font:600 21px Arial,Helvetica,sans-serif;fill:#243746}.s{font-size:17px;font-weight:400}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#17324d"/></marker></defs><circle cx="115" cy="225" r="53" fill="#e9f2f6" stroke="#2878a5" stroke-width="4"/><text x="115" y="233" text-anchor="middle" class="">1</text><text x="115" y="330" text-anchor="middle" class="s">vector</text><circle cx="335" cy="225" r="53" fill="#e9f2f6" stroke="#2878a5" stroke-width="4"/><text x="335" y="233" text-anchor="middle" class="">2</text><text x="335" y="330" text-anchor="middle" class="s">T cell</text><circle cx="565" cy="225" r="53" fill="#e9f2f6" stroke="#2878a5" stroke-width="4"/><text x="565" y="233" text-anchor="middle" class="">3</text><text x="565" y="330" text-anchor="middle" class="s">new receptor</text><circle cx="785" cy="225" r="53" fill="#e9f2f6" stroke="#2878a5" stroke-width="4"/><text x="785" y="233" text-anchor="middle" class="">4</text><text x="785" y="330" text-anchor="middle" class="s">target contact</text><path d="M175 225L270 225" stroke="#17324d" stroke-width="5" fill="none" marker-end="url(#a)"/><path d="M395 225L490 225" stroke="#17324d" stroke-width="5" fill="none" marker-end="url(#a)"/><path d="M625 225L720 225" stroke="#17324d" stroke-width="5" fill="none" marker-end="url(#a)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="286" viewBox="0 0 1000 286" role="img" aria-labelledby="title desc">
+<title id="title">Viral vector to CAR recognition</title>
+<desc id="desc">An explanatory sequence follows viral-vector gene delivery to a T cell, display of its new receptor, and receptor binding to a separate target cell.</desc>
+<g font-family="Atkinson Hyperlegible Next,Atkinson Hyperlegible,Arial,sans-serif">
+<defs><marker id="arrow" viewBox="0 0 11 12" refX="10" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#425763"/></marker></defs>
+<g transform="translate(109 129) scale(1.03)">
+<g transform="rotate(0)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<g transform="rotate(40)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<g transform="rotate(80)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<g transform="rotate(120)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<g transform="rotate(160)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<g transform="rotate(200)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<g transform="rotate(240)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<g transform="rotate(280)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<g transform="rotate(320)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<ellipse cx="0" cy="0" rx="38" ry="38" fill="#E6CAE5" stroke="#60407A" stroke-width="3" />
+<ellipse cx="0" cy="0" rx="32" ry="32" fill="#F0E8EF" stroke="#A879A2" stroke-width="2" />
+<path d="M-22 -6 L-9 -24 L14 -22 L24 -5 L16 19 L-10 24 L-23 10Z" fill="#C7ABDC" stroke="#60407A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-14 -5 Q-10 -15 -3 -7 T9 -4 Q18 -3 12 5 Q8 13 2 5 Q-2 3 -6 9 Q-11 15 -14 7" fill="none" stroke="#8A4D1D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M187 129 H253" fill="none" stroke="#425763" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<g transform="translate(346 129) scale(1.15 1.15)">
+<path d="M55 0 C55 12 50 20 47 28 C38 51 16 58 -7 54 C-32 51 -50 36 -54 13 C-61 -10 -46 -37 -23 -49 C1 -61 23 -53 38 -37 C48 -27 55 -15 55 0Z" fill="#D5EAEE" stroke="#246280" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-44 -14 Q-40 -35 -18 -44 M26 42 Q42 36 49 25" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-8 -30 C12 -34 32 -22 32 1 C33 23 17 36 -5 34 C-24 34 -38 18 -37 -2 C-36 -15 -24 -28 -8 -30Z" fill="#9EC8D8" stroke="#246280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="3" cy="2" rx="5.5" ry="4" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="-38" cy="-21" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="38" cy="-19" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="42" cy="19" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="29" cy="36" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="-30" cy="29" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+</g>
+<g transform="translate(267 100) scale(0.4)">
+<g transform="rotate(0)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<g transform="rotate(40)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<g transform="rotate(80)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<g transform="rotate(120)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<g transform="rotate(160)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<g transform="rotate(200)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<g transform="rotate(240)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<g transform="rotate(280)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<g transform="rotate(320)">
+<path d="M0 -37 V-48" fill="none" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-51" rx="4.8" ry="3.7" fill="#DDA8D4" stroke="#60407A" stroke-width="1.5" />
+</g>
+<ellipse cx="0" cy="0" rx="38" ry="38" fill="#E6CAE5" stroke="#60407A" stroke-width="3" />
+<ellipse cx="0" cy="0" rx="32" ry="32" fill="#F0E8EF" stroke="#A879A2" stroke-width="2" />
+<path d="M-22 -6 L-9 -24 L14 -22 L24 -5 L16 19 L-10 24 L-23 10Z" fill="#C7ABDC" stroke="#60407A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-14 -5 Q-10 -15 -3 -7 T9 -4 Q18 -3 12 5 Q8 13 2 5 Q-2 3 -6 9 Q-11 15 -14 7" fill="none" stroke="#8A4D1D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M428 129 H479" fill="none" stroke="#425763" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<g transform="translate(565 129) scale(1.15 1.15)">
+<path d="M55 0 C55 12 50 20 47 28 C38 51 16 58 -7 54 C-32 51 -50 36 -54 13 C-61 -10 -46 -37 -23 -49 C1 -61 23 -53 38 -37 C48 -27 55 -15 55 0Z" fill="#D5EAEE" stroke="#246280" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-44 -14 Q-40 -35 -18 -44 M26 42 Q42 36 49 25" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-8 -30 C12 -34 32 -22 32 1 C33 23 17 36 -5 34 C-24 34 -38 18 -37 -2 C-36 -15 -24 -28 -8 -30Z" fill="#9EC8D8" stroke="#246280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="3" cy="2" rx="5.5" ry="4" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="-38" cy="-21" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="38" cy="-19" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="42" cy="19" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="29" cy="36" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="-30" cy="29" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+</g>
+<path d="M624 128 H639 L648 115 M639 128 L648 141" fill="none" stroke="#176E70" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M669 129 H727" fill="none" stroke="#425763" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<g transform="translate(800 129) scale(0.86 0.86)">
+<path d="M55 0 C55 12 50 20 47 28 C38 51 16 58 -7 54 C-32 51 -50 36 -54 13 C-61 -10 -46 -37 -23 -49 C1 -61 23 -53 38 -37 C48 -27 55 -15 55 0Z" fill="#D5EAEE" stroke="#246280" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-44 -14 Q-40 -35 -18 -44 M26 42 Q42 36 49 25" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-8 -30 C12 -34 32 -22 32 1 C33 23 17 36 -5 34 C-24 34 -38 18 -37 -2 C-36 -15 -24 -28 -8 -30Z" fill="#9EC8D8" stroke="#246280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="3" cy="2" rx="5.5" ry="4" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="-38" cy="-21" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="38" cy="-19" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="42" cy="19" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="29" cy="36" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="-30" cy="29" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+</g>
+<g transform="translate(925 129) scale(-0.83 0.83)">
+<path d="M60 0 C57 17 62 27 47 45 C33 62 12 51 -5 54 C-25 57 -33 45 -45 37 C-62 24 -55 12 -59 -2 C-64 -18 -49 -29 -43 -40 C-32 -55 -17 -47 -3 -53 C14 -59 35 -53 44 -39 C55 -25 64 -17 60 0Z" fill="#F4D7CE" stroke="#9B4947" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-44 -14 Q-40 -35 -18 -44 M26 42 Q42 36 49 25" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M7 -28 C26 -29 35 -14 36 0 C37 17 22 31 5 32 C-9 31 -26 23 -26 8 C-30 -8 -17 -32 7 -28Z" fill="#D99C99" stroke="#9B4947" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="3" cy="2" rx="5.5" ry="4" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="-38" cy="-20" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="41" cy="-21" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="48" cy="20" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="-32" cy="33" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="-40" cy="12" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+</g>
+<g transform="translate(861 129) scale(0.79)">
+<path d="M-29 -4 H-14 L-6 -15 Q4 -19 11 -11 L7 -4 L2 -5 L-2 0 L2 4 L7 3 L11 9 Q4 17 -6 14 L-14 6 H-29Z" fill="#BDE2DF" stroke="#176E70" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M7 -3 L15 -11 L23 -7 L26 -3 H34 V5 H24 L17 10 L7 3 L3 0Z" fill="#F8D889" stroke="#986300" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="108" y="234" text-anchor="middle" fill="#173343" font-size="27" font-weight="700">Viral vector</text>
+<text x="341" y="234" text-anchor="middle" fill="#173343" font-size="27" font-weight="700">T cell receives</text>
+<text x="341" y="262" text-anchor="middle" fill="#173343" font-size="25">new gene</text>
+<text x="563" y="234" text-anchor="middle" fill="#173343" font-size="27" font-weight="700">T cell displays</text>
+<text x="563" y="262" text-anchor="middle" fill="#173343" font-size="25">new receptor</text>
+<text x="855" y="234" text-anchor="middle" fill="#173343" font-size="26" font-weight="700">Receptor binds target</text>
+<text x="860" y="262" text-anchor="middle" fill="#173343" font-size="25">on another cell</text>
+</g>
+</svg>

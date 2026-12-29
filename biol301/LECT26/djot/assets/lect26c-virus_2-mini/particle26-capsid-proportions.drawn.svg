@@ -1,9 +1,116 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="440" viewBox="0 0 820 440">
-<title>Compact, elongated, and flattened capsid silhouettes</title>
-<desc>Three faceted schematic shells compare compact, elongated, and flattened overall proportions.</desc>
-<g fill="#B8DCFF" fill-opacity=".48" stroke="#24578F" stroke-width="3" stroke-linejoin="round">
-<g transform="translate(145 220)"><path d="M0-118L88-76 112 20 65 101 0 119-65 101-112 20-88-76Z"/><path d="M0-118V0M-88-76L0 0 88-76M-112 20L0 0 112 20M-65 101L0 0 65 101M0 0V119" fill="none" stroke-width="2.5"/></g>
-<g transform="translate(410 220)"><path d="M0-166L66-114 82-24 74 78 0 166-74 78-82-24-66-114Z"/><path d="M0-166V0M-66-114L0 0 66-114M-82-24L0 0 82-24M-74 78L0 0 74 78M0 0V166" fill="none" stroke-width="2.5"/></g>
-<g transform="translate(660 220)"><path d="M-150 0L-92-64 0-78 92-64 150 0 92 64 0 78-92 64Z"/><path d="M-150 0H150M-92-64L0 0 92-64M-92 64L0 0 92 64M0-78V78" fill="none" stroke-width="2.5"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="338" viewBox="0 0 842 338" role="img" aria-labelledby="title desc">
+<title id="title">Compact, elongated and flattened shells</title>
+<desc id="desc">Three idealized faceted capsid shells from the same orientation. Relative dimensions move along one axis to emphasize shape.</desc>
+<style>text{font-family:Atkinson Hyperlegible Next, Arial, sans-serif;fill:#263f50}</style>
+<g transform="translate(154 161) scale(1 1)"><g id="compact" stroke-linecap="round" stroke-linejoin="round">
+<g class="faces">
+<polygon points="-53.52,79.38 -25.11,82.04 -102.12,9.74" fill="#6694B0" stroke="#6694B0" stroke-width="0.9" opacity="1"/>
+<polygon points="53.52,90.03 -25.11,82.04 -53.52,79.38" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="-25.11,-22.66 -102.12,9.74 -25.11,82.04" fill="#B9D2E2" stroke="#B9D2E2" stroke-width="0.9" opacity="1"/>
+<polygon points="-25.11,82.04 53.52,90.03 71.08,26.96" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="71.08,26.96 -25.11,-22.66 -25.11,82.04" fill="#A2C1D4" stroke="#A2C1D4" stroke-width="0.9" opacity="1"/>
+<polygon points="71.08,26.96 53.52,90.03 102.12,-9.74" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="53.52,-79.38 71.08,26.96 102.12,-9.74" fill="#6593AF" stroke="#6593AF" stroke-width="0.9" opacity="1"/>
+<polygon points="-53.52,-90.03 -102.12,9.74 -25.11,-22.66" fill="#DDEDF8" stroke="#DDEDF8" stroke-width="0.9" opacity="1"/>
+<polygon points="-53.52,-90.03 -25.11,-22.66 53.52,-79.38" fill="#DCEDF7" stroke="#DCEDF7" stroke-width="0.9" opacity="1"/>
+<polygon points="-25.11,-22.66 71.08,26.96 53.52,-79.38" fill="#B8D2E1" stroke="#B8D2E1" stroke-width="0.9" opacity="1"/>
 </g>
+<g class="front-edges" stroke="#344651" stroke-width="2.2">
+<line x1="-53.52" y1="79.38" x2="-25.11" y2="82.04"/>
+<line x1="-25.11" y1="82.04" x2="-102.12" y2="9.74"/>
+<line x1="-25.11" y1="82.04" x2="53.52" y2="90.03"/>
+<line x1="-102.12" y1="9.74" x2="-25.11" y2="-22.66"/>
+<line x1="-25.11" y1="82.04" x2="-25.11" y2="-22.66"/>
+<line x1="53.52" y1="90.03" x2="71.08" y2="26.96"/>
+<line x1="-25.11" y1="82.04" x2="71.08" y2="26.96"/>
+<line x1="-25.11" y1="-22.66" x2="71.08" y2="26.96"/>
+<line x1="102.12" y1="-9.74" x2="71.08" y2="26.96"/>
+<line x1="71.08" y1="26.96" x2="53.52" y2="-79.38"/>
+<line x1="-53.52" y1="-90.03" x2="-25.11" y2="-22.66"/>
+<line x1="-25.11" y1="-22.66" x2="53.52" y2="-79.38"/>
+</g>
+<g class="silhouette" stroke="#344651" stroke-width="3.8">
+<line x1="-53.52" y1="79.38" x2="53.52" y2="90.03"/>
+<line x1="102.12" y1="-9.74" x2="53.52" y2="90.03"/>
+<line x1="-53.52" y1="79.38" x2="-102.12" y2="9.74"/>
+<line x1="-53.52" y1="-90.03" x2="-102.12" y2="9.74"/>
+<line x1="102.12" y1="-9.74" x2="53.52" y2="-79.38"/>
+<line x1="-53.52" y1="-90.03" x2="53.52" y2="-79.38"/>
+</g>
+</g></g>
+<text x="154" y="319" font-size="25" text-anchor="middle" font-weight="700">Compact</text>
+<g transform="translate(423 161) scale(0.78 1.32)"><g id="elongated" stroke-linecap="round" stroke-linejoin="round">
+<g class="faces">
+<polygon points="-53.52,79.38 -25.11,82.04 -102.12,9.74" fill="#6694B0" stroke="#6694B0" stroke-width="0.9" opacity="1"/>
+<polygon points="53.52,90.03 -25.11,82.04 -53.52,79.38" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="-25.11,-22.66 -102.12,9.74 -25.11,82.04" fill="#B9D2E2" stroke="#B9D2E2" stroke-width="0.9" opacity="1"/>
+<polygon points="-25.11,82.04 53.52,90.03 71.08,26.96" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="71.08,26.96 -25.11,-22.66 -25.11,82.04" fill="#A2C1D4" stroke="#A2C1D4" stroke-width="0.9" opacity="1"/>
+<polygon points="71.08,26.96 53.52,90.03 102.12,-9.74" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="53.52,-79.38 71.08,26.96 102.12,-9.74" fill="#6593AF" stroke="#6593AF" stroke-width="0.9" opacity="1"/>
+<polygon points="-53.52,-90.03 -102.12,9.74 -25.11,-22.66" fill="#DDEDF8" stroke="#DDEDF8" stroke-width="0.9" opacity="1"/>
+<polygon points="-53.52,-90.03 -25.11,-22.66 53.52,-79.38" fill="#DCEDF7" stroke="#DCEDF7" stroke-width="0.9" opacity="1"/>
+<polygon points="-25.11,-22.66 71.08,26.96 53.52,-79.38" fill="#B8D2E1" stroke="#B8D2E1" stroke-width="0.9" opacity="1"/>
+</g>
+<g class="front-edges" stroke="#344651" stroke-width="2.2">
+<line x1="-53.52" y1="79.38" x2="-25.11" y2="82.04"/>
+<line x1="-25.11" y1="82.04" x2="-102.12" y2="9.74"/>
+<line x1="-25.11" y1="82.04" x2="53.52" y2="90.03"/>
+<line x1="-102.12" y1="9.74" x2="-25.11" y2="-22.66"/>
+<line x1="-25.11" y1="82.04" x2="-25.11" y2="-22.66"/>
+<line x1="53.52" y1="90.03" x2="71.08" y2="26.96"/>
+<line x1="-25.11" y1="82.04" x2="71.08" y2="26.96"/>
+<line x1="-25.11" y1="-22.66" x2="71.08" y2="26.96"/>
+<line x1="102.12" y1="-9.74" x2="71.08" y2="26.96"/>
+<line x1="71.08" y1="26.96" x2="53.52" y2="-79.38"/>
+<line x1="-53.52" y1="-90.03" x2="-25.11" y2="-22.66"/>
+<line x1="-25.11" y1="-22.66" x2="53.52" y2="-79.38"/>
+</g>
+<g class="silhouette" stroke="#344651" stroke-width="3.8">
+<line x1="-53.52" y1="79.38" x2="53.52" y2="90.03"/>
+<line x1="102.12" y1="-9.74" x2="53.52" y2="90.03"/>
+<line x1="-53.52" y1="79.38" x2="-102.12" y2="9.74"/>
+<line x1="-53.52" y1="-90.03" x2="-102.12" y2="9.74"/>
+<line x1="102.12" y1="-9.74" x2="53.52" y2="-79.38"/>
+<line x1="-53.52" y1="-90.03" x2="53.52" y2="-79.38"/>
+</g>
+</g></g>
+<text x="423" y="319" font-size="25" text-anchor="middle" font-weight="700">Elongated</text>
+<g transform="translate(689 161) scale(1.14 0.62)"><g id="flattened" stroke-linecap="round" stroke-linejoin="round">
+<g class="faces">
+<polygon points="-53.52,79.38 -25.11,82.04 -102.12,9.74" fill="#6694B0" stroke="#6694B0" stroke-width="0.9" opacity="1"/>
+<polygon points="53.52,90.03 -25.11,82.04 -53.52,79.38" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="-25.11,-22.66 -102.12,9.74 -25.11,82.04" fill="#B9D2E2" stroke="#B9D2E2" stroke-width="0.9" opacity="1"/>
+<polygon points="-25.11,82.04 53.52,90.03 71.08,26.96" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="71.08,26.96 -25.11,-22.66 -25.11,82.04" fill="#A2C1D4" stroke="#A2C1D4" stroke-width="0.9" opacity="1"/>
+<polygon points="71.08,26.96 53.52,90.03 102.12,-9.74" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="53.52,-79.38 71.08,26.96 102.12,-9.74" fill="#6593AF" stroke="#6593AF" stroke-width="0.9" opacity="1"/>
+<polygon points="-53.52,-90.03 -102.12,9.74 -25.11,-22.66" fill="#DDEDF8" stroke="#DDEDF8" stroke-width="0.9" opacity="1"/>
+<polygon points="-53.52,-90.03 -25.11,-22.66 53.52,-79.38" fill="#DCEDF7" stroke="#DCEDF7" stroke-width="0.9" opacity="1"/>
+<polygon points="-25.11,-22.66 71.08,26.96 53.52,-79.38" fill="#B8D2E1" stroke="#B8D2E1" stroke-width="0.9" opacity="1"/>
+</g>
+<g class="front-edges" stroke="#344651" stroke-width="2.2">
+<line x1="-53.52" y1="79.38" x2="-25.11" y2="82.04"/>
+<line x1="-25.11" y1="82.04" x2="-102.12" y2="9.74"/>
+<line x1="-25.11" y1="82.04" x2="53.52" y2="90.03"/>
+<line x1="-102.12" y1="9.74" x2="-25.11" y2="-22.66"/>
+<line x1="-25.11" y1="82.04" x2="-25.11" y2="-22.66"/>
+<line x1="53.52" y1="90.03" x2="71.08" y2="26.96"/>
+<line x1="-25.11" y1="82.04" x2="71.08" y2="26.96"/>
+<line x1="-25.11" y1="-22.66" x2="71.08" y2="26.96"/>
+<line x1="102.12" y1="-9.74" x2="71.08" y2="26.96"/>
+<line x1="71.08" y1="26.96" x2="53.52" y2="-79.38"/>
+<line x1="-53.52" y1="-90.03" x2="-25.11" y2="-22.66"/>
+<line x1="-25.11" y1="-22.66" x2="53.52" y2="-79.38"/>
+</g>
+<g class="silhouette" stroke="#344651" stroke-width="3.8">
+<line x1="-53.52" y1="79.38" x2="53.52" y2="90.03"/>
+<line x1="102.12" y1="-9.74" x2="53.52" y2="90.03"/>
+<line x1="-53.52" y1="79.38" x2="-102.12" y2="9.74"/>
+<line x1="-53.52" y1="-90.03" x2="-102.12" y2="9.74"/>
+<line x1="102.12" y1="-9.74" x2="53.52" y2="-79.38"/>
+<line x1="-53.52" y1="-90.03" x2="53.52" y2="-79.38"/>
+</g>
+</g></g>
+<text x="689" y="319" font-size="25" text-anchor="middle" font-weight="700">Flattened</text>
 </svg>

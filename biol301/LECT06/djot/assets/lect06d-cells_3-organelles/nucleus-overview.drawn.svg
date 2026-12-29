@@ -1,18 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="503" viewBox="54 57 900 503">
-<title>Nucleus and envelope overview</title>
-<desc>Original schematic shows a nucleus in a eukaryotic cell and enlarges the double nuclear envelope. Internal features and sizes are simplified and not to scale.</desc>
-<defs><style>.t{font:600 25px 'Atkinson Hyperlegible Next',sans-serif;fill:#202a32}.s{font:500 21px 'Atkinson Hyperlegible Next',sans-serif;fill:#374650}.l{stroke:#384d56;stroke-width:3;fill:none}</style><marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#4e8583"/></marker></defs>
-<path d="M85 257 C109 146 263 105 372 165 C458 212 456 355 382 430 C291 524 116 469 82 365 C71 330 75 288 85 257Z" fill="#dcefeb" stroke="#577e7b" stroke-width="6"/>
-<path d="M210 254 C238 207 305 200 343 232 C382 264 378 325 346 351 C309 382 247 368 222 340 C204 322 199 277 210 254Z" fill="#dddaf0" stroke="#6c79aa" stroke-width="6"/>
-<ellipse cx="300" cy="282" rx="21" ry="27" fill="#b97174" stroke="#824d63" stroke-width="2"/>
-<text x="105" y="489" class="s">Cell</text><path d="M143 475 L177 435" class="l"/>
-<text x="247" y="398" class="s">Nucleus</text><path d="M278 380 L293 359" class="l"/>
-<path d="M377 272 C469 242 497 238 568 255" fill="none" stroke="#4e8583" stroke-width="8" marker-end="url(#arr)"/>
-<rect x="575" y="122" width="353" height="373" rx="28" fill="#eef1fa" stroke="#647b9d" stroke-width="12"/>
-<rect x="588" y="135" width="327" height="347" rx="23" fill="none" stroke="#e8b36f" stroke-width="5"/>
-<path d="M618 252 C662 220 694 278 742 246 S824 275 879 244" class="l" stroke="#9a6592" stroke-width="7"/>
-<ellipse cx="752" cy="345" rx="53" ry="37" fill="#b97174" stroke="#824d63" stroke-width="3"/>
-<path d="M668 132 C669 102 698 82 728 82 H868 C897 82 921 102 929 132" fill="none" stroke="#6b9a9b" stroke-width="13"/>
-<g fill="#354e58"><circle cx="715" cy="84" r="6"/><circle cx="741" cy="82" r="6"/><circle cx="767" cy="82" r="6"/><circle cx="793" cy="82" r="6"/><circle cx="819" cy="82" r="6"/><circle cx="845" cy="84" r="6"/></g>
-<text x="598" y="537" class="t">Double nuclear envelope</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="343" viewBox="0 0 850 343" role="img" aria-labelledby="title desc">
+<title id="title">Nucleus and nuclear envelope overview</title>
+<desc id="desc">A cell section enlarges to a matching nucleus section. A nuclear pore crosses both membranes of the envelope. The outer membrane is continuous with rough ER. Inside are chromatin strands and a single nucleolus.</desc>
+<metadata>Original BIOL 301 course schematic. </metadata>
+<defs>
+  <mask id="pore-opening" maskUnits="userSpaceOnUse" x="320" y="32" width="415" height="285">
+    <rect x="320" y="32" width="415" height="285" fill="white"/>
+    <rect x="451" y="37" width="25" height="31" rx="3" fill="black"/>
+  </mask>
+</defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 185C31 111 94 75 178 81C245 88 286 120 275 192C265 273 184 301 111 279C45 268 18 230 26 185Z" fill="#f8f0de" stroke="#a05c23" stroke-width="4.5"/>
+<g transform="translate(151 181) scale(.68)">
+<g transform="translate(0 0)">
+<circle cx="0" cy="0" r="92" fill="#d8cbe9" stroke="#654686" stroke-width="4"/><circle cx="0" cy="0" r="84" fill="#eee3f6" stroke="#654686" stroke-width="2.5"/><path d="M-54-30q19-17 34 0t33-2t40-9M-44 31q14 12 29-6t25-3M13 49q14-16 27-9" fill="none" stroke="#9c78ac" stroke-width="3.5"/><ellipse cx="15" cy="-1" rx="28" ry="21" fill="#aa799a" stroke="#8e376a" stroke-width="3.3"/><path d="M0 2q9-11 23-4" fill="none" stroke="#f0cbe3" stroke-width="2.8"/>
+</g>
+</g>
+<text x="151" y="319" font-size="31" text-anchor="middle" fill="#183341" font-weight="700">Cell section</text>
+<path d="M208 133L332 73M208 229L330 284" fill="none" stroke="#4a626a" stroke-width="2.7" stroke-dasharray="7 6"/>
+<g id="enlarged-nucleus" transform="translate(-1 19) scale(.9)">
+<g mask="url(#pore-opening)">
+<path d="M375 93C394 55 440 46 482 47C525 41 564 59 590 86C627 81 653 89 689 80Q713 76 713 91Q712 104 688 107C664 111 635 114 607 109C638 161 627 222 598 259C552 315 452 330 392 288C343 255 325 183 350 131Z" fill="#d8f0ee" stroke="#197477" stroke-width="5"/>
+<path d="M385 100C405 65 444 58 483 60C532 53 574 76 598 111C628 163 615 217 585 254C543 302 458 318 401 277C353 243 338 183 362 136Z" fill="#f0e4f6" stroke="#654686" stroke-width="4"/>
+</g>
+<g id="nuclear-pore" fill="#b7874d" stroke="#68482e" stroke-width="2.6">
+  <rect x="444" y="42" width="14" height="26" rx="5"/>
+  <rect x="469" y="41" width="14" height="26" rx="5"/>
+</g>
+<path d="M398 137q20-19 43-3t47 2t51-14M404 235q19 10 49-8t58 1q25 11 50-8M455 92q17-15 49-7" fill="none" stroke="#9674ab" stroke-width="4"/>
+<path d="M468 177C472 149 516 145 537 160C566 179 553 211 526 214C496 226 464 205 468 177Z" fill="#b784aa" stroke="#8e376a" stroke-width="3.5"/>
+<path d="M484 179q12-16 38-9m-35 25q19 10 43-4" fill="none" stroke="#f4dbe9" stroke-width="3.2"/>
+<ellipse cx="615" cy="80" rx="5.3" ry="3.8" fill="#654686" stroke="#183341" stroke-width="0.9"/>
+<ellipse cx="632" cy="80" rx="5.3" ry="3.8" fill="#654686" stroke="#183341" stroke-width="0.9"/>
+<ellipse cx="649" cy="79" rx="5.3" ry="3.8" fill="#654686" stroke="#183341" stroke-width="0.9"/>
+<ellipse cx="668" cy="77" rx="5.3" ry="3.8" fill="#654686" stroke="#183341" stroke-width="0.9"/>
+<ellipse cx="687" cy="73" rx="5.3" ry="3.8" fill="#654686" stroke="#183341" stroke-width="0.9"/>
+<ellipse cx="701" cy="74" rx="5.3" ry="3.8" fill="#654686" stroke="#183341" stroke-width="0.9"/>
+</g>
+<g id="structural-leaders" fill="none" stroke="#4a626a" stroke-width="2.8">
+  <path d="M376 36L403 57L406 63"/>
+  <path d="M640 101L678 63H831"/>
+  <path d="M481 129L656 146H831"/>
+  <path d="M482 181L653 219H831"/>
+  <path d="M529 249L552 282H831M537 256L552 282"/>
+</g>
+<g fill="#183341">
+  <circle cx="406" cy="63" r="3.7"/>
+  <circle cx="640" cy="101" r="3.7"/>
+  <circle cx="481" cy="129" r="3.7"/>
+  <circle cx="482" cy="181" r="3.7"/>
+  <circle cx="529" cy="249" r="3.7" fill="#654686"/>
+  <circle cx="537" cy="256" r="3.7" fill="#197477"/>
+</g>
+<g font-size="31" fill="#183341" font-weight="700" text-anchor="end">
+  <text x="372" y="33">Nuclear pore</text>
+  <text x="831" y="52">Rough ER</text>
+  <text x="831" y="135">Chromatin</text>
+  <text x="831" y="208">Nucleolus</text>
+  <text x="831" y="271">Nuclear envelope</text>
+  <text x="831" y="312" font-size="27" font-weight="400">Two membranes</text>
+</g>
+</g>
 </svg>

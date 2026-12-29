@@ -214,7 +214,7 @@ color-theme: biochemistry
 
 @body
 
-![Ribose and deoxyribose comparison](assets/lect09b-nucleic_acids_1-nucleotides/image_011.drawn.svg)
+![At carbon 2 prime, ribose on the left has a hydroxyl group pointing down. Deoxyribose on the right has hydrogen in the same position.](assets/lect09b-nucleic_acids_1-nucleotides/image_011.drawn.svg)
 
 === layout: one-panel
 @replaceme
@@ -230,15 +230,21 @@ color-theme: biochemistry
 
 @left
 
-![DNA nucleotide examples](assets/lect09b-nucleic_acids_1-nucleotides/image_013.png)
+![From left to right, the four 5&#8242;-monophosphates are deoxyadenylate (deoxyadenosine 5&#8242;-monophosphate, A, dA, dAMP), deoxyguanylate (deoxyguanosine 5&#8242;-monophosphate, G, dG, dGMP), deoxythymidylate (deoxythymidine 5&#8242;-monophosphate, T, dT, dTMP) and deoxycytidylate (deoxycytidine 5&#8242;-monophosphate, C, dC, dCMP).](assets/lect09b-nucleic_acids_1-nucleotides/image_013.png)
+
+| A | G | T | C |
+| --- | --- | --- | --- |
+| dAMP | dGMP | dTMP | dCMP |
+
+Each has a 5&#8242; phosphate. Compare dGMP with 3&#8242;-dGMP at right.
 
 @top-right
 
-![3&#8242;-dGMP](assets/lect09b-nucleic_acids_1-nucleotides/image_014.png)
+![Deoxyguanosine 3&#8242;-monophosphate (3&#8242;-dGMP). Phosphate attaches through the oxygen at carbon 3&#8242; of deoxyribose. The 5&#8242; hydroxyl is free.](assets/lect09b-nucleic_acids_1-nucleotides/image_014.png)
 
 @bottom-right
 
-![DNA sugar comparison with deoxyribose outlined](assets/lect09b-nucleic_acids_1-nucleotides/image_011.dna-highlight.drawn.svg)
+![The outline marks deoxyribose on the right. At carbon 2 prime it has hydrogen, where ribose on the left has a hydroxyl group.](assets/lect09b-nucleic_acids_1-nucleotides/image_011.dna-highlight.drawn.svg)
 
 === layout: two-panels
 
@@ -246,11 +252,17 @@ color-theme: biochemistry
 
 @left
 
-![RNA nucleotide examples](assets/lect09b-nucleic_acids_1-nucleotides/image_016.png)
+![From left to right, the four 5&#8242;-monophosphates are adenylate (adenosine 5&#8242;-monophosphate, A, AMP), guanylate (guanosine 5&#8242;-monophosphate, G, GMP), uridylate (uridine 5&#8242;-monophosphate, U, UMP) and cytidylate (cytidine 5&#8242;-monophosphate, C, CMP).](assets/lect09b-nucleic_acids_1-nucleotides/image_016.png)
+
+| A | G | U | C |
+| --- | --- | --- | --- |
+| AMP | GMP | UMP | CMP |
+
+Each has a 5&#8242; phosphate.
 
 @right
 
-![RNA sugar comparison with ribose outlined](assets/lect09b-nucleic_acids_1-nucleotides/image_011.rna-highlight.drawn.svg)
+![The outline marks ribose on the left. At carbon 2 prime it has a hydroxyl group, where deoxyribose on the right has hydrogen.](assets/lect09b-nucleic_acids_1-nucleotides/image_011.rna-highlight.drawn.svg)
 
 === layout: section
 
@@ -290,7 +302,7 @@ color-theme: biochemistry
 
 @right
 
-![Nucleoside is a nitrogenous base attached to pentose sugar; nucleotide adds a phosphate group.](assets/lect09b-nucleic_acids_1-nucleotides/nucleoside-vs-nucleotide.drawn.svg)
+![Both diagrams show a base linked to a pentose sugar. In the nucleotide on the right, a phosphate group also connects to the sugar.](assets/lect09b-nucleic_acids_1-nucleotides/nucleoside-vs-nucleotide.drawn.svg)
 
 === layout: one-panel
 
@@ -298,7 +310,7 @@ color-theme: biochemistry
 
 @body
 
-![Nucleoside and nucleotide components](assets/lect09b-nucleic_acids_1-nucleotides/nucleoside-vs-nucleotide.drawn.svg)
+![Both diagrams show a base linked to a pentose sugar. In the nucleotide on the right, a phosphate group also connects to the sugar.](assets/lect09b-nucleic_acids_1-nucleotides/nucleoside-vs-nucleotide.drawn.svg)
 
 === layout: one-panel
 
@@ -444,7 +456,7 @@ Top row: ATP and CTP. Bottom row: GTP and UTP.
 
 @left
 
-![Neutral chemical structure of a nucleobase; identify its ring and substituent pattern.](assets/lect09b-nucleic_acids_1-nucleotides/image_033.drawn.svg)
+![One six-membered ring. R attaches to one ring nitrogen. The other nitrogen bears hydrogen and lies between two carbonyl carbons. A methyl group branches from carbon 5.](assets/lect09b-nucleic_acids_1-nucleotides/image_033.drawn.svg)
 
 => appear
 [Answer: Thymine]{color=red}
@@ -466,7 +478,7 @@ Which nucleobase is shown?
 
 @left
 
-![Neutral chemical structure of a nucleobase; identify its ring and substituent pattern.](assets/lect09b-nucleic_acids_1-nucleotides/image_034.drawn.svg)
+![One six-membered ring. R attaches to one ring nitrogen. The other nitrogen bears hydrogen and lies between two carbonyl carbons. The two remaining carbons share a double bond and have no side branches.](assets/lect09b-nucleic_acids_1-nucleotides/image_034.drawn.svg)
 
 => appear
 [Answer: Uracil]{color=red}
@@ -488,7 +500,7 @@ Which nucleobase is shown?
 
 @left
 
-![Neutral chemical structure of a nucleobase; identify its ring and substituent pattern.](assets/lect09b-nucleic_acids_1-nucleotides/image_035.drawn.svg)
+![One six-membered ring. R attaches to one ring nitrogen. The carbon between the ring nitrogens has a double bond to oxygen. The next carbon beyond the second nitrogen bears an amino group.](assets/lect09b-nucleic_acids_1-nucleotides/image_035.drawn.svg)
 
 => appear
 [Answer: Cytosine]{color=red}
@@ -510,7 +522,7 @@ Which nucleobase is shown?
 
 @left
 
-![Neutral chemical structure of a nucleobase; identify its ring and substituent pattern.](assets/lect09b-nucleic_acids_1-nucleotides/image_036.drawn.svg)
+![A five-membered ring and a six-membered ring share an edge. R attaches to a nitrogen in the smaller ring. An amino group branches from a carbon beside the shared edge in the larger ring.](assets/lect09b-nucleic_acids_1-nucleotides/image_036.drawn.svg)
 
 => appear
 [Answer: Adenine]{color=red}
@@ -532,7 +544,7 @@ Which nucleobase is shown?
 
 @left
 
-![Neutral chemical structure of a nucleobase; identify its ring and substituent pattern.](assets/lect09b-nucleic_acids_1-nucleotides/image_037.drawn.svg)
+![A five-membered ring and a six-membered ring share an edge. R attaches to a nitrogen in the smaller ring. The larger ring has a carbonyl beside the shared edge. Its neighboring nitrogen bears hydrogen.](assets/lect09b-nucleic_acids_1-nucleotides/image_037.drawn.svg)
 
 => appear
 [Answer: Hypoxanthine (the base in inosine)]{color=red}
@@ -554,7 +566,7 @@ Which nucleobase is shown?
 
 @left
 
-![Neutral chemical structure of a nucleobase; identify its ring and substituent pattern.](assets/lect09b-nucleic_acids_1-nucleotides/image_038.drawn.svg)
+![A five-membered ring and a six-membered ring share an edge. R attaches to a nitrogen in the smaller ring. The larger ring has a carbonyl beside the shared edge and an amino group on the carbon between its two nitrogens.](assets/lect09b-nucleic_acids_1-nucleotides/image_038.drawn.svg)
 
 => appear
 [Answer: Guanine]{color=red}

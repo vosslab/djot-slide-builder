@@ -1,13 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="740" height="470" viewBox="0 0 740 470">
-<title>Schematic icosahedral capsid and genome</title>
-<desc>A faceted protein shell surrounds a coiled genome strand.</desc>
-<defs><clipPath id="shell"><circle cx="370" cy="235" r="155"/></clipPath></defs>
-<circle cx="370" cy="235" r="158" fill="#D5EAFF" fill-opacity=".20" stroke="#24578F" stroke-width="4"/>
-<g clip-path="url(#shell)" stroke="#24578F" stroke-width="2">
-<path d="M215 235L270 140 370 95 470 140 525 235 470 330 370 375 270 330Z" fill="#8EBBE8" fill-opacity=".42"/>
-<path d="M215 235L270 140 370 235 270 330Z M270 140L370 95 370 235Z M370 95L470 140 370 235Z M470 140L525 235 370 235Z M525 235L470 330 370 235Z M470 330L370 375 370 235Z M370 375L270 330 370 235Z" fill="#B8DCFF" fill-opacity=".72"/>
-<path d="M215 235H525 M270 140L470 330 M470 140L270 330 M370 95V375" fill="none" opacity=".86"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="585" height="369" viewBox="0 0 585 369" role="img" aria-labelledby="title desc">
+<title id="title">Icosahedral capsid and genome</title>
+<desc id="desc">A schematic cutaway shows a coiled genome inside an angular protein shell. Shell material is visible along the blue cut rim. The cutaway is schematic.</desc>
+<metadata>Original BIOL 301 course illustration.</metadata>
+<style>text{font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#233a42}.name{font-weight:700}</style>
+<g id="capsid-cutaway" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M114 85L211 30L320 53L405 146L382 253L298 320L182 321L84 249L64 151Z"
+        fill="#7daabd" stroke="#345b70" stroke-width="4"/>
+  <path d="M114 85L211 30L216 109L145 141Z" fill="#d1e5f0" stroke="#345b70" stroke-width="2.4"/>
+  <path d="M211 30L320 53L307 124L216 109Z" fill="#a9c8da" stroke="#345b70" stroke-width="2.4"/>
+  <path d="M320 53L405 146L356 170L307 124Z" fill="#86adbf" stroke="#345b70" stroke-width="2.4"/>
+  <path d="M84 249L145 240L201 279L182 321Z" fill="#93b8ca" stroke="#345b70" stroke-width="2.4"/>
+  <path d="M182 321L201 279L293 267L298 320Z" fill="#6795aa" stroke="#345b70" stroke-width="2.4"/>
+  <path d="M298 320L293 267L353 224L382 253Z" fill="#578498" stroke="#345b70" stroke-width="2.4"/>
+  <path d="M114 85L64 151L84 249L145 240L201 279L293 267L353 224L382 253L405 146L356 170L307 124L216 109L145 141Z"
+        fill="#789fb2" stroke="#365d73" stroke-width="3"/>
+  <path d="M118 99L78 157L95 234L148 226L204 265L288 253L342 213L372 242L391 151L352 182L300 137L219 124L139 155Z"
+        fill="#deebf2" stroke="#325c72" stroke-width="2.1"/>
+  <path d="M91 177Q137 142 186 163Q219 180 197 200Q180 211 162 200Q137 184 153 168Q191 137 232 164Q271 189 237 218Q225 231 249 236Q277 240 309 199Q323 181 342 196"
+        fill="none" stroke="#82426a" stroke-width="5.5"/>
+  <path d="M114 85L64 151L84 249L145 240L201 279L293 267L353 224L382 253"
+        fill="none" stroke="#dceaf1" stroke-width="2"/>
 </g>
-<path d="M307 219c20-35 48 35 69 0s48 35 69 0m-138 31c20-35 48 35 69 0s48 35 69 0m-119 31c14-22 33 22 48 0s34 22 48 0" fill="none" stroke="#B9436B" stroke-width="7" stroke-linecap="round"/>
-<circle cx="370" cy="235" r="155" fill="none" stroke="#24578F" stroke-width="4"/>
+<g fill="none" stroke="#364e5c" stroke-width="2">
+  <path d="M321 66L403 55H422"/>
+  <path d="M302 202L400 273H422"/>
+</g>
+<text x="432" y="63" class="name" font-size="25">Capsid</text>
+<text x="432" y="281" class="name" font-size="25">Genome</text>
+<text x="241" y="353" text-anchor="middle" font-size="20">Schematic cutaway</text>
 </svg>

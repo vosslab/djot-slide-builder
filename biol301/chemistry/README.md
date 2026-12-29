@@ -59,7 +59,26 @@ each stereocenter. Inspect the front edge, substituent orientations and bridge p
 
 Run a recipe from the repository root, for example
 `source source_me.sh && python3 -m biol301.LECT04.chemistry.lipids`.
-Each recipe writes the assets used by its lecture and any later decks that reuse its figures.
+Lecture 04's `sugars`, `lipids`, and `amino` module commands build their Lecture 04 assets.
+Invoke the borrowed figure recipes directly for the placements in other lectures.
+
+| Destination | Explicit callable |
+| --- | --- |
+| LECT02 open-chain glucose | `sugars.water_fischer()` |
+| LECT05 glucose projections and editable Haworth source | `sugars.summary_glucose_projections()` |
+| LECT05 pentose comparison and numbering | `sugars.pentoses()` |
+| LECT22 sucrose Haworth projection | `sugars.lattice_sucrose()` |
+| LECT22 side-chain shapes for diffraction | `amino.diffraction_sidechains()` |
+| LECT25 Gly76-Lys48 isopeptide bond | `amino.isopeptide()` |
+| LECT15 steroid, eicosanoid, and odorant recipes | `lipids.reception()`, `lipids.eicosanoids()`, `lipids.odorants()` |
+| LECT15 archived trenbolone card with explicit hydrogens and stereocenter labels | `lipids.archived_trenbolone()` |
+
+Run an explicit function from the slide repository root. For example,
+`source source_me.sh && python3 -c 'from biol301.LECT04.chemistry import sugars; sugars.water_fischer()'`.
+The LECT15 functions rebuild the complete figures, including the matching recording and archive
+copies of the steroid overview, steroid pathway and eicosanoid comparison. The recording's
+trenbolone card belongs to `reception()`. The odorant recipe builds both question and answer
+figures for each activity.
 The shared helper reads all lecture catalogs, so the same molecule key works across lectures.
 
 | Lecture | Recipes and molecule catalogs |
@@ -69,7 +88,8 @@ The shared helper reads all lecture catalogs, so the same molecule key works acr
 | [LECT04](../LECT04/chemistry/) | Sugar projections, lipids and amino acids |
 | [LECT05](../LECT05/chemistry/) | Macromolecule summary and nucleic acids |
 | [LECT11](../LECT11/chemistry/) | Enzymes, glycolysis and respiration |
-| [LECT13](../LECT13/chemistry/) | Photosynthesis and signaling |
+| [LECT13](../LECT13/chemistry/) | Photosynthesis in Lectures 13 and 14 and shared molecule catalog |
+| LECT15 | [Steroid and eicosanoid comparisons](../LECT15/chemistry/reception.py), [cAMP and phosphoinositide cleavage](../LECT15/chemistry/signaling.py) |
 
 ## Geometry and stereochemistry
 
@@ -83,7 +103,10 @@ bonds at crowded NH and CH labels. When changing a catalog entry, check the high
 atoms against the new atom order. Review sugar projections against their configurations,
 including the anomer and bridge positions.
 
-Lecture 13 uses Ferrum's matched phosphoinositide example and the Rust
-`coordination_chlorophyll` example. The latter requires Cargo and Ferrum's local macOS
-runtime. Its four Mg-N contacts come from Ferrum. The lecture keeps the measured
-absorption spectra in their separate source image.
+Run `source source_me.sh && python3 -m biol301.LECT13.chemistry.light` for the photosynthesis
+figures. This recipe places magnesium in the chlorophyll CDML and uses Ferrum to draw the
+four Mg-N contacts. The measured absorption spectra stay in a separate source image.
+
+Run `source source_me.sh && python3 -m biol301.LECT15.chemistry.signaling` for cAMP and
+phosphoinositide cleavage. This recipe uses Ferrum's matched phosphoinositide example and
+the signaling entries in the [shared molecule catalog](../LECT13/chemistry/light.yaml).

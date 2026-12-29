@@ -1,21 +1,7 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="45 90 810 430">
-  <rect width="900" height="680" rx="28" fill="#f7f8fb" />
-  <g fill="#fff" stroke="#c8d2dd" stroke-width="3">
-    <rect x="85" y="128" width="300" height="390" rx="20" /><rect x="515" y="128" width="300" height="390" rx="20" />
-  </g>
-  <g font-family="Arial, sans-serif" text-anchor="middle">
-    <text x="235" y="192" fill="#0b7285" font-size="26" font-weight="700">documented record</text>
-    <text x="665" y="192" fill="#c14953" font-size="26" font-weight="700">dramatic account</text>
-    <text x="235" y="435" fill="#344657" font-size="20">papers · data · dates</text>
-    <text x="665" y="435" fill="#344657" font-size="20">compressed scenes</text>
-    <text x="235" y="472" fill="#617282" font-size="17">compare evidence</text>
-    <text x="665" y="472" fill="#617282" font-size="17">notice interpretation</text>
-  </g>
-  <path d="M450 235 V410" stroke="#8093a2" stroke-width="5" stroke-dasharray="12 12" />
-  <path d="M427 250 L450 225 L473 250 M427 395 L450 420 L473 395" fill="none" stroke="#8093a2" stroke-width="5" />
-  <path d="M170 315 C198 270 272 270 300 315 S355 360 355 315" fill="none" stroke="#0b7285" stroke-width="10" stroke-linecap="round" />
-  <path d="M170 315 C198 360 272 360 300 315 S355 270 355 315" fill="none" stroke="#d45d4c" stroke-width="10" stroke-linecap="round" />
-  <path d="M545 315 C573 270 647 270 675 315 S730 360 730 315" fill="none" stroke="#0b7285" stroke-width="10" stroke-linecap="round" />
-  <path d="M545 315 C573 360 647 360 675 315 S730 270 730 315" fill="none" stroke="#d45d4c" stroke-width="10" stroke-linecap="round" />
-  </svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="325" viewBox="0 0 900 325" role="img" aria-labelledby="title description">
+<title id="title">Documented record and dramatic account</title>
+<desc id="description">Overlapping scientific papers represent records and a clapboard represents dramatization.</desc>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, sans-serif">
+<g id="documentary-record"><g transform="translate(170 57)"><path d="M0 0 H70 L97 27 V124 H0Z M70 0 V27 H97" stroke="#28506B" fill="#EDF4F7" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M15 22 H55 M15 74 H80 M15 87 H80 M15 100 H65" stroke="#28506B" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /><path d="M15 39 H81 M15 52 H74" stroke="#076DAD" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(231 78)"><path d="M0 0 H70 L97 27 V124 H0Z M70 0 V27 H97" stroke="#28506B" fill="#EDF4F7" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M15 22 H55 M15 74 H80 M15 87 H80 M15 100 H65" stroke="#28506B" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /><path d="M15 39 H81 M15 52 H74" stroke="#076DAD" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g><text x="240" y="255" text-anchor="middle" font-size="34" font-weight="700" fill="#28506B">Documented record</text><text x="240" y="292" text-anchor="middle" font-size="25" font-weight="400" fill="#486372">Papers, data and dates</text></g><g id="dramatic-account"><g transform="translate(593 79)"><rect x="0" y="25" width="141" height="90" rx="5" fill="#DCE8F0" stroke="#28506B" stroke-width="2.6"/><path d="M0 25 L133 0 L139 25 L0 47 Z" stroke="#28506B" fill="#28506B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M18 22 L33 39 M52 15 L67 33 M88 9 L103 26" stroke="#E6F1F7" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 47 H141 M15 80 H124 M47 80 V105 M96 80 V105" stroke="#28506B" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M18 60 H81 M102 61 H121" stroke="#28506B" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" /></g><text x="664" y="255" text-anchor="middle" font-size="34" font-weight="700" fill="#B0513A">Dramatic account</text><text x="664" y="292" text-anchor="middle" font-size="25" font-weight="400" fill="#486372">Scenes, dialogue and interpretation</text></g><path d="M449 65 V299" stroke="#BCD0DA" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</svg>

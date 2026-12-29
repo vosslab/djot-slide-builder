@@ -1,130 +1,128 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="638" height="419" viewBox="62 3 638 419" role="img" aria-labelledby="title desc">
-  <title id="title">Transmission electron microscope labeling activity</title>
-  <desc id="desc">Six numbered leaders identify distinct structures in order along a downward electron beam.</desc>
-  <metadata>Original schematic axial section. Magnetic lens systems represented by one section each. https://ceto.cryoem.wisc.edu/transmission_electron_microscopy_demo/ https://scopem.ethz.ch/education/EM-ken/basics_theory/TEM-structure.html</metadata>
-  <defs>
-    <linearGradient id="metal">
-      <stop offset="0.00" stop-color="#7f929e"/>
-      <stop offset="0.33" stop-color="#e5eced"/>
-      <stop offset="0.67" stop-color="#bdcbd1"/>
-      <stop offset="1.00" stop-color="#728693"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="765" height="465" viewBox="0 0 765 465" role="img" aria-labelledby="title desc">
+<title id="title">Identify these six TEM parts</title>
+<desc id="desc">One electron path runs down the modeled TEM column. Six numbered leaders identify parts for recall. The question uses exactly the same geometry and targets as the labeled answer.</desc>
+<metadata>Original BIOL 301 course schematic. Source for instrument and optical layout: UW&#8211;Madison TEM demonstration; ETH Z&#252;rich TEM structure; local reference image_016.jpg.</metadata>
+<defs><linearGradient xmlns="http://www.w3.org/2000/svg" id="metal">
+      <stop offset="0.00" stop-color="#7f929e" />
+      <stop offset="0.33" stop-color="#e5eced" />
+      <stop offset="0.67" stop-color="#bdcbd1" />
+      <stop offset="1.00" stop-color="#728693" />
     </linearGradient>
-    <linearGradient id="porcelain">
-      <stop offset="0.00" stop-color="#bdcdd0"/>
-      <stop offset="0.33" stop-color="#faf7e8"/>
-      <stop offset="0.67" stop-color="#e2e4d8"/>
-      <stop offset="1.00" stop-color="#a8b9bd"/>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="porcelain">
+      <stop offset="0.00" stop-color="#bdcdd0" />
+      <stop offset="0.33" stop-color="#faf7e8" />
+      <stop offset="0.67" stop-color="#e2e4d8" />
+      <stop offset="1.00" stop-color="#a8b9bd" />
     </linearGradient>
-    <linearGradient id="graphite">
-      <stop offset="0.00" stop-color="#445663"/>
-      <stop offset="0.33" stop-color="#6e7f87"/>
-      <stop offset="0.67" stop-color="#425462"/>
-      <stop offset="1.00" stop-color="#283d48"/>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="graphite">
+      <stop offset="0.00" stop-color="#445663" />
+      <stop offset="0.33" stop-color="#6e7f87" />
+      <stop offset="0.67" stop-color="#425462" />
+      <stop offset="1.00" stop-color="#283d48" />
     </linearGradient>
-    <linearGradient id="gold">
-      <stop offset="0.00" stop-color="#d38c31"/>
-      <stop offset="0.50" stop-color="#ffe19a"/>
-      <stop offset="1.00" stop-color="#efb94f"/>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="gold">
+      <stop offset="0.00" stop-color="#d38c31" />
+      <stop offset="0.50" stop-color="#ffe19a" />
+      <stop offset="1.00" stop-color="#efb94f" />
     </linearGradient>
   </defs>
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <g id="sectioned-vacuum-column">
-      <path d="M299 42q0-25 25-25h112q25 0 25 25v371H299Z" fill="#eef3f3" stroke="#718a95" stroke-width="2.6"/>
-      <path d="M305 48v355m150-355v355" fill="none" stroke="#c3d2d5" stroke-width="3"/>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<path d="M311 43q0-21 22-25h96q20 1 23 23v46l13 11v41l-13 11v64l13 11v25l-13 11v35l13 10v24l-13 10v32l21 19v20H285v-20l26-19v-32l-13-10v-24l13-10v-35l-13-11v-25l13-11v-64l-13-11V98l13-11Z" fill="url(#metal)" stroke="#183341" stroke-width="3.4"/>
+<path d="M324 38Q341 24 377 25H426L439 39V389H323Z" fill="#eff4f3" stroke="#718a95" stroke-width="2.4"/>
+<path d="M325 395H437L456 408H304Z" fill="#c0d2d7" stroke="#183341" stroke-width="2.3"/>
+<path d="M306 96q72 18 152 0m-152 129q72 16 152 0m-152 81q72 15 152 0" fill="none" stroke="#6a848e" stroke-width="2.2"/>
+<path d="M292 162H326V187H292Z" fill="url(#metal)" stroke="#183341" stroke-width="2.5"/>
+<path d="M275 166h89v12h-89z" fill="#8fa9b4" stroke="#183341" stroke-width="2.5"/>
+<ellipse cx="274" cy="172" rx="9" ry="11" fill="#577985" stroke="#183341" stroke-width="2.4"/>
+<g xmlns="http://www.w3.org/2000/svg" id="beam-direction">
+      <path d="M380 55v345" fill="none" stroke="#65579d" stroke-width="3" />
+      <path d="M375 78l5 7 5 -7" fill="none" stroke="#65579d" stroke-width="3" />
+      <path d="M375 138l5 7 5 -7" fill="none" stroke="#65579d" stroke-width="3" />
+      <path d="M375 203l5 7 5 -7" fill="none" stroke="#65579d" stroke-width="3" />
+      <path d="M375 270l5 7 5 -7" fill="none" stroke="#65579d" stroke-width="3" />
+      <path d="M375 357l5 7 5 -7" fill="none" stroke="#65579d" stroke-width="3" />
     </g>
-    <g id="beam-direction">
-      <path d="M380 55v345" fill="none" stroke="#65579d" stroke-width="3"/>
-      <path d="M375 78l5 7 5 -7" fill="none" stroke="#65579d" stroke-width="3"/>
-      <path d="M375 138l5 7 5 -7" fill="none" stroke="#65579d" stroke-width="3"/>
-      <path d="M375 203l5 7 5 -7" fill="none" stroke="#65579d" stroke-width="3"/>
-      <path d="M375 270l5 7 5 -7" fill="none" stroke="#65579d" stroke-width="3"/>
-      <path d="M375 357l5 7 5 -7" fill="none" stroke="#65579d" stroke-width="3"/>
+    
+<g xmlns="http://www.w3.org/2000/svg" id="emitter">
+      <path d="M356 32h48v10h-13L380 57l-11-15h-13Z" fill="url(#graphite)" stroke="#243b49" stroke-width="3" />
+      <path d="M362 60v6h11m14 0h11v-6" fill="none" stroke="#243b49" stroke-width="3" />
     </g>
-    <g id="emitter">
-      <path d="M356 32h48v10h-13L380 57l-11-15h-13Z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
-      <path d="M362 60v6h11m14 0h11v-6" fill="none" stroke="#243b49" stroke-width="3"/>
-    </g>
-    <g id="condenser-section">
+    
+<g xmlns="http://www.w3.org/2000/svg" id="condenser-section">
       <g transform="translate(380 112) scale(-1 1)">
-        <path d="M18 -12H60v24H18l9-8h26v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3"/>
-        <path d="M34 -6h20v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5"/>
-        <path d="M38 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M43 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M48 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M53 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
+        <path d="M18 -12H60v24H18l9-8h26v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3" />
+        <path d="M34 -6h20v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5" />
+        <path d="M38 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M43 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M48 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M53 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
       </g>
       <g transform="translate(380 112) scale(1 1)">
-        <path d="M18 -12H60v24H18l9-8h26v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3"/>
-        <path d="M34 -6h20v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5"/>
-        <path d="M38 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M43 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M48 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M53 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
+        <path d="M18 -12H60v24H18l9-8h26v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3" />
+        <path d="M34 -6h20v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5" />
+        <path d="M38 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M43 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M48 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M53 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
       </g>
     </g>
-    <g id="specimen-and-holder">
-      <path d="M365 173h30v4h-30z" fill="#dfa75f" stroke="#243b49" stroke-width="1.5"/>
-      <path d="M302 169h59l5 2v7l-64 2z" fill="#8197a0" stroke="#243b49" stroke-width="3"/>
-    </g>
-    <g id="objective-section">
+    
+<path d="M363 172h34v6h-34z" fill="#efbf68" stroke="#a05c23" stroke-width="2.2"/>
+<g xmlns="http://www.w3.org/2000/svg" id="objective-section">
       <g transform="translate(380 235) scale(-1 1)">
-        <path d="M18 -12H60v24H18l9-8h26v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3"/>
-        <path d="M34 -6h20v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5"/>
-        <path d="M38 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M43 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M48 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M53 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
+        <path d="M18 -12H60v24H18l9-8h26v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3" />
+        <path d="M34 -6h20v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5" />
+        <path d="M38 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M43 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M48 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M53 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
       </g>
       <g transform="translate(380 235) scale(1 1)">
-        <path d="M18 -12H60v24H18l9-8h26v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3"/>
-        <path d="M34 -6h20v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5"/>
-        <path d="M38 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M43 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M48 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M53 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
+        <path d="M18 -12H60v24H18l9-8h26v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3" />
+        <path d="M34 -6h20v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5" />
+        <path d="M38 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M43 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M48 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M53 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
       </g>
     </g>
-    <g id="projector-section">
+    
+<g xmlns="http://www.w3.org/2000/svg" id="projector-section">
       <g transform="translate(380 315) scale(-1 1)">
-        <path d="M18 -12H60v24H18l9-8h26v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3"/>
-        <path d="M34 -6h20v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5"/>
-        <path d="M38 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M43 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M48 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M53 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
+        <path d="M18 -12H60v24H18l9-8h26v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3" />
+        <path d="M34 -6h20v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5" />
+        <path d="M38 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M43 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M48 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M53 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
       </g>
       <g transform="translate(380 315) scale(1 1)">
-        <path d="M18 -12H60v24H18l9-8h26v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3"/>
-        <path d="M34 -6h20v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5"/>
-        <path d="M38 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M43 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M48 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
-        <path d="M53 -4v8" fill="none" stroke="#846044" stroke-width="1.2"/>
+        <path d="M18 -12H60v24H18l9-8h26v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3" />
+        <path d="M34 -6h20v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5" />
+        <path d="M38 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M43 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M48 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
+        <path d="M53 -4v8" fill="none" stroke="#846044" stroke-width="1.2" />
       </g>
     </g>
-    <g id="detector-plane">
-      <path d="M330 393h100v10h-100z" fill="#98cabc" stroke="#243b49" stroke-width="3"/>
-      <path d="M326 404h108v5h-108z" fill="#5d7882" stroke="#243b49" stroke-width="3"/>
+    
+<g xmlns="http://www.w3.org/2000/svg" id="detector-plane">
+      <path d="M330 393h100v10h-100z" fill="#98cabc" stroke="#243b49" stroke-width="3" />
+      <path d="M326 404h108v5h-108z" fill="#5d7882" stroke="#243b49" stroke-width="3" />
     </g>
-    <g id="component-leaders">
-      <path d="M75 28H235L371 43" fill="none" stroke="#426572" stroke-width="1.8"/>
-      <ellipse cx="371" cy="43" rx="3.3" ry="3.3" fill="#305665" stroke="white" stroke-width="0.9"/>
-      <text x="75" y="21" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="15" font-weight="600" text-anchor="start" fill="#243b49">1</text>
-      <path d="M685 97H525L433 112" fill="none" stroke="#426572" stroke-width="1.8"/>
-      <ellipse cx="433" cy="112" rx="3.3" ry="3.3" fill="#305665" stroke="white" stroke-width="0.9"/>
-      <text x="685" y="90" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="15" font-weight="600" text-anchor="end" fill="#243b49">2</text>
-      <path d="M75 160H235L374 175" fill="none" stroke="#426572" stroke-width="1.8"/>
-      <ellipse cx="374" cy="175" rx="3.3" ry="3.3" fill="#305665" stroke="white" stroke-width="0.9"/>
-      <text x="75" y="153" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="15" font-weight="600" text-anchor="start" fill="#243b49">3</text>
-      <path d="M685 220H525L433 235" fill="none" stroke="#426572" stroke-width="1.8"/>
-      <ellipse cx="433" cy="235" rx="3.3" ry="3.3" fill="#305665" stroke="white" stroke-width="0.9"/>
-      <text x="685" y="213" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="15" font-weight="600" text-anchor="end" fill="#243b49">4</text>
-      <path d="M75 300H235L327 315" fill="none" stroke="#426572" stroke-width="1.8"/>
-      <ellipse cx="327" cy="315" rx="3.3" ry="3.3" fill="#305665" stroke="white" stroke-width="0.9"/>
-      <text x="75" y="293" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="15" font-weight="600" text-anchor="start" fill="#243b49">5</text>
-      <path d="M685 383H525L422 398" fill="none" stroke="#426572" stroke-width="1.8"/>
-      <ellipse cx="422" cy="398" rx="3.3" ry="3.3" fill="#305665" stroke="white" stroke-width="0.9"/>
-      <text x="685" y="376" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="15" font-weight="600" text-anchor="end" fill="#243b49">6</text>
-    </g>
-  </g>
+    
+<path d="M371 43L259 43H35" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="371" cy="43" r="3.8" fill="#183341" stroke="none" stroke-width="3"/>
+<text x="35" y="35" font-size="29" text-anchor="start" fill="#183341" font-weight="700">1</text>
+<path d="M429 112L492 103H734" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="429" cy="112" r="3.8" fill="#183341" stroke="none" stroke-width="3"/>
+<text x="734" y="95" font-size="29" text-anchor="end" fill="#183341" font-weight="700">2</text>
+<path d="M382 175L257 163H35" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="382" cy="175" r="3.8" fill="#183341" stroke="none" stroke-width="3"/>
+<text x="35" y="155" font-size="29" text-anchor="start" fill="#183341" font-weight="700">3</text>
+<path d="M429 235L492 224H734" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="429" cy="235" r="3.8" fill="#183341" stroke="none" stroke-width="3"/>
+<text x="734" y="216" font-size="29" text-anchor="end" fill="#183341" font-weight="700">4</text>
+<path d="M333 315L258 302H35" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="333" cy="315" r="3.8" fill="#183341" stroke="none" stroke-width="3"/>
+<text x="35" y="294" font-size="29" text-anchor="start" fill="#183341" font-weight="700">5</text>
+<path d="M422 398L492 382H734" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="422" cy="398" r="3.8" fill="#183341" stroke="none" stroke-width="3"/>
+<text x="734" y="374" font-size="29" text-anchor="end" fill="#183341" font-weight="700">6</text>
+<text x="381" y="450" font-size="27" text-anchor="middle" fill="#4a626a" font-weight="400">TEM column &#183; Axial section</text>
+</g>
 </svg>

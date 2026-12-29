@@ -2,6 +2,61 @@
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
+## Respiration reaction artwork
+
+The [Lecture 12 Ferrum recipe](../chemistry/respiration.py) records the anionic
+structures and their sources in `CATALOG`. The recipe checks the CDML-to-SMILES
+round trip for stereochemistry, connectivity and charge. It draws the complete acyl-CoA
+graph and abbreviates the coenzyme at sulfur using Ferrum's reaction entity renderer.
+The carbon counts refer to the acyl groups.
+
+The reaction labels follow the charge-balanced species in Rhea. Pyruvate oxidation and
+cycle steps 3 and 4 produce NADH. Step 8 produces NADH and H&#x207A;. The step 6 card follows
+the reduction of enzyme-bound FAD before its electrons pass to ubiquinone.
+[Pyruvate oxidation](https://www.rhea-db.org/rhea/28042),
+[citrate synthase](https://www.rhea-db.org/rhea/16848),
+[isocitrate dehydrogenase](https://www.rhea-db.org/rhea/23632),
+[2-oxoglutarate dehydrogenase](https://www.rhea-db.org/rhea/27786),
+[malate dehydrogenase](https://www.rhea-db.org/rhea/21432).
+
+Regenerate the molecular panels with Ferrum 26.12.0 from the repository root.
+
+```bash
+source source_me.sh && python3 -m biol301.LECT12.chemistry.respiration
+```
+
+The command writes editable CDML, standalone SVGs, and the CoA reaction JSON under
+`_temp/lect12-respiration-chemistry/`.
+Use the `structure` function with `hydroxyl`, `carbonyl`, `single`, or `double` on the
+supported molecule to get the highlighted panels. For CoA compounds the recipe runs
+`ferrum reaction validate` and `ferrum reaction render --at-ms 0`. The compositor fits
+the rendered structures uniformly.
+
+Steps 7 and 8 orient L-malate along atoms 8 and 4 of the catalog SMILES. Ferrum's
+20-unit atom labels and 1.9-unit bonds keep the two central hydrogen labels clear of
+the C-C bond. Steps 6 and 7 use a static Ferrum reaction frame for fumarate. The two
+carboxylates lie on opposite sides of the highlighted alkene. The editable CDML keeps
+its E descriptor and both directional carrier records.
+
+To reproduce the fitted panels, pass the complete `structure('malate', 'hydroxyl')` or
+`structure('fumarate', 'double')` SVG to `biol301.chemistry.ferrum.panel`. The step 8
+substrate uses `(708, 126, 420, 123)` and the step 6 product uses `(708, 366, 420, 132)`
+for the panel's x, y, width, and height in the existing cycle-wheel SVG.
+
+Regenerate the five standalone study cards with a separate call from the repository root.
+
+```bash
+source source_me.sh && python3 -c \
+  'from biol301.LECT12.chemistry import respiration; respiration.reaction_details()'
+```
+
+`REACTION_DETAILS` selects the molecule panels, highlights, and text for steps 2, 4, 5, 7, and 8.
+The call writes the 600 x 365 `step-{2,4,5,7,8}.drawn.svg` study cards under
+`assets/lect12b-respiration/tca_refresh/` and places their molecular panels and editable inputs in
+`_temp/lect12-respiration-chemistry/`. Each study SVG records its input isomeric SMILES
+and sources. The [12B deck](lect12b-respiration.djot) uses the fitted cycle-wheel cards
+`step-{2,4,5,8}-fit.drawn.svg` and covers step 7 in the "Closing the Cycle" section text.
+
 ## Content currency
 
 - **12B14 (live) and 12B39 (study).** Both use the original BIOL 301
@@ -196,14 +251,14 @@ continues to apply where the figures are used in the new sequence.
 
 - Current Djot source slide 11 uses the original BIOL 301 illustration
   [respiration-routes.drawn.svg](assets/lect12b-respiration/drawn/respiration-routes.drawn.svg).
-  SHA-256 `f97fecc0d8d46ba993580e645e26c8885e4571243033b71d2794f199317c8079`.
+  SHA-256 `b19c09b245dad982f2b2f124093b2d3f1d3e196739b9675fe766b3fb6d64b943`.
   The diagram develops the course's electron transport and gradient schematics.
   All marks are original vectors and editable SVG text. The figure was inspected
-  at 760 and 1180 pixels wide with librsvg. The course credit covers this drawing.
+  at 759 and 1160 pixels wide with librsvg. The course credit covers this drawing.
 - Current physical slides 6-7, 22-28, and 30 use course diagrams including
   `assets/lect12b-respiration/tca_refresh/pyruvate-oxidation.drawn.svg`,
-  `cycle-overview.drawn.svg`, `carbon-fate.drawn.svg`, `step-1.drawn.svg` through
-  `step-6.drawn.svg`, and `step-8.drawn.svg`. The December 23, 2026 cycle refresh composed the
+  `cycle-overview.drawn.svg`, `carbon-fate.drawn.svg`, `step-{1,3,6}.drawn.svg`,
+  and `step-{2,4,5,8}-fit.drawn.svg`. The December 23, 2026 cycle refresh composed the
   diagrams for BIOL 301 from the reaction descriptions in [OpenStax *Biology 2e*, section 7.3](https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle).
   The reaction cards show before-and-after carbon skeletons as condensed structural formulas.
   The course drew the artwork independently of the OpenStax figures and the archived Pearson
@@ -328,16 +383,11 @@ Older slide numbers below refer to the pre-redesign source.
 
 ### TCA annotation fit (December 23, 2026)
 
-The `tca_refresh/step-{2,4,5,8}-fit.drawn.svg` assets adapt the corresponding retained
-`step-{2,4,5,8}.drawn.svg` course diagrams by splitting each What Changes statement into
-centered lines. Step 2's two condensed structure labels use 20 rather than 22 SVG units to
-fit the card. The teaching statements and structures are unchanged; the diagrams remain
-condensed shorthand. Steps 2, 4, 5 and 8 occupy 12B source slides 24, 26, 27 and 30,
-respectively. The [artwork catalog](../../artwork_evidence.tsv) records both SVG digests for
-each placement. The December 23 review previewed each revised SVG in librsvg at 900 px and
-confirmed the original 1200 x 650 canvas in the normalization check. The standalone previews
-covered the artwork's labels and bounds. See the [original BIOL 301 authorship and scientific
-source](#active-artwork-credits).
+The December 23 fit split the What Changes statements across centered lines in the
+original 1200 x 650 diagrams. The current 1200 x 647 `tca_refresh/step-{2,4,5,8}-fit.drawn.svg`
+files pair cycle wheels with Ferrum molecular panels. Steps 2, 4, 5 and 8 occupy 12B source
+slides 24, 26, 27 and 30, respectively. See the [artwork catalog](../../artwork_evidence.tsv) and
+the [original BIOL 301 authorship and scientific source](#active-artwork-credits).
 
 ## Objective check 12C
 
@@ -358,6 +408,6 @@ source](#active-artwork-credits).
   "Think-Pair-Share," specifically "Description and Purpose" and "Procedures."
 - [two-electron-routes.drawn.svg](assets/lect12c-fermentation/two-electron-routes.drawn.svg) is an
   original BIOL 301 vector schematic with independently drawn routes, carrier forms, and membrane
-  geometry. Solid blue arrows trace electrons. Dashed teal arrows trace protons. The chain groups
+  geometry. Solid rust arrows trace electrons. Dashed blue arrows trace protons. The chain groups
   carriers and illustrates a qualitative gradient. The figure uses editable vector shapes and
   text and contains no imported artwork.

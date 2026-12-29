@@ -1,1 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><rect width="900" height="520" rx="24" fill="white"/><style>text{font:600 21px Arial,Helvetica,sans-serif;fill:#243746}.s{font-size:17px;font-weight:400}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#17324d"/></marker></defs><circle cx="250" cy="195" r="38" fill="#e7c6a8" stroke="#17324d" stroke-width="4"/><path d="M200 240q50-35 100 0v100H200z" fill="#c3dfeb" stroke="#2878a5" stroke-width="4"/><path d="M175 340h150m-130 0v50m110-50v50" stroke="#17324d" stroke-width="8"/><circle cx="650" cy="180" r="38" fill="#e7c6a8" stroke="#17324d" stroke-width="4"/><path d="M600 225q50-35 100 0v150H600z" fill="#d7e9dc" stroke="#6b9e78" stroke-width="4"/><path d="M625 375v40m55-40v40" stroke="#17324d" stroke-width="8"/><path d="M360 175q85-65 170 0q-85 65-170 0z" fill="white" stroke="#2878a5" stroke-width="3"/><text x="445" y="182" text-anchor="middle" class="s">selective?</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="442" viewBox="0 0 860 442" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Discuss treatment selectivity</title>
+  <desc id="figure-description">The same treatment is applied to two groups, an irregular cluster of tumor cells and an orderly row of healthy cells. The effect on each group is open for discussion.</desc>
+  <g id="treatment-vial" transform="translate(402 64)" stroke="#17324d" stroke-width="3" stroke-linejoin="round">
+    <path d="M12 13H44V24Q53 27 53 36V62Q53 69 46 69H10Q3 69 3 62V36Q3 27 12 24Z" fill="#e1edf4"/>
+    <rect x="9" y="1" width="38" height="14" rx="3" fill="#17324d"/>
+    <path d="M4 44H52V60H4Z" fill="#fff" stroke="none"/>
+  </g>
+  <g id="matched-exposures" fill="none" stroke="#17324d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M430 135V157 M216 186V157H644V186 M206 180L216 190 226 180 M634 180L644 190 654 180"/>
+  </g>
+  <g id="tumor-cells" transform="translate(98 206)" fill="#f3c9bd" stroke="#943f32" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M84 29Q95 11 119 14Q142 15 151 40Q150 55 133 66Q118 75 97 64Q79 49 84 29Z" fill="#e9a896"/>
+    <path d="M135 39Q151 17 177 29Q195 36 202 52Q199 71 184 82Q170 91 148 80Q128 72 130 58Z"/>
+    <path d="M36 51Q44 27 70 30Q95 32 103 51Q106 69 93 77Q78 92 58 86Q31 79 36 51Z"/>
+    <path d="M86 69Q104 47 129 58Q149 66 153 84Q153 103 130 111Q109 120 90 107Q76 95 86 69Z" fill="#f6d9d1"/>
+    <g fill="#943f32" stroke="none">
+      <ellipse cx="119" cy="31" rx="9" ry="8"/>
+      <ellipse cx="168" cy="56" rx="10" ry="8" transform="rotate(20 168 56)"/>
+      <ellipse cx="64" cy="59" rx="10" ry="8" transform="rotate(-24 64 59)"/>
+      <ellipse cx="117" cy="84" rx="11" ry="9"/>
+    </g>
+  </g>
+  <g id="healthy-cells" transform="translate(519 206)" fill="#d5ece8" stroke="#1d6d65" stroke-width="3.5">
+    <rect x="13" y="36" width="56" height="64" rx="15"/>
+    <rect x="69" y="36" width="56" height="64" rx="15"/>
+    <rect x="125" y="36" width="56" height="64" rx="15"/>
+    <rect x="181" y="36" width="56" height="64" rx="15"/>
+    <g fill="#1d6d65" stroke="none">
+      <ellipse cx="41" cy="73" rx="8" ry="10"/>
+      <ellipse cx="97" cy="73" rx="8" ry="10"/>
+      <ellipse cx="153" cy="73" rx="8" ry="10"/>
+      <ellipse cx="209" cy="73" rx="8" ry="10"/>
+    </g>
+  </g>
+  <g font-family="Atkinson Hyperlegible Next,Arial,sans-serif" text-anchor="middle" fill="#243746">
+    <g font-size="37" font-weight="700">
+      <text x="430" y="44">Same treatment</text>
+      <text x="216" y="364">Tumor cells</text>
+      <text x="644" y="364">Healthy cells</text>
+    </g>
+    <g font-size="33">
+      <text x="216" y="411">Effect?</text>
+      <text x="644" y="411">Effect?</text>
+    </g>
+  </g>
+</svg>

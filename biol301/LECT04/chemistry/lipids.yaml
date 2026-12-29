@@ -61,6 +61,7 @@ estrone:
 trenbolone-acetate:
   name: trenbolone acetate
   smiles: CC(=O)O[C@H]1CC[C@@H]2[C@@]1(C=CC3=C4CCC(=O)C=C4CC[C@@H]23)C
+  junction_h_smiles: CC(=O)O[C@H]1CC[C@]2([H])[C@]1(C)C=CC1=C3CCC(=O)C=C3CC[C@@]21[H]
   source: https://pubchem.ncbi.nlm.nih.gov/compound/66359
 pge1:
   name: prostaglandin E1

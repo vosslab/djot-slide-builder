@@ -123,15 +123,15 @@
       <g id="binding-sites" fill="none" stroke-linecap="round" stroke-linejoin="round">
         <g id="binding-site-i" transform="translate(479 177)">
           <path id="recess-i" d="M-24 10C-31-12-18-27 0-27C15-27 28-14 25 2" stroke="#A76C34" stroke-width="5" />
-          <text x="44" y="-24" text-anchor="middle" fill="#662500" stroke="#FFEFDE" stroke-width="2.5" paint-order="stroke" font-size="24">I</text>
+          <text x="44" y="-24" text-anchor="middle" fill="#662500" font-size="24">I</text>
         </g>
         <g id="binding-site-ii" transform="translate(517 218)">
           <path id="recess-ii" d="M6-25C20-24 28-16 29-2C31 15 19 26 5 27L-11 25" stroke="#A76C34" stroke-width="5" />
-          <text x="51" y="23" text-anchor="middle" fill="#662500" stroke="#FFEFDE" stroke-width="2.5" paint-order="stroke" font-size="24">II</text>
+          <text x="51" y="23" text-anchor="middle" fill="#662500" font-size="24">II</text>
         </g>
         <g id="binding-site-iii" transform="translate(454 221)">
           <path id="recess-iii" d="M-6-26C-22-24-29-16-28-1C-28 15-15 28 0 27L14 22" stroke="#A76C34" stroke-width="5" />
-          <text x="-50" y="31" text-anchor="middle" fill="#662500" stroke="#FFEFDE" stroke-width="2.5" paint-order="stroke" font-size="24">III</text>
+          <text x="-50" y="31" text-anchor="middle" fill="#662500" font-size="24">III</text>
         </g>
       </g>
     </g>

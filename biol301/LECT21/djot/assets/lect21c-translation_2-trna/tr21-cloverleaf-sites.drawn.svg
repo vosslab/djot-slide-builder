@@ -5,7 +5,7 @@
     .backbone { fill: none; stroke: #087f73; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
     .base { fill: #e5f3f1; stroke: #087f73; stroke-width: 3; }
     .pairing { fill: none; stroke: #327b74; stroke-width: 4; stroke-linecap: round; stroke-dasharray: .5 9; }
-    text { font-family: Arial, sans-serif; font-size: 26px; font-weight: bold; fill: #18324b; text-anchor: middle; }
+    text { font-family: Atkinson Hyperlegible Next, Arial, sans-serif; font-size: 26px; font-weight: bold; fill: #18324b; text-anchor: middle; }
   </style>
 
   <!-- Read the RNA backbone from the right-hand 5&#8242; G to the left-hand 3&#8242; A. -->

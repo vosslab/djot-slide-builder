@@ -1,22 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="886" height="468" viewBox="162 107 886 468">
-  <title>Schematic of systemic drug exposure across tissues</title>
-  <line x1="600" y1="330" x2="240" y2="185" stroke="#3978a8" stroke-width="5" stroke-linecap="round" />
-  <line x1="600" y1="330" x2="960" y2="185" stroke="#3978a8" stroke-width="5" stroke-linecap="round" />
-  <line x1="600" y1="330" x2="240" y2="460" stroke="#3978a8" stroke-width="5" stroke-linecap="round" />
-  <line x1="600" y1="330" x2="960" y2="460" stroke="#3978a8" stroke-width="5" stroke-linecap="round" />
-  <circle cx="600" cy="330" r="105" fill="#f1d8d5" stroke="#c85b55" stroke-width="5" />
-  <text x="600" y="326" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#18324b" text-anchor="middle">blood</text>
-  <text x="600" y="357" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#243746" text-anchor="middle">circulation</text>
-  <circle cx="240" cy="185" r="65" fill="white" stroke="#9bb2bf" stroke-width="5" />
-  <circle cx="240" cy="185" r="22" fill="#df9a37" stroke="none" stroke-width="0" />
-  <text x="240" y="285" font-family="Arial,sans-serif" font-size="20" font-weight="400" fill="#243746" text-anchor="middle">gut lining</text>
-  <circle cx="960" cy="185" r="65" fill="white" stroke="#9bb2bf" stroke-width="5" />
-  <circle cx="960" cy="185" r="22" fill="#df9a37" stroke="none" stroke-width="0" />
-  <text x="960" y="285" font-family="Arial,sans-serif" font-size="20" font-weight="400" fill="#243746" text-anchor="middle">hair follicle</text>
-  <circle cx="240" cy="460" r="65" fill="white" stroke="#168c91" stroke-width="5" />
-  <circle cx="240" cy="460" r="22" fill="#c85b55" stroke="none" stroke-width="0" />
-  <text x="240" y="560" font-family="Arial,sans-serif" font-size="20" font-weight="400" fill="#243746" text-anchor="middle">tumor cell</text>
-  <circle cx="960" cy="460" r="65" fill="white" stroke="#9bb2bf" stroke-width="5" />
-  <circle cx="960" cy="460" r="22" fill="#df9a37" stroke="none" stroke-width="0" />
-  <text x="960" y="560" font-family="Arial,sans-serif" font-size="20" font-weight="400" fill="#243746" text-anchor="middle">blood-forming cell</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="467" viewBox="0 0 1000 467" role="img" aria-labelledby="title desc">
+  <title id="title">Systemic chemotherapy through the bloodstream</title>
+  <desc id="desc">A shared blood vessel branches toward four tissue sections. Fine vessels reach the cores beneath the intestinal lining, the base of a hair follicle in skin, a cluster of tumor cells, and red marrow between bony struts. A magnified detail shows the marrow&#8217;s nucleated cells beside a small blood channel. The sections use different magnifications. The diagram shows where a circulating drug can travel.</desc>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="circulation">
+      <path d="M260 148 C324 142 337 185 386 201 C428 215 555 219 603 204 C648 190 661 155 723 151 L726 162 C668 164 651 202 619 216 Q606 222 620 228 C654 243 664 293 720 307 L744 314 L739 326 C664 311 650 273 612 251 C563 224 446 229 398 244 C348 262 342 317 290 332 L283 321 C336 304 342 251 373 231 Q392 220 377 212 C331 198 321 157 261 160Z" fill="#ef9c91" stroke="#934453" stroke-width="3"/>
+      <path d="M380 206 C419 225 551 226 607 208 M623 248 Q650 269 661 284" fill="none" stroke="#f9c7bd" stroke-width="3.5"/>
+      <g fill="#bb4e5c" stroke="#8c384c" stroke-width="1.4">
+        <ellipse cx="363" cy="195" rx="7" ry="3.3" transform="rotate(29 363 195)"/>
+        <ellipse cx="423" cy="223" rx="9" ry="4.3" transform="rotate(-11 423 223)"/>
+        <ellipse cx="493" cy="221" rx="9" ry="4.4" transform="rotate(10 493 221)"/>
+        <ellipse cx="570" cy="222" rx="8" ry="4.1" transform="rotate(-19 570 222)"/>
+        <ellipse cx="623" cy="245" rx="7" ry="3.3" transform="rotate(34 623 245)"/>
+      </g>
+      <path d="M419 223l7 -1 M489 220l7 1 M566 223l6 -2" stroke="#eea4a0" stroke-width="2.2"/>
+    </g>
+    <g id="intestinal-mucosa" transform="translate(75 53)">
+      <path d="M0 80 Q6 76 11 57 C15 40 14 20 22 18 C32 17 29 43 28 60 Q26 81 36 82 C45 77 42 40 50 17 C58 -5 68 0 66 21 C65 39 59 59 63 78 Q68 87 75 75 C82 61 79 29 86 14 C93 0 101 6 100 22 C99 43 94 61 99 76 Q103 88 110 80 C118 68 120 34 127 22 C137 6 145 16 140 38 Q131 76 138 80 C149 82 147 48 157 32 C165 17 174 23 170 43 Q161 77 168 81 C176 84 180 58 186 48 Q199 30 199 51 L194 75 Q190 88 199 92 L199 116 Q144 122 106 118 T0 117Z" fill="#f3d1bb" stroke="#8b5b55" stroke-width="2.4"/>
+      <path d="M0 80 Q6 76 11 57 C15 40 14 20 22 18 C32 17 29 43 28 60 Q26 81 36 82 C45 77 42 40 50 17 C58 -5 68 0 66 21 C65 39 59 59 63 78 Q68 87 75 75 C82 61 79 29 86 14 C93 0 101 6 100 22 C99 43 94 61 99 76 Q103 88 110 80 C118 68 120 34 127 22 C137 6 145 16 140 38 Q131 76 138 80 C149 82 147 48 157 32 C165 17 174 23 170 43 Q161 77 168 81 C176 84 180 58 186 48 Q199 30 199 51 L194 75 Q190 88 199 92" fill="none" stroke="#9b595c" stroke-width="5"/>
+      <g fill="none" stroke="#bc7073" stroke-width="3">
+        <path d="M29 81 Q30 88 29 94 Q27 104 33 104 Q39 104 39 95 L41 81 M98 80 Q102 89 99 98 Q98 106 104 106 Q111 105 109 97 L112 80 M163 80 Q165 88 162 94 Q160 102 166 102 Q172 102 173 91 L177 79"/>
+      </g>
+      <g fill="none" stroke="#af4a58" stroke-width="2.5">
+        <path d="M199 101 Q153 112 115 109 T54 111 L4 110 M18 110 Q14 89 17 69 L21 39 Q23 34 23 43 L21 67 Q18 90 23 102 M52 109 Q46 87 49 62 L56 24 Q60 15 58 30 L53 65 Q50 85 57 99 M85 108 Q79 88 85 54 L90 31 Q94 19 92 35 L88 57 Q84 83 90 98 M121 108 Q116 89 121 62 L130 36 Q135 26 131 42 L126 64 Q121 86 127 101 M151 108 Q145 89 154 61 L161 43 Q164 35 162 47 L157 67 Q152 85 157 96 M180 107 Q174 91 187 66"/>
+      </g>
+      <path d="M15 34l4 1 M12 49l4 1 M29 44l-3 -1 M49 25l4 1 M46 41l4 1 M64 34l-3 -1 M83 34l4 1 M98 33l-3 -1 M120 51l3 1 M139 45l-4 -1 M153 47l4 2 M168 48l-3 -1" stroke="#f8ddd0" stroke-width="1.8"/>
+    </g>
+    <g id="hair-follicle" transform="translate(713 46)">
+      <path d="M0 42 Q30 37 62 41 Q107 49 146 42 Q174 39 205 43 V134 Q150 139 99 133 Q43 129 0 135Z" fill="#f3cfac" stroke="#976e56" stroke-width="2.4"/>
+      <path d="M0 42 Q30 37 62 41 Q107 49 146 42 Q174 39 205 43 V54 Q183 50 171 54 Q159 59 148 55 Q137 53 123 59 Q109 62 96 57 Q86 54 75 58 Q63 61 54 55 Q41 51 31 54 Q16 58 0 54Z" fill="#cb8978" stroke="#8c5f54" stroke-width="2"/>
+      <path d="M57 42 Q70 47 80 68 L104 110 C108 122 124 127 133 118 C143 107 135 96 127 88 Q107 69 88 44" fill="#e2a497" stroke="#8b5153" stroke-width="3"/>
+      <path d="M64 44 Q80 59 90 77 L111 109 Q119 122 128 113 Q136 106 123 95 L86 47" fill="#f4c3a5" stroke="#b47763" stroke-width="2"/>
+      <path d="M44 -5 Q66 21 85 47 Q105 72 120 95 Q127 101 127 109 Q120 117 114 108 Q111 102 110 97 C93 66 79 47 66 29 Q50 7 44 -5Z" fill="#4f3e3b" stroke="#4f3e3b" stroke-width="1.8"/>
+      <path d="M123 124 Q112 119 116 113 Q118 109 121 113 Q125 118 128 118" fill="#f0c7ae" stroke="#995e5c" stroke-width="2"/>
+      <path d="M100 70 Q107 65 108 59 Q108 52 115 53 Q120 47 125 52 Q133 52 131 59 Q135 66 127 68 Q121 76 111 71 L104 75Z" fill="#e7b664" stroke="#9a7142" stroke-width="2"/>
+      <g fill="none" stroke="#af4a58">
+        <path d="M0 111 C36 103 51 123 79 122 Q104 122 119 126 M78 122 Q98 115 103 105" stroke-width="4"/>
+        <path d="M91 120 Q91 109 82 103 M119 126 Q123 123 122 118 M28 109 Q29 91 20 78" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="tumor-cluster" transform="translate(83 253)">
+      <path d="M1 94 Q8 58 33 52 Q29 28 58 29 Q64 10 89 15 Q106 -2 125 12 Q146 3 163 24 Q187 22 193 47 Q215 49 216 72 Q231 87 217 108 Q215 131 188 134 Q170 153 144 143 Q124 160 99 149 Q75 156 61 141 Q36 146 27 128 Q3 125 1 94Z" fill="#deb4c0" stroke="#825165" stroke-width="3"/>
+      <defs><clipPath id="tumor-section"><path d="M1 94 Q8 58 33 52 Q29 28 58 29 Q64 10 89 15 Q106 -2 125 12 Q146 3 163 24 Q187 22 193 47 Q215 49 216 72 Q231 87 217 108 Q215 131 188 134 Q170 153 144 143 Q124 160 99 149 Q75 156 61 141 Q36 146 27 128 Q3 125 1 94Z"/></clipPath></defs>
+      <g clip-path="url(#tumor-section)" fill="none" stroke="#9b6b7d" stroke-width="2.7">
+        <polygon points="40.3,83.1 -16.2,170.0 -20.0,170.0 -20.0,29.1 27.2,62.9"/>
+        <polygon points="27.9,170.0 -16.2,170.0 40.3,83.1 57.3,91.8 64.1,107.5"/>
+        <polygon points="-20.0,-20.0 65.5,-20.0 74.8,52.5 27.2,62.9 -20.0,29.1"/>
+        <polygon points="57.3,91.8 40.3,83.1 27.2,62.9 74.8,52.5 84.1,63.8"/>
+        <polygon points="65.5,-20.0 80.8,-20.0 114.7,36.5 112.8,52.6 88.3,64.8 84.1,63.8 74.8,52.5"/>
+        <polygon points="80.8,-20.0 184.7,-20.0 156.1,25.4 114.7,36.5"/>
+        <polygon points="112.8,52.6 114.7,36.5 156.1,25.4 153.7,57.1 131.3,66.9"/>
+        <polygon points="184.7,-20.0 245.0,-20.0 245.0,29.3 174.0,72.8 153.7,57.1 156.1,25.4"/>
+        <polygon points="88.3,64.8 112.8,52.6 131.3,66.9 129.6,89.0 101.7,95.7"/>
+        <polygon points="129.6,89.0 131.3,66.9 153.7,57.1 174.0,72.8 172.3,88.0 138.7,98.4"/>
+        <polygon points="245.0,29.3 245.0,94.2 182.3,103.4 172.3,88.0 174.0,72.8"/>
+        <polygon points="64.1,107.5 57.3,91.8 84.1,63.8 88.3,64.8 101.7,95.7 94.0,110.5"/>
+        <polygon points="114.5,170.0 27.9,170.0 64.1,107.5 94.0,110.5 115.1,154.8"/>
+        <polygon points="115.1,154.8 94.0,110.5 101.7,95.7 129.6,89.0 138.7,98.4 139.2,117.0"/>
+        <polygon points="139.2,117.0 138.7,98.4 172.3,88.0 182.3,103.4 177.5,123.4"/>
+        <polygon points="191.7,170.0 114.5,170.0 115.1,154.8 139.2,117.0 177.5,123.4"/>
+        <polygon points="245.0,94.2 245.0,170.0 191.7,170.0 177.5,123.4 182.3,103.4"/>
+      </g>
+      <g fill="#74415f">
+        <ellipse cx="19" cy="94" rx="7" ry="11" transform="rotate(27 19 94)"/><ellipse cx="39" cy="107" rx="11" ry="7" transform="rotate(-25 39 107)"/>
+        <ellipse cx="54" cy="45" rx="10" ry="6" transform="rotate(-36 54 45)"/><ellipse cx="59" cy="68" rx="9" ry="8"/>
+        <ellipse cx="93" cy="40" rx="12" ry="8" transform="rotate(-34 93 40)"/><ellipse cx="128" cy="19" rx="8" ry="5"/>
+        <ellipse cx="135" cy="45" rx="10" ry="7"/><ellipse cx="174" cy="48" rx="10" ry="8" transform="rotate(27 174 48)"/>
+        <ellipse cx="111" cy="76" rx="9" ry="6"/><ellipse cx="150" cy="79" rx="11" ry="8" transform="rotate(-33 150 79)"/>
+        <ellipse cx="196" cy="84" rx="13" ry="9"/><ellipse cx="81" cy="89" rx="8" ry="10"/>
+        <ellipse cx="77" cy="129" rx="11" ry="7"/><ellipse cx="119" cy="109" rx="12" ry="8" transform="rotate(-29 119 109)"/>
+        <ellipse cx="159" cy="108" rx="7" ry="5"/><ellipse cx="155" cy="132" rx="7" ry="5"/><ellipse cx="201" cy="118" rx="8" ry="5"/>
+      </g>
+      <path d="M211 73 Q195 64 180 71 Q171 75 161 67 M180 71 Q165 87 155 91" fill="none" stroke="#a94b5a" stroke-width="4"/>
+    </g>
+    <g id="marrow-in-bone" transform="translate(705 254)">
+      <path d="M12 51 C6 30 21 11 41 7 C62 2 79 12 89 28 Q102 43 115 36 Q126 31 138 19 C155 3 178 12 183 31 Q187 49 177 64 Q169 79 168 96 L166 145 L118 145 Q122 107 107 90 Q100 83 88 86 Q76 87 79 75 Q78 63 67 67 C42 79 19 71 12 51Z" fill="#f4dfaf" stroke="#856744" stroke-width="3.2"/>
+      <path d="M20 50 C16 34 25 20 41 16 C57 11 72 18 80 30 Q97 56 123 42 L145 25 Q164 11 174 33 Q179 46 169 61 Q159 80 159 96 L155 143 L129 143 Q131 107 116 89 Q105 74 91 76 Q91 60 73 57 Q67 55 59 61 Q32 72 20 50Z" fill="#d99596" stroke="#b48764" stroke-width="2"/>
+      <g fill="none" stroke="#f8dfb1" stroke-width="4">
+        <path d="M22 40 Q49 35 73 57 Q90 68 109 69 Q124 71 137 92 Q144 106 144 141 M37 18 Q43 39 63 48 C89 59 106 53 122 66 Q139 81 152 88 M25 56 Q42 55 50 44 Q58 33 70 29 M60 58 Q61 48 78 40 M86 52 Q90 48 93 44 M104 67 Q111 61 116 49 M121 73 Q135 60 140 42 Q141 32 152 26 M136 90 Q149 78 153 66 Q159 50 173 46 M146 105 Q154 100 159 91 M146 52 Q153 60 160 61"/>
+      </g>
+      <g id="marrow-detail">
+        <path d="M158 41 L204 19 M159 50 L207 84" fill="none" stroke="#956e65" stroke-width="1.8"/>
+        <circle cx="157" cy="46" r="6" fill="none" stroke="#744b4e" stroke-width="1.6"/>
+        <circle cx="232" cy="50" r="43" fill="#e9bcc3" stroke="#865662" stroke-width="2.6"/>
+        <path d="M198 71 Q219 60 235 67 Q249 73 268 60" fill="none" stroke="#a85865" stroke-width="9"/>
+        <path d="M198 71 Q219 60 235 67 Q249 73 268 60" fill="none" stroke="#f3aba0" stroke-width="5"/>
+        <g fill="#e6bbd3" stroke="#9d758b" stroke-width="1.5">
+          <circle cx="214" cy="28" r="8"/><circle cx="235" cy="21" r="6.7"/><circle cx="247" cy="38" r="8"/>
+          <circle cx="228" cy="46" r="10"/><circle cx="207" cy="50" r="7.8"/><circle cx="262" cy="52" r="6.2"/>
+          <circle cx="222" cy="79" r="6.8"/><circle cx="241" cy="82" r="6"/>
+        </g>
+        <g fill="#784663">
+          <ellipse cx="213" cy="28" rx="4.8" ry="4.1"/><circle cx="234" cy="21" r="4.4"/>
+          <ellipse cx="247" cy="38" rx="4.5" ry="5.1"/><path d="M222 44 Q223 37 230 40 Q235 43 231 49 Q230 52 226 51 Q228 48 227 46Q225 44 222 47Z"/>
+          <circle cx="207" cy="50" r="4.8"/><circle cx="262" cy="52" r="3.8"/><circle cx="221" cy="78" r="3.8"/><circle cx="240" cy="82" r="3.6"/>
+        </g>
+      </g>
+      <path d="M24 62 Q36 57 43 57 Q54 56 62 48 M43 57 Q43 50 40 46" fill="none" stroke="#a94b5a" stroke-width="3.5"/>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="Atkinson Hyperlegible Next,Atkinson Hyperlegible,Arial,sans-serif" font-size="32" font-weight="700" fill="#203c48">
+    <text x="175" y="34">Gut lining</text>
+    <text x="813" y="34">Hair follicle</text>
+    <text x="500" y="153" fill="#773440"><tspan x="500">Blood</tspan><tspan x="500" dy="34">circulation</tspan></text>
+    <text x="192" y="451">Tumor cells</text>
+    <text x="806" y="451">Blood-forming marrow</text>
+  </g>
 </svg>

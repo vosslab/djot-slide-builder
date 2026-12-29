@@ -1,36 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="735" height="444" viewBox="0 0 735 444" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="810" height="361" viewBox="0 0 810 361" role="img" aria-labelledby="title desc">
   <title id="title">Microbes in a cow&#8217;s rumen</title>
-  <desc id="desc">A cow&#8217;s four stomach compartments are shown schematically. An inset enlarges the rumen contents, where a community of microbes breaks down plant cellulose.</desc>
-  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
-
-    <!-- Anatomy reference: OpenStax Biology 2e, section 34.1, Digestive Systems. -->
-    <g id="ruminant-outline">
-      <path d="M70 124 98 118 126 130 148 105 174 85Q239 73 276 85L387 91Q459 82 482 114Q503 136 498 196L487 244 469 284 456 356H426L430 317 408 272 359 262 215 275 196 309 192 356H163l6-112-20-48-45-7-35-25Q56 141 70 124Z" fill="#ede6d9" stroke="#7c7163" stroke-width="3"/>
-      <path d="M480 112q33 22 31 80l-7 30" fill="none" stroke="#7c7163" stroke-width="4"/>
-      <path d="m104 127 15-14 20 18M80 154l23 5" fill="none" stroke="#7c7163" stroke-width="3"/>
-      <circle cx="115" cy="136" r="3" fill="#595148"/>
+  <desc id="desc">A cutaway in the left flank of a dairy cow shows the rumen as the largest compartment of its stomach. An enlarged schematic shows microbes attached to strands of plant fiber.</desc>
+  <!-- Anatomy reference: OpenStax Biology 2e, section 34.1, Digestive Systems. -->
+  <defs>
+    <linearGradient id="white-coat" x1=".2" y1="0" x2=".45" y2="1"><stop stop-color="#fcfaf2"/><stop offset=".65" stop-color="#eee9da"/><stop offset="1" stop-color="#cfc8b9"/></linearGradient>
+    <linearGradient id="rumen-fill" x1="0" x2=".8" y1="0" y2="1"><stop stop-color="#deedd5"/><stop offset="1" stop-color="#98c6a5"/></linearGradient>
+    <g id="bacillus" stroke="#245e55" stroke-width="2.2">
+      <path d="M-13-6Q-5-8 12-5Q21-3 18 3Q16 9 8 8L-11 6Q-18 5-18 1Q-19-4-13-6Z" fill="#72b4a2"/>
+      <path d="M-10-2Q-4-3 3-1M8 1l3 1" fill="none" stroke="#cce7d7" stroke-width="1.6"/>
     </g>
-    <g id="stomach-compartments" stroke="#72634a" stroke-width="3">
-      <path d="M114 156q56-1 124 35" fill="none" stroke="#947f69" stroke-width="11"/>
-      <path d="M236 174c8-26 34-42 67-39 62 0 99 22 97 57-1 33-33 56-77 57-45 0-71-5-84-30-11-17-8-30-3-45Z" fill="#d3e9d4"/>
-      <path d="M240 185q19 2 24 18t-13 29q-25 8-32-10-5-25 21-37Z" fill="#e6c482"/>
-      <path d="M280 229q12-17 32-12t17 25q-2 19-24 18-21 0-25-19Z" fill="#f0d9ab"/>
-      <path d="M318 246q27 12 49-8 11-7 17 3-4 22-38 30-29 3-34-9-2-7 6-16Z" fill="#e1b39f"/>
-    </g>
-    <text x="302" y="192" font-size="25" font-weight="650" text-anchor="middle">Rumen</text>
-    <path d="M367 159 503 117M390 217 503 302" fill="none" stroke="#426655" stroke-width="2"/>
-    <g id="rumen-inset">
-      <circle cx="600" cy="208" r="114" fill="#eef5e9" stroke="#426655" stroke-width="4"/>
-      <path d="M528 183 633 152 650 170 543 202ZM535 211l108-31 15 20-112 34Z" fill="#cda365" stroke="#7f6741" stroke-width="3"/>
-      <path d="m628 221 39 11-6 19-49-9m-6 13 32 23-12 11-34-21" fill="#cda365" stroke="#7f6741" stroke-width="3"/>
-      <g fill="#7bb7a4" stroke="#255e52" stroke-width="3">
-        <rect x="534" y="150" width="35" height="15" rx="7" transform="rotate(-19 552 157)"/>
-        <rect x="554" y="250" width="46" height="17" rx="8" transform="rotate(27 577 259)"/>
-        <rect x="649" y="208" width="34" height="15" rx="7" transform="rotate(-20 666 215)"/>
-        <ellipse cx="609" cy="127" rx="12" ry="9"/><ellipse cx="669" cy="169" rx="10" ry="7"/>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round" font-family="Atkinson Hyperlegible Next, DejaVu Sans, sans-serif" fill="#223943">
+    <g id="cow" stroke="#524f47" stroke-width="2.6">
+      <g id="far-legs" fill="#b8b6a8">
+        <path d="M192 174Q205 171 217 184Q226 207 218 236L211 261L214 298L220 315Q219 320 202 319Q196 319 198 312L199 303L194 263Q191 252 195 238L185 204Z"/>
+        <path d="M387 174Q409 169 420 191Q421 207 404 224Q394 234 400 246L406 255Q409 260 405 265Q394 279 385 302L383 313Q379 320 363 318Q360 316 367 308Q378 283 385 260L375 247Q370 236 373 225L370 197Z"/>
+      </g>
+      <g id="udder">
+        <path d="M347 189Q368 187 394 187Q414 188 416 204Q413 224 393 231Q377 237 358 229Q342 222 337 208Z" fill="#e0ab96" stroke="#9b7867"/>
+        <path d="M359 226l-1 11q1 5 5 1l3-9m14 3-1 9q2 4 5 1l2-11m12-3v7q2 4 5 0l2-10" fill="#dc9f89" stroke="#a47b68" stroke-width="2"/>
+      </g>
+      <path id="near-body-and-limbs" d="M100 101Q117 94 136 84Q154 76 168 68Q185 64 205 66Q230 70 264 69Q295 70 333 67Q363 63 384 67Q401 70 421 68Q434 64 445 71Q462 75 466 95Q471 119 464 148Q456 171 452 190Q449 213 433 236Q429 244 434 257L438 276Q439 289 434 303L433 312L437 319Q433 325 412 325Q406 324 411 318L417 307Q423 286 418 270L409 252Q405 246 410 233L414 214Q403 206 397 195Q361 206 335 207Q305 210 268 201Q243 195 215 189Q208 198 194 210Q184 222 182 241L181 262L173 301L174 315Q175 320 166 325L151 326Q145 325 151 317L158 306L162 271Q160 262 164 247Q163 228 162 210Q150 204 143 194Q135 189 130 179Q116 171 101 166L80 162Z" fill="url(#white-coat)"/>
+      <g id="holstein-markings" fill="#414540" stroke="none">
+        <path d="M109 103Q126 89 146 84Q158 79 169 70Q178 67 191 68Q185 83 177 94Q174 103 179 111Q183 124 171 136Q163 151 150 145Q141 143 136 152Q123 172 109 163L93 150Z"/>
+        <path d="M218 69Q240 72 265 70Q290 71 311 69Q298 77 285 76Q268 76 262 86Q260 96 246 98Q230 100 229 88Q229 77 218 69Z"/>
+        <path d="M344 68Q374 64 390 70Q407 74 426 69Q454 65 462 89Q471 112 462 143Q455 159 452 177Q439 187 432 180Q424 175 424 161Q425 148 414 148Q399 149 399 135Q401 121 389 116Q379 112 381 100Q384 91 366 88Q353 85 344 68Z"/>
+        <path d="M154 194Q169 187 182 181Q191 178 199 185Q203 195 193 207Q186 214 183 224Q174 225 169 217Q166 211 162 209Z"/>
+        <path d="M256 197Q268 182 283 187Q290 191 299 189Q315 184 324 196Q329 203 345 206Q309 212 278 204Z"/>
+        <path d="M419 214Q430 222 437 219Q433 232 429 243Q427 247 430 257Q421 255 414 251Q409 246 413 234Z"/>
+      </g>
+      <g id="hooves" fill="#4a4640" stroke-width="1.8">
+        <path d="M156 310Q164 313 174 309L175 319Q173 325 164 326L148 327Q146 325 150 320Z"/>
+        <path d="M416 310Q425 314 433 308L436 318Q438 323 429 325L409 326Q407 324 411 318Z"/>
+        <path d="M198 308Q205 311 215 306L220 316Q219 320 212 320L197 320Z M367 305Q376 309 385 304L384 313Q382 320 376 320L359 320Q359 315 367 305Z"/>
+      </g>
+      <path id="tail" d="M450 75Q472 74 476 101Q478 131 473 161Q469 184 472 208" fill="none" stroke="#726b5f" stroke-width="6"/>
+      <path d="M472 197Q479 202 480 216Q480 228 485 235Q475 231 472 222L471 232Q466 223 467 211Z" fill="#444740" stroke-width="1.6"/>
+      <g id="head-and-neck">
+        <path d="M159 86Q133 87 107 99Q98 90 85 90Q70 88 62 96Q51 102 48 118Q44 134 35 151Q24 160 20 170Q18 181 32 187Q48 192 60 182Q75 170 84 163Q93 157 105 157Q118 165 134 178Q141 184 145 187Q144 169 137 163Q151 154 158 138" fill="url(#white-coat)"/>
+        <path d="M111 102Q130 89 150 88Q144 94 137 106Q128 122 135 134Q140 144 128 159Q120 164 111 157Q96 150 86 158Q75 164 64 172Q61 162 69 151Q75 141 75 124Q77 107 91 101Z" fill="#444742" stroke="none"/>
+        <path d="M68 94Q79 87 90 92L87 101Q75 108 71 123Q70 137 60 148Q62 135 61 128Q58 117 62 105Z" fill="#f9f5e7" stroke="none"/>
+        <path d="M72 99Q61 94 50 91Q39 89 34 84Q38 97 46 103Q55 109 63 108Z" fill="#565951"/>
+        <path d="M89 98Q107 84 123 85Q121 98 107 106Q98 111 89 107Z" fill="#40443f"/>
+        <path d="M95 102Q106 91 117 90Q111 99 98 104Z" fill="#ba9889" stroke="none"/>
+        <path d="M54 122Q58 115 65 117Q69 120 64 124Q59 127 54 122Z" fill="#343933" stroke-width="1.1"/><circle cx="62.6" cy="120.2" r="1.5" fill="#faf8e7" stroke="none"/>
+        <path d="M31 157Q39 155 46 161Q52 165 56 170Q60 175 55 180Q46 188 34 186Q20 183 18 175Q16 166 24 161Z" fill="#d6a896" stroke="#846e60" stroke-width="2"/>
+        <path d="M22 167Q25 163 30 164Q33 166 28 169Q24 171 22 169Z M43 174Q46 169 50 169Q53 172 50 175Q46 178 43 176Z" fill="#655347" stroke="none"/>
+        <path d="M25 179Q38 185 50 179M60 169Q74 157 82 154M136 164Q143 173 146 179" fill="none" stroke="#8d8678" stroke-width="1.55"/>
       </g>
     </g>
-    <text x="600" y="354" font-size="23" font-weight="600" text-anchor="middle">Plant fiber + microbes</text>
-    <text x="600" y="382" font-size="21" text-anchor="middle">Microbes digest cellulose</text>
+    <g id="stomach-cutaway" stroke-linejoin="round">
+      <path d="M84 148Q137 130 178 127Q200 126 220 137" fill="none" stroke="#665749" stroke-width="7"/>
+      <path d="M84 148Q137 130 178 127Q200 126 220 137" fill="none" stroke="#d4b590" stroke-width="3.7"/>
+      <path d="M224 131Q227 111 247 101Q268 90 293 92Q317 88 345 93Q367 97 384 110Q401 123 396 144Q395 165 380 179Q363 193 338 193Q313 197 289 189Q266 189 246 179Q225 169 221 151Z" fill="url(#rumen-fill)" stroke="#426c54" stroke-width="3"/>
+      <path d="M247 146Q260 157 284 154Q301 152 313 156M386 149Q377 165 358 171" fill="none" stroke="#89ae8a" stroke-width="2"/>
+      <path d="M223 133Q239 130 250 142Q258 156 249 170Q239 182 221 176Q207 171 206 157Q204 143 223 133Z" fill="#e5bf77" stroke="#8c714c" stroke-width="2.4"/>
+      <path d="M255 161Q270 151 282 161Q292 171 284 183Q273 194 259 187Q246 178 255 161Z" fill="#e7cfa1" stroke="#927a54" stroke-width="2.2"/>
+      <path d="M249 172Q247 188 265 193Q283 199 311 195Q328 192 343 185Q351 181 356 183Q359 187 351 193Q325 205 291 206Q265 207 249 199Q234 191 238 181Z" fill="#d8a991" stroke="#916d5a" stroke-width="2.2"/>
+      <text x="310" y="138" text-anchor="middle" font-size="24" font-weight="700">Rumen</text>
+    </g>
+    <g id="enlargement">
+      <path d="M379 129L569 64M379 138L564 232" fill="none" stroke="#4c7866" stroke-width="1.9"/>
+      <circle cx="374" cy="133" r="7" fill="#faf9e8" stroke="#487460" stroke-width="2"/>
+      <circle cx="643" cy="150" r="114" fill="#eff5e8" stroke="#436e60" stroke-width="3.6"/>
+      <g id="plant-fiber" stroke="#957345" stroke-width="2" fill="#e0ba78">
+        <path d="M550 168Q570 155 594 151Q617 143 633 133L660 118L655 124L666 120Q646 139 631 150Q610 162 582 169Q569 173 553 185Z"/>
+        <path d="M557 187Q581 172 605 168Q628 161 648 146L679 126L673 134L682 131Q654 156 633 170Q614 181 582 188L565 198Z"/>
+        <path d="M569 200Q599 188 620 183Q648 174 673 156L665 164L680 158Q650 185 631 192Q602 199 577 211Z"/>
+        <path d="M669 204l32-19-5 7 10-3-32 22Zm13-30 25-19-4 6 8-3-24 21Z"/>
+      </g>
+      <g id="microbial-community">
+        <use xlink:href="#bacillus" transform="translate(593 142) rotate(-19)"/>
+        <use xlink:href="#bacillus" transform="translate(640 176) rotate(-32) scale(.86)"/>
+        <use xlink:href="#bacillus" transform="translate(599 211) rotate(8) scale(.9)"/>
+        <use xlink:href="#bacillus" transform="translate(711 127) rotate(-54) scale(.88)"/>
+        <g fill="#a2bd7c" stroke="#60774f" stroke-width="1.8">
+          <circle cx="664" cy="107" r="6.5"/><circle cx="675" cy="101" r="6"/><circle cx="682" cy="92" r="5.3"/>
+          <circle cx="642" cy="218" r="6.3"/><circle cx="653" cy="222" r="5.4"/>
+        </g>
+      </g>
+      <text x="643" y="298" text-anchor="middle" font-size="25" font-weight="700">Plant fiber + microbes</text>
+      <text x="643" y="328" text-anchor="middle" font-size="21">Microbes digest cellulose</text>
+    </g>
   </g>
 </svg>

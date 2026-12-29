@@ -1,4 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400px" height="760px" viewBox="0 0 1400 760">
-<title>Critical telomere shortening and possible outcomes</title><desc>Original model showing loss of the repeat buffer and two possible cellular responses.</desc>
-<style>text{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#243441}.small{font-size:23px}.mid{font-size:28px}.large{font-size:36px;font-weight:700}.label{font-size:25px;font-weight:600}.muted{fill:#6C7E89}.blue{fill:#1668A8}.red{fill:#D45258}.green{fill:#3B8F78}.gold{fill:#A66A00}</style>
-<text x="90" y="190" class="mid" text-anchor="start">Earlier divisions</text><line x1="330" y1="190" x2="940" y2="190" stroke="#1668A8" stroke-width="15" stroke-linecap="round"/><rect x="330" y="168" width="180" height="44" rx="10" fill="#E6AD42" stroke="none" stroke-width="0"/><rect x="760" y="168" width="180" height="44" rx="10" fill="#E6AD42" stroke="none" stroke-width="0"/><path d="M 1000 225 C 1070 255 1070 285 1000 315" fill="none" stroke="#6C7E89" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="90" y="385" class="mid" text-anchor="start">Later divisions</text><line x1="330" y1="385" x2="940" y2="385" stroke="#1668A8" stroke-width="15" stroke-linecap="round"/><rect x="330" y="363" width="100" height="44" rx="10" fill="#E6AD42" stroke="none" stroke-width="0"/><rect x="840" y="363" width="100" height="44" rx="10" fill="#E6AD42" stroke="none" stroke-width="0"/><path d="M 1000 420 C 1070 450 1070 480 1000 510" fill="none" stroke="#6C7E89" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="90" y="580" class="mid" text-anchor="start">Critically short</text><line x1="330" y1="580" x2="940" y2="580" stroke="#1668A8" stroke-width="15" stroke-linecap="round"/><rect x="330" y="558" width="28" height="44" rx="10" fill="#E6AD42" stroke="none" stroke-width="0"/><rect x="912" y="558" width="28" height="44" rx="10" fill="#E6AD42" stroke="none" stroke-width="0"/><rect x="1090" y="195" width="250" height="130" rx="18" fill="#EEF5F2" stroke="#3B8F78" stroke-width="3"/><text x="1215" y="245" class="mid" text-anchor="middle">division arrest</text><text x="1215" y="280" class="small" text-anchor="middle">possible outcome</text><rect x="1090" y="415" width="250" height="130" rx="18" fill="#F9EEEE" stroke="#D45258" stroke-width="3"/><text x="1215" y="465" class="mid" text-anchor="middle">end instability</text><text x="1215" y="500" class="small" text-anchor="middle">damage or fusion</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500px" height="760px" viewBox="0 0 1500 760"
+     role="img" aria-labelledby="title description">
+  <title id="title">Critical telomere shortening and possible outcomes</title>
+  <desc id="description">Gold caps mark the telomeres at both ends of each blue chromosome. The three rows show telomere repeat tracts shortening over successive divisions. Branches from the critically short ends show two possible outcomes: division arrest or end instability, which can involve damage or fusion.</desc>
+  <style>
+    text { font-family: 'Atkinson Hyperlegible Next', Arial, sans-serif; fill: #243441; }
+    .stage, .detail { font-size: 43px; }
+    .heading, .outcome { font-size: 44px; font-weight: 700; }
+    .cap-label { font-size: 47px; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="outcome-arrow" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14"
+            refX="13" refY="7" orient="auto">
+      <path d="M 0 0 L 14 7 L 0 14 Z" fill="#526A78"/>
+    </marker>
+  </defs>
+  <g id="telomere-label">
+    <path d="M 503 62 H 471 L 420 146 M 767 62 H 799 L 850 146" fill="none"
+          stroke="#526A78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="635" y="76" class="cap-label" text-anchor="middle">Telomeres</text>
+  </g>
+  <g id="division-stages">
+    <g id="earlier-divisions">
+      <text x="34" y="178" class="stage">Early divisions</text>
+      <line x1="334" y1="164" x2="936" y2="164" stroke="#1668A8" stroke-width="15"/>
+      <rect x="330" y="142" width="180" height="44" rx="10" fill="#E6AD42"/>
+      <rect x="760" y="142" width="180" height="44" rx="10" fill="#E6AD42"/>
+    </g>
+    <g id="later-divisions">
+      <text x="34" y="352" class="stage">Later divisions</text>
+      <line x1="334" y1="338" x2="936" y2="338" stroke="#1668A8" stroke-width="15"/>
+      <rect x="330" y="316" width="100" height="44" rx="10" fill="#E6AD42"/>
+      <rect x="840" y="316" width="100" height="44" rx="10" fill="#E6AD42"/>
+    </g>
+    <g id="critically-short">
+      <text x="34" y="534" class="stage">Critically short</text>
+      <line x1="334" y1="520" x2="936" y2="520" stroke="#1668A8" stroke-width="15"/>
+      <rect x="330" y="498" width="28" height="44" rx="10" fill="#E6AD42"/>
+      <rect x="912" y="498" width="28" height="44" rx="10" fill="#E6AD42"/>
+    </g>
+  </g>
+  <g id="critical-shortening-branches" fill="none" stroke="#526A78" stroke-width="4" stroke-linecap="round">
+    <path d="M 954 520 H 982"/>
+    <path d="M 982 520 L 1030 438 H 1065" marker-end="url(#outcome-arrow)"/>
+    <path d="M 982 520 L 1030 602 H 1065" marker-end="url(#outcome-arrow)"/>
+  </g>
+  <g id="possible-outcomes" text-anchor="middle">
+    <text x="1263" y="349" class="heading">Possible outcomes</text>
+    <rect x="1080" y="378" width="366" height="120" rx="18" fill="#EEF5F2" stroke="#3B8F78" stroke-width="3"/>
+    <text x="1263" y="452" class="outcome">Division arrest</text>
+    <rect x="1080" y="542" width="366" height="120" rx="18" fill="#F9EEEE" stroke="#D45258" stroke-width="3"/>
+    <text x="1263" y="588" class="outcome">End instability</text>
+    <text x="1263" y="641" class="detail">Damage or fusion</text>
+  </g>
+</svg>

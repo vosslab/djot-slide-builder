@@ -1,9 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" role="img" aria-labelledby="title desc"><title id="title">Position and motion change energy</title><desc id="desc">A diver moves from a high platform to the water; gravitational potential energy decreases as kinetic energy increases.</desc><defs>
-<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#087f8c"/></marker>
-<marker id="heat" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#b84731"/></marker>
-<style>text{font-family:Arial,sans-serif;fill:#192b3a}.label{font-size:30px;font-weight:700}.body{font-size:25px}.small{font-size:21px}.center{text-anchor:middle}.line{fill:none;stroke:#263746;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.flow{fill:none;stroke:#087f8c;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arr)}.heat{fill:none;stroke:#b84731;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#heat)}.teal{fill:#d8f0ee;stroke:#087f8c;stroke-width:4}.gold{fill:#fff0c9;stroke:#bd7312;stroke-width:4}.blue{fill:#e0eafa;stroke:#496f9d;stroke-width:4}.coral{fill:#ffe1d8;stroke:#b84731;stroke-width:4}</style>
-</defs>
-<line class="line" x1="80" y1="340" x2="690" y2="340"/><path d="M490 340H690V396H490Z" fill="#8ac7dc" stroke="#496f9d" stroke-width="4"/><line class="line" x1="190" y1="75" x2="360" y2="75"/><line class="line" x1="330" y1="75" x2="330" y2="185"/>
-<circle cx="330" cy="210" r="22" fill="#bd7312"/><path class="line" d="M330 234L360 282L402 302M352 272L314 312M360 282L344 332M395 300L438 320"/>
-<path class="flow" d="M315 245C286 282 284 310 300 328"/><path class="heat" d="M442 310V367"/>
-<text class="label center" x="260" y="52">higher position</text><text class="body center" x="180" y="274">potential energy</text><text class="body center" x="550" y="290">motion</text><text class="body center" x="580" y="444">kinetic energy</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="534" viewBox="0 0 700 534" role="img" aria-labelledby="title desc">
+  <title id="title">Potential and kinetic energy of a diver</title>
+  <desc id="desc">A diver prepares to push off a raised diving platform, then extends arms and legs toward the water. Gravitational potential energy decreases as the diver descends and gains speed.</desc>
+  <defs>
+<marker id="teal-tip" viewBox="0 0 14 14" markerWidth="18" markerHeight="18" orient="auto" refX="13" refY="7" markerUnits="userSpaceOnUse"><path d="M1 1L13 7L1 13Z" fill="#087a76"/></marker>
+  </defs>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#183249">
+  <path d="M35 233H255L245 247H35Z" fill="#8fcadb" stroke="#2e628c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 250v199M82 250v199M60 278l22 30-22 30 22 30-22 30" fill="none" stroke="#2e628c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34 453H113" fill="none" stroke="#2e628c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M279 173Q434 150 474 337" fill="none" stroke="#087a76" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 9"/>
+  <g id="diver-on-platform">
+  <path d="M211 179Q223 204 220 222L239 223Q243 228 235 230L214 230Q208 230 207 223L207 207L198 187Z" fill="#b77755" stroke="#183249" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M183 173C180 193 193 199 207 207L207 223L228 224Q235 230 227 231H201Q196 231 195 225L192 211Q178 205 166 194Q157 187 159 177Z" fill="#e4a36c" stroke="#183249" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M197 144Q208 144 216 151L240 160L264 148Q271 145 273 150Q274 156 265 161L244 173Q238 175 232 172L211 167L199 162Z" fill="#b77755" stroke="#183249" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M164 175C166 159 183 146 195 140C200 136 205 134 214 134L227 145C218 156 205 166 198 182C188 187 173 185 164 175Z" fill="#286986" stroke="#183249" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M204 137Q213 137 226 146L242 153L270 145Q278 142 280 147Q282 153 274 157L246 169Q241 170 235 167L215 161Q201 156 201 147Z" fill="#e4a36c" stroke="#183249" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M215 138Q209 129 215 121Q222 111 233 115Q243 118 244 127L249 133L243 135Q243 143 236 146L226 145Z" fill="#e4a36c" stroke="#183249" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M215 129Q209 122 216 117Q224 110 234 114Q241 116 244 123Q227 120 220 135Z" fill="#244e66" stroke="#183249" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M234 128l5 1" fill="none" stroke="#183249" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="diver-in-flight" transform="translate(384 342) rotate(55)">
+  <path d="M-24 2Q-48 13-73 11L-103 15Q-116 15-115 9L-99 5L-76 2Q-54-6-36-5Z" fill="#b77755" stroke="#183249" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-24 0Q-49 6-73 1L-105 1Q-117-1-114-7L-99-11L-72-12L-33-10Z" fill="#e4a36c" stroke="#183249" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-41-10C-26-15-14-17-4-17C13-19 30-15 38-10L42 7L27 11C7 8-14 12-32 9Q-39 4-41-10Z" fill="#286986" stroke="#183249" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M33-11L54-9L100-17Q112-18 113-13Q114-8 104-6L58 3L38 5Z" fill="#b77755" stroke="#183249" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34-9Q44-13 53-8L65-4L102-9Q113-10 115-5Q117 1 106 4L65 12L42 8Q31 7 30 0Q30-5 34-9Z" fill="#e4a36c" stroke="#183249" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M47-12Q44-23 53-28Q63-33 72-27Q80-23 80-16L83-11Q82-6 77-3Q73 1 64 0L54-4Z" fill="#e4a36c" stroke="#183249" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M47-15Q43-25 56-29Q71-33 77-23L80-18Q63-20 52-9Z" fill="#244e66" stroke="#183249" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M469 333q18 32 20 71" fill="none" stroke="#087a76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-tip)"/>
+  <path d="M121 451q20-13 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0v37H121Z" fill="#e9f4f8" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M121 451q20-13 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#2e628c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M421 460q20-11 39 0t37 0m-46-22q17 5 19 15m23-16q1 9-7 15m25-14-9 7" fill="none" stroke="#2e628c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="52" font-size="29" font-weight="700" text-anchor="start" fill="#183249">High on the platform</text>
+  <text x="34" y="86" font-size="24" font-weight="400" text-anchor="start" fill="#2e628c">Gravitational potential energy</text>
+  <path d="M98 97v115" fill="none" stroke="#637c90" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+  <text x="458" y="212" font-size="29" font-weight="700" text-anchor="start" fill="#183249">In the dive</text>
+  <text x="481" y="247" font-size="24" font-weight="400" text-anchor="start" fill="#087a76">Kinetic energy</text>
+  <text x="560" y="516" font-size="24" font-weight="700" text-anchor="middle" fill="#2e628c">Water</text>
+</g>
+</svg>

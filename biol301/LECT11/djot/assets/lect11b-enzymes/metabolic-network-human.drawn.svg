@@ -1,4 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
-<title id="title">Representative human metabolic pathways</title><desc id="desc">In human cells, glycolysis forms pyruvate; pyruvate oxidation supplies acetyl-CoA to the TCA cycle. Fatty-acid oxidation can supply acetyl-CoA, while amino-acid carbon skeletons enter central metabolism. Reduced carriers feed electron transport.</desc>
-<metadata></metadata>
-<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#52687b"/></marker><marker id="teal-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#168b82"/></marker><marker id="red-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bd4a49"/></marker></defs><text x="600" y="52" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="25" font-weight="700" fill="#52687b">HUMAN CENTRAL METABOLISM</text><rect x="55" y="230" width="165" height="105" rx="18" fill="#fff1cf" stroke="#d68b12" stroke-width="3"/><text x="137.5" y="267" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="700" fill="#18324b">Glucose</text><text x="137.5" y="298" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">blood or glycogen</text><path d="M220 282L275 282" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)"/><rect x="285" y="230" width="175" height="105" rx="18" fill="#e5f2fb" stroke="#327bb3" stroke-width="3"/><text x="372.5" y="267" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="700" fill="#18324b">Glycolysis</text><text x="372.5" y="298" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">cytosol</text><path d="M460 282L515 282" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)"/><rect x="525" y="230" width="165" height="105" rx="18" fill="#e4f3ef" stroke="#168b82" stroke-width="3"/><text x="607.5" y="267" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="700" fill="#18324b">Pyruvate</text><text x="607.5" y="298" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">3-carbon node</text><path d="M690 282L745 282" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)"/><rect x="755" y="230" width="175" height="105" rx="18" fill="#e4f3ef" stroke="#168b82" stroke-width="3"/><text x="842.5" y="267" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="21" font-weight="700" fill="#18324b">Acetyl-CoA</text><text x="842.5" y="298" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">mitochondria</text><path d="M930 282L985 282" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)"/><rect x="995" y="230" width="165" height="105" rx="18" fill="#e5f2fb" stroke="#327bb3" stroke-width="3"/><text x="1077.5" y="267" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="21" font-weight="700" fill="#18324b">TCA cycle</text><text x="1077.5" y="298" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">CO&#8322; + carriers</text><rect x="765" y="425" width="175" height="90" rx="18" fill="#fbe8e5" stroke="#bd4a49" stroke-width="3"/><text x="852.5" y="462" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="700" fill="#18324b">Fatty acids</text><text x="852.5" y="493" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">&#946;-oxidation</text><path d="M850 425L850 345" fill="none" stroke="#168b82" stroke-width="4" marker-end="url(#teal-arrow)"/><rect x="535" y="425" width="165" height="90" rx="18" fill="#fbe8e5" stroke="#bd4a49" stroke-width="3"/><text x="617.5" y="462" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="700" fill="#18324b">Amino acids</text><text x="617.5" y="493" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">carbon skeletons</text><path d="M610 425L610 345" fill="none" stroke="#168b82" stroke-width="4" marker-end="url(#teal-arrow)"/><rect x="995" y="425" width="165" height="90" rx="18" fill="#fff1cf" stroke="#d68b12" stroke-width="3"/><text x="1077.5" y="462" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="700" fill="#18324b">NADH + FADH&#8322;</text><text x="1077.5" y="493" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">electron transport</text><path d="M1075 335L1075 425" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)"/><text x="600" y="585" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="21" font-weight="600" fill="#18324b">Catabolic routes provide ATP and intermediates; biosynthesis uses intermediates to build molecules.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="397" viewBox="0 0 600 397" role="img" aria-labelledby="title desc">
+  <title id="title">Representative human metabolic pathways</title>
+  <desc id="desc">Glucose from blood or glucose-6-phosphate from glycogen feeds glycolysis in the cytosol. In mitochondria, pyruvate oxidation supplies acetyl-CoA to the TCA cycle, which gives off carbon dioxide. Some amino-acid carbon skeletons can enter as pyruvate, and fatty-acid beta oxidation supplies acetyl-CoA. The reduced carriers NADH and FADH&#8322; provide electrons for transport. Catabolism supplies ATP and intermediates for biosynthesis.</desc>
+  <metadata></metadata>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0 0 10 6 0 12Z" fill="#3275a0"/>
+    </marker>
+    <marker id="input-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0 0 10 6 0 12Z" fill="#9c554b"/>
+    </marker>
+    <marker id="carrier-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0 0 10 6 0 12Z" fill="#11786f"/>
+    </marker>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#18324b" text-anchor="middle">
+    <text x="20" y="34" text-anchor="start" font-size="27" font-weight="700">Human central metabolism</text>
+    <g id="inputs" font-size="17" fill="#7f4139">
+      <text x="64" y="99" font-weight="700">Blood</text>
+      <text x="161" y="78" font-weight="700">Glycogen</text>
+      <text x="161" y="99">Glucose-6-P</text>
+      <text x="284" y="78" font-weight="700">Some amino acids</text>
+      <text x="284" y="99">Carbon skeletons</text>
+      <text x="482" y="78" font-weight="700">Fatty acids</text>
+      <text x="495" y="106" text-anchor="start">&#946;-oxidation</text>
+      <g fill="none" stroke="#9c554b" stroke-width="2.25" marker-end="url(#input-arrow)">
+        <path d="M64 106V134"/>
+        <path d="M161 106V153"/>
+        <path d="M284 106V134"/>
+        <path d="M482 85V134"/>
+      </g>
+    </g>
+    <g id="central-carbon-route">
+      <g fill="none" stroke="#3275a0" stroke-width="3" marker-end="url(#arrow)">
+        <path d="M116 157H221"/>
+        <path d="M348 157H411"/>
+        <path d="M482 181V232"/>
+      </g>
+      <circle cx="161" cy="157" r="3" fill="#3275a0"/>
+      <rect x="16" y="137" width="96" height="40" rx="20" fill="#fff1cf"/>
+      <rect x="225" y="137" width="119" height="40" rx="20" fill="#e5f2fb"/>
+      <rect x="415" y="137" width="134" height="40" rx="20" fill="#e5f2fb"/>
+      <g font-size="22" font-weight="700">
+        <text x="64" y="164">Glucose</text>
+        <text x="284" y="164">Pyruvate</text>
+        <text x="482" y="164">Acetyl-CoA</text>
+      </g>
+      <g font-size="17" fill="#28577a">
+        <text x="168" y="183" font-weight="700">Glycolysis</text>
+        <text x="168" y="204">Cytosol</text>
+        <text x="284" y="204">3 carbons</text>
+        <text x="382" y="122" font-weight="700">Pyruvate</text>
+        <text x="382" y="143" font-weight="700">oxidation</text>
+        <text x="469" y="209" text-anchor="end">Mitochondria</text>
+      </g>
+      <circle cx="482" cy="279" r="43" fill="#e5f2fb"/>
+      <path d="M488 237A43 43 0 1 1 463 241" fill="none" stroke="#3275a0" stroke-width="3" marker-end="url(#arrow)"/>
+      <text x="482" y="275" font-size="20" font-weight="700">TCA</text>
+      <text x="482" y="297" font-size="19" font-weight="700">cycle</text>
+      <path d="M526 279H545" fill="none" stroke="#3275a0" stroke-width="3" marker-end="url(#arrow)"/>
+      <text x="550" y="286" text-anchor="start" font-size="20" font-weight="700">CO&#8322;</text>
+    </g>
+    <g id="electron-carrier-route">
+      <g fill="none" stroke="#11786f" stroke-width="3" marker-end="url(#carrier-arrow)">
+        <path d="M438 279H390"/>
+        <path d="M221 279H171"/>
+      </g>
+      <rect x="225" y="259" width="161" height="40" rx="20" fill="#e4f3ef"/>
+      <text x="306" y="286" font-size="21" font-weight="700" fill="#134c48">NADH + FADH&#8322;</text>
+      <text x="306" y="323" font-size="17" fill="#134c48">Reduced carriers</text>
+      <text x="159" y="276" text-anchor="end" font-size="21" font-weight="700" fill="#134c48">Electron</text>
+      <text x="159" y="298" text-anchor="end" font-size="21" font-weight="700" fill="#134c48">transport</text>
+    </g>
+    <g id="takeaway" text-anchor="start" font-size="18">
+      <path d="M20 340H580" stroke="#abbfcd" stroke-width="1"/>
+      <text x="20" y="363"><tspan font-weight="700">Catabolism</tspan> supplies ATP and intermediates.</text>
+      <text x="20" y="386"><tspan font-weight="700">Biosynthesis</tspan> uses intermediates to build molecules.</text>
+    </g>
+  </g>
+</svg>

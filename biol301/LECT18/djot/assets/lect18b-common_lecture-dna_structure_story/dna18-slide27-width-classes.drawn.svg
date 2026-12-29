@@ -1,11 +1,21 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="879" height="414" viewBox="0 42 900 390"><style>text{font-family:Arial,Helvetica,sans-serif;fill:#17212B}.h{font-size:20px;font-weight:700}.l{font-size:16px;font-weight:700}.s{font-size:15px;fill:#506273}</style><text x="28" y="112" class="l">PURINE + PURINE</text><text x="28" y="237" class="l">PYRIMIDINE + PYRIMIDINE</text><text x="28" y="362" class="l">PURINE + PYRIMIDINE</text>
-<g stroke="#17324D" stroke-width="3">
-
-<path d="M480 95l20-20h40l20 20-20 20h-40zM540 95l20-20h40l20 20-20 20h-40z" fill="#FFF1B8" /><path d="M600 95l20-20h40l20 20-20 20h-40zM660 95l20-20h40l20 20-20 20h-40z" fill="#D8EEE8" />
-
-<path d="M560 220l20-20h40l20 20-20 20h-40z" fill="#FFF1B8" /><path d="M640 220l20-20h40l20 20-20 20h-40z" fill="#D8EEE8" />
-
-<path d="M520 345l20-20h40l20 20-20 20h-40zM580 345l20-20h40l20 20-20 20h-40z" fill="#FFF1B8" /><path d="M640 345l20-20h40l20 20-20 20h-40z" fill="#D8EEE8" /></g>
-<g stroke="#246A96" stroke-width="2" stroke-dasharray="6 5"><line x1="520" y1="62" x2="520" y2="125" /><line x1="760" y1="62" x2="760" y2="125" /><line x1="520" y1="187" x2="520" y2="250" /><line x1="760" y1="187" x2="760" y2="250" /><line x1="520" y1="312" x2="520" y2="375" /><line x1="760" y1="312" x2="760" y2="375" /></g>
-<text x="805" y="101" class="l">too wide</text><text x="805" y="226" class="l">too narrow</text><text x="805" y="351" class="l">uniform</text><text x="640" y="405" text-anchor="middle" class="s">blue guides = width of the mixed pair</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="264" viewBox="0 0 600 264" role="img">
+  <title>Base-pair width classes</title>
+  <desc>Centered width models show purine&#8211;purine as too wide, pyrimidine&#8211;pyrimidine as too narrow, and a mixed pair fitting the blue reference guides.</desc>
+  <text font-weight="700" x="18" y="55" font-size="18" fill="#183044" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Purine + purine</text>
+  <rect x="250.0" y="35" width="92" height="28" rx="8" fill="#fff1b8" stroke="#183044" stroke-width="2.4"/>
+  <rect x="342.0" y="35" width="92" height="28" rx="8" fill="#d8eee8" stroke="#183044" stroke-width="2.4"/>
+  <path d="M267 24 v50 M417 24 v50" fill="none" stroke="#15587f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text font-weight="700" x="468" y="55" font-size="20" fill="#183044" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Too wide</text>
+  <text font-weight="700" x="18" y="124" font-size="18" fill="#183044" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Pyrimidine + pyrimidine</text>
+  <rect x="284.0" y="104" width="58" height="28" rx="8" fill="#fff1b8" stroke="#183044" stroke-width="2.4"/>
+  <rect x="342.0" y="104" width="58" height="28" rx="8" fill="#d8eee8" stroke="#183044" stroke-width="2.4"/>
+  <path d="M267 93 v50 M417 93 v50" fill="none" stroke="#15587f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text font-weight="700" x="468" y="124" font-size="20" fill="#183044" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Too narrow</text>
+  <text font-weight="700" x="18" y="193" font-size="18" fill="#183044" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Purine + pyrimidine</text>
+  <rect x="267.0" y="173" width="92" height="28" rx="8" fill="#fff1b8" stroke="#183044" stroke-width="2.4"/>
+  <rect x="359.0" y="173" width="58" height="28" rx="8" fill="#d8eee8" stroke="#183044" stroke-width="2.4"/>
+  <path d="M267 162 v50 M417 162 v50" fill="none" stroke="#15587f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text font-weight="700" x="468" y="193" font-size="20" fill="#183044" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Fits</text>
+  <path d="M77 244 h28" fill="none" stroke="#15587f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="115" y="249" font-size="17" fill="#15587f" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Blue guides show the mixed-pair width.</text>
+</svg>

@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="436" height="478" viewBox="382 102 436 478"><title>PSA-producing prostate tissue schematic</title><circle cx="600" cy="320" r="205" fill="#eef5f6" stroke="#3978a8" stroke-width="6"/><circle cx="600" cy="180" r="48" fill="#c5dbe1" stroke="#18324b" stroke-width="4"/><path d="M600 230 L600 435 M600 270 L475 340 M600 270 L725 340 M600 435 L510 560 M600 435 L690 560" fill="none" stroke="#18324b" stroke-width="20" stroke-linecap="round"/><path d="M570 372 Q600 355 630 372 Q640 410 600 415 Q560 410 570 372Z" fill="#df9a37" stroke="#c85b55" stroke-width="5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">Prostate location and source of PSA</title>
+<desc id="desc">Simplified side section with the prostate beneath the bladder and surrounding the upper urethra. The prostate makes prostate-specific antigen.</desc>
+<g font-family="Atkinson Hyperlegible Next,Atkinson Hyperlegible,Arial,sans-serif">
+<defs><marker id="arrow" viewBox="0 0 11 12" refX="10" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#425763"/></marker></defs>
+<path d="M233 43 Q214 100 241 151 Q260 178 253 208 Q225 248 271 283 Q290 294 329 308 Q386 323 404 302 Q420 281 429 261 Q448 238 494 237 Q540 234 548 189 Q547 147 519 107 Q493 66 498 34" fill="#F4E7DB" stroke="#966F62" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M480 55 Q471 103 495 142 Q516 178 507 202 Q499 219 477 224 Q446 233 425 247 L425 258 Q481 243 510 226 Q538 208 526 167 Q519 144 505 115 Q490 86 495 45Z" fill="#D4B39F" stroke="#906951" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M304 171 Q289 152 287 125 Q287 87 316 73 Q349 55 383 75 Q408 94 399 131 Q390 160 366 180 Q347 192 344 207 H328 Q326 189 304 171Z" fill="#EED291" stroke="#986300" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M288 228 Q289 207 307 196 Q325 186 347 195 Q363 185 381 196 Q400 207 400 223 Q402 247 374 255 Q340 265 307 251 Q289 244 288 228Z" fill="#DD916E" stroke="#9B4947" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M336 183 Q337 203 340 217 Q343 234 332 249 Q321 266 300 264 Q277 263 268 276 Q253 291 222 291 L190 291" fill="none" stroke="#FBEDAF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M336 183 Q337 203 340 217 Q343 234 332 249 Q321 266 300 264 Q277 263 268 276 Q253 291 222 291 L190 291" fill="none" stroke="#986300" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M318 137 Q324 154 337 162 M373 97 Q383 106 378 123" fill="none" stroke="#FFF4D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M590 98 H459 L399 108 M590 207 H450 L396 219 M590 285 H400 L312 261 M193 141 H245 L288 125" fill="none" stroke="#425763" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="606" y="105" text-anchor="start" fill="#173343" font-size="31" font-weight="700">Bladder</text>
+<text x="606" y="214" text-anchor="start" fill="#9B4947" font-size="31" font-weight="700">Prostate</text>
+<text x="606" y="241" text-anchor="start" fill="#425763" font-size="22">Gland that makes PSA</text>
+<text x="606" y="292" text-anchor="start" fill="#173343" font-size="31" font-weight="700">Urethra</text>
+<text x="184" y="147" text-anchor="end" fill="#425763" font-size="23">Front</text>
+<text x="530" y="36" text-anchor="middle" fill="#425763" font-size="23">Side section</text>
+</g>
+</svg>

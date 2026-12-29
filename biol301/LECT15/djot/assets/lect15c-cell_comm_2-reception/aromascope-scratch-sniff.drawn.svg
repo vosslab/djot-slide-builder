@@ -1,1 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520"><defs><marker id="a" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0l9 4-9 4z" fill="#17324d"/></marker><marker id="t" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0l9 4-9 4z" fill="#159e91"/></marker></defs><style>text{font:22px Arial,sans-serif;fill:#17324d}.l{font-size:27px;font-weight:bold}.s{font-size:18px}.m{stroke:#2878a5;stroke-width:14;stroke-linecap:round}.a{stroke:#17324d;stroke-width:4;fill:none;marker-end:url(#a)}.t{stroke:#159e91;stroke-width:4;fill:none;marker-end:url(#t)}</style><rect x="110" y="40" width="740" height="430" rx="25" fill="#fff7e8" stroke="#d87528" stroke-width="5"/><rect x="180" y="100" width="600" height="270" rx="15" fill="#fae3b7" stroke="#d5a529" stroke-width="4"/><circle cx="300" cy="230" r="52" fill="white" stroke="#ba4d4d" stroke-width="5"/><path d="M282 230l18-18 18 18-18 18z" fill="none" stroke="#17324d" stroke-width="4"/><circle cx="480" cy="230" r="52" fill="white" stroke="#159e91" stroke-width="5"/><path d="M462 230l18-18 18 18-18 18z" fill="none" stroke="#17324d" stroke-width="4"/><circle cx="660" cy="230" r="52" fill="white" stroke="#7755a4" stroke-width="5"/><path d="M642 230l18-18 18 18-18 18z" fill="none" stroke="#17324d" stroke-width="4"/><text x="480" y="420" text-anchor="middle" class="l">scratch one scent patch</text><text x="480" y="82" text-anchor="middle" class="s">odor cues paired with scenes</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" width="500" height="300" role="img" aria-labelledby="title description">
+  <title id="title">Scratch-and-sniff scent card</title>
+  <desc id="description">A bent index finger scratches the green patch marked 2 on a stack of scent cards. Short grooves cross the dotted surface beside the fingernail.</desc>
+  <defs>
+    <pattern id="patch-grain" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#586577"/>
+      <circle cx="6" cy="6" r=".8" fill="#586577"/>
+    </pattern>
+    <linearGradient id="skin" x1="0" y1="0" x2=".78" y2=".7">
+      <stop stop-color="#fbd5b3"/>
+      <stop offset=".65" stop-color="#f3bc97"/>
+      <stop offset="1" stop-color="#da9476"/>
+    </linearGradient>
+  </defs>
+  <g id="cards" font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, sans-serif" fill="#17324d" text-anchor="middle" font-weight="700" stroke-linejoin="round">
+    <path d="M75 90 L407 75 L444 239 L97 270Z" fill="#b7c8d3" stroke="#355264" stroke-width="4"/>
+    <path d="M70 80 L409 68 L435 229 L93 254Z" fill="#fbf1dc" stroke="#355264" stroke-width="4"/>
+    <text x="186" y="110" transform="rotate(-2 186 110)" font-size="25">Scent card</text>
+    <path d="M111 211 L401 192" stroke="#b7a78f" stroke-width="2" stroke-linecap="round"/>
+    <text x="257" y="226" transform="rotate(-3.75 257 226)" font-size="17">Scratch the textured patch</text>
+    <g id="patches" font-size="23">
+      <ellipse cx="150" cy="158" rx="30" ry="26" fill="#f9d9bd" stroke="#17324d" stroke-width="2"/>
+      <ellipse cx="150" cy="158" rx="25" ry="21" fill="url(#patch-grain)"/>
+      <ellipse cx="150" cy="157" rx="11" ry="13" fill="#f9d9bd"/>
+      <text x="150" y="165">1</text>
+      <ellipse cx="246" cy="155" rx="30" ry="26" fill="#bde5da" stroke="#17324d" stroke-width="2"/>
+      <ellipse cx="246" cy="155" rx="25" ry="21" fill="url(#patch-grain)"/>
+      <ellipse cx="246" cy="154" rx="11" ry="13" fill="#bde5da"/>
+      <text x="246" y="162">2</text>
+      <ellipse cx="343" cy="152" rx="30" ry="26" fill="#dfd1ed" stroke="#17324d" stroke-width="2"/>
+      <ellipse cx="343" cy="152" rx="25" ry="21" fill="url(#patch-grain)"/>
+      <ellipse cx="343" cy="151" rx="11" ry="13" fill="#dfd1ed"/>
+      <text x="343" y="159">3</text>
+    </g>
+  </g>
+  <g id="scratches" fill="none" stroke="#507b72" stroke-linecap="round" stroke-width="2">
+    <path d="M258 147 Q258 152 254 155 M263 151 Q262 158 257 161 M268 154 Q266 161 262 164"/>
+  </g>
+  <g id="scratching-hand" stroke="#78483f" stroke-linejoin="round" stroke-linecap="round">
+    <!-- The folded fingers sit behind the extended index. -->
+    <path d="M376 -7 L475 -7 Q472 24 457 45 L432 72
+             Q422 83 414 79 Q409 77 408 71 L403 75
+             Q388 92 378 84 Q373 80 374 73 L368 81
+             Q353 102 341 92 Q332 85 336 71 L349 34Z"
+          fill="#d89a7f" stroke-width="3"/>
+    <path d="M409 70 Q419 55 432 42 M374 73 Q385 56 396 45"
+          fill="none" stroke="#a76b58" stroke-width="2"/>
+    <path d="M365 -8 Q349 4 334 17 Q319 27 306 36 Q296 42 291 52
+             L277 84 Q270 94 268 107 L261 129
+             C258 139 259 146 265 149 C272 153 284 149 291 140
+             Q298 130 300 118 L307 98 Q311 86 318 78
+             L326 65 Q330 58 339 55 L366 44 Q382 40 395 31
+             Q415 19 435 19 Q457 19 474 -8Z" fill="url(#skin)" stroke-width="3.4"/>
+    <!-- A softly shaded pad turns under the nail and flattens on the card. -->
+    <path d="M264 146 Q275 152 285 138 Q292 129 295 115
+             Q293 133 288 139 Q278 152 268 149Z" fill="#cb866e" stroke="none"/>
+    <g id="knuckle-creases" fill="none" stroke="#b47963" stroke-width="1.7">
+      <path d="M301 52 Q307 49 314 54 M302 57 Q310 53 318 59 M306 62 Q310 60 315 62"/>
+      <path d="M278 92 Q282 89 288 92 M278 97 Q284 93 291 96"/>
+    </g>
+    <path d="M274 109 C277 104 285 104 290 108 Q294 112 291 121
+             L285 135 Q282 142 276 143 Q266 145 262 138
+             Q262 134 264 129Z" fill="#f2b7a7" stroke="#9a6255" stroke-width="1.9"/>
+    <path d="M263 134 Q268 141 277 139 Q282 138 285 134
+             Q282 142 276 143 Q267 145 262 138Z" fill="#fff0db" stroke="none"/>
+    <path d="M275 112 Q278 108 283 109" fill="none" stroke="#fbd7c2" stroke-width="2"/>
+  </g>
+</svg>

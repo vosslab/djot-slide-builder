@@ -1,1 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="300" viewBox="95 167 1030 300"><title>Gene size examples</title><desc>Original BIOL 301 schematic, not a historical image.</desc><g font-family="Atkinson Hyperlegible Next, sans-serif"><text x="105" y="221" text-anchor="start" font-size="21" font-weight="700" fill="#16324f" stroke="none">tyrosine tRNA gene</text><rect x="460" y="177" width="85" height="50" rx="8" fill="#168aad" stroke="#168aad" stroke-width="0"/><text x="1115" y="220" text-anchor="end" font-size="21" font-weight="650" fill="#243746" stroke="none">~200 bp</text><text x="105" y="336" text-anchor="start" font-size="21" font-weight="700" fill="#16324f" stroke="none">average gene (includes introns)</text><rect x="460" y="292" width="210" height="50" rx="8" fill="#2a9d8f" stroke="#2a9d8f" stroke-width="0"/><text x="1115" y="335" text-anchor="end" font-size="21" font-weight="650" fill="#243746" stroke="none">~29,000 bp</text><text x="105" y="451" text-anchor="start" font-size="21" font-weight="700" fill="#16324f" stroke="none">dystrophin gene</text><rect x="460" y="407" width="480" height="50" rx="8" fill="#dc6b55" stroke="#dc6b55" stroke-width="0"/><text x="1115" y="450" text-anchor="end" font-size="21" font-weight="650" fill="#243746" stroke="none">~2,500,000 bp</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="236" viewBox="0 0 600 236" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative gene-span estimates</title>
+  <desc id="desc">Legacy rough span estimates appear on a true logarithmic axis. Current human RefSeq values are shown in the separate Gene Size figure.</desc>
+  <text font-weight="700" x="13" y="26" font-size="21" fill="#183044" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Illustrative gene spans</text>
+  <text font-weight="700" x="590" y="26" font-size="16" fill="#183044" text-anchor="end" font-family="Atkinson Hyperlegible Next, sans-serif">Approximate span</text>
+  <path d="M186 43 V174" fill="none" stroke="#b1c4d0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="186" y="196" font-size="15" fill="#415f71" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">100</text>
+  <path d="M241 43 V174" fill="none" stroke="#b1c4d0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="241" y="196" font-size="15" fill="#415f71" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">1k</text>
+  <path d="M296 43 V174" fill="none" stroke="#b1c4d0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="296" y="196" font-size="15" fill="#415f71" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">10k</text>
+  <path d="M351 43 V174" fill="none" stroke="#b1c4d0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="351" y="196" font-size="15" fill="#415f71" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">100k</text>
+  <path d="M406 43 V174" fill="none" stroke="#b1c4d0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="406" y="196" font-size="15" fill="#415f71" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">1M</text>
+  <path d="M461 43 V174" fill="none" stroke="#b1c4d0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="461" y="196" font-size="15" fill="#415f71" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">10M</text>
+  <path d="M186 174 H461" fill="none" stroke="#183044" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text font-weight="700" x="323.5" y="222" font-size="17" fill="#183044" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Base pairs (log scale)</text>
+  <path d="M186 62 H461" fill="none" stroke="#b1c4d0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+  <text font-weight="700" x="13" y="68" font-size="16" fill="#183044" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Tyrosine tRNA gene</text>
+  <circle cx="202.557" cy="62" r="6.2" fill="#15587f"/>
+  <text font-weight="700" x="590" y="68" font-size="17" fill="#15587f" text-anchor="end" font-family="Atkinson Hyperlegible Next, sans-serif">&#8776;200 bp</text>
+  <path d="M186 106 H461" fill="none" stroke="#b1c4d0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+  <text font-weight="700" x="13" y="112" font-size="16" fill="#183044" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Intermediate example</text>
+  <circle cx="321.432" cy="106" r="6.2" fill="#15587f"/>
+  <text font-weight="700" x="590" y="112" font-size="17" fill="#15587f" text-anchor="end" font-family="Atkinson Hyperlegible Next, sans-serif">&#8776;29,000 bp</text>
+  <path d="M186 150 H461" fill="none" stroke="#b1c4d0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+  <text font-weight="700" x="13" y="156" font-size="16" fill="#183044" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Dystrophin gene</text>
+  <circle cx="427.887" cy="150" r="6.2" fill="#15587f"/>
+  <text font-weight="700" x="590" y="156" font-size="17" fill="#15587f" text-anchor="end" font-family="Atkinson Hyperlegible Next, sans-serif">&#8776;2,500,000 bp</text>
+</svg>

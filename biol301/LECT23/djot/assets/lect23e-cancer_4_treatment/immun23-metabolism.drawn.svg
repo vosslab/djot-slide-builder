@@ -1,1 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><rect width="900" height="520" rx="24" fill="white"/><style>text{font:600 21px Arial,Helvetica,sans-serif;fill:#243746}.s{font-size:17px;font-weight:400}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#17324d"/></marker></defs><rect x="60" y="190" width="160" height="100" rx="18" fill="#2878a5" opacity=".15" stroke="#2878a5" stroke-width="4"/><text x="140.0" y="247.0" text-anchor="middle" class="">glucose</text><path d="M225 210L335 155" stroke="#17324d" stroke-width="5" fill="none" marker-end="url(#a)"/><path d="M225 270L335 330" stroke="#17324d" stroke-width="5" fill="none" marker-end="url(#a)"/><rect x="350" y="105" width="195" height="100" rx="18" fill="#e9c46a" opacity=".15" stroke="#e9c46a" stroke-width="4"/><text x="447.5" y="162.0" text-anchor="middle" class="">glycolysis</text><rect x="350" y="280" width="195" height="100" rx="18" fill="#2a9d8f" opacity=".15" stroke="#2a9d8f" stroke-width="4"/><text x="447.5" y="337.0" text-anchor="middle" class="">mitochondria</text><path d="M550 155L665 155" stroke="#17324d" stroke-width="5" fill="none" marker-end="url(#a)"/><path d="M550 330L665 330" stroke="#17324d" stroke-width="5" fill="none" marker-end="url(#a)"/><text x="760" y="162" text-anchor="middle" class="s">lactate</text><text x="760" y="337" text-anchor="middle" class="s">ATP</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="368" viewBox="0 0 1000 368" role="img" aria-labelledby="title desc">
+<title id="title">Glucose metabolism branches after glycolysis</title>
+<desc id="desc">Glycolysis converts glucose to pyruvate. Pyruvate may be converted to lactate or used in mitochondrial metabolism that can support ATP production.</desc>
+<g font-family="Atkinson Hyperlegible Next,Atkinson Hyperlegible,Arial,sans-serif">
+<defs><marker id="arrow" viewBox="0 0 11 12" refX="10" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#425763"/></marker></defs>
+<rect x="42" y="109" width="164" height="77" rx="15" fill="#D5E9F1" stroke="#246280" stroke-width="2"/>
+<text x="124" y="158" text-anchor="middle" fill="#173343" font-size="32" font-weight="700">Glucose</text>
+<rect x="261" y="109" width="176" height="77" rx="15" fill="#F8E8BA" stroke="#986300" stroke-width="2"/>
+<text x="349" y="158" text-anchor="middle" fill="#173343" font-size="32" font-weight="700">Glycolysis</text>
+<rect x="491" y="109" width="160" height="77" rx="15" fill="#D8EAE7" stroke="#176E70" stroke-width="2"/>
+<text x="571" y="158" text-anchor="middle" fill="#173343" font-size="32" font-weight="700">Pyruvate</text>
+<path d="M217 147H248" fill="none" stroke="#425763" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M447 147H479" fill="none" stroke="#425763" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M662 137 C707 137 715 69 779 69" fill="none" stroke="#425763" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M662 158 C709 158 716 220 774 220" fill="none" stroke="#425763" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<text x="864" y="75" text-anchor="middle" fill="#9B4947" font-size="32" font-weight="700">Lactate</text>
+<path d="M797 216 C789 190 821 171 853 180 C879 187 887 202 913 196 Q948 189 957 213 Q971 242 933 257 Q905 270 870 254 Q853 248 822 250 Q804 247 797 216Z" fill="#BDE2DF" stroke="#176E70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M806 210 Q815 191 825 212 T844 218 Q852 200 864 219 T884 229 Q889 212 902 226 T924 232 Q933 216 944 219" fill="none" stroke="#176E70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="873" y="286" text-anchor="middle" fill="#176E70" font-size="26" font-weight="700">Mitochondrial</text>
+<text x="873" y="315" text-anchor="middle" fill="#176E70" font-size="26" font-weight="700">metabolism</text>
+<text x="859" y="346" text-anchor="middle" fill="#425763" font-size="21">Supports ATP production</text>
+</g>
+</svg>

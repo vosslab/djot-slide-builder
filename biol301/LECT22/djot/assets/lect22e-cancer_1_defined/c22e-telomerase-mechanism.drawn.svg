@@ -1,18 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 318" role="img" aria-labelledby="figure-title figure-description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 5 780 305" role="img" aria-labelledby="figure-title figure-description">
   <title id="figure-title">How telomerase extends a chromosome end</title>
   <desc id="figure-description">The G-rich 3&#8242; DNA overhang pairs with an antiparallel RNA template inside telomerase, guiding addition of six bases of the TTAGGG repeat sequence. The sequence crosses a repeat boundary.</desc>
-  <defs>
-    <marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M0 0 9 4 0 8Z" fill="#19374a"/>
-    </marker>
-  </defs>
-  <g font-family="Liberation Sans, Arial, sans-serif" fill="#19374a" stroke-linecap="round" stroke-linejoin="round">
-    <text x="431" y="42" text-anchor="middle" font-size="26" font-weight="700">Telomerase extends the 3&#8242; overhang</text>
+  <g font-family="'Atkinson Hyperlegible Next', Arial, sans-serif" fill="#19374a" stroke-linecap="round" stroke-linejoin="round">
+    <text x="400" y="42" text-anchor="middle" font-size="30" font-weight="700">Telomerase extends the 3&#8242; overhang</text>
     <path d="M342 210 Q300 174 323 112 T416 73 Q484 86 535 72 T670 77 Q738 86 758 136 T716 237 H440 Q373 237 342 210Z" stroke="#8cb5c1" stroke-width="2" fill="#eef5f8" />
-    <text x="541" y="108" text-anchor="middle" font-size="21" font-weight="700">Telomerase</text>
-    <path d="M106 186 H528" stroke="#176994" stroke-width="5" fill="none" />
-    <path d="M528 186 H712" stroke="#a04a12" stroke-width="5" fill="none" />
-    <path d="M106 232 H325" stroke="#176994" stroke-width="5" fill="none" />
+    <text x="541" y="106" text-anchor="middle" font-size="27" font-weight="700">Telomerase</text>
+    <path d="M106 186 H528" stroke="#14638a" stroke-width="5" fill="none" />
+    <path d="M528 186 H712" stroke="#994410" stroke-width="5" fill="none" />
+    <path d="M106 232 H325" stroke="#14638a" stroke-width="5" fill="none" />
     <path d="M115 187 V232" stroke="#6d9eaf" stroke-width="1.5" fill="none" />
     <path d="M130 187 V232" stroke="#6d9eaf" stroke-width="1.5" fill="none" />
     <path d="M145 187 V232" stroke="#6d9eaf" stroke-width="1.5" fill="none" />
@@ -28,51 +23,53 @@
     <path d="M295 187 V232" stroke="#6d9eaf" stroke-width="1.5" fill="none" />
     <path d="M310 187 V232" stroke="#6d9eaf" stroke-width="1.5" fill="none" />
     <path d="M364 163 C355 147 370 143 379 146 H714" stroke="#913f72" stroke-width="4" fill="none" />
-    <text x="388" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#913f72">C</text>
-    <text x="419" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#913f72">A</text>
-    <text x="450" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#913f72">A</text>
-    <text x="481" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#913f72">U</text>
-    <text x="512" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#913f72">C</text>
-    <text x="543" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#913f72">C</text>
-    <text x="574" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#913f72">C</text>
-    <text x="605" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#913f72">A</text>
-    <text x="636" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#913f72">A</text>
-    <text x="667" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#913f72">U</text>
-    <text x="698" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#913f72">C</text>
-    <text x="388" y="213" text-anchor="middle" font-size="17" font-weight="700" fill="#176994">G</text>
-    <text x="419" y="213" text-anchor="middle" font-size="17" font-weight="700" fill="#176994">T</text>
-    <text x="450" y="213" text-anchor="middle" font-size="17" font-weight="700" fill="#176994">T</text>
-    <text x="481" y="213" text-anchor="middle" font-size="17" font-weight="700" fill="#176994">A</text>
-    <text x="512" y="213" text-anchor="middle" font-size="17" font-weight="700" fill="#176994">G</text>
-    <text x="543" y="213" text-anchor="middle" font-size="17" font-weight="700" fill="#a04a12">G</text>
-    <text x="574" y="213" text-anchor="middle" font-size="17" font-weight="700" fill="#a04a12">G</text>
-    <text x="605" y="213" text-anchor="middle" font-size="17" font-weight="700" fill="#a04a12">T</text>
-    <text x="636" y="213" text-anchor="middle" font-size="17" font-weight="700" fill="#a04a12">T</text>
-    <text x="667" y="213" text-anchor="middle" font-size="17" font-weight="700" fill="#a04a12">A</text>
-    <text x="698" y="213" text-anchor="middle" font-size="17" font-weight="700" fill="#a04a12">G</text>
-    <path d="M388 148 V183" stroke="#9b6b94" stroke-width="1.25" fill="none" stroke-dasharray="2 4"/>
-    <path d="M419 148 V183" stroke="#9b6b94" stroke-width="1.25" fill="none" stroke-dasharray="2 4"/>
-    <path d="M450 148 V183" stroke="#9b6b94" stroke-width="1.25" fill="none" stroke-dasharray="2 4"/>
-    <path d="M481 148 V183" stroke="#9b6b94" stroke-width="1.25" fill="none" stroke-dasharray="2 4"/>
-    <path d="M512 148 V183" stroke="#9b6b94" stroke-width="1.25" fill="none" stroke-dasharray="2 4"/>
-    <path d="M543 148 V183" stroke="#9b6b94" stroke-width="1.25" fill="none" stroke-dasharray="2 4"/>
-    <path d="M574 148 V183" stroke="#9b6b94" stroke-width="1.25" fill="none" stroke-dasharray="2 4"/>
-    <path d="M605 148 V183" stroke="#9b6b94" stroke-width="1.25" fill="none" stroke-dasharray="2 4"/>
-    <path d="M636 148 V183" stroke="#9b6b94" stroke-width="1.25" fill="none" stroke-dasharray="2 4"/>
-    <path d="M667 148 V183" stroke="#9b6b94" stroke-width="1.25" fill="none" stroke-dasharray="2 4"/>
-    <path d="M698 148 V183" stroke="#9b6b94" stroke-width="1.25" fill="none" stroke-dasharray="2 4"/>
-    <text x="81" y="192" text-anchor="middle" font-size="18" >5&#8242;</text>
-    <text x="81" y="238" text-anchor="middle" font-size="18" >3&#8242;</text>
-    <text x="340" y="239" text-anchor="middle" font-size="18" >5&#8242;</text>
-    <text x="729" y="192" text-anchor="middle" font-size="18" >3&#8242;</text>
-    <text x="146" y="122" text-anchor="middle" font-size="19" >RNA template</text>
-    <path d="M210 127 H282 L360 153" stroke="#586f7b" stroke-width="1.6" fill="none" />
-    <text x="208" y="286" text-anchor="middle" font-size="18" >Chromosome-end DNA</text>
-    <path d="M209 246 V264" stroke="#586f7b" stroke-width="1.6" fill="none" />
-    <path d="M381 253 V263 H519 V253" stroke="#586f7b" stroke-width="1.6" fill="none" />
-    <text x="450" y="290" text-anchor="middle" font-size="18" >Existing overhang</text>
-    <path d="M549 253 V263 H735 V253" stroke="#a04a12" stroke-width="2" fill="none" />
-    <text x="618" y="290" text-anchor="middle" font-size="18" fill="#a04a12">New repeat DNA</text>
+    <text x="388" y="137" text-anchor="middle" font-size="25" font-weight="700" fill="#913f72">C</text>
+    <text x="419" y="137" text-anchor="middle" font-size="25" font-weight="700" fill="#913f72">A</text>
+    <text x="450" y="137" text-anchor="middle" font-size="25" font-weight="700" fill="#913f72">A</text>
+    <text x="481" y="137" text-anchor="middle" font-size="25" font-weight="700" fill="#913f72">U</text>
+    <text x="512" y="137" text-anchor="middle" font-size="25" font-weight="700" fill="#913f72">C</text>
+    <text x="543" y="137" text-anchor="middle" font-size="25" font-weight="700" fill="#913f72">C</text>
+    <text x="574" y="137" text-anchor="middle" font-size="25" font-weight="700" fill="#913f72">C</text>
+    <text x="605" y="137" text-anchor="middle" font-size="25" font-weight="700" fill="#913f72">A</text>
+    <text x="636" y="137" text-anchor="middle" font-size="25" font-weight="700" fill="#913f72">A</text>
+    <text x="667" y="137" text-anchor="middle" font-size="25" font-weight="700" fill="#913f72">U</text>
+    <text x="698" y="137" text-anchor="middle" font-size="25" font-weight="700" fill="#913f72">C</text>
+    <text x="388" y="217" text-anchor="middle" font-size="25" font-weight="700" fill="#14638a">G</text>
+    <text x="419" y="217" text-anchor="middle" font-size="25" font-weight="700" fill="#14638a">T</text>
+    <text x="450" y="217" text-anchor="middle" font-size="25" font-weight="700" fill="#14638a">T</text>
+    <text x="481" y="217" text-anchor="middle" font-size="25" font-weight="700" fill="#14638a">A</text>
+    <text x="512" y="217" text-anchor="middle" font-size="25" font-weight="700" fill="#14638a">G</text>
+    <text x="543" y="217" text-anchor="middle" font-size="25" font-weight="700" fill="#994410">G</text>
+    <text x="574" y="217" text-anchor="middle" font-size="25" font-weight="700" fill="#994410">G</text>
+    <text x="605" y="217" text-anchor="middle" font-size="25" font-weight="700" fill="#994410">T</text>
+    <text x="636" y="217" text-anchor="middle" font-size="25" font-weight="700" fill="#994410">T</text>
+    <text x="667" y="217" text-anchor="middle" font-size="25" font-weight="700" fill="#994410">A</text>
+    <text x="698" y="217" text-anchor="middle" font-size="25" font-weight="700" fill="#994410">G</text>
+    <path d="M388 148 V183" stroke="#82607d" stroke-width="1.7" fill="none" stroke-dasharray="2 4"/>
+    <path d="M419 148 V183" stroke="#82607d" stroke-width="1.7" fill="none" stroke-dasharray="2 4"/>
+    <path d="M450 148 V183" stroke="#82607d" stroke-width="1.7" fill="none" stroke-dasharray="2 4"/>
+    <path d="M481 148 V183" stroke="#82607d" stroke-width="1.7" fill="none" stroke-dasharray="2 4"/>
+    <path d="M512 148 V183" stroke="#82607d" stroke-width="1.7" fill="none" stroke-dasharray="2 4"/>
+    <path d="M543 148 V183" stroke="#82607d" stroke-width="1.7" fill="none" stroke-dasharray="2 4"/>
+    <path d="M574 148 V183" stroke="#82607d" stroke-width="1.7" fill="none" stroke-dasharray="2 4"/>
+    <path d="M605 148 V183" stroke="#82607d" stroke-width="1.7" fill="none" stroke-dasharray="2 4"/>
+    <path d="M636 148 V183" stroke="#82607d" stroke-width="1.7" fill="none" stroke-dasharray="2 4"/>
+    <path d="M667 148 V183" stroke="#82607d" stroke-width="1.7" fill="none" stroke-dasharray="2 4"/>
+    <path d="M698 148 V183" stroke="#82607d" stroke-width="1.7" fill="none" stroke-dasharray="2 4"/>
+    <text x="81" y="194" text-anchor="middle" font-size="25" font-weight="700" fill="#14638a">5&#8242;</text>
+    <text x="81" y="241" text-anchor="middle" font-size="25" font-weight="700" fill="#14638a">3&#8242;</text>
+    <text x="350" y="241" text-anchor="middle" font-size="25" font-weight="700" fill="#14638a">5&#8242;</text>
+    <text x="738" y="194" text-anchor="middle" font-size="25" font-weight="700" fill="#994410">3&#8242;</text>
+    <text x="349" y="137" text-anchor="middle" font-size="25" font-weight="700" fill="#913f72">3&#8242;</text>
+    <text x="735" y="137" text-anchor="middle" font-size="25" font-weight="700" fill="#913f72">5&#8242;</text>
+    <text x="131" y="112" text-anchor="middle" font-size="25" font-weight="600" fill="#913f72">RNA template</text>
+    <path d="M220 115 H275 L360 152" stroke="#586f7b" stroke-width="1.6" fill="none" />
+    <text x="174" y="292" text-anchor="middle" font-size="25" font-weight="600">Chromosome DNA</text>
+    <path d="M174 246 V264" stroke="#586f7b" stroke-width="1.6" fill="none" />
+    <path d="M327 253 V265 H524 V253" stroke="#586f7b" stroke-width="1.6" fill="none" />
+    <text x="430" y="292" text-anchor="middle" font-size="25" font-weight="600">Existing overhang</text>
+    <path d="M532 253 V265 H712 V253" stroke="#994410" stroke-width="2" fill="none" />
+    <text x="653" y="292" text-anchor="middle" font-size="25" font-weight="600" fill="#994410">New repeat DNA</text>
 
   </g>
 </svg>

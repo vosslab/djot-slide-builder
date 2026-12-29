@@ -38,6 +38,14 @@ dcmp:
   name: 2'-Deoxycytidine 5'-monophosphate dianion
   smiles: C1[C@@H]([C@H](O[C@H]1N2C=CC(=NC2=O)N)COP(=O)([O-])[O-])O
   source: https://pubchem.ncbi.nlm.nih.gov/compound/7058169
+adenosine-matched:
+  name: Adenosine
+  smiles: Nc1ncnc2n(cnc12)[C@@H]1O[C@H](CO)[C@@H](O)[C@H]1O
+  source: https://www.ebi.ac.uk/chebi/CHEBI:16335
+deoxyadenosine-matched:
+  name: 2'-Deoxyadenosine
+  smiles: Nc1ncnc2n(cnc12)[C@@H]1O[C@H](CO)[C@@H](O)C1
+  source: https://pubchem.ncbi.nlm.nih.gov/compound/13730
 alpha-amanitin:
   name: Alpha-amanitin
   smiles: CC[C@H](C)[C@H]1C(=O)NCC(=O)N[C@H]2C[S@@](=O)C3=C(C[C@@H](C(=O)NCC(=O)N1)NC(=O)[C@@H](NC(=O)[C@@H]4C[C@H](CN4C(=O)[C@@H](NC2=O)CC(=O)N)O)[C@@H](C)[C@H](CO)O)C5=C(N3)C=C(C=C5)O

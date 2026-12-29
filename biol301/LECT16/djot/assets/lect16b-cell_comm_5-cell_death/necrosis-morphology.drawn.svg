@@ -1,1 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1142" height="471" viewBox="92 164 1142 471"><title>Cell swelling and membrane rupture</title><desc>In a necrotic morphology, a cell swells, the plasma membrane loses integrity, and intracellular material escapes. Nearby cells may respond.</desc><defs><marker id="a" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto"><path d="M0 0L12 5L0 10Z" fill="#41445a"/></marker></defs><style>text{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#24263b}.hd{font-size:30px;font-weight:700}.tx{font-size:25px}.sm{font-size:22px}.arr{stroke:#41445a;stroke-width:5;fill:none;marker-end:url(#a)}</style><g transform="translate(240 330)"><circle r="105" fill="#d7ecf0" stroke="#527f91" stroke-width="7"/><circle r="47" fill="#7b89aa" stroke="#4a5774" stroke-width="5"/><path d="M-30-8q30-30 60 0M-25 16q28 22 55-2" fill="none" stroke="#e0d9ec" stroke-width="5"/><circle cx="-105" cy="-120" r="12" fill="#7b89aa"/><circle cx="100" cy="-115" r="12" fill="#7b89aa"/><text x="-118" y="175" class="hd">Before injury</text><text x="-133" y="213" class="tx">intact boundary</text></g><path d="M375 330H485" class="arr"/><g transform="translate(630 330)"><path d="M-138-8C-160-120-62-165 12-142 91-180 166-102 136-18 181 63 75 147 1 132-91 165-174 79-138-8Z" fill="#d8edf0" stroke="#527f91" stroke-width="8"/><circle r="65" fill="#8190ad" stroke="#4a5774" stroke-width="5"/><path d="M-41-10q40-32 82 5M-29 25q35 30 66-2" fill="none" stroke="#e0d9ec" stroke-width="5"/><circle cx="-108" cy="-95" r="11" fill="#c75b55"/><circle cx="120" cy="98" r="12" fill="#c75b55"/><text x="-111" y="205" class="hd">Swelling</text><text x="-146" y="243" class="tx">membrane stressed</text></g><path d="M805 330H915" class="arr"/><g transform="translate(1030 330)"><path d="M-130-15C-158-106-70-148 2-130 76-153 142-82 126-7" fill="none" stroke="#527f91" stroke-width="8"/><path d="M126 8C148 93 71 139 4 125-74 153-139 81-124 10" fill="none" stroke="#527f91" stroke-width="8"/><circle r="57" fill="#8190ad" stroke="#4a5774" stroke-width="5"/><circle cx="147" cy="-72" r="14" fill="#c75b55"/><circle cx="184" cy="-20" r="10" fill="#c75b55"/><circle cx="165" cy="44" r="13" fill="#c75b55"/><circle cx="120" cy="85" r="10" fill="#c75b55"/><circle cx="-182" cy="-48" r="16" fill="#e2a63f"/><path d="M-195-47l12 0m-6-6v12" stroke="#fff" stroke-width="3"/><text x="-125" y="205" class="hd">Rupture</text><text x="-158" y="243" class="tx">contents escape</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1142" height="471" viewBox="92 164 1142 471"
+	role="img" aria-labelledby="necrosis-title" aria-describedby="necrosis-description">
+	<title id="necrosis-title">Necrotic cell swelling and membrane rupture</title>
+	<desc id="necrosis-description">Schematic of one cell before injury, during swelling with its
+		plasma membrane still intact, and during rupture. The same three shapes that mark
+		cytoplasmic contents inside the intact cell spill through a single tear.</desc>
+	<defs>
+		<g id="nucleus">
+			<circle r="50" fill="#f3e8f6" stroke="#675277" stroke-width="4"/>
+			<g transform="scale(1.56)" fill="none" stroke="#80658d" stroke-width="2.8" stroke-linecap="round">
+				<path d="M-12 -16 C-10 -20 -7 -24 -5 -19 S-8 -10 -4 -10 S2 -15 3 -20"/>
+				<path d="M-23 -12 C-27 -3 -18 -5 -16 0 S-22 10 -17 14"/>
+				<path d="M-13 -10 C-15 -4 -11 0 -7 0 S-5 8 -9 11 S-12 20 -6 22"/>
+				<path d="M9 -19 C6 -15 9 -11 14 -13 S21 -9 21 -4"/>
+				<path d="M4 -11 C8 -8 4 -4 7 0 S20 -3 21 4 S17 12 11 10 S2 10 2 16"/>
+				<path d="M-4 24 C1 25 4 20 8 21 S15 21 16 17"/>
+				<path d="M-16 19l1 1 M-1 5l1 1 M6 -23l2 1 M22 10l-1 2"/>
+			</g>
+		</g>
+		<path id="amber-triangle" d="M-4 -12 Q-1 -16 3 -12 L13 5 Q17 12 9 13 H-9
+			Q-17 12 -13 5Z" fill="#cc8749" stroke="#7d441f" stroke-width="3.5" stroke-linejoin="round"/>
+		<rect id="teal-rod" x="-17" y="-7.5" width="34" height="15" rx="7.5"
+			fill="#649a93" stroke="#2f6762" stroke-width="3.5"/>
+		<path id="rose-granule" d="M-13 -4 C-14 -11 -4 -14 0 -10 C5 -15 15 -11 14 -4
+			C19 3 13 10 6 10 C2 15 -7 13 -9 8 C-15 7 -18 0 -13 -4Z"
+			fill="#bc737f" stroke="#753d52" stroke-width="3.5" stroke-linejoin="round"/>
+		<path id="stage-arrow" d="M0 -2H38V-12L63 0L38 12V2H0Z" fill="#34364a"/>
+	</defs>
+	<style>
+		text {font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#25263a;text-anchor:middle}
+		.number {font-size:32px;font-weight:700}
+		.heading {font-size:50px;font-weight:700}
+		.caption {font-size:44px}
+		.membrane {stroke:#78628d;stroke-width:5.2;stroke-linecap:round;stroke-linejoin:round}
+		.cytoplasm {fill:#ead6f0}
+	</style>
+
+	<g id="before-injury">
+		<g transform="translate(257 351)">
+			<circle class="cytoplasm membrane" r="95"/>
+			<use xlink:href="#nucleus"/>
+			<use xlink:href="#amber-triangle" transform="translate(-61 -36) rotate(-21)"/>
+			<use xlink:href="#teal-rod" transform="translate(59 -36) rotate(40)"/>
+			<use xlink:href="#rose-granule" transform="translate(37 61) rotate(8)"/>
+		</g>
+		<text class="number" x="150" y="245">1.</text>
+		<text class="heading" x="260" y="544">Before injury</text>
+		<text class="caption" x="260" y="590">intact boundary</text>
+	</g>
+	<use xlink:href="#stage-arrow" x="384" y="351"/>
+
+	<g id="swelling">
+		<g transform="translate(614 351)">
+			<path class="cytoplasm membrane" d="M-128 0 C-131 -63 -82 -120 -17 -126
+				C57 -136 115 -106 128 -44 C146 23 121 68 83 101 C27 147 -58 132 -101 81
+				C-121 57 -126 25 -128 0Z"/>
+			<use xlink:href="#nucleus"/>
+			<use xlink:href="#amber-triangle" transform="translate(-82 -48) rotate(-21)"/>
+			<use xlink:href="#teal-rod" transform="translate(76 -46) rotate(40)"/>
+			<use xlink:href="#rose-granule" transform="translate(58 74) rotate(8)"/>
+		</g>
+		<text class="number" x="475" y="245">2.</text>
+		<text class="heading" x="628" y="544">Swelling</text>
+		<text class="caption" x="628" y="590">membrane stressed</text>
+	</g>
+	<use xlink:href="#stage-arrow" x="769" y="351"/>
+
+	<g id="rupture">
+		<g transform="translate(985 351)">
+			<path class="cytoplasm" d="M125 -31 C114 -28 113 -42 105 -60
+				C85 -109 35 -132 -20 -126 C-80 -122 -126 -71 -129 -8
+				C-135 57 -89 112 -20 124 C42 136 96 106 120 56
+				C124 45 125 33 119 27 C145 27 154 36 171 38
+				C189 42 209 35 228 24 C203 25 184 23 169 15 C153 7 146 -20 125 -31Z"/>
+			<path class="membrane" fill="none" d="M125 -31 C114 -28 113 -42 105 -60
+				C85 -109 35 -132 -20 -126 C-80 -122 -126 -71 -129 -8
+				C-135 57 -89 112 -20 124 C42 136 96 106 120 56
+				C124 45 125 33 119 27"/>
+			<use xlink:href="#nucleus"/>
+			<use xlink:href="#rose-granule" transform="translate(80 16) rotate(8)"/>
+			<use xlink:href="#teal-rod" transform="translate(132 -6) rotate(20)"/>
+			<use xlink:href="#amber-triangle" transform="translate(204 6) rotate(65)"/>
+			<path d="M163 -19 Q176 -13 184 -11 M163 47 Q178 52 192 47"
+				fill="none" stroke="#a382ab" stroke-width="3.5" stroke-linecap="round"/>
+		</g>
+		<text class="number" x="849" y="245">3.</text>
+		<text class="heading" x="1028" y="544">Rupture</text>
+		<text class="caption" x="1028" y="590">contents escape</text>
+	</g>
+</svg>

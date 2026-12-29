@@ -1,4 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
 <title id="title">Homeostatic feedback control</title><desc id="desc">A stimulus changes a regulated condition; receptors report it to a control center, effectors respond, and negative feedback reduces the original deviation.</desc>
-<metadata />
-<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#52687b" /></marker><marker id="teal-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#168b82" /></marker><marker id="red-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bd4a49" /></marker></defs><rect x="55" y="245" width="190" height="125" rx="18" fill="#fff1cf" stroke="#d68b12" stroke-width="3" /><text x="150.0" y="282" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="700" fill="#18324b">Stimulus</text><text x="150.0" y="313" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">condition shifts</text><path d="M245 305L315 305" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)" /><rect x="325" y="245" width="190" height="125" rx="18" fill="#e5f2fb" stroke="#327bb3" stroke-width="3" /><text x="420.0" y="282" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="700" fill="#18324b">Receptor</text><text x="420.0" y="313" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">detects change</text><path d="M515 305L585 305" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)" /><rect x="595" y="245" width="210" height="125" rx="18" fill="#e4f3ef" stroke="#168b82" stroke-width="3" /><text x="700.0" y="282" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="700" fill="#18324b">Control center</text><text x="700.0" y="313" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">compares with set point</text><path d="M805 305L875 305" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)" /><rect x="885" y="245" width="190" height="125" rx="18" fill="#e5f2fb" stroke="#327bb3" stroke-width="3" /><text x="980.0" y="282" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="700" fill="#18324b">Effector</text><text x="980.0" y="313" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">acts on condition</text><path d="M980 375 C980 540 160 540 150 385" fill="none" stroke="#168b82" stroke-width="5" marker-end="url(#teal-arrow)" /></svg>
+<defs>
+  <marker id="arrow" viewBox="0 0 16 16" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto">
+    <path d="M0 0L16 8L0 16Z" fill="#52687b"/>
+  </marker>
+  <marker id="teal-arrow" viewBox="0 0 18 18" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="17" refY="9" orient="auto">
+    <path d="M0 0L18 9L0 18Z" fill="#168b82"/>
+  </marker>
+</defs>
+<g stroke-width="3">
+  <rect x="42" y="186" width="240" height="144" rx="18" fill="#fff1cf" stroke="#d68b12"/>
+  <rect x="332" y="186" width="240" height="144" rx="18" fill="#e5f2fb" stroke="#327bb3"/>
+  <rect x="622" y="186" width="246" height="144" rx="18" fill="#e4f3ef" stroke="#168b82"/>
+  <rect x="918" y="186" width="240" height="144" rx="18" fill="#e5f2fb" stroke="#327bb3"/>
+</g>
+<g fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)">
+  <path d="M282 258H327"/>
+  <path d="M572 258H617"/>
+  <path d="M868 258H913"/>
+</g>
+<path d="M1038 333C1038 505 162 505 162 338" fill="none" stroke="#168b82" stroke-width="5" marker-end="url(#teal-arrow)"/>
+<g font-family="Atkinson Hyperlegible Next, sans-serif" text-anchor="middle" fill="#18324b">
+  <g font-size="31" font-weight="700">
+    <text x="162" y="238">Stimulus</text>
+    <text x="452" y="238">Receptor</text>
+    <text x="745" y="238">Control center</text>
+    <text x="1038" y="238">Effector</text>
+  </g>
+  <g font-size="26" font-weight="500">
+    <text x="162" y="281">condition shifts</text>
+    <text x="452" y="281">detects change</text>
+    <text x="745" y="278"><tspan x="745">compares with</tspan><tspan x="745" dy="30">set point</tspan></text>
+    <text x="1038" y="281">acts on condition</text>
+  </g>
+  <text x="600" y="433" font-size="28" font-weight="700" fill="#00775f">Negative feedback</text>
+</g>
+</svg>

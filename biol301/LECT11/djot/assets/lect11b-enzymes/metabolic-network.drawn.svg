@@ -1,4 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
-<title id="title">Central metabolic pathways and biosynthesis</title><desc id="desc">A course schematic traces glucose through glycolysis, pyruvate oxidation, and the TCA cycle. Reduced electron carriers support oxidative phosphorylation and ATP production; central intermediates also feed amino-acid and fatty-acid biosynthesis.</desc>
-<metadata></metadata>
-<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#52687b"/></marker><marker id="teal-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#168b82"/></marker><marker id="red-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bd4a49"/></marker></defs><rect x="45" y="220" width="170" height="100" rx="18" fill="#fff1cf" stroke="#d68b12" stroke-width="3"/><text x="130.0" y="257" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="21" font-weight="700" fill="#18324b">Glucose</text><text x="130.0" y="288" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">6-carbon sugar</text><rect x="260" y="220" width="190" height="100" rx="18" fill="#e5f2fb" stroke="#327bb3" stroke-width="3"/><text x="355.0" y="257" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="21" font-weight="700" fill="#18324b">Glycolysis</text><text x="355.0" y="288" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">glucose &#8594; pyruvate</text><rect x="500" y="220" width="180" height="100" rx="18" fill="#e4f3ef" stroke="#168b82" stroke-width="3"/><text x="590.0" y="257" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="21" font-weight="700" fill="#18324b">Pyruvate</text><text x="590.0" y="288" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">3-carbon product</text><rect x="735" y="220" width="190" height="100" rx="18" fill="#e4f3ef" stroke="#168b82" stroke-width="3"/><text x="830.0" y="257" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="21" font-weight="700" fill="#18324b">Acetyl-CoA</text><text x="830.0" y="288" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">link reaction</text><rect x="970" y="220" width="175" height="100" rx="18" fill="#e5f2fb" stroke="#327bb3" stroke-width="3"/><text x="1057.5" y="257" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="21" font-weight="700" fill="#18324b">TCA cycle</text><text x="1057.5" y="288" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">carbon oxidation</text><path d="M215 270L260 270" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)"/><path d="M450 270L500 270" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)"/><path d="M680 270L735 270" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)"/><path d="M925 270L970 270" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)"/><rect x="745" y="430" width="220" height="95" rx="18" fill="#f3f7fa" stroke="#327bb3" stroke-width="3"/><text x="855.0" y="467" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="19" font-weight="700" fill="#18324b">NADH + FADH&#8322;</text><text x="855.0" y="498" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">reduced carriers</text><path d="M1060 320L855 430" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)"/><rect x="995" y="430" width="150" height="95" rx="18" fill="#fff1cf" stroke="#d68b12" stroke-width="3"/><text x="1070.0" y="467" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="700" fill="#18324b">ATP</text><text x="1070.0" y="498" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">oxidative phosphorylation</text><path d="M965 478L985 478" fill="none" stroke="#168b82" stroke-width="4" marker-end="url(#teal-arrow)"/><rect x="270" y="430" width="190" height="95" rx="18" fill="#fbe8e5" stroke="#bd4a49" stroke-width="3"/><text x="365.0" y="467" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="700" fill="#18324b">Amino acids</text><text x="365.0" y="498" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">biosynthesis</text><path d="M355 320L355 430" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)"/><rect x="500" y="430" width="190" height="95" rx="18" fill="#fbe8e5" stroke="#bd4a49" stroke-width="3"/><text x="595.0" y="467" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="700" fill="#18324b">Fatty acids</text><text x="595.0" y="498" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">biosynthesis</text><path d="M600 320L600 430" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)"/><text x="600" y="590" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="600" fill="#52687b">Shared intermediates connect energy release to the synthesis of cellular molecules.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="421" viewBox="0 0 600 421" role="img" aria-labelledby="title desc">
+  <title id="title">Central metabolic pathways and biosynthesis</title>
+  <desc id="desc">Glycolysis converts six-carbon glucose to three-carbon pyruvate. Pyruvate oxidation produces acetyl-CoA, which feeds the TCA cycle. Some glycolytic intermediates supply carbon for amino acids, and acetyl-CoA supplies carbon for fatty acids. The cycle produces the reduced carriers NADH and FADH&#8322;, which support ATP production by oxidative phosphorylation.</desc>
+  <metadata/>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0 0 10 6 0 12Z" fill="#3275a0"/>
+    </marker>
+    <marker id="biosynthesis-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0 0 10 6 0 12Z" fill="#9c554b"/>
+    </marker>
+    <marker id="carrier-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0 0 10 6 0 12Z" fill="#11786f"/>
+    </marker>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#18324b" text-anchor="middle">
+    <g id="central-carbon-route">
+      <g fill="none" stroke="#3275a0" stroke-width="3" marker-end="url(#arrow)">
+        <path d="M113 75H181"/>
+        <path d="M305 75H356"/>
+        <path d="M485 75H509"/>
+      </g>
+      <rect x="14" y="55" width="95" height="40" rx="20" fill="#fff1cf"/>
+      <rect x="185" y="55" width="116" height="40" rx="20" fill="#e5f2fb"/>
+      <rect x="360" y="55" width="121" height="40" rx="20" fill="#e5f2fb"/>
+      <g font-size="22" font-weight="700">
+        <text x="62" y="82">Glucose</text>
+        <text x="243" y="82">Pyruvate</text>
+        <text x="421" y="82">Acetyl-CoA</text>
+      </g>
+      <g font-size="17" fill="#28577a">
+        <text x="70" y="119">6-carbon sugar</text>
+        <text x="243" y="119">3-carbon product</text>
+        <text x="147" y="62" font-weight="700">Glycolysis</text>
+        <text x="330" y="42" font-weight="700">Pyruvate</text>
+        <text x="330" y="62" font-weight="700">oxidation</text>
+      </g>
+      <text x="586" y="22" text-anchor="end" font-size="17" fill="#28577a">Carbon oxidation</text>
+      <circle cx="551" cy="75" r="40" fill="#e5f2fb"/>
+      <path d="M557 36A40 40 0 1 1 533 39" fill="none" stroke="#3275a0" stroke-width="3" marker-end="url(#arrow)"/>
+      <text x="551" y="71" font-size="20" font-weight="700">TCA</text>
+      <text x="551" y="94" font-size="19" font-weight="700">cycle</text>
+    </g>
+    <g id="biosynthesis" fill="#7f4139">
+      <circle cx="147" cy="75" r="4" fill="#3275a0"/>
+      <g fill="none" stroke="#9c554b" stroke-width="2.5" marker-end="url(#biosynthesis-arrow)">
+        <path d="M147 80V148H101V199"/>
+        <path d="M421 100V157H271V199"/>
+      </g>
+      <rect x="16" y="207" width="340" height="91" rx="12" fill="#fbe8e5"/>
+      <text x="101" y="237" font-size="22" font-weight="700">Amino acids</text>
+      <text x="271" y="237" font-size="22" font-weight="700">Fatty acids</text>
+      <path d="M39 251H334" stroke="#c7958e"/>
+      <text x="186" y="278" font-size="20" font-weight="700">Biosynthesis</text>
+    </g>
+    <g id="electron-carrier-route" fill="#134c48">
+      <path d="M551 121V180H493V203" fill="none" stroke="#11786f" stroke-width="3" marker-end="url(#carrier-arrow)"/>
+      <rect x="402" y="207" width="182" height="40" rx="20" fill="#e4f3ef"/>
+      <text x="493" y="234" font-size="22" font-weight="700">NADH + FADH&#8322;</text>
+      <text x="493" y="267" font-size="17">Reduced carriers</text>
+      <path d="M493 274V324" fill="none" stroke="#11786f" stroke-width="3" marker-end="url(#carrier-arrow)"/>
+      <g font-size="17" font-weight="700" text-anchor="end">
+        <text x="480" y="294">Oxidative</text>
+        <text x="480" y="314">phosphorylation</text>
+      </g>
+      <rect x="455" y="330" width="76" height="38" rx="19" fill="#fff1cf"/>
+      <text x="493" y="356" font-size="23" font-weight="700" fill="#18324b">ATP</text>
+    </g>
+    <g id="takeaway" text-anchor="start" font-size="18">
+      <path d="M20 365H427" stroke="#abbfcd" stroke-width="1"/>
+      <text x="20" y="387">Shared intermediates connect energy release</text>
+      <text x="20" y="409">to the synthesis of cellular molecules.</text>
+    </g>
+  </g>
+</svg>

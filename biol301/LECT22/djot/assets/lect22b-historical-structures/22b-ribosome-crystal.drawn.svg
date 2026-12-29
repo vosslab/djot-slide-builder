@@ -1,10 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="298 51 200 202" role="img" aria-labelledby="title desc">
-<title id="title">Schematic ribosome crystal</title>
-<desc id="desc">Three shaded faces depict a faceted crystal.</desc>
-<g stroke="#235b81" stroke-width="4" stroke-linejoin="round">
-<path fill="#c5e1ea" d="M320 100 L395 65 L477 98 L477 205 L400 238 L320 205 Z"/>
-<path fill="#e3f3f6" d="M320 100 L395 65 L477 98 L400 134 Z"/>
-<path fill="#86b6cb" d="M400 134 L477 98 L477 205 L400 238 Z"/>
-<path fill="none" d="M320 100 L400 134 L400 238"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="525" height="387" viewBox="0 0 525 387" role="img" aria-labelledby="title desc">
+<title id="title">Schematic ribosome crystals</title>
+<desc id="desc">An illustrative group of three ribosomal-subunit crystals shows distinct facets, edges and varying thickness. It represents the historical bacterial 50S crystallization lesson.</desc>
+<style>text{font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#18354a}</style>
+
+<g fill="none" stroke-linejoin="round">
+<path d="M54 212L90 169L239 167L274 205L267 252L219 270L92 255Z" fill="#cde7ee" stroke="#315e73" stroke-width="3"/>
+<path d="M54 212L91 192L216 205L274 205L239 167L90 169Z" fill="#e9f6f7" stroke="#315e73" stroke-width="2.8"/>
+<path d="M128 295L116 177L139 101L212 49L287 53L392 128L408 204L376 253L253 319L188 325Z" fill="#a8cfdc" stroke="#315e73" stroke-width="4"/>
+<path d="M116 177L139 101L212 49L268 109L227 192L188 325L128 295Z" fill="#cfe8ed" stroke="#315e73" stroke-width="3.2"/>
+<path d="M212 49L287 53L392 128L311 132L268 109Z" fill="#edf9f8" stroke="#315e73" stroke-width="3"/>
+<path d="M268 109L311 132L275 216L227 192Z" fill="#c1e0e7" stroke="#315e73" stroke-width="3"/>
+<path d="M311 132L392 128L408 204L376 253L275 216Z" fill="#81b3c6" stroke="#315e73" stroke-width="3"/>
+<path d="M227 192L275 216L376 253L253 319L188 325Z" fill="#a5cad7" stroke="#315e73" stroke-width="3"/>
+<path d="M143 105L157 138L129 267M157 138L210 154 M283 62L328 94 M327 139L381 135 M201 295L222 245L251 221" stroke="#f4feff" stroke-opacity=".68" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M331 316L355 269L420 238L463 254L477 291L456 322L382 351L342 342Z" fill="#91bbca" stroke="#315e73" stroke-width="3"/>
+<path d="M331 316L355 269L420 238L428 273L382 315L342 342Z" fill="#d9eef1" stroke="#315e73" stroke-width="2.8"/>
+<path d="M420 238L463 254L477 291L428 273Z" fill="#ebf8f8" stroke="#315e73" stroke-width="2.8"/>
+<path d="M428 273L477 291L456 322L382 351L382 315Z" fill="#adcdd8" stroke="#315e73" stroke-width="2.8"/>
 </g>
 </svg>

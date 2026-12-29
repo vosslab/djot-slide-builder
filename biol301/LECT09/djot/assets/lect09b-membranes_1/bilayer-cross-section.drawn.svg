@@ -1,1 +1,153 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><title>Phospholipid bilayer cross-section</title><desc>Original labeled cross-section of hydrophilic heads facing water and hydrophobic tails facing the bilayer interior.</desc><style>text{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#19324a}.small{font-size:20px}.label{font-size:24px;font-weight:600}.title{font-size:28px;font-weight:700}.mem{fill:#d9edf5;stroke:#236b88;stroke-width:2}.head{fill:#e7a941;stroke:#754d15;stroke-width:2}.tail{stroke:#795323;stroke-width:5;stroke-linecap:round}.prot{fill:#bd6573;stroke:#693641;stroke-width:3}.outer{fill:#dceff3}.inner{fill:#fff2d9}.arrow{stroke:#316c88;stroke-width:4;fill:none;marker-end:url(#a)}.line{stroke:#405b6d;stroke-width:3;fill:none}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#316c88"/></marker></defs><rect class="outer" width="900" height="520"/><circle class="head" cx="140" cy="175" r="17"/><path class="tail" d="M133 190l-5 73m18-66 5 73"/><circle class="head" cx="140" cy="350" r="17"/><path class="tail" d="M133 335l-5-73m18 73 5-73"/><circle class="head" cx="235" cy="175" r="17"/><path class="tail" d="M228 190l-5 73m18-66 5 73"/><circle class="head" cx="235" cy="350" r="17"/><path class="tail" d="M228 335l-5-73m18 73 5-73"/><circle class="head" cx="330" cy="175" r="17"/><path class="tail" d="M323 190l-5 73m18-66 5 73"/><circle class="head" cx="330" cy="350" r="17"/><path class="tail" d="M323 335l-5-73m18 73 5-73"/><circle class="head" cx="425" cy="175" r="17"/><path class="tail" d="M418 190l-5 73m18-66 5 73"/><circle class="head" cx="425" cy="350" r="17"/><path class="tail" d="M418 335l-5-73m18 73 5-73"/><circle class="head" cx="520" cy="175" r="17"/><path class="tail" d="M513 190l-5 73m18-66 5 73"/><circle class="head" cx="520" cy="350" r="17"/><path class="tail" d="M513 335l-5-73m18 73 5-73"/><circle class="head" cx="615" cy="175" r="17"/><path class="tail" d="M608 190l-5 73m18-66 5 73"/><circle class="head" cx="615" cy="350" r="17"/><path class="tail" d="M608 335l-5-73m18 73 5-73"/><circle class="head" cx="710" cy="175" r="17"/><path class="tail" d="M703 190l-5 73m18-66 5 73"/><circle class="head" cx="710" cy="350" r="17"/><path class="tail" d="M703 335l-5-73m18 73 5-73"/><text class="label" x="350" y="92">aqueous solution</text><text class="label" x="350" y="455">aqueous solution</text><text class="label" x="735" y="112">polar heads</text><path class="line" d="M730 122L710 175"/><text class="label" x="735" y="430">nonpolar tails</text><path class="line" d="M730 415L820 415L820 260L725 260"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="965" height="289" viewBox="0 0 965 289" role="img" aria-labelledby="title desc">
+<title id="title">Phospholipid bilayer cross-section</title>
+<desc id="desc">Separate phospholipids form opposing leaflets. Each polar head faces water and its two nonpolar tails end in the hydrophobic core.</desc>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="23" y="101" width="701" height="111" rx="12" fill="#fff3d8" stroke="none" stroke-width="2"/>
+<g transform="translate(56 100) rotate(0)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(60 212) rotate(180)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(104 100) rotate(0)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(108 212) rotate(180)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(152 100) rotate(0)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(156 212) rotate(180)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(200 100) rotate(0)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(204 212) rotate(180)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(248 100) rotate(0)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(252 212) rotate(180)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(296 100) rotate(0)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(300 212) rotate(180)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(344 100) rotate(0)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(348 212) rotate(180)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(392 100) rotate(0)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(396 212) rotate(180)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(440 100) rotate(0)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(444 212) rotate(180)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(488 100) rotate(0)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(492 212) rotate(180)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(536 100) rotate(0)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(540 212) rotate(180)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(584 100) rotate(0)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(588 212) rotate(180)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(632 100) rotate(0)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(636 212) rotate(180)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(680 100) rotate(0)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<g transform="translate(684 212) rotate(180)">
+<path d="M -3 0 C -4 16.45 -6 31.490000000000002 -6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<path d="M 3 0 C 4 16.45 6 31.490000000000002 6 47" fill="none" stroke="#775523" stroke-width="3"/>
+<circle cx="0" cy="0" r="11" fill="#edb760" stroke="#775523" stroke-width="2.4"/>
+</g>
+<text x="365" y="52" text-anchor="middle" font-size="30" font-weight="700" fill="#19354a">Water</text>
+<text x="365" y="265" text-anchor="middle" font-size="30" font-weight="700" fill="#19354a">Water</text>
+<path d="M 688 93 L 755 73 H 771" fill="none" stroke="#425c68" stroke-width="2.4"/>
+<path d="M 683 142 L 728 155 H 771" fill="none" stroke="#425c68" stroke-width="2.4"/>
+<text x="775" y="80" text-anchor="start" font-size="26" font-weight="600" fill="#19354a">Polar heads</text>
+<text x="775" y="163" text-anchor="start" font-size="26" font-weight="600" fill="#19354a">Nonpolar tails</text>
+</g>
+</svg>

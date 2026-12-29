@@ -1,1 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><title>Two solutes diffuse independently</title><desc>Course-authored model of two distinct solutes spreading across a permeable barrier and reaching equilibrium.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="context-stroke" /></marker></defs><rect x="30" y="80" width="260" height="330" rx="18" fill="#f2f7f8" stroke="#93a9b2" stroke-width="2" /><text x="160" y="115" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="700" fill="#263b48">Start</text><path d="M160 135 L160 365" stroke="#526c79" stroke-width="5" stroke-dasharray="8 7" /><circle cx="75" cy="150" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="100" cy="195" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="120" cy="245" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="140" cy="300" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="150" cy="180" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="155" cy="335" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="205" cy="220" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="235" cy="315" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><path d="M100 144 L111 155 L100 166 L89 155 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M140 184 L151 195 L140 206 L129 195 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M175 234 L186 245 L175 256 L164 245 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M205 284 L216 295 L205 306 L194 295 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M230 154 L241 165 L230 176 L219 165 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M250 204 L261 215 L250 226 L239 215 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M270 264 L281 275 L270 286 L259 275 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M280 324 L291 335 L280 346 L269 335 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><rect x="320" y="80" width="260" height="330" rx="18" fill="#f2f7f8" stroke="#93a9b2" stroke-width="2" /><text x="450" y="115" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="700" fill="#263b48">Spreading</text><path d="M450 135 L450 365" stroke="#526c79" stroke-width="5" stroke-dasharray="8 7" /><circle cx="365" cy="150" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="400" cy="195" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="425" cy="245" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="445" cy="300" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="475" cy="180" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="505" cy="235" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="535" cy="295" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="555" cy="340" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><path d="M355 149 L366 160 L355 171 L344 160 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M380 194 L391 205 L380 216 L369 205 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M410 244 L421 255 L410 266 L399 255 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M435 294 L446 305 L435 316 L424 305 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M465 174 L476 185 L465 196 L454 185 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M490 229 L501 240 L490 251 L479 240 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M520 289 L531 300 L520 311 L509 300 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M550 334 L561 345 L550 356 L539 345 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><rect x="610" y="80" width="260" height="330" rx="18" fill="#f2f7f8" stroke="#93a9b2" stroke-width="2" /><text x="740" y="115" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="700" fill="#263b48">Equilibrium</text><path d="M740 135 L740 365" stroke="#526c79" stroke-width="5" stroke-dasharray="8 7" /><circle cx="665" cy="150" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="685" cy="195" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="710" cy="245" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="735" cy="300" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="765" cy="180" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="785" cy="235" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="810" cy="295" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><circle cx="835" cy="340" r="10" fill="#d47c55" stroke="#263b48" stroke-width="2" /><path d="M665 329 L676 340 L665 351 L654 340 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M685 274 L696 285 L685 296 L674 285 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M710 219 L721 230 L710 241 L699 230 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M735 164 L746 175 L735 186 L724 175 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M765 314 L776 325 L765 336 L754 325 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M785 259 L796 270 L785 281 L774 270 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M810 204 L821 215 L810 226 L799 215 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><path d="M835 149 L846 160 L835 171 L824 160 Z" fill="#6f86b5" stroke="#263b48" stroke-width="2" /><text x="350" y="495" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="400" fill="#a95e3e">&#9679; solute A</text><text x="550" y="495" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="400" fill="#526b9a">&#9670; solute B</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="932" height="303" viewBox="0 0 932 303" role="img" aria-labelledby="title desc">
+<title id="title">Two solutes diffuse independently</title>
+<desc id="desc">Three panels show equal compartment volumes. At first, six circles and two diamonds are on the left with the opposite concentrations on the right. The successive counts are five and three, then four and four, for both solutes.</desc>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="40" y="39" text-anchor="start" font-size="29" font-weight="700" fill="#19354a">Start</text>
+<path d="M 40 52 h 246" fill="none" stroke="#aac2c9" stroke-width="2"/>
+<rect x="39" y="64" width="246" height="165" rx="9" fill="#eff5f6" stroke="#adc3cc" stroke-width="2"/>
+<path d="M 162 66 V 227" fill="none" stroke="#425c68" stroke-width="2.5" stroke-dasharray="5 7"/>
+<circle cx="57" cy="87" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="54.84" cy="84.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="112" cy="85" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="109.84" cy="82.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="74" cy="126" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="71.84" cy="123.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="129" cy="151" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="126.84" cy="148.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="84" cy="191" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="81.84" cy="188.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="127" cy="208" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="124.84" cy="205.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="205" cy="93" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="202.84" cy="90.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="229" cy="168" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="226.84" cy="165.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<path d="M 107 112 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 119 175 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 182 115 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 251 98 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 222 130 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 246 185 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 191 167 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 203 202 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<text x="350" y="39" text-anchor="start" font-size="29" font-weight="700" fill="#19354a">Spreading</text>
+<path d="M 350 52 h 246" fill="none" stroke="#aac2c9" stroke-width="2"/>
+<rect x="349" y="64" width="246" height="165" rx="9" fill="#eff5f6" stroke="#adc3cc" stroke-width="2"/>
+<path d="M 472 66 V 227" fill="none" stroke="#425c68" stroke-width="2.5" stroke-dasharray="5 7"/>
+<circle cx="374" cy="84" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="371.84" cy="81.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="423" cy="103" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="420.84" cy="100.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="380" cy="147" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="377.84" cy="144.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="431" cy="166" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="428.84" cy="163.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="394" cy="205" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="391.84" cy="202.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="492" cy="87" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="489.84" cy="84.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="547" cy="143" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="544.84" cy="140.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="513" cy="197" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="510.84" cy="194.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<path d="M 377 107 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 433 127 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 374 172 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 525 102 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 496 116 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 554 168 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 494 156 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 550 197 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<text x="660" y="39" text-anchor="start" font-size="29" font-weight="700" fill="#19354a">Equilibrium</text>
+<path d="M 660 52 h 246" fill="none" stroke="#aac2c9" stroke-width="2"/>
+<rect x="659" y="64" width="246" height="165" rx="9" fill="#eff5f6" stroke="#adc3cc" stroke-width="2"/>
+<path d="M 782 66 V 227" fill="none" stroke="#425c68" stroke-width="2.5" stroke-dasharray="5 7"/>
+<circle cx="689" cy="84" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="686.84" cy="81.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="744" cy="113" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="741.84" cy="110.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="691" cy="151" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="688.84" cy="148.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="729" cy="202" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="726.84" cy="199.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="808" cy="87" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="805.84" cy="84.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="851" cy="122" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="848.84" cy="119.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="803" cy="166" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="800.84" cy="163.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<circle cx="853" cy="210" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="850.84" cy="207.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<path d="M 719 75 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 691 106 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 737 140 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 691 174 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 850 80 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 812 113 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 850 157 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<path d="M 811 195 l 9 9 l -9 9 l -9 -9 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<circle cx="239" cy="274" r="9" fill="#f7bc93" stroke="#963d25" stroke-width="2.5"/>
+<circle cx="236.84" cy="271.84" r="2.25" fill="#fff4e8" stroke="none" stroke-width="2"/>
+<text x="256" y="281" text-anchor="start" font-size="24" font-weight="600" fill="#19354a">Solute A</text>
+<path d="M 403 264 l 10 10 l -10 10 l -10 -10 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+<text x="420" y="281" text-anchor="start" font-size="24" font-weight="600" fill="#19354a">Solute B</text>
+<path d="M 574 274 H 600" fill="none" stroke="#425c68" stroke-width="2.5" stroke-dasharray="5 7"/>
+<text x="613" y="281" text-anchor="start" font-size="24" font-weight="600" fill="#19354a">Permeable barrier</text>
+</g>
+</svg>

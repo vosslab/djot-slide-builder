@@ -27,6 +27,10 @@ aa-glu:
   name: Glutamate
   smiles: '[NH3+][C@@H](CCC(=O)[O-])C(=O)[O-]'
   source: https://www.rcsb.org/ligand/GLU
+aa-gly:
+  name: Glycine
+  smiles: '[NH3+]CC(=O)[O-]'
+  source: https://www.rcsb.org/ligand/GLY
 aa-his:
   name: Histidine (protonated imidazole)
   smiles: '[NH3+][C@@H](Cc1c[nH]c[nH+]1)C(=O)[O-]'

@@ -105,7 +105,7 @@ no imported visual components. The new assets have no separate license grant rec
 | Follow One Phosphate | `mod25-phosphorylation-cycle.drawn.svg` | Kinase transfers ATP's terminal phosphate. Phosphatase hydrolyzes the ester and releases inorganic phosphate. The enzyme shapes are schematic. [PKA PDB 1ATP](https://www.rcsb.org/structure/1ATP) and [Egloff et al. (1995)](https://pubmed.ncbi.nlm.nih.gov/7500362/). |
 | What If the Tag Is Missing? | `mod25-ubiquitin-tag.drawn.svg` | One four-unit tag separates attachment to the target from attachment along the chain. Tag type, target context, and degradation route matter. Four units are illustrative. [Chau et al. (1989)](https://pubmed.ncbi.nlm.nih.gov/2538923/) and [RCSB PDB 2BGF](https://www.rcsb.org/structure/2BGF). |
 | The Proteasome Cuts the Target Into Peptides | `mod25-proteasome-degradation.drawn.svg` | The 19S cap recognizes the tag, releases it, and unfolds the substrate using ATP. The cutaway shows the peptide products of the 20S core. Frames summarize an overlapping process. [Dong et al. (2019)](https://www.nature.com/articles/s41586-018-0736-4) and [PDB 6MSB](https://www.rcsb.org/structure/6MSB). |
-| Ubiquitin Up Close | `mod25-ubiquitin-linkage.drawn.svg` | Detailed example linking the C-terminal carbonyl of Gly76 on one ubiquitin to the side-chain nitrogen of Lys48 on another. [PDB 1UBQ](https://www.rcsb.org/structure/1UBQ) and [PDB 2BGF](https://www.rcsb.org/structure/2BGF). |
+| Ubiquitin Up Close (archived drawing) | `mod25-ubiquitin-linkage.drawn.svg` | Detailed example linking the C-terminal carbonyl of Gly76 on one ubiquitin to the side-chain nitrogen of Lys48 on another. [PDB 1UBQ](https://www.rcsb.org/structure/1UBQ) and [PDB 2BGF](https://www.rcsb.org/structure/2BGF). |
 
 The editable tag prediction assumes the target is produced at the same rate and usually enters
 this degradation pathway. Lower targeted removal can allow accumulation. Other routes may remove
@@ -297,13 +297,17 @@ data. The newt organizer example and the embryo photograph use documented source
 
 ### Ubiquitin motion adoption (December 23, 2026)
 
-*Ubiquitin Up Close* pairs the unchanged original BIOL 301 linkage drawing with the full
+*Ubiquitin Up Close* pairs [the current linkage drawing](assets/lect25b-post-translation/gly76-lys48-linkage.drawn.svg) with the full
 Voss Lab Protein Structure Animator `1ubq-tail.animated.webp` (CC BY 4.0). The absent
 `.animated.gif` reference requests build-time GIF conversion; PDF uses its opening frame.
 Gold marks residues 71-76. The teal highlight traces residues 1-70 toward and away from the
 tail as a reading guide. Coordinates stay fixed: neither the changing view nor the highlight
 shows conjugation. The drawing connects the C-terminal Gly76 carbonyl to Lys48 of another
-ubiquitin. The deposit has partial occupancies in tail residues 73-76, not shown by sphere size.
+ubiquitin. The leaders end at gold attachment marks on the two ubiquitins. The Ferrum
+inset models a capped fragment of the linkage in PDB 1AAR. The side-by-side ubiquitins
+put the enlarged Gly76 and Lys48 labels in the same order as the highlighted bond.
+The PDB 1UBQ deposit has partial occupancies in tail residues 73-76, not shown by sphere size.
+[PDB 1AAR](https://www.rcsb.org/structure/1AAR)
 
 PDB 1UBQ input SHA-256 `056f98710cb2b36f633c45e41902a02eb446e82871da21ff2dd44f74a56ca0f6`;
 selected structural input SHA-256 `78beecde41451c8f58b416f8f34a932b52652aaa84e00cd0e13fcbbd71f28751`;

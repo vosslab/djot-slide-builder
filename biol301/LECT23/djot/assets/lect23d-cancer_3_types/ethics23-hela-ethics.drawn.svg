@@ -1,10 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480">
-<rect x="18" y="18" width="964" height="444" rx="24" fill="#F3F6FB" stroke="#254A70" stroke-width="4"/>
-<text x="52" y="70" font-family="sans-serif" font-size="30" font-weight="700" fill="#18354D">A cell line has a human history</text>
-<g font-family="sans-serif" text-anchor="middle" fill="#18354D" stroke="#254A70" stroke-width="4">
-<rect x="55" y="108" width="250" height="275" rx="18" fill="#FFFFFF"/><circle cx="180" cy="196" r="52" fill="#D6E5F5"/><path d="M144 198 Q180 153 216 198 Q180 239 144 198Z" fill="none"/><text x="180" y="292" stroke="none" font-size="21" font-weight="700">1951</text><text x="180" y="326" stroke="none" font-size="18">Cells collected during</text><text x="180" y="351" stroke="none" font-size="18">cervical cancer care</text>
-<rect x="375" y="108" width="250" height="275" rx="18" fill="#FFFFFF"/><rect x="452" y="150" width="96" height="82" rx="7" fill="#D6E5F5"/><path d="M468 172 H532 M468 191 H532 M468 210 H522"/><text x="500" y="292" stroke="none" font-size="21" font-weight="700">Research use</text><text x="500" y="326" stroke="none" font-size="18">A durable cell line</text><text x="500" y="351" stroke="none" font-size="18">helped many fields</text>
-<rect x="695" y="108" width="250" height="275" rx="18" fill="#FFFFFF"/><circle cx="820" cy="177" r="30" fill="#D6E5F5"/><path d="M764 238 Q820 193 876 238 V257 H764Z" fill="#D6E5F5"/><path d="M774 273 H866 M774 296 H850 M774 319 H859" fill="none"/><text x="820" y="351" stroke="none" font-size="18">Consent, privacy,</text><text x="820" y="376" stroke="none" font-size="18">family interests</text>
-</g>
-<path d="M315 245 H362 M635 245 H682" fill="none" stroke="#C0504D" stroke-width="7"/><path d="M346 231 L364 245 L346 259 M666 231 L684 245 L666 259" fill="none" stroke="#C0504D" stroke-width="7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Henrietta Lacks and HeLa cells</title>
+  <desc id="figure-description">In 1951, cells were collected without Henrietta Lacks' consent during cervical cancer care. The durable HeLa cell line helped many research fields. The history raises questions about consent, privacy, and family interests.</desc>
+  <rect x="18" y="18" width="964" height="444" rx="24" fill="#F3F6FB" stroke="#254A70" stroke-width="4"/>
+  <g font-family="Atkinson Hyperlegible Next,Atkinson Hyperlegible,Arial,sans-serif" fill="#18354D">
+    <text x="52" y="75" font-size="40" font-weight="700">A cell line has a human history</text>
+
+    <g id="cell-collection-card">
+      <rect x="55" y="108" width="250" height="297" rx="18" fill="#FFFFFF" stroke="#254A70" stroke-width="4"/>
+      <g id="cell-sample" stroke="#254A70" stroke-width="4" stroke-linejoin="round">
+        <path d="M99 188 H261 V212 C261 231 225 247 180 247 C135 247 99 231 99 212 Z" fill="#D6E5F5"/>
+        <ellipse cx="180" cy="188" rx="81" ry="39" fill="#EEF6FC"/>
+        <g fill="#F4D7CE" stroke="#9B4947" stroke-width="3.5">
+          <path d="M137 183 C146 178 158 183 161 192 C163 201 154 208 144 208 C133 209 125 202 126 193 C126 188 131 184 137 183 Z"/>
+          <path d="M177 160 C188 158 198 163 198 172 C196 180 188 184 178 184 C167 184 161 179 164 170 C166 163 171 160 177 160 Z"/>
+          <path d="M212 180 C222 177 232 181 235 189 C238 198 229 206 218 207 C208 208 200 202 200 194 C200 188 205 182 212 180 Z"/>
+        </g>
+        <g fill="#9B4947" stroke="none">
+          <ellipse cx="144" cy="195" rx="6" ry="5"/>
+          <ellipse cx="181" cy="172" rx="6" ry="5"/>
+          <ellipse cx="218" cy="193" rx="6" ry="5"/>
+        </g>
+      </g>
+      <g text-anchor="middle">
+        <text x="180" y="300" font-size="31" font-weight="700">1951</text>
+        <text x="180" y="337" font-size="23">Cells collected during</text>
+        <text x="180" y="367" font-size="23">cervical cancer care</text>
+      </g>
+    </g>
+
+    <g id="research-use-card">
+      <rect x="375" y="108" width="250" height="297" rx="18" fill="#FFFFFF" stroke="#254A70" stroke-width="4"/>
+      <g id="research-paper" stroke="#254A70" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M464 137 H523 L552 166 V238 H464 Z" fill="#D6E5F5"/>
+        <path d="M448 151 H506 L535 180 V252 H448 Z" fill="#EEF6FC"/>
+        <path d="M506 151 V180 H535 M464 172 H491 M464 185 H491 M464 202 V235 H519" fill="none"/>
+        <path d="M474 231 V222 H482 V231 Z M489 231 V215 H497 V231 Z M504 231 V207 H512 V231 Z" fill="#254A70" stroke="none"/>
+      </g>
+      <g text-anchor="middle">
+        <text x="500" y="300" font-size="31" font-weight="700">Research use</text>
+        <text x="500" y="337" font-size="23">A durable cell line</text>
+        <text x="500" y="367" font-size="23">helped many fields</text>
+      </g>
+    </g>
+
+    <g id="ethics-card">
+      <rect x="695" y="108" width="250" height="297" rx="18" fill="#FFFFFF" stroke="#254A70" stroke-width="4"/>
+      <g id="family-and-privacy" stroke="#254A70" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="826" cy="162" r="19" fill="#D6E5F5"/>
+        <path d="M792 223 V211 C792 196 807 190 826 190 C844 190 859 196 859 211 V223 Z" fill="#D6E5F5"/>
+        <circle cx="782" cy="177" r="19" fill="#EEF6FC"/>
+        <path d="M749 238 V226 C749 211 763 205 782 205 C800 205 815 211 815 226 V238 Z" fill="#EEF6FC"/>
+        <path d="M845 216 V204 A17 17 0 0 1 879 204 V216" fill="none"/>
+        <rect x="835" y="214" width="54" height="40" rx="7" fill="#D6E5F5"/>
+        <path d="M862 232 V241" fill="none" stroke-width="5"/>
+        <circle cx="862" cy="231" r="4.5" fill="#254A70" stroke="none"/>
+      </g>
+      <g text-anchor="middle">
+        <text x="820" y="300" font-size="31" font-weight="700">Ethics</text>
+        <text x="820" y="337" font-size="23">Consent, privacy,</text>
+        <text x="820" y="367" font-size="23">family interests</text>
+      </g>
+    </g>
+  </g>
+  <path d="M318 244 H360 M344 232 L360 244 L344 256 M638 244 H680 M664 232 L680 244 L664 256" fill="none" stroke="#C0504D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

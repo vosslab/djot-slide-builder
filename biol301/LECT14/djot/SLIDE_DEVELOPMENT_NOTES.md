@@ -77,13 +77,14 @@ sequence and slide numbers. Use the headings here to locate the current placemen
   primary acceptor, plastoquinone, the cytochrome complex, plastocyanin, PS I, its primary
   acceptor, ferredoxin, and NADP+ reductase to NADP+. Mark the light inputs that excite
   reaction-center electrons at PS II and PS I. This replaces the narrated trace.
-- **14B, Which outputs can this route sustain? and Feedback: B) ATP only (slides 5-6).**
+- **14B, Which outputs can this route sustain? and Why is B correct? Trace the loop
+  (slides 5-6).**
   Use the 45/60/30-second BPQ block to choose cyclic products and compare both routes through
   cytochrome b6f. Show `electron-cyclic.drawn.svg` with slide 6's route and product feedback
-  before revision. Linear flow starts with water and ends at NADP+. The cyclic path returns
-  electrons to PS I. Both help build the gradient for ATP. Linear flow also yields NADPH
-  through NADP+ reduction and O2 through water oxidation. Then reveal
-  the PS II-absent case. Give 20 seconds to mark the surviving path and predict the
+  before revision. Choice B in the BPQ is ATP only. Linear flow starts with water and ends
+  at NADP+. The cyclic path returns electrons to PS I. Both help build the gradient for ATP.
+  Linear flow also yields NADPH through NADP+ reduction and O2 through water oxidation.
+  Then reveal the PS II-absent case. Give 20 seconds to mark the surviving path and predict the
   products, 10 to compare or explain, and 10 to revise after the key. Light still drives
   PS I, and electrons return from ferredoxin through plastoquinone, the cytochrome complex,
   and plastocyanin. The gradient supports ATP synthesis. Water oxidation and O2 output

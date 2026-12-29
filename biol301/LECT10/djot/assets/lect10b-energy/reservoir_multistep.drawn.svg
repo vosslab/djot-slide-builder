@@ -1,9 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" role="img" aria-labelledby="title desc"><title id="title">Energy is released in successive steps</title><desc id="desc">Incoming water drives flow through three turbines; each height drop can perform work while the open system stays away from equilibrium.</desc><defs>
-<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#087f8c"/></marker>
-<marker id="heat" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#b84731"/></marker>
-<style>text{font-family:Arial,sans-serif;fill:#192b3a}.label{font-size:30px;font-weight:700}.body{font-size:25px}.small{font-size:21px}.center{text-anchor:middle}.line{fill:none;stroke:#263746;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.flow{fill:none;stroke:#087f8c;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arr)}.heat{fill:none;stroke:#b84731;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#heat)}.teal{fill:#d8f0ee;stroke:#087f8c;stroke-width:4}.gold{fill:#fff0c9;stroke:#bd7312;stroke-width:4}.blue{fill:#e0eafa;stroke:#496f9d;stroke-width:4}.coral{fill:#ffe1d8;stroke:#b84731;stroke-width:4}</style>
-</defs>
-<path class="flow" d="M75 62V122"/><rect fill="#8ac7dc" stroke="#496f9d" stroke-width="4" x="45" y="120" width="180" height="95"/><text class="body center" x="135" y="177">upper pool</text>
-<g><circle cx="320" cy="190" r="35" class="gold"/><circle cx="525" cy="235" r="35" class="gold"/><circle cx="730" cy="280" r="35" class="gold"/><path class="line" d="M320 155V225M285 190H355M500 235H550M525 200V270M695 280H765M730 245V315"/></g>
-<path class="flow" d="M225 160H280"/><path class="flow" d="M355 210L485 225"/><path class="flow" d="M560 255L690 275"/><path d="M765 315H910V355H765Z" fill="#8ac7dc" stroke="#496f9d" stroke-width="4"/><text class="small center" x="838" y="344">lower pool</text>
-<path class="heat" d="M320 230V300"/><path class="heat" d="M525 275V330"/><path class="heat" d="M730 320V350"/><text class="body center" x="480" y="365">work at each drop</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="465" viewBox="0 0 1010 465" role="img" aria-labelledby="title desc">
+  <title id="title">Energy released in successive steps</title>
+  <desc id="desc">Water flows from an upper reservoir through three successively lower turbines and finishes in a lower reservoir. Each height drop can transfer energy as work.</desc>
+  <defs>
+<marker id="teal-tip" viewBox="0 0 14 14" markerWidth="18" markerHeight="18" orient="auto" refX="13" refY="7" markerUnits="userSpaceOnUse"><path d="M1 1L13 7L1 13Z" fill="#087a76"/></marker>
+<marker id="gold-tip" viewBox="0 0 14 14" markerWidth="18" markerHeight="18" orient="auto" refX="13" refY="7" markerUnits="userSpaceOnUse"><path d="M1 1L13 7L1 13Z" fill="#985709"/></marker>
+  </defs>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#183249">
+  <path d="M14 97H188V189H14Z" fill="#8fcadb" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14 72v117h174V72" fill="none" stroke="#2e628c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 97h170" fill="none" stroke="#2e628c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M820 343H994V421H820Z" fill="#8fcadb" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M820 315v106h174V315" fill="none" stroke="#2e628c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M822 343h170" fill="none" stroke="#2e628c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M188 150H288L416 226H550L682 302H785L862 343V372" fill="none" stroke="#2e628c" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M188 150H288L416 226H550L682 302H785L862 343V372" fill="none" stroke="#e9f4f8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="100" y="132" font-size="22" font-weight="700" text-anchor="middle" fill="#183249">Upper reservoir</text>
+  <text x="907" y="452" font-size="24" font-weight="700" text-anchor="middle" fill="#183249">Lower reservoir</text>
+  <path d="M100 31V89" fill="none" stroke="#087a76" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-tip)"/>
+  <text x="129" y="46" font-size="24" font-weight="700" text-anchor="start" fill="#087a76">Water in</text>
+  <path d="M196 150h51" fill="none" stroke="#087a76" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-tip)"/>
+  <path d="M429 226h54" fill="none" stroke="#087a76" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-tip)"/>
+  <path d="M691 302h53" fill="none" stroke="#087a76" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-tip)"/>
+  <path d="M862 340v46" fill="none" stroke="#087a76" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-tip)"/>
+  <circle cx="288" cy="150" r="27" fill="#faecd4" stroke="#985709" stroke-width="4"/>
+  <path d="M266 150h44M288 128v44M272.07 134.07l31.86 31.86m0 -31.86l-31.86 31.86" fill="none" stroke="#985709" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="288" cy="150" r="4" fill="#985709" stroke="none" stroke-width="2"/>
+  <path d="M288 177v54" fill="none" stroke="#985709" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gold-tip)"/>
+  <text x="288" y="257" font-size="27" font-weight="700" text-anchor="middle" fill="#985709">Work</text>
+  <circle cx="550" cy="226" r="27" fill="#faecd4" stroke="#985709" stroke-width="4"/>
+  <path d="M528 226h44M550 204v44M534.07 210.07l31.86 31.86m0 -31.86l-31.86 31.86" fill="none" stroke="#985709" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="550" cy="226" r="4" fill="#985709" stroke="none" stroke-width="2"/>
+  <path d="M550 253v54" fill="none" stroke="#985709" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gold-tip)"/>
+  <text x="550" y="333" font-size="27" font-weight="700" text-anchor="middle" fill="#985709">Work</text>
+  <circle cx="785" cy="302" r="27" fill="#faecd4" stroke="#985709" stroke-width="4"/>
+  <path d="M763 302h44M785 280v44M769.07 286.07l31.86 31.86m0 -31.86l-31.86 31.86" fill="none" stroke="#985709" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="785" cy="302" r="4" fill="#985709" stroke="none" stroke-width="2"/>
+  <path d="M785 329v54" fill="none" stroke="#985709" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gold-tip)"/>
+  <text x="785" y="409" font-size="27" font-weight="700" text-anchor="middle" fill="#985709">Work</text>
+</g>
+</svg>

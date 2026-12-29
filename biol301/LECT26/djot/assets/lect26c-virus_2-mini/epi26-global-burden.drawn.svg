@@ -1,10 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">Selected global HIV estimates, 2001 and 2008</title>
-<desc id="desc">Three aligned small-multiple charts show people living with HIV increasing from 29.0 million to 33.4 million, annual new infections decreasing from 3.2 million to 2.7 million, and annual AIDS-related deaths changing from 1.9 million to 2.0 million. Estimates are UNAIDS 2009 vintage.</desc>
-<g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#263746">
-<g transform="translate(0 0)"><text x="70" y="65" font-size="27" font-weight="600">People living with HIV</text><text x="70" y="96" font-size="20">million people · point-in-time estimate</text><path d="M115 232H1080" stroke="#9aa6ad" stroke-width="2"/><path d="M310 195L900 145" fill="none" stroke="#1769aa" stroke-width="8"/><circle cx="310" cy="195" r="10" fill="#1769aa"/><circle cx="900" cy="145" r="10" fill="#1769aa"/><text x="280" y="174" text-anchor="end" font-size="25" fill="#145b91">29.0</text><text x="930" y="151" font-size="25" fill="#145b91">33.4</text><text x="310" y="224" text-anchor="middle" font-size="20">2001</text><text x="900" y="224" text-anchor="middle" font-size="20">2008</text></g>
-<path d="M65 255H1135" stroke="#d6dcdf" stroke-width="2"/>
-<g transform="translate(0 250)"><text x="70" y="65" font-size="27" font-weight="600">New HIV infections</text><text x="70" y="96" font-size="20">million infections · annual estimate</text><path d="M115 232H1080" stroke="#9aa6ad" stroke-width="2"/><path d="M310 145L900 192" fill="none" stroke="#d17a00" stroke-width="8"/><circle cx="310" cy="145" r="10" fill="#d17a00"/><circle cx="900" cy="192" r="10" fill="#d17a00"/><text x="280" y="153" text-anchor="end" font-size="25" fill="#995800">3.2</text><text x="930" y="201" font-size="25" fill="#995800">2.7</text><text x="310" y="224" text-anchor="middle" font-size="20">2001</text><text x="900" y="224" text-anchor="middle" font-size="20">2008</text></g>
-<path d="M65 505H1135" stroke="#d6dcdf" stroke-width="2"/>
-<g transform="translate(0 500)"><text x="70" y="65" font-size="27" font-weight="600">AIDS-related deaths</text><text x="70" y="96" font-size="20">million deaths · annual estimate</text><path d="M115 232H1080" stroke="#9aa6ad" stroke-width="2"/><path d="M310 175L900 165" fill="none" stroke="#8a5798" stroke-width="8"/><circle cx="310" cy="175" r="10" fill="#8a5798"/><circle cx="900" cy="165" r="10" fill="#8a5798"/><text x="280" y="184" text-anchor="end" font-size="25" fill="#71427e">1.9</text><text x="930" y="174" font-size="25" fill="#71427e">2.0</text><text x="310" y="224" text-anchor="middle" font-size="20">2001</text><text x="900" y="224" text-anchor="middle" font-size="20">2008</text></g>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="371" viewBox="0 0 600 371" role="img" aria-labelledby="title desc">
+  <title id="title">Selected global HIV estimates, 2001 and 2008</title>
+  <desc id="desc">Three charts with separate scales show people living with HIV increasing from 29.0 million to 33.4 million, annual new HIV infections decreasing from 3.2 million to 2.7 million, and annual AIDS-related deaths changing from 1.9 million to 2.0 million. These are central estimates from the 2009 UNAIDS and WHO report.</desc>
+  <style>
+    text {font-family:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",Arial,sans-serif;fill:#263746}
+    .year,.heading,.value {font-weight:700}
+    .year,.heading {font-size:23px}
+    .value {font-size:20px;text-anchor:middle}
+    .note,.tick {font-size:17px}
+    .tick {text-anchor:end}
+    .axis {fill:none;stroke:#79868c;stroke-width:1.4}
+    .separator {stroke:#c9d3d8}
+    .series {fill:none;stroke-width:3.5;stroke-linecap:round}
+  </style>
+  <text x="16" y="33" class="note">Central estimates in millions</text>
+  <g class="year" text-anchor="middle">
+    <text x="351" y="33">2001</text>
+    <text x="530" y="33">2008</text>
+  </g>
+  <path class="separator" d="M16 48H584M16 145H584M16 242H584M16 339H584"/>
+
+  <g id="people-living-with-hiv" transform="translate(0 50)">
+    <text x="16" y="48" class="heading">People living with HIV</text>
+    <text x="16" y="73" class="note">Point-in-time estimate</text>
+    <path class="axis" d="M286 17V80H574M280 17H286M280 80H286"/>
+    <text x="273" y="22" class="tick">35</text>
+    <text x="273" y="85" class="tick">25</text>
+    <path class="series" d="M351 54.8L530 27.08" stroke="#1769aa"/>
+    <g fill="#1769aa">
+      <circle cx="351" cy="54.8" r="4.5"/>
+      <circle cx="530" cy="27.08" r="4.5"/>
+    </g>
+    <text x="351" y="43" class="value">29.0</text>
+    <text x="530" y="16" class="value">33.4</text>
+  </g>
+
+  <g id="new-hiv-infections" transform="translate(0 147)">
+    <text x="16" y="48" class="heading">New HIV infections</text>
+    <text x="16" y="73" class="note">Annual estimate</text>
+    <path class="axis" d="M286 17V80H574M280 17H286M280 80H286"/>
+    <text x="273" y="22" class="tick">4</text>
+    <text x="273" y="85" class="tick">2</text>
+    <path class="series" d="M351 42.2L530 57.95" stroke="#a45f00"/>
+    <g fill="#a45f00">
+      <circle cx="351" cy="42.2" r="4.5"/>
+      <circle cx="530" cy="57.95" r="4.5"/>
+    </g>
+    <text x="351" y="31" class="value">3.2</text>
+    <text x="530" y="47" class="value">2.7</text>
+  </g>
+
+  <g id="aids-related-deaths" transform="translate(0 244)">
+    <text x="16" y="48" class="heading">AIDS-related deaths</text>
+    <text x="16" y="73" class="note">Annual estimate</text>
+    <path class="axis" d="M286 17V80H574M280 17H286M280 80H286"/>
+    <text x="273" y="22" class="tick">3</text>
+    <text x="273" y="85" class="tick">1</text>
+    <path class="series" d="M351 51.65L530 48.5" stroke="#80508b"/>
+    <g fill="#80508b">
+      <circle cx="351" cy="51.65" r="4.5"/>
+      <circle cx="530" cy="48.5" r="4.5"/>
+    </g>
+    <text x="351" y="40" class="value">1.9</text>
+    <text x="530" y="37" class="value">2.0</text>
+  </g>
+  <text x="16" y="361" class="note">Data from UNAIDS and WHO, 2009</text>
+</svg>

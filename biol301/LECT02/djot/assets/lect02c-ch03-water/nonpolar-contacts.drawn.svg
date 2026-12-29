@@ -1,12 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="416" viewBox="0 0 1000 416" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 23 1000 350" role="img" aria-labelledby="title desc">
   <title id="title">Water around separated and clustered nonpolar molecules</title>
   <desc id="desc">Schematic comparison for students to count nearby water markers. Panel A shows two separated nonpolar ovals with seven nearby waters around each. Panel B shows two touching, non-overlapping nonpolar ovals with nine nearby waters around their exposed perimeter and five distant waters in bulk.</desc>
-  <rect width="1000" height="416" fill="#ffffff"/>
-  <path d="M500 34V382" stroke="#d8e0e7" stroke-width="2"/>
+  <path d="M500 35V290" stroke="#d8e0e7" stroke-width="2"/>
 
-  <g fill="#20364a" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">
-    <text x="38" y="61">A</text>
-    <text x="538" y="61">B</text>
+  <g fill="#20364a" font-family="Atkinson Hyperlegible Next, Arial, sans-serif" font-size="29" font-weight="700">
+    <text x="38" y="61">A · Separated</text>
+    <text x="538" y="61">B · Clustered</text>
   </g>
 
   <g fill="#4b9ed1" stroke="#17658f" stroke-width="2">
@@ -41,4 +40,9 @@
     <ellipse cx="730" cy="157" rx="50" ry="23"/>
     <ellipse cx="730" cy="203" rx="50" ry="23"/>
   </g>
-</svg>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif">
+      <ellipse cx="116" cy="311" rx="24" ry="11" fill="#e9a52b" stroke="#9b6114" stroke-width="2"/>
+      <text x="151" y="319" font-size="23" font-weight="600" text-anchor="start" fill="#1c3448">Nonpolar molecule</text>
+      <circle cx="429" cy="311" r="9" fill="#4b9ed1" stroke="#17658f" stroke-width="2"/><text x="447" y="319" font-size="23" font-weight="600" text-anchor="start" fill="#1c3448">Nearby water</text>
+      <text x="500" y="353" font-size="24" font-weight="600" text-anchor="middle" fill="#1c3448">Compare the waters near each arrangement.</text>
+    </g></svg>

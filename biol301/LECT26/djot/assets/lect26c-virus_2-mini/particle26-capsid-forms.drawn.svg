@@ -1,9 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
-<title>Three simplified virus particle forms</title>
-<desc>Illustrative faceted, enveloped, and helical particle silhouettes.</desc>
-<g stroke="#24578F" stroke-width="4" stroke-linejoin="round">
-<g transform="translate(135 220)"><path d="M0-116L91-72 112 28 0 110-112 28-91-72Z" fill="#B8DCFF"/><path d="M0-116V0 M-91-72L0 0 91-72 M-112 28L0 0 112 28 M0 0V110" fill="none" stroke-width="2.5"/><path d="M0-116L-91-72 M0-116L91-72 M-91-72L-112 28 M91-72L112 28 M-112 28L0 110 M112 28L0 110" fill="none" stroke-width="2.5"/></g>
-<g transform="translate(410 220)"><circle r="116" fill="#D5EAFF" fill-opacity=".28"/><path d="M-95-65L-35-112 34-112 95-65 112 4 72 89 0 116-72 89-112 4Z" fill="#8EBBE8" fill-opacity=".58"/><path d="M-95-65L0 0 95-65M-112 4L0 0 112 4M-72 89L0 0 72 89M-35-112L0 0 34-112" fill="none" stroke-width="2.5"/><path d="M0-143V-116M96-96L82-82M135 0H116M96 96L82 82M0 135V116M-96 96L-82 82M-135 0H-116M-96-96L-82-82" fill="none" stroke="#B9436B" stroke-width="8" stroke-linecap="round"/><g fill="#B9436B" stroke="none"><circle cx="0" cy="-143" r="8"/><circle cx="96" cy="-96" r="8"/><circle cx="135" cy="0" r="8"/><circle cx="96" cy="96" r="8"/><circle cx="0" cy="135" r="8"/><circle cx="-96" cy="96" r="8"/><circle cx="-135" cy="0" r="8"/><circle cx="-96" cy="-96" r="8"/></g></g>
-<g><rect x="636" y="100" width="88" height="240" rx="40" fill="#D5EAFF"/><path d="M646 128C710 128 710 160 646 160S582 192 646 192 710 224 646 224 582 256 646 256 710 288 646 288 582 320 646 320" fill="none" stroke="#B9436B" stroke-width="12"/><path d="M646 128C710 128 710 160 646 160S582 192 646 192 710 224 646 224 582 256 646 256 710 288 646 288 582 320 646 320" fill="none" stroke="#24578F" stroke-width="2.5"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="839" height="326" viewBox="0 0 839 326" role="img" aria-labelledby="title desc">
+<title id="title">Three virus particle examples</title>
+<desc id="desc">A naked icosahedral capsid, a particle with a capsid beneath its lipid envelope, and a naked helical capsid model. Envelope describes an outer layer. Icosahedral and helical describe capsid form.</desc>
+<metadata>Original BIOL 301 course illustration.</metadata>
+<style>text{font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#233a42}.name{font-weight:700}</style>
+<defs>
+  <g id="surface-protein" stroke="#78435d" stroke-width="2.6">
+    <path d="M0-89v-15" stroke-linecap="round"/>
+    <path d="M-5-101q-3-5 1-8q4-4 8 0q4 3 1 8q-5 4-10 0z" fill="#cf8faa"/>
+  </g>
+  <linearGradient id="helix-light" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#9bd1c0"/>
+    <stop offset=".48" stop-color="#d8eee3"/>
+    <stop offset="1" stop-color="#6aa38d"/>
+  </linearGradient>
+</defs>
+<g id="icosahedral-capsid" stroke-linecap="round" stroke-linejoin="round">
+<g class="faces">
+<polygon points="89.55,206.90 114.20,209.21 47.37,146.45" fill="#6694B0" stroke="#6694B0" stroke-width="0.9" opacity="1"/>
+<polygon points="182.45,216.14 114.20,209.21 89.55,206.90" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="114.20,118.33 47.37,146.45 114.20,209.21" fill="#B9D2E2" stroke="#B9D2E2" stroke-width="0.9" opacity="1"/>
+<polygon points="114.20,209.21 182.45,216.14 197.69,161.40" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="197.69,161.40 114.20,118.33 114.20,209.21" fill="#A2C1D4" stroke="#A2C1D4" stroke-width="0.9" opacity="1"/>
+<polygon points="197.69,161.40 182.45,216.14 224.63,129.55" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="182.45,69.10 197.69,161.40 224.63,129.55" fill="#6593AF" stroke="#6593AF" stroke-width="0.9" opacity="1"/>
+<polygon points="89.55,59.86 47.37,146.45 114.20,118.33" fill="#DDEDF8" stroke="#DDEDF8" stroke-width="0.9" opacity="1"/>
+<polygon points="89.55,59.86 114.20,118.33 182.45,69.10" fill="#DCEDF7" stroke="#DCEDF7" stroke-width="0.9" opacity="1"/>
+<polygon points="114.20,118.33 197.69,161.40 182.45,69.10" fill="#B8D2E1" stroke="#B8D2E1" stroke-width="0.9" opacity="1"/>
+</g>
+<g class="front-edges" stroke="#344651" stroke-width="2.2">
+<line x1="89.55" y1="206.90" x2="114.20" y2="209.21"/>
+<line x1="114.20" y1="209.21" x2="47.37" y2="146.45"/>
+<line x1="114.20" y1="209.21" x2="182.45" y2="216.14"/>
+<line x1="47.37" y1="146.45" x2="114.20" y2="118.33"/>
+<line x1="114.20" y1="209.21" x2="114.20" y2="118.33"/>
+<line x1="182.45" y1="216.14" x2="197.69" y2="161.40"/>
+<line x1="114.20" y1="209.21" x2="197.69" y2="161.40"/>
+<line x1="114.20" y1="118.33" x2="197.69" y2="161.40"/>
+<line x1="224.63" y1="129.55" x2="197.69" y2="161.40"/>
+<line x1="197.69" y1="161.40" x2="182.45" y2="69.10"/>
+<line x1="89.55" y1="59.86" x2="114.20" y2="118.33"/>
+<line x1="114.20" y1="118.33" x2="182.45" y2="69.10"/>
+</g>
+<g class="silhouette" stroke="#344651" stroke-width="3.8">
+<line x1="89.55" y1="206.90" x2="182.45" y2="216.14"/>
+<line x1="224.63" y1="129.55" x2="182.45" y2="216.14"/>
+<line x1="89.55" y1="206.90" x2="47.37" y2="146.45"/>
+<line x1="89.55" y1="59.86" x2="47.37" y2="146.45"/>
+<line x1="224.63" y1="129.55" x2="182.45" y2="69.10"/>
+<line x1="89.55" y1="59.86" x2="182.45" y2="69.10"/>
+</g>
+</g>
+<g id="lipid-envelope" transform="translate(415 138)">
+  <circle r="91" fill="#f3dce8" stroke="#78435d" stroke-width="3.6"/>
+  <circle r="83" fill="#fbf0f4" stroke="#a2597b" stroke-width="2.4"/>
+  <use href="#surface-protein" transform="rotate(0)"/><use href="#surface-protein" transform="rotate(45)"/>
+  <use href="#surface-protein" transform="rotate(90)"/><use href="#surface-protein" transform="rotate(135)"/>
+  <use href="#surface-protein" transform="rotate(180)"/><use href="#surface-protein" transform="rotate(225)"/>
+  <use href="#surface-protein" transform="rotate(270)"/><use href="#surface-protein" transform="rotate(315)"/>
+</g>
+<g id="internal-capsid" stroke-linecap="round" stroke-linejoin="round">
+<g class="faces">
+<polygon points="383.19,185.18 400.07,186.76 354.30,143.79" fill="#6694B0" stroke="#6694B0" stroke-width="0.9" opacity="1"/>
+<polygon points="446.81,191.51 400.07,186.76 383.19,185.18" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="400.07,124.53 354.30,143.79 400.07,186.76" fill="#B9D2E2" stroke="#B9D2E2" stroke-width="0.9" opacity="1"/>
+<polygon points="400.07,186.76 446.81,191.51 457.25,154.02" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="457.25,154.02 400.07,124.53 400.07,186.76" fill="#A2C1D4" stroke="#A2C1D4" stroke-width="0.9" opacity="1"/>
+<polygon points="457.25,154.02 446.81,191.51 475.70,132.21" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="446.81,90.82 457.25,154.02 475.70,132.21" fill="#6593AF" stroke="#6593AF" stroke-width="0.9" opacity="1"/>
+<polygon points="383.19,84.49 354.30,143.79 400.07,124.53" fill="#DDEDF8" stroke="#DDEDF8" stroke-width="0.9" opacity="1"/>
+<polygon points="383.19,84.49 400.07,124.53 446.81,90.82" fill="#DCEDF7" stroke="#DCEDF7" stroke-width="0.9" opacity="1"/>
+<polygon points="400.07,124.53 457.25,154.02 446.81,90.82" fill="#B8D2E1" stroke="#B8D2E1" stroke-width="0.9" opacity="1"/>
+</g>
+<g class="front-edges" stroke="#344651" stroke-width="2.2">
+<line x1="383.19" y1="185.18" x2="400.07" y2="186.76"/>
+<line x1="400.07" y1="186.76" x2="354.30" y2="143.79"/>
+<line x1="400.07" y1="186.76" x2="446.81" y2="191.51"/>
+<line x1="354.30" y1="143.79" x2="400.07" y2="124.53"/>
+<line x1="400.07" y1="186.76" x2="400.07" y2="124.53"/>
+<line x1="446.81" y1="191.51" x2="457.25" y2="154.02"/>
+<line x1="400.07" y1="186.76" x2="457.25" y2="154.02"/>
+<line x1="400.07" y1="124.53" x2="457.25" y2="154.02"/>
+<line x1="475.70" y1="132.21" x2="457.25" y2="154.02"/>
+<line x1="457.25" y1="154.02" x2="446.81" y2="90.82"/>
+<line x1="383.19" y1="84.49" x2="400.07" y2="124.53"/>
+<line x1="400.07" y1="124.53" x2="446.81" y2="90.82"/>
+</g>
+<g class="silhouette" stroke="#344651" stroke-width="3.8">
+<line x1="383.19" y1="185.18" x2="446.81" y2="191.51"/>
+<line x1="475.70" y1="132.21" x2="446.81" y2="191.51"/>
+<line x1="383.19" y1="185.18" x2="354.30" y2="143.79"/>
+<line x1="383.19" y1="84.49" x2="354.30" y2="143.79"/>
+<line x1="475.70" y1="132.21" x2="446.81" y2="90.82"/>
+<line x1="383.19" y1="84.49" x2="446.81" y2="90.82"/>
+</g>
+</g>
+<g id="helical-capsid" transform="translate(696 138) rotate(-24)" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M-89-48H70V48H-89Z" fill="url(#helix-light)"/>
+  <path d="M-89-48H70M-89 48H70" fill="none" stroke="#366c62" stroke-width="3.5"/>
+  <path d="M-87-48C-61-21-61 22-73 48M-60-48C-34-21-34 22-46 48M-33-48C-7-21-7 22-19 48
+           M-6-48C20-21 20 22 8 48M21-48C47-21 47 22 35 48M48-48C74-21 74 22 62 48"
+        fill="none" stroke="#427b70" stroke-width="3.9"/>
+  <path d="M-83-37C-68-19-64 4-67 23M-56-37C-41-19-37 4-40 23M-29-37C-14-19-10 4-13 23
+           M-2-37C13-19 17 4 14 23M25-37C40-19 44 4 41 23"
+        fill="none" stroke="#edf9f4" stroke-width="2.4" opacity=".78"/>
+  <ellipse cx="-89" rx="18" ry="48" fill="#5f9d8d" stroke="#366c62" stroke-width="3.5"/>
+  <ellipse cx="-89" rx="8" ry="29" fill="#28584e" stroke="#437c70" stroke-width="2"/>
+  <path d="M-86-17Q-103-5-95 10Q-87 19-67 22" fill="none" stroke="#a34a77" stroke-width="4.5"/>
+  <path d="M70-48C94-29 94 30 70 48" fill="#aacfc1" stroke="#366c62" stroke-width="3"/>
+</g>
+<g font-size="27" font-weight="700" text-anchor="middle">
+  <text x="136" y="278">Icosahedral</text><text x="415" y="278">Enveloped</text><text x="696" y="278">Helical</text>
+</g>
+<g font-size="25" text-anchor="middle">
+  <text x="136" y="307">Protein shell</text><text x="415" y="307">Lipid layer over capsid</text>
+  <text x="696" y="307">Spiral of protein</text>
 </g>
 </svg>

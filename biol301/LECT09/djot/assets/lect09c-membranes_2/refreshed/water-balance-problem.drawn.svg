@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="320" viewBox="0 0 500 320" role="img" aria-labelledby="title desc">
 <title id="title">Cell and surrounding solution</title>
 <desc id="desc">A label identifies the cell interior and another identifies the outside solution. Use the concentrations on each slide to determine tonicity.</desc>
-<defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#20374a} .guide{font-size:17px} .label{font-size:22px;font-weight:bold} .heading{font-size:29px;font-weight:bold}</style><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 8 4 0 8 2 4Z" fill="#315e73"/></marker></defs>
+<defs><style>text{font-family:Atkinson Hyperlegible Next, Arial,Helvetica,sans-serif;fill:#20374a} .guide{font-size:17px} .label{font-size:22px;font-weight:bold} .heading{font-size:29px;font-weight:bold}</style><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 8 4 0 8 2 4Z" fill="#315e73"/></marker></defs>
 <path d="M49 69H447V261q0 30-30 30H79q-30 0-30-30Z" fill="#d5eff3" stroke="#3d6d80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" /><path d="M49 70H447" fill="none" stroke="#72b1c3" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="217" cy="180" rx="70" ry="74" fill="#f8e4cc" stroke="#aa6e4c" stroke-width="5"/><text x="217" y="187" class="label" text-anchor="middle">Inside</text><text x="327" y="163" class="label" text-anchor="start">Outside</text>
 </svg>

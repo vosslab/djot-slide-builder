@@ -1,1 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><rect width="900" height="520" rx="24" fill="white"/><style>text{font:600 21px Arial,Helvetica,sans-serif;fill:#243746}.s{font-size:17px;font-weight:400}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#17324d"/></marker></defs><circle cx="690" cy="255" r="82" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><circle cx="690" cy="255" r="20.5" fill="#e76f51"/><text x="690" y="380" text-anchor="middle" class="s">tumor cell</text><path d="M548 238v42m0-42l-15-14m15 14l15-14" stroke="#2878a5" stroke-width="6" fill="none"/><text x="548" y="200" text-anchor="middle" class="s">VEGF receptor</text><circle cx="410" cy="250" r="24" fill="#e9c46a" stroke="#17324d" stroke-width="4"/><text x="410" y="305" text-anchor="middle" class="s">VEGF signal</text><path d="M450 250h63" stroke="#17324d" stroke-width="4" stroke-dasharray="8 8"/><path d="M470 300q18-28 36 0m-18-16v36" stroke="#7868a6" stroke-width="7" fill="none"/><text x="450" y="380" text-anchor="middle" class="s">antibody binds signal</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="405" viewBox="0 0 1000 405" role="img" aria-labelledby="title desc">
+<title id="title">Bevacizumab captures VEGF-A</title>
+<desc id="desc">On the left VEGF-A contacts cell-surface receptors on endothelium. On the right the antibody binds VEGF-A and the receptors remain unoccupied.</desc>
+<g font-family="Atkinson Hyperlegible Next,Atkinson Hyperlegible,Arial,sans-serif">
+<defs><marker id="arrow" viewBox="0 0 11 12" refX="10" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#425763"/></marker></defs>
+<path d="M500 31 V381" fill="none" stroke="#BDCDD1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g id="vegf-receptor-engaged">
+<path d="M23 266 Q115 256 198 270 Q281 247 365 265 Q423 278 471 265 V344 H23Z" fill="#D9EBF1" stroke="#246280" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M23 274 Q115 264 198 278 Q281 255 365 273 Q423 286 471 273" fill="none" stroke="#86BED2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M136 267 Q145 295 135 344 M358 264 Q367 293 365 344" fill="none" stroke="#246280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="400" cy="311" rx="23" ry="8" fill="#A2C8D8" stroke="#246280" stroke-width="2" />
+<ellipse cx="85" cy="311" rx="19" ry="8" fill="#A2C8D8" stroke="#246280" stroke-width="2" />
+<g transform="translate(239 195)">
+<path d="M-38 112 V35 Q-38 24 -42 14 Q-47 1 -38 -7 Q-33 -12 -25 -9 L-13 1 Q-8 5 -12 12 Q-17 21 -24 23 L-24 112Z" fill="#86BED2" stroke="#246280" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M33 112 V42 Q33 28 40 17 Q47 8 40 0 Q35 -5 28 -4 L15 2 Q8 6 11 13 Q16 23 21 25 L21 112Z" fill="#86BED2" stroke="#246280" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(239 181) scale(1)">
+<path d="M-34 2 C-39 -14 -23 -25 -11 -20 Q-2 -20 3 -10 Q10 -2 6 7 Q3 19 -9 23 Q-24 24 -34 2Z" fill="#F8D889" stroke="#986300" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-2 -8 Q9 -19 21 -16 Q39 -10 36 6 Q33 23 18 25 Q9 25 5 16 Q2 9 -2 8Z" fill="#EFBE62" stroke="#986300" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="247" y="37" text-anchor="middle" fill="#173343" font-size="31" font-weight="700">VEGF can bind</text>
+<path d="M329 105L283 145L263 161" fill="none" stroke="#425763" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="321" y="97" text-anchor="start" fill="#986300" font-size="24">VEGF-A</text>
+<path d="M320 225 L274 231" fill="none" stroke="#425763" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="326" y="219" text-anchor="start" fill="#246280" font-size="23">VEGF receptor</text>
+<text x="248" y="330" text-anchor="middle" fill="#246280" font-size="24" font-weight="700">Endothelium</text>
+<text x="248" y="386" text-anchor="middle" fill="#176E70" font-size="26" font-weight="700">Pro-sprouting signal</text>
+</g>
+<g id="vegf-neutralized" transform="translate(502 0)">
+<path d="M23 266 Q115 256 198 270 Q281 247 365 265 Q423 278 471 265 V344 H23Z" fill="#D9EBF1" stroke="#246280" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M23 274 Q115 264 198 278 Q281 255 365 273 Q423 286 471 273" fill="none" stroke="#86BED2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M136 267 Q145 295 135 344 M358 264 Q367 293 365 344" fill="none" stroke="#246280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="400" cy="311" rx="23" ry="8" fill="#A2C8D8" stroke="#246280" stroke-width="2" />
+<ellipse cx="85" cy="311" rx="19" ry="8" fill="#A2C8D8" stroke="#246280" stroke-width="2" />
+<g transform="translate(239 195)">
+<path d="M-38 112 V35 Q-38 24 -42 14 Q-47 1 -38 -7 Q-33 -12 -25 -9 L-13 1 Q-8 5 -12 12 Q-17 21 -24 23 L-24 112Z" fill="#86BED2" stroke="#246280" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M33 112 V42 Q33 28 40 17 Q47 8 40 0 Q35 -5 28 -4 L15 2 Q8 6 11 13 Q16 23 21 25 L21 112Z" fill="#86BED2" stroke="#246280" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M239 151 V178" fill="none" stroke="#9B4947" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<path d="M228 163 L250 180 M250 163 L228 180" fill="none" stroke="#9B4947" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M146 65 L184 92 Q193 98 201 93 L233 72 L242 85 L212 105 Q205 110 211 122 L233 148 L220 159 L195 128 Q186 116 174 114 L136 80Z" fill="#E3CFED" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(257 88) scale(1)">
+<path d="M-34 2 C-39 -14 -23 -25 -11 -20 Q-2 -20 3 -10 Q10 -2 6 7 Q3 19 -9 23 Q-24 24 -34 2Z" fill="#F8D889" stroke="#986300" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-2 -8 Q9 -19 21 -16 Q39 -10 36 6 Q33 23 18 25 Q9 25 5 16 Q2 9 -2 8Z" fill="#EFBE62" stroke="#986300" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="247" y="37" text-anchor="middle" fill="#173343" font-size="31" font-weight="700">VEGF is captured</text>
+<path d="M333 104 L293 95" fill="none" stroke="#425763" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="340" y="111" text-anchor="start" fill="#986300" font-size="24">VEGF-A</text>
+<path d="M121 130 L150 95" fill="none" stroke="#425763" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="32" y="151" text-anchor="start" fill="#60407A" font-size="24">Bevacizumab</text>
+<path d="M320 225 L274 231" fill="none" stroke="#425763" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="326" y="219" text-anchor="start" fill="#246280" font-size="23">VEGF receptor</text>
+<text x="248" y="330" text-anchor="middle" fill="#246280" font-size="24" font-weight="700">Endothelium</text>
+<text x="248" y="386" text-anchor="middle" fill="#9B4947" font-size="26" font-weight="700">Receptor stays unbound</text>
+</g>
+</g>
+</svg>

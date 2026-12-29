@@ -1,10 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1111" height="322" viewBox="41 164 1111 322">
+<svg xmlns="http://www.w3.org/2000/svg" width="1111" height="339" viewBox="41 164 1111 339">
 <title>Stages of apoptosis</title><desc>Schematic progression through chromatin condensation, membrane blebbing, nuclear breakdown, and membrane-bound apoptotic fragments.</desc>
-<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#34364a"/></marker></defs>
-<style>text{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#25263a} .head{font-size:30px;font-weight:700} .label{font-size:25px} .small{font-size:21px} .line{stroke:#34364a;stroke-width:4;fill:none;marker-end:url(#arrow)} .thin{stroke:#34364a;stroke-width:3;fill:none}</style>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#34364a"/></marker>
+<g id="chromatin-fragment-a">
+<path d="M-17 -5 C-22 -15 -9 -20 2 -17 C14 -15 17 -7 12 0 C5 5 7 11 -2 15 C-13 19 -20 8 -17 -5Z" fill="#5d426f" stroke="#5d426f" stroke-width="3"/>
+<path d="M-10 -3 Q-4 -11 5 -8 M-8 8 Q-2 7 2 2" fill="none" stroke="#dfcbe8" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g id="chromatin-fragment-b">
+<path d="M-13 -5 C-6 -11 -4 -16 5 -13 C13 -11 17 -4 15 3 C13 10 5 15 -3 13 C-12 10 -17 2 -13 -5Z" fill="#5d426f" stroke="#5d426f" stroke-width="3"/>
+<path d="M-5 4 Q1 2 6 -5" fill="none" stroke="#dfcbe8" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g id="chromatin-fragment-c">
+<path d="M-13 -1 Q-16 -9 -6 -11 Q0 -12 5 -8 C17 -8 17 3 10 8 C1 15 -11 9 -13 -1Z" fill="#5d426f" stroke="#5d426f" stroke-width="3"/>
+<path d="M-6 -2 Q-2 4 5 3" fill="none" stroke="#dfcbe8" stroke-width="3" stroke-linecap="round"/>
+</g>
 
-<g id="stage-1"><circle cx="140" cy="260" r="83" fill="#ead6f0" stroke="#78628d" stroke-width="5"/><circle cx="140" cy="260" r="42" fill="#c4a6d5" stroke="#675277" stroke-width="4"/><path d="M118 255q20-22 46 3m-48 18q31 14 52-8" class="thin"/><text x="50" y="405" class="head">1. Chromatin</text><text x="85" y="440" class="label">condenses</text></g>
-<path d="M235 260H335" class="line"/><g id="stage-2"><path d="M370 260c0-70 38-88 72-60 35-34 78-10 78 34 50-7 63 47 30 78 24 42-18 75-55 59-37 36-84 17-92-17-46 15-80-30-55-62-22-8-21-22 22-32Z" fill="#ead6f0" stroke="#78628d" stroke-width="5"/><circle cx="450" cy="260" r="37" fill="#c4a6d5" stroke="#675277" stroke-width="4"/><path d="M426 257q23-17 46 4m-42 16q28 9 44-6" class="thin"/><text x="365" y="405" class="head">2. Membrane</text><text x="390" y="440" class="label">blebbing</text></g>
-<path d="M555 260H655" class="line"/><g id="stage-3"><path d="M690 260c0-72 95-90 130-50 46-20 96 22 77 69 23 46-28 87-72 62-43 31-107 3-101-42-25-6-34-24-34-39Z" fill="#ead6f0" stroke="#78628d" stroke-width="5"/><circle cx="775" cy="260" r="29" fill="#c4a6d5" stroke="#675277" stroke-width="4"/><path d="M758 250l34 20m-34 0 34-20" stroke="#675277" stroke-width="4"/><text x="675" y="405" class="head">3. Nucleus breaks</text><text x="720" y="440" class="label">down</text></g>
-<path d="M875 260H965" class="line"/><g id="stage-4"><circle cx="1015" cy="238" r="35" fill="#d8bee4" stroke="#78628d" stroke-width="4"/><circle cx="1080" cy="280" r="25" fill="#d8bee4" stroke="#78628d" stroke-width="4"/><circle cx="995" cy="310" r="20" fill="#d8bee4" stroke="#78628d" stroke-width="4"/><circle cx="1122" cy="220" r="18" fill="#d8bee4" stroke="#78628d" stroke-width="4"/><text x="950" y="405" class="head">4. Fragments</text><text x="958" y="440" class="label">stay membrane-</text><text x="958" y="475" class="label">bound</text></g>
+<g id="diffuse-chromatin" fill="none" stroke="#80658d" stroke-width="2.8" stroke-linecap="round">
+<path d="M-12 -16 C-10 -20 -7 -24 -5 -19 S-8 -10 -4 -10 S2 -15 3 -20"/>
+<path d="M-23 -12 C-27 -3 -18 -5 -16 0 S-22 10 -17 14"/>
+<path d="M-13 -10 C-15 -4 -11 0 -7 0 S-5 8 -9 11 S-12 20 -6 22"/>
+<path d="M9 -19 C6 -15 9 -11 14 -13 S21 -9 21 -4"/>
+<path d="M4 -11 C8 -8 4 -4 7 0 S20 -3 21 4 S17 12 11 10 S2 10 2 16"/>
+<path d="M-4 24 C1 25 4 20 8 21 S15 21 16 17"/>
+<path d="M-16 19l1 1 M-1 5l1 1 M6 -23l2 1 M22 10l-1 2"/>
+</g>
+<g id="condensed-chromatin" fill="#5d426f">
+<path d="M-31 -5 C-31 -19 -20 -30 -6 -32 C0 -33 3 -31 -1 -27 C-5 -23 -11 -23 -14 -16 C-18 -9 -17 -3 -23 1 C-28 5 -31 1 -31 -5Z"/>
+<path d="M12 -28 C24 -25 31 -16 32 -4 C33 4 28 10 23 5 C19 2 22 -5 18 -8 C15 -11 10 -10 9 -16 C8 -20 7 -25 12 -28Z"/>
+<path d="M-22 16 C-18 11 -11 17 -5 21 C2 25 8 20 14 18 C20 16 23 20 19 25 C11 34 -1 35 -13 30 C-20 28 -26 22 -22 16Z"/>
+</g>
+</defs>
+<style>text{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#25263a;text-anchor:middle} .number{font-size:32px;font-weight:700} .head{font-size:50px;font-weight:700} .label{font-size:48px} .line{stroke:#34364a;stroke-width:4;fill:none;marker-end:url(#arrow)} .thin{stroke:#34364a;stroke-width:3;fill:none}</style>
+
+<g id="stage-1"><g transform="translate(172 255) scale(1.01) translate(-140 -260)"><circle cx="140" cy="260" r="83" fill="#ead6f0" stroke="#78628d" stroke-width="5"/>
+<g id="condensing-nucleus" transform="translate(140 260)">
+<circle r="51" fill="#f3e8f6" stroke="#675277" stroke-width="4"/>
+<use href="#diffuse-chromatin" transform="scale(1.56)"/>
+<path d="M-38 -23 C-34 -33 -25 -40 -15 -43 C-10 -44 -8 -41 -12 -37 C-17 -32 -25 -29 -28 -24
+ C-31 -18 -39 -16 -38 -23Z" fill="#5d426f"/>
+</g>
+</g><text x="65" y="205" class="number">1.</text><text x="172" y="391" class="head">Chromatin</text><text x="172" y="438" class="label">condenses</text></g>
+<path d="M269 255H333" class="line"/><g id="stage-2"><g transform="translate(450 257) scale(0.83) translate(-451 -282)"><path d="M370 260c0-70 38-88 72-60 35-34 78-10 78 34 50-7 63 47 30 78 24 42-18 75-55 59-37 36-84 17-92-17-46 15-80-30-55-62-22-8-21-22 22-32Z" fill="#ead6f0" stroke="#78628d" stroke-width="5"/>
+<g id="compact-nucleus" transform="translate(450 260)">
+<circle r="37" fill="#f3e8f6" stroke="#675277" stroke-width="4"/>
+<use href="#condensed-chromatin" transform="scale(1.01)"/>
+</g>
+</g><text x="340" y="205" class="number">2.</text><text x="450" y="391" class="head">Membrane</text><text x="450" y="438" class="label">blebbing</text></g>
+<path d="M558 255H608" class="line"/><g id="stage-3"><g transform="translate(725 252) scale(0.93) translate(-797 -268)"><path d="M690 260c0-72 95-90 130-50 46-20 96 22 77 69 23 46-28 87-72 62-43 31-107 3-101-42-25-6-34-24-34-39Z" fill="#ead6f0" stroke="#78628d" stroke-width="5"/>
+<use href="#chromatin-fragment-a" transform="translate(759 245)"/>
+<use href="#chromatin-fragment-b" transform="translate(803 257)"/>
+<use href="#chromatin-fragment-c" transform="translate(767 288)"/>
+</g><text x="616" y="205" class="number">3.</text><text x="710" y="391" class="head">Nucleus</text><text x="710" y="438" class="label">breaks down</text></g>
+<path d="M844 255H907" class="line"/><g id="stage-4"><g transform="translate(1015 253) scale(1.07) translate(-1057 -266)"><circle cx="1015" cy="238" r="35" fill="#d8bee4" stroke="#78628d" stroke-width="4"/><circle cx="1080" cy="280" r="25" fill="#d8bee4" stroke="#78628d" stroke-width="4"/><circle cx="995" cy="310" r="20" fill="#d8bee4" stroke="#78628d" stroke-width="4"/><circle cx="1122" cy="220" r="18" fill="#d8bee4" stroke="#78628d" stroke-width="4"/>
+<use href="#chromatin-fragment-a" transform="translate(1015 238) scale(1.06)"/>
+<use href="#chromatin-fragment-b" transform="translate(1080 280) scale(0.95)"/>
+<use href="#chromatin-fragment-c" transform="translate(995 310) scale(0.85)"/>
+</g><text x="899" y="205" class="number">4.</text><text x="997" y="391" class="head">Fragments</text><text x="997" y="438" class="label">stay sealed</text><text x="997" y="484" class="label">by membrane</text></g>
 </svg>

@@ -259,7 +259,7 @@ OpenStax, _Biology 2e_, Fig. 4.11. CC BY-NC-SA 4.0. Access for free at [openstax
 
 @body
 
-![A labeled nucleus with a nucleolus, chromatin, and envelope, alongside enlarged views of the nuclear boundary.](assets/lect06d-cells_3-organelles/nucleus-overview.drawn.svg)
+![A cell section and a magnified nucleus showing chromatin, the nucleolus, and a pore in the double nuclear envelope. The outer membrane continues into rough ER.](assets/lect06d-cells_3-organelles/nucleus-overview.drawn.svg)
 
 
 === layout: section
@@ -286,7 +286,7 @@ OpenStax, _Biology 2e_, Fig. 4.11. CC BY-NC-SA 4.0. Access for free at [openstax
 
 @left
 
-![Nucleus and nuclear-envelope overview](assets/lect06d-cells_3-organelles/nucleus-overview.drawn.svg)
+![A cell section beside an enlargement labeling the nuclear envelope, a pore, chromatin, and the nucleolus.](assets/lect06d-cells_3-organelles/nucleus-overview.drawn.svg)
 
 @right
 
@@ -356,7 +356,7 @@ Use the next slides to find the pore complex and the nuclear lamina. This origin
 
 @body
 
-![A yellow nucleus sits behind a circular enlargement of the pore, with numbered structures around the central passage.](assets/lect06d-cells_3-organelles/nucleus-overview.drawn.svg)
+![In the magnified nucleus, a labeled pore crosses both membranes of the nuclear envelope.](assets/lect06d-cells_3-organelles/nucleus-overview.drawn.svg)
 
 
 === layout: section
@@ -374,7 +374,7 @@ Use the next slides to find the pore complex and the nuclear lamina. This origin
 
 @right
 
-![A cutaway spherical nucleus reveals a green mesh lining its inner surface and small openings through the boundary.](assets/lect06d-cells_3-organelles/nuclear-envelope.drawn.svg)
+![Cross-section of the nuclear envelope. The nuclear lamina lines the inner membrane on the nucleoplasmic side, beside a pore that crosses both membranes.](assets/lect06d-cells_3-organelles/nuclear-envelope.drawn.svg)
 
 
 === layout: section
@@ -657,13 +657,13 @@ Ke Li et al., PLOS ONE (2018), Figs. 5A and 3A, https://doi.org/10.1371/journal.
 
 === layout: gallery
 
-# *Find the Golgi stacks (g) in the rough ER micrograph*
+# *Find curved Golgi stacks below RER*
 
 @gallery
 
-![Course schematic of rough ER with attached ribosomes and smooth ER without them.](assets/lect06d-cells_3-organelles/rough-smooth-er.drawn.svg)
-
 ![Rough ER and Golgi stacks labeled g in an electron micrograph with a 1 micrometer scale bar.](assets/lect06d-cells_3-organelles/ccorg43-rer.png)
+
+![Course schematic of rough ER with attached ribosomes and smooth ER without them.](assets/lect06d-cells_3-organelles/rough-smooth-er.drawn.svg)
 
 ![Smooth ER tubules in an electron micrograph with a 2 micrometer scale bar.](assets/lect06d-cells_3-organelles/ccorg43-ser.png)
 
@@ -676,13 +676,20 @@ Ke Li et al., PLOS ONE (2018), Figs. 5A and 3A, https://doi.org/10.1371/journal.
 # The Golgi Complex
 
 
-=== layout: one-panel
+=== layout: big-image
 
-# *The Golgi Complex*
+@image
 
-@body
+![Electron micrograph of Golgi stacks below RER. A red outline encloses two arrows labeled g. The scale bar is 1 micrometer.](assets/lect06d-cells_3-organelles/ccorg48-golgi.png)
 
-![Golgi stacks labelled g in an electron micrograph, with a one micrometer scale bar](assets/lect06d-cells_3-organelles/ccorg48-golgi.png)
+{color=red}
+outline: 7 32 34 23
+
+@caption
+
+*The Golgi complex*
+
+The two *g* arrows mark the Golgi stacks below RER.
 
 @citation
 

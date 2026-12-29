@@ -5,7 +5,7 @@
 <marker id="kinase" viewBox="0 0 12 12" markerWidth="16" markerHeight="16" refX="10" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#003366"/></marker>
 <marker id="phosphatase" viewBox="0 0 12 12" markerWidth="16" markerHeight="16" refX="10" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#004D3E"/></marker>
 </defs>
-<g font-family="Atkinson Hyperlegible Next,Arial,sans-serif">
+<g font-family="Atkinson Hyperlegible Next,Atkinson Hyperlegible Next, Atkinson Hyperlegible, sans-serif">
 <path d="M280 197Q317 103 405 103H702Q789 103 820 190" fill="none" stroke="#003366" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#kinase)"/>
 <path d="M820 252Q782 341 697 341H409Q317 341 280 254" fill="none" stroke="#004D3E" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#phosphatase)"/>
 <path d="M405 54V94" fill="none" stroke="#003366" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#kinase)"/>

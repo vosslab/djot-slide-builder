@@ -1,1 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="782" height="495" viewBox="59 19 782 495"><title>Four ABO red-cell antigen patterns</title><desc>Original table-like figure distinguishes only red-cell surface A and B antigens and explicitly excludes plasma and Rh.</desc><style>text{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#19324a}.small{font-size:20px}.label{font-size:24px;font-weight:600}.title{font-size:28px;font-weight:700}.mem{fill:#d9edf5;stroke:#236b88;stroke-width:2}.head{fill:#e7a941;stroke:#754d15;stroke-width:2}.tail{stroke:#795323;stroke-width:5;stroke-linecap:round}.prot{fill:#bd6573;stroke:#693641;stroke-width:3}.outer{fill:#dceff3}.inner{fill:#fff2d9}.arrow{stroke:#316c88;stroke-width:4;fill:none;marker-end:url(#a)}.line{stroke:#405b6d;stroke-width:3;fill:none}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#316c88" /></marker></defs><rect x="70" y="115" width="760" height="72" rx="10" fill="#f4f7f7" stroke="#9cb5bf" stroke-width="2" /><text class="title" x="100" y="160">Type A</text><circle cx="350" cy="151" r="24" fill="#d88982" stroke="#7b3736" stroke-width="2" /><path d="M350 127l-8-15 10-12 11 11" stroke="#285e97" stroke-width="6" fill="none" /><text class="label" x="470" y="159">A: yes</text><text class="label" x="650" y="159">B: no</text><rect x="70" y="205" width="760" height="72" rx="10" fill="#f4f7f7" stroke="#9cb5bf" stroke-width="2" /><text class="title" x="100" y="250">Type B</text><circle cx="350" cy="241" r="24" fill="#d88982" stroke="#7b3736" stroke-width="2" /><path d="M370 230l10-14 13 5 1 13" stroke="#598a49" stroke-width="6" fill="none" /><text class="label" x="470" y="249">A: no</text><text class="label" x="650" y="249">B: yes</text><rect x="70" y="295" width="760" height="72" rx="10" fill="#f4f7f7" stroke="#9cb5bf" stroke-width="2" /><text class="title" x="100" y="340">Type AB</text><circle cx="350" cy="331" r="24" fill="#d88982" stroke="#7b3736" stroke-width="2" /><path d="M350 307l-8-15 10-12 11 11" stroke="#285e97" stroke-width="6" fill="none" /><path d="M370 320l10-14 13 5 1 13" stroke="#598a49" stroke-width="6" fill="none" /><text class="label" x="470" y="339">A: yes</text><text class="label" x="650" y="339">B: yes</text><rect x="70" y="385" width="760" height="72" rx="10" fill="#f4f7f7" stroke="#9cb5bf" stroke-width="2" /><text class="title" x="100" y="430">Type O</text><circle cx="350" cy="421" r="24" fill="#d88982" stroke="#7b3736" stroke-width="2" /><text class="label" x="470" y="429">A: no</text><text class="label" x="650" y="429">B: no</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="965" height="362" viewBox="0 0 965 362" role="img" aria-labelledby="title desc">
+<title id="title">Four ABO red-cell antigen and plasma antibody patterns</title>
+<desc id="desc">The four ABO groups have different red-cell antigens and plasma antibodies. A carries A and anti-B, B carries B and anti-A, AB carries both antigens and neither antibody, and O carries neither antigen and both antibodies.</desc>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="94" y="35" text-anchor="start" font-size="25" font-weight="700" fill="#19354a">Type</text>
+<text x="399" y="35" text-anchor="middle" font-size="26" font-weight="700" fill="#19354a">Antigens on red cells</text>
+<text x="763" y="35" text-anchor="middle" font-size="26" font-weight="700" fill="#19354a">Antibodies in plasma</text>
+<rect x="15" y="56" width="933" height="66" rx="10" fill="#eff5f6" stroke="none" stroke-width="2"/>
+<text x="94" y="94" text-anchor="start" font-size="30" font-weight="700" fill="#19354a">A</text>
+<g transform="translate(311 87) scale(.43)">
+<g transform="translate(0 0)">
+<path d="M -65 -3 C -63 -34 -23 -45 12 -43 C 43 -41 68 -25 66 0 C 65 24 40 38 9 43 C -24 47 -66 25 -65 -3 Z" fill="#df8890" stroke="#7c3543" stroke-width="3.5"/>
+<path d="M -42 2 C -38 -13 -17 -19 3 -20 C 24 -21 44 -11 43 2 C 42 15 19 19 0 19 C -20 18 -44 14 -42 2 Z" fill="#ae5362" stroke="none" stroke-width="3"/>
+<path d="M -49 -19 C -32 -34 -5 -36 18 -34" fill="none" stroke="#f5bab9" stroke-width="5"/>
+<path d="M -29 21 C -3 31 33 22 45 11" fill="none" stroke="#eea0a5" stroke-width="4"/>
+<g transform="translate(-64 -9) rotate(-75)">
+<path d="M 0 0 v -11" fill="none" stroke="#205e88" stroke-width="3"/>
+<path d="M 0 -22 l 6 6 l -6 6 l -6 -6 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+</g>
+<g transform="translate(-29 -37) rotate(-24)">
+<path d="M 0 0 v -11" fill="none" stroke="#205e88" stroke-width="3"/>
+<path d="M 0 -22 l 6 6 l -6 6 l -6 -6 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+</g>
+<g transform="translate(24 -39) rotate(22)">
+<path d="M 0 0 v -11" fill="none" stroke="#205e88" stroke-width="3"/>
+<path d="M 0 -22 l 6 6 l -6 6 l -6 -6 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+</g>
+<g transform="translate(60 -15) rotate(65)">
+<path d="M 0 0 v -11" fill="none" stroke="#205e88" stroke-width="3"/>
+<path d="M 0 -22 l 6 6 l -6 6 l -6 -6 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+</g>
+<g transform="translate(49 27) rotate(125)">
+<path d="M 0 0 v -11" fill="none" stroke="#205e88" stroke-width="3"/>
+<path d="M 0 -22 l 6 6 l -6 6 l -6 -6 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+</g>
+<g transform="translate(-35 31) rotate(220)">
+<path d="M 0 0 v -11" fill="none" stroke="#205e88" stroke-width="3"/>
+<path d="M 0 -22 l 6 6 l -6 6 l -6 -6 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+</g>
+</g>
+</g>
+<text x="371" y="94" text-anchor="start" font-size="25" font-weight="600" fill="#19354a">A</text>
+<g transform="translate(646 86) scale(0.68)">
+<path d="M 0 16 L 0 -1 L -12 -13 M 0 -1 L 12 -13" fill="none" stroke="#305c45" stroke-width="4.5"/>
+<path d="M -14 -16 l 4 4 M 14 -16 l -4 4" fill="none" stroke="#305c45" stroke-width="7"/>
+</g>
+<text x="718" y="94" text-anchor="start" font-size="25" font-weight="600" fill="#19354a">anti-B</text>
+<rect x="15" y="133" width="933" height="66" rx="10" fill="#eff5f6" stroke="none" stroke-width="2"/>
+<text x="94" y="171" text-anchor="start" font-size="30" font-weight="700" fill="#19354a">B</text>
+<g transform="translate(311 164) scale(.43)">
+<g transform="translate(0 0)">
+<path d="M -65 -3 C -63 -34 -23 -45 12 -43 C 43 -41 68 -25 66 0 C 65 24 40 38 9 43 C -24 47 -66 25 -65 -3 Z" fill="#df8890" stroke="#7c3543" stroke-width="3.5"/>
+<path d="M -42 2 C -38 -13 -17 -19 3 -20 C 24 -21 44 -11 43 2 C 42 15 19 19 0 19 C -20 18 -44 14 -42 2 Z" fill="#ae5362" stroke="none" stroke-width="3"/>
+<path d="M -49 -19 C -32 -34 -5 -36 18 -34" fill="none" stroke="#f5bab9" stroke-width="5"/>
+<path d="M -29 21 C -3 31 33 22 45 11" fill="none" stroke="#eea0a5" stroke-width="4"/>
+<g transform="translate(-64 -9) rotate(-75)">
+<path d="M 0 0 v -11" fill="none" stroke="#305c45" stroke-width="3"/>
+<rect x="-5" y="-21" width="10" height="10" rx="1" fill="#afd5a8" stroke="#305c45" stroke-width="2"/>
+</g>
+<g transform="translate(-29 -37) rotate(-24)">
+<path d="M 0 0 v -11" fill="none" stroke="#305c45" stroke-width="3"/>
+<rect x="-5" y="-21" width="10" height="10" rx="1" fill="#afd5a8" stroke="#305c45" stroke-width="2"/>
+</g>
+<g transform="translate(24 -39) rotate(22)">
+<path d="M 0 0 v -11" fill="none" stroke="#305c45" stroke-width="3"/>
+<rect x="-5" y="-21" width="10" height="10" rx="1" fill="#afd5a8" stroke="#305c45" stroke-width="2"/>
+</g>
+<g transform="translate(60 -15) rotate(65)">
+<path d="M 0 0 v -11" fill="none" stroke="#305c45" stroke-width="3"/>
+<rect x="-5" y="-21" width="10" height="10" rx="1" fill="#afd5a8" stroke="#305c45" stroke-width="2"/>
+</g>
+<g transform="translate(49 27) rotate(125)">
+<path d="M 0 0 v -11" fill="none" stroke="#305c45" stroke-width="3"/>
+<rect x="-5" y="-21" width="10" height="10" rx="1" fill="#afd5a8" stroke="#305c45" stroke-width="2"/>
+</g>
+<g transform="translate(-35 31) rotate(220)">
+<path d="M 0 0 v -11" fill="none" stroke="#305c45" stroke-width="3"/>
+<rect x="-5" y="-21" width="10" height="10" rx="1" fill="#afd5a8" stroke="#305c45" stroke-width="2"/>
+</g>
+</g>
+</g>
+<text x="371" y="171" text-anchor="start" font-size="25" font-weight="600" fill="#19354a">B</text>
+<g transform="translate(646 163) scale(0.68)">
+<path d="M 0 16 L 0 -1 L -12 -13 M 0 -1 L 12 -13" fill="none" stroke="#205e88" stroke-width="4.5"/>
+<path d="M -14 -16 l 4 4 M 14 -16 l -4 4" fill="none" stroke="#205e88" stroke-width="7"/>
+</g>
+<text x="718" y="171" text-anchor="start" font-size="25" font-weight="600" fill="#19354a">anti-A</text>
+<rect x="15" y="210" width="933" height="66" rx="10" fill="#eff5f6" stroke="none" stroke-width="2"/>
+<text x="94" y="248" text-anchor="start" font-size="30" font-weight="700" fill="#19354a">AB</text>
+<g transform="translate(311 241) scale(.43)">
+<g transform="translate(0 0)">
+<path d="M -65 -3 C -63 -34 -23 -45 12 -43 C 43 -41 68 -25 66 0 C 65 24 40 38 9 43 C -24 47 -66 25 -65 -3 Z" fill="#df8890" stroke="#7c3543" stroke-width="3.5"/>
+<path d="M -42 2 C -38 -13 -17 -19 3 -20 C 24 -21 44 -11 43 2 C 42 15 19 19 0 19 C -20 18 -44 14 -42 2 Z" fill="#ae5362" stroke="none" stroke-width="3"/>
+<path d="M -49 -19 C -32 -34 -5 -36 18 -34" fill="none" stroke="#f5bab9" stroke-width="5"/>
+<path d="M -29 21 C -3 31 33 22 45 11" fill="none" stroke="#eea0a5" stroke-width="4"/>
+<g transform="translate(-64 -9) rotate(-75)">
+<path d="M 0 0 v -11" fill="none" stroke="#205e88" stroke-width="3"/>
+<path d="M 0 -22 l 6 6 l -6 6 l -6 -6 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+</g>
+<g transform="translate(-29 -37) rotate(-24)">
+<path d="M 0 0 v -11" fill="none" stroke="#305c45" stroke-width="3"/>
+<rect x="-5" y="-21" width="10" height="10" rx="1" fill="#afd5a8" stroke="#305c45" stroke-width="2"/>
+</g>
+<g transform="translate(24 -39) rotate(22)">
+<path d="M 0 0 v -11" fill="none" stroke="#205e88" stroke-width="3"/>
+<path d="M 0 -22 l 6 6 l -6 6 l -6 -6 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+</g>
+<g transform="translate(60 -15) rotate(65)">
+<path d="M 0 0 v -11" fill="none" stroke="#305c45" stroke-width="3"/>
+<rect x="-5" y="-21" width="10" height="10" rx="1" fill="#afd5a8" stroke="#305c45" stroke-width="2"/>
+</g>
+<g transform="translate(49 27) rotate(125)">
+<path d="M 0 0 v -11" fill="none" stroke="#205e88" stroke-width="3"/>
+<path d="M 0 -22 l 6 6 l -6 6 l -6 -6 Z" fill="#d4ebf7" stroke="#205e88" stroke-width="2.8"/>
+</g>
+<g transform="translate(-35 31) rotate(220)">
+<path d="M 0 0 v -11" fill="none" stroke="#305c45" stroke-width="3"/>
+<rect x="-5" y="-21" width="10" height="10" rx="1" fill="#afd5a8" stroke="#305c45" stroke-width="2"/>
+</g>
+</g>
+</g>
+<text x="371" y="248" text-anchor="start" font-size="25" font-weight="600" fill="#19354a">A and B</text>
+<text x="718" y="248" text-anchor="start" font-size="25" font-weight="600" fill="#19354a">Neither</text>
+<rect x="15" y="287" width="933" height="66" rx="10" fill="#eff5f6" stroke="none" stroke-width="2"/>
+<text x="94" y="325" text-anchor="start" font-size="30" font-weight="700" fill="#19354a">O</text>
+<g transform="translate(311 318) scale(.43)">
+<g transform="translate(0 0)">
+<path d="M -65 -3 C -63 -34 -23 -45 12 -43 C 43 -41 68 -25 66 0 C 65 24 40 38 9 43 C -24 47 -66 25 -65 -3 Z" fill="#df8890" stroke="#7c3543" stroke-width="3.5"/>
+<path d="M -42 2 C -38 -13 -17 -19 3 -20 C 24 -21 44 -11 43 2 C 42 15 19 19 0 19 C -20 18 -44 14 -42 2 Z" fill="#ae5362" stroke="none" stroke-width="3"/>
+<path d="M -49 -19 C -32 -34 -5 -36 18 -34" fill="none" stroke="#f5bab9" stroke-width="5"/>
+<path d="M -29 21 C -3 31 33 22 45 11" fill="none" stroke="#eea0a5" stroke-width="4"/>
+</g>
+</g>
+<text x="371" y="325" text-anchor="start" font-size="25" font-weight="600" fill="#19354a">Neither</text>
+<g transform="translate(646 317) scale(0.68)">
+<path d="M 0 16 L 0 -1 L -12 -13 M 0 -1 L 12 -13" fill="none" stroke="#205e88" stroke-width="4.5"/>
+<path d="M -14 -16 l 4 4 M 14 -16 l -4 4" fill="none" stroke="#205e88" stroke-width="7"/>
+</g>
+<g transform="translate(674 317) scale(0.68)">
+<path d="M 0 16 L 0 -1 L -12 -13 M 0 -1 L 12 -13" fill="none" stroke="#305c45" stroke-width="4.5"/>
+<path d="M -14 -16 l 4 4 M 14 -16 l -4 4" fill="none" stroke="#305c45" stroke-width="7"/>
+</g>
+<text x="718" y="325" text-anchor="start" font-size="25" font-weight="600" fill="#19354a">anti-A and anti-B</text>
+</g>
+</svg>

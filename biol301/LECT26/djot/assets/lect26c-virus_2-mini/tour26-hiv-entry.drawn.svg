@@ -1,31 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650" role="img" aria-labelledby="title desc">
-  <title id="title">HIV surface glycoprotein and host receptors</title>
-  <desc id="desc">A conceptual HIV particle with envelope spikes approaches a host-cell membrane. One gp120 spike contacts CD4 and a co-receptor.</desc>
-  <defs>
-    <style>
-      .label { font:700 28px 'Atkinson Hyperlegible Next', sans-serif; fill:#172a3a; }
-      .small { font:400 24px 'Atkinson Hyperlegible Next', sans-serif; fill:#172a3a; }
-      .leader { fill:none; stroke:#263b4d; stroke-width:4; }
-    </style>
-  </defs>
-  <path d="M0 500 C150 472 270 512 400 492 S650 475 800 500 S1000 480 1100 500 L1100 650 L0 650 Z" fill="#dcecf5" stroke="#41687e" stroke-width="6"/>
-  <path d="M0 500 C150 472 270 512 400 492 S650 475 800 500 S1000 480 1100 500" fill="none" stroke="#41687e" stroke-width="10"/>
-  <circle cx="370" cy="270" r="150" fill="#f5f8f9" stroke="#38627b" stroke-width="14"/>
-  <circle cx="370" cy="270" r="119" fill="#d4e8ed" stroke="#6a899b" stroke-width="6"/>
-  <path d="M370 151 L370 190 M467 187 L443 213 M489 283 L457 279 M421 378 L402 347 M314 381 L329 346 M251 293 L284 288 M274 193 L299 215" stroke="#3a6076" stroke-width="13" stroke-linecap="round"/>
-  <circle cx="370" cy="270" r="47" fill="#dca358" stroke="#8c5c2a" stroke-width="5"/>
-  <circle cx="505" cy="284" r="20" fill="#dca358" stroke="#8c5c2a" stroke-width="5"/>
-  <path d="M505 284 C535 326 552 357 565 408 M505 284 C563 321 606 355 622 408" fill="none" stroke="#dca358" stroke-width="9" stroke-linecap="round"/>
-  <path d="M565 500 V455 Q565 430 585 420 Q605 430 605 455 V500" fill="#61a8bd" stroke="#234f65" stroke-width="5"/>
-  <path d="M622 500 V455 Q622 430 642 420 Q662 430 662 455 V500" fill="#78b9c8" stroke="#234f65" stroke-width="5"/>
-  <path class="leader" d="M287 92 L223 40 H95"/>
-  <text class="label" x="30" y="36">HIV envelope</text>
-  <path class="leader" d="M505 284 L552 120 H590"/>
-  <text class="label" x="600" y="107">gp120</text>
-  <path class="leader" d="M585 430 L635 314 H708"/>
-  <text class="label" x="720" y="322">CD4</text>
-  <path class="leader" d="M642 430 L745 414 H880"/>
-  <text class="label" x="891" y="423">co-receptor</text>
-  <text class="small" x="35" y="566">HIV particle</text>
-  <text class="small" x="726" y="566">host-cell surface</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="796" height="502" viewBox="0 0 796 502" role="img" aria-labelledby="title desc">
+<title id="title">HIV surface glycoprotein and host receptors</title>
+<desc id="desc">Schematic HIV virion next to a host-cell membrane. The viral envelope surrounds a conical capsid. A surface gp120 touches CD4 and the co-receptor on the host cell.</desc>
+<metadata>Original BIOL 301 course illustration.</metadata>
+<style>text{font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#233a42}.name{font-weight:700}</style>
+<defs>
+  <g id="spike" stroke="#76456e" stroke-width="2.8" stroke-linejoin="round">
+    <path d="M0-124v-17" stroke-linecap="round"/>
+    <path d="M-8-142q-3-8 4-12q4-4 9 0q6 5 3 12q-7 6-16 0z" fill="#c68ab0"/>
+  </g>
+</defs>
+<g id="hiv-particle" transform="translate(317 178)">
+  <circle r="126" fill="#eedce8" stroke="#76456e" stroke-width="4"/>
+  <circle r="118" fill="#fcf0f6" stroke="#a77792" stroke-width="2.1"/>
+  <use href="#spike" transform="rotate(-18)"/><use href="#spike" transform="rotate(28)"/>
+  <use href="#spike" transform="rotate(72)"/><use href="#spike" transform="rotate(116)"/>
+  <use href="#spike" transform="rotate(195)"/><use href="#spike" transform="rotate(243)"/>
+  <use href="#spike" transform="rotate(291)"/>
+  <g id="conical-capsid" transform="rotate(-27)" stroke="#486f87" stroke-width="3">
+    <path d="M-54-47Q1-65 53-47L23 57Q1 71-23 57Z" fill="#a1c4d7"/>
+    <ellipse cy="-47" rx="53" ry="18" fill="#d6e9ef"/>
+    <path d="M-44-46Q0-31 44-46M-44-30L-18 53M-14-27L-5 59M14-27L5 59M44-30L18 53"
+          stroke="#6d94a6" fill="none" stroke-width="1.6"/>
+  </g>
+</g>
+<g id="host-cell-surface" stroke="#426d71" stroke-linejoin="round">
+  <path d="M17 382Q164 376 300 383T556 380T780 382V484H17Z" fill="#e4f0ef" stroke-width="2.3"/>
+  <path d="M17 382Q164 376 300 383T556 380T780 382V398Q653 389 556 396T300 399T17 398Z"
+        fill="#a8cbc6" stroke-width="3"/>
+  <path d="M414 405L414 370Q414 357 403 348Q396 342 399 332Q402 325 398 318Q397 307 407 305Q420 306 423 318Q423 327 420 335Q420 341 428 345Q442 355 442 370V404Z"
+        fill="#e4bb62" stroke="#79581e" stroke-width="3"/>
+  <path d="M462 407L463 371Q459 355 445 348Q437 341 438 332Q441 326 448 332Q447 321 456 323Q470 330 475 340Q485 354 497 365L506 377V407Z"
+        fill="#90c2ae" stroke="#376958" stroke-width="3"/>
+</g>
+<path id="contacting-gp120" d="M373 289L384 303Q394 316 402 312Q409 307 417 316L437 332Q444 334 447 329Q448 323 438 317L415 296Q407 287 396 295L383 282Z"
+      fill="#c68ab0" stroke="#76456e" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#364e5c" stroke-width="2">
+  <path d="M207 119L151 100H131"/><path d="M412 304L508 240H525"/>
+  <path d="M413 351H336"/><path d="M497 361L601 340H622"/>
+</g>
+<text x="20" y="80" class="name" font-size="24">HIV</text>
+<text x="20" y="105" class="name" font-size="21">envelope</text>
+<text x="535" y="248" class="name" font-size="24">gp120</text>
+<text x="275" y="359" class="name" font-size="24">CD4</text>
+<text x="632" y="348" class="name" font-size="23">Co-receptor</text>
+<text x="620" y="454" font-size="23">Host cell</text>
 </svg>

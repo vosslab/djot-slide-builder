@@ -492,7 +492,7 @@ $$
 
 @left
 
-![Slide image 17](assets/lect05c-thermo/image_017.drawn.svg)
+![Two Haworth projections show conversion of glucose 1-phosphate to glucose 6-phosphate. The highlighted phosphate moves from the ring carbon 1 to the side-chain carbon 6.](assets/lect05c-thermo/image_017.drawn.svg)
 
 @right
 
@@ -508,7 +508,7 @@ $$
 
 @left
 
-![Slide image 17](assets/lect05c-thermo/image_017.drawn.svg)
+![Two Haworth projections show conversion of glucose 1-phosphate to glucose 6-phosphate. The highlighted phosphate moves from the ring carbon 1 to the side-chain carbon 6.](assets/lect05c-thermo/image_017.drawn.svg)
 
 @right
 
@@ -525,7 +525,7 @@ $$\Delta G^{\circ\prime} = -2.47 \ln K'_{\mathrm{eq}}$$
 
 @left
 
-![Slide image 17](assets/lect05c-thermo/image_017.drawn.svg)
+![Two Haworth projections show conversion of glucose 1-phosphate to glucose 6-phosphate. The highlighted phosphate moves from the ring carbon 1 to the side-chain carbon 6.](assets/lect05c-thermo/image_017.drawn.svg)
 
 @right
 
@@ -544,7 +544,7 @@ $$\Delta G^{\circ\prime} = -2.47 \ln K'_{\mathrm{eq}}$$
 
 @left
 
-![Slide image 17](assets/lect05c-thermo/image_017.drawn.svg)
+![Two Haworth projections show conversion of glucose 1-phosphate to glucose 6-phosphate. The highlighted phosphate moves from the ring carbon 1 to the side-chain carbon 6.](assets/lect05c-thermo/image_017.drawn.svg)
 
 @right
 
@@ -563,7 +563,7 @@ $$\Delta G^{\circ\prime} = -2.47 \ln K'_{\mathrm{eq}}$$
 
 @left
 
-![Slide image 17](assets/lect05c-thermo/image_017.drawn.svg)
+![Two Haworth projections show conversion of glucose 1-phosphate to glucose 6-phosphate. The highlighted phosphate moves from the ring carbon 1 to the side-chain carbon 6.](assets/lect05c-thermo/image_017.drawn.svg)
 
 @right
 
@@ -577,13 +577,13 @@ $$
 K'_{\mathrm{eq}} &= 19\\
 \Delta G^{\circ\prime} &= -2.47 \ln K'_{\mathrm{eq}}\\
 &= -2.47 \ln 19\\
-&\approx -7.27\,\mathrm{kJ}
+&\approx -7.27\,\mathrm{kJ\,mol^{-1}}
 \end{aligned}
 $$
 
 @speaker-notes
 
-The source slide gives the final value as -7.2 kJ; evaluating -2.47 ln(19) gives approximately -7.27 kJ.
+The source slide gives the final value as -7.2 kJ; evaluating -2.47 ln(19) gives approximately -7.27 kJ/mol.
 
 === layout: one-panel
 
@@ -591,9 +591,9 @@ The source slide gives the final value as -7.2 kJ; evaluating -2.47 ln(19) gives
 
 @body
 
-- K'~eq~ = 0.0475, What is &#8710;G&#176;&#697;?
+- For DHAP &#8594; GAP, K&prime;~eq~ = 0.0475. What is &#8710;G&#176;&prime;?
 
-![Slide image 18](assets/lect05c-thermo/image_018.drawn.svg)
+![Triose phosphate isomerase interconverts dihydroxyacetone phosphate and glyceraldehyde 3-phosphate. Both have a terminal phosphate, with the carbonyl on carbon 2 and carbon 1 respectively.](assets/lect05c-thermo/image_018.drawn.svg)
 
 === layout: one-panel
 
@@ -601,16 +601,16 @@ The source slide gives the final value as -7.2 kJ; evaluating -2.47 ln(19) gives
 
 @body
 
-- K'~eq~ = 0.0475, What is &#8710;G&#176;&#697;?
+- For DHAP &#8594; GAP, K&prime;~eq~ = 0.0475. What is &#8710;G&#176;&prime;?
 
 $$
 \begin{aligned}
-\Delta G^{\circ\prime} &= -2.47 \ln K'_{\mathrm{eq}}\\
-&= -2.47 \ln 0.0475 = +7.53\,\mathrm{kJ}
+\Delta G^{\circ\prime} &= -RT \ln K'_{\mathrm{eq}}\\
+&\approx -(2.47\,\mathrm{kJ/mol})\ln 0.0475 \approx +7.53\,\mathrm{kJ/mol}
 \end{aligned}
 $$
 
-![Slide image 18](assets/lect05c-thermo/image_018.drawn.svg)
+![Triose phosphate isomerase interconverts dihydroxyacetone phosphate and glyceraldehyde 3-phosphate. Both have a terminal phosphate, with the carbonyl on carbon 2 and carbon 1 respectively.](assets/lect05c-thermo/image_018.drawn.svg)
 
 === layout: one-panel
 
@@ -618,11 +618,11 @@ $$
 
 @body
 
-- K'~eq~ = 0.0475, What is &#8710;G&#176;&#697;? +7.53 kJ
-- Reaction\: \[DHAP\] &#8594; \[GAP\]
-- In vivo, \[DHAP\] is 200 &#181;M and \[GAP\] is 70 &#181;M, What is &#8710;G&#176;&#697;?
+- For DHAP &#8594; GAP, &#8710;G&#176;&prime; &#8776; +7.53 kJ/mol.
+- In vivo, \[DHAP\] = 200 &#181;M and \[GAP\] = 70 &#181;M.
+- What is &#8710;G at these concentrations?
 
-![Slide image 18](assets/lect05c-thermo/image_018.drawn.svg)
+![Triose phosphate isomerase interconverts dihydroxyacetone phosphate and glyceraldehyde 3-phosphate. Both have a terminal phosphate, with the carbonyl on carbon 2 and carbon 1 respectively.](assets/lect05c-thermo/image_018.drawn.svg)
 
 === layout: one-panel
 
@@ -630,11 +630,11 @@ $$
 
 @body
 
-- In vivo, \[DHAP\] is 200 &#181;M and \[GAP\] is 70 &#181;M, What is &#8710;G&#176;&#697;?
-- K'~eq~ = \[GAP\]/\[DHAP\] = 70/200 = 0.35
-- &#8710;G&#176;&#697; = &#8211;2.47 ln(0.35) = +2.59 kJ
+- Q = \[GAP\]/\[DHAP\] = 70/200 = 0.35
+- &#8710;G = &#8710;G&#176;&prime; + RT ln Q = RT ln(Q/K&prime;~eq~)
+- &#8710;G &#8776; (2.47 kJ/mol) ln(0.35/0.0475) &#8776; +4.93 kJ/mol
 
-![Slide image 18](assets/lect05c-thermo/image_018.drawn.svg)
+![Triose phosphate isomerase interconverts dihydroxyacetone phosphate and glyceraldehyde 3-phosphate. Both have a terminal phosphate, with the carbonyl on carbon 2 and carbon 1 respectively.](assets/lect05c-thermo/image_018.drawn.svg)
 
 === layout: one-panel
 @replaceme

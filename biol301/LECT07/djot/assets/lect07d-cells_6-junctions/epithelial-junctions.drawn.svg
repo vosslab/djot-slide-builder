@@ -1,1 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="455" viewBox="0 55 820 455" role="img" aria-labelledby="t d"><title id="t">Three animal cell junctions in an epithelium</title><desc id="d">Two adjacent epithelial cells show a tight junction near the apical surface, a desmosome connected to intermediate filaments, and a gap junction channel. The extracellular matrix lies basally.</desc><g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#172B3A" stroke-linecap="round" stroke-linejoin="round"><path d="M158 80H662V430H158Z" fill="#EDF4F5" stroke="#547184" stroke-width="4"/><path d="M410 82V430" stroke="#245B78" stroke-width="7"/><path d="M158 84H662" stroke="#477447" stroke-width="10"/><text x="410" y="68" text-anchor="middle" font-size="18" stroke="none">apical side</text><text x="410" y="446" text-anchor="middle" font-size="14" stroke="none">basal side</text><path d="M395 105H425M395 116H425" stroke="#C65B49" stroke-width="8"/><text x="548" y="118" font-size="18" stroke="none">tight junction seals</text><path d="M535 123L425 112" fill="none" stroke="#245B78" stroke-width="2"/><rect x="393" y="224" width="34" height="38" rx="7" fill="#D4B9DF" stroke="#75527F" stroke-width="4"/><g stroke="#A56A33" stroke-width="6" fill="none"><path d="M238 242L290 242L324 211L352 242L390 242"/><path d="M238 256L290 256L324 285L352 256L390 256"/><path d="M430 242L470 242L500 211L535 242L582 242"/><path d="M430 256L470 256L500 285L535 256L582 256"/></g><text x="548" y="210" font-size="18" stroke="none">desmosome anchors</text><path d="M548 217L427 238" fill="none" stroke="#245B78" stroke-width="2"/><rect x="397" y="338" width="26" height="49" rx="11" fill="#D9EEF0" stroke="#2F7892" stroke-width="4"/><path d="M409 345V379" stroke="#2F7892" stroke-width="7"/><text x="548" y="350" font-size="18" stroke="none">gap junction communicates</text><path d="M548 357L424 360" fill="none" stroke="#245B78" stroke-width="2"/><path d="M137 452H683V501H137Z" fill="#E6DCC9" stroke="#A68A62" stroke-width="3"/><text x="410" y="483" text-anchor="middle" font-size="19" stroke="none">extracellular matrix (ECM)</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="559" height="310" viewBox="0 0 559 310" role="img" aria-labelledby="t d">
+  <title id="t">Three animal cell junctions in an epithelium</title>
+  <desc id="d">Two adjacent epithelial cells show a tight junction near the apical surface, a desmosome connected to intermediate filaments, and a gap junction channel. The extracellular matrix lies basally. Schematic.</desc>
+  <g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" fill="#172b3a" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#edf4f5" stroke="#547184" stroke-width="2.5">
+      <path d="M30 50Q30 38 42 38H157Q169 38 169 50V63Q169 70 175 77Q169 87 169 101V257H30Z"/>
+      <path d="M324 50Q324 38 312 38H198Q186 38 186 50V63Q186 70 180 77Q186 87 186 101V257H324Z"/>
+    </g>
+    <text x="177" y="23" text-anchor="middle" font-size="18">Apical surface</text>
+    <path d="M169 74H186M169 81H186" stroke="#af493a" stroke-width="5.5"/>
+    <g fill="none" stroke="#a56a33" stroke-width="4">
+      <path d="M61 121C102 121 109 146 162 146M61 169C102 169 109 155 162 155"/>
+      <path d="M194 146C236 146 245 122 291 122M194 155C236 155 246 172 291 172"/>
+    </g>
+    <path d="M168 142H187M168 151H187M168 160H187" stroke="#75527f" stroke-width="2.5"/>
+    <g fill="#d4b9df" stroke="#75527f" stroke-width="2.4">
+      <rect x="159" y="136" width="11" height="30" rx="3"/>
+      <rect x="185" y="136" width="11" height="30" rx="3"/>
+    </g>
+    <path d="M156 209L169 204L177 207L186 204L199 209V224L186 229L177 226L169 229L156 224Z" fill="#a1d4dc" stroke="#2b697c" stroke-width="2.5"/>
+    <path d="M155 214H200V219H155Z" fill="#edf4f5"/>
+    <path d="M187 77H348M197 151H348M200 216H348" fill="none" stroke="#4d687a" stroke-width="1.5"/>
+    <g font-size="23" font-weight="700">
+      <text x="360" y="84">Tight junction</text>
+      <text x="360" y="158">Desmosome</text>
+      <text x="360" y="223">Gap junction</text>
+    </g>
+    <path d="M30 257H324V298H30Z" fill="#e8ddc7" stroke="#a68a62" stroke-width="2.1"/>
+    <text x="177" y="284" text-anchor="middle" font-size="18">Extracellular matrix (ECM)</text>
+  </g>
+</svg>

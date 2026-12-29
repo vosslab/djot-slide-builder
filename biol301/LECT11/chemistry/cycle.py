@@ -12,6 +12,14 @@ REVIEW = COURSE / 'LECT16/djot/assets/lect16c-chapter_8-11-review'
 BLUE = '#076DAD'
 ORANGE = '#B74300'
 INK = '#333333'
+OXIDATION_SERIES = (
+	('methane', 'Methane', '4(-1)', '-4'),
+	('methanol', 'Methanol', '3(-1) + 1', '-2'),
+	('formaldehyde', 'Formaldehyde', '2(-1) + 2', '0'),
+	('formic-acid', 'Formic acid', '-1 + 1 + 2', '+2'),
+	('carbon-dioxide', 'Carbon dioxide', '2(+2)', '+4'),
+)
+OXIDATION_TITLE = 'Carbon oxidation numbers in five one-carbon molecules'
 
 
 def figure(width: int, height: int, title: str, description: str, content: list[str]) -> str:
@@ -52,14 +60,7 @@ def carbon_oxidation() -> None:
 		label(716, 82, 'O-H is outside the count', 25, anchor='start'),
 		'<path d="M20 105H1060" stroke="#cccccc" stroke-width="2"/>',
 	]
-	molecules = (
-		('methane', 'Methane', '4(-1)', '-4'),
-		('methanol', 'Methanol', '3(-1) + 1', '-2'),
-		('formaldehyde', 'Formaldehyde', '2(-1) + 2', '0'),
-		('formic-acid', 'Formic acid', '-1 + 1 + 2', '+2'),
-		('carbon-dioxide', 'Carbon dioxide', '2(+2)', '+4'),
-	)
-	for index, (key, name, terms, oxidation_number) in enumerate(molecules):
+	for index, (key, name, terms, oxidation_number) in enumerate(OXIDATION_SERIES):
 		x = 108 + 216 * index
 		content.extend([
 			label(x, 147, name, 26),
@@ -81,14 +82,58 @@ def carbon_oxidation() -> None:
 		'Formaldehyde has two C-H bonds and one C=O bond (0). Formic acid has one C-H bond, '
 		'one C-O bond, and one C=O bond (+2). Carbon dioxide has two C=O bonds (+4).'
 	)
-	artwork = figure(1080, 490, 'Carbon oxidation numbers in five one-carbon molecules', description, content)
-	for assets in (GLYCOLYSIS, REVIEW):
-		(assets / 'carbon-oxidation.drawn.svg').write_text(artwork, encoding='ascii', errors='xmlcharrefreplace')
+	artwork = figure(1080, 490, OXIDATION_TITLE, description, content)
+	(GLYCOLYSIS / 'carbon-oxidation.drawn.svg').write_text(artwork, encoding='ascii', errors='xmlcharrefreplace')
+
+
+def review_carbon_oxidation() -> None:
+	"""Compose the wider comparison used in the chapter review."""
+	ink, quiet, blue, orange = '#192c40', '#425c70', '#1d6091', '#874313'
+	standard = {'line_width': '2.35', 'font_size': '16', 'line_color': ink}
+	content = [
+		label(24, 38, 'Count the bonds at carbon', 29, color=ink, anchor='start'),
+		label(30, 86, 'C\u2013H: \u22121', 28, color=blue, anchor='start'),
+		label(270, 86, 'C\u2013O: +1', 28, color=orange, anchor='start'),
+		label(500, 86, 'C=O: +2', 28, color=orange, anchor='start'),
+		label(724, 86, 'Exclude O\u2013H bonds', 27, color=quiet, anchor='start'),
+		'<path d="M24 108 H1125" fill="none" stroke="#b9cad3" stroke-width="2.5"/>',
+	]
+	for index, (key, name, terms, oxidation_number) in enumerate(OXIDATION_SERIES):
+		x = 115 + 230 * index
+		content.extend([
+			label(x, 151, name, 28, color=ink),
+			panel(molecule(key, expanded=True, standard=standard), x - 108, 164, 216, 181),
+			label(x, 388, terms.replace('-', '\u2212'), 31, color=ink, weight=600),
+			label(x, 448, oxidation_number.replace('-', '\u2212'), 46, color=ink),
+		])
+	content.extend([
+		'<path d="M115 471 H1035 M115 457 V471 M345 457 V471 M575 457 V471 M805 457 V471 M1035 457 V471" '
+		'fill="none" stroke="#7892a0" stroke-width="2.5"/>',
+		label(575, 518, 'Carbon oxidation number', 29, color=ink),
+		label(26, 518, '\u2190 More reduced', 23, color=blue, anchor='start'),
+		label(1122, 518, 'More oxidized \u2192', 23, color=orange, anchor='end'),
+	])
+	description = (
+		'Each C\u2013H bond contributes minus one, each C\u2013O single bond plus one, and each C=O '
+		'double bond plus two. O\u2013H bonds do not touch carbon. Methane is minus four, methanol '
+		'minus two, formaldehyde zero, formic acid plus two, and carbon dioxide plus four.'
+	)
+	provenance = 'Ferrum Rust CLI validate/render with PubChem entries 297, 887, 712, 284 and 280.'
+	font = 'Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif'
+	artwork = (
+		'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 542" role="img" '
+		f'aria-labelledby="title description" font-family="{font}" stroke-linejoin="round" stroke-linecap="round">\n'
+		f'<title id="title">{OXIDATION_TITLE}</title>\n'
+		f'<desc id="description">{description}</desc>\n<metadata>{provenance}</metadata>\n'
+		+ ''.join(content) + '\n</svg>\n'
+	)
+	(REVIEW / 'carbon-oxidation.drawn.svg').write_text(artwork, encoding='utf-8')
 
 
 def main() -> None:
 	butane_isomers()
 	carbon_oxidation()
+	review_carbon_oxidation()
 
 
 if __name__ == '__main__':

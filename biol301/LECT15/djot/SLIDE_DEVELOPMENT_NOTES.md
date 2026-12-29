@@ -54,6 +54,64 @@ These models replace Neil R. Voss's `phosphorylation-energy.drawn.svg` and `kina
 at 15D:3.1 and 4.1, and the course team's `phosphorylation-cycle.drawn.svg` at 15D:23.1.
 Spring 2024 Lecture 15D pp. 4-5 and 8 supplied context for the earlier teaching sequence.
 
+### Ferrum composition and source records
+
+The December 28 illustration pass used Ferrum Chemical Forge 26.12.0 with a line width of
+3.1, atom font size of 21, bond width of 8, and wedge width of 12 in Ferrum document units.
+The [course Ferrum helper](../../chemistry/ferrum.py) validates each CDML document, renders it
+through the CLI, and composes whole structures with uniform scaling. The revised SVGs record
+the source and isomeric SMILES in their metadata. Visible captions use Atkinson Hyperlegible Next.
+
+- `steroid-13-eicosanoids.drawn.svg` groups three ring-containing mediators above two open-chain
+  leukotrienes in a 1250 x 610 view. Ferrum highlights ring bonds in `#91dfcf`. The PubChem CIDs in
+  reading order are 5280723, 5280497, 5282411, 5280492 and 5280879.
+  [Lipid catalog](../../LECT04/chemistry/lipids.yaml)
+- `steroid-15-overview.drawn.svg` places cholesterol (CID 5997) at left. In the 1090 x 600 view,
+  the right grid shows testosterone (6013), estradiol (5757), cortisol (5754) and aldosterone (5839)
+  in reading order. [Lipid catalog](../../LECT04/chemistry/lipids.yaml),
+  [carbon catalog](../../LECT03/chemistry/carbon.yaml)
+- `steroid-18-pathways.drawn.svg` aligns cholesterol (5997), pregnenolone (8955) and progesterone
+  (5994) above the three selected branches in a 995 x 630 view. The precursors use full structures.
+  [Lipid catalog](../../LECT04/chemistry/lipids.yaml),
+  [KEGG steroid hormone biosynthesis](https://www.kegg.jp/pathway/map00140)
+- `steroid-21-structures-aromatase.drawn.svg` places cholesterol (5997) above two reaction rows.
+  The upper row shows androstenedione (6128) to estrone (5870) and the lower row shows testosterone
+  (6013) to estradiol (5757). The enzyme labels sit above the corresponding arrows in the
+  980 x 730 view. [Lipid catalog](../../LECT04/chemistry/lipids.yaml),
+  [carbon catalog](../../LECT03/chemistry/carbon.yaml)
+- The unplaced [trenbolone acetate card](assets/lect15c-cell_comm_2-reception/steroid-19-trenbolone-acetate.drawn.svg)
+  uses the [PubChem CID 66359](https://pubchem.ncbi.nlm.nih.gov/compound/66359) stereoisomer
+  (8S,13S,14S,17S). Its [lipid catalog entry](../../LECT04/chemistry/lipids.yaml) includes the
+  equivalent isomeric SMILES with both ring-junction hydrogens explicit. Ferrum 26.12.0 draws their
+  solid and hashed wedges, the red oxygen labels, and the four (S) annotations. Rebuild this card with
+  `source source_me.sh && python3 -c 'from biol301.LECT04.chemistry import lipids; lipids.archived_trenbolone()'`.
+  The *Trenbolone* slide uses the separate `recording/` version.
+- `camp-structure.drawn.svg` places cAMP (6076) in a 1025 x 444 panel at (32, 49) within a
+  1100 x 570 view. The 3&prime; and 5&prime; leaders use Ferrum CDML positions at zero-based SMILES indices
+  2 and 0 respectively with the same transform as the structure.
+  [Signaling molecule catalog](../../LECT13/chemistry/light.yaml)
+- `pip2-cleavage.drawn.svg` places a membrane schematic above the Ferrum structures in a
+  1050 x 774 view. The PIP&#x2082; (5497157, 18:0 and 20:4 tails) panel is (12, 199, 693, 262), DAG
+  (6438587) is (12, 489, 673, 233), and IP&#x2083; (21761708) is (716, 476, 312, 247), in x, y, width,
+  height order. The IP&#x2083; panel leaves space between the lowest oxygen and the product label.
+  Ferrum's matched-view recipe supplies the geometry. Phosphorus highlights use
+  `#ffd079` at zero-based PIP&#x2082; indices 24, 36 and 41 and IP&#x2083; indices 7, 13 and 18.
+  [Signaling molecule catalog](../../LECT13/chemistry/light.yaml)
+
+The [reception recipe](../chemistry/reception.py) composes the steroid and eicosanoid comparisons
+from the L04 lipid and course-wide molecule catalogs. Run the following commands from the
+repository root. The first rebuilds the steroid overview and pathways in both locations, the
+aromatase figure, and the recording's trenbolone card. The second rebuilds both eicosanoid
+copies. The third regenerates the four odorant question and answer figures with their original
+captions and centered double bonds. The fourth rebuilds cAMP and PIP&#x2082;.
+
+```bash
+source source_me.sh && python3 -c 'from biol301.LECT04.chemistry import lipids; lipids.reception()'
+source source_me.sh && python3 -c 'from biol301.LECT04.chemistry import lipids; lipids.eicosanoids()'
+source source_me.sh && python3 -c 'from biol301.LECT04.chemistry import lipids; lipids.odorants()'
+source source_me.sh && python3 -m biol301.LECT15.chemistry.signaling
+```
+
 ## Protein structure studies
 
 - **15C:12.1, beta2-adrenergic receptor and Gs.** The

@@ -1,1 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="922" height="368" viewBox="156 151 922 368"><title>Original schematic of a CT scanner and patient table</title><rect x="170" y="165" width="660" height="340" rx="30" fill="#e5eef2" stroke="#3978a8" stroke-width="8"/><rect x="300" y="220" width="400" height="230" rx="115" fill="#f8fbfc" stroke="#168c91" stroke-width="14"/><circle cx="500" cy="335" r="92" fill="none" stroke="#b9d2dc" stroke-width="7"/><rect x="875" y="190" width="190" height="235" rx="15" fill="#d7e5eb" stroke="#18324b" stroke-width="6"/><rect x="900" y="215" width="140" height="105" rx="8" fill="#19384d"/><path d="M915 288 Q970 230 1023 270" fill="none" stroke="#5bd0bd" stroke-width="5"/><rect x="350" y="356" width="300" height="24" rx="12" fill="#df9a37"/><path d="M400 356 q100 -55 200 0" fill="#b9d8de" stroke="#3978a8" stroke-width="4"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-labelledby="title desc">
+<title id="title">CT gantry and patient table</title>
+<desc id="desc">An adult lies face up on a sliding table, head at the opening of a short CT gantry. A pillow supports the head and both socked feet rest on the table.</desc>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<g id="gantry" stroke="#365e73" stroke-width="3.5">
+      <path d="M62 303 V161 Q63 80 119 44 Q157 19 213 17 L270 22 Q344 34 366 110 Q389 188 360 270 L342 305 L310 333 L92 335Z" fill="#a4bbc7"/>
+      <path d="M90 332 V189 Q90 110 139 68 Q171 40 224 37 Q299 33 327 99 Q350 149 338 223 L327 310 Q325 330 311 334Z" fill="#dfebef"/>
+      <path d="M110 300 V193 Q110 116 149 82 Q172 61 209 55" fill="none" stroke="#fbfdfc" stroke-width="5"/>
+      <ellipse cx="221" cy="180" rx="82" ry="103" fill="#88a5b1"/>
+      <ellipse cx="210" cy="175" rx="67" ry="89" fill="#f9fcfa" stroke="#688794" stroke-width="2.4"/>
+      <path d="M136 307 H191 M138 315 H189" fill="none" stroke="#8ca7b4" stroke-width="2"/>
+      <path d="M301 108 L319 110 L321 143 L303 141Z" fill="#aec5ce" stroke-width="2"/>
+      <path d="M305 115 L315 116 L316 124 L306 124Z" fill="#365e73" stroke="none"/>
+      <circle cx="309" cy="132" r="2.4" fill="#397978" stroke="none"/>
+    </g>
+    <g id="scanner-couch" stroke="#365e73" stroke-width="3">
+      <path d="M593 271 L731 296 L720 334 L674 352 L593 331Z" fill="#aac1cd"/>
+      <path d="M657 309 L731 296 L720 334 L674 352Z" fill="#88a7b6"/>
+      <path d="M593 324 L675 342 L725 328 L760 336 L679 364 L559 339Z" fill="#d2e1e5"/>
+      <path d="M165 199 L217 181 L791 273 L730 298Z" fill="#e5edf0"/>
+      <path d="M165 199 L730 298 L791 273 L791 285 L731 312 L165 209Z" fill="#92b2bf"/>
+      <path d="M730 298 L731 312" fill="none"/>
+      <path d="M176 192 Q185 181 206 180 L250 190 Q255 193 250 199 L229 206 L177 198Z" fill="#f1e7d8" stroke="#a19788" stroke-width="2"/>
+    </g>
+    <g transform="translate(187 108) rotate(10) scale(1.28)">
+<g id="patient" stroke-width="2.4">
+  <g id="far-leg">
+    <path d="M208 49 Q233 40 263 42 L314 45 Q325 43 337 46 L382 51 L415 53 L414 65 L377 68 Q354 68 332 64 L313 64 L253 70 L218 71Z" fill="#576977" stroke="#344956"/>
+    <path d="M410 53 L420 54 Q424 47 426 39 Q427 32 431 32 Q436 32 438 38 L437 54 Q437 60 440 65 Q440 70 433 71 L412 66Z" fill="#d2e0e7" stroke="#4d6574"/>
+  </g>
+  <path d="M202 49 Q218 43 244 49 Q269 52 294 54 Q309 52 318 55 Q333 59 346 60 Q365 58 386 63 L415 67 L414 79 Q397 80 378 79 Q355 82 339 76 L313 73 Q287 75 256 76 Q232 84 211 80 L198 70Z" fill="#7e929e" stroke="#344956"/>
+  <path d="M395 66 L393 77 M307 58 L317 63" fill="none" stroke="#4a626f" stroke-width="1.5"/>
+  <path d="M410 67 L423 67 Q429 60 429 52 Q430 45 434 45 Q440 43 443 50 L444 66 Q444 71 447 76 Q448 82 441 83 Q429 84 422 80 L409 79Z" fill="#edf2ef" stroke="#4d6574"/>
+  <path d="M436 48 Q440 50 439 57 M424 71 L429 73" fill="none" stroke="#a0b3bc" stroke-width="1.4"/>
+  <path d="M14 68 Q5 63 5 53 Q4 42 14 36 Q19 32 23 30 Q27 27 31 29 L38 22 Q40 21 42 26 L43 30 L48 29 L49 32 L52 32 Q56 30 58 33 Q61 39 56 45 L69 48 L78 62 L64 70 L48 61 Q35 68 23 69Z" fill="#d9a582" stroke="#795545"/>
+  <path d="M32 30 Q25 26 16 30 Q3 32 0 44 Q-2 55 5 63 Q13 72 25 71 L34 66 Q25 64 26 59 Q18 60 17 53 Q14 46 22 43 L21 38 Q26 36 32 30Z" fill="#524a49" stroke="#494145"/>
+  <path d="M30 36 Q32 37 36 34 M49 35 L53 34 M25 48 Q19 46 20 52 Q20 56 24 56" fill="none" stroke="#775344" stroke-width="1.5"/>
+  <path d="M62 47 Q70 45 81 40 Q99 31 122 35 Q135 38 146 42 Q159 45 176 43 Q192 41 209 45 L231 50 Q225 60 229 78 Q208 82 188 80 L133 76 Q110 74 91 76 Q70 76 60 66 Q54 55 62 47Z" fill="#a5d3cb" stroke="#345f60"/>
+  <path d="M61 48 Q66 51 68 58 M206 51 Q199 62 201 73 M220 53 Q216 64 217 73" fill="none" stroke="#669994" stroke-width="1.7"/>
+
+  <path d="M83 49 Q94 44 109 50 L126 58 L118 69 L99 67 L85 65 Q78 60 83 49Z" fill="#88bcb5" stroke="#345f60"/>
+  <path d="M120 56 Q130 57 142 62 L164 69 L188 71 L194 69 Q199 68 206 71 L213 74 Q216 78 211 80 L196 80 L186 77 L161 77 Q151 77 142 74 L115 67Z" fill="#d9a582" stroke="#795545"/>
+  <path d="M195 75 L207 77" fill="none" stroke="#9c715a" stroke-width="1.4"/>
+</g></g>
+    <g fill="none" stroke="#586976" stroke-width="2.5">
+      <path d="M430 47 H388 L337 91"/>
+      <path d="M637 137 H602 L441 211"/>
+      <path d="M847 304 H806 L753 296"/>
+    </g>
+    <g fill="#203a4a" font-size="30" font-weight="700">
+      <text x="443" y="54">CT gantry</text><text x="649" y="145">Patient</text><text x="854" y="314">Table</text>
+    </g>
+</g>
+</svg>

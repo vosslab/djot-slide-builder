@@ -139,3 +139,7 @@ atp:
   name: 'ATP(4-)'
   smiles: 'C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)([O-])OP(=O)([O-])OP(=O)([O-])[O-])O)O)N'
   source: 'https://pubchem.ncbi.nlm.nih.gov/compound/5461108'
+atp-neutral:
+  name: 'Adenosine triphosphoric acid'
+  smiles: 'C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N'
+  source: 'https://pubchem.ncbi.nlm.nih.gov/compound/5957'

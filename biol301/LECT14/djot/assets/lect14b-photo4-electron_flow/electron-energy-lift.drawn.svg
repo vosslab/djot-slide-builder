@@ -1,13 +1,33 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
-<title>Light lifts electrons to a higher energy state</title>
-<desc>An original staircase analogy: two light inputs raise an electron marker, and carrier steps take it downhill toward NADPH. The drawing is qualitative.</desc>
-<rect width="1200" height="640" fill="#ffffff" />
-<path d="M105 495H245V180H390L520 310H650V155H800L930 440H1080" fill="none" stroke="#6d5a8f" stroke-width="15" stroke-linejoin="round" />
-<g fill="#f3c64e" stroke="#8d6800" stroke-width="4"><circle cx="180" cy="495" r="26" /><circle cx="330" cy="180" r="26" /><circle cx="580" cy="310" r="26" /><circle cx="720" cy="155" r="26" /><circle cx="1000" cy="440" r="26" /></g>
-<g font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#17324a" text-anchor="middle"><text x="180" y="555">water</text><text x="330" y="240">PS II</text><text x="580" y="370">carrier transfer</text><text x="720" y="215">PS I</text><text x="1000" y="505">NADPH</text></g>
-<g stroke="#bd7900" stroke-width="7" fill="none"><path d="M180 450V205" /><path d="M580 265V180" /></g>
-<g fill="#bd7900"><path d="M168 209l12-24 12 24z" /><path d="M568 184l12-24 12 24z" /></g>
-<g font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#bd7900" text-anchor="middle"><text x="180" y="330">light input</text><text x="580" y="170">light input</text></g>
-<g font-family="Arial,sans-serif" font-size="18" fill="#17324a" text-anchor="middle"><text x="450" y="240">energy released</text><text x="860" y="340">energy released</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc" font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif">
+<title id="title">Light lifts electrons to a higher energy state</title>
+<desc id="desc">In this qualitative staircase analogy, two light inputs raise electron free energy, first at PS II and then at PS I. Electron free energy falls during transfers from each photosystem. It ends higher in NADPH than in water or in the carriers between photosystems.</desc>
+<path d="M105 515V117m-8 13 8-13 8 13" fill="none" stroke="#17324a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="59" y="316" transform="rotate(-90 59 316)" text-anchor="middle" font-size="30" font-weight="700" fill="#17324a">Relative electron free energy</text>
+<path d="M135 493H245V172H390L520 390H650V141H800L930 305H1080" fill="none" stroke="#6d5a8f" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#f3c64e" stroke="#8d6800" stroke-width="4">
+<circle cx="180" cy="493" r="25"/>
+<circle cx="330" cy="172" r="25"/>
+<circle cx="580" cy="390" r="25"/>
+<circle cx="720" cy="141" r="25"/>
+<circle cx="1000" cy="305" r="25"/>
+</g>
+<g font-size="34" font-weight="700" fill="#17324a" text-anchor="middle">
+<text x="180" y="555">Water</text>
+<text x="330" y="232">PS II</text>
+<text x="580" y="450">Carrier transfer</text>
+<text x="720" y="201">PS I</text>
+<text x="1000" y="365">NADPH</text>
+</g>
+<g fill="#8a5200">
+<path d="M211 451V217M615 349V169" fill="none" stroke="#8a5200" stroke-width="6" stroke-linecap="round"/>
+<path d="M200 219l11-21 11 21zM604 171l11-21 11 21z"/>
+<g font-size="30" font-weight="700" text-anchor="end">
+<text x="198" y="151" text-anchor="middle">Light input</text>
+<text x="597" y="244">Light input</text>
+</g>
+</g>
+<g font-size="30" fill="#17324a">
+<text x="484" y="365" text-anchor="end">Energy released</text>
+<text x="893" y="206">Energy released</text>
+</g>
 </svg>

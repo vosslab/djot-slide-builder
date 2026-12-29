@@ -1,33 +1,120 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="475" viewBox="0 0 700 475" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="700" height="475" viewBox="0 0 700 475" role="img" aria-labelledby="title desc">
   <title id="title">Cooling a sample for cryo-electron microscopy</title>
-  <desc id="desc">A small aqueous sample on a thin support is enlarged schematically. Two cooling outcomes are shown in section: ice crystals can disrupt the sample, while glass-like ice preserves its arrangement.</desc>
-  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
-    <defs>
-      <marker id="flow" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
-        <path d="M0 0 10 4.5 0 9Z" fill="#3d5c80"/>
-      </marker>
-    </defs>
+  <desc id="desc">A droplet of water containing small biological structures rests on a thin microscopy grid. In the schematic cross-sections, growing ice crystals can crowd and deform some structures, while glass-like ice preserves their shape and arrangement.</desc>
+  <defs>
+    <pattern id="grid-mesh" patternUnits="userSpaceOnUse" width="17" height="17"
+             patternTransform="rotate(30)">
+      <path d="M0 0H17V17" fill="none" stroke="#8b8174" stroke-width="4"/>
+      <path d="M0 0V17H17" fill="none" stroke="#8b8174" stroke-width="4"/>
+      <path d="M0 0H17V17" fill="none" stroke="#dfd8ca" stroke-width="1.4"/>
+      <path d="M0 0V17H17" fill="none" stroke="#dfd8ca" stroke-width="1.4"/>
+    </pattern>
+    <radialGradient id="water" cx=".32" cy=".29" r=".78">
+      <stop offset="0" stop-color="#f1fafc"/>
+      <stop offset=".49" stop-color="#b9e5ee" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#6ab3c9" stop-opacity=".9"/>
+    </radialGradient>
+    <path id="sample-section" d="M11 0H286Q297 0 297 11V143H0V11Q0 0 11 0Z"/>
+    <path id="section-support" d="M0 143H297V147H0Z"/>
+    <g id="sample-structure">
+      <path d="M-19 1C-17-5-11-7-6-4C-4-2-1-3 2-5C7-9 14-8 17-3
+               C21 4 16 9 10 8C6 7 2 4-2 6C-8 10-20 9-19 1Z"
+            fill="#b7738c" stroke="#773950" stroke-width="2.1"/>
+      <path d="M-12 2Q-9 0-6 2M8 0Q11-2 13 0" fill="none" stroke="#f0c7d5" stroke-width="1.8"/>
+    </g>
+  </defs>
+
+  <g font-family="Atkinson Hyperlegible Next, DejaVu Sans, sans-serif" fill="#202e39"
+     stroke-linecap="round" stroke-linejoin="round">
     <g id="sample-before-cooling">
-      <ellipse cx="347" cy="108" rx="115" ry="23" fill="#d8b782" stroke="#82663e" stroke-width="3"/>
-      <path d="M235 108q15-13 26-14m22 30 164-26m-82 30 91-17m-190 3 108-24" fill="none" stroke="#a48450" stroke-width="3"/>
-      <path d="M287 107c12-34 94-41 118 0q-43 22-118 0Z" fill="#a0cfdc" fill-opacity=".8" stroke="#4b899e" stroke-width="3"/>
-      <text x="347" y="53" text-anchor="middle" font-size="25" font-weight="600">Small sample on a support</text>
+      <g id="microscopy-grid" transform="translate(350 126) rotate(-7)">
+        <path d="M-112 0A112 34 0 0 0 112 0V4A112 34 0 0 1-112 4Z"
+              fill="#948a7c" stroke="#73695d" stroke-width="1.3"/>
+        <g transform="scale(1 .304)">
+          <circle r="111" fill="url(#grid-mesh)"/>
+          <circle r="108" fill="none" stroke="#73695d" stroke-width="10"/>
+          <circle r="108" fill="none" stroke="#d1c7b7" stroke-width="6"/>
+        </g>
+      </g>
+      <g id="water-droplet">
+        <path d="M289 127C295 100 321 79 350 79C379 79 403 101 408 128
+                 C404 137 381 143 349 144C319 145 293 140 289 132Q288 130 289 127Z"
+              fill="url(#water)" stroke="#316d84" stroke-width="2.8"/>
+        <path d="M301 135C323 143 376 142 396 133" fill="none" stroke="#488ca0" stroke-width="2"/>
+        <path d="M314 104Q325 92 341 89" fill="none" stroke="#fff" stroke-width="4" opacity=".91"/>
+      </g>
+      <text x="350" y="51" text-anchor="middle" font-size="25" font-weight="600">Sample droplet</text>
+      <path d="M440 135L468 123H486" fill="none" stroke="#657481" stroke-width="2"/>
+      <text x="494" y="130" font-size="21">Thin support</text>
     </g>
-    <path d="M316 134Q249 140 182 201m188-67q83 9 143 67" stroke="#3d5c80" fill="none" stroke-width="4" marker-end="url(#flow)"/>
-    <g id="crystalline-ice">
-      <rect x="36" y="228" width="297" height="146" rx="14" fill="#e4eef7" stroke="#52718d" stroke-width="3"/>
-      <path d="M83 318l42-46 43 38-14 39-48 6Zm91-48 27-27 52 22-9 43-44 15Zm70 50 32-26 33 29-20 32-39-7Z" fill="#b3cde2" stroke="#5d84a5" stroke-width="3"/>
-      <path d="M66 276q7-10 17-2t17-2m81 77q10-11 17-2t17-2m54-79q9-10 16 0t17-2" stroke="#9a5a72" fill="none" stroke-width="5"/>
+
+    <g id="cooling-branches" stroke="#3d5c80" stroke-width="3.5">
+      <g id="branch-to-crystal-growth">
+        <path d="M296 173Q233 181 188 210" fill="none"/>
+        <path d="M182 214L190 201L197 212Z" fill="#3d5c80" stroke="none"/>
+      </g>
+      <g id="branch-to-glass-like-ice">
+        <path d="M404 173Q467 181 512 210" fill="none"/>
+        <path d="M518 214L510 201L503 212Z" fill="#3d5c80" stroke="none"/>
+      </g>
     </g>
-    <g id="vitreous-ice">
-      <rect x="370" y="228" width="297" height="146" rx="14" fill="#dbeef2" stroke="#4e8593" stroke-width="3"/>
-      <path d="M416 274q7-10 17-2t17-2m43 49q10-11 17-2t17-2m43-54q9-10 16 0t17-2m2 78q10-11 17-2t17-2" stroke="#9a5a72" fill="none" stroke-width="5"/>
+
+    <g id="crystalline-ice" transform="translate(36 228)">
+      <use xlink:href="#sample-section" fill="#e5eef7" stroke="#52718d" stroke-width="2.6"/>
+      <g id="ice-crystals" fill="#acc9de" stroke="#547fa2" stroke-width="2.4">
+        <path d="M52 48L78 18L116 26L135 57L111 99L77 115L53 90Z"/>
+        <path d="M136 27L165 10L201 20L220 49L208 77L169 79L143 58Z"/>
+        <path d="M179 111L210 82L245 84L257 107L230 135L190 132Z"/>
+        <g stroke="#6d94b3" stroke-width="1.7">
+          <path d="M78 18L73 62L99 86L135 57L102 53Z" fill="#d8e8f4"/>
+          <path d="M73 62L99 86L77 115L53 90L52 48Z" fill="#c7ddec"/>
+          <path d="M165 10L162 43L192 54L220 49L201 20Z" fill="#d8e8f4"/>
+          <path d="M136 27L162 43L169 79L143 58Z" fill="#c7ddec"/>
+          <path d="M210 82L204 112L230 119L257 107L245 84Z" fill="#d8e8f4"/>
+          <path d="M179 111L204 112L230 119L230 135L190 132Z" fill="#c7ddec"/>
+        </g>
+      </g>
+      <g id="displaced-structures">
+        <g id="flattened-structure">
+          <path d="M51.5 39Q43 36 41 44C40 50 45 55 43 60C41 65 35 67 35 74
+                   C35 83 44 88 52 83Z"
+                fill="#b7738c" stroke="#773950" stroke-width="2.1"/>
+          <path d="M45 49Q44 46 47 44M40 74Q40 70 45 69"
+                fill="none" stroke="#f0c7d5" stroke-width="1.8"/>
+        </g>
+        <use xlink:href="#sample-structure" transform="translate(232 42) rotate(63)"/>
+        <g id="bent-structure">
+          <path d="M60 99C54 97 53 102 55 108C58 114 67 119 71 125Q76 131 82 126
+                   C88 122 95 122 99 116C103 110 99 105 95 106C89 108 83 113 79 118
+                   Q77 121 75 117C70 112 66 102 60 99Z"
+                fill="#b7738c" stroke="#773950" stroke-width="2.1"/>
+          <path d="M59 105Q62 106 65 110M88 117Q91 116 94 113"
+                fill="none" stroke="#f0c7d5" stroke-width="1.8"/>
+        </g>
+        <use xlink:href="#sample-structure" transform="translate(268 99) rotate(-41)"/>
+      </g>
+      <use xlink:href="#section-support" fill="#b9b2a5" stroke="#706b60" stroke-width="1.5"/>
     </g>
+
+    <g id="vitreous-ice" transform="translate(370 228)">
+      <use xlink:href="#sample-section" fill="#dbeef2" stroke="#4e8593" stroke-width="2.6"/>
+      <g id="preserved-structures">
+        <use xlink:href="#sample-structure" transform="translate(78 60) rotate(12)"/>
+        <use xlink:href="#sample-structure" transform="translate(171 43) rotate(-22)"/>
+        <use xlink:href="#sample-structure" transform="translate(110 93) rotate(24)"/>
+        <use xlink:href="#sample-structure" transform="translate(221 105) rotate(-7)"/>
+      </g>
+      <use xlink:href="#section-support" fill="#b9b2a5" stroke="#706b60" stroke-width="1.5"/>
+    </g>
+
     <g font-size="25" font-weight="600" text-anchor="middle">
-      <text x="184" y="417">Crystal growth</text><text x="518" y="417">Glass-like ice</text>
+      <text x="184" y="417">Crystal growth</text>
+      <text x="518" y="417">Glass-like ice</text>
     </g>
     <g font-size="20" text-anchor="middle">
-      <text x="184" y="448">Can disrupt structures</text><text x="518" y="448">Preserves fine structure</text>
+      <text x="184" y="448">Can disrupt structures</text>
+      <text x="518" y="448">Preserves fine structure</text>
     </g>
   </g>
 </svg>

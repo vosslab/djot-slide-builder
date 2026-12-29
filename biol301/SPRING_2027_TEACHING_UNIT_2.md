@@ -179,10 +179,11 @@ Where did the energy go?
   to NADP+ and mark the light inputs at P680 and P700. At `Which outputs can this route
   sustain?` (45/60/30 s), use the BPQ discussion time to write both routes through the cytochrome
   complex and explain each route's products. Show the cyclic diagram on 14B6 with
-  `Feedback: B) ATP only` before revision. Linear transfers water electrons to NADP+, yielding
-  O2 and NADPH. Cyclic returns electrons to PS I. Both build a proton gradient for ATP. Then predict
-  outputs without PS II (20/10/10 s). Cyclic PS I maintains a gradient for ATP. Water
-  oxidation and sustained NADPH production stop. Skip `Study The Electron Carriers`.
+  `Why is B correct? Trace the loop` before revision. Choice B in the BPQ is ATP only.
+  Linear transfers water electrons to NADP+, yielding O2 and NADPH. Cyclic returns electrons to
+  PS I. Both build a proton gradient for ATP. Then predict outputs without PS II (20/10/10 s).
+  Cyclic PS I maintains a gradient for ATP. Water oxidation and sustained NADPH production
+  stop. Skip `Study The Electron Carriers`.
 - **14C, 9 min | 14C p. 28.** At `Trace The Proton Route Backward`, give 45 seconds to mark both
   routes, 60 seconds to compare, and 30 seconds to revise. Use `Follow Protons To The ATP Side`
   to check the matrix and stroma routes. At `Proton Gradients Drive ATP Synthesis In Both

@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><rect width="900" height="520" rx="24" fill="white"/><style>text{font:600 21px Arial,Helvetica,sans-serif;fill:#243746}.s{font-size:17px;font-weight:400}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#17324d"/></marker></defs><rect x="42" y="64" width="390" height="408" rx="22" fill="#e4f2ee" stroke="#2a9d8f" stroke-width="3"/><rect x="468" y="64" width="390" height="408" rx="22" fill="#eeeaf5" stroke="#7868a6" stroke-width="3"/><text x="237" y="112" text-anchor="middle" class="">immune cell changed</text><text x="663" y="112" text-anchor="middle" class="">tumor mutations</text><path d="M167 250q8 -70 70 -70q70 0 70 70q0 70 -70 70q-70 0 -70 -70q-70 -70 0 -70z" fill="#d5eaf3" stroke="#2878a5" stroke-width="5"/><circle cx="237" cy="250" r="12" fill="#2878a5"/><path d="M237 176v-32m0 0l-12-13m12 13l12-13" stroke="#2a9d8f" stroke-width="6" fill="none"/><text x="237" y="390" text-anchor="middle" class="s">new receptor</text><path d="M535 256q65-92 130 0t130 0m-260 0q65 92 130 0t130 0" fill="none" stroke="#7868a6" stroke-width="5"/><circle cx="575" cy="213" r="10" fill="#e76f51"/><circle cx="675" cy="297" r="10" fill="#e9c46a"/><circle cx="750" cy="211" r="10" fill="#e76f51"/><text x="663" y="366" text-anchor="middle" class="s">driver or passenger?</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="292" viewBox="0 0 1000 292" role="img" aria-labelledby="title desc">
+<title id="title">Changed immune cells and tumor-cell mutations</title>
+<desc id="desc">The left shows a new surface receptor on a modified T cell. The right represents tumor DNA with three marked variants and asks about driver and passenger mutations.</desc>
+<g font-family="Atkinson Hyperlegible Next,Atkinson Hyperlegible,Arial,sans-serif">
+<defs><marker id="arrow" viewBox="0 0 11 12" refX="10" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#425763"/></marker></defs>
+<path d="M508 32 V258" fill="none" stroke="#BDCDD1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="245" y="46" text-anchor="middle" fill="#173343" font-size="29" font-weight="700">The treatment changes a T cell</text>
+<g transform="translate(244 174) scale(1.35 1.35)">
+<path d="M55 0 C55 12 50 20 47 28 C38 51 16 58 -7 54 C-32 51 -50 36 -54 13 C-61 -10 -46 -37 -23 -49 C1 -61 23 -53 38 -37 C48 -27 55 -15 55 0Z" fill="#D5EAEE" stroke="#246280" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-44 -14 Q-40 -35 -18 -44 M26 42 Q42 36 49 25" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-8 -30 C12 -34 32 -22 32 1 C33 23 17 36 -5 34 C-24 34 -38 18 -37 -2 C-36 -15 -24 -28 -8 -30Z" fill="#9EC8D8" stroke="#246280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="3" cy="2" rx="5.5" ry="4" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="-38" cy="-21" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="38" cy="-19" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="42" cy="19" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="29" cy="36" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+<ellipse cx="-30" cy="29" rx="2.8" ry="2.1" fill="#246280" stroke="none" stroke-width="2" />
+</g>
+<path d="M317 173 H340 Q350 173 350 159 L362 149 M350 159 L365 163" fill="none" stroke="#176E70" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M389 212 L371 186 L353 169" fill="none" stroke="#425763" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="397" y="241" text-anchor="middle" fill="#176E70" font-size="25" font-weight="700">New receptor</text>
+<text x="752" y="46" text-anchor="middle" fill="#173343" font-size="29" font-weight="700">Tumor DNA carries mutations</text>
+<path d="M609 162 Q664 100 722 166 T847 169 Q870 147 893 148 M609 174 Q675 224 727 163 T847 165 Q873 187 893 189" fill="none" stroke="#246280" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="662" cy="142" rx="8" ry="8" fill="#F4D7CE" stroke="#9B4947" stroke-width="3" />
+<path d="M736 149L747 160L736 171L725 160Z" fill="#F8D889" stroke="#986300" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="818" y="179" width="16" height="16" rx="1" fill="#E3CFED" stroke="#60407A" stroke-width="2"/>
+<text x="750" y="241" text-anchor="middle" fill="#60407A" font-size="26" font-weight="700">Driver or passenger?</text>
+</g>
+</svg>

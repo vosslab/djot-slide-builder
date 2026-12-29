@@ -9,7 +9,7 @@
 **Situation** Your lab partner prepared a key for spots B, D, and E. The answer key reads "B = GFP,
 D = elastase II, E = pyruvate kinase." Check it against the gel and protein data below.
 
-![Lettered six-spot two-dimensional gel](djot/assets/gel_worksheet/bpq_six_spots.drawn.svg)
+![Six lettered spots on a gel with pI increasing to the right and mass increasing upward. B and D share a column, with B above D. D and E share a row, with E to the right.](djot/assets/gel_worksheet/bpq_six_spots.drawn.svg)
 
 | Protein | pI | Mass (kDa) |
 | --- | ---: | ---: |

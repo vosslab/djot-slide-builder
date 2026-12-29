@@ -1,4 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
-<title id="title">Metabolic pathways across organisms</title><desc id="desc">Sugars enter glycolysis and form pyruvate. Depending on organism and conditions, carbon can flow to fermentation products or through aerobic respiration, the TCA cycle, and electron transport.</desc>
-<metadata></metadata>
-<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#52687b"/></marker><marker id="teal-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#168b82"/></marker><marker id="red-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bd4a49"/></marker></defs><text x="600" y="52" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="700" fill="#52687b">SHARED CENTRAL CARBON ROUTES; DIFFERENT ENDPOINTS</text><rect x="50" y="245" width="180" height="105" rx="18" fill="#fff1cf" stroke="#d68b12" stroke-width="3"/><text x="140.0" y="282" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="700" fill="#18324b">Sugars</text><text x="140.0" y="313" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">carbon input</text><path d="M230 295L295 295" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)"/><rect x="305" y="245" width="195" height="105" rx="18" fill="#e5f2fb" stroke="#327bb3" stroke-width="3"/><text x="402.5" y="282" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="700" fill="#18324b">Glycolysis</text><text x="402.5" y="313" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">pyruvate</text><path d="M500 295L555 295L555 175L615 175" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)"/><path d="M555 295L555 440L615 440" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)"/><rect x="625" y="125" width="210" height="100" rx="18" fill="#e4f3ef" stroke="#168b82" stroke-width="3"/><text x="730.0" y="162" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="21" font-weight="700" fill="#18324b">Fermentation</text><text x="730.0" y="193" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">e.g., lactate or ethanol</text><rect x="625" y="390" width="210" height="100" rx="18" fill="#e4f3ef" stroke="#168b82" stroke-width="3"/><text x="730.0" y="427" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="21" font-weight="700" fill="#18324b">Respiration</text><text x="730.0" y="458" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">TCA + electron transport</text><path d="M835 440L900 440" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#arrow)"/><rect x="910" y="390" width="230" height="100" rx="18" fill="#fff1cf" stroke="#d68b12" stroke-width="3"/><text x="1025.0" y="427" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="700" fill="#18324b">ATP + CO&#8322; + H&#8322;O</text><text x="1025.0" y="458" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="500" fill="#52687b">aerobic respiration</text><text x="730" y="565" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="21" font-weight="600" fill="#18324b">Microbes and animals share core reactions, but available electron acceptors and pathways differ.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="398" viewBox="0 0 600 398" role="img" aria-labelledby="title desc">
+  <title id="title">Two routes for glucose metabolism</title>
+  <desc id="desc">Glycolysis converts glucose to pyruvate. The left branch gives lactate and ethanol as examples of fermentation products. The right branch shows complete aerobic glucose oxidation with the TCA cycle and electron transport. Oxygen is the terminal electron acceptor. Carbon dioxide and water form, and the pathway produces ATP. Other microbial respiratory pathways can use different terminal electron acceptors.</desc>
+  <metadata/>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0 0 10 6 0 12Z" fill="#3275a0"/>
+    </marker>
+    <marker id="fermentation-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0 0 10 6 0 12Z" fill="#11786f"/>
+    </marker>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#18324b" text-anchor="middle">
+    <text x="20" y="34" text-anchor="start" font-size="27" font-weight="700">Two routes for glucose metabolism</text>
+    <g id="shared-pathway">
+      <rect x="20" y="67" width="108" height="42" rx="21" fill="#fff1cf"/>
+      <rect x="236" y="67" width="128" height="42" rx="21" fill="#e5f2fb"/>
+      <path d="M134 88H230" fill="none" stroke="#3275a0" stroke-width="3" marker-end="url(#arrow)"/>
+      <text x="74" y="96" font-size="22" font-weight="700">Glucose</text>
+      <text x="300" y="96" font-size="22" font-weight="700">Pyruvate</text>
+      <text x="182" y="77" font-size="17" font-weight="700" fill="#28577a">Glycolysis</text>
+    </g>
+    <g id="shared-to-branch">
+      <path d="M300 114V134" fill="none" stroke="#425a6d" stroke-width="3"/>
+      <path d="M300 134H149V163" fill="none" stroke="#11786f" stroke-width="3" marker-end="url(#fermentation-arrow)"/>
+      <path d="M300 134H442V163" fill="none" stroke="#3275a0" stroke-width="3" marker-end="url(#arrow)"/>
+      <circle cx="300" cy="134" r="4" fill="#425a6d"/>
+    </g>
+    <g id="fermentation" fill="#134c48">
+      <path d="M20 170H278V205H20Z" fill="#e4f3ef"/>
+      <path d="M20 170H278" stroke="#11786f" stroke-width="2.5"/>
+      <text x="149" y="194" font-size="23" font-weight="700">Fermentation</text>
+      <path d="M149 210V271" fill="none" stroke="#11786f" stroke-width="3" marker-end="url(#fermentation-arrow)"/>
+      <text x="149" y="299" font-size="23" font-weight="700">Lactate or ethanol</text>
+      <text x="149" y="323" font-size="17">Example products</text>
+    </g>
+    <g id="aerobic-respiration">
+      <path d="M304 170H580V205H304Z" fill="#e5f2fb"/>
+      <path d="M304 170H580" stroke="#3275a0" stroke-width="2.5"/>
+      <text x="442" y="194" font-size="23" font-weight="700">Aerobic respiration</text>
+      <text x="442" y="226" font-size="17" fill="#28577a">TCA cycle + electron transport</text>
+      <path d="M442 232V271" fill="none" stroke="#3275a0" stroke-width="3" marker-end="url(#arrow)"/>
+      <path d="M446 253H450" fill="none" stroke="#547086" stroke-width="1.5"/>
+      <g text-anchor="start" fill="#28577a" font-size="17">
+        <text x="455" y="249">O&#8322; is the terminal</text>
+        <text x="455" y="269">electron acceptor</text>
+      </g>
+      <text x="442" y="299" font-size="23" font-weight="700">CO&#8322; + H&#8322;O, plus ATP</text>
+    </g>
+    <g id="takeaway" text-anchor="start" font-size="18">
+      <path d="M20 342H580" stroke="#abbfcd" stroke-width="1"/>
+      <text x="20" y="364">Other microbial respiratory pathways can use</text>
+      <text x="20" y="385">different terminal electron acceptors.</text>
+    </g>
+  </g>
+</svg>

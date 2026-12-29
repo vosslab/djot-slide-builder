@@ -1,1 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="t d"><title id="t">Shared metabolism and different organism pathways</title><desc id="d">Sugars enter glycolysis to form pyruvate. Depending on organism and conditions, pyruvate can support fermentation or aerobic respiration through the TCA cycle and electron transport.</desc><metadata>BIOL 301 course-authored schematic.</metadata><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#52687b"/></marker><marker id="r" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bd4a49"/></marker><marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#168b82"/></marker></defs><rect x="50" y="245" width="165" height="100" rx="16" fill="#fff1cf" stroke="#d68b12" stroke-width="3"/><text x="132.5" y="279" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="700" fill="#18324b">Sugars</text><text x="132.5" y="308" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">carbon source</text><path d="M215 295L270 295" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#a)"/><rect x="280" y="245" width="185" height="100" rx="16" fill="#e5f2fb" stroke="#327bb3" stroke-width="3"/><text x="372.5" y="279" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="700" fill="#18324b">Glycolysis</text><text x="372.5" y="308" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">pyruvate</text><path d="M465 295L535 295L535 160L600 160" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#a)"/><path d="M465 295L535 295L535 445L600 445" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#a)"/><rect x="610" y="110" width="210" height="100" rx="16" fill="#e4f3ef" stroke="#168b82" stroke-width="3"/><text x="715.0" y="144" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="19" font-weight="700" fill="#18324b">Fermentation</text><text x="715.0" y="173" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">lactate or ethanol</text><rect x="610" y="395" width="210" height="100" rx="16" fill="#e4f3ef" stroke="#168b82" stroke-width="3"/><text x="715.0" y="429" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="19" font-weight="700" fill="#18324b">Aerobic respiration</text><text x="715.0" y="458" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">TCA + electron transport</text><path d="M820 445L885 445" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#a)"/><rect x="895" y="395" width="255" height="100" rx="16" fill="#fff1cf" stroke="#d68b12" stroke-width="3"/><text x="1022.5" y="429" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="19" font-weight="700" fill="#18324b">ATP + CO&#8322; + H&#8322;O</text><text x="1022.5" y="458" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">oxygen is terminal acceptor</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680"
+     role="img" aria-labelledby="organisms-title organisms-desc">
+  <title id="organisms-title">Shared metabolism and different organism pathways</title>
+  <desc id="organisms-desc">In this schematic, glycolysis converts sugars to pyruvate and
+    makes ATP. Two routes are shown for pyruvate. Lactate fermentation yields lactate.
+    Alcohol fermentation yields ethanol and carbon dioxide. Both regenerate NAD+.
+    Aerobic respiration uses the TCA cycle and electron transport, yielding ATP, carbon
+    dioxide, and water. Oxygen is the final electron acceptor.</desc>
+  <metadata>BIOL 301 course-authored schematic.</metadata>
+  <defs>
+    <marker id="organisms-arrow" viewBox="0 0 17 15" markerWidth="17" markerHeight="15"
+            markerUnits="userSpaceOnUse" refX="12" refY="7.5" orient="auto">
+      <path d="M0 0 17 7.5 0 15Z" fill="#425b70"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#425b70" stroke-linejoin="round" stroke-width="4.5">
+    <path id="sugar-to-glycolysis" d="M200 340H221" marker-end="url(#organisms-arrow)"/>
+    <path id="glycolysis-to-pyruvate" d="M416 340H442" marker-end="url(#organisms-arrow)"/>
+    <path id="pyruvate-branch" d="M623 340H669"/>
+    <path id="pyruvate-to-fermentation" d="M669 340V152H703" marker-end="url(#organisms-arrow)"/>
+    <path id="pyruvate-to-respiration" d="M669 340V528H703" marker-end="url(#organisms-arrow)"/>
+  </g>
+  <g font-family="Atkinson Hyperlegible Next, sans-serif" text-anchor="middle"
+     font-size="29" font-weight="700" fill="#18324b">
+    <g id="sugars">
+      <rect x="20" y="281" width="180" height="118" rx="16" fill="#fff1cf" stroke="#8b570d" stroke-width="3"/>
+      <text x="110" y="336">Sugars</text>
+      <text x="110" y="367" font-size="24" font-weight="500" fill="#425b70">carbon source</text>
+    </g>
+    <g id="glycolysis">
+      <rect x="240" y="281" width="176" height="118" rx="16" fill="#e5f2fb" stroke="#225f91" stroke-width="3"/>
+      <text x="328" y="336">Glycolysis</text>
+      <text x="328" y="367" font-size="24" font-weight="500" fill="#425b70">makes ATP</text>
+    </g>
+    <g id="pyruvate">
+      <rect x="461" y="281" width="162" height="118" rx="16" fill="#e4f3ef" stroke="#136d63" stroke-width="3"/>
+      <text x="542" y="350">Pyruvate</text>
+    </g>
+    <g id="fermentation">
+      <rect x="722" y="40" width="444" height="224" rx="16" fill="#e4f3ef" stroke="#136d63" stroke-width="3"/>
+      <text x="944" y="97" font-size="34">Fermentation</text>
+      <text x="944" y="134" font-size="26" font-weight="500" fill="#425b70">regenerates NAD<tspan font-size="18" dy="-7">+</tspan></text>
+      <path d="M755 154H1133" fill="none" stroke="#136d63" stroke-width="2"/>
+      <text x="944" y="199">Lactate</text>
+      <text x="944" y="234">or ethanol and CO<tspan font-size="18" dy="5">2</tspan></text>
+    </g>
+    <g id="aerobic-respiration">
+      <rect x="722" y="416" width="444" height="224" rx="16" fill="#e4f3ef" stroke="#136d63" stroke-width="3"/>
+      <text x="944" y="473" font-size="34">Aerobic respiration</text>
+      <text x="944" y="509" font-size="26" font-weight="500" fill="#425b70">TCA cycle and electron transport</text>
+      <text x="944" y="544" font-size="26" font-weight="500" fill="#425b70">O<tspan font-size="18" dy="5">2</tspan><tspan dy="-5" dx="6"> is the final electron acceptor</tspan></text>
+      <path d="M755 564H1133" fill="none" stroke="#136d63" stroke-width="2"/>
+      <text x="944" y="614">ATP, CO<tspan font-size="18" dy="5">2</tspan><tspan dy="-5">, and H</tspan><tspan font-size="18" dy="5">2</tspan><tspan dy="-5">O</tspan></text>
+    </g>
+  </g>
+</svg>

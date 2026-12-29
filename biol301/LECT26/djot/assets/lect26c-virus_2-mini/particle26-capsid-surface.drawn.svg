@@ -1,12 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="470" viewBox="0 0 820 470">
-<title>Icosahedral capsid surface pattern</title>
-<desc>Three schematic views show a smooth outline, triangular facets, and repeated surface units on a rounded capsid.</desc>
-<g stroke="#24578F" stroke-width="4" stroke-linejoin="round">
-<circle cx="150" cy="235" r="112" fill="#B8DCFF" fill-opacity=".35"/>
-<path d="M66 167L150 123 234 167 262 235 234 303 150 347 66 303 38 235Z" fill="#8EBBE8" fill-opacity=".58" stroke-width="2.5"/><path d="M66 167L150 235 234 167M38 235L150 235 262 235M66 303L150 235 234 303M150 123V235M150 235V347" fill="none" stroke-width="2.5"/>
-<circle cx="410" cy="235" r="112" fill="#D5EAFF" fill-opacity=".22"/>
-<path d="M410 123L494 167 522 235 494 303 410 347 326 303 298 235 326 167Z" fill="#B8DCFF" fill-opacity=".52" stroke-width="2.5"/><path d="M410 123L410 235 494 167M494 167L410 235 522 235M522 235L410 235 494 303M494 303L410 235 410 347M410 347L410 235 326 303M326 303L410 235 298 235M298 235L410 235 326 167M326 167L410 235 410 123" fill="none" stroke-width="2.5"/>
-<circle cx="670" cy="235" r="112" fill="#D5EAFF" fill-opacity=".22"/>
-<g fill="#8EBBE8" stroke-width="2"><circle cx="670" cy="142" r="18"/><circle cx="718" cy="158" r="18"/><circle cx="750" cy="202" r="18"/><circle cx="750" cy="252" r="18"/><circle cx="718" cy="297" r="18"/><circle cx="670" cy="328" r="18"/><circle cx="622" cy="297" r="18"/><circle cx="590" cy="252" r="18"/><circle cx="590" cy="202" r="18"/><circle cx="622" cy="158" r="18"/><circle cx="670" cy="190" r="18"/><circle cx="705" cy="215" r="18"/><circle cx="688" cy="260" r="18"/><circle cx="650" cy="275" r="18"/><circle cx="635" cy="220" r="18"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="310" viewBox="0 0 846 310" role="img" aria-labelledby="title desc">
+<title id="title">Three levels of capsid description</title>
+<desc id="desc">Left, the full capsid silhouette. Center, the twenty original icosahedral faces. Right, an example of fivefold and sixfold positions in a T = 3 capsomer pattern. Only the near surface is shown.</desc>
+<style>text{font-family:Atkinson Hyperlegible Next, Arial, sans-serif;fill:#263f50}</style>
+<polygon points="91.47,60.28 200.53,71.12 250.05,142.08 200.53,243.72 91.47,232.88 41.95,161.92" fill="#b7d4e4" stroke="#263f50" stroke-width="4" opacity="1"/>
+<g id="triangular-facets" stroke-linecap="round" stroke-linejoin="round">
+<g class="faces">
+<polygon points="368.47,232.88 397.41,235.59 318.95,161.92" fill="#6694B0" stroke="#6694B0" stroke-width="0.9" opacity="1"/>
+<polygon points="477.53,243.72 397.41,235.59 368.47,232.88" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="397.41,128.91 318.95,161.92 397.41,235.59" fill="#B9D2E2" stroke="#B9D2E2" stroke-width="0.9" opacity="1"/>
+<polygon points="397.41,235.59 477.53,243.72 495.42,179.47" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="495.42,179.47 397.41,128.91 397.41,235.59" fill="#A2C1D4" stroke="#A2C1D4" stroke-width="0.9" opacity="1"/>
+<polygon points="495.42,179.47 477.53,243.72 527.05,142.08" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="477.53,71.12 495.42,179.47 527.05,142.08" fill="#6593AF" stroke="#6593AF" stroke-width="0.9" opacity="1"/>
+<polygon points="368.47,60.28 318.95,161.92 397.41,128.91" fill="#DDEDF8" stroke="#DDEDF8" stroke-width="0.9" opacity="1"/>
+<polygon points="368.47,60.28 397.41,128.91 477.53,71.12" fill="#DCEDF7" stroke="#DCEDF7" stroke-width="0.9" opacity="1"/>
+<polygon points="397.41,128.91 495.42,179.47 477.53,71.12" fill="#B8D2E1" stroke="#B8D2E1" stroke-width="0.9" opacity="1"/>
 </g>
+<g class="front-edges" stroke="#344651" stroke-width="2.2">
+<line x1="368.47" y1="232.88" x2="397.41" y2="235.59"/>
+<line x1="397.41" y1="235.59" x2="318.95" y2="161.92"/>
+<line x1="397.41" y1="235.59" x2="477.53" y2="243.72"/>
+<line x1="318.95" y1="161.92" x2="397.41" y2="128.91"/>
+<line x1="397.41" y1="235.59" x2="397.41" y2="128.91"/>
+<line x1="477.53" y1="243.72" x2="495.42" y2="179.47"/>
+<line x1="397.41" y1="235.59" x2="495.42" y2="179.47"/>
+<line x1="397.41" y1="128.91" x2="495.42" y2="179.47"/>
+<line x1="527.05" y1="142.08" x2="495.42" y2="179.47"/>
+<line x1="495.42" y1="179.47" x2="477.53" y2="71.12"/>
+<line x1="368.47" y1="60.28" x2="397.41" y2="128.91"/>
+<line x1="397.41" y1="128.91" x2="477.53" y2="71.12"/>
+</g>
+<g class="silhouette" stroke="#344651" stroke-width="3.8">
+<line x1="368.47" y1="232.88" x2="477.53" y2="243.72"/>
+<line x1="527.05" y1="142.08" x2="477.53" y2="243.72"/>
+<line x1="368.47" y1="232.88" x2="318.95" y2="161.92"/>
+<line x1="368.47" y1="60.28" x2="318.95" y2="161.92"/>
+<line x1="527.05" y1="142.08" x2="477.53" y2="71.12"/>
+<line x1="368.47" y1="60.28" x2="477.53" y2="71.12"/>
+</g>
+</g>
+<g id="capsomer-shell" stroke-linecap="round" stroke-linejoin="round">
+<g class="faces">
+<polygon points="645.47,60.28 603.10,106.16 622.75,108.00" fill="#C9DEEC" stroke="#C9DEEC" stroke-width="0.9" opacity="1"/>
+<polygon points="622.75,108.00 603.10,106.16 595.95,161.92" fill="#BFD7E6" stroke="#BFD7E6" stroke-width="0.9" opacity="1"/>
+<polygon points="674.41,235.59 622.75,225.15 689.27,259.47" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="634.89,181.54 622.75,225.15 674.41,235.59" fill="#8AAFC6" stroke="#8AAFC6" stroke-width="0.9" opacity="1"/>
+<polygon points="595.95,161.92 622.75,225.15 634.89,181.54" fill="#9ABBD0" stroke="#9ABBD0" stroke-width="0.9" opacity="1"/>
+<polygon points="674.41,235.59 689.27,259.47 742.52,237.06" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="742.52,237.06 689.27,259.47 754.53,243.72" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="595.95,161.92 634.89,181.54 622.75,108.00" fill="#C9DEEC" stroke="#C9DEEC" stroke-width="0.9" opacity="1"/>
+<polygon points="622.75,108.00 634.89,181.54 674.41,128.91" fill="#D9EBF6" stroke="#D9EBF6" stroke-width="0.9" opacity="1"/>
+<polygon points="708.91,188.90 634.89,181.54 674.41,235.59" fill="#A2C1D4" stroke="#A2C1D4" stroke-width="0.9" opacity="1"/>
+<polygon points="674.41,128.91 634.89,181.54 708.91,188.90" fill="#C2D9E8" stroke="#C2D9E8" stroke-width="0.9" opacity="1"/>
+<polygon points="796.90,197.84 742.52,237.06 754.53,243.72" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="772.42,179.47 742.52,237.06 796.90,197.84" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="674.41,235.59 742.52,237.06 708.91,188.90" fill="#739EB8" stroke="#739EB8" stroke-width="0.9" opacity="1"/>
+<polygon points="708.91,188.90 742.52,237.06 772.42,179.47" fill="#739EB8" stroke="#739EB8" stroke-width="0.9" opacity="1"/>
+<polygon points="674.41,128.91 708.91,188.90 742.52,119.91" fill="#C2D9E7" stroke="#C2D9E7" stroke-width="0.9" opacity="1"/>
+<polygon points="742.52,119.91 708.91,188.90 772.42,179.47" fill="#A1C1D4" stroke="#A1C1D4" stroke-width="0.9" opacity="1"/>
+<polygon points="754.53,71.12 777.25,78.85 710.73,44.53" fill="#8AAFC5" stroke="#8AAFC5" stroke-width="0.9" opacity="1"/>
+<polygon points="804.05,142.08 777.25,78.85 796.90,125.43" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="796.90,125.43 777.25,78.85 754.53,71.12" fill="#739DB7" stroke="#739DB7" stroke-width="0.9" opacity="1"/>
+<polygon points="796.90,125.43 796.90,197.84 804.05,142.08" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="772.42,179.47 796.90,197.84 796.90,125.43" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="772.42,179.47 796.90,125.43 742.52,119.91" fill="#89AFC5" stroke="#89AFC5" stroke-width="0.9" opacity="1"/>
+<polygon points="742.52,119.91 796.90,125.43 754.53,71.12" fill="#99BACF" stroke="#99BACF" stroke-width="0.9" opacity="1"/>
+<polygon points="689.27,69.91 710.73,44.53 645.47,60.28" fill="#C8DEEB" stroke="#C8DEEB" stroke-width="0.9" opacity="1"/>
+<polygon points="754.53,71.12 710.73,44.53 689.27,69.91" fill="#BED6E5" stroke="#BED6E5" stroke-width="0.9" opacity="1"/>
+<polygon points="645.47,60.28 622.75,108.00 689.27,69.91" fill="#E0F0FA" stroke="#E0F0FA" stroke-width="0.9" opacity="1"/>
+<polygon points="689.27,69.91 622.75,108.00 674.41,128.91" fill="#E7F5FE" stroke="#E7F5FE" stroke-width="0.9" opacity="1"/>
+<polygon points="742.52,119.91 689.27,69.91 674.41,128.91" fill="#D9EAF5" stroke="#D9EAF5" stroke-width="0.9" opacity="1"/>
+<polygon points="754.53,71.12 689.27,69.91 742.52,119.91" fill="#C8DEEB" stroke="#C8DEEB" stroke-width="0.9" opacity="1"/>
+</g>
+<g class="silhouette" stroke="#344651" stroke-width="3.8">
+<line x1="754.53" y1="243.72" x2="689.27" y2="259.47"/>
+<line x1="804.05" y1="142.08" x2="777.25" y2="78.85"/>
+<line x1="804.05" y1="142.08" x2="796.90" y2="197.84"/>
+<line x1="754.53" y1="243.72" x2="796.90" y2="197.84"/>
+<line x1="595.95" y1="161.92" x2="622.75" y2="225.15"/>
+<line x1="595.95" y1="161.92" x2="603.10" y2="106.16"/>
+<line x1="645.47" y1="60.28" x2="603.10" y2="106.16"/>
+<line x1="645.47" y1="60.28" x2="710.73" y2="44.53"/>
+<line x1="622.75" y1="225.15" x2="689.27" y2="259.47"/>
+<line x1="777.25" y1="78.85" x2="710.73" y2="44.53"/>
+</g>
+</g>
+<g id="capsomer-sites"><g transform="translate(804.05 142.08) rotate(-5.45) scale(3.84 12)"><polygon points="1.00,0.00 0.31,0.95 -0.81,0.59 -0.81,-0.59 0.31,-0.95" fill="#ffe1a9" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(777.25 78.85) rotate(-43.44) scale(3.84 12)"><polygon points="1.00,0.00 0.50,0.87 -0.50,0.87 -1.00,0.00 -0.50,-0.87 0.50,-0.87" fill="#daf4fb" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(754.53 243.72) rotate(59.27) scale(3.84 12)"><polygon points="1.00,0.00 0.31,0.95 -0.81,0.59 -0.81,-0.59 0.31,-0.95" fill="#ffe1a9" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(603.10 106.16) rotate(-154.68) scale(3.84 12)"><polygon points="1.00,0.00 0.50,0.87 -0.50,0.87 -1.00,0.00 -0.50,-0.87 0.50,-0.87" fill="#daf4fb" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(710.73 44.53) rotate(-84.30) scale(3.84 12)"><polygon points="1.00,0.00 0.50,0.87 -0.50,0.87 -1.00,0.00 -0.50,-0.87 0.50,-0.87" fill="#daf4fb" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(689.27 259.47) rotate(95.70) scale(3.84 12)"><polygon points="1.00,0.00 0.50,0.87 -0.50,0.87 -1.00,0.00 -0.50,-0.87 0.50,-0.87" fill="#daf4fb" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(796.90 197.84) rotate(25.32) scale(3.84 12)"><polygon points="1.00,0.00 0.50,0.87 -0.50,0.87 -1.00,0.00 -0.50,-0.87 0.50,-0.87" fill="#daf4fb" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(645.47 60.28) rotate(-120.73) scale(3.84 12)"><polygon points="1.00,0.00 0.31,0.95 -0.81,0.59 -0.81,-0.59 0.31,-0.95" fill="#ffe1a9" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(622.75 225.15) rotate(136.56) scale(3.84 12)"><polygon points="1.00,0.00 0.50,0.87 -0.50,0.87 -1.00,0.00 -0.50,-0.87 0.50,-0.87" fill="#daf4fb" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(595.95 161.92) rotate(174.55) scale(3.84 12)"><polygon points="1.00,0.00 0.31,0.95 -0.81,0.59 -0.81,-0.59 0.31,-0.95" fill="#ffe1a9" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(796.90 125.43) rotate(-15.33) scale(4.40 12)"><polygon points="1.00,0.00 0.50,0.87 -0.50,0.87 -1.00,0.00 -0.50,-0.87 0.50,-0.87" fill="#daf4fb" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(754.53 71.12) rotate(-56.01) scale(5.15 12)"><polygon points="1.00,0.00 0.31,0.95 -0.81,0.59 -0.81,-0.59 0.31,-0.95" fill="#ffe1a9" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(742.52 237.06) rotate(63.44) scale(5.69 12)"><polygon points="1.00,0.00 0.50,0.87 -0.50,0.87 -1.00,0.00 -0.50,-0.87 0.50,-0.87" fill="#daf4fb" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(622.75 108.00) rotate(-150.34) scale(6.81 12)"><polygon points="1.00,0.00 0.50,0.87 -0.50,0.87 -1.00,0.00 -0.50,-0.87 0.50,-0.87" fill="#daf4fb" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(674.41 235.59) rotate(107.02) scale(7.05 12)"><polygon points="1.00,0.00 0.31,0.95 -0.81,0.59 -0.81,-0.59 0.31,-0.95" fill="#ffe1a9" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(689.27 69.91) rotate(-97.45) scale(7.71 12)"><polygon points="1.00,0.00 0.50,0.87 -0.50,0.87 -1.00,0.00 -0.50,-0.87 0.50,-0.87" fill="#daf4fb" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(772.42 179.47) rotate(20.77) scale(8.36 12)"><polygon points="1.00,0.00 0.31,0.95 -0.81,0.59 -0.81,-0.59 0.31,-0.95" fill="#ffe1a9" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(634.89 181.54) rotate(155.60) scale(8.99 12)"><polygon points="1.00,0.00 0.50,0.87 -0.50,0.87 -1.00,0.00 -0.50,-0.87 0.50,-0.87" fill="#daf4fb" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(742.52 119.91) rotate(-37.04) scale(10.44 12)"><polygon points="1.00,0.00 0.50,0.87 -0.50,0.87 -1.00,0.00 -0.50,-0.87 0.50,-0.87" fill="#daf4fb" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(708.91 188.90) rotate(76.42) scale(11.23 12)"><polygon points="1.00,0.00 0.50,0.87 -0.50,0.87 -1.00,0.00 -0.50,-0.87 0.50,-0.87" fill="#daf4fb" stroke="#315765" stroke-width="0.12" opacity="1"/></g><g transform="translate(674.41 128.91) rotate(-137.94) scale(11.37 12)"><polygon points="1.00,0.00 0.31,0.95 -0.81,0.59 -0.81,-0.59 0.31,-0.95" fill="#ffe1a9" stroke="#315765" stroke-width="0.12" opacity="1"/></g></g>
+<text x="146" y="285" font-size="25" text-anchor="middle" font-weight="700">Outer shape</text>
+<text x="423" y="285" font-size="25" text-anchor="middle" font-weight="700">Triangular facets</text>
+<text x="700" y="285" font-size="25" text-anchor="middle" font-weight="700">Capsomer groups</text>
 </svg>

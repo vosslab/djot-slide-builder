@@ -1,10 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
-  <title>Affinity chromatography binds a complementary target</title>
-  <desc>One resin-filled column carries matrix-anchored ligands. A complementary target contacts a ligand while other differently shaped macromolecules pass through.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Affinity chromatography binds a complementary target</title>
+  <desc id="desc">One resin-filled column carries matrix-anchored ligands. A complementary target contacts a ligand while other differently shaped macromolecules pass through.</desc>
   <metadata>Source slide: biochem/LECT04/djot/lect04g-chromatography_2.djot; source image: biochem/LECT04/djot/assets/lect04g-chromatography_2/image_012.jpg.</metadata>
   <path d="M 82 72 L 425 72 L 425 412 Q 425 437 405 450 L 292 516 L 215 516 L 102 450 Q 82 437 82 412 Z" fill="#F8F7FA" stroke="#344651" stroke-width="3" stroke-linejoin="round"/>
   <ellipse cx="253" cy="73" rx="171" ry="25" fill="#FCFBFD" stroke="#344651" stroke-width="3"/>
+  <ellipse cx="253" cy="73" rx="157" ry="17" fill="#EDF1F5" stroke="#70838B" stroke-width="1.5"/>
+  <path d="M 240 516 H 266 V 534 H 240 Z" fill="#E2ECEF" stroke="#344651" stroke-width="2.5" stroke-linejoin="round"/>
   <circle cx="119" cy="127" r="14" fill="#DDD5E8" stroke="#9D91AD" stroke-width="1.4"/>
   <circle cx="115" cy="123" r="3" fill="#F5F1F8" stroke="#B6AFC0" stroke-width="0.8"/>
   <circle cx="161" cy="127" r="14" fill="#DDD5E8" stroke="#9D91AD" stroke-width="1.4"/>
@@ -55,8 +57,6 @@
   <circle cx="199" cy="252" r="3" fill="#F5F1F8" stroke="#B6AFC0" stroke-width="0.8"/>
   <circle cx="245" cy="256" r="14" fill="#DDD5E8" stroke="#9D91AD" stroke-width="1.4"/>
   <circle cx="241" cy="252" r="3" fill="#F5F1F8" stroke="#B6AFC0" stroke-width="0.8"/>
-  <circle cx="287" cy="256" r="14" fill="#DDD5E8" stroke="#9D91AD" stroke-width="1.4"/>
-  <circle cx="283" cy="252" r="3" fill="#F5F1F8" stroke="#B6AFC0" stroke-width="0.8"/>
   <circle cx="329" cy="256" r="14" fill="#DDD5E8" stroke="#9D91AD" stroke-width="1.4"/>
   <circle cx="325" cy="252" r="3" fill="#F5F1F8" stroke="#B6AFC0" stroke-width="0.8"/>
   <circle cx="371" cy="256" r="14" fill="#DDD5E8" stroke="#9D91AD" stroke-width="1.4"/>
@@ -87,10 +87,6 @@
   <circle cx="283" cy="338" r="3" fill="#F5F1F8" stroke="#B6AFC0" stroke-width="0.8"/>
   <circle cx="329" cy="342" r="14" fill="#DDD5E8" stroke="#9D91AD" stroke-width="1.4"/>
   <circle cx="325" cy="338" r="3" fill="#F5F1F8" stroke="#B6AFC0" stroke-width="0.8"/>
-  <circle cx="371" cy="342" r="14" fill="#DDD5E8" stroke="#9D91AD" stroke-width="1.4"/>
-  <circle cx="367" cy="338" r="3" fill="#F5F1F8" stroke="#B6AFC0" stroke-width="0.8"/>
-  <circle cx="119" cy="385" r="14" fill="#DDD5E8" stroke="#9D91AD" stroke-width="1.4"/>
-  <circle cx="115" cy="381" r="3" fill="#F5F1F8" stroke="#B6AFC0" stroke-width="0.8"/>
   <circle cx="161" cy="385" r="14" fill="#DDD5E8" stroke="#9D91AD" stroke-width="1.4"/>
   <circle cx="157" cy="381" r="3" fill="#F5F1F8" stroke="#B6AFC0" stroke-width="0.8"/>
   <circle cx="203" cy="385" r="14" fill="#DDD5E8" stroke="#9D91AD" stroke-width="1.4"/>
@@ -127,8 +123,8 @@
   <path d="M 281 248 L 289 256 L 281 264 L 273 256 Z" fill="#D59A32" stroke="#8D671C" stroke-width="1.5" stroke-linejoin="round"/>
   <line x1="147" y1="385" x2="133" y2="385" stroke="#344651" stroke-width="2" stroke-linecap="round"/>
   <path d="M 125 377 L 133 385 L 125 393 L 117 385 Z" fill="#D59A32" stroke="#8D671C" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M 132 112 L 132 405 M 125 396 L 132 405 L 139 396" fill="none" stroke="#3185A8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 253 516 L 253 545 M 244 537 L 253 546 L 262 537" fill="none" stroke="#3185A8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 253 428 L 253 507 M 246 498 L 253 507 L 260 498" fill="none" stroke="#3185A8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 253 537 L 253 553 M 246 544 L 253 553 L 260 544" fill="none" stroke="#3185A8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="221" cy="568" r="17" fill="#348CA0" stroke="#344651" stroke-width="2"/>
   <circle cx="233" cy="570" r="8" fill="#348CA0" stroke="#344651" stroke-width="1.5"/>
   <path d="M 204 563 Q 214 568 204 573" fill="none" stroke="#E6F2F3" stroke-width="3"/>

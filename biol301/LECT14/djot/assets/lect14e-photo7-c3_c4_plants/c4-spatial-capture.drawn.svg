@@ -1,54 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 680" role="img" aria-labelledby="title desc">
-  <title id="title">Two-cell carbon shuttle in C&#8324; photosynthesis</title>
-  <desc id="desc">In this malate&#8211;pyruvate example, mesophyll PEP carboxylase uses bicarbonate to form a four-carbon acid. Malate moves into the bundle-sheath cell, where it releases carbon dioxide for the Calvin cycle. Pyruvate returns to the mesophyll to regenerate PEP at the expense of ATP.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1005" height="573" viewBox="0 0 1005 573" role="img" aria-labelledby="title description" font-family="Atkinson Hyperlegible Next, sans-serif">
+  <title id="title">A two-cell carbon shuttle in C4 photosynthesis</title>
+  <desc id="description">Adjacent mesophyll and bundle-sheath cells trace the malate&#8211;pyruvate form of C4 photosynthesis. Mesophyll PEP carboxylase fixes bicarbonate into a four-carbon acid. Malate enters the bundle-sheath cell and releases carbon dioxide near the chloroplast Calvin cycle. Three-carbon pyruvate returns to the mesophyll, where ATP is used to regenerate PEP.</desc>
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#172e39"/>
+    <marker id="in" viewBox="0 0 12 12" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" refX="11" refY="6" orient="auto">
+      <path d="M1 1L11 6L1 11Z" fill="#9a6609"/>
     </marker>
-    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#176ba1"/>
+    <marker id="reflect" viewBox="0 0 12 12" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" refX="11" refY="6" orient="auto">
+      <path d="M1 1L11 6L1 11Z" fill="#246488"/>
     </marker>
-    <marker id="red-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#a04424"/>
+    <marker id="energy" viewBox="0 0 12 12" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" refX="11" refY="6" orient="auto">
+      <path d="M1 1L11 6L1 11Z" fill="#175a54"/>
+    </marker>
+    <marker id="arrow" viewBox="0 0 12 12" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" refX="11" refY="6" orient="auto">
+      <path d="M1 1L11 6L1 11Z" fill="#17374b"/>
+    </marker>
+    <marker id="h" viewBox="0 0 12 12" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" refX="11" refY="6" orient="auto">
+      <path d="M1 1L11 6L1 11Z" fill="#903976"/>
+    </marker>
+    <marker id="c" viewBox="0 0 12 12" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" refX="11" refY="6" orient="auto">
+      <path d="M1 1L11 6L1 11Z" fill="#175a54"/>
+    </marker>
+    <marker id="rust" viewBox="0 0 12 12" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" refX="11" refY="6" orient="auto">
+      <path d="M1 1L11 6L1 11Z" fill="#a24730"/>
     </marker>
   </defs>
-  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
-    <g id="cell-compartments">
-      <rect x="35" y="67" width="454" height="536" rx="40" fill="#eaf4db" stroke="#55784c" stroke-width="3"/>
-      <rect x="560" y="67" width="454" height="536" rx="40" fill="#e5f1e3" stroke="#4d775f" stroke-width="3"/>
-      <text x="262" y="122" font-size="29" text-anchor="middle" font-weight="bold" fill="#172e39">Mesophyll cell</text>
-      <text x="787" y="122" font-size="29" text-anchor="middle" font-weight="bold" fill="#172e39">Bundle-sheath cell</text>
-    </g>
-    <g id="carbon-capture">
-      <text x="262" y="174" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">CO&#8322; enters</text>
-      <path d="M262 186 V221" fill="none" stroke="#172e39" stroke-width="2.5" marker-end="url(#arrow)"/>
-      <text x="262" y="246" font-size="26" text-anchor="middle" font-weight="bold" fill="#146d67">HCO&#8323;&#8315;</text>
-      <path d="M262 257 V287" fill="none" stroke="#172e39" stroke-width="2.5" marker-end="url(#arrow)"/>
-      <text x="247" y="280" font-size="22" text-anchor="end" font-weight="bold" fill="#172e39">PEP</text>
-      <text x="283" y="278" font-size="19" text-anchor="start" font-weight="normal" fill="#172e39">PEP carboxylase</text>
-      <text x="262" y="325" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">Oxaloacetate</text>
-      <path d="M262 336 V367" fill="none" stroke="#172e39" stroke-width="2.5" marker-end="url(#arrow)"/>
-      <text x="262" y="396" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">Malate</text>
-    </g>
-    <g id="bundle-sheath-decarboxylation">
-      <path d="M314 389 H719" fill="none" stroke="#176ba1" stroke-width="3.6" marker-end="url(#blue-arrow)"/>
-      <text x="523" y="365" font-size="22" text-anchor="middle" font-weight="bold" fill="#176ba1">4 C</text>
-      <text x="771" y="396" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">Malate</text>
-      <path d="M809 383 Q874 369 876 297" fill="none" stroke="#a04424" stroke-width="3.1" marker-end="url(#red-arrow)"/>
-      <text x="874" y="275" font-size="24" text-anchor="middle" font-weight="bold" fill="#a04424">CO&#8322;</text>
-      <path d="M874 248 V212" fill="none" stroke="#a04424" stroke-width="3.1" marker-end="url(#red-arrow)"/>
-      <text x="874" y="188" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">Calvin cycle</text>
-      <path d="M771 407 V474" fill="none" stroke="#172e39" stroke-width="2.5" marker-end="url(#arrow)"/>
-      <text x="771" y="506" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">Pyruvate</text>
-    </g>
-    <g id="carbon-shuttle-return">
-      <path d="M714 498 H311" fill="none" stroke="#a04424" stroke-width="3.2" marker-end="url(#red-arrow)"/>
-      <text x="525" y="530" font-size="22" text-anchor="middle" font-weight="bold" fill="#a04424">3 C</text>
-      <text x="241" y="506" font-size="24" text-anchor="middle" font-weight="bold" fill="#172e39">Pyruvate</text>
-      <path d="M185 496 Q104 493 104 406 V286 Q104 274 130 274 L192 274" fill="none" stroke="#172e39" stroke-width="2.5" marker-end="url(#arrow)"/>
-      <text x="84" y="535" font-size="20" text-anchor="start" font-weight="bold" fill="#172e39">PEP regenerated</text>
-      <text x="84" y="564" font-size="21" text-anchor="start" font-weight="normal" fill="#172e39">ATP used</text>
-      <text x="525" y="647" font-size="21" text-anchor="middle" font-weight="normal" fill="#172e39">Malate&#8211;pyruvate example</text>
-    </g>
+  <path d="M15 88Q46 46 103 53L409 50Q479 46 501 85L511 460Q501 511 444 518L107 514Q47 523 22 474Z" fill="#e8f2d8" stroke="#305d46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M501 85Q534 49 597 52L914 54Q981 53 990 112L991 455Q980 501 925 515L569 519Q511 519 511 460Z" fill="#e0f0df" stroke="#305d46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text font-weight="700" x="262" y="101" font-size="36" fill="#175a54" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Mesophyll cell</text>
+  <text font-weight="700" x="764" y="101" font-size="36" fill="#175a54" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Bundle-sheath cell</text>
+  <ellipse cx="74" cy="153" rx="16" ry="8" fill="#b3cda0" stroke="#4d7955" stroke-width="1.5"/>
+  <ellipse cx="107" cy="164" rx="16" ry="8" fill="#b3cda0" stroke="#4d7955" stroke-width="1.5"/>
+  <ellipse cx="880" cy="381" rx="16" ry="8" fill="#b3cda0" stroke="#4d7955" stroke-width="1.5"/>
+  <ellipse cx="921" cy="406" rx="16" ry="8" fill="#b3cda0" stroke="#4d7955" stroke-width="1.5"/>
+  <ellipse cx="906" cy="459" rx="16" ry="8" fill="#b3cda0" stroke="#4d7955" stroke-width="1.5"/>
+  <ellipse cx="955" cy="429" rx="16" ry="8" fill="#b3cda0" stroke="#4d7955" stroke-width="1.5"/>
+  <g transform="translate(769 222) scale(0.5)">
+    <path d="M-178 -13C-171 -61 -108 -92 -30 -95C56 -99 137 -79 168 -36C195 2 166 57 104 79C41 103 -74 103 -133 70C-165 52 -185 21 -178 -13Z" fill="#b0cda5" stroke="#305d46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-167 -12C-160 -54 -100 -83 -29 -86C49 -90 127 -71 157 -34C180 2 155 49 101 70C40 91 -72 92 -128 62C-156 45 -176 18 -167 -12Z" fill="#edf3da" stroke="#4d7955" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
+  <path d="M699 226 A15 3 0 0 0 729 226 V231 A15 3 0 0 1 699 231Z" fill="#6a956b" stroke="#65905a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="714" cy="226" rx="15" ry="3" fill="#81a971" stroke="#305d46" stroke-width="1.5"/>
+  <path d="M699 220 A15 3 0 0 0 729 220 V225 A15 3 0 0 1 699 225Z" fill="#6a956b" stroke="#65905a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="714" cy="220" rx="15" ry="3" fill="#81a971" stroke="#305d46" stroke-width="1.5"/>
+  <path d="M810 223 A15 3 0 0 0 840 223 V228 A15 3 0 0 1 810 228Z" fill="#6a956b" stroke="#65905a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="825" cy="223" rx="15" ry="3" fill="#81a971" stroke="#305d46" stroke-width="1.5"/>
+  <path d="M810 217 A15 3 0 0 0 840 217 V222 A15 3 0 0 1 810 222Z" fill="#6a956b" stroke="#65905a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="825" cy="217" rx="15" ry="3" fill="#81a971" stroke="#305d46" stroke-width="1.5"/>
+  <text font-weight="700" x="769" y="219" font-size="32" fill="#175a54" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Calvin</text>
+  <text font-weight="700" x="769" y="246" font-size="32" fill="#175a54" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">cycle</text>
+  <text font-weight="700" x="240" y="146" font-size="33" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">CO&#8322; enters</text>
+  <text font-weight="700" x="240" y="210" font-size="33" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">HCO&#8323;&#8315;</text>
+  <text font-weight="700" x="240" y="308" font-size="32" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Oxaloacetate</text>
+  <text font-weight="700" x="275" y="371" font-size="33" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Malate</text>
+  <text font-weight="700" x="268" y="444" font-size="33" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Pyruvate</text>
+  <text font-weight="700" x="729" y="371" font-size="33" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Malate</text>
+  <text font-weight="700" x="731" y="444" font-size="33" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Pyruvate</text>
+  <path d="M240 155V181" fill="none" stroke="#17374b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M240 223V277" fill="none" stroke="#17374b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M251 318L264 339" fill="none" stroke="#17374b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text x="84" y="210" font-size="33" font-weight="700" fill="#17374b" text-anchor="middle">PEP</text>
+  <path d="M84 220V241Q84 252 95 252H240" fill="none" stroke="#17374b" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="240" cy="252" r="3.2" fill="#17374b"/>
+  <text x="310" y="240" font-size="32" font-weight="700" fill="#175a54">PEP</text>
+  <text x="310" y="274" font-size="32" font-weight="700" fill="#175a54">carboxylase</text>
+  <path d="M340 360H662" fill="none" stroke="#175a54" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#c)"/>
+  <text font-weight="700" x="458" y="341" font-size="35" fill="#175a54" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">4 C</text>
+  <path d="M646 432H354" fill="none" stroke="#a24730" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#rust)"/>
+  <text font-weight="700" x="458" y="420" font-size="35" fill="#a24730" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">3 C</text>
+  <path d="M729 381V416" fill="none" stroke="#17374b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M788 352Q857 322 808 253" fill="none" stroke="#175a54" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#c)"/>
+  <text font-weight="700" x="875" y="302" font-size="33" fill="#175a54" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">CO&#8322;</text>
+  <path d="M193 432C68 432 38 352 38 252V216Q38 204 46 204" fill="none" stroke="#17374b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text font-weight="700" x="46" y="478" font-size="31" fill="#17374b" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">ATP regenerates PEP</text>
+  <text font-weight="400" x="505" y="557" font-size="30" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Malate&#8211;pyruvate example</text>
+  <path d="M297 252H257" fill="none" stroke="#175a54" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

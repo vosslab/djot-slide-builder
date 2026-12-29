@@ -1,1 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="845" height="447" viewBox="85 13 845 447"><title>Two field observation notes</title><desc>An unspecified animal observation beside a defined count of bird visits.</desc><style>text{font-family:Arial,sans-serif;fill:#182638} .title{font-size:28px;font-weight:bold} .label{font-size:25px} .small{font-size:21px} .leaf{fill:#b4dcb6;stroke:#286341;stroke-width:5} .line{fill:none;stroke:#305270;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}</style><text x="500" y="44" text-anchor="middle" class="title">Two ways to record an observation</text><path d="M500 65 V450" stroke="#aab9c5" stroke-width="3"/><text x="250" y="92" text-anchor="middle" class="title">A</text><text x="750" y="92" text-anchor="middle" class="title">B</text><g fill="#7994a7"><path d="M95 195 Q135 155 175 195 Q135 180 95 195Z"/><path d="M595 195 Q635 155 675 195 Q635 180 595 195Z"/><path d="M765 185 Q805 145 845 185 Q805 170 765 185Z"/></g><text x="250" y="275" text-anchor="middle" class="label">Birds visited a tree.</text><text x="750" y="270" text-anchor="middle" class="label">Bird visits to one tree:</text><text x="750" y="310" text-anchor="middle" class="label">3 in the first 10 minutes</text><text x="750" y="350" text-anchor="middle" class="label">7 in the next 10 minutes</text><text x="750" y="412" text-anchor="middle" class="small">Illustrative counts; no cause inferred.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="855" height="442" viewBox="0 0 855 442" role="img" aria-labelledby="title desc">
+  <title id="title">Two ways to record an observation</title>
+  <desc id="desc">Both scenes show birds at the same tree. A records that birds visited a tree. B records three visits in the first ten minutes and seven in the next ten minutes. The example numbers are illustrative.</desc>
+  <style>
+    text {font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#213d4b;text-anchor:middle}
+    .title {font-size:29px;font-weight:700}
+    .observation {font-size:24px}
+  </style>
+  <defs>
+    <g id="tree" stroke="#4b7058" stroke-linejoin="round">
+      <path d="M-12 134Q-3 101-6 75L-29 52L-21 47L2 63L16 36L26 38L16 72L38 58L44 64L14 91L12 136Z" fill="#aa8767" stroke="#694f3f" stroke-width="2.7"/>
+      <path d="M-59 51Q-68 26-44 16Q-38-9-11-3Q7-22 27-7Q52-6 54 18Q73 23 70 46Q72 64 51 69Q35 85 15 76Q2 88-20 72Q-37 80-50 63Q-59 63-59 51Z" fill="#acc8a2" stroke-width="3"/>
+      <path d="M-6 79Q-2 61 13 41M5 57L-23 42M11 47L36 32M-25 63Q-40 59-42 46M21 64Q35 65 43 54" fill="none" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="M-50 136Q-13 127 23 136Q43 140 55 134" fill="none" stroke="#77967d" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g id="bird" stroke="#385567" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-25 6L-13 3Q-7-8 8-6Q13-15 23-13Q30-11 31-7L40-4L31-1Q26 9 14 13Q2 15-8 10L-28 14Z" fill="#81a5b9"/>
+      <path d="M-14 7Q-1 0 16 1Q8 11-5 11Z" fill="#5b8298"/>
+      <path d="M9 13l-1 5m8-5l-1 6m-10 0h17" fill="none"/>
+      <circle cx="24" cy="-7" r="1.6" fill="#263b49" stroke="none"/>
+    </g>
+  </defs>
+  <text x="427.5" y="42" class="title">Two ways to record an observation</text>
+  <path d="M427.5 65V418" stroke="#9bafb6" stroke-width="2"/>
+  <text x="213.5" y="89" class="title">A</text>
+  <text x="641.5" y="89" class="title">B</text>
+  <use href="#tree" transform="translate(211 131)"/>
+  <use href="#tree" transform="translate(640 131)"/>
+  <path d="M218 204Q247 183 277 177H311M647 204Q676 183 706 177H740"
+        fill="none" stroke="#694f3f" stroke-width="3" stroke-linecap="round"/>
+  <use href="#bird" transform="translate(287 159) scale(.95)"/>
+  <use href="#bird" transform="translate(716 159) scale(.95)"/>
+  <text x="213.5" y="324" class="observation">Birds visited a tree.</text>
+  <text x="641.5" y="315" class="observation">Bird visits to one tree</text>
+  <text x="641.5" y="349" font-size="22">3 in the first 10 minutes</text>
+  <text x="641.5" y="380" font-size="22">7 in the next 10 minutes</text>
+  <text x="641.5" y="412" font-size="18">Illustrative counts. No cause inferred.</text>
+</svg>

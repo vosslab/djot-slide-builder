@@ -160,19 +160,16 @@ Lipids generally lack repeating monomer chains.
 
 Trace the three glycerol carbons. Follow the bond from each carbon to its hydroxyl group. On the fatty acid, find the carboxyl carbon and both oxygens. Trace the connected carbons in the hydrocarbon chain.
 
-=== layout: stacked-panels
-
+=== layout: one-panel
 
 # Build a Fat From Four Pieces
 
-@top
+@body
+
+![Glycerol and three palmitic acids are shown before and after the modeled reaction. Each glycerol oxygen forms a bond to an acid's carbonyl carbon. The removed glycerol H and acid OH account for one water molecule at each of the three links.](assets/lect04d-lipid/tripalmitin-condensation-model.drawn.svg)
 
 - *Triacylglycerol* (triglyceride) &mdash; three fatty-acid chains, three ester links to glycerol
 - Trace each new O&ndash;C bond. Find H and OH for each water in this model.
-
-@bottom
-
-![Glycerol and three palmitic acids are shown before and after the modeled reaction. Each glycerol oxygen forms a bond to an acid's carbonyl carbon. The removed glycerol H and acid OH account for one water molecule at each of the three links.](assets/lect04d-lipid/tripalmitin-condensation-model.drawn.svg)
 
 @speaker-notes
 
@@ -182,23 +179,19 @@ Start with the first glycerol O-H. Trace that O and the neighboring fatty acid's
 
 # What Is A Phospholipid?
 
-=== layout: image-comparison
+=== layout: two-panels
 
 # One Phospholipid, Three Views
 
-@top-left
+@left
 
 ![Phosphatidylcholine formula with a green highlight on the phosphorus and a gold highlight on the cis double bond that bends one of the two fatty-acid tails.](assets/lect04d-lipid/phosphatidylcholine.drawn.svg)
 
-@top-right
-
-![A space-filling phospholipid model and a membrane symbol with a labeled hydrophilic head and two hydrophobic tails.](assets/lect04d-lipid/openstax-3-19-model-and-symbol.png)
-
-@bottom-left
-
 *Phosphatidylcholine formula.* Find the phosphate (green) and the *cis* C=C (gold) that bends one tail.
 
-@bottom-right
+@right
+
+![A space-filling phospholipid model and a membrane symbol with a labeled hydrophilic head and two hydrophobic tails.](assets/lect04d-lipid/openstax-3-19-model-and-symbol.png)
 
 *Space-filling model and membrane symbol.* Find the head and both hydrophobic tails in each view.
 

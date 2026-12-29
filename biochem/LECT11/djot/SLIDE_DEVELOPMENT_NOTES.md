@@ -21,7 +21,10 @@ transport evidence remains in place.
 
 ## Recipes
 
-Run from the slide-builder root; outputs go under `_temp/`.
+Run from the slide-builder root. `lipid_packing` owns the L11B micelle and bilayer.
+`transport_art` owns the L11C transport modes and all six pump cutaways. It builds the inward-
+and outward-facing profiles, membrane openings, labels, and ion markers as editable vectors.
+Each command writes to its own directory under `_temp/`.
 
 ```sh
 out="$PWD/_temp/lipid_packing"

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="700" height="410" viewBox="0 0 700 410" role="img" aria-labelledby="title desc">
   <title id="title">Processed mRNA exits through a nuclear pore</title>
   <desc id="desc">An mRNA strand passes through a bounded opening in the double nuclear envelope. DNA remains on the nuclear side.</desc>
-  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
+  <g font-family="Atkinson Hyperlegible Next, IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
     <defs>
-      <marker id="flow" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
-        <path d="M0 0 10 4.5 0 9Z" fill="#ad5044"/>
+      <marker id="flow" markerWidth="23" markerHeight="22" refX="6" refY="11" orient="auto" markerUnits="userSpaceOnUse">
+        <path d="M0 0.5 22 11 0 21.5Z" fill="#ad5044"/>
       </marker>
     </defs>
     <path d="M21 23H308q-35 91-34 181-1 92 34 181H21Z" fill="#f0ebf5"/>

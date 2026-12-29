@@ -1,30 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 505" role="img" aria-labelledby="title desc">
-  <title id="title">Catalyzed and uncatalyzed approach to equilibrium</title>
-  <desc id="desc">From the same initial product concentration, the catalyzed curve rises more steeply. Both approach the same equilibrium product concentration.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#172e39"/>
-    </marker>
-    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#176ba1"/>
-    </marker>
-    <marker id="red-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#a04424"/>
-    </marker>
-  </defs>
-  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
-    <g id="axes">
-      <path d="M100 49 V431 H769" fill="none" stroke="#172e39" stroke-width="2.6"/>
-      <g transform="translate(39 239) rotate(-90)"><text x="0" y="0" font-size="25" text-anchor="middle" font-weight="normal" fill="#172e39">Product concentration</text></g>
-      <text x="443" y="476" font-size="26" text-anchor="middle" font-weight="normal" fill="#172e39">Time</text>
-      <path d="M119 104 H758" fill="none" stroke="#7f929c" stroke-width="1.8" stroke-dasharray="7 5"/>
-      <text x="756" y="82" font-size="23" text-anchor="end" font-weight="bold" fill="#172e39">Same equilibrium</text>
-    </g>
-    <g id="product-curves">
-      <path d="M120 406 C179 197 223 140 300 114 C351 98 495 104 755 104" fill="none" stroke="#146d67" stroke-width="4.8"/>
-      <path d="M120 406 C236 334 340 260 456 208 C566 160 668 135 755 122" fill="none" stroke="#176ba1" stroke-width="4.8"/>
-      <text x="354" y="145" font-size="24" text-anchor="start" font-weight="bold" fill="#146d67">With enzyme</text>
-      <text x="421" y="264" font-size="24" text-anchor="start" font-weight="bold" fill="#176ba1">Without enzyme</text>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="487" viewBox="0 0 850 487" role="img" aria-labelledby="title desc" font-family="Atkinson Hyperlegible Next, sans-serif">
+<title id="title">Catalyzed and uncatalyzed approach to equilibrium</title>
+<desc id="desc">Calculated illustrative curves begin at the same product concentration and approach the same equilibrium asymptote. The reaction with enzyme has the steeper initial rise.</desc>
+
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0 1L13 7L0 13Z" fill="#425a6d"/></marker></defs><path d="M86 420V38" stroke="#425a6d" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/><path d="M86 420H831" stroke="#425a6d" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/><path d="M96 82H823" stroke="#6e8796" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/><text x="812" y="61" font-size="35" fill="#18324b" font-weight="600" text-anchor="end">Shared equilibrium</text><path d="M97.00 407.00L104.54 376.38L112.08 348.64L119.62 323.52L127.17 300.76L134.71 280.15L142.25 261.48L149.79 244.57L157.33 229.25L164.88 215.38L172.42 202.81L179.96 191.43L187.50 181.12L195.04 171.78L202.58 163.32L210.12 155.66L217.67 148.72L225.21 142.43L232.75 136.74L240.29 131.58L247.83 126.91L255.38 122.68L262.92 118.85L270.46 115.37L278.00 112.23L285.54 109.38L293.08 106.80L300.62 104.46L308.17 102.35L315.71 100.43L323.25 98.69L330.79 97.12L338.33 95.70L345.88 94.41L353.42 93.24L360.96 92.18L368.50 91.22L376.04 90.35L383.58 89.56L391.12 88.85L398.67 88.21L406.21 87.62L413.75 87.09L421.29 86.61L428.83 86.18L436.38 85.78L443.92 85.43L451.46 85.10L459.00 84.81L466.54 84.55L474.08 84.31L481.62 84.09L489.17 83.89L496.71 83.71L504.25 83.55L511.79 83.41L519.33 83.27L526.88 83.15L534.42 83.05L541.96 82.95L549.50 82.86L557.04 82.78L564.58 82.70L572.12 82.64L579.67 82.58L587.21 82.52L594.75 82.47L602.29 82.43L609.83 82.39L617.38 82.35L624.92 82.32L632.46 82.29L640.00 82.26L647.54 82.24L655.08 82.21L662.62 82.19L670.17 82.18L677.71 82.16L685.25 82.14L692.79 82.13L700.33 82.12L707.88 82.11L715.42 82.10L722.96 82.09L730.50 82.08L738.04 82.07L745.58 82.07L753.12 82.06L760.67 82.05L768.21 82.05L775.75 82.04L783.29 82.04L790.83 82.04L798.38 82.03L805.92 82.03L813.46 82.03L821.00 82.02" stroke="#00775f" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round" /><path d="M97.00 407.00L104.54 392.93L112.08 379.46L119.62 366.58L127.17 354.26L134.71 342.47L142.25 331.19L149.79 320.40L157.33 310.07L164.88 300.19L172.42 290.75L179.96 281.71L187.50 273.06L195.04 264.78L202.58 256.87L210.12 249.30L217.67 242.05L225.21 235.12L232.75 228.49L240.29 222.15L247.83 216.08L255.38 210.27L262.92 204.72L270.46 199.40L278.00 194.32L285.54 189.45L293.08 184.80L300.62 180.35L308.17 176.09L315.71 172.01L323.25 168.12L330.79 164.39L338.33 160.82L345.88 157.41L353.42 154.14L360.96 151.02L368.50 148.03L376.04 145.17L383.58 142.43L391.12 139.82L398.67 137.31L406.21 134.92L413.75 132.63L421.29 130.43L428.83 128.34L436.38 126.33L443.92 124.41L451.46 122.57L459.00 120.82L466.54 119.13L474.08 117.53L481.62 115.99L489.17 114.52L496.71 113.11L504.25 111.76L511.79 110.47L519.33 109.24L526.88 108.06L534.42 106.93L541.96 105.85L549.50 104.82L557.04 103.83L564.58 102.89L572.12 101.98L579.67 101.12L587.21 100.29L594.75 99.50L602.29 98.74L609.83 98.01L617.38 97.32L624.92 96.66L632.46 96.02L640.00 95.41L647.54 94.83L655.08 94.28L662.62 93.75L670.17 93.24L677.71 92.75L685.25 92.29L692.79 91.84L700.33 91.41L707.88 91.01L715.42 90.62L722.96 90.24L730.50 89.89L738.04 89.54L745.58 89.22L753.12 88.91L760.67 88.61L768.21 88.32L775.75 88.05L783.29 87.78L790.83 87.53L798.38 87.29L805.92 87.07L813.46 86.85L821.00 86.64" stroke="#076dad" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 8"/><text x="105" y="63" font-size="35" fill="#00775f" font-weight="600" text-anchor="start">With enzyme</text><text x="362" y="196" font-size="35" fill="#076dad" font-weight="600" text-anchor="start">Without enzyme</text><text x="454" y="465" font-size="35" fill="#18324b" font-weight="600" text-anchor="middle">Time</text><g transform="rotate(-90 33 228)"><text x="33" y="228" font-size="35" fill="#18324b" font-weight="600" text-anchor="middle">Product concentration</text></g>
 </svg>

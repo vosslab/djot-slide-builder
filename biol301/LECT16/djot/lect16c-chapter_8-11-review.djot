@@ -235,7 +235,7 @@ Original BIOL 301 course illustration.
 
 @left
 
-![Effects of temperature and pH on enzyme activity](assets/lect16c-chapter_8-11-review/re16-slide022-refresh.svg)
+![Conceptual enzyme activity graphs show a peak at the optimum temperature and at the optimum pH, with lower activity on either side of each peak.](repo:biol301/LECT11/djot/assets/lect11b-enzymes/temperature-ph.drawn.svg)
 
 
 @right
@@ -485,13 +485,13 @@ Original BIOL 301 course illustration.
 
 Original BIOL 301 course illustration.
 
-=== layout: two-plus-one-panels
+=== layout: two-panels
 
-@top-left
+@left
+
+## Pigment Structures
 
 ![Chlorophyll a (A) and chlorophyll b (B), with methyl and formyl groups, respectively](repo:biol301/LECT13/djot/assets/lect13c-photo2-light/chlorophyll-ab.drawn.svg)
-
-@bottom-left
 
 ![All-trans beta-carotene (C), with conjugated double bonds along its carbon chain](repo:biol301/LECT13/djot/assets/lect13c-photo2-light/beta-carotene.drawn.svg)
 
@@ -547,7 +547,7 @@ OpenStax, _Biology 2e_, Fig. 8.19, Rao, Ryan, Tag, Fletcher and Hawkins, Texas A
 
 @body
 
-![Calvin cycle phases and carbon accounting](assets/lect16c-chapter_8-11-review/re16-slide093-calvin-carbon-balance.svg)
+![Over three Calvin-cycle turns, three CO2 and three RuBP supply 18 carbons to six G3P. One G3P leaves with three carbons, and five G3P supply 15 carbons to regenerate three RuBP.](repo:biol301/LECT14/djot/assets/lect14d-photo6-dark_reactions/carbon-loop-answer.drawn.svg)
 
 @citation
 
@@ -604,7 +604,7 @@ Original BIOL 301 course illustration.
 
 @body
 
-![Three stages of cell signaling](assets/lect16c-chapter_8-11-review/re16-slide104-refresh.svg)
+![A ligand binds a receptor outside the cell. A dashed arrow leads from the receptor to an intracellular relay, and a solid arrow leads from the relay to a target whose activity changes.](repo:biol301/LECT15/djot/assets/lect15c-cell_comm_2-reception/stages-reception-response.drawn.svg)
 
 
 
@@ -729,7 +729,7 @@ Original BIOL 301 course illustration.
 
 @right
 
-![Autophagy stages](assets/lect16c-chapter_8-11-review/re16-slide130-refresh.svg)
+![A phagophore encloses cargo in a double-membrane autophagosome. Its outer membrane fuses with a lysosome, where the cargo is broken down for reuse.](repo:biol301/LECT16/djot/assets/lect16b-cell_comm_5-cell_death/autophagy-cycle.drawn.svg)
 
 @citation
 

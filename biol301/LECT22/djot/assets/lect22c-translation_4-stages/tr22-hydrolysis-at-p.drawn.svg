@@ -34,7 +34,7 @@
 <path d="M 491 304 C 481 298 480 288 485 278 C 491 267 486 257 477 252 C 461 242 449 233 432 229 L 413 226 C 405 224 405 215 412 212 C 421 208 432 211 446 214 C 464 219 480 224 496 221 C 515 216 530 225 534 240 C 538 253 526 259 519 269 C 512 280 522 293 511 301 C 506 305 499 305 491 304 Z" stroke="#004D3E" stroke-width="3.4" fill="#CCFFF5" stroke-linecap="round" stroke-linejoin="round"/><path d="M 414 219 C 445 221 466 238 487 238 C 502 238 510 230 520 236" stroke="#004D3E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="factor-callout">
-<path d="M 522 265 L 552 243 H 568" stroke="#004D3E" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="579" y="237" fill="#004D3E" font-family="Atkinson Hyperlegible Next" font-size="25" font-weight="600" text-anchor="start">Release factor</text><text x="579" y="265" fill="#004D3E" font-family="Atkinson Hyperlegible Next" font-size="23" font-weight="500" text-anchor="start">(protein)</text>
+<path d="M 522 265 L 562 243 H 596" stroke="#004D3E" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="601" y="237" fill="#004D3E" font-family="Atkinson Hyperlegible Next" font-size="23" font-weight="600" text-anchor="start">Release factor</text><text x="601" y="265" fill="#004D3E" font-family="Atkinson Hyperlegible Next" font-size="23" font-weight="500" text-anchor="start">(protein)</text>
 </g>
 <g id="paired-trna">
 <path d="M 376 287 C 374 270 360 259 341 242 C 323 225 324 214 337 210 C 348 206 370 214 389 212" fill="none" stroke="#460A5C" stroke-width="21" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
@@ -78,8 +78,8 @@
 <text x="1095" y="342" fill="#460A5C" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="600" text-anchor="middle">tRNA</text>
 <path d="M 902 165 H 973" stroke="#662500" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="937" cy="165" r="16" fill="none" stroke="#662500" stroke-width="2.5" stroke-dasharray="4 3"/>
-<text x="937" y="123" fill="#043E62" font-family="Atkinson Hyperlegible Next" font-size="28" font-weight="700" text-anchor="middle">H&#8322;O</text>
-<path d="M 937 128 V 141 M 930 136 L 937 143 L 944 136" stroke="#043E62" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="937" y="118" fill="#043E62" font-family="Atkinson Hyperlegible Next" font-size="28" font-weight="700" text-anchor="middle">H&#8322;O</text>
+<path d="M 937 132 V 141 M 930 136 L 937 143 L 944 136" stroke="#043E62" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 937 184 V 192" stroke="#662500" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="937" y="218" fill="#662500" font-family="Atkinson Hyperlegible Next" font-size="24" font-weight="600" text-anchor="middle">Ester bond</text>
 </g>

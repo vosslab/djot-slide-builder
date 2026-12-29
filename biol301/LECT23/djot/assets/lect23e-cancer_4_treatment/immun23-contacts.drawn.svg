@@ -1,1 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><rect width="900" height="520" rx="24" fill="white"/><style>text{font:600 21px Arial,Helvetica,sans-serif;fill:#243746}.s{font-size:17px;font-weight:400}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#17324d"/></marker></defs><circle cx="645" cy="267" r="88" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><circle cx="645" cy="267" r="22.0" fill="#e76f51"/><path d="M176 267q8 -76 76 -76q76 0 76 76q0 76 -76 76q-76 0 -76 -76q-76 -76 0 -76z" fill="#d5eaf3" stroke="#2878a5" stroke-width="5"/><circle cx="252" cy="267" r="12" fill="#2878a5"/><path d="M329 267h112" stroke="#7868a6" stroke-width="7"/><path d="M350 249l18 18-18 18m70-36l-18 18 18 18" fill="none" stroke="#7868a6" stroke-width="4"/><text x="385" y="218" text-anchor="middle" class="s">target</text><path d="M326 313Q480 370 560 313" stroke="#e76f51" stroke-width="7" fill="none"/><circle cx="450" cy="344" r="12" fill="#e9c46a"/><text x="450" y="405" text-anchor="middle" class="s">PD-1 meets PD-L1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="405" viewBox="0 0 1000 405" role="img" aria-labelledby="title desc">
+<title id="title">Two contacts between a tumor cell and a T cell</title>
+<desc id="desc">Target recognition and the separate PD-L1&#8211;PD-1 pair occupy two positions on opposing membranes. An inward arrow shows the inhibitory signal at PD-1.</desc>
+<g font-family="Atkinson Hyperlegible Next,Atkinson Hyperlegible,Arial,sans-serif">
+<defs><marker id="arrow" viewBox="0 0 11 12" refX="10" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#425763"/></marker></defs>
+<path d="M19 69 Q152 40 284 62 Q382 78 398 121 Q409 146 401 178 Q398 205 400 223 Q414 258 399 292 Q377 339 286 361 Q141 391 19 363Z" fill="#F4D7CE" stroke="#9B4947" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M981 70 Q855 37 723 61 Q633 73 585 105 Q550 127 534 163 Q528 186 537 220 Q548 244 530 281 Q503 339 708 365 Q853 394 981 364Z" fill="#D5EAEE" stroke="#246280" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M101 193 C119 144 177 130 215 152 Q266 185 245 236 Q233 277 170 277 Q97 265 101 193Z" fill="#D99C99" stroke="#9B4947" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M730 165 C780 128 875 142 899 193 Q914 243 870 269 Q824 292 769 266 Q716 247 723 208 Q716 185 730 165Z" fill="#9EC8D8" stroke="#246280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="170" cy="214" rx="13" ry="11" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="817" cy="217" rx="13" ry="11" fill="#246280" stroke="none" stroke-width="2" />
+<g id="pd1-pdl1-engagement" transform="translate(416 277)">
+<path d="M-17 -5 Q-11 -23 2 -23 L14 -20 L8 -5Z" fill="#F8D889" stroke="#986300" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M9 -9 L25 -17 L40 -15 L49 -5 L42 5 L27 8 L10 2Z" fill="#E3CFED" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52 -6 L70 -15 L87 -14 L101 -6 L122 -5 V6 L100 6 L88 14 L72 15 L54 8 L47 4Z" fill="#B7DBED" stroke="#246280" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g id="antigen-recognition" transform="translate(416 170)">
+<path d="M-17 -5 Q-10 -14 9 -12 V12 Q-10 13 -17 4Z" fill="#E6AD91" stroke="#9B4947" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M7 -13 Q22 -24 37 -11 L48 -6 L44 3 L34 10 L16 12 L7 6Z" fill="#F8D889" stroke="#986300" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M46 -9 Q68 -24 82 -17 L109 -6 L122 -6 V6 L108 7 L84 18 Q69 25 44 7 L42 3 L48 -2Z" fill="#BDE2DF" stroke="#176E70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="156" y="112" text-anchor="middle" fill="#7c3a39" font-size="32" font-weight="700">Tumor cell</text>
+<text x="842" y="111" text-anchor="middle" fill="#215975" font-size="32" font-weight="700">T cell</text>
+<text x="455" y="66" text-anchor="middle" fill="#176E70" font-size="26" font-weight="700">Target recognition</text>
+<path d="M455 77 V148" fill="none" stroke="#425763" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="320" y="319" text-anchor="middle" fill="#60407A" font-size="23" font-weight="700">PD-L1</text>
+<path d="M355 310 L447 287" fill="none" stroke="#425763" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="615" y="319" text-anchor="middle" fill="#215975" font-size="23" font-weight="700">PD-1</text>
+<path d="M586 308 L494 288" fill="none" stroke="#425763" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M538 276 Q570 273 607 250" fill="none" stroke="#425763" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<text x="621" y="214" text-anchor="middle" fill="#215975" font-size="23" font-weight="700">Inhibitory</text>
+<text x="629" y="237" text-anchor="middle" fill="#215975" font-size="23" font-weight="700">signal</text>
+</g>
+</svg>

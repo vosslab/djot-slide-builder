@@ -1,12 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="222" viewBox="0 0 600 222" role="img" aria-labelledby="title desc">
   <title id="title">Experiment cartoon for a light and dark bean seedling study</title>
-  <desc id="desc">A four-step diagram shows random assignment of 12 bean seedlings, seven days in light or dark with the same water and growing conditions, measurement of shoot length, and a comparison of the two groups.</desc>
-  <defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#24578f"/></marker><style>.label{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#17202a}.box{fill:#eef5fb;stroke:#24578f;stroke-width:4}.arrow{stroke:#24578f;stroke-width:5;marker-end:url(#arrow)}</style></defs>
-  <g><rect x="35" y="140" width="230" height="260" rx="25" class="box"/><text x="150" y="195" text-anchor="middle" class="label" font-size="27" font-weight="700">Start</text><circle cx="100" cy="270" r="24" fill="#78a742"/><circle cx="155" cy="270" r="24" fill="#78a742"/><circle cx="210" cy="270" r="24" fill="#78a742"/><text x="150" y="330" text-anchor="middle" class="label" font-size="23">12 independent</text><text x="150" y="360" text-anchor="middle" class="label" font-size="23">bean seedlings</text></g>
-  <line x1="280" y1="270" x2="365" y2="270" class="arrow"/>
-  <g><rect x="380" y="95" width="270" height="350" rx="25" class="box"/><text x="515" y="145" text-anchor="middle" class="label" font-size="27" font-weight="700">Assign conditions</text><text x="515" y="205" text-anchor="middle" class="label" font-size="23">Randomly assign</text><text x="515" y="245" text-anchor="middle" class="label" font-size="23">6 to light</text><text x="515" y="285" text-anchor="middle" class="label" font-size="23">6 to dark</text><text x="515" y="345" text-anchor="middle" class="label" font-size="20">Same water, soil,</text><text x="515" y="375" text-anchor="middle" class="label" font-size="20">and 7-day duration</text></g>
-  <line x1="665" y1="270" x2="750" y2="270" class="arrow"/>
-  <g><rect x="765" y="95" width="215" height="350" rx="25" class="box"/><text x="873" y="145" text-anchor="middle" class="label" font-size="27" font-weight="700">Measure</text><text x="873" y="215" text-anchor="middle" class="label" font-size="23">Shoot length</text><text x="873" y="250" text-anchor="middle" class="label" font-size="23">in cm</text><line x1="835" y1="300" x2="835" y2="395" stroke="#b34222" stroke-width="8"/><path d="M865 390 L865 290 M850 390 L880 390" stroke="#78a742" stroke-width="10"/><text x="873" y="425" text-anchor="middle" class="label" font-size="18">one value per seedling</text></g>
-  <line x1="995" y1="270" x2="1080" y2="270" class="arrow"/>
-  <g><rect x="1090" y="140" width="85" height="260" rx="25" class="box"/><text x="1132" y="220" text-anchor="middle" class="label" font-size="19">Compare</text><text x="1132" y="252" text-anchor="middle" class="label" font-size="19">light</text><text x="1132" y="282" text-anchor="middle" class="label" font-size="19">and</text><text x="1132" y="312" text-anchor="middle" class="label" font-size="19">dark</text></g>
+  <desc id="desc">Twelve independent bean seedlings are randomly assigned to light or dark, six per group. Both groups have the same water, soil and seven-day duration. Shoot length is measured once per seedling in centimetres. The two groups' measurements are then compared.</desc>
+  <defs>
+    <style>
+      text {font-family:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",Arial,sans-serif;fill:#1b3548;text-anchor:middle}
+      .heading {font-size:22px;font-weight:700}
+      .label {font-size:17px}
+      .treatment {font-size:17px;font-weight:700}
+      .panel {fill:#edf5fa;stroke:#396785;stroke-width:1.5}
+      .light {fill:#fff6d9;stroke:#a87936;stroke-width:1.3}
+      .dark {fill:#e0e7f2;stroke:#657493;stroke-width:1.3}
+    </style>
+    <g id="seedling" stroke="#38643d" stroke-width="1.4" stroke-linejoin="round">
+      <path d="M0 22C-2 12 1 5 2-3M0 10Q-5 4-11 4Q-12 11 0 14M1 7Q5-1 11-1Q12 7 1 11" fill="#80ae63"/>
+      <path d="M-8 22H8L6 32H-6Z" fill="#b47652" stroke="#734f40"/>
+      <path d="M-9 22H9" fill="none" stroke="#734f40" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <path id="arrow" d="M0 0h11m-5-5l5 5l-5 5" fill="none" stroke="#24578f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="record-lines" d="M0 0h19m-19 7h19m-19 7h19m-19 7h19m-19 7h19m-19 7h19" stroke="#657493" stroke-width="1.3" stroke-linecap="round"/>
+  </defs>
+
+  <g id="seedling-sample" transform="translate(3 4)">
+    <rect width="135" height="214" rx="9" class="panel"/>
+    <text x="67.5" y="29" class="heading">Start</text>
+    <g transform="translate(0 65) scale(.76)">
+      <use href="#seedling" x="23"/><use href="#seedling" x="49"/><use href="#seedling" x="75"/>
+      <use href="#seedling" x="101"/><use href="#seedling" x="127"/><use href="#seedling" x="153"/>
+      <use href="#seedling" x="23" y="43"/><use href="#seedling" x="49" y="43"/><use href="#seedling" x="75" y="43"/>
+      <use href="#seedling" x="101" y="43"/><use href="#seedling" x="127" y="43"/><use href="#seedling" x="153" y="43"/>
+    </g>
+    <text x="67.5" y="157" class="label">12 independent</text>
+    <text x="67.5" y="180" class="label">bean seedlings</text>
+  </g>
+  <use href="#arrow" x="142" y="110"/>
+
+  <g id="conditions" transform="translate(156 4)">
+    <rect width="135" height="214" rx="9" class="panel"/>
+    <text x="67.5" y="29" class="heading">Assign</text>
+    <text x="67.5" y="55" class="label">At random</text>
+    <rect x="8" y="66" width="57" height="66" rx="6" class="light"/>
+    <rect x="70" y="66" width="57" height="66" rx="6" class="dark"/>
+    <g transform="translate(36 86)" stroke="#87562d" stroke-width="1.4" stroke-linecap="round" fill="#f8cc67">
+      <circle r="6.5"/>
+      <path d="M0-10v-2m0 24v-2m-10-10h-2m24 0h-2M-7-7l-2-2m18 18l-2-2m0-14l2-2M-9 9l2-2"/>
+    </g>
+    <path d="M101 75a12 12 0 0 0 8 16a11 11 0 1 1-8-16Z" fill="#657493"/>
+    <text x="36.5" y="117" class="treatment">6 light</text>
+    <text x="98.5" y="117" class="treatment">6 dark</text>
+    <text x="67.5" y="157" class="label">Same water</text>
+    <text x="67.5" y="179" class="label">and soil</text>
+    <text x="67.5" y="201" class="label">7 days</text>
+  </g>
+  <use href="#arrow" x="295" y="110"/>
+
+  <g id="measurement" transform="translate(309 4)">
+    <rect width="135" height="214" rx="9" class="panel"/>
+    <text x="67.5" y="29" class="heading">Measure</text>
+    <use href="#seedling" transform="translate(52 66) scale(1.9)"/>
+    <g stroke="#466c83" stroke-width="1.5" fill="none">
+      <path d="M92 60h17v48H92Z" fill="#f9fcff"/>
+      <path d="M92 68h11m-11 8h6m-6 8h11m-11 8h6m-6 8h11"/>
+      <path d="M61 60h28m-17 48h17" stroke-dasharray="4 3"/>
+    </g>
+    <text x="67.5" y="157" class="label">Shoot length</text>
+    <text x="67.5" y="179" class="label">in centimetres</text>
+    <text x="67.5" y="201" class="label">Once per plant</text>
+  </g>
+  <use href="#arrow" x="448" y="110"/>
+
+  <g id="comparison" transform="translate(462 4)">
+    <rect width="135" height="214" rx="9" class="panel"/>
+    <text x="67.5" y="29" class="heading">Compare</text>
+    <rect x="18" y="60" width="33" height="51" rx="3" class="light"/>
+    <rect x="84" y="60" width="33" height="51" rx="3" class="dark"/>
+    <use href="#record-lines" x="25" y="68"/>
+    <use href="#record-lines" x="91" y="68"/>
+    <path d="M58 81h19m-4-4l4 4l-4 4m4 7H58m4-4l-4 4l4 4" fill="none" stroke="#24578f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="34.5" y="132" class="treatment">Light</text>
+    <text x="100.5" y="132" class="treatment">Dark</text>
+    <text x="67.5" y="157" class="label">Shoot lengths</text>
+    <text x="67.5" y="180" class="label">by group</text>
+  </g>
 </svg>

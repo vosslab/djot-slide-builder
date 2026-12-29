@@ -1,11 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
- <rect width="1000" height="560" fill="#fff"/><g font-family="Arial,sans-serif" fill="#183c4b">
-  <text x="500" y="48" text-anchor="middle" font-size="34" font-weight="bold"></text>
-  <path d="M120 455V100M120 455H920" fill="none" stroke="#183c4b" stroke-width="5"/>
-  <text x="42" y="270" transform="rotate(-90 42 270)" text-anchor="middle" font-size="26">Free energy</text><text x="520" y="520" text-anchor="middle" font-size="26">Reaction progress</text>
-  <path d="M145 370 C220 370 230 165 315 165 S400 360 490 360 S590 190 675 190 S760 400 900 400" fill="none" stroke="#d77a25" stroke-width="9"/>
-  <path d="M145 370H900" stroke="#7aaab5" stroke-width="3" stroke-dasharray="9 8"/>
-  <text x="160" y="410" font-size="24">Reactants</text><text x="850" y="445" font-size="24">Products</text>
-  <text x="315" y="135" text-anchor="middle" font-size="24">activation</text><text x="675" y="160" text-anchor="middle" font-size="24">activation</text>
-  <path d="M920 370V400M910 370H930M910 400H930" stroke="#23728a" stroke-width="5"/><text x="890" y="388" text-anchor="end" font-size="22">&#916;G &lt; 0</text>
- </g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="955" height="474" viewBox="0 0 955 474" role="img" aria-labelledby="title desc" font-family="Atkinson Hyperlegible Next, sans-serif">
+<title id="title">GAP oxidation pathway free-energy profile</title>
+<desc id="desc">Two schematic transition barriers separate reactants and products. The small net free-energy difference is marked at the right with a bracket.</desc>
+
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0 1L13 7L0 13Z" fill="#425a6d"/></marker></defs><path d="M80 407V31" stroke="#425a6d" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/><path d="M80 407H879" stroke="#425a6d" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/><path d="M102 322C175 322 175 96 270 96C358 96 367 308 441 308C535 308 540 132 618 132C706 132 725 358 797 358" stroke="#935d00" stroke-width="7" fill="none" stroke-linejoin="round" stroke-linecap="round" /><path d="M104 322H840 M799 358H840" stroke="#8294a0" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 7"/><path d="M827 322H848M838 322V358M827 358H848" stroke="#00775f" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" /><text x="856" y="348" font-size="23" fill="#00775f" font-weight="600" text-anchor="start">&#916;G &lt; 0</text><text x="268" y="74" font-size="24" fill="#935d00" font-weight="600" text-anchor="middle">First barrier</text><text x="618" y="111" font-size="24" fill="#935d00" font-weight="600" text-anchor="middle">Second barrier</text><text x="152" y="365" font-size="23" fill="#18324b" font-weight="600" text-anchor="middle">Reactants</text><text x="780" y="391" font-size="23" fill="#18324b" font-weight="600" text-anchor="middle">Products</text><text x="467" y="451" font-size="25" fill="#18324b" font-weight="600" text-anchor="middle">Reaction progress</text><g transform="rotate(-90 35 218)"><text x="35" y="218" font-size="25" fill="#18324b" font-weight="600" text-anchor="middle">Free energy</text></g>
+</svg>

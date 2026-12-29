@@ -1,69 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="740" height="450" viewBox="0 0 740 450">
-<title>Regular icosahedron</title>
-<desc>A regular icosahedron with 12 vertices, 30 edges and 20 triangular faces. Visible edges are solid; hidden edges are dashed.</desc>
-<style>text{font-family:"Atkinson Hyperlegible Next",sans-serif;fill:#18344f}.hidden{stroke:#71859a;stroke-dasharray:5 6;opacity:.55}</style>
-<g><polygon points="402.77,222.90 262.41,130.05 253.25,303.19" fill="#8EBBE8" fill-opacity=".68" stroke="none"/>
-<polygon points="402.77,366.97 402.77,222.90 253.25,303.19" fill="#B8DCFF" fill-opacity=".68" stroke="none"/>
-<polygon points="402.77,222.90 262.41,130.05 417.59,86.83" fill="#B8DCFF" fill-opacity=".68" stroke="none"/>
-<polygon points="402.77,366.97 402.77,222.90 504.33,233.25" fill="#8EBBE8" fill-opacity=".68" stroke="none"/>
-<polygon points="262.41,130.05 253.25,303.19 175.67,216.75" fill="#D5EAFF" fill-opacity=".68" stroke="none"/>
-<polygon points="402.77,222.90 417.59,86.83 504.33,233.25" fill="#D5EAFF" fill-opacity=".68" stroke="none"/>
-<polygon points="402.77,366.97 262.41,363.17 253.25,303.19" fill="#6FA3D5" fill-opacity=".68" stroke="none"/>
-<polygon points="277.23,83.03 262.41,130.05 417.59,86.83" fill="#6FA3D5" fill-opacity=".68" stroke="none"/>
-<polygon points="262.41,363.17 253.25,303.19 175.67,216.75" fill="#8EBBE8" fill-opacity=".68" stroke="none"/>
-<polygon points="277.23,83.03 262.41,130.05 175.67,216.75" fill="#9BC8F2" fill-opacity=".68" stroke="none"/>
-<polygon points="402.77,366.97 417.59,319.95 504.33,233.25" fill="#9BC8F2" fill-opacity=".68" stroke="none"/>
-<polygon points="417.59,86.83 504.33,233.25 426.75,146.81" fill="#9BC8F2" fill-opacity=".68" stroke="none"/>
-<polygon points="402.77,366.97 262.41,363.17 417.59,319.95" fill="#D5EAFF" fill-opacity=".68" stroke="none"/>
-<polygon points="277.23,83.03 417.59,86.83 426.75,146.81" fill="#B8DCFF" fill-opacity=".68" stroke="none"/>
-<polygon points="277.23,227.10 262.41,363.17 175.67,216.75" fill="#6FA3D5" fill-opacity=".68" stroke="none"/>
-<polygon points="417.59,319.95 504.33,233.25 426.75,146.81" fill="#6FA3D5" fill-opacity=".68" stroke="none"/>
-<polygon points="277.23,227.10 277.23,83.03 175.67,216.75" fill="#B8DCFF" fill-opacity=".68" stroke="none"/>
-<polygon points="277.23,227.10 262.41,363.17 417.59,319.95" fill="#D5EAFF" fill-opacity=".68" stroke="none"/>
-<polygon points="277.23,227.10 277.23,83.03 426.75,146.81" fill="#8EBBE8" fill-opacity=".68" stroke="none"/>
-<polygon points="277.23,227.10 417.59,319.95 426.75,146.81" fill="#9BC8F2" fill-opacity=".68" stroke="none"/>
-<line x1="402.77" y1="366.97" x2="402.77" y2="222.90" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="402.77" y1="366.97" x2="262.41" y2="363.17" stroke="#71859a" stroke-width="2.4" class="hidden"/>
-<line x1="402.77" y1="366.97" x2="417.59" y2="319.95" stroke="#71859a" stroke-width="2.4" class="hidden"/>
-<line x1="402.77" y1="366.97" x2="253.25" y2="303.19" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="402.77" y1="366.97" x2="504.33" y2="233.25" stroke="#71859a" stroke-width="2.4" class="hidden"/>
-<line x1="277.23" y1="227.10" x2="277.23" y2="83.03" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="277.23" y1="227.10" x2="262.41" y2="363.17" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="277.23" y1="227.10" x2="417.59" y2="319.95" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="277.23" y1="227.10" x2="175.67" y2="216.75" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="277.23" y1="227.10" x2="426.75" y2="146.81" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="402.77" y1="222.90" x2="262.41" y2="130.05" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="402.77" y1="222.90" x2="417.59" y2="86.83" stroke="#71859a" stroke-width="2.4" class="hidden"/>
-<line x1="402.77" y1="222.90" x2="253.25" y2="303.19" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="402.77" y1="222.90" x2="504.33" y2="233.25" stroke="#71859a" stroke-width="2.4" class="hidden"/>
-<line x1="277.23" y1="83.03" x2="262.41" y2="130.05" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="277.23" y1="83.03" x2="417.59" y2="86.83" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="277.23" y1="83.03" x2="175.67" y2="216.75" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="277.23" y1="83.03" x2="426.75" y2="146.81" stroke="#71859a" stroke-width="2.4" class="hidden"/>
-<line x1="262.41" y1="363.17" x2="417.59" y2="319.95" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="262.41" y1="363.17" x2="253.25" y2="303.19" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="262.41" y1="363.17" x2="175.67" y2="216.75" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="262.41" y1="130.05" x2="417.59" y2="86.83" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="262.41" y1="130.05" x2="253.25" y2="303.19" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="262.41" y1="130.05" x2="175.67" y2="216.75" stroke="#71859a" stroke-width="2.4" class="hidden"/>
-<line x1="417.59" y1="319.95" x2="504.33" y2="233.25" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="417.59" y1="319.95" x2="426.75" y2="146.81" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="417.59" y1="86.83" x2="504.33" y2="233.25" stroke="#71859a" stroke-width="2.4" class="hidden"/>
-<line x1="417.59" y1="86.83" x2="426.75" y2="146.81" stroke="#71859a" stroke-width="2.4" class="hidden"/>
-<line x1="253.25" y1="303.19" x2="175.67" y2="216.75" stroke="#193B5A" stroke-width="2.4"/>
-<line x1="504.33" y1="233.25" x2="426.75" y2="146.81" stroke="#193B5A" stroke-width="2.4"/>
-<circle cx="402.77" cy="366.97" r="4" fill="#fff" stroke="#71859a" stroke-width="1.4" opacity=".65"/>
-<circle cx="277.23" cy="227.10" r="4" fill="#18344f" stroke="#18344f" stroke-width="1.4" opacity="1"/>
-<circle cx="402.77" cy="222.90" r="4" fill="#fff" stroke="#71859a" stroke-width="1.4" opacity=".65"/>
-<circle cx="277.23" cy="83.03" r="4" fill="#18344f" stroke="#18344f" stroke-width="1.4" opacity="1"/>
-<circle cx="262.41" cy="363.17" r="4" fill="#18344f" stroke="#18344f" stroke-width="1.4" opacity="1"/>
-<circle cx="262.41" cy="130.05" r="4" fill="#fff" stroke="#71859a" stroke-width="1.4" opacity=".65"/>
-<circle cx="417.59" cy="319.95" r="4" fill="#18344f" stroke="#18344f" stroke-width="1.4" opacity="1"/>
-<circle cx="417.59" cy="86.83" r="4" fill="#fff" stroke="#71859a" stroke-width="1.4" opacity=".65"/>
-<circle cx="253.25" cy="303.19" r="4" fill="#fff" stroke="#71859a" stroke-width="1.4" opacity=".65"/>
-<circle cx="175.67" cy="216.75" r="4" fill="#18344f" stroke="#18344f" stroke-width="1.4" opacity="1"/>
-<circle cx="504.33" cy="233.25" r="4" fill="#fff" stroke="#71859a" stroke-width="1.4" opacity=".65"/>
-<circle cx="426.75" cy="146.81" r="4" fill="#18344f" stroke="#18344f" stroke-width="1.4" opacity="1"/></g>
-<g font-size="19" font-weight="600"><circle cx="585" cy="135" r="5" fill="#18344f"/><text x="600" y="142">vertex</text><line x1="575" y1="205" x2="600" y2="190" stroke="#193b5a" stroke-width="3"/><text x="610" y="197">edge</text><path d="M575 255 L600 242 L604 273 Z" fill="#b8dcff" stroke="#193b5a" stroke-width="2"/><text x="612" y="267">face</text></g>
-<text x="555" y="335" font-size="15">hidden edges dashed</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="642" height="399" viewBox="0 0 642 399" role="img" aria-labelledby="title desc">
+<title id="title">Regular icosahedron</title>
+<desc id="desc">A regular icosahedron has 12 vertices, 30 edges and 20 triangular faces. An outlined point, thick segment and colored facet identify a vertex, edge and face. Solid edges are visible. Faint dashed edges are hidden.</desc>
+<style>text{font-family:Atkinson Hyperlegible Next, Arial, sans-serif;fill:#263f50}</style>
+<g id="icosahedron" stroke-linecap="round" stroke-linejoin="round">
+<g class="faces">
+<polygon points="115.16,329.31 160.72,333.57 37.22,217.62" fill="#6694B0" stroke="#6694B0" stroke-width="0.9" opacity="1"/>
+<polygon points="286.84,346.38 160.72,333.57 115.16,329.31" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="160.72,165.66 37.22,217.62 160.72,333.57" fill="#B9D2E2" stroke="#B9D2E2" stroke-width="0.9" opacity="1"/>
+<polygon points="160.72,333.57 286.84,346.38 315.00,245.24" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="315.00,245.24 160.72,165.66 160.72,333.57" fill="#A2C1D4" stroke="#A2C1D4" stroke-width="0.9" opacity="1"/>
+<polygon points="315.00,245.24 286.84,346.38 364.78,186.38" fill="#5E8EAB" stroke="#5E8EAB" stroke-width="0.9" opacity="1"/>
+<polygon points="286.84,74.69 315.00,245.24 364.78,186.38" fill="#6593AF" stroke="#6593AF" stroke-width="0.9" opacity="1"/>
+<polygon points="115.16,57.62 37.22,217.62 160.72,165.66" fill="#DDEDF8" stroke="#DDEDF8" stroke-width="0.9" opacity="1"/>
+<polygon points="115.16,57.62 160.72,165.66 286.84,74.69" fill="#DCEDF7" stroke="#DCEDF7" stroke-width="0.9" opacity="1"/>
+<polygon points="160.72,165.66 315.00,245.24 286.84,74.69" fill="#B8D2E1" stroke="#B8D2E1" stroke-width="0.9" opacity="1"/>
+</g>
+<g class="front-edges" stroke="#344651" stroke-width="2.2">
+<line x1="115.16" y1="329.31" x2="160.72" y2="333.57"/>
+<line x1="160.72" y1="333.57" x2="37.22" y2="217.62"/>
+<line x1="160.72" y1="333.57" x2="286.84" y2="346.38"/>
+<line x1="37.22" y1="217.62" x2="160.72" y2="165.66"/>
+<line x1="160.72" y1="333.57" x2="160.72" y2="165.66"/>
+<line x1="286.84" y1="346.38" x2="315.00" y2="245.24"/>
+<line x1="160.72" y1="333.57" x2="315.00" y2="245.24"/>
+<line x1="160.72" y1="165.66" x2="315.00" y2="245.24"/>
+<line x1="364.78" y1="186.38" x2="315.00" y2="245.24"/>
+<line x1="315.00" y1="245.24" x2="286.84" y2="74.69"/>
+<line x1="115.16" y1="57.62" x2="160.72" y2="165.66"/>
+<line x1="160.72" y1="165.66" x2="286.84" y2="74.69"/>
+</g>
+<g class="silhouette" stroke="#344651" stroke-width="3.8">
+<line x1="115.16" y1="329.31" x2="286.84" y2="346.38"/>
+<line x1="364.78" y1="186.38" x2="286.84" y2="346.38"/>
+<line x1="115.16" y1="329.31" x2="37.22" y2="217.62"/>
+<line x1="115.16" y1="57.62" x2="37.22" y2="217.62"/>
+<line x1="364.78" y1="186.38" x2="286.84" y2="74.69"/>
+<line x1="115.16" y1="57.62" x2="286.84" y2="74.69"/>
+</g>
+</g>
+<g class="hidden-edges" stroke="#55758b" opacity=".48" stroke-width="1.7" stroke-dasharray="5 6"><line x1="87.00" y1="158.76" x2="115.16" y2="329.31"/><line x1="241.28" y1="238.34" x2="87.00" y2="158.76"/><line x1="241.28" y1="238.34" x2="115.16" y2="329.31"/><line x1="87.00" y1="158.76" x2="241.28" y2="70.43"/><line x1="241.28" y1="238.34" x2="241.28" y2="70.43"/><line x1="241.28" y1="238.34" x2="286.84" y2="346.38"/><line x1="364.78" y1="186.38" x2="241.28" y2="70.43"/><line x1="241.28" y1="238.34" x2="364.78" y2="186.38"/><line x1="87.00" y1="158.76" x2="37.22" y2="217.62"/><line x1="87.00" y1="158.76" x2="115.16" y2="57.62"/><line x1="115.16" y1="57.62" x2="241.28" y2="70.43"/><line x1="241.28" y1="70.43" x2="286.84" y2="74.69"/></g>
+<g id="example-edge" stroke="#1c5468" stroke-width="5.4" stroke-linecap="round"><line x1="115.16" y1="57.62" x2="37.22" y2="217.62"/></g>
+<polygon points="301.63,245.62 167.41,176.38 167.41,322.47" fill="#ffd390" stroke="#844d07" stroke-width="3" opacity="1"/>
+<circle cx="115.16" cy="57.62" r="7.2" fill="#f8fcff" stroke="#1c5468" stroke-width="3.3"/>
+<g transform="translate(395 116)"><circle cx="12" cy="0" r="7" fill="#f8fcff" stroke="#1c5468" stroke-width="3.3"/><path d="M0 47H25" stroke="#1c5468" stroke-width="5.4" stroke-linecap="round"/><path d="M2 104L13 82L25 104Z" fill="#ffd390" stroke="#844d07" stroke-width="2.8"/><path d="M0 147H25" stroke="#55758b" stroke-width="2" stroke-dasharray="5 5"/><text x="40" y="7" font-size="24" text-anchor="start" font-weight="700">Vertex</text><text x="40" y="54" font-size="24" text-anchor="start" font-weight="700">Visible edge</text><text x="40" y="102" font-size="24" text-anchor="start" font-weight="700">Triangular face</text><text x="40" y="154" font-size="24" text-anchor="start" font-weight="700">Hidden edge</text></g>
 </svg>

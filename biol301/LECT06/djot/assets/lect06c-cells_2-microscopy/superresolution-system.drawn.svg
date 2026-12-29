@@ -1,5 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-labelledby="title desc">
-<title id="title">Super-resolution imaging system model</title><desc id="desc">Original generic schematic: patterned illumination reaches a fluorescent sample, and emitted signal goes to a detector. Not a photograph or a specific instrument design.</desc>
-<defs><style>.lab{font:700 25px sans-serif;fill:#17394e}.box{fill:#e4edf1;stroke:#34586b;stroke-width:6}.ray{fill:none;stroke:#efaf38;stroke-width:8}.signal{fill:none;stroke:#35a8aa;stroke-width:7}</style></defs><rect width="1100" height="520" fill="#fff"/><rect x="55" y="180" width="220" height="150" rx="18" class="box"/><path d="M85 280l55-55 55 55 55-55" stroke="#7c5ca9" stroke-width="8" fill="none"/><text x="165" y="375" class="lab" text-anchor="middle">Patterned light</text><path d="M280 255h205" class="ray" marker-end="url(#a)"/>
-<rect x="495" y="145" width="240" height="220" rx="24" fill="#dff2ef" stroke="#298b82" stroke-width="7"/><g fill="#49bca4" stroke="#1d6d68" stroke-width="4"><circle cx="552" cy="210" r="18"/><circle cx="625" cy="250" r="18"/><circle cx="684" cy="310" r="18"/></g><text x="615" y="410" class="lab" text-anchor="middle">Fluorescent sample</text><path d="M744 255h165" class="signal" marker-end="url(#a)"/><rect x="920" y="185" width="125" height="140" rx="16" class="box"/><text x="982" y="375" class="lab" text-anchor="middle">Detector</text><defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12z" fill="#34586b"/></marker></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="469" viewBox="0 0 860 469" role="img" aria-labelledby="title desc">
+<title id="title">Patterned illumination and fluorescence detection in a microscope</title>
+<desc id="desc">A laser illuminates a pattern generator. The dichroic mirror reflects the patterned excitation light through the objective onto fluorescent labels in the specimen. Returning fluorescence passes through the dichroic mirror and emission filter to the camera. This is a schematic light path.</desc>
+<metadata>Original BIOL 301 course schematic. </metadata>
+<defs><marker id="arrow-197477" markerWidth="4" markerHeight="4" refX="3.4" refY="2" orient="auto"><path d="M0 0L4 2 0 4 1 2Z" fill="#197477"/></marker><marker id="arrow-a05c23" markerWidth="4" markerHeight="4" refX="3.4" refY="2" orient="auto"><path d="M0 0L4 2 0 4 1 2Z" fill="#a05c23"/></marker></defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<path d="M27 190h139l27 22-27 21H27Z" fill="#d6e1e7" stroke="#183341" stroke-width="3.5"/>
+<rect x="38" y="199" width="104" height="24" fill="#e4edf0" stroke="#4a626a" stroke-width="2.5" rx="8"/>
+<text x="95" y="173" font-size="30" text-anchor="middle" fill="#183341" font-weight="700">Laser</text>
+<line x1="192" y1="211" x2="250" y2="211" stroke="#a05c23" stroke-width="4" marker-end="url(#arrow-a05c23)"/>
+<line x1="254" y1="211" x2="466" y2="211" stroke="#a05c23" stroke-width="4"/>
+<rect x="255" y="177" width="14" height="68" fill="#efc76a" stroke="#a05c23" stroke-width="2.7" rx="3"/>
+<path d="M256 188h12m-12 12h12m-12 12h12m-12 12h12m-12 12h12" fill="none" stroke="#a05c23" stroke-width="2"/>
+<text x="260" y="275" font-size="26" text-anchor="middle" fill="#183341" font-weight="700">Pattern generator</text>
+<path d="M451 193l40 36-8 9-40-36z" fill="#a9d0df" stroke="#225e86" stroke-width="3"/>
+<path d="M469 204V149" fill="none" stroke="#a05c23" stroke-width="4" marker-end="url(#arrow-a05c23)"/>
+<path d="M443 141h64l-7-31h-50z" fill="#6490a1" stroke="#183341" stroke-width="3"/>
+<ellipse cx="475" cy="141" rx="32" ry="7" fill="#80b4bd" stroke="#183341" stroke-width="2.7"/>
+<ellipse cx="475" cy="111" rx="24" ry="6" fill="#c3e4e2" stroke="#183341" stroke-width="2.7"/>
+<path d="M454 110l-17-36m37 36V72m23 38 15-36" fill="none" stroke="#a05c23" stroke-width="3"/>
+<path d="M412 72h117l24-15H436Z" fill="#c6e3df" stroke="#183341" stroke-width="2.8"/>
+<path d="M412 72h117v6H412ZM529 72l24-15v6l-24 15z" fill="#87b7b4" stroke="#183341" stroke-width="2"/>
+<circle cx="444" cy="64" r="4" fill="#197477" stroke="none" stroke-width="3"/>
+<circle cx="473" cy="64" r="4" fill="#197477" stroke="none" stroke-width="3"/>
+<circle cx="503" cy="64" r="4" fill="#197477" stroke="none" stroke-width="3"/>
+<path d="M446 79l31 35 4 27v62m0 36v77" fill="none" stroke="#197477" stroke-width="4" stroke-dasharray="8 5" marker-end="url(#arrow-197477)"/>
+<path d="M464 244V315" fill="none" stroke="#197477" stroke-width="4" stroke-dasharray="8 5"/>
+<rect x="459" y="284" width="29" height="9" fill="#87beb9" stroke="#197477" stroke-width="2.5" rx="3"/>
+<path d="M433 327h80v44h-80zM443 320h60v8h-60z" fill="#c1d8dd" stroke="#183341" stroke-width="3.2"/>
+<path d="M444 336h58v23h-58zM455 336v23m12-23v23m12-23v23m12-23v23" fill="none" stroke="#225e86" stroke-width="1.8"/>
+<text x="473" y="403" font-size="30" text-anchor="middle" fill="#183341" font-weight="700">Camera</text>
+<text x="564" y="66" font-size="27" text-anchor="start" fill="#183341" font-weight="700">Fluorescent specimen</text>
+<text x="557" y="140" font-size="27" text-anchor="start" fill="#183341" font-weight="700">Objective</text>
+<text x="548" y="223" font-size="27" text-anchor="start" fill="#183341" font-weight="700">Dichroic mirror</text>
+<text x="543" y="295" font-size="27" text-anchor="start" fill="#183341" font-weight="700">Emission filter</text>
+<line x1="48" y1="340" x2="105" y2="340" stroke="#a05c23" stroke-width="4" marker-end="url(#arrow-a05c23)"/>
+<text x="123" y="349" font-size="27" text-anchor="start" fill="#a05c23" font-weight="700">Excitation</text>
+<line x1="48" y1="380" x2="104" y2="380" stroke="#197477" stroke-width="4" stroke-dasharray="8 5" marker-end="url(#arrow-197477)"/>
+<text x="123" y="389" font-size="27" text-anchor="start" fill="#197477" font-weight="700">Fluorescence</text>
+<text x="430" y="449" font-size="27" text-anchor="middle" fill="#4a626a" font-weight="400">Simplified structured illumination light path</text>
+</g>
 </svg>

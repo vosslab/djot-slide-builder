@@ -1,6 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="470" height="364" viewBox="0 0 470 364" role="img" aria-labelledby="title desc">
-<title id="title">Cargo exits the rough ER</title>
-<desc id="desc">Cargo enters the enclosed rough ER lumen and is carried away in a membrane-bound transport vesicle.</desc>
-<defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#20374a} .guide{font-size:17px} .label{font-size:22px;font-weight:bold} .heading{font-size:29px;font-weight:bold}</style><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 8 4 0 8 2 4Z" fill="#315e73"/></marker></defs>
-<g transform="translate(28 53) scale(1.55)"><path d="M0 12C46-3 104-4 131 11c25 15 18 42 9 58s-14 29-4 44c5 9 17 12 17 24 0 13-16 19-25 11-11-10-4-23-10-32C103 95 112 77 120 61s10-28-5-35C91 15 37 15 0 28Z" fill="#c6e9eb" stroke="#087a83" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="11" cy="6" rx="5.5" ry="3.6" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="30" cy="2" rx="5.5" ry="3.6" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="53" cy="-1" rx="5.5" ry="3.6" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="81" cy="-1" rx="5.5" ry="3.6" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="106" cy="1" rx="5.5" ry="3.6" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="127" cy="7" rx="5.5" ry="3.6" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="146" cy="21" rx="5.5" ry="3.6" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="153" cy="42" rx="5.5" ry="3.6" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="149" cy="58" rx="5.5" ry="3.6" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="140" cy="77" rx="5.5" ry="3.6" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="28" cy="24" rx="5.5" ry="3.6" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="59" cy="21" rx="5.5" ry="3.6" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="82" cy="21" rx="5.5" ry="3.6" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="104" cy="24" rx="5.5" ry="3.6" fill="#65478e" stroke="none" stroke-width="1"/></g><ellipse cx="340" cy="238" rx="29" ry="29" fill="#ddf2ef" stroke="#087a83" stroke-width="2.6"/><ellipse cx="340" cy="238" rx="4" ry="4" fill="#ad4a34" stroke="none" stroke-width="1"/><ellipse cx="239" cy="259" rx="4" ry="4" fill="#ad4a34" stroke="none" stroke-width="1"/><path d="M274 253 299 244" fill="none" stroke="#315e73" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/><text x="127" y="345" class="label" text-anchor="middle">Rough ER</text><text x="340" y="345" class="label" text-anchor="middle">Transport vesicle</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="703" height="202" viewBox="0 0 703 202" role="img" aria-labelledby="title desc">
+<title id="title">An ER transport vesicle buds from a continuous membrane</title>
+<desc id="desc">In the rough ER cisterna, purple ribosomes attach to the cytosolic surfaces. Lumenal cargo marks the inside of a vesicle bud and the released transport vesicle. At the growing bud, a membrane neck stays connected to the donor cisterna until scission.</desc>
+<metadata>Original BIOL 301 course schematic. </metadata>
+<defs><marker id="arrow-197477" markerWidth="4" markerHeight="4" refX="3.4" refY="2" orient="auto"><path d="M0 0L4 2 0 4 1 2Z" fill="#197477"/></marker></defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<path d="M19 94C77 71 155 99 213 94C246 92 266 84 285 83C302 81 307 83 318 65C341 26 390 36 407 60C428 90 412 121 382 129C357 135 332 128 316 113C306 102 298 105 289 110C265 126 251 131 212 134C151 142 80 117 19 136Z" fill="#d8f0ee" stroke="#197477" stroke-width="5"/>
+<text x="145" y="178" font-size="33" text-anchor="middle" fill="#183341" font-weight="700">Rough ER</text>
+<text x="330" y="179" font-size="28" text-anchor="middle" fill="#183341" font-weight="700">Budding neck</text>
+<path d="M310 97L329 145H347" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="310" cy="97" r="3.8" fill="#183341" stroke="none" stroke-width="3"/>
+<line x1="424" y1="93" x2="501" y2="93" stroke="#197477" stroke-width="4" marker-end="url(#arrow-197477)"/>
+<circle cx="560" cy="93" r="52" fill="#d8f0ee" stroke="#197477" stroke-width="4"/><circle cx="560" cy="93" r="7" fill="#c78948" stroke="#a05c23" stroke-width="1.8"/>
+<text x="571" y="179" font-size="29" text-anchor="middle" fill="#183341" font-weight="700">Transport vesicle</text>
+<circle cx="190" cy="113" r="9" fill="#c78948" stroke="#a05c23" stroke-width="2"/>
+<circle cx="366" cy="83" r="8" fill="#c78948" stroke="#a05c23" stroke-width="2"/>
+<g transform="translate(54 80) scale(0.5)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(91 79) scale(0.5)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(129 83) scale(0.5)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(167 88) scale(0.5)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(204 87) scale(0.5)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(242 81) scale(0.5)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(64 132) scale(0.5)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(107 130) scale(0.5)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(151 135) scale(0.5)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(199 140) scale(0.5)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(240 136) scale(0.5)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+</g>
 </svg>

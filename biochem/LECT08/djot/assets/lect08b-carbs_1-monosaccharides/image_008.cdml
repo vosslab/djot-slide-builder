@@ -3,29 +3,23 @@
 	<ns0:paper type="A4" orientation="portrait" crop_svg="1" crop_margin="20" />
 	<ns0:standard font_size="18" line_width="1.5px" line_color="#000000" />
 	<ns0:molecule id="ferrum-molecule-v1-0" ns1:id="ferrum-document-object-v1/3030314b2f4c7b05c3711f067bcb6d7a">
-		<ns0:atom id="ferrum-atom-v1-0" name="C" ns1:id="ferrum-document-object-v1/6e7dc9aed0b59d4d6d6d19de51531597">
+		<ns0:atom id="ferrum-atom-v1-0" name="C" show="no" ns1:id="ferrum-document-object-v1/6e7dc9aed0b59d4d6d6d19de51531597">
 			<ns0:point x="375.0111290256438" y="302.5814444854677" z="0" />
-			<ns0:font size="0.01" color="#000000" />
 		</ns0:atom>
-		<ns0:atom id="ferrum-atom-v1-1" name="C" explicit_hydrogens="1" ns1:id="ferrum-document-object-v1/28fea0fd884d235aea8f4484374e60e8">
+		<ns0:atom id="ferrum-atom-v1-1" name="C" show="no" explicit_hydrogens="1" ns1:id="ferrum-document-object-v1/28fea0fd884d235aea8f4484374e60e8">
 			<ns0:point x="335.1172874499252" y="299.669159415035" z="0" />
-			<ns0:font size="0.01" color="#000000" />
 		</ns0:atom>
-		<ns0:atom id="ferrum-atom-v1-2" name="C" explicit_hydrogens="1" ns1:id="ferrum-document-object-v1/f84f6c0dbcbf6f75be09a2358840de0e">
+		<ns0:atom id="ferrum-atom-v1-2" name="C" show="no" explicit_hydrogens="1" ns1:id="ferrum-document-object-v1/f84f6c0dbcbf6f75be09a2358840de0e">
 			<ns0:point x="312.648253808009" y="332.76209713894275" z="0" />
-			<ns0:font size="0.01" color="#000000" />
 		</ns0:atom>
-		<ns0:atom id="ferrum-atom-v1-3" name="C" explicit_hydrogens="1" ns1:id="ferrum-document-object-v1/4bc1ecba79c046bcfa8c085c3299d483">
+		<ns0:atom id="ferrum-atom-v1-3" name="C" show="no" explicit_hydrogens="1" ns1:id="ferrum-document-object-v1/4bc1ecba79c046bcfa8c085c3299d483">
 			<ns0:point x="272.75441223229035" y="329.84981206851" z="0" />
-			<ns0:font size="0.01" color="#000000" />
 		</ns0:atom>
-		<ns0:atom id="ferrum-atom-v1-4" name="C" explicit_hydrogens="1" ns1:id="ferrum-document-object-v1/f2ef125359b35960faeb8e84a7807822">
+		<ns0:atom id="ferrum-atom-v1-4" name="C" show="no" explicit_hydrogens="1" ns1:id="ferrum-document-object-v1/f2ef125359b35960faeb8e84a7807822">
 			<ns0:point x="255.329604298488" y="293.8445892741695" z="0" />
-			<ns0:font size="0.01" color="#000000" />
 		</ns0:atom>
-		<ns0:atom id="ferrum-atom-v1-5" name="C" ns1:id="ferrum-document-object-v1/3bf8e71202c59583cad175673fe16a3a">
+		<ns0:atom id="ferrum-atom-v1-5" name="C" show="no" ns1:id="ferrum-document-object-v1/3bf8e71202c59583cad175673fe16a3a">
 			<ns0:point x="277.7986379404042" y="260.7516515502617" z="0" />
-			<ns0:font size="0.01" color="#000000" />
 		</ns0:atom>
 		<ns0:atom id="ferrum-atom-v1-6" name="O" ns1:id="ferrum-document-object-v1/1044850eaca83622a961655c4f373a60">
 			<ns0:point x="317.69247951612283" y="263.66393662069447" z="0" />

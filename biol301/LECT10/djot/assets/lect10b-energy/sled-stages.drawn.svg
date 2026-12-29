@@ -1,10 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc"><title id="title">Energy changes along a sled path</title><desc id="desc">Three sled positions on an uphill track are paired with blank potential and kinetic energy responses.</desc><defs>
-<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#087f8c"/></marker>
-<marker id="heat" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#b84731"/></marker>
-<style>text{font-family:Arial,sans-serif;fill:#192b3a}.label{font-size:30px;font-weight:700}.body{font-size:25px}.small{font-size:21px}.center{text-anchor:middle}.line{fill:none;stroke:#263746;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.flow{fill:none;stroke:#087f8c;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arr)}.heat{fill:none;stroke:#b84731;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#heat)}.teal{fill:#d8f0ee;stroke:#087f8c;stroke-width:4}.gold{fill:#fff0c9;stroke:#bd7312;stroke-width:4}.blue{fill:#e0eafa;stroke:#496f9d;stroke-width:4}.coral{fill:#ffe1d8;stroke:#b84731;stroke-width:4}</style>
-</defs>
-<path d="M55 315Q225 76 460 195T840 125" fill="none" stroke="#496f9d" stroke-width="12" stroke-linecap="round"/>
-<g fill="#bd7312" stroke="#263746" stroke-width="4"><circle cx="112" cy="255" r="12"/><circle cx="345" cy="188" r="12"/><circle cx="760" cy="138" r="12"/></g>
-<text class="body center" x="112" y="227">1</text><text class="body center" x="345" y="160">2</text><text class="body center" x="760" y="110">3</text>
-<g fill="#f5f8fa" stroke="#9aaab3" stroke-width="3"><rect x="42" y="360" width="250" height="110" rx="12"/><rect x="324" y="360" width="250" height="110" rx="12"/><rect x="606" y="360" width="250" height="110" rx="12"/></g>
-<g class="body"><text x="58" y="405">Potential: ______</text><text x="58" y="448">Kinetic: ______</text><text x="340" y="405">Potential: ______</text><text x="340" y="448">Kinetic: ______</text><text x="622" y="405">Potential: ______</text><text x="622" y="448">Kinetic: ______</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="490" viewBox="0 0 930 490" role="img" aria-labelledby="title desc">
+  <title id="title">Energy changes along a sled path</title>
+  <desc id="desc">Three numbered points mark the actual sled track. The first point is on the initial incline, the second at the first crest, and the third on the final rising section. Each point has blank entries for potential and kinetic energy.</desc>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#183249">
+  <g id="snowy-ground" stroke-linecap="round" stroke-linejoin="round">
+    <g id="far-spruces" fill="#bacbd5" stroke="#bacbd5" stroke-width="2">
+      <path d="M721 132L706 155H712L701 170H707L697 185H744L734 170H740
+               L729 155H735Z M721 182V199"/>
+      <path d="M756 116L744 135H749L740 150H746L737 163H775L767 150H771
+               L762 135H767Z M756 160V180"/>
+    </g>
+    <path d="M32 233C66 182 101 140 153 132C216 122 254 77 330 77C459 77 491 207 626 207C738 207 760 138 826 119C855 111 873 88 894 58L894 248H32Z" fill="#e9f3f8"/>
+    <path d="M44 239C74 208 105 173 141 164
+             M174 162C210 154 226 142 247 133
+             M355 102C391 108 423 125 443 143
+             M469 167C512 197 555 224 611 226
+             M649 228C674 227 690 220 712 208
+             M739 191C761 179 782 161 809 153
+             M844 142C864 131 873 118 883 104"
+          fill="none" stroke="#c4dce7" stroke-width="3"/>
+  </g>
+  <path d="M32 233C66 182 101 140 153 132C216 122 254 77 330 77C459 77 491 207 626 207C738 207 760 138 826 119C855 111 873 88 894 58" fill="none" stroke="#2e628c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="runner-sled" transform="translate(479.994 144.566) rotate(36.500) scale(1.11062)" stroke-linecap="round" stroke-linejoin="round">
+    <g id="runner-pair" fill="none">
+      <path d="M-56 -12H23Q47 -12 53 -39Q54 -44 51 -47" stroke="#684435" stroke-width="5"/>
+      <path d="M-45 -14H37Q63 -14 68 -42Q69 -47 65 -51" stroke="#b98254" stroke-width="2"/>
+      <path d="M-48 -3H42Q67 -3 73 -30Q74 -36 71 -40" stroke="#693827" stroke-width="6"/>
+      <path d="M-48 -4H42Q66 -4 71 -30" stroke="#c99261" stroke-width="2.3"/>
+      <path d="M-31 -6L-32 -26M35 -6L37 -26" stroke="#754637" stroke-width="5.8"/>
+      <path d="M-44 -14L-43 -35M20 -14L22 -35M53 -39L72 -32" stroke="#754637" stroke-width="4.4"/>
+    </g>
+    <path id="slatted-seat" d="M-58 -34Q-59 -38 -54 -39H29L44 -30
+           Q47 -28 45 -24H-41Z" fill="#e6b679" stroke="#754637" stroke-width="2.6"/>
+    <path d="M-49 -34H34M-44 -30H40" fill="none" stroke="#916044" stroke-width="1.9"/>
+    <path d="M-41 -24H44" fill="none" stroke="#754637" stroke-width="2.8"/>
+    <path id="pull-cord" d="M63 -36Q56 -55 71 -52Q87 -47 73 -33" fill="none"
+          stroke="#985916" stroke-width="2.7"/>
+  </g>
+  <circle cx="153" cy="132" r="10" fill="#faecd4" stroke="#985709" stroke-width="3"/>
+  <text x="153" y="107" font-size="27" font-weight="700" text-anchor="middle" fill="#183249">1</text>
+  <path d="M153 147V257" fill="none" stroke="#c5d6df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 8"/>
+  <circle cx="330" cy="77" r="10" fill="#faecd4" stroke="#985709" stroke-width="3"/>
+  <text x="330" y="52" font-size="27" font-weight="700" text-anchor="middle" fill="#183249">2</text>
+  <path d="M330 92V257" fill="none" stroke="#c5d6df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 8"/>
+  <circle cx="826" cy="119" r="10" fill="#faecd4" stroke="#985709" stroke-width="3"/>
+  <text x="826" y="94" font-size="27" font-weight="700" text-anchor="middle" fill="#183249">3</text>
+  <path d="M826 134V257" fill="none" stroke="#c5d6df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 8"/>
+  <path d="M30 276H899" fill="none" stroke="#c5d6df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="175" y="332" font-size="27" font-weight="700" text-anchor="middle" fill="#183249">1</text>
+  <text x="43" y="381" font-size="26" font-weight="700" text-anchor="start" fill="#183249">Potential</text>
+  <text x="43" y="440" font-size="26" font-weight="700" text-anchor="start" fill="#183249">Kinetic</text>
+  <path d="M169 381H300M169 440H300" fill="none" stroke="#637c90" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="469" y="332" font-size="27" font-weight="700" text-anchor="middle" fill="#183249">2</text>
+  <text x="337" y="381" font-size="26" font-weight="700" text-anchor="start" fill="#183249">Potential</text>
+  <text x="337" y="440" font-size="26" font-weight="700" text-anchor="start" fill="#183249">Kinetic</text>
+  <path d="M463 381H594M463 440H594" fill="none" stroke="#637c90" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="763" y="332" font-size="27" font-weight="700" text-anchor="middle" fill="#183249">3</text>
+  <text x="631" y="381" font-size="26" font-weight="700" text-anchor="start" fill="#183249">Potential</text>
+  <text x="631" y="440" font-size="26" font-weight="700" text-anchor="start" fill="#183249">Kinetic</text>
+  <path d="M757 381H888M757 440H888" fill="none" stroke="#637c90" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

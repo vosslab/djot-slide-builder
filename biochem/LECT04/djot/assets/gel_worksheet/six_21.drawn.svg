@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="420" viewBox="0 0 520 420" role="img" aria-labelledby="title desc">
   <title id="title">2D gel worksheet: six-protein stage 7</title>
-  <desc id="desc">Six-protein 2D gel worksheet. pH runs from 4 to 11 horizontally and electrophoresis runs downward.</desc>
+  <desc id="desc">pH increases from left to right, and electrophoresis runs downward. The pH scale ranges from 4 to 11. Ladder from top to bottom, in kDa: 216, 81, 27, 9, 3.</desc>
   <defs>
     <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth">
       <path d="M 0 0 L 8 4 L 0 8 z" fill="#626262"/>
@@ -23,42 +23,24 @@
   <line x1="334.9" y1="116.0" x2="334.9" y2="126.0" stroke="#222222" stroke-width="2"/>
   <line x1="379.4" y1="116.0" x2="379.4" y2="126.0" stroke="#222222" stroke-width="2"/>
   <line x1="424.0" y1="116.0" x2="424.0" y2="126.0" stroke="#222222" stroke-width="2"/>
-  <text x="112.0" y="109.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="14" text-anchor="middle" font-weight="normal">4</text>
-  <text x="156.6" y="109.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="14" text-anchor="middle" font-weight="normal">5</text>
-  <text x="201.1" y="109.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="14" text-anchor="middle" font-weight="normal">6</text>
-  <text x="245.7" y="109.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="14" text-anchor="middle" font-weight="normal">7</text>
-  <text x="290.3" y="109.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="14" text-anchor="middle" font-weight="normal">8</text>
-  <text x="334.9" y="109.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="14" text-anchor="middle" font-weight="normal">9</text>
-  <text x="379.4" y="109.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="14" text-anchor="middle" font-weight="normal">10</text>
-  <text x="424.0" y="109.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="14" text-anchor="middle" font-weight="normal">11</text>
-  <line x1="102.0" y1="116.0" x2="122.0" y2="116.0" stroke="#222222" stroke-width="2"/>
-  <text x="94.0" y="121.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="13" text-anchor="end" font-weight="normal">256</text>
-  <line x1="102.0" y1="159.7" x2="122.0" y2="159.7" stroke="#222222" stroke-width="2"/>
-  <text x="94.0" y="164.7" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="13" text-anchor="end" font-weight="normal">128</text>
-  <line x1="102.0" y1="203.3" x2="122.0" y2="203.3" stroke="#222222" stroke-width="2"/>
-  <text x="94.0" y="208.3" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="13" text-anchor="end" font-weight="normal">64</text>
-  <line x1="102.0" y1="247.0" x2="122.0" y2="247.0" stroke="#222222" stroke-width="2"/>
-  <text x="94.0" y="252.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="13" text-anchor="end" font-weight="normal">32</text>
-  <line x1="102.0" y1="290.7" x2="122.0" y2="290.7" stroke="#222222" stroke-width="2"/>
-  <text x="94.0" y="295.7" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="13" text-anchor="end" font-weight="normal">16</text>
-  <line x1="102.0" y1="334.3" x2="122.0" y2="334.3" stroke="#222222" stroke-width="2"/>
-  <text x="94.0" y="339.3" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="13" text-anchor="end" font-weight="normal">8</text>
-  <line x1="102.0" y1="378.0" x2="122.0" y2="378.0" stroke="#222222" stroke-width="2"/>
-  <text x="94.0" y="383.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="13" text-anchor="end" font-weight="normal">4</text>
-  <line x1="112.0" y1="370.0" x2="112.0" y2="382.0" stroke="#222222" stroke-width="1"/>
-  <line x1="156.6" y1="370.0" x2="156.6" y2="382.0" stroke="#222222" stroke-width="1"/>
-  <line x1="201.1" y1="370.0" x2="201.1" y2="382.0" stroke="#222222" stroke-width="1"/>
-  <line x1="245.7" y1="370.0" x2="245.7" y2="382.0" stroke="#222222" stroke-width="1"/>
-  <line x1="290.3" y1="370.0" x2="290.3" y2="382.0" stroke="#222222" stroke-width="1"/>
-  <line x1="334.9" y1="370.0" x2="334.9" y2="382.0" stroke="#222222" stroke-width="1"/>
-  <line x1="379.4" y1="370.0" x2="379.4" y2="382.0" stroke="#222222" stroke-width="1"/>
-  <line x1="424.0" y1="370.0" x2="424.0" y2="382.0" stroke="#222222" stroke-width="1"/>
-  <text x="112.0" y="396.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="14" text-anchor="middle" font-weight="normal">4</text>
-  <text x="156.6" y="396.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="14" text-anchor="middle" font-weight="normal">5</text>
-  <text x="201.1" y="396.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="14" text-anchor="middle" font-weight="normal">6</text>
-  <text x="245.7" y="396.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="14" text-anchor="middle" font-weight="normal">7</text>
-  <text x="290.3" y="396.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="14" text-anchor="middle" font-weight="normal">8</text>
-  <text x="334.9" y="396.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="14" text-anchor="middle" font-weight="normal">9</text>
-  <text x="379.4" y="396.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="14" text-anchor="middle" font-weight="normal">10</text>
-  <text x="424.0" y="396.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="14" text-anchor="middle" font-weight="normal">11</text>
+  <text x="268.0" y="85.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" text-anchor="middle" font-weight="normal">pH</text>
+  <text x="112.0" y="109.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" text-anchor="middle" font-weight="normal">4</text>
+  <text x="156.6" y="109.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" text-anchor="middle" font-weight="normal">5</text>
+  <text x="201.1" y="109.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" text-anchor="middle" font-weight="normal">6</text>
+  <text x="245.7" y="109.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" text-anchor="middle" font-weight="normal">7</text>
+  <text x="290.3" y="109.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" text-anchor="middle" font-weight="normal">8</text>
+  <text x="334.9" y="109.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" text-anchor="middle" font-weight="normal">9</text>
+  <text x="379.4" y="109.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" text-anchor="middle" font-weight="normal">10</text>
+  <text x="424.0" y="109.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" text-anchor="middle" font-weight="normal">11</text>
+  <line x1="86.0" y1="116.0" x2="103.0" y2="116.0" stroke="#222222" stroke-width="2"/>
+  <text x="77.0" y="121.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" text-anchor="end" font-weight="normal">216</text>
+  <line x1="86.0" y1="181.5" x2="103.0" y2="181.5" stroke="#222222" stroke-width="2"/>
+  <text x="77.0" y="186.5" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" text-anchor="end" font-weight="normal">81</text>
+  <line x1="86.0" y1="247.0" x2="103.0" y2="247.0" stroke="#222222" stroke-width="2"/>
+  <text x="77.0" y="252.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" text-anchor="end" font-weight="normal">27</text>
+  <line x1="86.0" y1="312.5" x2="103.0" y2="312.5" stroke="#222222" stroke-width="2"/>
+  <text x="77.0" y="317.5" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" text-anchor="end" font-weight="normal">9</text>
+  <line x1="86.0" y1="378.0" x2="103.0" y2="378.0" stroke="#222222" stroke-width="2"/>
+  <text x="77.0" y="383.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" text-anchor="end" font-weight="normal">3</text>
+  <text x="33.0" y="247.0" fill="#222222" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" transform="rotate(-90 33 247)">Molecular mass (kDa)</text>
 </svg>

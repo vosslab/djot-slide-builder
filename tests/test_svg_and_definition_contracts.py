@@ -192,6 +192,18 @@ def test_image_free_svg_allows_fragment_references() -> None:
 
 
 #============================================
+def test_drawn_svg_requires_complete_path_commands() -> None:
+	"""Catch a missing cubic endpoint before export can silently drop the outline."""
+	compact = b"M.5.5c1e-2-.5 2 2 3 3a10 10 0 0110-10z"
+	svg = (b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 10">\n'
+		b'<path d="' + compact + b'"/>\n</svg>')
+	assert slide_lib.svg_images.dimensions_blob(svg, "enzyme.drawn.svg") == (20, 10)
+	incomplete = svg.replace(compact, b"M0 0 C1 2 3 4 Z")
+	with pytest.raises(ValueError, match=r"enzyme\.drawn\.svg:2: invalid SVG path data"):
+		slide_lib.svg_images.dimensions_blob(incomplete, "enzyme.drawn.svg")
+
+
+#============================================
 def parse_test_xml(source: str | bytes) -> lxml.etree._Element:
 	"""Parse test XML through the bounded production XML reader."""
 	data = source.encode("utf-8") if isinstance(source, str) else source

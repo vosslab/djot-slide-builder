@@ -2,7 +2,7 @@
   <title id="title">Peptidoglycan sugar strands and peptide cross-links</title>
   <desc id="desc">Each of two sugar strands alternates NAG and NAM. Short peptides link NAM units on different strands. Lysozyme cuts the sugar bond from an upper strand NAM to the next NAG.</desc>
   <style>
-    text { font-family: Arial, Helvetica, sans-serif; fill: #183044; }
+    text { font-family: Atkinson Hyperlegible Next, Arial, Helvetica, sans-serif; fill: #183044; }
     .sugar-label { font-size: 28px; font-weight: bold; text-anchor: middle; }
     .feature-label { font-size: 26px; font-weight: bold; }
     .key { font-size: 22px; }

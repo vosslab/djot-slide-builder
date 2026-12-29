@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="700" height="420" viewBox="0 0 700 420" role="img" aria-labelledby="title desc">
   <title id="title">A gene directs RNA synthesis</title>
   <desc id="desc">Inside a double nuclear envelope, two DNA strands separate at RNA polymerase. An RNA transcript grows from one template strand and exits the polymerase. Both DNA strands remain in the nucleus.</desc>
-  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
+  <g font-family="Atkinson Hyperlegible Next, IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
 
     <!-- Schematic of one elongating complex. DNA and nuclear envelope are shown at different scales. -->
     <path d="M27 205C27 90 151 33 350 33s323 57 323 172-117 173-323 173S27 320 27 205Z" fill="#f0ebf5" stroke="#76698c" stroke-width="4"/>
@@ -9,7 +9,7 @@
     <text x="350" y="91" font-size="25" font-weight="600" text-anchor="middle">Nucleus</text>
     <g id="polymerase">
       <path d="M285 174c0-36 34-55 82-55 54 0 99 16 99 55v53c0 27-42 47-91 47-53 0-90-12-90-45Z" fill="#e4d0a4" stroke="#81612f" stroke-width="3"/>
-      <text x="375" y="150" text-anchor="middle" font-size="20" font-weight="600">RNA polymerase</text>
+      <text x="375" y="154" text-anchor="middle" font-size="19" font-weight="600">RNA polymerase</text>
     </g>
     <g id="dna" fill="none" stroke="#305e89" stroke-width="5">
       <path d="M129 182h136c26 0 47-23 85-21 40 1 51 21 99 21h130"/>

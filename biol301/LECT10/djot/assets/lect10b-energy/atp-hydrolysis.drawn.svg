@@ -1,8 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 360" role="img" aria-labelledby="title desc"><title id="title">ATP hydrolysis transfers a phosphate</title><desc id="desc">Water is added as ATP becomes ADP and inorganic phosphate; the net reaction releases free energy for coupled work.</desc><defs>
-<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#087f8c"/></marker>
-<marker id="heat" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#b84731"/></marker>
-<style>text{font-family:Arial,sans-serif;fill:#192b3a}.label{font-size:30px;font-weight:700}.body{font-size:25px}.small{font-size:21px}.center{text-anchor:middle}.line{fill:none;stroke:#263746;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.flow{fill:none;stroke:#087f8c;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arr)}.heat{fill:none;stroke:#b84731;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#heat)}.teal{fill:#d8f0ee;stroke:#087f8c;stroke-width:4}.gold{fill:#fff0c9;stroke:#bd7312;stroke-width:4}.blue{fill:#e0eafa;stroke:#496f9d;stroke-width:4}.coral{fill:#ffe1d8;stroke:#b84731;stroke-width:4}</style>
-</defs>
-<rect class="blue" x="25" y="95" width="235" height="115" rx="20"/><text class="label center" x="142" y="142">ATP</text><text class="body center" x="142" y="180">terminal &#947;-P</text>
-<text class="body center" x="330" y="162">+ H&#8322;O</text><path class="flow" d="M395 152H478"/><rect class="teal" x="495" y="95" width="175" height="115" rx="20"/><text class="label center" x="582" y="142">ADP</text><text class="body center" x="582" y="180">two phosphates</text>
-<path class="flow" d="M680 152H735"/><rect class="gold" x="755" y="110" width="85" height="84" rx="18"/><text class="label center" x="797" y="162">P&#7522;</text><text class="body center" x="423" y="280">net &#916;G &lt; 0 under standard conditions</text><text class="small center" x="423" y="322">breaking a bond alone does not release energy</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="276" viewBox="0 0 880 276" role="img" aria-labelledby="title desc">
+  <title id="title">ATP hydrolysis</title>
+  <desc id="desc">Water participates in hydrolysis of adenosine triphosphate. The reaction yields adenosine diphosphate and inorganic phosphate. The reaction as a whole has negative standard biochemical free-energy change.</desc>
+  <defs>
+<marker id="teal-tip" viewBox="0 0 14 14" markerWidth="18" markerHeight="18" orient="auto" refX="13" refY="7" markerUnits="userSpaceOnUse"><path d="M1 1L13 7L1 13Z" fill="#087a76"/></marker>
+  </defs>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#183249">
+  <text x="124" y="55" font-size="34" font-weight="700" text-anchor="middle" fill="#183249">ATP</text>
+  <path d="M94 97h60" fill="none" stroke="#985709" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="94" cy="97" r="10" fill="#faecd4" stroke="#985709" stroke-width="2.5"/>
+  <text x="94" y="103" font-size="18" font-weight="700" text-anchor="middle" fill="#985709"></text>
+  <circle cx="124" cy="97" r="10" fill="#faecd4" stroke="#985709" stroke-width="2.5"/>
+  <text x="124" y="103" font-size="18" font-weight="700" text-anchor="middle" fill="#985709"></text>
+  <circle cx="154" cy="97" r="13" fill="#faecd4" stroke="#985709" stroke-width="2.5"/>
+  <text x="154" y="103" font-size="18" font-weight="700" text-anchor="middle" fill="#985709">P</text>
+  <text x="230" y="104" font-size="32" font-weight="700" text-anchor="middle" fill="#183249">+</text>
+  <text x="323" y="104" font-size="34" font-weight="700" text-anchor="middle" fill="#183249">H&#8322;O</text>
+  <path d="M395 95h93" fill="none" stroke="#087a76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-tip)"/>
+  <text x="571" y="55" font-size="34" font-weight="700" text-anchor="middle" fill="#183249">ADP</text>
+  <path d="M556 97h30" fill="none" stroke="#985709" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="556" cy="97" r="10" fill="#faecd4" stroke="#985709" stroke-width="2.5"/>
+  <text x="556" y="103" font-size="18" font-weight="700" text-anchor="middle" fill="#985709"></text>
+  <circle cx="586" cy="97" r="13" fill="#faecd4" stroke="#985709" stroke-width="2.5"/>
+  <text x="586" y="103" font-size="18" font-weight="700" text-anchor="middle" fill="#985709">P</text>
+  <text x="657" y="104" font-size="32" font-weight="700" text-anchor="middle" fill="#183249">+</text>
+  <circle cx="740" cy="95" r="22" fill="#faecd4" stroke="#985709" stroke-width="2.5"/>
+  <text x="740" y="101" font-size="18" font-weight="700" text-anchor="middle" fill="#985709">P&#7522;</text>
+  <text x="740" y="142" font-size="21" font-weight="700" text-anchor="middle" fill="#183249">inorganic phosphate</text>
+  <path d="M68 174H812" fill="none" stroke="#c5d6df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="440" y="215" font-size="31" font-weight="700" text-anchor="middle" fill="#183249">Overall hydrolysis has &#916;G&#176;&#8242; &lt; 0</text>
+  <text x="440" y="252" font-size="25" font-weight="400" text-anchor="middle" fill="#183249">Breaking the bond costs energy.</text>
+</g>
+</svg>

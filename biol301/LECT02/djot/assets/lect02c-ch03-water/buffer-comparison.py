@@ -61,7 +61,7 @@ def main() -> None:
 		'<desc id="desc">Calculated ideal model: both solutions start at pH 4.75. As strong acid is added, '
 		'the dashed blue unbuffered solution falls rapidly; the solid magenta buffer falls more slowly at first '
 		'and drops more steeply as its conjugate base is consumed.</desc>\n'
-		'<g font-family="Arial, sans-serif" fill="#20242b">\n'
+		'<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#20242b">\n'
 		'<text x="123" y="40" font-size="27" font-weight="bold">Two solutions, same starting pH</text>\n'
 		'<path d="M124 76h54" stroke="#A3006D" stroke-width="6"/>'
 		'<text x="187" y="84" font-size="23">Buffer</text>\n'

@@ -116,6 +116,29 @@ the same absorption coefficient per unit mass concentration (m&sup2;/mg), with 0
 ticks and the original relative amplitudes. At 480 nm, chlorophyll *a*, chlorophyll *b*, and
 beta-carotene give 0.00034, 0.00573, and 0.04916 m&sup2;/mg, respectively.
 
+### Regenerate the chemistry figures
+
+Run the [photosynthesis recipe](../chemistry/light.py) from the repository root with Ferrum
+Chemical Forge 26.12 and the [course molecule catalog](../chemistry/light.yaml).
+
+```sh
+source source_me.sh && python3 -m biol301.LECT13.chemistry.light
+```
+
+The 860 by 498 chlorophyll *a* figure shows the full phytol tail and labels the gold C7
+methyl as CH<sub>3</sub>. The recipe sets the larger native Mg and O labels and colors the four
+coordinating nitrogens dark blue. The 900 by 545 comparison uses matching native ring crops
+and gold marks for the C7 methyl and formyl substituents. Ferrum draws the four Mg-N
+coordination dashes from their CDML bonds with magnesium at the centroid of the donors.
+The structures use PubChem CIDs 12085802 and 11593175.
+
+The same command prepares the separate beta-carotene structure and OpenStax spectra crop
+and refreshes the Lecture 14 NADP fragment, Calvin cycle reduction comparison, and molecule
+groups in the existing atom-routes SVG. The Calvin comparison uses expanded Ferrum views
+with C1-C3 labels and gold emphasis on the C1 single bond to oxygen in 3-PGA or to hydrogen
+in G3P. Use the [Lecture 15 signaling recipe](../../LECT15/chemistry/signaling.py) for cAMP
+and phosphoinositide cleavage.
+
 ### Earlier placements and retained credits
 
 - **13B:21.1.** The retired `photosystem-energy.drawn.svg` adapted A. Rao, K. Ryan, and S.

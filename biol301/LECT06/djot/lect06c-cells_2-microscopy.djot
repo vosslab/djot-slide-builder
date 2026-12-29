@@ -479,7 +479,7 @@ Which resolves the pair? Which has greater contrast?
 
 @right
 
-![Toy light microscope with an eyepiece above the objective, a test slide on the stage, and a light below.](assets/lect06c-cells_2-microscopy/toy-microscope.drawn.svg)
+![Toy light microscope with two eyepieces above the objective, a test slide on the stage, and a light below.](assets/lect06c-cells_2-microscopy/toy-microscope.drawn.svg)
 
 @speaker-notes
 
@@ -806,19 +806,17 @@ Must a cell with internal membranes have a nucleus?
 
 No. Some bacteria have specialized internal membranes, including thylakoids in many cyanobacteria. The typical bacterial nucleoid lacks a nuclear envelope.
 
-=== layout: two-panels
+=== layout: one-panel
 
 # A Typical Bacterial Cell
 
-@left
+@body
+
+![Rod-shaped bacterium. A capsule surrounds the cell wall and plasma membrane. Ribosomes and DNA in the nucleoid are inside. Short fimbriae and a long flagellum project from the surface.](assets/lect06c-cells_2-microscopy/bacterial-anatomy.drawn.svg)
 
 - Early life &rarr; prokaryotic cells
 - _Pro-_ = before
 - _-karyon_ = kernel (nucleus)
-
-@right
-
-![Rod-shaped bacterium. A capsule surrounds the cell wall and plasma membrane. Ribosomes and DNA in the nucleoid are inside. Short fimbriae and a long flagellum project from the surface.](assets/lect06c-cells_2-microscopy/bacterial-anatomy.drawn.svg)
 
 @speaker-notes
 
@@ -844,19 +842,25 @@ Where would a nuclear envelope have to go?
 
 Point to the DNA in the nucleoid and the plasma membrane just inside the outermost boundary in this model. The typical nucleoid has no nuclear envelope. Archaea also lack eukaryotic nuclei. Some bacteria have internal membranes that carry out photosynthesis. For a counterexample to the typical DNA arrangement, the giant bacterium _Candidatus Thiomargarita magnifica_ holds DNA in membrane-bound compartments. Volland et al. (2022) used fluorescence labeling and electron microscopy to examine those compartments.
 
-=== layout: two-panels
+=== layout: image-comparison
 
 # Bacteria: Diagram and SEM
 
-@left
+@top-left
 
 ![Unlabeled bacterial cross-section. A looping DNA strand and scattered ribosomes lie inside the plasma membrane and cell wall.](assets/lect06c-cells_2-microscopy/bacterial-cross-section.drawn.svg)
+
+@top-right
+
 ![SEM image of *Escherichia coli* with the source 10 micrometer scale bar intact](assets/lect06c-cells_2-microscopy/ecoli-sem.jpg)
 
-@right
+@bottom-left
 
-- Diagram &rarr; simplified cross section
-- SEM &rarr; _Escherichia coli_ surface, 10 &micro;m scale bar
+Diagram &rarr; simplified cross section
+
+@bottom-right
+
+SEM &rarr; _Escherichia coli_ surface, 10 &micro;m scale bar
 
 @citation
 

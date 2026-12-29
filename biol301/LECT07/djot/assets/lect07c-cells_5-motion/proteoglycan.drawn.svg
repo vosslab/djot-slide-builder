@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="640" viewBox="0 0 1080 640" role="img" aria-labelledby="title description">
   <title id="title">Proteoglycan aggregate</title>
-  <desc id="description">Several core proteins attach to a long hyaluronan backbone. Each core protein carries multiple branched carbohydrate chains.</desc>
+  <desc id="description">Several core proteins attach to a long hyaluronan backbone. Multiple carbohydrate chains project from each core protein.</desc>
   <defs>
     <style>
       .label { font-family: "Atkinson Hyperlegible Next", sans-serif; font-size: 30px; font-weight: 500; fill: #172a3a; }
@@ -73,11 +73,11 @@
     <text x="430" y="574">Core proteins</text>
   </g>
   <g id="label-leaders" class="leader">
-    <path d="M290 120 L310 140 L310 304"/>
-    <circle cx="310" cy="304" r="4" fill="#53616b"/>
-    <path d="M822 122 L820 150 L800 189"/>
-    <circle cx="800" cy="189" r="4" fill="#53616b"/>
-    <path d="M620 558 L620 530 L650 465"/>
-    <circle cx="650" cy="465" r="4" fill="#53616b"/>
+    <path d="M245 120 L269 144 V320"/>
+    <circle cx="269" cy="320" r="4" fill="#53616b"/>
+    <path d="M822 122 L820 150 L800 202"/>
+    <circle cx="800" cy="202" r="4" fill="#53616b"/>
+    <path d="M620 558 L620 530 L650 453"/>
+    <circle cx="650" cy="453" r="4" fill="#53616b"/>
   </g>
 </svg>

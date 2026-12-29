@@ -1,1 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760"><defs><radialGradient id="water"><stop stop-color="#174e75"/><stop offset="1" stop-color="#061528"/></radialGradient><filter id="glow"><feGaussianBlur stdDeviation="10"/></filter></defs><rect width="1000" height="760" rx="24" fill="url(#water)"/><path d="M65 105Q240 70 400 116T710 105T945 112M42 639Q230 600 412 636T760 623T980 640" fill="none" stroke="#4d86a4" stroke-opacity=".3" stroke-width="8"/><g opacity=".36" filter="url(#glow)" fill="none" stroke-width="25"><path d="M190 270H805M145 425H765M256 560H833" stroke="#47e7ba"/></g><g stroke="#b5d8df" stroke-width="4" stroke-linejoin="round"><g transform="translate(250 250) scale(.85)"><path d="M-112 0L-190 -61L-181 0L-190 61Z" fill="#d24cb5"/><path d="M-112 0Q-40 -59 50 -34Q111 -22 122 0Q111 25 50 35Q-42 55 -112 0Z" fill="#ef67cd"/><path d="M-20 -32L-45 -74L28 -52M-16 32L-43 72L31 51" fill="#d84fb9"/><circle cx="75" cy="-2" r="6" fill="#061528"/></g><g transform="translate(560 190) scale(.8)"><path d="M-112 0L-190 -61L-181 0L-190 61Z" fill="#4abeec"/><path d="M-112 0Q-40 -59 50 -34Q111 -22 122 0Q111 25 50 35Q-42 55 -112 0Z" fill="#54c9f0"/><path d="M-20 -32L-45 -74L28 -52M-16 32L-43 72L31 51" fill="#4ab5db"/><circle cx="75" cy="-2" r="6" fill="#061528"/></g><g transform="translate(840 290) scale(.75)"><path d="M-112 0L-190 -61L-181 0L-190 61Z" fill="#e8b833"/><path d="M-112 0Q-40 -59 50 -34Q111 -22 122 0Q111 25 50 35Q-42 55 -112 0Z" fill="#f5cc4c"/><path d="M-20 -32L-45 -74L28 -52M-16 32L-43 72L31 51" fill="#deb83e"/><circle cx="75" cy="-2" r="6" fill="#061528"/></g><g transform="translate(320 465) scale(.95)"><path d="M-112 0L-190 -61L-181 0L-190 61Z" fill="#62c953"/><path d="M-112 0Q-40 -59 50 -34Q111 -22 122 0Q111 25 50 35Q-42 55 -112 0Z" fill="#75df63"/><path d="M-20 -32L-45 -74L28 -52M-16 32L-43 72L31 51" fill="#61c853"/><circle cx="75" cy="-2" r="6" fill="#061528"/></g><g transform="translate(645 510) scale(.86)"><path d="M-112 0L-190 -61L-181 0L-190 61Z" fill="#f07c3e"/><path d="M-112 0Q-40 -59 50 -34Q111 -22 122 0Q111 25 50 35Q-42 55 -112 0Z" fill="#ff9250"/><path d="M-20 -32L-45 -74L28 -52M-16 32L-43 72L31 51" fill="#eb7d43"/><circle cx="75" cy="-2" r="6" fill="#061528"/></g></g><g fill="#b2dce9" opacity=".55"><circle cx="120" cy="170" r="6"/><circle cx="855" cy="410" r="4"/><circle cx="910" cy="520" r="7"/><circle cx="470" cy="350" r="5"/><circle cx="244" cy="625" r="4"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="540" viewBox="0 0 840 540" role="img" aria-labelledby="title desc">
+<title id="title">Fluorescent aquarium fish</title>
+<desc id="desc">Six fluorescent aquarium fish in pink, blue, gold, green, orange and violet. Slender striped danios have swept fins and forked tails. Deep-bodied tetras have prominent dorsal and anal fins.</desc>
+<style>text{font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#18354a}</style>
+
+<defs>
+<radialGradient id="water"><stop stop-color="#153d52" stop-opacity=".96"/><stop offset=".72" stop-color="#102734" stop-opacity=".9"/><stop offset="1" stop-color="#102734" stop-opacity="0"/></radialGradient>
+<g id="danio" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-76 -1Q-100 -19 -117 -25Q-112 -10 -111 -2Q-110 7 -118 23Q-93 18 -73 5Z" fill="currentColor" fill-opacity=".6" stroke="currentColor" stroke-width="3"/>
+<path d="M-40 -13Q-26 -30 -4 -31L11 -14M-28 10Q-14 24 7 19L22 13" fill="currentColor" fill-opacity=".72" stroke="currentColor" stroke-width="2.7"/>
+<path d="M-83 0Q-49 -17 -5 -16Q44 -19 70 -3Q85 4 69 11Q40 22 -8 18Q-48 14 -83 3Z" fill="currentColor" stroke="#f1fbe9" stroke-opacity=".76" stroke-width="2.8"/>
+<path d="M-68 0Q-24 -13 40 -7M-67 4Q-21 5 39 1M-51 9Q-18 16 35 10" fill="none" stroke="#173d50" stroke-opacity=".65" stroke-width="2.5"/>
+<path d="M47 -10Q35 -3 39 13 M30 3Q20 9 8 13" fill="none" stroke="#173d50" stroke-opacity=".76" stroke-width="2.6"/>
+<circle cx="59" cy="-2" r="5" fill="#102b3d" stroke="#f3fbdc" stroke-width="1.4"/>
+</g>
+<g id="tetra" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-62 0Q-85 -17 -105 -24L-91 0L-105 24Q-81 17 -60 7Z" fill="currentColor" fill-opacity=".65" stroke="currentColor" stroke-width="3"/>
+<path d="M-21 -27Q-12 -54 7 -56L24 -33M-14 29Q-38 44 -65 25L-56 12" fill="currentColor" fill-opacity=".65" stroke="currentColor" stroke-width="3"/>
+<path d="M-69 1 Q-40 -23 -10 -34Q25 -45 54 -22 Q70 -16 75 0Q71 11 49 21Q21 39 -11 31Q-42 24 -69 5Z" fill="currentColor" stroke="#f1fbe9" stroke-opacity=".72" stroke-width="3"/>
+<path d="M45 -23Q34 -7 42 20 M13 -32Q2 -18 2 22 M26 4Q11 14 1 20" fill="none" stroke="#24394b" stroke-opacity=".55" stroke-width="3"/>
+<circle cx="58" cy="-10" r="6" fill="#102b3d" stroke="#f3fbdc" stroke-width="1.6"/>
+</g>
+</defs>
+<ellipse cx="417" cy="270" rx="413" ry="260" fill="url(#water)"/>
+<g fill="none" stroke="#5faac0" opacity=".27" stroke-width="2.5"><path d="M99 130Q224 86 361 106T776 124 M56 420Q188 448 344 420T759 427"/><circle cx="134" cy="186" r="4"/><circle cx="539" cy="211" r="6"/><circle cx="673" cy="340" r="4"/><circle cx="314" cy="347" r="5"/><circle cx="694" cy="160" r="5"/></g>
+<use href="#danio" transform="translate(334 126) rotate(-12) scale(1.37)" color="#65e6ff"/>
+<use href="#tetra" transform="translate(619 154) rotate(6) scale(1.11)" color="#f8c45c"/>
+<use href="#tetra" transform="translate(196 248) rotate(-4) scale(1.21)" color="#fb81d9"/>
+<use href="#danio" transform="translate(532 282) rotate(-13) scale(1.55)" color="#acf86f"/>
+<use href="#danio" transform="translate(320 391) rotate(7) scale(1.31)" color="#ff9070"/>
+<use href="#tetra" transform="translate(586 436) rotate(-9) scale(1.06)" color="#ae9fff"/>
+
+</svg>

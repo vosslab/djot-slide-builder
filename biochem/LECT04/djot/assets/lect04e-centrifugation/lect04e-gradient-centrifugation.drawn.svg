@@ -24,21 +24,22 @@
   <rect x="424" y="236" width="716" height="232" rx="50" fill="#D9E2E6" stroke="#161616" stroke-width="5"/>
   <circle cx="440" cy="352" r="29" fill="#B8C5CB" stroke="#161616" stroke-width="5"/>
   <circle cx="440" cy="352" r="8" fill="#161616"/>
-  <path d="M 487 287 L 1050 287 Q 1095 287 1095 352 Q 1095 417 1050 417 L 487 417 Z" fill="url(#sucrose-horizontal)" stroke="#161616" stroke-width="4"/>
-  <path d="M 499 298 L 499 406 M 511 298 L 511 406" fill="none" stroke="#161616" stroke-width="3" stroke-linecap="round"/>
-  <rect x="623" y="303" width="20" height="98" rx="6" fill="#FFE51A" stroke="#FFFFFF" stroke-width="2"/>
-  <rect x="770" y="303" width="20" height="98" rx="6" fill="#E72D88" stroke="#FFFFFF" stroke-width="2"/>
-  <rect x="917" y="303" width="20" height="98" rx="6" fill="#6FC79A" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M 481 279 H 1050 Q 1103 279 1103 352 Q 1103 425 1050 425 H 481 Z" fill="#F6FBFD" stroke="#161616" stroke-width="4"/>
+  <path d="M 512 289 H 1048 Q 1093 289 1093 352 Q 1093 415 1048 415 H 512 Z" fill="url(#sucrose-horizontal)" stroke="#597482" stroke-width="2"/>
+  <path d="M 490 287 V 417 M 504 287 V 417" fill="none" stroke="#161616" stroke-width="3" stroke-linecap="round"/>
+  <rect x="625" y="305" width="16" height="94" rx="4" fill="#FFE51A" stroke="#161616" stroke-width="4"/>
+  <rect x="772" y="305" width="16" height="94" rx="4" fill="#E72D88" stroke="#161616" stroke-width="4"/>
+  <rect x="919" y="305" width="16" height="94" rx="4" fill="#6FC79A" stroke="#161616" stroke-width="4"/>
   <path d="M 149 264 C 164 216 205 198 244 205" fill="none" stroke="#161616" stroke-width="4" marker-end="url(#arrow)"/>
   <text x="820" y="75" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="30" font-weight="bold" text-anchor="middle">Separation by</text>
   <text x="820" y="111" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="30" font-weight="bold" text-anchor="middle">sedimentation coefficient</text>
   <path d="M 920 131 C 900 190 844 251 780 297" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
   <text x="96" y="551" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="bold" text-anchor="start">Rotor</text>
-  <path d="M 172 542 C 198 496 218 453 230 422" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 180 542 C 202 496 218 453 230 422" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
   <text x="91" y="627" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="normal" text-anchor="start">Axis of rotation</text>
-  <path d="M 222 614 L 245 354" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
-  <text x="780" y="512" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">Swinging bucket</text>
+  <path d="M 245 594 L 245 354" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="780" y="532" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">Swinging bucket</text>
   <path d="M 780 496 L 780 468" fill="none" stroke="#161616" stroke-width="3" marker-end="url(#arrow)"/>
-  <text x="1162" y="541" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="bold" text-anchor="start">Outward</text>
+  <text x="1146" y="561" fill="#161616" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">Outward</text>
   <path d="M 1050 510 L 1242 510" fill="none" stroke="#161616" stroke-width="4" marker-end="url(#arrow)"/>
 </svg>

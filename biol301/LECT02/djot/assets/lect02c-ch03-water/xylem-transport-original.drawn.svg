@@ -1,10 +1,151 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="521.158" height="415.766" viewBox="108.621 37.411 521.158 415.766">
-<title>Cohesion and adhesion support water transport in a plant</title><desc>Original schematic of roots, stem and leaves, with water rising through a xylem vessel. Cohesion links water molecules; adhesion shows water interacting with the vessel wall.</desc>
-<g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#172b45"><path d="M282 375C275 323 294 267 289 213C285 167 264 132 234 97M291 232C331 190 361 145 377 90M284 191C247 170 211 151 181 128" fill="none" stroke="#6b8b5a" stroke-width="15" stroke-linecap="round" />
-<g fill="#789c61" stroke="#4c7047" stroke-width="3"><ellipse cx="225" cy="90" rx="58" ry="28" transform="rotate(28 225 90)" /><ellipse cx="377" cy="85" rx="58" ry="28" transform="rotate(-34 377 85)" /><ellipse cx="166" cy="126" rx="52" ry="27" transform="rotate(20 166 126)" /></g>
-<path d="M274 366C239 380 220 392 205 410M280 366C269 385 266 399 269 420M288 365C320 385 336 399 344 412M286 364C300 378 300 392 296 407" fill="none" stroke="#8b704a" stroke-width="8" stroke-linecap="round" />
-<rect x="425" y="100" width="122" height="304" rx="55" fill="#e4f1ed" stroke="#386c68" stroke-width="5" /><path d="M456 365V160" fill="none" stroke="#2886a0" stroke-width="9" stroke-linecap="round" /><path d="M445 180L456 151L467 180" fill="#2886a0" />
-<g fill="#318aa2" stroke="white" stroke-width="2"><circle cx="488" cy="326" r="13" /><circle cx="488" cy="278" r="13" /><circle cx="488" cy="230" r="13" /><circle cx="488" cy="182" r="13" /></g>
-<g fill="none" stroke="#418099" stroke-width="2"><path d="M499 326Q531 334 512 349" /><path d="M499 278Q531 286 512 301" /><path d="M499 230Q531 238 512 253" /></g>
-<text x="433" y="444" font-size="20">xylem vessel</text><text x="552" y="232" font-size="18">adhesion</text><path d="M553 240L530 250" stroke="#30445c" stroke-width="2" /><text x="554" y="299" font-size="18">cohesion</text><path d="M553 307L518 320" stroke="#30445c" stroke-width="2" /></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="796" height="389" viewBox="0 0 796 389" role="img" aria-labelledby="title desc">
+<title id="title">Cohesion and adhesion support water transport in a plant</title>
+<desc id="desc">A plant with roots, stem and leaves is paired with a magnified cutaway of a xylem vessel. A blue dashed contact joins neighboring water molecules for cohesion, and an orange contact joins the edge of a water molecule to the wall for adhesion.</desc>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#1c3448">
+<defs>
+  <linearGradient id="xylem-stem" x1="173" y1="0" x2="200" y2="0" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#407260"/>
+    <stop offset=".38" stop-color="#87ab79"/>
+    <stop offset=".64" stop-color="#67946d"/>
+    <stop offset="1" stop-color="#365f50"/>
+  </linearGradient>
+  <linearGradient id="xylem-root-crown" x1="0" y1="299" x2="0" y2="344" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#788c62"/>
+    <stop offset=".48" stop-color="#987b55"/>
+    <stop offset="1" stop-color="#856645"/>
+  </linearGradient>
+  <linearGradient id="xylem-collar" x1="0" y1="296" x2="0" y2="309" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#788c62" stop-opacity="0"/>
+    <stop offset="1" stop-color="#897f5d"/>
+  </linearGradient>
+  <linearGradient id="xylem-leaf-face" x1=".1" y1="0" x2=".67" y2="1">
+    <stop stop-color="#729e82"/>
+    <stop offset=".51" stop-color="#487f6e"/>
+    <stop offset="1" stop-color="#26594f"/>
+  </linearGradient>
+  <linearGradient id="xylem-leaf-fold" x1="0" y1="0" x2=".65" y2="1">
+    <stop stop-color="#b1cba1"/>
+    <stop offset="1" stop-color="#749b88"/>
+  </linearGradient>
+  <linearGradient id="xylem-leader" x1="193" y1="0" x2="307" y2="0" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#7396a6"/>
+    <stop offset="1" stop-color="#a2bdca"/>
+  </linearGradient>
+</defs>
+<g id="plant">
+  <g id="branching-roots" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M151 335 C138 339 134 352 126 362 C134 356 141 360 144 363
+      C142 357 137 356 135 356 C140 349 144 343 152 339 Z
+      M131 339 C120 342 110 340 102 345 C113 343 117 347 125 345 Z
+      M216 345 C228 347 237 342 242 347 C247 351 248 354 254 357
+      C250 353 247 347 243 345 C238 340 228 344 212 340 Z
+      M203 337 C203 350 209 358 212 368 C214 359 207 348 207 340 Z
+      M176 359 C164 360 159 370 151 376 C161 372 165 364 175 363 Z
+      M186 320 C188 334 197 341 197 352 Q197 359 202 365
+      C198 356 202 345 196 336 Q191 325 194 322 Z"
+      fill="#977957"/>
+    <path d="M174 306 C172 317 158 323 142 331 C125 340 110 342 89 359
+      C111 347 133 343 147 338 C160 333 168 329 174 326
+      C168 338 173 348 172 356 C171 366 164 373 170 380
+      C168 373 176 365 178 356 C180 344 176 333 183 322
+      C190 328 198 335 208 341 C219 348 227 361 243 369
+      C233 359 225 344 211 335 C200 327 195 318 191 305 Z"
+      fill="url(#xylem-root-crown)" stroke="#765b40" stroke-width="1.35"/>
+    <path d="M173 322 C151 337 128 339 106 350
+      M179 326 C174 337 177 346 175 354
+      M189 320 C197 333 209 334 220 347"
+      fill="none" stroke="#d2b385" stroke-width="1.4"/>
+  </g>
+  <g id="petioles" fill="#618c71" stroke="#386151" stroke-width="1.35" stroke-linejoin="round">
+    <path d="M174 116 C164 108 154 89 148 80 L152 77 C162 93 171 104 182 110 Z"/>
+    <path d="M181 146 C197 145 211 124 228 114 L232 118 C218 130 204 150 184 154 Z"/>
+    <path d="M181 178 C160 170 140 155 121 144 L123 139 C145 151 164 164 185 170 Z"/>
+  </g>
+  <g id="stem" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M174 309 C174 274 189 233 182 195 C176 159 166 130 174 103
+      C180 81 196 62 202 44 L207 44 C201 69 187 83 182 106
+      C176 131 188 164 194 194 C202 235 187 280 191 309"
+      fill="url(#xylem-stem)" stroke="#386151" stroke-width="1.7"/>
+    <path d="M178 302 C178 275 194 232 187 195 C182 161 171 133 178 108
+      C183 86 194 72 201 54"
+      fill="none" stroke="#b3c89a" stroke-width="1.45" opacity=".77"/>
+    <path d="M175 295 Q183 299 190 294 L191 307 Q187 321 183 321 Q177 320 174 310 Z"
+      fill="url(#xylem-collar)"/>
+  </g>
+  <g id="leaves" stroke-linecap="round" stroke-linejoin="round">
+    <g id="upper-left-leaf">
+      <path d="M155 88 C138 87 121 83 108 69 C95 55 96 38 73 20
+        C100 22 123 26 141 44 C154 57 160 72 155 88 Z"
+        fill="url(#xylem-leaf-face)" stroke="#31594b" stroke-width="1.6"/>
+      <path d="M155 88 C140 77 134 66 121 53 C107 38 95 30 73 20
+        C89 34 94 51 108 69 C121 83 138 87 155 88 Z"
+        fill="url(#xylem-leaf-fold)" stroke="#547d68" stroke-width="1.2"/>
+      <path d="M155 87 C141 76 132 64 121 53 C105 37 93 29 75 21"
+        fill="none" stroke="#dee6bc" stroke-width="1.8"/>
+      <path d="M141 75 Q128 73 117 66 M130 62 Q117 61 110 55 M117 49 Q107 49 102 44
+        M143 76 Q146 67 142 60 M132 64 Q133 53 127 46 M119 51 Q118 44 111 38"
+        fill="none" stroke="#c6d9b2" stroke-width=".95" opacity=".78"/>
+    </g>
+    <g id="right-leaf">
+      <path d="M223 120 C220 101 229 79 249 64 C268 49 295 48 316 29
+        C312 48 308 72 291 95 C275 117 252 126 223 120 Z"
+        fill="url(#xylem-leaf-face)" stroke="#31594b" stroke-width="1.8"/>
+      <path d="M223 120 C257 110 284 92 301 67 C293 93 270 126 223 120 Z"
+        fill="url(#xylem-leaf-fold)" stroke="#547d68" stroke-width="1.05"/>
+      <path d="M224 120 C251 107 272 91 290 67 C305 49 310 39 315 31"
+        fill="none" stroke="#d8e4b9" stroke-width="2"/>
+      <path d="M240 112 Q238 94 250 79 M253 104 Q253 83 270 69 M266 94 Q268 74 285 61
+        M278 82 Q281 67 294 56 M291 66 Q294 53 302 48
+        M245 111 Q255 112 264 108 M255 104 Q266 105 275 98
+        M266 96 Q278 96 285 88"
+        fill="none" stroke="#cbddbb" stroke-width="1.15" opacity=".81"/>
+    </g>
+    <g id="lower-left-leaf">
+      <path d="M130 145 C110 158 85 157 65 146 C48 136 40 120 21 113
+        C38 113 51 102 70 103 C94 101 120 119 130 145 Z"
+        fill="url(#xylem-leaf-face)" stroke="#31594b" stroke-width="1.8"/>
+      <path d="M130 145 C102 134 84 132 65 128 C46 124 34 115 21 113
+        C41 120 48 136 65 146 C85 157 110 158 130 145 Z"
+        fill="url(#xylem-leaf-fold)" stroke="#547d68" stroke-width="1.1"/>
+      <path d="M128 145 C103 135 84 132 65 128 C45 123 35 116 23 113"
+        fill="none" stroke="#e2e9bd" stroke-width="2.1"/>
+      <path d="M111 139 Q102 125 92 121 M94 134 Q85 120 74 116 M76 130 Q68 119 57 117
+        M110 140 Q99 147 88 145 M95 135 Q85 142 74 139 M77 131 Q70 135 62 133"
+        fill="none" stroke="#ccdfb6" stroke-width="1.15" opacity=".84"/>
+    </g>
+    <g id="shoot-tip">
+      <path d="M201 51 C188 38 194 22 210 10 C209 20 220 36 201 51 Z"
+        fill="url(#xylem-leaf-fold)" stroke="#466b55" stroke-width="1.35"/>
+      <path d="M201 51 C204 39 202 28 209 15" fill="none" stroke="#e1e9bd" stroke-width="1.25"/>
+    </g>
+  </g>
+  <g id="xylem-sample" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M193 208 C232 205 288 194.54 309 190.2 L339 184
+      M193 245 C222 246 281 257.24 310.8 260.2 L339 263"
+      fill="none" stroke="url(#xylem-leader)" stroke-width="2"/>
+    <path d="M187 208 Q191 205 195 209 Q196 227 192 247 Q188 249 184 246 Q188 227 187 208 Z"
+      fill="#add8df" stroke="#27586e" stroke-width="1.65"/>
+    <path d="M191 210 Q192 225 188 244" fill="none" stroke="#e7f8f7" stroke-width="1.65"/>
+  </g>
+</g>
+<g transform="translate(-94 -33)">
+<path d="M434 106H663V369H434Z" fill="#e8f5f9"/>
+<path d="M434 105v265M663 105v265" fill="none" stroke="#715738" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M437 105v265M660 105v265" fill="none" stroke="#c4a775" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M467 333L467 150" fill="none" stroke="#276581" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><path d="M460.5 161.258L467 150L473.5 161.258" fill="none" stroke="#276581" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M546.276 186.548L552.787 224.19" fill="none" stroke="#276581" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<path d="M638 221L654 221" fill="none" stroke="#af4b23" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 6"/>
+<path d="M565.603 266.13L574.554 290.784" fill="none" stroke="#276581" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<path d="M541 156L544.956 178.901" fill="none" stroke="#1c3448" stroke-width="3.32" stroke-linecap="round" stroke-linejoin="round" /><path d="M541 156L517.838 154.096" fill="none" stroke="#1c3448" stroke-width="3.32" stroke-linecap="round" stroke-linejoin="round" /><circle cx="541" cy="156" r="13.28" fill="#c45145" stroke="#823328" stroke-width="1.4109999999999998"/><circle cx="544.956" cy="178.901" r="7.304" fill="#fffaf0" stroke="#566b76" stroke-width="1.2449999999999999"/><circle cx="517.838" cy="154.096" r="7.304" fill="#fffaf0" stroke="#566b76" stroke-width="1.2449999999999999"/><text x="541" y="160.15" font-size="12" font-weight="700" text-anchor="middle" fill="white">O</text><text x="544.956" y="181.723" font-size="8" font-weight="700" text-anchor="middle" fill="#1c3448">H</text><text x="517.838" y="156.918" font-size="8" font-weight="700" text-anchor="middle" fill="#1c3448">H</text>
+<path d="M555 237L574.153 223.837" fill="none" stroke="#1c3448" stroke-width="3.32" stroke-linecap="round" stroke-linejoin="round" /><path d="M555 237L562.949 258.838" fill="none" stroke="#1c3448" stroke-width="3.32" stroke-linecap="round" stroke-linejoin="round" /><circle cx="555" cy="237" r="13.28" fill="#c45145" stroke="#823328" stroke-width="1.4109999999999998"/><circle cx="574.153" cy="223.837" r="7.304" fill="#fffaf0" stroke="#566b76" stroke-width="1.2449999999999999"/><circle cx="562.949" cy="258.838" r="7.304" fill="#fffaf0" stroke="#566b76" stroke-width="1.2449999999999999"/><text x="555" y="241.15" font-size="12" font-weight="700" text-anchor="middle" fill="white">O</text><text x="574.153" y="226.659" font-size="8" font-weight="700" text-anchor="middle" fill="#1c3448">H</text><text x="562.949" y="261.66" font-size="8" font-weight="700" text-anchor="middle" fill="#1c3448">H</text>
+<path d="M579 303L601.134 310.085" fill="none" stroke="#1c3448" stroke-width="3.32" stroke-linecap="round" stroke-linejoin="round" /><path d="M579 303L566.599 322.655" fill="none" stroke="#1c3448" stroke-width="3.32" stroke-linecap="round" stroke-linejoin="round" /><circle cx="579" cy="303" r="13.28" fill="#c45145" stroke="#823328" stroke-width="1.4109999999999998"/><circle cx="601.134" cy="310.085" r="7.304" fill="#fffaf0" stroke="#566b76" stroke-width="1.2449999999999999"/><circle cx="566.599" cy="322.655" r="7.304" fill="#fffaf0" stroke="#566b76" stroke-width="1.2449999999999999"/><text x="579" y="307.15" font-size="12" font-weight="700" text-anchor="middle" fill="white">O</text><text x="601.134" y="312.907" font-size="8" font-weight="700" text-anchor="middle" fill="#1c3448">H</text><text x="566.599" y="325.477" font-size="8" font-weight="700" text-anchor="middle" fill="#1c3448">H</text>
+<path d="M607 221L601.279 198.475" fill="none" stroke="#1c3448" stroke-width="3.32" stroke-linecap="round" stroke-linejoin="round" /><path d="M607 221L630.24 221.101" fill="none" stroke="#1c3448" stroke-width="3.32" stroke-linecap="round" stroke-linejoin="round" /><circle cx="607" cy="221" r="13.28" fill="#c45145" stroke="#823328" stroke-width="1.4109999999999998"/><circle cx="601.279" cy="198.475" r="7.304" fill="#fffaf0" stroke="#566b76" stroke-width="1.2449999999999999"/><circle cx="630.24" cy="221.101" r="7.304" fill="#fffaf0" stroke="#566b76" stroke-width="1.2449999999999999"/><text x="607" y="225.15" font-size="12" font-weight="700" text-anchor="middle" fill="white">O</text><text x="601.279" y="201.297" font-size="8" font-weight="700" text-anchor="middle" fill="#1c3448">H</text><text x="630.24" y="223.923" font-size="8" font-weight="700" text-anchor="middle" fill="#1c3448">H</text>
+<path d="M553 191l115-47h35" fill="none" stroke="#557b91" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M627 221l42 39h34" fill="none" stroke="#8e5539" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<text x="718" y="150" font-size="27" font-weight="700" text-anchor="start" fill="#1c3448">Cohesion</text>
+<text x="718" y="178" font-size="22" font-weight="500" text-anchor="start" fill="#1c3448">Water to water</text>
+<text x="718" y="266" font-size="27" font-weight="700" text-anchor="start" fill="#1c3448">Adhesion</text>
+<text x="718" y="293" font-size="22" font-weight="500" text-anchor="start" fill="#1c3448">Water to wall</text>
+<text x="550" y="406" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">Xylem vessel</text></g>
+</g>
+</svg>

@@ -1,30 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" role="img" aria-labelledby="title desc">
-  <title id="title">An inhibitor occupies the active site</title>
-  <desc id="desc">Inhibitor X occupies the same cleft used by the substrate. The substrate approaches but remains outside because the site is occupied.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#172e39"/>
-    </marker>
-    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#176ba1"/>
-    </marker>
-    <marker id="red-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#a04424"/>
-    </marker><g id="enzyme"><path d="M-109 31 C-119 7 -98 -38 -63 -45 C-47 -50 -38 -47 -28 -36 C-18 -26 -8 -31 0 -37 C8 -31 18 -26 28 -36 C38 -47 50 -50 67 -44 C97 -39 119 -11 112 23 C105 56 73 72 31 66 C6 62 -13 62 -34 67 C-73 73 -99 59 -109 31Z" fill="#b5d9e8" stroke="#315f77" stroke-width="3"/><path d="M-91 12 Q-81 -22 -57 -26 M48 47 Q82 49 94 24" fill="none" stroke="#deeff5" stroke-width="4"/></g><g id="sugar-unit"><path d="M-25 -6 Q-24 -18 -12 -20 Q1 -22 12 -15 L21 -9 L26 0 L20 10 Q11 17 -4 18 Q-24 17 -25 -6Z" fill="#eabb62" stroke="#87561d" stroke-width="2.2"/><path d="M-15 -7 Q-12 -16 0 -14" fill="none" stroke="#f6ddb0" stroke-width="3"/></g><g id="substrate"><path d="M-7 0 H7" fill="none" stroke="#87561d" stroke-width="6"/><use href="#sugar-unit" transform="translate(-26 0) scale(.79)"/><use href="#sugar-unit" transform="translate(26 0) scale(-.79 .79)"/></g>
-  </defs>
-  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
-    <g id="occupied-site">
-      <use href="#enzyme" transform="translate(363 226) scale(1.51)"/>
-      <path d="M339 147 Q344 125 363 122 Q383 121 390 138 Q396 160 382 171 Q368 186 351 174 Q338 165 339 147Z" fill="#6486bc" stroke="#31557f" stroke-width="2.9"/>
-      <text x="364" y="157" font-size="23" text-anchor="middle" font-weight="bold" fill="#ffffff">X</text>
-      <text x="557" y="174" font-size="23" text-anchor="start" font-weight="bold" fill="#172e39">Inhibitor in</text>
-      <text x="557" y="200" font-size="23" text-anchor="start" font-weight="bold" fill="#172e39">the active site</text>
-      <path d="M548 166 L391 149" fill="none" stroke="#31557f" stroke-width="1.9"/>
-    </g>
-    <g id="excluded-substrate">
-      <use href="#substrate" transform="translate(363 58) scale(1.18)"/>
-      <text x="297" y="63" font-size="23" text-anchor="end" font-weight="bold" fill="#a04424">Substrate</text>
-      <path d="M363 84 V114" fill="none" stroke="#a04424" stroke-width="3" marker-end="url(#red-arrow)"/>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="694" height="370" viewBox="0 0 694 370" role="img" aria-labelledby="title desc" font-family="Atkinson Hyperlegible Next, sans-serif">
+<title id="title">Competitive inhibitor occupies the active site</title>
+<desc id="desc">An inhibitor occupies the same two-lobed enzyme pocket that otherwise fits the approaching substrate.</desc>
+
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0 1L13 7L0 13Z" fill="#425a6d"/></marker></defs><g transform="translate(83 90) scale(1.03)"><path d="M8 165C0 111 32 65 76 69Q96 71 111 100L122 119L135 139Q152 150 169 139L182 119Q192 111 202 119L215 139Q232 150 249 139L262 119L273 100C283 77 311 58 338 71C371 72 394 110 393 148C394 189 359 207 322 211Q283 222 245 213Q210 207 175 216C136 225 104 212 76 214C41 217 13 195 8 165Z" stroke="#043e62" stroke-width="4" fill="#ceebfd" stroke-linejoin="round" stroke-linecap="round" /><path d="M21 147Q33 102 66 93 M290 90Q331 78 359 111 M34 187Q63 204 95 199Q125 202 155 207 M264 198Q330 204 362 181" stroke="#e5f6fa" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g><g transform="translate(83 90) scale(1.03)"><path d="M176 29H208" stroke="#935d00" stroke-width="7" fill="none" stroke-linejoin="round" stroke-linecap="round" /><g transform="translate(152 29) scale(1)"><path d="M-30 0L-16 -23Q0 -30 16 -23L30 0L17 20Q0 31 -17 20Z" stroke="#935d00" stroke-width="3" fill="#ffce79" stroke-linejoin="round" stroke-linecap="round" /><path d="M-12 -15Q1 -21 12 -15" stroke="#ffe8b6" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g><g transform="translate(232 29) scale(1)"><path d="M-30 0L-16 -23Q0 -30 16 -23L30 0L17 20Q0 31 -17 20Z" stroke="#935d00" stroke-width="3" fill="#f1b87c" stroke-linejoin="round" stroke-linecap="round" /><path d="M-12 -15Q1 -21 12 -15" stroke="#ffe8b6" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g></g><g transform="translate(83 90) scale(1.03)"><path d="M122 119L134 103L159 104L181 107L201 107L223 103L249 104L262 119L249 139Q232 150 215 139L202 119Q192 111 182 119L169 139Q152 150 135 139Z" stroke="#304a80" stroke-width="3" fill="#8fa9d5" stroke-linejoin="round" stroke-linecap="round" /></g><text x="240" y="222" font-size="19" fill="#172a52" font-weight="600" text-anchor="middle">X</text><path d="M281 145V177" stroke="#425a6d" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/><text x="283" y="52" font-size="30" fill="#935d00" font-weight="600" text-anchor="middle">Substrate</text><text x="504" y="205" font-size="27" fill="#076dad" font-weight="600" text-anchor="start">Inhibitor X</text><path d="M491 196L323 213" stroke="#076dad" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" /><text x="284" y="351" font-size="25" fill="#18324b" font-weight="600" text-anchor="middle">Active-site competition · model</text>
 </svg>

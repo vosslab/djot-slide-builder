@@ -8,9 +8,10 @@
     <ftext>Some Common Monosaccharides</ftext>
   </text>
   <molecule id="801-fructose">
-    <compact-group id="801-fructose-ch2oh-1" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="270">
+    <atom id="801-fructose-ch2oh-1" name="C" explicit_hydrogens="2" hydrogens="on">
       <point x="280.0" y="195.0" />
-    </compact-group>
+      <font family="Atkinson Hyperlegible Next" size="34" color="#E12635" />
+    </atom>
     <atom id="801-fructose-c2" name="C" show="yes">
       <point x="280.0" y="265.0" z="0" />
       <font family="Atkinson Hyperlegible Next" size="40" color="#4D20E8" />
@@ -27,9 +28,10 @@
       <point x="280.0" y="475.0" z="0" />
       <font family="Atkinson Hyperlegible Next" size="40" color="#704B27" />
     </atom>
-    <compact-group id="801-fructose-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+    <atom id="801-fructose-ch2oh-6" name="C" explicit_hydrogens="2" hydrogens="on">
       <point x="280.0" y="545.0" />
-    </compact-group>
+      <font family="Atkinson Hyperlegible Next" size="34" color="#7617D6" />
+    </atom>
     <atom id="801-fructose-o-carbonyl" name="O" show="yes">
       <point x="362.0" y="265.0" z="0" />
     </atom>
@@ -63,6 +65,16 @@
     <bond id="801-fructose-b9" start="801-fructose-c4" end="801-fructose-h4" type="n1" />
     <bond id="801-fructose-b10" start="801-fructose-c5" end="801-fructose-o5" type="n1" />
     <bond id="801-fructose-b11" start="801-fructose-c5" end="801-fructose-h5" type="n1" />
+    <atom id="801-fructose-ch2oh-1-oxygen" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="362.0" y="195.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="801-fructose-ch2oh-1-condensed" start="801-fructose-ch2oh-1" end="801-fructose-ch2oh-1-oxygen" type="n1" condensed="hydroxymethyl" />
+    <atom id="801-fructose-ch2oh-6-oxygen" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="362.0" y="545.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="801-fructose-ch2oh-6-condensed" start="801-fructose-ch2oh-6" end="801-fructose-ch2oh-6-oxygen" type="n1" condensed="hydroxymethyl" />
   </molecule>
   <text id="801-fructose-caption">
     <font family="Atkinson Hyperlegible Next" size="40" color="#111111" />
@@ -90,9 +102,10 @@
       <point x="790.0" y="475.0" z="0" />
       <font family="Atkinson Hyperlegible Next" size="40" color="#704B27" />
     </atom>
-    <compact-group id="801-glucose-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+    <atom id="801-glucose-ch2oh-6" name="C" explicit_hydrogens="2" hydrogens="on">
       <point x="790.0" y="545.0" />
-    </compact-group>
+      <font family="Atkinson Hyperlegible Next" size="34" color="#7617D6" />
+    </atom>
     <atom id="801-glucose-o-carbonyl" name="O" show="yes">
       <point x="845.0" y="147.0" z="0" />
     </atom>
@@ -138,6 +151,11 @@
     <bond id="801-glucose-b12" start="801-glucose-c4" end="801-glucose-h4" type="n1" />
     <bond id="801-glucose-b13" start="801-glucose-c5" end="801-glucose-o5" type="n1" />
     <bond id="801-glucose-b14" start="801-glucose-c5" end="801-glucose-h5" type="n1" />
+    <atom id="801-glucose-ch2oh-6-oxygen" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="872.0" y="545.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="801-glucose-ch2oh-6-condensed" start="801-glucose-ch2oh-6" end="801-glucose-ch2oh-6-oxygen" type="n1" condensed="hydroxymethyl" />
   </molecule>
   <text id="801-glucose-caption">
     <font family="Atkinson Hyperlegible Next" size="40" color="#111111" />
@@ -161,9 +179,10 @@
       <point x="1300.0" y="405.0" z="0" />
       <font family="Atkinson Hyperlegible Next" size="40" color="#2F8C42" />
     </atom>
-    <compact-group id="801-ribose-ch2oh-5" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+    <atom id="801-ribose-ch2oh-5" name="C" explicit_hydrogens="2" hydrogens="on">
       <point x="1300.0" y="475.0" />
-    </compact-group>
+      <font family="Atkinson Hyperlegible Next" size="34" color="#704B27" />
+    </atom>
     <atom id="801-ribose-o-carbonyl" name="O" show="yes">
       <point x="1355.0" y="147.0" z="0" />
     </atom>
@@ -200,6 +219,11 @@
     <bond id="801-ribose-b9" start="801-ribose-c3" end="801-ribose-h3" type="n1" />
     <bond id="801-ribose-b10" start="801-ribose-c4" end="801-ribose-o4" type="n1" />
     <bond id="801-ribose-b11" start="801-ribose-c4" end="801-ribose-h4" type="n1" />
+    <atom id="801-ribose-ch2oh-5-oxygen" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="1382.0" y="475.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="801-ribose-ch2oh-5-condensed" start="801-ribose-ch2oh-5" end="801-ribose-ch2oh-5-oxygen" type="n1" condensed="hydroxymethyl" />
   </molecule>
   <text id="801-ribose-caption">
     <font family="Atkinson Hyperlegible Next" size="40" color="#111111" />

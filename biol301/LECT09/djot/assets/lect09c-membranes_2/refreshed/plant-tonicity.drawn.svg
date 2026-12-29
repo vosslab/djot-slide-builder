@@ -1,1 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="724" height="449" viewBox="25 25 724 449"><title>Plant-cell tonicity responses</title><desc>Three schematic plant cells compare plasmolyzed, flaccid, and turgid states across tonicities.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="context-stroke" /></marker></defs><text x="140" y="52" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="700" fill="#263b48">Hypertonic</text><rect x="65" y="105" width="150" height="235" rx="10" fill="#ecf0c6" stroke="#56724b" stroke-width="7" /><rect x="105" y="212" width="70" height="70" rx="8" fill="#75c8cf" stroke="#36818a" stroke-width="3" /><text x="140" y="236" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="700" fill="#263b48">vacuole</text><path d="M35 245 L62 245" fill="none" stroke="#2686aa" stroke-width="3" marker-end="url(#arrow)" /><text x="140" y="380" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="400" fill="#263b48">plasmolyzed</text><text x="400" y="52" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="700" fill="#263b48">Isotonic</text><rect x="325" y="105" width="150" height="235" rx="10" fill="#ecf0c6" stroke="#56724b" stroke-width="7" /><rect x="352" y="199" width="96" height="96" rx="8" fill="#75c8cf" stroke="#36818a" stroke-width="3" /><text x="400" y="236" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="700" fill="#263b48">vacuole</text><path d="M295 245 L322 245" fill="none" stroke="#2686aa" stroke-width="3" marker-end="url(#arrow)" /><path d="M478 245 L505 245" fill="none" stroke="#2686aa" stroke-width="3" marker-end="url(#arrow)" /><text x="400" y="380" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="400" fill="#263b48">flaccid</text><text x="660" y="52" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="700" fill="#263b48">Hypotonic</text><rect x="585" y="105" width="150" height="235" rx="10" fill="#ecf0c6" stroke="#56724b" stroke-width="7" /><rect x="588" y="175" width="144" height="144" rx="8" fill="#75c8cf" stroke="#36818a" stroke-width="3" /><text x="660" y="236" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="700" fill="#263b48">vacuole</text><path d="M555 245 L582 245" fill="none" stroke="#2686aa" stroke-width="3" marker-end="url(#arrow)" /><text x="660" y="380" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="400" fill="#263b48">turgid</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="348" viewBox="0 0 928 348" role="img" aria-labelledby="title desc">
+<title id="title">Plant-cell tonicity responses</title>
+<desc id="desc">All plant cell walls keep the same external dimensions. In hypertonic solution the protoplast retracts away from the wall, the plasma membrane is visibly separate, and the vacuole shrinks. The isotonic cell is flaccid and the hypotonic cell is turgid.</desc>
+<defs>
+<marker id="blue-arrow" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 0 0 L 12 6 L 0 12 Z" fill="#205e88"/>
+</marker>
+</defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="28" y="37" text-anchor="start" font-size="29" font-weight="700" fill="#19354a">Hypertonic</text>
+<path d="M 28 50 h 240" fill="none" stroke="#aac2c9" stroke-width="2"/>
+<rect x="54" y="79" width="188" height="172" rx="15" fill="#ebedcf" stroke="#305c45" stroke-width="6"/>
+<g transform="translate(148 165) rotate(0)">
+<path d="M -59 -13 C -46 -27 -55 -48 -22 -50 C -4 -47 4 -39 22 -41 C 47 -46 57 -28 56 -11 C 53 8 70 21 50 37 C 37 49 21 36 5 47 C -11 58 -20 40 -38 42 C -59 41 -59 23 -64 8 C -68 -1 -62 -9 -59 -13 Z" fill="#f6e5a9" stroke="#084954" stroke-width="3.5"/>
+</g>
+<rect x="118" y="140" width="62" height="51" rx="17" fill="#9ed7d8" stroke="#084954" stroke-width="2.7"/>
+<path d="M 105 186 H 17" fill="none" stroke="#205e88" stroke-width="4" marker-end="url(#blue-arrow)"/>
+<path d="M 166 191 L 185 211 V 216" fill="none" stroke="#495e6c" stroke-width="2"/>
+<text x="185" y="237" text-anchor="middle" font-size="21" font-weight="600" fill="#084954">Vacuole</text>
+<text x="148" y="283" text-anchor="middle" font-size="29" font-weight="700" fill="#19354a">Plasmolyzed</text>
+<text x="337" y="37" text-anchor="start" font-size="29" font-weight="700" fill="#19354a">Isotonic</text>
+<path d="M 337 50 h 240" fill="none" stroke="#aac2c9" stroke-width="2"/>
+<rect x="363" y="79" width="188" height="172" rx="15" fill="#ebedcf" stroke="#305c45" stroke-width="6"/>
+<rect x="377" y="94" width="160" height="141" rx="18" fill="#f6e5a9" stroke="#084954" stroke-width="3"/>
+<rect x="410" y="119" width="94" height="92" rx="20" fill="#9ed7d8" stroke="#084954" stroke-width="2.7"/>
+<path d="M 324 156 H 384" fill="none" stroke="#205e88" stroke-width="3.6" marker-end="url(#blue-arrow)"/>
+<path d="M 384 178 H 324" fill="none" stroke="#205e88" stroke-width="3.6" marker-end="url(#blue-arrow)"/>
+<text x="457" y="172" text-anchor="middle" font-size="21" font-weight="600" fill="#084954">Vacuole</text>
+<text x="457" y="283" text-anchor="middle" font-size="29" font-weight="700" fill="#19354a">Flaccid</text>
+<text x="646" y="37" text-anchor="start" font-size="29" font-weight="700" fill="#19354a">Hypotonic</text>
+<path d="M 646 50 h 240" fill="none" stroke="#aac2c9" stroke-width="2"/>
+<rect x="672" y="79" width="188" height="172" rx="15" fill="#ebedcf" stroke="#305c45" stroke-width="6"/>
+<rect x="676" y="83" width="180" height="164" rx="13" fill="#f6e5a9" stroke="#084954" stroke-width="3"/>
+<rect x="693" y="101" width="146" height="128" rx="15" fill="#9ed7d8" stroke="#084954" stroke-width="2.7"/>
+<path d="M 632 190 H 719" fill="none" stroke="#205e88" stroke-width="4" marker-end="url(#blue-arrow)"/>
+<text x="766" y="172" text-anchor="middle" font-size="21" font-weight="600" fill="#084954">Vacuole</text>
+<text x="766" y="283" text-anchor="middle" font-size="29" font-weight="700" fill="#19354a">Turgid</text>
+<path d="M 112 319 H 136" fill="none" stroke="#305c45" stroke-width="5"/>
+<text x="148" y="326" text-anchor="start" font-size="23" font-weight="600" fill="#19354a">Cell wall</text>
+<path d="M 304 319 H 328" fill="none" stroke="#084954" stroke-width="3"/>
+<text x="340" y="326" text-anchor="start" font-size="23" font-weight="600" fill="#19354a">Plasma membrane</text>
+<path d="M 599 319 H 628" fill="none" stroke="#205e88" stroke-width="3.5" marker-end="url(#blue-arrow)"/>
+<text x="642" y="326" text-anchor="start" font-size="22" font-weight="600" fill="#19354a">Initial water movement</text>
+</g>
+</svg>

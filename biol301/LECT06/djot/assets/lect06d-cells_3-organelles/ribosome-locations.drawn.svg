@@ -1,6 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="783" height="309" viewBox="0 0 783 309" role="img" aria-labelledby="title desc">
-<title id="title">Free and bound ribosomes</title>
-<desc id="desc">Free ribosomes lie in the cytosol, away from the nuclear envelope. Ribosomes bound to rough ER sit on the cytosolic face of a closed cisterna. A vesicle carries lumenal cargo away.</desc>
-<defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#20374a} .guide{font-size:17px} .label{font-size:22px;font-weight:bold} .heading{font-size:29px;font-weight:bold}</style><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 8 4 0 8 2 4Z" fill="#315e73"/></marker></defs>
-<rect x="18" y="32" width="747" height="260" rx="24" fill="#edf6f5" stroke="none"/><ellipse cx="163" cy="145" rx="91" ry="73" fill="#d9cbea" stroke="#65478e" stroke-width="3.5"/><ellipse cx="163" cy="145" rx="84" ry="66" fill="#e6dbef" stroke="#a288b7" stroke-width="2.4"/><ellipse cx="155" cy="142" rx="28" ry="21" fill="#b886a6" stroke="#8c5482" stroke-width="2"/><ellipse cx="60" cy="88" rx="6" ry="4.5" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="72" cy="223" rx="6" ry="4.5" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="308" cy="108" rx="6" ry="4.5" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="287" cy="210" rx="6" ry="4.5" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="222" cy="224" rx="6" ry="4.5" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="345" cy="240" rx="6" ry="4.5" fill="#65478e" stroke="none" stroke-width="1"/><path d="M369 121C429 95 527 98 588 115c22 7 52 6 78 0 13-3 17 13 5 19-28 14-68 11-101 2-55-14-133-15-192 7-16 6-21-15-9-22Z" fill="#cee8e9" stroke="#087a83" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="384" cy="112" rx="5.8" ry="4" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="410" cy="101" rx="5.8" ry="4" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="442" cy="96" rx="5.8" ry="4" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="474" cy="95" rx="5.8" ry="4" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="507" cy="95" rx="5.8" ry="4" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="537" cy="98" rx="5.8" ry="4" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="565" cy="104" rx="5.8" ry="4" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="595" cy="110" rx="5.8" ry="4" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="621" cy="113" rx="5.8" ry="4" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="647" cy="109" rx="5.8" ry="4" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="400" cy="143" rx="5.8" ry="4" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="429" cy="137" rx="5.8" ry="4" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="460" cy="134" rx="5.8" ry="4" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="491" cy="134" rx="5.8" ry="4" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="522" cy="136" rx="5.8" ry="4" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="551" cy="141" rx="5.8" ry="4" fill="#65478e" stroke="none" stroke-width="1"/><ellipse cx="654" cy="208" rx="27" ry="27" fill="#d2eeee" stroke="#087a83" stroke-width="3"/><ellipse cx="654" cy="208" rx="4" ry="4" fill="#ad4a34" stroke="none" stroke-width="1"/><path d="M650 142 653 173" fill="none" stroke="#315e73" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/><text x="163" y="256" class="label" text-anchor="middle">Nucleus</text><text x="296" y="67" class="guide" text-anchor="middle">Free ribosomes</text><path d="M296 75 307 101" fill="none" stroke="#586b7f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><text x="516" y="183" class="label" text-anchor="middle">Rough ER</text><text x="654" y="260" class="guide" text-anchor="middle">Transport vesicle</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1025" height="341" viewBox="0 0 1025 341" role="img" aria-labelledby="title desc">
+<title id="title">Free and ER-bound ribosomes</title>
+<desc id="desc">Ribosomes have the same two-subunit schematic shape in the cytosol and on the outside surfaces of the rough ER. The rough ER lumen is continuous with the space between the nuclear envelope membranes. A transport vesicle contains lumenal cargo.</desc>
+<metadata>Original BIOL 301 course schematic. </metadata>
+<defs><marker id="arrow-197477" markerWidth="4" markerHeight="4" refX="3.4" refY="2" orient="auto"><path d="M0 0L4 2 0 4 1 2Z" fill="#197477"/></marker></defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="156" y="37" font-size="33" text-anchor="middle" fill="#183341" font-weight="700">Free ribosomes</text>
+<text x="490" y="37" font-size="33" text-anchor="middle" fill="#183341" font-weight="700">ER-bound ribosomes</text>
+<path d="M12 104C84 73 119 83 177 88C231 82 258 83 300 110C374 75 452 81 503 90C553 101 626 76 681 94Q733 104 753 144C768 174 753 225 774 250Q781 270 757 280C734 288 724 267 718 249C707 217 719 171 695 154C659 132 585 154 505 145C442 138 362 138 304 169C256 216 209 241 145 229C86 221 32 181 12 145Z" fill="#d8f0ee" stroke="#197477" stroke-width="5"/>
+<path d="M22 116C85 91 125 98 179 101C231 96 277 89 288 120C288 150 262 172 237 194C202 221 174 222 145 214C85 202 42 171 22 139Z" fill="#eee4f6" stroke="#654686" stroke-width="4"/>
+<text x="155" y="173" font-size="34" text-anchor="middle" fill="#654686" font-weight="700">Nucleus</text>
+<text x="531" y="133" font-size="30" text-anchor="middle" fill="#197477" font-weight="700">Rough ER lumen</text>
+<line x1="790" y1="239" x2="854" y2="239" stroke="#197477" stroke-width="4" marker-end="url(#arrow-197477)"/>
+<circle cx="901" cy="239" r="40" fill="#d8f0ee" stroke="#197477" stroke-width="4"/><circle cx="901" cy="239" r="7" fill="#c78948" stroke="#a05c23" stroke-width="1.8"/>
+<text x="900" y="311" font-size="28" text-anchor="middle" fill="#183341" font-weight="700">Transport vesicle</text>
+<g transform="translate(48 65) scale(0.54)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(95 58) scale(0.54)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(154 67) scale(0.54)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(210 64) scale(0.54)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(256 68) scale(0.54)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(92 244) scale(0.54)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(141 272) scale(0.54)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(185 263) scale(0.54)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(244 241) scale(0.54)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(285 196) scale(0.54)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(313 229) scale(0.54)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(349 203) scale(0.54)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(334 92) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(368 81) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(402 79) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(436 79) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(470 84) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(505 87) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(540 87) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(575 83) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(610 79) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(645 81) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(354 152) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(389 147) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(424 146) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(460 147) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(497 151) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(532 155) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(570 154) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(607 151) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(644 148) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<g transform="translate(681 154) scale(0.55)">
+<path d="M-13 4C-18-2-15-9-9-10C-6-19 5-19 9-12C18-12 19-3 15 3C11 10-9 11-13 4Z" fill="#654686" stroke="#183341" stroke-width="1.4"/><path d="M-9 9Q1 4 10 9Q15 17 4 19H-5Q-15 16-9 9Z" fill="#ba9ace" stroke="#183341" stroke-width="1.4"/>
+</g>
+<text x="144" y="320" font-size="28" text-anchor="middle" fill="#4a626a" font-weight="400">Cytosol</text>
+</g>
 </svg>

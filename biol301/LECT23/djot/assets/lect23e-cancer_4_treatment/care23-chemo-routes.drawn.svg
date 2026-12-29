@@ -1,1 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1049" height="426" viewBox="111 129 1049 426"><title>Original illustration of several chemotherapy delivery forms</title><rect x="120" y="210" width="195" height="90" rx="45" fill="#d9eced" stroke="#168c91" stroke-width="6" transform="rotate(-25 217 255)"/><line x1="218" y1="216" x2="218" y2="294" stroke="#168c91" stroke-width="4" transform="rotate(-25 218 255)"/><path d="M430 170 h120 v42 l25 30 v210 h-170 V242 l25-30Z" fill="#e3f0f1" stroke="#3978a8" stroke-width="7"/><path d="M420 350 h155 v102 h-155Z" fill="#72c8bb" opacity=".7"/><rect x="455" y="142" width="70" height="28" fill="#fff" stroke="#3978a8" stroke-width="6"/><path d="M760 170 h170 v250 q0 40-42 40 h-86 q-42 0-42-40Z" fill="#e8f3f5" stroke="#168c91" stroke-width="7"/><path d="M770 320 h150 v99 q0 30-35 30 h-80 q-35 0-35-30Z" fill="#76c5b7"/><path d="M845 460 v75 m-20 0 h40" stroke="#18324b" stroke-width="6"/><path d="M1020 210 l100 100 m-22-124 l45 45 -18 18 -45-45Z M1005 225 l40-40" stroke="#18324b" stroke-width="9" fill="#f1c47b"/><text x="215" y="540" font-family="Arial,sans-serif" font-size="22" font-weight="400" fill="#243746" text-anchor="middle">oral</text><text x="500" y="540" font-family="Arial,sans-serif" font-size="22" font-weight="400" fill="#243746" text-anchor="middle">drug vial</text><text x="845" y="540" font-family="Arial,sans-serif" font-size="22" font-weight="400" fill="#243746" text-anchor="middle">infusion</text><text x="1065" y="540" font-family="Arial,sans-serif" font-size="22" font-weight="400" fill="#243746" text-anchor="middle">delivery</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="275" viewBox="0 0 1000 275" role="img" aria-labelledby="title desc">
+<title id="title">Chemotherapy forms and routes</title>
+<desc id="desc">An oral capsule, drug vial, IV bag with tubing, and syringe show different forms and routes for chemotherapy.</desc>
+<g font-family="Atkinson Hyperlegible Next,Atkinson Hyperlegible,Arial,sans-serif">
+<defs><marker id="arrow" viewBox="0 0 11 12" refX="10" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#425763"/></marker></defs>
+<g transform="translate(125 117) rotate(-25)">
+<rect x="-76" y="-36" width="151" height="72" rx="36" fill="#CEE8E4" stroke="#176E70" stroke-width="4"/>
+<path d="M0 -36 V36" fill="none" stroke="#176E70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-65 -9 Q-58 -23 -44 -24 H-15" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M2 -35 H38 A35 35 0 0 1 38 35 H2Z" fill="#8DCBC4" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(370 110)">
+<rect x="-31" y="-60" width="62" height="18" rx="5" fill="#9ABECF" stroke="#246280" stroke-width="3"/>
+<path d="M-26 -43 V-28 L-47 -15 V55 Q-47 64 -38 64 H38 Q47 64 47 55 V-15 L26 -28 V-43Z" fill="#E3F0F3" stroke="#246280" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-42 13 H42 V54 Q42 59 36 59 H-36 Q-42 59 -42 54Z" fill="#8DCBC4" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-14 -52 V-47 M0 -52 V-47 M14 -52 V-47" fill="none" stroke="#246280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(612 111)">
+<rect x="-45" y="-58" width="90" height="99" rx="13" fill="#E6F4F2" stroke="#176E70" stroke-width="3"/>
+<path d="M-40 -3 H40 V26 Q40 36 30 36 H-30 Q-40 36 -40 26Z" fill="#82C5BF" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-11" y="39" width="22" height="14" rx="2" fill="#CEF0ED" stroke="#176E70" stroke-width="2"/>
+<path d="M0 53 V73 Q0 91 21 91 H48 Q58 91 58 81 V69" fill="none" stroke="#176E70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 -74 V-60 M-16 -73 H16" fill="none" stroke="#246280" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="-41" rx="4" ry="3" fill="white" stroke="#176E70" stroke-width="2" />
+</g>
+<g transform="translate(842 112) rotate(-38)">
+<path d="M-48 0 H-31 M-47 -16 V16 M-31 -11 V11 M-31 0 H-18 M42 -6 H55 V6 H42 M55 0 H82" fill="none" stroke="#246280" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-19" y="-15" width="61" height="30" rx="4" fill="#E0EEF2" stroke="#246280" stroke-width="3"/>
+<path d="M9 -11 H38 V11 H9Z" fill="#F1CC77" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-14 -9v6 M-3 -9v6 M8 -9v6 M19 -9v6 M30 -9v6" fill="none" stroke="#246280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="125" y="252" text-anchor="middle" fill="#173343" font-size="29" font-weight="700">Oral drug</text>
+<text x="370" y="252" text-anchor="middle" fill="#173343" font-size="29" font-weight="700">Drug vial</text>
+<text x="612" y="252" text-anchor="middle" fill="#173343" font-size="29" font-weight="700">IV infusion</text>
+<text x="852" y="252" text-anchor="middle" fill="#173343" font-size="29" font-weight="700">Injection</text>
+</g>
+</svg>

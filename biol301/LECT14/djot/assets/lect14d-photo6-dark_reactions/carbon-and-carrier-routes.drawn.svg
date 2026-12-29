@@ -102,15 +102,15 @@
     <path d="M501 217 H832" stroke="#B74300" marker-end="url(#atp-tip)"/>
     <path d="M501 271 H810" stroke="#A719DB" marker-end="url(#nadph-tip)"/>
     <path d="M829 325 H501" stroke="#B74300" marker-end="url(#atp-tip)"/>
-    <path d="M861 360 Q844 379 817 379 H565 C531 379 522 349 493 339 L429 315"
+    <path d="M861 360 Q844 379 817 379 H600 C576 379 571 346 551 346 C530 346 499 343 486 336 L429 315"
           stroke="#A719DB" marker-end="url(#nadph-tip)"/>
   </g>
 
-  <g font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle">
+  <g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" font-weight="bold" text-anchor="middle">
     <text x="635" y="110" font-size="36" fill="#004D3E">Chloroplast</text>
     <text x="635" y="151" font-size="32" font-weight="normal" fill="#004D3E">Stroma</text>
-    <text x="372" y="381" font-size="39" fill="#004D3E">Light reactions</text>
-    <text x="372" y="411" font-size="31" font-weight="normal" fill="#004D3E">Thylakoid membrane</text>
+    <text x="421" y="383" font-size="39" fill="#004D3E">Light reactions</text>
+    <text x="421" y="416" font-size="31" font-weight="normal" fill="#004D3E">Thylakoid membrane</text>
     <text x="928" y="266" font-size="38" fill="#264D00">Calvin</text>
     <text x="928" y="308" font-size="38" fill="#264D00">cycle</text>
 

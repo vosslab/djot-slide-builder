@@ -1,1 +1,168 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="484" viewBox="72 143 1056 484"><path d="M82 540H1118" stroke="#b7b09e" stroke-width="4"/><path d="M334 480C379 430 404 366 421 293" fill="none" stroke="#42735f" stroke-width="11" stroke-linecap="round"/><path d="M404 353C329 339 287 292 288 241C366 246 411 282 420 329Z" fill="#83a96d" stroke="#315e50" stroke-width="5"/><path d="M419 302C464 226 527 197 592 207C570 278 518 319 426 329Z" fill="#9ab67a" stroke="#315e50" stroke-width="5"/><ellipse cx="370" cy="524" rx="71" ry="32" transform="rotate(-23 370 524)" fill="#b48a52" stroke="#735635" stroke-width="6"/><path d="M337 531q34-45 68-20m-49 35q33-43 65-19" fill="none" stroke="#e2c899" stroke-width="5"/><path d="M716 156h293l49 48v323H716z" fill="#fffdf9" stroke="#4e6070" stroke-width="5"/><path d="M1009 156v52h49" fill="#e6ebed" stroke="#4e6070" stroke-width="5"/><path d="M765 261h198M765 306h212M765 351h176M765 409h98" stroke="#9ba9aa" stroke-width="7" stroke-linecap="round"/><path d="M775 482l47 21 33-22" fill="none" stroke="#b47b42" stroke-width="7" stroke-linecap="round"/><path d="M848 453l23 13 33-50" fill="none" stroke="#b47b42" stroke-width="7" stroke-linecap="round"/><circle cx="865" cy="310" r="104" fill="none" stroke="#b44f3a" stroke-width="8"/><path d="M800 344c22-34 45-48 66-40 19-43 48-58 81-45-12 53-51 88-118 104Z" fill="#76a56c" stroke="#426c53" stroke-width="5"/><path d="M858 365c8-36 9-64 8-86" stroke="#315e50" stroke-width="5"/><path d="M295 590C430 621 720 621 1010 590" fill="none" stroke="#d4c8ae" stroke-width="6" stroke-dasharray="9 15"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1056" height="484" viewBox="72 143 1056 484" role="img" aria-labelledby="title desc">
+  <title id="title">Seed patents and legal claims</title>
+  <desc id="desc">A green shoot and a young root emerge from a split seed coat beside a formal document bearing a drawing of the seedling and a ribbon seal. The scene is a conceptual prompt about seed rights.</desc>
+  <defs>
+    <linearGradient id="shoot-tone" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#afab68"/>
+      <stop offset=".46" stop-color="#7fa35c"/>
+      <stop offset="1" stop-color="#518357"/>
+    </linearGradient>
+    <linearGradient id="leaf-light" x1=".2" y1=".08" x2=".72" y2=".9">
+      <stop stop-color="#b7cb79"/>
+      <stop offset="1" stop-color="#86ad62"/>
+    </linearGradient>
+    <linearGradient id="leaf-shade" x1=".3" y1="0" x2=".6" y2="1">
+      <stop stop-color="#82a65d"/>
+      <stop offset="1" stop-color="#47815e"/>
+    </linearGradient>
+    <linearGradient id="seed-coat-tone" x1=".24" y1=".08" x2=".71" y2=".91">
+      <stop stop-color="#e3bc7b"/>
+      <stop offset=".48" stop-color="#c8975e"/>
+      <stop offset="1" stop-color="#98633f"/>
+    </linearGradient>
+    <linearGradient id="paper-tone" x1=".1" y1="0" x2=".91" y2="1">
+      <stop stop-color="#fffcf4"/>
+      <stop offset="1" stop-color="#eddfc3"/>
+    </linearGradient>
+    <linearGradient id="seal-tone" x1=".13" y1=".15" x2=".87" y2=".84">
+      <stop stop-color="#aa80a1"/>
+      <stop offset=".46" stop-color="#794f75"/>
+      <stop offset="1" stop-color="#513553"/>
+    </linearGradient>
+    <g id="seedling-emblem" fill="none" stroke="currentColor" stroke-width="3.4"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M62 99C55 85 53 70 55 53C42 48 25 38 13 26M55 53C62 42 76 29 91 23"/>
+      <path d="M55 53C50 31 29 19 5 21C11 44 29 58 55 53Z
+               M55 53C61 29 81 13 105 17C98 43 80 55 55 53Z"/>
+      <path d="M64 99C51 115 24 117 21 101C18 87 38 78 53 82
+               C59 83 63 87 63 91L58 94L64 99Z
+               M61 103C75 109 70 121 84 127"/>
+    </g>
+    <path id="seal-rosette" d="M0-64Q9-73 18-62Q30-67 35-54Q48-55 51-43Q64-40 62-28
+      Q73-21 67-10Q76 0 67 10Q73 21 62 28Q64 40 51 43Q48 55 35 54Q30 67 18 62
+      Q9 73 0 64Q-9 73-18 62Q-30 67-35 54Q-48 55-51 43Q-64 40-62 28Q-73 21-67 10
+      Q-76 0-67-10Q-73-21-62-28Q-64-40-51-43Q-48-55-35-54Q-30-67-18-62Q-9-73 0-64Z"/>
+  </defs>
+
+  <g id="ground-shadows" fill="#ad8e59">
+    <ellipse cx="337" cy="563" rx="181" ry="15" opacity=".14"/>
+    <ellipse cx="338" cy="553" rx="105" ry="13" opacity=".14"/>
+    <ellipse cx="853" cy="584" rx="223" ry="14" opacity=".14"/>
+  </g>
+  <g id="germinating-seedling" stroke-linecap="round" stroke-linejoin="round">
+    <g id="emerging-root">
+      <path d="M412 493C433 505 442 522 441 542C439 568 450 583 478 589
+               C450 589 429 571 430 544C431 524 423 513 409 507Z"
+            fill="#ded0a0" stroke="#8b6c51" stroke-width="4.5"/>
+      <path d="M432 548C422 550 412 559 410 570M442 570C450 568 460 572 465 577"
+            fill="none" stroke="#a78b61" stroke-width="3.5"/>
+    </g>
+
+    <g id="open-seed-coat" stroke="#684a35" stroke-width="5.5">
+      <path d="M249 506C252 483 271 459 298 443C337 419 385 416 418 431
+               C433 438 440 451 439 466C419 470 401 485 387 497C342 533 280 545 249 506Z"
+            fill="url(#seed-coat-tone)"/>
+      <path d="M370 442C390 435 415 440 430 451C444 468 436 489 417 502
+               C405 507 393 510 379 512C397 493 403 469 370 442Z"
+            fill="#f4d599" stroke="#997450" stroke-width="4.5"/>
+      <path d="M380 444C394 446 407 456 415 471C407 473 405 483 400 489
+               C397 467 389 454 380 444Z" fill="#795035" stroke="none"/>
+    </g>
+
+    <g id="curved-shoot">
+      <path d="M404 474C400 441 375 413 360 382C342 346 353 310 375 284
+               C388 268 404 254 423 243C410 260 401 268 389 287
+               C370 316 364 345 376 376C390 412 419 440 419 467C414 473 410 475 404 474Z"
+            fill="url(#shoot-tone)" stroke="#355f46" stroke-width="5.5"/>
+      <path d="M406 453C399 428 378 405 366 374C356 350 358 324 370 306"
+            fill="none" stroke="#c5cf86" stroke-width="3.4"/>
+    </g>
+    <g id="left-leaf">
+      <path d="M366 326C320 334 270 326 225 303C181 279 152 241 143 216
+               C184 230 221 216 263 224C311 232 359 267 366 326Z"
+            fill="url(#leaf-light)" stroke="#365f48" stroke-width="6.5"/>
+      <path d="M366 326C320 334 270 326 225 303C181 279 152 241 143 216
+               C195 254 243 271 285 282C322 292 349 303 366 326Z"
+            fill="url(#leaf-shade)"/>
+      <path d="M366 326C320 334 270 326 225 303C181 279 152 241 143 216"
+            fill="none" stroke="#365f48" stroke-width="6.5"/>
+      <path d="M362 324C342 299 312 292 282 282C230 270 189 249 153 222"
+            fill="none" stroke="#547a47" stroke-width="4.5"/>
+      <path d="M309 293Q297 263 264 247M286 283Q262 290 232 285M246 273Q232 249 209 242"
+            fill="none" stroke="#d0dd98" stroke-width="3.3" opacity=".85"/>
+    </g>
+    <g id="right-leaf">
+      <path d="M378 295C399 251 440 210 491 197C533 186 560 198 589 180
+               C576 230 543 273 499 293C462 310 419 299 378 295Z"
+            fill="url(#leaf-light)" stroke="#365f48" stroke-width="6.5"/>
+      <path d="M378 295C420 269 443 264 485 252C533 237 566 210 589 180
+               C576 230 543 273 499 293C462 310 419 299 378 295Z"
+            fill="url(#leaf-shade)"/>
+      <path d="M589 180C576 230 543 273 499 293C462 310 419 299 378 295"
+            fill="none" stroke="#365f48" stroke-width="6.5"/>
+      <path d="M382 294C421 269 452 262 485 252C529 238 563 215 581 190"
+            fill="none" stroke="#50784a" stroke-width="4.5"/>
+      <path d="M438 267Q447 242 477 226M466 258Q490 269 518 266M507 244Q517 221 540 213"
+            fill="none" stroke="#d0dd98" stroke-width="3.3" opacity=".85"/>
+    </g>
+    <g id="unfolding-bud">
+      <path d="M384 286C354 258 361 218 378 193C399 218 406 251 384 286Z"
+            fill="#b3c67d" stroke="#365f48" stroke-width="5"/>
+      <path d="M384 286C388 256 377 232 378 200" fill="none" stroke="#5b8050" stroke-width="3.5"/>
+    </g>
+
+    <g id="front-seed-coat">
+      <path d="M249 491C262 473 292 467 317 466C351 465 365 457 378 451
+               C382 460 388 464 385 473L397 479L389 494L397 499
+               C377 523 343 544 303 546C270 548 238 529 240 507C241 501 244 496 249 491Z"
+            fill="url(#seed-coat-tone)" stroke="#684a35" stroke-width="6"/>
+      <path d="M377 457C374 471 359 481 335 486C303 492 282 490 266 503M254 518C269 533 291 538 315 534"
+            fill="none" stroke="#ebc789" stroke-width="4" opacity=".78"/>
+      <path d="M341 517C361 512 375 505 385 495" fill="none" stroke="#976545" stroke-width="4"/>
+    </g>
+  </g>
+
+  <g id="patent-document" transform="translate(668 174) rotate(4 195 202)"
+     stroke-linecap="round" stroke-linejoin="round">
+    <g id="folded-paper">
+      <path d="M0 12H332L385 59V405H0Z" transform="translate(-17 9) rotate(-7 192 200)"
+            fill="#e0d2b8" stroke="#59616d" stroke-width="5"/>
+      <path d="M0 0H332L388 56V404H0Z" fill="url(#paper-tone)" stroke="#424d5e" stroke-width="6"/>
+      <path d="M332 0V56H388Z" fill="#c5c6ba" stroke="#424d5e" stroke-width="5"/>
+      <path d="M20 20H313M20 20V384H367V78" fill="none" stroke="#a89674" stroke-width="2.5"/>
+    </g>
+    <g id="document-rules" fill="none">
+      <path d="M45 49H239" stroke="#4c5a65" stroke-width="9"/>
+      <path d="M45 72H173M220 112H337M220 137H337M220 162H326M220 187H306
+               M45 272H201M45 296H189M45 320H154"
+            stroke="#839096" stroke-width="5.5"/>
+      <path d="M45 365H178" stroke="#a89674" stroke-width="2.5"/>
+      <path d="M60 354C70 341 76 334 79 341C82 348 57 363 60 354
+               C64 343 88 346 97 349C107 351 104 344 112 344C129 344 124 353 152 346"
+            stroke="#536570" stroke-width="3.5"/>
+    </g>
+    <g id="patent-drawing">
+      <rect x="44" y="96" width="157" height="151" rx="2.5" fill="#ece8d6"
+            stroke="#8e8b79" stroke-width="3"/>
+      <path d="M59 111h18m-18 0v18m127-18h-18m18 0v18M59 232h18m-18 0v-18m127 18h-18m18 0v-18"
+            fill="none" stroke="#b0a78b" stroke-width="3"/>
+      <use xlink:href="#seedling-emblem" transform="translate(63 99) scale(1.04)" color="#3d6a55"/>
+    </g>
+    <g id="embossed-ribbon-seal" transform="translate(288 300) rotate(-9)">
+      <g id="ribbon-tails" fill="#6a466b" stroke="#4d3452" stroke-width="4.5">
+        <path d="M-45 34L-18 40-30 108-50 90-73 95Z"/>
+        <path d="M19 36L46 30 65 96 43 91 27 108Z"/>
+        <path d="M-44 58L-55 83M37 57L49 82" fill="none" stroke="#bf94ad" stroke-width="3.4"/>
+      </g>
+      <use xlink:href="#seal-rosette" transform="translate(3 6)" fill="#7f5d54" opacity=".24"/>
+      <use xlink:href="#seal-rosette" fill="url(#seal-tone)" stroke="#4d3452" stroke-width="4.5"/>
+      <circle r="55" fill="none" stroke="#e1bdac" stroke-width="2.8" stroke-dasharray="3 6"/>
+      <circle r="46" fill="#80577d" stroke="#cc9e9f" stroke-width="2.8"/>
+      <use xlink:href="#seedling-emblem" transform="translate(-30 -37) scale(.55)"
+           color="#422a46" opacity=".8"/>
+      <use xlink:href="#seedling-emblem" transform="translate(-31.5 -38.5) scale(.55)"
+           color="#faead0"/>
+    </g>
+  </g>
+</svg>

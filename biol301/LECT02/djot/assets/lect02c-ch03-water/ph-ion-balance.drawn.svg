@@ -1,48 +1,49 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900" role="img" aria-labelledby="ph-title ph-desc">
-  <title id="ph-title">Vertical pH scale and hydrogen ion balance</title>
-  <desc id="ph-desc">An original vertical pH scale runs from 0 at the top to 14 at the bottom. Acidic solutions have more hydrogen ions than hydroxide ions; at neutral pH 7 and 25 degrees Celsius the amounts are equal; basic solutions have more hydroxide ions than hydrogen ions.</desc>
-  <defs>
-    <marker id="ph-arrowhead" markerWidth="9" markerHeight="9" refX="4.5" refY="4.5" orient="auto">
-      <path d="M1 1 L8 4.5 L1 8 Z" fill="#263746"/>
-    </marker>
-  </defs>
-  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#182B3A">
-    <g id="scale" aria-label="pH scale from 0 to 14">
-      <rect x="74" y="77" width="260" height="746" rx="18" fill="#FFFFFF" stroke="#263746" stroke-width="3"/>
-      <path d="M77 95 Q77 80 92 80 H316 Q331 80 331 95 V425 H77 Z" fill="#B94B35"/>
-      <rect x="77" y="425" width="254" height="53" fill="#F0C34E"/>
-      <path d="M77 478 H331 V805 Q331 820 316 820 H92 Q77 820 77 805 Z" fill="#276E91"/>
-      <g stroke="#FFFFFF" stroke-opacity="0.62" stroke-width="2">
-        <path d="M155 100 H171 M155 150 H171 M155 200 H171 M155 250 H171 M155 300 H171 M155 350 H171 M155 400 H171"/>
-        <path d="M155 450 H171 M155 500 H171 M155 550 H171 M155 600 H171 M155 650 H171 M155 700 H171 M155 750 H171 M155 800 H171"/>
-      </g>
-      <g font-size="25" font-weight="700" text-anchor="end" fill="#FFFFFF">
-        <text x="140" y="108">0</text><text x="140" y="158">1</text><text x="140" y="208">2</text>
-        <text x="140" y="258">3</text><text x="140" y="308">4</text><text x="140" y="358">5</text>
-        <text x="140" y="408">6</text><text x="140" y="508">8</text><text x="140" y="558">9</text>
-        <text x="140" y="608">10</text><text x="140" y="658">11</text><text x="140" y="708">12</text>
-        <text x="140" y="758">13</text><text x="140" y="808">14</text>
-      </g>
-      <g fill="#182B3A" font-size="31" font-weight="700" text-anchor="end">
-        <text x="140" y="460">7</text>
-      </g>
-      <path d="M377 126 V774" fill="none" stroke="#263746" stroke-width="4" marker-end="url(#ph-arrowhead)"/>
-      <text x="404" y="447" font-size="28" font-weight="700" transform="rotate(90 404 447)">pH increases</text>
-    </g>
-    <g id="acidic-condition">
-      <text x="520" y="225" font-size="37" font-weight="700" fill="#91351F">ACIDIC</text>
-      <text x="520" y="274" font-size="31" font-weight="700">More H&#8314; than OH&#8315;</text>
-      <text x="520" y="318" font-size="24" fill="#33495A">Lower pH; H&#8314; is more abundant.</text>
-    </g>
-    <g id="neutral-condition">
-      <text x="520" y="428" font-size="34" font-weight="700" fill="#604B00">NEUTRAL AT 25 &#176;C</text>
-      <text x="520" y="465" font-size="28" font-weight="700">pH 7: equal H&#8314; and OH&#8315;</text>
-    </g>
-    <g id="basic-condition">
-      <text x="520" y="620" font-size="37" font-weight="700" fill="#174E6B">BASIC</text>
-      <text x="520" y="669" font-size="31" font-weight="700">More OH&#8315; than H&#8314;</text>
-      <text x="520" y="713" font-size="24" fill="#33495A">Higher pH; OH&#8315; is more abundant.</text>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="688" viewBox="0 0 570 688" role="img" aria-labelledby="title desc">
+<title id="title">Vertical pH scale and hydrogen ion balance</title>
+<desc id="desc">The pH scale runs from 0 to 14. Acidic solutions have more hydrogen ions than hydroxide ions. At neutral pH 7 and 25 degrees Celsius they are equal. Basic solutions contain more hydroxide ions.</desc>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#1c3448">
+<text x="105" y="33" font-size="30" font-weight="700" text-anchor="middle" fill="#1c3448">pH</text>
+<rect x="34" y="48" width="142" height="620" rx="12" fill="#994531"/>
+<rect x="34" y="333" width="142" height="42" fill="#f1cc65"/>
+<path d="M34 375H176V656q0 12-12 12H46q-12 0-12-12Z" fill="#276480"/>
+<text x="89" y="74" font-size="28" font-weight="700" text-anchor="end" fill="white">0</text>
+<path d="M102 65L133 65" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="116" font-size="28" font-weight="700" text-anchor="end" fill="white">1</text>
+<path d="M102 107L133 107" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="158" font-size="28" font-weight="700" text-anchor="end" fill="white">2</text>
+<path d="M102 149L133 149" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="200" font-size="28" font-weight="700" text-anchor="end" fill="white">3</text>
+<path d="M102 191L133 191" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="242" font-size="28" font-weight="700" text-anchor="end" fill="white">4</text>
+<path d="M102 233L133 233" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="284" font-size="28" font-weight="700" text-anchor="end" fill="white">5</text>
+<path d="M102 275L133 275" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="326" font-size="28" font-weight="700" text-anchor="end" fill="white">6</text>
+<path d="M102 317L133 317" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="368" font-size="28" font-weight="700" text-anchor="end" fill="#1c3448">7</text>
+<path d="M102 359L133 359" fill="none" stroke="#1c3448" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="410" font-size="28" font-weight="700" text-anchor="end" fill="white">8</text>
+<path d="M102 401L133 401" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="452" font-size="28" font-weight="700" text-anchor="end" fill="white">9</text>
+<path d="M102 443L133 443" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="494" font-size="28" font-weight="700" text-anchor="end" fill="white">10</text>
+<path d="M102 485L133 485" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="536" font-size="28" font-weight="700" text-anchor="end" fill="white">11</text>
+<path d="M102 527L133 527" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="578" font-size="28" font-weight="700" text-anchor="end" fill="white">12</text>
+<path d="M102 569L133 569" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="620" font-size="28" font-weight="700" text-anchor="end" fill="white">13</text>
+<path d="M102 611L133 611" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="662" font-size="28" font-weight="700" text-anchor="end" fill="white">14</text>
+<path d="M102 653L133 653" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M176 180L206 180" fill="none" stroke="#8c3d2c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="224" y="184" font-size="34" font-weight="700" text-anchor="start" fill="#8c3d2c">Acidic</text>
+<text x="224" y="223" font-size="28" font-weight="600" text-anchor="start" fill="#1c3448">More H&#8314; than OH&#8315;</text>
+<path d="M176 352L206 352" fill="none" stroke="#1c3448" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="224" y="356" font-size="34" font-weight="700" text-anchor="start" fill="#1c3448">Neutral at 25 &#176;C</text>
+<text x="224" y="395" font-size="28" font-weight="600" text-anchor="start" fill="#1c3448">Equal H&#8314; and OH&#8315;</text>
+<path d="M176 525L206 525" fill="none" stroke="#225b75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="224" y="529" font-size="34" font-weight="700" text-anchor="start" fill="#225b75">Basic</text>
+<text x="224" y="568" font-size="28" font-weight="600" text-anchor="start" fill="#1c3448">More OH&#8315; than H&#8314;</text>
+</g>
 </svg>

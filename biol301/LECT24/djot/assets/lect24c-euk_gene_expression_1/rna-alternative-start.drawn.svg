@@ -21,10 +21,10 @@ are schematic. See course slide development notes for the teaching references.</
 <rect x="870" y="59.5" width="110" height="47" rx="0" fill="#EEEEEE" stroke="#333333" stroke-width="2.6"/>
 <text x="925.0" y="93" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">3</text>
 <rect x="233.4" y="60.9" width="112.2" height="44.2" rx="0" fill="url(#variable-hatch)" stroke="none" stroke-width="2.6"/>
-<path d="M232 58 V32 H253 m-8 -7 l8 7 l-8 7" fill="none" stroke="#003366" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="232" y="24" font-size="25" font-weight="700" text-anchor="middle" fill="#003366">Start A</text>
-<path d="M347 58 V32 H368 m-8 -7 l8 7 l-8 7" fill="none" stroke="#003366" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="383" y="24" font-size="25" font-weight="700" text-anchor="middle" fill="#003366">Start B</text>
+<path d="M232 58 V39 H253 m-8 -7 l8 7 l-8 7" fill="none" stroke="#003366" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="243" y="24" font-size="25" font-weight="700" text-anchor="middle" fill="#003366">Start A</text>
+<path d="M347 58 V39 H368 m-8 -7 l8 7 l-8 7" fill="none" stroke="#003366" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="358" y="24" font-size="25" font-weight="700" text-anchor="middle" fill="#003366">Start B</text>
 </g>
 <path d="M347 108 V184" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7" opacity=".65"/>
 <path d="M494 108 V184" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7" opacity=".65"/>
@@ -69,11 +69,11 @@ are schematic. See course slide development notes for the teaching references.</
 <rect x="604" y="270.5" width="110" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
 <text x="659.0" y="304" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">3</text>
 <rect x="233.4" y="271.9" width="112.2" height="44.2" rx="0" fill="url(#variable-hatch)" stroke="none" stroke-width="2.6"/>
-<path d="M714 294 H813" fill="none" stroke="#460A5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="729" y="302" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
-<text x="752" y="302" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
-<text x="775" y="302" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
-<text x="798" y="302" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
+<path d="M714 309 H810" fill="none" stroke="#460A5C" stroke-width="3.5" stroke-linecap="round"/>
+<text x="729" y="302" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
+<text x="752" y="302" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
+<text x="775" y="302" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
+<text x="798" y="302" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
 <text x="838" y="303" font-size="26" font-weight="400" text-anchor="middle" fill="#666666">3&#8242;</text>
 </g>
 <g id="product-b">
@@ -86,11 +86,11 @@ are schematic. See course slide development notes for the teaching references.</
 <text x="434.0" y="380" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">2</text>
 <rect x="489" y="346.5" width="110" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
 <text x="544.0" y="380" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">3</text>
-<path d="M599 370 H698" fill="none" stroke="#460A5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="614" y="378" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
-<text x="637" y="378" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
-<text x="660" y="378" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
-<text x="683" y="378" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
+<path d="M599 385 H695" fill="none" stroke="#460A5C" stroke-width="3.5" stroke-linecap="round"/>
+<text x="614" y="378" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
+<text x="637" y="378" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
+<text x="660" y="378" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
+<text x="683" y="378" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
 <text x="723" y="379" font-size="26" font-weight="400" text-anchor="middle" fill="#666666">3&#8242;</text>
 </g>
 </g>

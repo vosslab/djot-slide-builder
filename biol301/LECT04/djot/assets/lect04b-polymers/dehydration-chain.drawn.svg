@@ -1,18 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720" role="img"><title>Dehydration joins a three-unit chain and one monomer</title><desc>Schematic count model: a three-unit chain joins monomer 4. One H and one OH leave as water, and the chain grows to four units.</desc><style>
-  .unit { fill: #dcecf5; stroke: #3977a8; stroke-width: 4; }
-  .bond { stroke: #17324d; stroke-width: 5; stroke-linecap: round; }
-  .unit-label { fill: #17324d; font: 600 28px "Atkinson Hyperlegible Next", sans-serif; text-anchor: middle; }
-  .chem { fill: #17324d; font: 600 34px "Atkinson Hyperlegible Next", sans-serif; }
-  .water-part { fill: #c85f4a; font: 700 32px "Atkinson Hyperlegible Next", sans-serif; }
-  .row-label { fill: #5d7183; font: 600 24px "Atkinson Hyperlegible Next", sans-serif; }
-  .arrow { fill: none; stroke: #17324d; stroke-width: 5; marker-end: url(#arrow); }
-</style>
-<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#17324d"/></marker></defs><text class="row-label" x="130" y="145">BEFORE</text><path class="bond" d="M228 250 H247"/><path class="bond" d="M323 250 H342"/><circle class="unit" cx="190" cy="250" r="38"/><text class="unit-label" x="190" y="260">1</text><circle class="unit" cx="285" cy="250" r="38"/><text class="unit-label" x="285" y="260">2</text><circle class="unit" cx="380" cy="250" r="38"/><text class="unit-label" x="380" y="260">3</text>
-<text class="chem" x="430" y="262">-O</text><text class="water-part" x="480" y="262">H</text>
-<text class="chem" x="570" y="262">+</text>
-<text class="water-part" x="635" y="262">HO-</text><circle class="unit" cx="760" cy="250" r="38"/><text class="unit-label" x="760" y="260">4</text>
-<path class="arrow" d="M850 250 H1010"/>
-<text class="row-label" x="130" y="440">AFTER</text><path class="bond" d="M228 540 H247"/><path class="bond" d="M323 540 H372"/><path class="bond" d="M448 540 H460"/><path class="bond" d="M485 540 H497"/><text class="chem" x="461" y="552">O</text><circle class="unit" cx="190" cy="540" r="38"/><text class="unit-label" x="190" y="550">1</text><circle class="unit" cx="285" cy="540" r="38"/><text class="unit-label" x="285" y="550">2</text><circle class="unit" cx="410" cy="540" r="38"/><text class="unit-label" x="410" y="550">3</text><circle class="unit" cx="535" cy="540" r="38"/><text class="unit-label" x="535" y="550">4</text>
-<text class="chem" x="710" y="552">+</text>
-<text class="water-part" x="770" y="552">H2O</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="652" height="363" viewBox="0 0 652 363" role="img" aria-labelledby="title desc">
+  <title id="title">Dehydration joins two fragments</title>
+  <desc id="desc">The left fragment&#8217;s terminal hydroxyl and the right fragment&#8217;s terminal hydrogen form water. The right fragment&#8217;s oxygen stays and becomes the bridge between units 3 and 4.</desc>
+  <g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, DejaVu Sans, sans-serif" fill="#17324d" stroke-linecap="round" stroke-linejoin="round">
+    <text x="32" y="28" font-size="23" font-weight="700">Before</text>
+    <g transform="translate(0 80)">
+<g font-size="30" dominant-baseline="middle" text-anchor="middle">
+      <path d="M138 0h36m46 0h36m258 0h18m46 0h15" fill="none" stroke="#17324d" stroke-width="3"/>
+      <text x="59" y="2">HO&#8211;</text><text x="333" y="2" fill="#9a3c2c" font-weight="700">&#8211;OH</text>
+      <text x="419" y="2">+</text><text x="474" y="2" fill="#9a3c2c" font-weight="700">H</text>
+      <text x="496" y="2">O</text><text x="613" y="2">OH</text>
+    </g>
+<circle cx="115" r="23" fill="#dcecf5" stroke="#3977a8" stroke-width="3"/>
+<text x="115" y="8" font-size="25" text-anchor="middle">1</text>
+<circle cx="197" r="23" fill="#dcecf5" stroke="#3977a8" stroke-width="3"/>
+<text x="197" y="8" font-size="25" text-anchor="middle">2</text>
+<circle cx="279" r="23" fill="#dcecf5" stroke="#3977a8" stroke-width="3"/>
+<text x="279" y="8" font-size="25" text-anchor="middle">3</text>
+<circle cx="555" r="23" fill="#dcecf5" stroke="#3977a8" stroke-width="3"/>
+<text x="555" y="8" font-size="25" text-anchor="middle">4</text></g>
+    <path d="M326 127v69m-13-14 13 14 13-14" fill="none" stroke="#17324d" stroke-width="4"/>
+    <text x="32" y="215" font-size="23" font-weight="700">After</text>
+    <g transform="translate(0 267)">
+<g font-size="30" dominant-baseline="middle" text-anchor="middle">
+      <path d="M138 0h36m46 0h36m46 0h20m28 0h26m46 0h13" fill="none" stroke="#17324d" stroke-width="3"/>
+      <text x="336" y="2">O</text>
+      <text x="59" y="2">HO&#8211;</text><text x="455" y="2">OH</text>
+      <text x="497" y="2">+</text><text x="563" y="2" fill="#9a3c2c" font-weight="700">H&#8322;O</text>
+    </g>
+<circle cx="115" r="23" fill="#dcecf5" stroke="#3977a8" stroke-width="3"/>
+<text x="115" y="8" font-size="25" text-anchor="middle">1</text>
+<circle cx="197" r="23" fill="#dcecf5" stroke="#3977a8" stroke-width="3"/>
+<text x="197" y="8" font-size="25" text-anchor="middle">2</text>
+<circle cx="279" r="23" fill="#dcecf5" stroke="#3977a8" stroke-width="3"/>
+<text x="279" y="8" font-size="25" text-anchor="middle">3</text>
+<circle cx="399" r="23" fill="#dcecf5" stroke="#3977a8" stroke-width="3"/>
+<text x="399" y="8" font-size="25" text-anchor="middle">4</text></g>
+    <text x="326" y="343" text-anchor="middle" fill="#9a3c2c" font-size="23" font-weight="700">Red marks the atoms in water</text>
+  </g>
 </svg>

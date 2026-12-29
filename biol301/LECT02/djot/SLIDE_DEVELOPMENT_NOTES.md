@@ -82,6 +82,15 @@ valence-shell figure, water-ammonia bond, hydrogen-bond patterns, RDKit morphine
 structures, and reaction atom counts. The traceable production records are the authored
 02A jobs and normalized 02 labels backups in `_temp/biol301_refresh/public/`.
 
+On 02B slide 50, the course-drawn chart plots neutron number `N = A - Z` against proton number
+`Z`. Its 250 marks come from NUBASE2026 ground-state records (column 8 is `0`) with `stbl` in
+the half-life field (columns 70-78). The evaluation uses `stbl` for stable nuclides and for
+nuclides with no established finite half-life. The chart uses calculated guides for equal counts
+and equal mass numbers. The source table has SHA-256
+`ba2a259fac030247542495f1c76b5c69f78e998e9a8ada517d66afb5f6a0ece5`.
+[Kondev et al., Chinese Physics C 50, 120001 (2026), CC BY 4.0](https://doi.org/10.1088/1674-1137/aebced).
+[Atomic Mass Data Center table](https://amdc.impcas.ac.cn/masstables/Ame2026/nubase_1.mas26).
+
 | Placement | Source, author, license, and change |
 | --- | --- |
 | "Sodium, Chlorine, And Table Salt" | Three separate full-resolution photos. [Pan w zo&#322;tym kapeluszu, sodium][sodium], CC BY-SA 4.0. [W. Oelen, chlorine][chlorine], CC BY-SA 3.0. [Stanislav.nevyhosteny, sodium chloride][salt], CC BY-SA 4.0. |

@@ -1,5 +1,40 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
-<title id="title">Temperature-sensitive coat pattern in a cat</title><desc id="desc">Original schematic cat silhouette highlights darker extremities and face; it is a conceptual model, not a photograph.</desc>
-<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="context-stroke"/></marker></defs>
-<g><ellipse cx="475" cy="330" rx="230" ry="118" fill="#edf2f4" stroke="#62717d" stroke-width="4"/><circle cx="735" cy="260" r="88" fill="#edf2f4" stroke="#62717d" stroke-width="4"/><path d="M690 195 L670 125 L730 170 Z" fill="#edf2f4" stroke="#62717d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M750 172 L805 123 L800 210 Z" fill="#edf2f4" stroke="#62717d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M267 320 C170 265 153 380 90 375" fill="none" stroke="#62717d" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="785" cy="265" rx="45" ry="50" fill="#516174"/><path d="M698 178 L680 140 L719 174 Z" fill="#516174" stroke="#516174" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M762 174 L795 139 L784 190 Z" fill="#516174" stroke="#516174" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="315" y="410" width="60" height="66" rx="18" fill="#516174" stroke="none" stroke-width="3"/><rect x="610" y="410" width="60" height="66" rx="18" fill="#516174" stroke="none" stroke-width="3"/><path d="M156 349 C112 352 105 371 88 376" fill="none" stroke="#516174" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><circle cx="775" cy="247" r="6" fill="white" stroke="none" stroke-width="3"/><circle cx="778" cy="247" r="3" fill="#263238" stroke="none" stroke-width="3"/><text x="500" y="545" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="22" font-weight="500" fill="#62717d"></text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="378" height="324" viewBox="0 0 378 324" role="img" aria-labelledby="title desc">
+  <title id="title">Seal-point Siamese cat</title>
+  <desc id="desc">A seated cream cat has a dark facial mask, pointed ears, paws and tapering tail. Its blue eyes stand out against the mask.</desc>
+  <defs>
+    <linearGradient id="coat" gradientUnits="userSpaceOnUse" x1="95" y1="135" x2="267" y2="235"><stop stop-color="#fbefdc"/><stop offset=".48" stop-color="#e7d6b9"/><stop offset="1" stop-color="#b59b80"/></linearGradient>
+    <linearGradient id="leg" x1="0" x2=".1" y1=".1" y2=".94"><stop stop-color="#f0dfc3"/><stop offset=".35" stop-color="#dac6a9"/><stop offset=".68" stop-color="#977969"/><stop offset=".88" stop-color="#58453e"/><stop offset="1" stop-color="#433735"/></linearGradient>
+    <radialGradient id="mask" cx=".45" cy=".70" r=".72"><stop offset=".15" stop-color="#392e2e"/><stop offset=".58" stop-color="#574542"/><stop offset=".79" stop-color="#876c5c"/><stop offset="1" stop-color="#e6d4b8"/></radialGradient>
+    <linearGradient id="tail" x1="0" y1=".4" x2=".9" y2=".8"><stop stop-color="#796053"/><stop offset=".42" stop-color="#594440"/><stop offset="1" stop-color="#382f30"/></linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path id="tail-contour" d="M240 251Q272 245 287 257C299 266 305 280 321 279C337 280 342 269 350 259Q356 252 361 255Q366 260 360 271C351 291 337 302 317 301C293 301 278 283 263 280Q252 278 239 281Z" fill="url(#tail)" stroke="#4c3e39" stroke-width="2.4"/>
+    <path id="far-foreleg" d="M102 150Q96 164 96 186Q95 220 87 245L80 269Q67 276 66 284Q65 291 77 293L90 293Q102 292 106 281L128 218L136 170Z" fill="url(#leg)" stroke="#766152" stroke-width="2.4"/>
+    <path id="body" d="M106 100Q118 91 139 93Q145 112 156 121C170 133 193 138 213 151Q250 174 263 204Q276 235 273 258Q272 278 257 285Q246 290 225 288L184 285Q166 281 150 267C134 251 130 229 127 207Q112 195 104 174Q94 151 97 130Z" fill="url(#coat)" stroke="#756557" stroke-width="2.7"/>
+    <path d="M137 106Q144 134 172 147Q198 159 207 179Q184 160 168 157Q146 151 132 136Z" fill="#dfc8aa"/>
+    <path d="M106 134Q123 138 139 119Q137 139 123 151L128 148Q126 158 115 165Q104 149 106 134Z" fill="#fbedd8"/>
+    <g id="near-foreleg">
+      <path d="M128 158Q142 169 142 188C139 217 143 242 141 262L139 282Q142 290 136 297Q131 303 118 302L106 302Q95 302 95 296Q95 289 107 281Q113 271 114 259L116 202Q112 183 114 173" fill="url(#leg)" stroke="#796456" stroke-width="2.4"/>
+      <path d="M102 300Q101 295 107 291M111 301Q110 297 116 293" fill="none" stroke="#261f20" stroke-width="1.45"/>
+    </g>
+    <g id="haunch-and-hind-paw">
+      <path d="M231 185C211 176 184 186 174 206C164 227 170 252 186 267Q196 275 197 278Q178 279 165 283Q153 286 153 294Q154 299 166 300L212 300Q231 301 244 295Q258 290 263 279" fill="url(#coat)" stroke="#947b63" stroke-width="2.4"/>
+      <path d="M161 284Q173 280 186 280Q187 291 200 300L166 300Q154 300 153 295Q152 289 161 284Z" fill="#58443e"/>
+      <path d="M157 298Q158 293 163 291M166 300Q165 296 172 292" fill="none" stroke="#352a29" stroke-width="1.45"/>
+    </g>
+    <g id="head">
+      <path d="M74 70Q62 53 59 28Q58 19 60 15Q65 11 88 29L101 43Q114 39 131 43Q144 27 163 19Q170 16 171 21Q172 37 165 57L155 78Q153 97 141 108Q128 124 115 129Q105 132 94 127Q85 122 80 111Q69 102 66 87Q65 78 74 70Z" fill="url(#coat)" stroke="#65534a" stroke-width="2.4"/>
+      <path d="M75 69Q63 52 60 26Q59 16 61 15Q64 14 74 20Q90 31 100 45Q84 49 75 69Z M132 44Q147 26 164 20Q170 17 170 23Q171 43 155 74Q147 55 132 44Z" fill="#4a3836" stroke="#4e3d38" stroke-width="2"/>
+      <path d="M75 56Q67 39 65 24Q80 32 88 45Q79 46 75 56Z M146 45Q151 34 164 25Q163 44 155 57Z" fill="#846960"/>
+      <path d="M69 73Q78 55 95 47Q109 42 128 46Q147 51 155 75Q156 91 141 102Q133 111 123 120Q114 127 102 124Q92 122 88 114Q79 108 74 101Q66 91 69 73Z" fill="url(#mask)"/>
+      <path d="M74 76Q86 68 98 78L102 86Q87 88 77 82Z M113 85Q121 70 142 71Q139 84 117 87Z" fill="#261f24"/>
+      <path d="M77 77Q87 72 98 82Q87 86 79 81Z M117 82Q126 73 138 74Q134 82 122 84Z" fill="#8acfe7"/>
+      <ellipse cx="88" cy="79.5" rx="1.7" ry="4" fill="#16292e"/><ellipse cx="127" cy="79.5" rx="1.8" ry="4.4" fill="#16292e"/>
+      <path d="M100 83Q101 92 96 98Q103 95 107 95Q106 89 109 82Z" fill="#584543"/>
+      <path d="M89 101Q98 96 108 99Q119 97 127 104Q126 113 117 116Q108 117 103 112Q97 117 88 111Z" fill="#61504a"/>
+      <path d="M95 100Q102 98 110 100Q108 104 103 108Q98 107 95 100Z" fill="#292526"/>
+      <path d="M103 107V111Q100 115 95 114M103 111Q109 116 115 113" fill="none" stroke="#30282a" stroke-width="1.65"/>
+      <path d="M90 105Q68 97 49 99M90 109Q65 106 48 112M91 112Q72 114 58 122M117 105Q140 95 164 94M119 108Q146 102 168 104M119 112Q144 111 159 116" fill="none" stroke="#ab9c8e" stroke-width="1.2"/>
+    </g>
+  </g>
+</svg>

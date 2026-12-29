@@ -1,6 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="590" height="193" viewBox="0 0 590 193" role="img" aria-labelledby="title desc">
-<title id="title">One piece of clay, four shapes</title>
-<desc id="desc">A folded piece, a flattened disk, a sphere, and an elongated rectangular block illustrate different possible shapes for the same amount of clay.</desc>
-<defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#20374a} .guide{font-size:17px} .label{font-size:22px;font-weight:bold} .heading{font-size:29px;font-weight:bold}</style><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 8 4 0 8 2 4Z" fill="#315e73"/></marker><radialGradient id="clay" cx=".36" cy=".26" r=".78"><stop stop-color="#f8cfa7"/><stop offset=".62" stop-color="#db9876"/><stop offset="1" stop-color="#995c4f"/></radialGradient></defs>
-<path d="M26 113c-5-13 4-27 18-29 4-20 16-31 29-20 9-25 25-29 30-2 15-14 29-7 28 14 13 6 30 15 23 34-9 19-121 25-128 3Z" fill="url(#clay)" stroke="#86594a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><path d="M45 103q28 3 28-39m5 48q20-9 25-50m2 50q17-11 26-36" fill="none" stroke="#a55f50" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><path d="M176 95v13c0 20 121 21 121 0V95Z" fill="url(#clay)" stroke="#86594a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="236" cy="96" rx="61" ry="19" fill="#ecb58e" stroke="#86594a" stroke-width="2"/><ellipse cx="374" cy="89" rx="42" ry="42" fill="url(#clay)" stroke="#86594a" stroke-width="2"/><path d="M438 103 533 80l36 15v22l-96 24-35-15Z" fill="#b57760" stroke="#86594a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><path d="M438 103 533 80l36 15-96 24Z" fill="#f0bc98" stroke="#86594a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><path d="M438 103l35 16v22l-35-15Z" fill="#d39475" stroke="#86594a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><text x="88" y="174" class="guide" text-anchor="middle">Pinched folds</text><text x="236" y="174" class="guide" text-anchor="middle">Pancake</text><text x="374" y="174" class="guide" text-anchor="middle">Sphere</text><text x="503" y="174" class="guide" text-anchor="middle">Long block</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="520" height="460" viewBox="0 0 520 460" role="img" aria-labelledby="title desc">
+<title id="title">Modeling clay shaped four ways</title>
+<desc id="desc">The same volume of blue modeling clay is shown schematically as a squat piece with small folds pinched into its edge, a flattened pancake, a sphere, and a long block. Thumb impressions and a wire-loop sculpting tool evoke the hand-worked material.</desc>
+<metadata>Original BIOL 301 course schematic.</metadata>
+<defs>
+  <radialGradient id="clay" cx=".31" cy=".24" r=".88">
+    <stop stop-color="#9fb8fa"/>
+    <stop offset=".50" stop-color="#7796e6"/>
+    <stop offset="1" stop-color="#4d66b7"/>
+  </radialGradient>
+  <linearGradient id="clay-edge" x2="0" y2="1">
+    <stop stop-color="#6c87df"/>
+    <stop offset="1" stop-color="#475fb1"/>
+  </linearGradient>
+  <linearGradient id="impression" x2=".18" y2="1">
+    <stop stop-color="#384c97" stop-opacity=".65"/>
+    <stop offset=".84" stop-color="#97adef" stop-opacity=".42"/>
+    <stop offset="1" stop-color="#b8c8fb" stop-opacity=".55"/>
+  </linearGradient>
+  <radialGradient id="contact-shadow">
+    <stop offset=".42" stop-color="#41568e" stop-opacity=".29"/>
+    <stop offset="1" stop-color="#41568e" stop-opacity="0"/>
+  </radialGradient>
+  <g id="thumbprint">
+    <path d="M-24 3C-23-5-13-11-1-12c12-1 22 2 25 8 4 8-6 14-21 15C-13 12-25 9-24 3Z" fill="url(#impression)"/>
+    <path d="M-20 3C-18-3-11-8-1-9c7-1 14 1 18 4m-34 8C-13-1-7-5 0-6c5 0 10 1 13 3l2 3m-27 5C-9 1-5-1 0-2c5-1 9 1 10 4l-2 3m-16 1C-5 3-2 2 1 2c3 0 4 1 4 2m13-7c2 3 1 6-3 8" fill="none" stroke="#354c99" stroke-opacity=".65" stroke-width="1.35"/>
+  </g>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+  <g id="sculpting-tool" transform="translate(302 98) rotate(-13) scale(1.18)" aria-hidden="true">
+    <path d="M-8 5Q29 1 89 6" fill="none" stroke="#41568e" stroke-opacity=".11" stroke-width="4"/>
+    <path d="M61-1L81-9Q85-10 89-8L96-2Q98 1 94 3L89 6Q86 8 81 7L61 1Z" fill="none" stroke="#627484" stroke-width="2"/>
+    <path d="M62-2L81-9Q85-10 89-8" fill="none" stroke="#c4d1dd" stroke-width="1"/>
+    <path d="M91 3q1-2 4-2l3 1q-2 3-5 4q-3 1-4-1Z" fill="#809de8" stroke="#556bad" stroke-width=".8"/>
+    <path d="M48-4L64-3Q67-1 65 2L48 3Z" fill="#9bacb8" stroke="#657783" stroke-width="1.1"/>
+    <path d="M-5-2C-1-5 35-6 49-5C53-4 54 1 50 3C39 5 0 4-5 2Z" fill="#dbc7a7" stroke="#946e50" stroke-width="1.3"/>
+    <path d="M0-1Q17-2 44-2" fill="none" stroke="#f8e8ce" stroke-width="1.2"/>
+  </g>
+  <g id="pinched-folds">
+    <ellipse cx="133" cy="202" rx="88" ry="12" fill="url(#contact-shadow)"/>
+    <path d="M51 149C49 142 55 135 63 131C76 124 82 125 91 117C98 112 105 112 112 115C118 119 123 115 130 112C138 108 146 107 152 111C158 115 164 113 170 115C180 117 188 116 195 121C204 126 204 133 210 138C218 143 218 153 215 159C218 167 212 175 206 181C192 193 176 200 156 202C139 205 129 202 115 205C99 207 90 204 79 201C65 198 55 191 51 182C47 176 45 168 48 161C47 155 49 152 51 149Z" fill="url(#clay)" stroke="#283a79" stroke-width="3"/>
+    <path d="M57 175C73 182 92 188 118 188C136 195 172 181 194 174Q207 168 215 160C215 178 193 195 156 201C139 204 127 201 115 204C92 207 68 200 57 189Q53 182 53 178Z" fill="#3e55a9" opacity=".16"/>
+    <path d="M59 155C64 150 69 150 73 153Q78 157 78 170Q73 158 68 157Q63 154 59 155ZM86 164Q94 154 102 161Q108 167 105 181Q103 167 99 165Q94 161 86 164ZM115 173Q123 163 130 171Q135 176 132 189Q129 178 125 175Q120 171 115 173ZM160 174Q166 163 174 165Q170 168 171 173Q171 183 164 188Q168 178 167 174Q165 171 160 174ZM191 153Q198 147 206 151Q201 154 200 159Q199 168 192 172Q197 165 196 159Q196 155 191 153Z" fill="#354b9b" opacity=".66"/>
+    <path d="M57 151q7-5 13-2m16 12q4-5 11-6m17 14q6-6 13-3m32 4q6-7 12-8m20-12q5-4 10-3m-108-24q6-4 10-3m31-2q9-5 14-2" fill="none" stroke="#bdccfa" stroke-opacity=".56" stroke-width="1.7"/>
+    <path d="M114 117q-1 6-8 10m47-14q2 6-4 12m49 0q-3 5 0 9" fill="none" stroke="#3a52a6" stroke-opacity=".5" stroke-width="1.5"/>
+    <use xlink:href="#thumbprint" transform="translate(136 140) rotate(-12) scale(.90 .81)"/>
+  </g>
+  <g id="pancake">
+    <ellipse cx="377" cy="204" rx="95" ry="13" fill="url(#contact-shadow)"/>
+    <path d="M289 145C289 124 328 108 377 108C426 108 465 124 465 145V171C465 192 426 208 377 208C328 208 289 192 289 171Z" fill="url(#clay-edge)" stroke="#283a79" stroke-width="3"/>
+    <path d="M289 145C289 124 328 108 377 108C426 108 465 124 465 145C465 166 426 182 377 182C328 182 289 166 289 145Z" fill="url(#clay)" stroke="#354b9b" stroke-width="2.4"/>
+    <path d="M301 155q9 11 25 15m-21-15q8 8 19 11" fill="none" stroke="#bfcdfb" stroke-opacity=".47" stroke-width="1.6"/>
+    <path d="M304 180q13 10 34 15m7 1q7 2 17 3m57-3q22-5 29-13" fill="none" stroke="#a9bdf9" stroke-opacity=".65" stroke-width="1.7"/>
+    <path d="M316 185q4 4 10 5m16 5q4 2 8 1m82-6q7-2 10-6" fill="none" stroke="#364e9b" stroke-opacity=".75" stroke-width="1.5"/>
+    <use xlink:href="#thumbprint" transform="translate(388 144) rotate(-13) scale(1.09 .95)"/>
+  </g>
+  <g id="sphere">
+    <ellipse cx="132" cy="413" rx="59" ry="9" fill="url(#contact-shadow)"/>
+    <circle cx="132" cy="359" r="55" fill="url(#clay)" stroke="#283a79" stroke-width="3"/>
+    <path d="M89 364q1 15 11 26q5 6 11 9m-17-30q3 10 9 16m-6-16q2 7 5 11" fill="none" stroke="#b5c6fb" stroke-width="1.6" stroke-opacity=".42"/>
+    <use xlink:href="#thumbprint" transform="translate(154 372) rotate(-60) scale(.80 .85)"/>
+  </g>
+  <g id="long-block" transform="translate(0 -2)">
+    <ellipse cx="389" cy="407" rx="95" ry="11" transform="rotate(-8 389 407)" fill="url(#contact-shadow)"/>
+    <path d="M277 387L296 413Q300 420 309 419L472 398" fill="none" stroke="#41568e" stroke-width="5" stroke-opacity=".15"/>
+    <path d="M274 343Q273 340 278 338L448 315Q454 314 458 319L476 341Q480 345 480 350V389Q480 395 474 396L306 418Q300 419 296 414L277 391Q274 387 274 383Z" fill="url(#clay-edge)" stroke="#283a79" stroke-width="3"/>
+    <path d="M275 345Q277 351 294 367Q300 373 301 378Q303 396 301 417L296 414L277 391Q274 387 274 383Z" fill="#3e57a9" opacity=".51"/>
+    <path d="M274 343Q273 340 278 338L448 315Q454 314 458 319L476 341Q483 349 473 351L306 375Q300 376 296 371L277 348Q274 346 274 343Z" fill="url(#clay)" stroke="#354b9b" stroke-width="2.4"/>
+    <path d="M283 347q6 7 14 14m-9-14q5 5 10 9" fill="none" stroke="#bccbfb" stroke-width="1.6" stroke-opacity=".45"/>
+    <path d="M301 377q3 18 0 38M324 403q23-1 46-6m62-11q20-2 30-7" fill="none" stroke="#354b9b" stroke-width="1.8"/>
+    <path d="M327 398q13-1 27-4m83-11q10-1 19-4" fill="none" stroke="#a9bdf9" stroke-opacity=".58" stroke-width="1.7"/>
+    <use xlink:href="#thumbprint" transform="translate(402 344) rotate(-13) scale(1.01 .88)"/>
+  </g>
+</g>
+<g id="figure-labels" font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" text-anchor="middle" fill="#183341" font-weight="700">
+  <text x="260" y="47" font-size="34">Four shapes of modeling clay</text>
+  <g font-size="29">
+    <text x="132" y="245">Pinched folds</text>
+    <text x="377" y="245">Pancake</text>
+    <text x="132" y="444">Sphere</text>
+    <text x="377" y="444">Long block</text>
+  </g>
+</g>
 </svg>

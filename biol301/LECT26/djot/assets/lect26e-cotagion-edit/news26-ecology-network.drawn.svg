@@ -1,1 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="477" height="295" viewBox="82 64 477 295"><g stroke="#759080" stroke-width="4" fill="none"><path d="M133 255L244 139 352 243 473 111M133 255L273 308 352 243 473 111M244 139L421 300M273 308L473 111M244 139L421 300"/></g><g stroke-width="5"><circle cx="133" cy="255" r="31" fill="#d8c591" stroke="#8a7542"/><path d="M116 259c7-21 24-26 35-13 11-13 29-8 32 13-12 18-51 21-67 0z" fill="#f7f2df" stroke="#8a7542"/><circle cx="244" cy="139" r="34" fill="#b7c99d" stroke="#58724e"/><path d="M244 119v41m-21-22h42m-36-14l30 29m0-29l-30 29" stroke="#58724e" stroke-width="4"/><circle cx="352" cy="243" r="32" fill="#dac59d" stroke="#806943"/><path d="M338 247c3-21 24-26 29-7 4 14-4 25-14 27-10-2-18-8-15-20z" fill="#f7f2df" stroke="#806943" stroke-width="4"/><circle cx="473" cy="111" r="34" fill="#bed2d0" stroke="#506e70"/><path d="M451 112c13-18 29-18 43 0-14 18-30 18-43 0z" fill="#f8fcfa" stroke="#506e70" stroke-width="4"/><circle cx="421" cy="300" r="35" fill="#e0b987" stroke="#976c47"/><path d="M403 302c3-19 31-22 38-6 4 14-5 22-18 25-14-3-22-7-20-19z" fill="#f8ede0" stroke="#976c47" stroke-width="4"/></g><path d="M92 347h457" stroke="#bac6bd" stroke-width="4"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="325" viewBox="0 0 690 325" role="img" aria-labelledby="title desc">
+  <title id="title">A scripted route from fruit bat to pig to person</title>
+  <desc id="desc">In the fictional film scenario, fruit scraps link the fruit bat to the pig. Animal handling links the pig to a person at a pen gate.</desc>
+  <metadata>Original BIOL 301 course illustration.</metadata>
+  <style>text{font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#233a42}</style>
+  <defs>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5.6" refY="3" orient="auto">
+      <path d="M0 0L6 3L0 6Z" fill="#42695e"/>
+    </marker>
+  </defs>
+  <g id="fruit-bat" transform="translate(7 43)" stroke="#3d343e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <g id="far-wing">
+      <path fill="#746572" d="M100 84Q126 61 144 31Q152 15 159 10C178 6 199 8 219 14Q203 22 196 44Q181 41 168 67Q153 58 135 83Q118 78 99 108Z"/>
+      <path fill="none" stroke="#51434f" stroke-width="2" d="M101 84Q133 64 159 11Q184 21 196 44M159 11Q171 36 168 66M159 11Q150 50 135 82"/>
+      <path fill="none" d="M157 13Q155 7 158 4"/>
+    </g>
+    <g id="near-wing">
+      <path fill="#887582" d="M107 73Q88 56 68 27L61 18Q39 23 20 45Q9 57 2 71Q15 65 27 69Q35 74 35 86Q52 78 61 84Q69 89 69 103Q86 94 97 111L110 94Z"/>
+      <path fill="none" stroke="#584955" stroke-width="2.2" d="M105 75Q82 58 61 19Q37 40 35 85M61 19Q58 60 69 102M61 19Q72 55 96 78L98 106"/>
+      <path fill="none" stroke="#b7a4ad" stroke-width="1.6" d="M100 70Q81 56 62 24Q35 33 15 57"/>
+      <path fill="none" d="M62 21Q60 12 63 11"/>
+    </g>
+    <path d="M97 99L92 116Q92 120 88 119M108 100L110 113Q111 117 107 117" fill="none" stroke-width="3.4"/>
+    <path fill="#51424a" d="M106 60Q119 59 124 74Q126 88 114 101Q107 111 98 111Q89 109 89 101Q89 87 98 68Z"/>
+    <path fill="#c1824d" d="M99 63Q104 55 114 55Q126 56 130 64L125 81L120 78L116 83L112 79L109 84Q100 81 95 76Z"/>
+    <g id="bat-head">
+      <path fill="#856556" d="M117 54Q115 44 120 39Q126 42 129 54Z"/>
+      <path fill="#806255" d="M108 58Q101 47 103 37Q114 37 117 51Q125 48 132 53L139 60L148 61Q147 68 139 71Q129 80 118 74Q109 71 108 58Z"/>
+      <path fill="#4c3940" stroke="none" d="M106 41Q112 43 114 52L109 54Q106 48 106 41Z"/>
+      <path fill="#4f3c3b" stroke="none" d="M129 65Q136 63 141 64L146 62Q145 68 138 70Q134 73 128 73Z"/>
+      <path fill="#302d31" stroke="none" d="M141 61Q145 59 149 61Q149 65 144 66Z"/>
+      <circle cx="129" cy="58" r="2.7" stroke="none" fill="#29262a"/>
+      <circle cx="129.8" cy="57.4" r=".75" stroke="none" fill="#f8e6cf"/>
+    </g>
+  </g>
+  <g id="pig" transform="translate(250 55)" stroke="#69464a" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <g id="far-legs" fill="#c68982">
+      <path d="M61 63Q76 65 80 79L73 88Q67 97 70 104L75 110L63 111Q58 105 57 91L54 81Z"/>
+      <path d="M133 69L151 66L151 85Q149 98 152 102L159 108L145 109L140 102Z"/>
+      <path d="M63 105L69 104L76 110L62 111Z M145 103L151 102L159 108L144 109Z" fill="#77585a" stroke-width="1.5"/>
+    </g>
+    <path fill="none" stroke-width="3.4" d="M37 45Q27 43 24 34C21 26 27 22 31 26C36 31 29 37 23 35Q15 34 15 27"/>
+    <path fill="#e5b2a2" d="M31 54C31 32 46 21 67 18C89 14 114 16 135 23Q151 29 161 36L171 39Q178 41 185 50L203 54L202 66Q196 73 184 75Q173 84 157 82L141 85Q138 94 136 105L139 115L126 116L121 111L122 90Q102 94 79 89L66 85Q63 93 52 100L49 109L51 117L38 117L36 111L39 95Q44 90 45 84Q30 74 31 54Z"/>
+    <g fill="#79595b" stroke-width="1.6">
+      <path d="M38 110L47 110L52 117L45 117L42 114L43 118L36 117Z"/>
+      <path d="M124 109L134 108L140 115L134 116L130 112L131 117L124 117Z"/>
+    </g>
+    <path fill="#f0c3b1" d="M151 51Q150 38 144 29Q157 27 168 36Q166 47 156 55Z"/>
+    <path fill="#c7807b" stroke="none" d="M149 33Q158 33 163 37Q161 44 156 48Q154 39 149 33Z"/>
+    <path fill="#d69a90" d="M195 54Q200 50 207 53Q211 55 209 62Q208 69 202 70Q197 69 194 65Z"/>
+    <path fill="none" stroke="#b7817b" stroke-width="1.8" d="M39 52Q42 37 55 31M61 71Q66 78 66 85M124 88Q131 85 131 74M176 70Q182 71 188 67"/>
+    <circle cx="177" cy="51" r="2.7" fill="#3f3034" stroke="none"/>
+    <path fill="none" stroke-width="2.5" d="M204 57l-1 4"/>
+  </g>
+  <g id="person" transform="translate(519 16)" stroke="#394e50" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="pen-gate" stroke="#71847b" stroke-width="2">
+      <path fill="#d7ded5" d="M10 90H72V97H10Z M10 121H72V128H10Z"/>
+      <path fill="#a5b5a8" d="M9 83L15 80L21 83V158H9Z"/>
+    </g>
+    <path fill="#5c7071" d="M75 101L98 104L101 125L106 144L93 150L82 127L72 114Z"/>
+    <path fill="#354c4e" d="M90 137L104 132L111 152L112 161H89Q85 158 89 156L96 152Z"/>
+    <path fill="#759091" d="M66 88L91 91Q98 108 87 123L78 141L63 142L68 121L65 108Z"/>
+    <path fill="#435c5c" d="M65 134L83 137L77 159L74 165H52Q48 162 52 159L62 155Z"/>
+    <path fill="#b5836b" d="M59 66L67 71Q63 78 57 80L43 89L39 94L34 94L32 91L35 86L50 75Z"/>
+    <path fill="#86aaa2" d="M67 46Q80 40 94 46Q103 52 102 71L96 90L70 100L64 86L68 68L62 76L53 69Z"/>
+    <path fill="#557674" d="M76 46L79 44L80 59L90 60L93 48L96 51L94 64L98 83L96 104Q80 107 66 100L64 90Q72 74 73 59Z"/>
+    <path fill="none" stroke="#c4d0bb" stroke-width="1.4" d="M78 67L89 68L87 76L78 76Z"/>
+    <path fill="#af775a" d="M65 35L78 34L82 45L77 53Q68 53 61 47Z"/>
+    <path fill="#cd9678" d="M57 19Q61 11 73 13Q84 14 85 24Q85 34 76 39L68 45Q64 47 60 43L58 38L53 37L56 31Z"/>
+    <path fill="#4a3933" d="M58 20Q60 8 74 10Q89 12 87 27L81 35L77 36L78 27Q74 24 70 22Z"/>
+    <path fill="#507573" d="M57 19Q59 8 72 7Q85 7 88 20L77 23L61 22L49 24Q44 23 49 21Z"/>
+    <path stroke="#533b36" stroke-width="1.8" d="M60 29l1 .1"/>
+    <path fill="#c4d1bc" d="M64 54Q68 49 75 52Q82 57 76 67L63 82L53 73Z"/>
+    <path fill="#cd9678" d="M55 72L64 79Q55 90 46 94L29 96L24 100L20 99L20 95L15 96Q13 95 16 92L23 88L41 86Z"/>
+    <path fill="#9eafa2" d="M56 68L67 77L62 83L51 75Z"/>
+  </g>
+  <g font-size="25" font-weight="700" text-anchor="middle">
+    <text x="112" y="211">Fruit bat</text>
+    <text x="364" y="211">Pig</text>
+    <text x="594" y="211">Person</text>
+  </g>
+  <g fill="none" stroke="#42695e" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M137 232H333"/><path d="M391 232H564"/>
+  </g>
+  <g font-size="21" text-anchor="middle">
+    <text x="235" y="261">Fruit scraps</text>
+    <text x="478" y="261">Animal handling</text>
+    <text x="345" y="303" font-size="19">Fictional film scenario</text>
+  </g>
+</svg>

@@ -1,73 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="394" viewBox="48 23 280 394" role="img" aria-labelledby="title desc">
-  <title id="title">Monocular toy microscope</title>
-  <desc id="desc">A cast arm holds the tube and stage. The objective, slide opening and lamp share one axis. The focus wheel is on the arm.</desc>
-  <metadata>Original construction. Local toy reference image_015.png and OpenStax compound light microscope figure 4.2.</metadata>
-  <defs>
-    <linearGradient id="metal">
-      <stop offset="0.00" stop-color="#7f929e"/>
-      <stop offset="0.33" stop-color="#e5eced"/>
-      <stop offset="0.67" stop-color="#bdcbd1"/>
-      <stop offset="1.00" stop-color="#728693"/>
-    </linearGradient>
-    <linearGradient id="porcelain">
-      <stop offset="0.00" stop-color="#bdcdd0"/>
-      <stop offset="0.33" stop-color="#faf7e8"/>
-      <stop offset="0.67" stop-color="#e2e4d8"/>
-      <stop offset="1.00" stop-color="#a8b9bd"/>
-    </linearGradient>
-    <linearGradient id="graphite">
-      <stop offset="0.00" stop-color="#445663"/>
-      <stop offset="0.33" stop-color="#6e7f87"/>
-      <stop offset="0.67" stop-color="#425462"/>
-      <stop offset="1.00" stop-color="#283d48"/>
-    </linearGradient>
-    <linearGradient id="gold">
-      <stop offset="0.00" stop-color="#d38c31"/>
-      <stop offset="0.50" stop-color="#ffe19a"/>
-      <stop offset="1.00" stop-color="#efb94f"/>
-    </linearGradient>
-  </defs>
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <g id="base">
-      <path d="M62 363Q64 355 81 348L224 315Q237 313 253 318L302 335Q311 341 306 350L295 365Q291 370 279 373L126 405Q109 409 96 404L65 391Q58 388 61 379Z" fill="#397580" stroke="#243b49" stroke-width="3"/>
-      <path d="M61 373Q61 364 78 359L230 325Q241 323 251 326L297 341Q306 345 294 350L130 390Q117 393 106 389Z" fill="#80b7ba" stroke="#243b49" stroke-width="3"/>
-    </g>
-    <g id="lamp">
-      <path d="M96 350a30 5.7 0 0 1 60 0v10a30 5.7 0 0 1 -60 0z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="126" cy="350" rx="30" ry="5.7" fill="#7a8d97" stroke="#243b49" stroke-width="2"/>
-      <ellipse cx="126" cy="348" rx="19" ry="5" fill="#fff2b4" stroke="#243b49" stroke-width="3"/>
-    </g>
-    <g id="cast-arm">
-      <path d="M210 337L216 292Q270 261 263 202Q258 168 222 141L208 131L219 100Q286 113 304 177Q326 256 265 299L264 328Q248 343 210 337Z" fill="#588c91" stroke="#243b49" stroke-width="3"/>
-      <path d="M201 337L207 287Q253 259 252 219Q253 175 202 145L192 139L204 107Q275 124 292 188Q307 246 252 290L251 330Q229 344 201 337Z" fill="#8ebdba" stroke="#243b49" stroke-width="3"/>
-    </g>
-    <g id="stage">
-      <path d="M78 261h142v11h-142z" fill="#4f6571" stroke="#243b49" stroke-width="3"/>
-      <path d="M220 261l27 -13v11l-27 13z" fill="#354854" stroke="#243b49" stroke-width="3"/>
-      <path d="M78 261l27 -13h142l-27 13z" fill="#91a1a9" stroke="#243b49" stroke-width="3"/>
-      <path d="M94 252L159 252L174 245L109 245Z" fill="#d8ede9" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="126" cy="251" rx="10" ry="3" fill="#d6bb69" stroke="#243b49" stroke-width="1"/>
-      <path d="M166 248l11 2 27-1" fill="none" stroke="#243b49" stroke-width="2"/>
-    </g>
-    <g id="focus">
-      <ellipse cx="223" cy="157" rx="26" ry="25" fill="#475c69" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="218" cy="159" rx="23" ry="24" fill="#f0b955" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="217" cy="159" rx="13" ry="14" fill="#f8d989" stroke="#243b49" stroke-width="2"/>
-    </g>
-    <g id="optical-tube">
-      <path d="M109 125Q111 115 125 108L172 81Q184 76 196 83L222 100Q227 117 208 131L159 158L144 161L117 148Z" fill="url(#gold)" stroke="#243b49" stroke-width="3"/>
-      <path d="M108 149a18 3.4 0 0 1 36 0v13a18 3.4 0 0 1 -36 0z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="126" cy="149" rx="18" ry="3.4" fill="#7a8d97" stroke="#243b49" stroke-width="2"/>
-      <path d="M109 159a17 3.2 0 0 1 34 0v42a17 3.2 0 0 1 -34 0z" fill="url(#metal)" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="126" cy="159" rx="17" ry="3.2" fill="#dbe6e8" stroke="#243b49" stroke-width="2"/>
-      <path d="M114 195a12 2.3 0 0 1 24 0v11a12 2.3 0 0 1 -24 0z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="126" cy="195" rx="12" ry="2.3" fill="#7a8d97" stroke="#243b49" stroke-width="2"/>
-      <path d="M147 119l24-17" fill="none" stroke="#fce3a9" stroke-width="4"/>
-    </g>
-    <g id="eyepiece">
-      <path d="M165 93l25-43 18 10-24 44z" fill="url(#metal)" stroke="#243b49" stroke-width="3"/>
-      <path d="M186 56l10-20q8-4 22 10l-9 21q-12 2-23-11Z" fill="#455966" stroke="#243b49" stroke-width="3"/>
-      <ellipse cx="207" cy="41" rx="12" ry="5" fill="#263b47" stroke="#243b49" stroke-width="2"/>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="362" height="351" viewBox="0 0 362 351" role="img" aria-labelledby="title desc">
+<title id="title">Binocular toy light microscope</title>
+<desc id="desc">Two eyepieces share a green head above a revolving nosepiece with three objectives. The vertical objective sits just above a glass slide held by two clips. Light from the base passes up through the raised stage. An orange focus knob sits on the curved arm.</desc>
+<metadata>Original BIOL 301 course schematic. Original construction. Local toy reference image_015.png and OpenStax Biology 2e compound light microscope figure 4.2.</metadata>
+<defs></defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<g id="molded-base">
+<path d="M65 283Q63 277 70 274L132 245Q138 242 146 243L290 263Q300 265 299 273L295 297Q294 303 287 307L238 333Q232 337 221 336L77 314Q68 313 67 306Z" fill="#246482" stroke="#183341" stroke-width="3.5"/>
+<path d="M65 282Q63 276 71 272L134 242Q139 240 148 241L288 260Q303 262 296 269L239 307Q234 311 225 310L77 290Q70 289 65 282Z" fill="#6eb8c6" stroke="#183341" stroke-width="3"/>
+<path d="M75 279L138 249Q142 247 150 248L190 254" fill="none" stroke="#b0deda" stroke-width="2.5"/>
+<path d="M219 288l11-5q2-1 4 0l10 2q2 1 0 3l-10 5q-2 1-5 0l-10-2q-2-1 0-3Z" fill="#396c83" stroke="#183341" stroke-width="1.7"/>
+<path d="M221 287l9-4q2-1 4 0l7 1-10 6Z" fill="#f0af73" stroke="#765d4a" stroke-width="1.1"/>
+<path d="M80 301l143 21q9 2 15-2l50-29" fill="none" stroke="#3c88a4" stroke-width="2.2"/>
+</g>
+<g id="illuminator">
+<path d="M135 269Q135 262 158 261Q180 261 181 269V276Q179 282 158 282Q136 281 135 275Z" fill="#48727d" stroke="#183341" stroke-width="2.6"/>
+<ellipse cx="158" cy="268" rx="22.5" ry="7.4" fill="#e5ad56" stroke="#183341" stroke-width="2.4"/>
+<ellipse cx="158" cy="267" rx="15.8" ry="4.5" fill="#fff1b4" stroke="#735c30" stroke-width="1.4"/>
+</g>
+<g id="curved-arm">
+<path d="M172 79C199 70 220 67 240 75C264 85 271 108 270 139L267 240Q267 256 279 267L262 279L228 266Q238 240 240 215L242 142Q245 110 220 102L179 115Z" fill="#5c944b" stroke="#183341" stroke-width="3.4"/>
+<path d="M166 85C193 79 210 73 229 81C252 90 256 113 255 139L253 232Q252 251 265 273Q254 282 233 282L211 276Q225 254 226 225L228 144Q230 118 211 111Q192 105 174 119Z" fill="#a3c75a" stroke="#183341" stroke-width="3.4"/>
+<path d="M177 90Q206 77 224 86Q242 94 244 112" fill="none" stroke="#d6e88b" stroke-width="3"/>
+<path d="M232 158l-1 67q0 24-9 43" fill="none" stroke="#79a64b" stroke-width="2"/>
+</g>
+<g id="raised-stage">
+<path d="M205 209L233 197L244 203V221L213 239L203 232Z" fill="#557275" stroke="#183341" stroke-width="2.8"/>
+<path d="M143 231V244Q144 251 158 251Q174 251 175 245V232Z" fill="#466677" stroke="#183341" stroke-width="2.5"/>
+<ellipse cx="159" cy="246" rx="13" ry="4.2" fill="#97c3bf" stroke="#183341" stroke-width="1.6"/>
+<path d="M69 220L110 196L242 215L243 223L201 249L70 230Z" fill="#314d5e" stroke="#183341" stroke-width="3"/>
+<path d="M69 220L110 195L242 215L201 240Z" fill="#78a4ab" stroke="#183341" stroke-width="2.7"/>
+<ellipse cx="158" cy="219" rx="17" ry="5.3" fill="#fbecae" stroke="#183341" stroke-width="1.8"/>
+</g>
+<g id="glass-slide-and-clips">
+<path d="M101 216l17-10 90 13-17 11Z" fill="#c5e9e9" stroke="#366371" stroke-width="1.8"/>
+<path d="M101 216l90 14v2l-90-14Z" fill="#7fb6c2" stroke="#366371" stroke-width="1"/>
+<ellipse cx="158" cy="218.6" rx="11.6" ry="3.6" fill="#fff1bc" stroke="#7b9da0" stroke-width="1"/>
+<path d="M145 219l10-6 16 2.5-10 6Z" fill="none" stroke="#649399" stroke-width="1"/>
+<path d="M126 210l16 2.4m27 11 12 1.8" fill="none" stroke="#f5ffff" stroke-width="1.2"/>
+<path d="M106 215l10-6 8 1-10 6Z" fill="#f4faf4" stroke="none" stroke-width="0"/>
+<path d="M125 202q1 2-3 4l-15 7q-3 1-5-1l17-11Z" fill="#e9f0e6" stroke="#314e5a" stroke-width="1.5"/>
+<ellipse cx="124" cy="202" rx="4.1" ry="2.2" fill="#c2d3ce" stroke="#314e5a" stroke-width="1.4"/>
+<path d="M219 216q1 2-3 4l-15 6q-3 1-5-1l17-10Z" fill="#e9f0e6" stroke="#314e5a" stroke-width="1.5"/>
+<ellipse cx="218" cy="216" rx="4.1" ry="2.2" fill="#c2d3ce" stroke="#314e5a" stroke-width="1.4"/>
+</g>
+<g id="coarse-focus">
+<ellipse cx="257" cy="183" rx="18" ry="22" fill="#a95945" stroke="#183341" stroke-width="2.7"/>
+<path d="M251 161Q240 161 235 174Q229 189 241 201Q246 206 252 205L259 204Q276 197 273 179Q271 166 260 162Z" fill="#d78259" stroke="#183341" stroke-width="2.7"/>
+<ellipse cx="249" cy="183" rx="17.5" ry="21.8" fill="#eda573" stroke="#183341" stroke-width="2.6"/>
+<ellipse cx="249" cy="183" rx="11.8" ry="16" fill="#f6bd86" stroke="#925739" stroke-width="1.5"/>
+<path d="M263 166l4 1m-2 5 5 2m-4 5 5 2m-5 5 5 1m-6 5 4 1m-7 5 4 1" fill="none" stroke="#884e38" stroke-width="1.4"/>
+</g>
+<g id="prism-housing">
+<path d="M100 65Q95 56 108 51L144 40Q155 37 162 46L187 80Q193 87 188 99L174 140Q171 149 163 151L143 148L123 105Z" fill="#7ba34b" stroke="#183341" stroke-width="3.2"/>
+<path d="M97 67Q92 57 103 55L133 47Q141 45 147 53L176 88Q180 94 177 102L166 140Q164 148 155 148L138 145Q133 144 130 137L119 108Z" fill="#b6d46b" stroke="#183341" stroke-width="3.3"/>
+<path d="M116 82l17-5q8-2 13 4l17 21-9 26q-2 5-8 4l-7-1-8-26Z" fill="#f9ce65" stroke="#807440" stroke-width="1.8"/>
+<path d="M157 54l21 29" fill="none" stroke="#d8e797" stroke-width="2.5"/>
+</g>
+<g id="matched-oculars">
+<g transform="translate(134 20) rotate(-29)">
+<path d="M-14 0h28v39q-13 8-28 0Z" fill="#3e7599" stroke="#183341" stroke-width="2.6"/><path d="M-10 5v25" fill="none" stroke="#74a6b6" stroke-width="2.8"/><path d="M-16-2v7q15 8 32 0v-7Z" fill="#d88958" stroke="#183341" stroke-width="2.1"/><ellipse cx="0" cy="-2" rx="16" ry="6" fill="#f3b17d" stroke="#183341" stroke-width="2.3"/><ellipse cx="0" cy="-2" rx="10" ry="3.6" fill="#263f53" stroke="#835a45" stroke-width="1"/><path d="M-5-3q4-2 8-1" fill="none" stroke="#85bec6" stroke-width="1.2"/>
+</g>
+<g transform="translate(101 33) rotate(-29)">
+<path d="M-14 0h28v39q-13 8-28 0Z" fill="#3e7599" stroke="#183341" stroke-width="2.6"/><path d="M-10 5v25" fill="none" stroke="#74a6b6" stroke-width="2.8"/><path d="M-16-2v7q15 8 32 0v-7Z" fill="#d88958" stroke="#183341" stroke-width="2.1"/><ellipse cx="0" cy="-2" rx="16" ry="6" fill="#f3b17d" stroke="#183341" stroke-width="2.3"/><ellipse cx="0" cy="-2" rx="10" ry="3.6" fill="#263f53" stroke="#835a45" stroke-width="1"/><path d="M-5-3q4-2 8-1" fill="none" stroke="#85bec6" stroke-width="1.2"/>
+</g>
+</g>
+<g id="three-objectives">
+<g id="scanning-objective" transform="translate(136 162) rotate(31)">
+<path d="M-7 0H7V18l-3 6h-8l-3-6Z" fill="#dde7e4" stroke="#183341" stroke-width="2.2"/><path d="M-6 12h12v5H-6Z" fill="#d46d4f" stroke="#47616a" stroke-width="1"/><path d="M-4 24h8v3q-4 2-8 0Z" fill="#476470" stroke="#183341" stroke-width="1.4"/><path d="M-3 5v5" fill="none" stroke="white" stroke-width="1.8"/>
+</g>
+<g id="low-power-objective" transform="translate(179 162) rotate(-34)">
+<path d="M-7 0H7V24l-3 6h-8l-3-6Z" fill="#dde7e4" stroke="#183341" stroke-width="2.2"/><path d="M-6 18h12v5H-6Z" fill="#eebf5c" stroke="#47616a" stroke-width="1"/><path d="M-4 30h8v3q-4 2-8 0Z" fill="#476470" stroke="#183341" stroke-width="1.4"/><path d="M-3 5v11" fill="none" stroke="white" stroke-width="1.8"/>
+</g>
+<g id="engaged-objective" transform="translate(158 167) rotate(0)">
+<path d="M-7 0H7V36l-3 6h-8l-3-6Z" fill="#dde7e4" stroke="#183341" stroke-width="2.2"/><path d="M-6 30h12v5H-6Z" fill="#4488b7" stroke="#47616a" stroke-width="1"/><path d="M-4 42h8v3q-4 2-8 0Z" fill="#476470" stroke="#183341" stroke-width="1.4"/><path d="M-3 5v23" fill="none" stroke="white" stroke-width="1.8"/>
+</g>
+</g>
+<g id="revolving-nosepiece">
+<path d="M137 142q13 6 31 2l4 11q-17 8-39-1Z" fill="#527b83" stroke="#183341" stroke-width="2.5"/>
+<path d="M127 155q23-9 53-1l7 9q-1 6-20 10-27 3-42-5l-2-7Z" fill="#466878" stroke="#183341" stroke-width="2.7"/>
+<path d="M124 160q20 10 54 1l7-2q-2-6-11-7-24-4-43 2Z" fill="#89a4ac" stroke="#183341" stroke-width="2.1"/>
+<path d="M131 165v3m5-2v4m5-3v4m5-3v4m5-3v3m5-3v3m6-4v3m5-4v3m5-5v3m6-5v3" fill="none" stroke="#a5b9b8" stroke-width="1.2"/>
+</g>
+</g>
 </svg>

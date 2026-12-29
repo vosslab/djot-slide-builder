@@ -1,71 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1130 380" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1120 466" role="img" aria-labelledby="title" aria-describedby="desc">
   <title id="title">Macroautophagy delivers cytoplasmic cargo to a lysosome</title>
-  <desc id="desc">A cup-shaped isolation membrane wraps an organelle. A double-membrane autophagosome closes and its outer membrane fuses with a lysosome. In the autolysosome, cargo and the inner membrane are degraded and reusable products are released.</desc>
+  <desc id="desc">A cup-shaped phagophore wraps a mitochondrion. The sealed autophagosome has two membranes. Its outer membrane fuses with a lysosome. The autolysosome digests the cargo and inner membrane and releases the breakdown products back into the cytosol.</desc>
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#172e39"/>
+    <rect id="stage-panel" x="4" y="4" width="512" height="200" rx="22" fill="#f8fafb"
+          stroke="#b7cbd2" stroke-width="3"/>
+    <marker id="stage-arrow" viewBox="0 0 16 16" refX="15" refY="8"
+            markerWidth="17" markerHeight="17" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 16 8 0 16Z" fill="#304e59"/>
     </marker>
-    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#176ba1"/>
+    <marker id="product-arrow" viewBox="0 0 12 12" refX="11" refY="6"
+            markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 12 6 0 12Z" fill="#764917"/>
     </marker>
-    <marker id="red-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#a04424"/>
-    </marker><g id="cargo"><path d="M-23 4 Q-28 -11 -13 -18 C-4 -24 14 -17 23 -9 C35 2 23 14 10 17 Q-13 23 -23 4Z" fill="#e9b768" stroke="#946326" stroke-width="2"/><path d="M-15 6 Q-6 -12 1 -7 T16 1" fill="none" stroke="#946326" stroke-width="2.2"/><path d="M-12 11 Q-2 -2 10 10" fill="none" stroke="#946326" stroke-width="1.7"/></g>
+    <g id="mitochondrion" stroke="#764917">
+      <path d="M-45 1 C-45-19-24-30-5-23 C10-17 18-21 32-15 C49-8 48 10 37 19 C25 29 11 23-2 21 C-18 20-46 26-45 1Z"
+            fill="#efbe72" stroke-width="4"/>
+      <path d="M-36 5 C-37-5-32-15-25-16 L-25 3 Q-24 10-20 3 L-15-17 Q-9-18-4-15 L-6 4 Q-6 10-1 5 L5-11 Q10-10 15-10 L14 7 Q15 14 19 7 L25-9 Q33-8 37-1"
+            fill="none" stroke-width="3"/>
+    </g>
+    <path id="hydrolase" d="M0-6 6 4 Q7 6 4 6 H-4 Q-7 6-6 4Z" fill="#694473"/>
+    <circle id="product" r="4.8" fill="#966025"/>
   </defs>
-  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
+
+  <g fill="#172e39" font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif"
+     stroke-linecap="round" stroke-linejoin="round">
     <g id="phagophore">
-      <text x="146" y="49" font-size="28" text-anchor="middle" font-weight="bold" fill="#172e39">1  Engulf</text>
-      <use href="#cargo" transform="translate(145 184) scale(1.33)"/>
-      <path d="M208 163 C180 99 76 117 75 192 C74 258 165 284 205 227 L193 218 C163 262 89 244 89 193 C89 137 170 125 195 170Z" fill="#c1e2d7" stroke="#146d67" stroke-width="2.8"/>
-      <text x="145" y="319" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">Phagophore</text>
-      <text x="145" y="346" font-size="20" text-anchor="middle" font-weight="normal" fill="#172e39">Membrane cups cargo</text>
+      <use xlink:href="#stage-panel"/>
+      <circle cx="53" cy="52" r="22" fill="#304e59"/>
+      <text x="53" y="63" text-anchor="middle" font-size="32" font-weight="700" fill="white">1</text>
+      <text x="88" y="68" font-size="45" font-weight="700">Wrap</text>
+      <text x="32" y="131" font-size="39" font-weight="700">Phagophore</text>
+      <text x="32" y="173" font-size="36">Cups cargo</text>
+      <g id="phagophore-section" transform="translate(415 111)">
+        <path d="M66-33 C49-59 20-73-12-68 C-52-62-75-35-75 0
+                 C-75 36-48 62-12 67 C19 71 49 58 65 32 L52 24
+                 C39 46 14 56-11 53 C-42 49-60 26-60 0
+                 C-60-27-41-49-11-54 C15-58 40-46 53-25Z"
+              fill="#c1e2d7" stroke="#14615b" stroke-width="5"/>
+        <use xlink:href="#mitochondrion"/>
+      </g>
     </g>
-    <g id="autophagosome">
-      <text x="409" y="49" font-size="28" text-anchor="middle" font-weight="bold" fill="#172e39">2  Close</text>
-      <ellipse cx="410" cy="193" rx="73" ry="65" fill="#c1e2d7" stroke="#146d67" stroke-width="3.6"/>
-      <ellipse cx="410" cy="193" rx="63" ry="55" fill="#f6fcf8" stroke="#146d67" stroke-width="2.6"/>
-      <use href="#cargo" transform="translate(409 191) scale(1.33)"/>
-      <text x="410" y="319" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">Autophagosome</text>
-      <text x="410" y="346" font-size="20" text-anchor="middle" font-weight="normal" fill="#172e39">Double membrane</text>
+
+    <g id="autophagosome" transform="translate(600)">
+      <use xlink:href="#stage-panel"/>
+      <circle cx="53" cy="52" r="22" fill="#304e59"/>
+      <text x="53" y="63" text-anchor="middle" font-size="32" font-weight="700" fill="white">2</text>
+      <text x="88" y="68" font-size="45" font-weight="700">Seal</text>
+      <text x="32" y="131" font-size="37" font-weight="700">Autophagosome</text>
+      <text x="32" y="173" font-size="36">Double membrane</text>
+      <g id="autophagosome-section" transform="translate(427 111)">
+        <ellipse rx="75" ry="66" fill="#c1e2d7" stroke="#14615b" stroke-width="5"/>
+        <ellipse rx="61" ry="52" fill="#f6fcf8" stroke="#14615b" stroke-width="4.6"/>
+        <use xlink:href="#mitochondrion"/>
+      </g>
     </g>
-    <g id="fusion">
-      <text x="681" y="49" font-size="28" text-anchor="middle" font-weight="bold" fill="#172e39">3  Fuse</text>
-      <path d="M727 95 C691 89 663 111 665 145 C635 147 610 164 608 198 C605 234 632 257 674 258 C713 260 737 235 736 210 C737 195 731 184 726 178 C750 175 776 165 781 140 C787 112 762 94 727 95Z" fill="#eee0f0" stroke="#73517d" stroke-width="3.2"/>
-      <path d="M608 198 C610 165 628 147 665 145 M726 178 C735 190 738 199 736 210 C736 238 711 261 672 258 C632 257 604 234 608 198Z" fill="none" stroke="#146d67" stroke-width="3"/>
-      <ellipse cx="670" cy="201" rx="50" ry="45" fill="#f5fbf5" stroke="#146d67" stroke-width="2.6"/>
-      <use href="#cargo" transform="translate(670 199) scale(1.22)"/>
-      <ellipse cx="701" cy="120" rx="5" ry="5" fill="#9164a1" stroke="none" stroke-width="2"/>
-      <ellipse cx="732" cy="151" rx="6" ry="6" fill="#9164a1" stroke="none" stroke-width="2"/>
-      <ellipse cx="754" cy="123" rx="4" ry="4" fill="#9164a1" stroke="none" stroke-width="2"/>
-      <ellipse cx="716" cy="142" rx="4" ry="4" fill="#9164a1" stroke="none" stroke-width="2"/>
-      <text x="746" y="78" font-size="20" text-anchor="middle" font-weight="bold" fill="#633d70">Lysosome</text>
-      <path d="M735 84 L729 94" fill="none" stroke="#633d70" stroke-width="2"/>
-      <text x="684" y="319" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">Outer membrane</text>
-      <text x="684" y="346" font-size="20" text-anchor="middle" font-weight="normal" fill="#172e39">Fuses with lysosome</text>
+
+    <g id="fusion" transform="translate(0 258)">
+      <use xlink:href="#stage-panel"/>
+      <circle cx="53" cy="52" r="22" fill="#304e59"/>
+      <text x="53" y="63" text-anchor="middle" font-size="32" font-weight="700" fill="white">3</text>
+      <text x="88" y="68" font-size="45" font-weight="700">Fuse</text>
+      <text x="32" y="131" font-size="37" font-weight="700">Outer membrane</text>
+      <text x="32" y="173" font-size="36">Joins lysosome</text>
+      <g id="fusion-section" transform="translate(416 108) scale(.91)">
+        <path d="M2-29 C-3-59 19-83 48-83 C76-83 95-68 95-43 C95-13 67 0 44 1
+                 C52 10 55 23 54 35 C53 67 26 87-11 86
+                 C-50 85-76 62-76 31 C-76-2-44-33 2-29Z"
+              fill="#eee0f0" stroke="#694473" stroke-width="5"/>
+        <path d="M2-29 C-44-33-76-2-76 31 C-76 62-50 85-11 86 C26 87 53 67 54 35 C55 23 52 10 44 1"
+              fill="none" stroke="#14615b" stroke-width="5"/>
+        <ellipse cx="-11" cy="30" rx="49" ry="40" fill="#f6fcf8"
+                 stroke="#14615b" stroke-width="4.6"/>
+        <use xlink:href="#mitochondrion" transform="translate(-11 30) scale(.79)"/>
+        <use xlink:href="#hydrolase" transform="translate(33 -58) rotate(-20)"/>
+        <use xlink:href="#hydrolase" transform="translate(65 -47) rotate(22)"/>
+        <use xlink:href="#hydrolase" transform="translate(39 -23) rotate(60)"/>
+        <use xlink:href="#hydrolase" transform="translate(73 -21) rotate(-35)"/>
+      </g>
     </g>
-    <g id="recycling">
-      <text x="958" y="49" font-size="28" text-anchor="middle" font-weight="bold" fill="#172e39">4  Recycle</text>
-      <ellipse cx="955" cy="193" rx="75" ry="65" fill="#eee0f0" stroke="#73517d" stroke-width="3.6"/>
-      <path d="M908 207 Q918 233 939 233 M926 155 Q954 143 967 155" fill="none" stroke="#146d67" stroke-width="2.5"/>
-      <ellipse cx="924" cy="172" rx="5" ry="5" fill="#9164a1" stroke="none" stroke-width="2"/>
-      <ellipse cx="946" cy="187" rx="7" ry="7" fill="#ba8243" stroke="none" stroke-width="2"/>
-      <ellipse cx="950" cy="218" rx="5" ry="5" fill="#9164a1" stroke="none" stroke-width="2"/>
-      <ellipse cx="977" cy="201" rx="4" ry="4" fill="#946326" stroke="none" stroke-width="2"/>
-      <ellipse cx="972" cy="171" rx="6" ry="6" fill="#9164a1" stroke="none" stroke-width="2"/>
-      <ellipse cx="998" cy="219" rx="4" ry="4" fill="#946326" stroke="none" stroke-width="2"/>
-      <ellipse cx="926" cy="213" rx="4" ry="4" fill="#ba8243" stroke="none" stroke-width="2"/>
-      <ellipse cx="994" cy="180" rx="6" ry="6" fill="#9164a1" stroke="none" stroke-width="2"/>
-      <path d="M1004 225 Q1034 240 1058 230" fill="none" stroke="#a04424" stroke-width="2.5" marker-end="url(#red-arrow)"/>
-      <ellipse cx="1066" cy="225" rx="4" ry="4" fill="#ba8243" stroke="none" stroke-width="2"/>
-      <ellipse cx="1076" cy="213" rx="4" ry="4" fill="#ba8243" stroke="none" stroke-width="2"/>
-      <ellipse cx="1083" cy="230" rx="4" ry="4" fill="#ba8243" stroke="none" stroke-width="2"/>
-      <text x="960" y="319" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">Autolysosome</text>
-      <text x="960" y="346" font-size="20" text-anchor="middle" font-weight="normal" fill="#172e39">Breakdown and reuse</text>
+
+    <g id="recycling" transform="translate(600 258)">
+      <use xlink:href="#stage-panel"/>
+      <circle cx="53" cy="52" r="22" fill="#304e59"/>
+      <text x="53" y="63" text-anchor="middle" font-size="32" font-weight="700" fill="white">4</text>
+      <text x="88" y="68" font-size="45" font-weight="700">Recycle</text>
+      <text x="32" y="111" font-size="39" font-weight="700">Autolysosome</text>
+      <text x="32" y="150" font-size="36">Digests cargo</text>
+      <text x="32" y="188" font-size="36">Releases products</text>
+      <g id="recycling-section" transform="translate(393 111)">
+        <ellipse rx="63" ry="66" fill="#eee0f0" stroke="#694473" stroke-width="5"/>
+        <path d="M-42 13 Q-36 38-14 45 M-34-37 Q-20-46-6-44"
+              fill="none" stroke="#14615b" stroke-width="4.6"/>
+        <use xlink:href="#hydrolase" transform="translate(18 -36) rotate(-20)"/>
+        <use xlink:href="#hydrolase" transform="translate(-20 -18) rotate(42)"/>
+        <use xlink:href="#hydrolase" transform="translate(1 33) rotate(20)"/>
+        <use xlink:href="#hydrolase" transform="translate(32 15) rotate(-30)"/>
+        <use xlink:href="#product" x="9" y="-12"/>
+        <use xlink:href="#product" x="35" y="-18"/>
+        <use xlink:href="#product" x="-11" y="10"/>
+        <use xlink:href="#product" x="21" y="41"/>
+        <path d="M40-2 Q62-4 85-2" fill="none" stroke="#764917" stroke-width="4.6"
+              marker-end="url(#product-arrow)"/>
+        <use xlink:href="#product" x="93" y="-16"/>
+        <use xlink:href="#product" x="99" y="6"/>
+        <use xlink:href="#product" x="85" y="15"/>
+      </g>
     </g>
-    <g id="sequence-arrows">
-      <path d="M229 193 H312" fill="none" stroke="#172e39" stroke-width="2.5" marker-end="url(#arrow)"/>
-      <path d="M504 193 H584" fill="none" stroke="#172e39" stroke-width="2.5" marker-end="url(#arrow)"/>
-      <path d="M761 193 H852" fill="none" stroke="#172e39" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <g id="sequence-arrows" fill="none" stroke="#304e59" stroke-width="5.2"
+       marker-end="url(#stage-arrow)">
+      <path d="M527 110 H592"/>
+      <path d="M699 212 V217 Q699 226 690 226 H430 Q421 226 421 235 V252"/>
+      <path d="M527 368 H592"/>
     </g>
   </g>
 </svg>

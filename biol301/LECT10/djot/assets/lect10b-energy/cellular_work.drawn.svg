@@ -1,19 +1,152 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 720" role="img" aria-labelledby="title desc"><title id="title">ATP-coupled transport and movement</title><desc id="desc">ATP hydrolysis powers a membrane pump moving solute from a less-populated side across the membrane into a higher-concentration side, and a motor carrying a vesicle along a cytoskeletal track.</desc><defs>
-<marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M1 1L8 4.5L1 8Z" fill="#087f8c"/></marker>
-<marker id="g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M1 1L8 4.5L1 8Z" fill="#bd7312"/></marker>
-<marker id="h" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M1 1L8 4.5L1 8Z" fill="#b84731"/></marker>
-<style>text{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#192b3a}.head{font-size:48px;font-weight:700}.lab{font-size:43px;font-weight:700}.body{font-size:37px}.sm{font-size:31px}.center{text-anchor:middle}.flow{fill:none;stroke:#087f8c;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#a)}.energy{fill:none;stroke:#bd7312;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#g)}.heat{fill:none;stroke:#b84731;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#h)}.ink{fill:none;stroke:#263746;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}.water{fill:#8ac7dc;stroke:#496f9d;stroke-width:5}.teal{fill:#d8f0ee;stroke:#087f8c;stroke-width:5}.gold{fill:#fff0c9;stroke:#bd7312;stroke-width:5}.blue{fill:#e0eafa;stroke:#496f9d;stroke-width:5}.coral{fill:#ffe1d8;stroke:#b84731;stroke-width:5}</style>
-</defs>
-
-<text class="lab" x="55" y="116">Transport: move solute uphill</text>
-<rect x="30" y="140" width="1060" height="224" rx="22" fill="#f5f8fa" stroke="#c6d2d9" stroke-width="4"/>
-<path d="M80 220H1040M80 248H1040" stroke="#496f9d" stroke-width="8" stroke-linecap="round"/><text class="body" x="76" y="190">higher solute</text><text class="body" x="835" y="290">lower solute</text>
-<g fill="#b84731"><circle cx="165" cy="207" r="13"/><circle cx="220" cy="207" r="13"/><circle cx="285" cy="207" r="13"/><circle cx="865" cy="207" r="13"/><circle cx="920" cy="207" r="13"/><circle cx="980" cy="207" r="13"/></g>
-<rect class="teal" x="487" y="168" width="150" height="132" rx="32"/><text class="lab center" x="562" y="222">pump</text>
-<text class="body" x="74" y="350">ATP &#8594; ADP + P&#7522;</text><path d="M442 334L510 298" stroke="#bd7312" stroke-width="6" stroke-dasharray="9 8"/>
-<path class="flow" d="M562 330V180"/><text class="body center" x="790" y="335">uphill</text>
-<text class="lab" x="55" y="440">Mechanical: motor carries a vesicle</text>
-<path d="M110 550H1010" stroke="#496f9d" stroke-width="18" stroke-linecap="round"/><path d="M135 550H985" stroke="#dce7f1" stroke-width="4" stroke-dasharray="18 16"/>
-<circle cx="490" cy="580" r="58" fill="#e0eafa" stroke="#496f9d" stroke-width="5"/><circle cx="468" cy="562" r="9" fill="#087f8c"/><circle cx="512" cy="578" r="9" fill="#087f8c"/><circle cx="480" cy="602" r="9" fill="#087f8c"/>
-<path d="M490 545Q470 518 450 514M490 545Q512 518 532 514" fill="none" stroke="#087f8c" stroke-width="10" stroke-linecap="round"/><circle cx="450" cy="514" r="14" class="gold"/><circle cx="532" cy="514" r="14" class="gold"/>
-<path class="flow" d="M590 550H770"/><text class="body" x="800" y="592">motor protein</text><text class="body" x="800" y="634">ATP &#8594; motion</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="517" viewBox="0 0 900 517" role="img" aria-labelledby="title desc">
+  <title id="title">Transport work and mechanical work</title>
+  <desc id="desc">Upper panel, a schematic ATP-driven pump moves a solute across a phospholipid bilayer toward a higher concentration. Lower panel, a kinesin-like motor carries a vesicle by stepping along a microtubule. Both processes consume ATP.</desc>
+  <defs>
+<marker id="blue-tip" viewBox="0 0 14 14" markerWidth="18" markerHeight="18" orient="auto" refX="13" refY="7" markerUnits="userSpaceOnUse"><path d="M1 1L13 7L1 13Z" fill="#2e628c"/></marker>
+<marker id="gold-tip" viewBox="0 0 14 14" markerWidth="18" markerHeight="18" orient="auto" refX="13" refY="7" markerUnits="userSpaceOnUse"><path d="M1 1L13 7L1 13Z" fill="#985709"/></marker>
+  </defs>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#183249">
+  <g id="work-by-an-ion-pump">
+  <text x="26" y="48" font-size="32" font-weight="700" text-anchor="start" fill="#183249">Transport work</text>
+  <rect x="88" y="107" width="582" height="38" rx="3" fill="#e9f4f8" stroke="none" stroke-width="2"/>
+  <path d="M93 113l-2 11m6-11 2 11M93 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="95" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="95" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M109 113l-2 11m6-11 2 11M109 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="111" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="111" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M125 113l-2 11m6-11 2 11M125 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="127" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="127" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M141 113l-2 11m6-11 2 11M141 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="143" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="143" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M157 113l-2 11m6-11 2 11M157 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="159" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="159" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M173 113l-2 11m6-11 2 11M173 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="175" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="175" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M189 113l-2 11m6-11 2 11M189 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="191" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="191" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M205 113l-2 11m6-11 2 11M205 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="207" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="207" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M221 113l-2 11m6-11 2 11M221 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="223" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="223" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M237 113l-2 11m6-11 2 11M237 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="239" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="239" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M253 113l-2 11m6-11 2 11M253 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="255" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="255" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M269 113l-2 11m6-11 2 11M269 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="271" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="271" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M285 113l-2 11m6-11 2 11M285 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="287" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="287" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M301 113l-2 11m6-11 2 11M301 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="303" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="303" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M317 113l-2 11m6-11 2 11M317 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="319" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="319" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M333 113l-2 11m6-11 2 11M333 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="335" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="335" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M349 113l-2 11m6-11 2 11M349 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="351" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="351" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M509 113l-2 11m6-11 2 11M509 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="511" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="511" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M525 113l-2 11m6-11 2 11M525 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="527" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="527" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M541 113l-2 11m6-11 2 11M541 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="543" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="543" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M557 113l-2 11m6-11 2 11M557 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="559" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="559" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M573 113l-2 11m6-11 2 11M573 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="575" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="575" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M589 113l-2 11m6-11 2 11M589 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="591" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="591" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M605 113l-2 11m6-11 2 11M605 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="607" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="607" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M621 113l-2 11m6-11 2 11M621 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="623" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="623" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M637 113l-2 11m6-11 2 11M637 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="639" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="639" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M653 113l-2 11m6-11 2 11M653 139l-2-11m6 11 2-11" fill="none" stroke="#2e628c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="655" cy="110" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <circle cx="655" cy="142" r="4" fill="#e9f4f8" stroke="#2e628c" stroke-width="1.4"/>
+  <path d="M357 109C358 87 375 78 387 79C406 78 415 94 429 94C441 94 446 82 463 81C484 77 500 88 505 109C514 141 499 174 484 182C471 190 453 180 448 165C443 150 432 147 418 149C404 152 405 179 390 182C365 187 350 150 357 109Z" fill="#dff0eb" stroke="#087a76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M431 175V58" fill="none" stroke="#2e628c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue-tip)"/>
+  <circle cx="113" cy="77" r="6" fill="#8fcadb" stroke="#2e628c" stroke-width="2"/>
+  <circle cx="159" cy="66" r="6" fill="#8fcadb" stroke="#2e628c" stroke-width="2"/>
+  <circle cx="212" cy="79" r="6" fill="#8fcadb" stroke="#2e628c" stroke-width="2"/>
+  <circle cx="268" cy="66" r="6" fill="#8fcadb" stroke="#2e628c" stroke-width="2"/>
+  <circle cx="315" cy="73" r="6" fill="#8fcadb" stroke="#2e628c" stroke-width="2"/>
+  <circle cx="524" cy="76" r="6" fill="#8fcadb" stroke="#2e628c" stroke-width="2"/>
+  <circle cx="571" cy="65" r="6" fill="#8fcadb" stroke="#2e628c" stroke-width="2"/>
+  <circle cx="620" cy="79" r="6" fill="#8fcadb" stroke="#2e628c" stroke-width="2"/>
+  <circle cx="651" cy="71" r="6" fill="#8fcadb" stroke="#2e628c" stroke-width="2"/>
+  <circle cx="213" cy="168" r="6" fill="#8fcadb" stroke="#2e628c" stroke-width="2"/>
+  <circle cx="592" cy="174" r="6" fill="#8fcadb" stroke="#2e628c" stroke-width="2"/>
+  <circle cx="431" cy="192" r="16" fill="#ffffff" stroke="#2e628c" stroke-width="2.5"/>
+  <circle cx="431" cy="192" r="8" fill="#8fcadb" stroke="#2e628c" stroke-width="2"/>
+  <text x="690" y="84" font-size="23" font-weight="700" text-anchor="start" fill="#183249">Higher solute</text>
+  <text x="690" y="178" font-size="23" font-weight="700" text-anchor="start" fill="#183249">Lower solute</text>
+  <text x="265" y="204" font-size="27" font-weight="700" text-anchor="middle" fill="#985709">ATP</text>
+  <path d="M296 195h50l22-24" fill="none" stroke="#985709" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gold-tip)"/>
+  <path d="M485 181l26 21h44" fill="none" stroke="#637c90" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="563" y="212" font-size="25" font-weight="700" text-anchor="start" fill="#087a76">Pump</text>
+  </g>
+  <path d="M26 242H875" fill="none" stroke="#c5d6df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="work-by-a-motor-protein">
+  <text x="26" y="287" font-size="32" font-weight="700" text-anchor="start" fill="#183249">Mechanical work</text>
+  <circle cx="437" cy="342" r="42" fill="#dff0eb" stroke="#087a76" stroke-width="3"/>
+  <circle cx="437" cy="342" r="36" fill="#dff0eb" stroke="#087a76" stroke-width="1.2"/>
+  <circle cx="425" cy="341" r="4" fill="#087a76" stroke="none" stroke-width="2"/>
+  <circle cx="447" cy="336" r="4" fill="#087a76" stroke="none" stroke-width="2"/>
+  <circle cx="448" cy="354" r="4" fill="#087a76" stroke="none" stroke-width="2"/>
+  <text x="319" y="348" font-size="25" font-weight="700" text-anchor="end" fill="#183249">Vesicle</text>
+  <path d="M333 341H389" fill="none" stroke="#637c90" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="microtubule-track" transform="translate(0 102)">
+  <rect x="342" y="323" width="329" height="41" rx="17" fill="#e9f4f8" stroke="#2e628c" stroke-width="2.5"/>
+  <path d="M350 343H663" fill="none" stroke="#2e628c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M365 327q-5 16 0 33" fill="none" stroke="#2e628c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M389 327q-5 16 0 33" fill="none" stroke="#2e628c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M413 327q-5 16 0 33" fill="none" stroke="#2e628c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M437 327q-5 16 0 33" fill="none" stroke="#2e628c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M461 327q-5 16 0 33" fill="none" stroke="#2e628c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M485 327q-5 16 0 33" fill="none" stroke="#2e628c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M509 327q-5 16 0 33" fill="none" stroke="#2e628c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M533 327q-5 16 0 33" fill="none" stroke="#2e628c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M557 327q-5 16 0 33" fill="none" stroke="#2e628c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M581 327q-5 16 0 33" fill="none" stroke="#2e628c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M605 327q-5 16 0 33" fill="none" stroke="#2e628c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M629 327q-5 16 0 33" fill="none" stroke="#2e628c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M653 327q-5 16 0 33" fill="none" stroke="#2e628c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M435 385Q428 399 444 403L452 414M444 403q19-6 27-23" fill="none" stroke="#985709" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M446 416q5-8 15-7q10 1 10 9q-1 7-12 7h-8q-7-1-5-9Z" fill="#faecd4" stroke="#985709" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M465 379q5-10 16-8q8 2 8 10q-2 8-13 8q-11 0-11-10Z" fill="#faecd4" stroke="#985709" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="623" y="387" font-size="25" font-weight="700" text-anchor="start" fill="#985709">ATP-powered motor</text>
+  <path d="M484 393h121" fill="none" stroke="#637c90" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M505 344H660" fill="none" stroke="#2e628c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue-tip)"/>
+  <text x="582" y="329" font-size="25" font-weight="700" text-anchor="middle" fill="#2e628c">Motion</text>
+  <text x="501" y="498" font-size="25" font-weight="700" text-anchor="middle" fill="#2e628c">Microtubule</text>
+  </g>
+</g>
+</svg>

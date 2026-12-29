@@ -5,21 +5,21 @@
     <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#244c70"/></marker>
     <style>
       .box { fill:#edf4f8; stroke:#244c70; stroke-width:4; rx:24; }
-      .head { font:700 30px 'Atkinson Hyperlegible Next', sans-serif; fill:#172a3a; text-anchor:middle; }
-      .small { font:400 24px 'Atkinson Hyperlegible Next', sans-serif; fill:#172a3a; text-anchor:middle; }
+      .head { font-family:'Atkinson Hyperlegible Next', sans-serif;font-size:34px;font-weight:700; fill:#172a3a; text-anchor:middle; }
+      .small { font-family:'Atkinson Hyperlegible Next', sans-serif;font-size:30px;font-weight:400; fill:#172a3a; text-anchor:middle; }
       .line { fill:none; stroke:#244c70; stroke-width:6; marker-end:url(#arrow); }
     </style>
   </defs>
-  <rect class="box" x="32" y="95" width="240" height="180"/>
-  <text class="head" x="152" y="165">HIV RNA</text>
-  <text class="small" x="152" y="211">viral genome</text>
-  <path class="line" d="M280 185 H365"/>
-  <rect class="box" x="382" y="95" width="250" height="180"/>
-  <text class="head" x="507" y="165">DNA copy</text>
-  <text class="small" x="507" y="211">reverse transcription</text>
-  <path class="line" d="M640 185 H725"/>
-  <rect class="box" x="742" y="95" width="420" height="180"/>
-  <text class="head" x="952" y="155">Host DNA includes</text>
-  <text class="head" x="952" y="196">viral DNA</text>
-  <text class="small" x="952" y="238">viral RNA and proteins can be made</text>
+  <rect class="box" x="32" y="105" width="240" height="210"/>
+  <text class="head" x="152" y="198">HIV RNA</text>
+  <text class="small" x="152" y="241">viral genome</text>
+  <path class="line" d="M280 210 H365"/>
+  <rect class="box" x="382" y="105" width="250" height="210"/>
+  <text class="head" x="507" y="180">DNA copy</text>
+  <text class="small" x="507" y="223">reverse <tspan x="507" dy="36">transcription</tspan></text>
+  <path class="line" d="M640 210 H725"/>
+  <rect class="box" x="742" y="105" width="420" height="210"/>
+  <text class="head" x="952" y="159">Host DNA includes</text>
+  <text class="head" x="952" y="200">viral DNA</text>
+  <text class="small" x="952" y="244">viral RNA and proteins <tspan x="952" dy="36">can be made</tspan></text>
 </svg>

@@ -2,7 +2,7 @@
   <title id="title">Measuring transmitted light at one wavelength</title>
   <desc id="desc">White light enters a prism and separates into different colors. A slit selects one wavelength to pass through a cuvette of pigment solution. A photodetector measures the transmitted beam.</desc>
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
       <path d="M0 0 10 5 0 10z" fill="#172e39"/>
     </marker>
     <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
@@ -12,12 +12,12 @@
       <path d="M0 0 10 5 0 10z" fill="#a04424"/>
     </marker>
   </defs>
-  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
+  <g font-family="Atkinson Hyperlegible Next, Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
     <g id="optical-path">
-      <path d="M43 171 H180" fill="none" stroke="#172e39" stroke-width="3" marker-end="url(#arrow)"/>
-      <path d="M50 171 H179" fill="none" stroke="#efd97e" stroke-width="6"/>
+      <path d="M43 171 H208" fill="none" stroke="#172e39" stroke-width="7"/>
+      <path d="M43 171 H161 H208" fill="none" stroke="#fff3bd" stroke-width="3.5" marker-mid="url(#arrow)"/>
       <path d="M181 225 L232 122 294 225Z" fill="#d9ebf3" stroke="#4c778e" stroke-width="2.8"/>
-      <path d="M191 171 L270 183" fill="none" stroke="#f3d479" stroke-width="3"/>
+      <path d="M208 171 L270 183" fill="none" stroke="#f3d479" stroke-width="3"/>
       <path d="M270 183 L418 130" fill="none" stroke="#9c54a6" stroke-width="2.3"/>
       <path d="M270 183 L418 147" fill="none" stroke="#366aa6" stroke-width="2.3"/>
       <path d="M270 183 H850" fill="none" stroke="#26836b" stroke-width="3.7"/>
@@ -29,7 +29,7 @@
       <path d="M542 153 Q591 144 644 153 V250 H542Z" fill="#a7cc96" stroke="#557e63" stroke-width="1.9"/>
       <path d="M433 183 H535" fill="none" stroke="#26836b" stroke-width="3.7"/>
       <path d="M536 183 H648" fill="none" stroke="#276b53" stroke-width="3.1"/>
-      <path d="M651 183 H802" fill="none" stroke="#146d67" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <path d="M651 183 H782 H802" fill="none" stroke="#146d67" stroke-width="2.5" marker-mid="url(#arrow)"/>
       <rect x="802" y="123" width="140" height="129" rx="13" fill="#dbe7ed" stroke="#436773" stroke-width="2.8"/>
       <rect x="822" y="147" width="100" height="47" rx="8" fill="#fbfcf9" stroke="#627c89" stroke-width="2"/>
       <text x="872" y="177" font-size="17" text-anchor="middle" font-weight="bold" fill="#172e39">Intensity</text>

@@ -9,8 +9,8 @@
   <g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
     <path d="M138 197 C133 152 165 91 221 107 C325 85 343 105 390 94 C451 70 512 96 548 120 C600 104 659 137 663 182 C690 212 638 242 597 233 C558 257 498 250 444 231 C391 251 333 247 282 231 C222 254 143 237 138 197Z" fill="#e0eff2" stroke="#618999" stroke-width="2.6" />
     <path d="M175 318 C150 344 175 384 234 390 C315 388 335 406 398 394 C449 397 475 384 507 389 C588 406 654 359 630 318 C570 289 478 302 423 306 C337 290 275 315 219 303 Q183 297 175 318Z" fill="#c9e0e8" stroke="#618999" stroke-width="2.6" />
-    <text x="238" y="184" font-size="24" fill="#0c638f" text-anchor="middle" font-weight="700">Large subunit</text>
-    <text x="404" y="367" font-size="24" fill="#0c638f" text-anchor="middle" font-weight="700">Small ribosomal subunit</text>
+    <text x="238" y="184" font-size="24" fill="#0a5277" text-anchor="middle" font-weight="700">Large subunit</text>
+    <text x="404" y="367" font-size="24" fill="#0a5277" text-anchor="middle" font-weight="700">Small ribosomal subunit</text>
     <path d="M62 305 L744 305" fill="none" stroke="#24384b" stroke-width="5" />
     <text x="39" y="313" font-size="24" fill="#24384b" text-anchor="middle">5&#8242;</text>
     <text x="766" y="313" font-size="24" fill="#24384b" text-anchor="middle">3&#8242;</text>
@@ -24,7 +24,7 @@
       <path d="M-42 -123 H9 Q22 -123 23 -105 L13 -90 Q5 -78 7 -62 L16 -31 Q27 -24 25 -13 Q23 3 5 2 H-16 Q-28 -2 -28 -16 Q-29 -29 -19 -34 L-25 -72 Q-28 -88 -42 -91 L-57 -92 Q-68 -95 -68 -105 Q-69 -117 -57 -121Z" fill="#d2e9df" stroke="#087768" stroke-width="2.5" />
       <path d="M-58 -108H-9Q-4 -108 -6 -100Q-16 -86 -11 -73L-3 -35" fill="none" stroke="#087768" stroke-width="2.3" />
     </g>
-    <text x="403" y="263" font-size="22" fill="#087768" text-anchor="middle" font-weight="700">AAA</text>
+    <text x="403" y="263" font-size="22" fill="#065d52" text-anchor="middle" font-weight="700">AAA</text>
     <path d="M387 275 L387 285" fill="none" stroke="#087768" stroke-width="1.5" stroke-dasharray="1 3"/>
     <path d="M405 275 L405 285" fill="none" stroke="#087768" stroke-width="1.5" stroke-dasharray="1 3"/>
     <path d="M423 275 L423 285" fill="none" stroke="#087768" stroke-width="1.5" stroke-dasharray="1 3"/>
@@ -32,7 +32,7 @@
       <path d="M-42 -123 H9 Q22 -123 23 -105 L13 -90 Q5 -78 7 -62 L16 -31 Q27 -24 25 -13 Q23 3 5 2 H-16 Q-28 -2 -28 -16 Q-29 -29 -19 -34 L-25 -72 Q-28 -88 -42 -91 L-57 -92 Q-68 -95 -68 -105 Q-69 -117 -57 -121Z" fill="#e7daf1" stroke="#64508d" stroke-width="2.5" />
       <path d="M-58 -108H-9Q-4 -108 -6 -100Q-16 -86 -11 -73L-3 -35" fill="none" stroke="#64508d" stroke-width="2.3" />
     </g>
-    <text x="530" y="263" font-size="22" fill="#64508d" text-anchor="middle" font-weight="700">CGG</text>
+    <text x="530" y="263" font-size="22" fill="#57467b" text-anchor="middle" font-weight="700">CGG</text>
     <path d="M514 275 L514 285" fill="none" stroke="#64508d" stroke-width="1.5" stroke-dasharray="1 3"/>
     <path d="M532 275 L532 285" fill="none" stroke="#64508d" stroke-width="1.5" stroke-dasharray="1 3"/>
     <path d="M550 275 L550 285" fill="none" stroke="#64508d" stroke-width="1.5" stroke-dasharray="1 3"/>
@@ -47,8 +47,8 @@
     <path d="M191 48Q226 55 242 65" fill="none" stroke="#677c8c" stroke-width="1.8" />
     <text x="665" y="39" font-size="26" fill="#24384b" text-anchor="middle" font-weight="700">Incoming amino acid</text>
     <path d="M620 48 Q563 83 488 113 L455 125" fill="none" stroke="#677c8c" stroke-width="1.8" />
-    <text x="405" y="427" font-size="27" fill="#087768" text-anchor="middle" font-weight="700">P site</text>
-    <text x="532" y="427" font-size="27" fill="#64508d" text-anchor="middle" font-weight="700">A site</text>
+    <text x="405" y="427" font-size="27" fill="#065d52" text-anchor="middle" font-weight="700">P site</text>
+    <text x="532" y="427" font-size="27" fill="#57467b" text-anchor="middle" font-weight="700">A site</text>
     <text x="74" y="360" font-size="24" fill="#24384b" text-anchor="start" font-weight="700">mRNA</text>
   </g>
 </svg>

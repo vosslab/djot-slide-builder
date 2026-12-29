@@ -12,7 +12,7 @@
       <path d="M0 0 10 5 0 10z" fill="#a04424"/>
     </marker>
   </defs>
-  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
+  <g font-family="Atkinson Hyperlegible Next, Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
     <g id="axes">
       <path d="M93 54 V431 H758" fill="none" stroke="#172e39" stroke-width="2.5"/>
       <g transform="translate(37 233) rotate(-90)"><text x="0" y="0" font-size="27" text-anchor="middle" font-weight="normal" fill="#172e39">Free energy</text></g>
@@ -26,7 +26,8 @@
       <text x="154" y="360" font-size="23" text-anchor="middle" font-weight="normal" fill="#172e39">Reactants</text>
       <text x="644" y="422" font-size="23" text-anchor="middle" font-weight="normal" fill="#172e39">Products</text>
       <text x="533" y="75" font-size="23" text-anchor="start" font-weight="bold" fill="#176ba1">Uncatalyzed</text>
-      <text x="533" y="211" font-size="23" text-anchor="start" font-weight="bold" fill="#a45119">Catalyzed</text>
+      <text x="408" y="184" font-size="23" text-anchor="middle" font-weight="bold" fill="#a45119">Catalyzed</text>
+      <path d="M408 192V214" fill="none" stroke="#a45119" stroke-width="1.8"/>
       <path d="M417 91 H470" fill="none" stroke="#176ba1" stroke-width="1.8" stroke-dasharray="5 4"/>
       <path d="M402 222 H372" fill="none" stroke="#a45119" stroke-width="1.8" stroke-dasharray="5 4"/>
     </g>

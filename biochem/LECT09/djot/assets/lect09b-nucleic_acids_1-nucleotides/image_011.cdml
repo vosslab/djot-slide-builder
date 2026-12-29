@@ -1,23 +1,172 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <cdml xmlns="urn:ferrum:cdml" version="26.07">
-<paper type="A4" orientation="landscape" crop_svg="1" crop_margin="18"/>
-<standard font_size="26" line_width="4.6px" line_color="#000000"/>
-<molecule id="ribose">
-<atom id="r_o" name="O"><point x="300" y="110"/><font size="48" color="#111111"/></atom>
-<atom id="r1" name="C"><point x="430" y="190"/><font size="0.01" color="#111111"/></atom><atom id="r2" name="C"><point x="390" y="330"/><font size="0.01" color="#111111"/></atom><atom id="r3" name="C"><point x="220" y="330"/><font size="0.01" color="#111111"/></atom><atom id="r4" name="C"><point x="180" y="190"/><font size="0.01" color="#111111"/></atom><atom id="r5" name="C"><point x="80" y="110"/><font size="40" color="#111111"/></atom>
-<atom id="r_o1" name="O" hydrogens="on" explicit_hydrogens="1"><point x="505" y="120"/><font size="42" color="#111111"/></atom><atom id="r_h1" name="H"><point x="500" y="270"/><font size="38" color="#111111"/></atom>
-<atom id="r_o2" name="O" hydrogens="on" explicit_hydrogens="1"><point x="430" y="455"/><font size="42" color="#D0007F"/></atom><atom id="r_h2" name="H"><point x="390" y="265"/><font size="38" color="#111111"/></atom>
-<atom id="r_o3" name="O" hydrogens="on" explicit_hydrogens="1"><point x="170" y="455"/><font size="42" color="#111111"/></atom><atom id="r_h3" name="H"><point x="220" y="265"/><font size="38" color="#111111"/></atom><atom id="r_h4" name="H"><point x="105" y="255"/><font size="38" color="#111111"/></atom>
-<atom id="r_o5" name="O" hydrogens="on" explicit_hydrogens="1"><point x="12" y="110"/><font size="31" color="#111111"/></atom><atom id="r_h5a" name="H"><point x="72" y="24"/><font size="28" color="#111111"/></atom><atom id="r_h5b" name="H"><point x="145" y="58"/><font size="28" color="#111111"/></atom>
-<bond id="r01" type="n1" haworth_position="back" start="r_o" end="r1"/><bond id="r12" type="w1" haworth_position="front" start="r1" end="r2"/><bond id="r23" type="q1" haworth_position="front" start="r2" end="r3"/><bond id="r34" type="w1" haworth_position="front" start="r3" end="r4"/><bond id="r4o" type="n1" haworth_position="back" start="r4" end="r_o"/><bond id="r45" type="n1" start="r4" end="r5"/>
-<bond id="r1o" type="n1" start="r1" end="r_o1"/><bond id="r1h" type="n1" start="r1" end="r_h1"/><bond id="r2o" type="n1" start="r2" end="r_o2"/><bond id="r2h" type="n1" start="r2" end="r_h2"/><bond id="r3o" type="n1" start="r3" end="r_o3"/><bond id="r3h" type="n1" start="r3" end="r_h3"/><bond id="r4h" type="n1" start="r4" end="r_h4"/><bond id="r5o" type="n1" start="r5" end="r_o5"/><bond id="r5ha" type="n1" start="r5" end="r_h5a"/><bond id="r5hb" type="n1" start="r5" end="r_h5b"/>
-</molecule>
-<molecule id="deoxyribose">
-<atom id="d_o" name="O"><point x="900" y="110"/><font size="48" color="#111111"/></atom>
-<atom id="d1" name="C"><point x="1030" y="190"/><font size="0.01" color="#111111"/></atom><atom id="d2" name="C"><point x="990" y="330"/><font size="0.01" color="#111111"/></atom><atom id="d3" name="C"><point x="820" y="330"/><font size="0.01" color="#111111"/></atom><atom id="d4" name="C"><point x="780" y="190"/><font size="0.01" color="#111111"/></atom><atom id="d5" name="C"><point x="680" y="110"/><font size="40" color="#111111"/></atom>
-<atom id="d_o1" name="O" hydrogens="on" explicit_hydrogens="1"><point x="1105" y="120"/><font size="42" color="#111111"/></atom><atom id="d_h1" name="H"><point x="1100" y="270"/><font size="38" color="#111111"/></atom><atom id="d_h2a" name="H"><point x="990" y="265"/><font size="38" color="#111111"/></atom><atom id="d_h2b" name="H"><point x="1030" y="455"/><font size="42" color="#D0007F"/></atom>
-<atom id="d_o3" name="O" hydrogens="on" explicit_hydrogens="1"><point x="770" y="455"/><font size="42" color="#111111"/></atom><atom id="d_h3" name="H"><point x="820" y="265"/><font size="38" color="#111111"/></atom><atom id="d_h4" name="H"><point x="705" y="255"/><font size="38" color="#111111"/></atom><atom id="d_o5" name="O" hydrogens="on" explicit_hydrogens="1"><point x="612" y="110"/><font size="42" color="#111111"/></atom><atom id="d_h5a" name="H"><point x="672" y="24"/><font size="38" color="#111111"/></atom><atom id="d_h5b" name="H"><point x="745" y="58"/><font size="38" color="#111111"/></atom>
-<bond id="d01" type="n1" haworth_position="back" start="d_o" end="d1"/><bond id="d12" type="w1" haworth_position="front" start="d1" end="d2"/><bond id="d23" type="q1" haworth_position="front" start="d2" end="d3"/><bond id="d34" type="w1" haworth_position="front" start="d3" end="d4"/><bond id="d4o" type="n1" haworth_position="back" start="d4" end="d_o"/><bond id="d45" type="n1" start="d4" end="d5"/>
-<bond id="d1o" type="n1" start="d1" end="d_o1"/><bond id="d1h" type="n1" start="d1" end="d_h1"/><bond id="d2ha" type="n1" start="d2" end="d_h2a"/><bond id="d2hb" type="n1" start="d2" end="d_h2b"/><bond id="d3o" type="n1" start="d3" end="d_o3"/><bond id="d3h" type="n1" start="d3" end="d_h3"/><bond id="d4h" type="n1" start="d4" end="d_h4"/><bond id="d5o" type="n1" start="d5" end="d_o5"/><bond id="d5ha" type="n1" start="d5" end="d_h5a"/><bond id="d5hb" type="n1" start="d5" end="d_h5b"/>
-</molecule>
+  <paper type="custom" orientation="landscape" crop_svg="1" crop_margin="18" size_x="221.54444444444442" size_y="447.3222222222222"/>
+  <standard font_size="26" line_width="4.6px" line_color="#000000"/>
+  <molecule id="ribose" projection="haworth">
+    <atom id="r_o" name="O">
+      <point x="369" y="124"/>
+      <font size="48" color="#111111"/>
+    </atom>
+    <atom id="r1" name="C" show="no">
+      <point x="499" y="204"/>
+    </atom>
+    <atom id="r2" name="C" show="no">
+      <point x="459" y="344"/>
+    </atom>
+    <atom id="r3" name="C" show="no">
+      <point x="289" y="344"/>
+    </atom>
+    <atom id="r4" name="C" show="no">
+      <point x="249" y="204"/>
+    </atom>
+    <atom id="r5" name="C">
+      <point x="149" y="124"/>
+      <font size="40" color="#111111"/>
+    </atom>
+    <atom id="r_o1" name="O" hydrogens="on" explicit_hydrogens="1">
+      <point x="574" y="134"/>
+      <font size="42" color="#111111"/>
+    </atom>
+    <atom id="r_h1" name="H">
+      <point x="569" y="284"/>
+      <font size="38" color="#111111"/>
+    </atom>
+    <atom id="r_o2" name="O" hydrogens="on" explicit_hydrogens="1">
+      <point x="499" y="469"/>
+      <font size="42" color="#D0007F"/>
+    </atom>
+    <atom id="r_h2" name="H">
+      <point x="429" y="279"/>
+      <font size="38" color="#111111"/>
+    </atom>
+    <atom id="r_o3" name="O" hydrogens="on" explicit_hydrogens="1">
+      <point x="239" y="469"/>
+      <font size="42" color="#111111"/>
+    </atom>
+    <atom id="r_h3" name="H">
+      <point x="319" y="279"/>
+      <font size="38" color="#111111"/>
+    </atom>
+    <atom id="r_h4" name="H">
+      <point x="174" y="269"/>
+      <font size="38" color="#111111"/>
+    </atom>
+    <atom id="r_o5" name="O" hydrogens="on" explicit_hydrogens="1">
+      <point x="81" y="124"/>
+      <font size="40" color="#111111"/>
+    </atom>
+    <atom id="r_h5a" name="H">
+      <point x="141" y="43"/>
+      <font size="36" color="#111111"/>
+    </atom>
+    <atom id="r_h5b" name="H">
+      <point x="214" y="72"/>
+      <font size="36" color="#111111"/>
+    </atom>
+    <bond id="r01" type="n1" haworth_position="back" start="r_o" end="r1"/>
+    <bond id="r12" type="w1" haworth_position="front" start="r1" end="r2" wedge_width="13"/>
+    <bond id="r23" type="q1" haworth_position="front" start="r2" end="r3" wedge_width="13"/>
+    <bond id="r34" type="w1" haworth_position="front" start="r4" end="r3" wedge_width="13"/>
+    <bond id="r4o" type="n1" haworth_position="back" start="r4" end="r_o"/>
+    <bond id="r45" type="n1" start="r4" end="r5"/>
+    <bond id="r1o" type="n1" start="r1" end="r_o1"/>
+    <bond id="r1h" type="n1" start="r1" end="r_h1"/>
+    <bond id="r2o" type="n1" start="r2" end="r_o2"/>
+    <bond id="r2h" type="n1" start="r2" end="r_h2"/>
+    <bond id="r3o" type="n1" start="r3" end="r_o3"/>
+    <bond id="r3h" type="n1" start="r3" end="r_h3"/>
+    <bond id="r4h" type="n1" start="r4" end="r_h4"/>
+    <bond id="r5o" type="n1" start="r5" end="r_o5"/>
+    <bond id="r5ha" type="n1" start="r5" end="r_h5a"/>
+    <bond id="r5hb" type="n1" start="r5" end="r_h5b"/>
+    <stereoSemantics>
+      <tetrahedral center="1" ligands="0,2,6,7" parity="counterClockwise"/>
+      <tetrahedral center="2" ligands="1,3,8,9" parity="clockwise"/>
+      <tetrahedral center="3" ligands="2,4,10,11" parity="clockwise"/>
+      <tetrahedral center="4" ligands="0,3,5,12" parity="clockwise"/>
+    </stereoSemantics>
+  </molecule>
+  <molecule id="deoxyribose" projection="haworth">
+    <atom id="d_o" name="O">
+      <point x="969" y="124"/>
+      <font size="48" color="#111111"/>
+    </atom>
+    <atom id="d1" name="C" show="no">
+      <point x="1099" y="204"/>
+    </atom>
+    <atom id="d2" name="C" show="no">
+      <point x="1059" y="344"/>
+    </atom>
+    <atom id="d3" name="C" show="no">
+      <point x="889" y="344"/>
+    </atom>
+    <atom id="d4" name="C" show="no">
+      <point x="849" y="204"/>
+    </atom>
+    <atom id="d5" name="C">
+      <point x="749" y="124"/>
+      <font size="40" color="#111111"/>
+    </atom>
+    <atom id="d_o1" name="O" hydrogens="on" explicit_hydrogens="1">
+      <point x="1174" y="134"/>
+      <font size="42" color="#111111"/>
+    </atom>
+    <atom id="d_h1" name="H">
+      <point x="1169" y="284"/>
+      <font size="38" color="#111111"/>
+    </atom>
+    <atom id="d_h2a" name="H">
+      <point x="1029" y="279"/>
+      <font size="38" color="#111111"/>
+    </atom>
+    <atom id="d_h2b" name="H">
+      <point x="1099" y="469"/>
+      <font size="42" color="#D0007F"/>
+    </atom>
+    <atom id="d_o3" name="O" hydrogens="on" explicit_hydrogens="1">
+      <point x="839" y="469"/>
+      <font size="42" color="#111111"/>
+    </atom>
+    <atom id="d_h3" name="H">
+      <point x="919" y="279"/>
+      <font size="38" color="#111111"/>
+    </atom>
+    <atom id="d_h4" name="H">
+      <point x="774" y="269"/>
+      <font size="38" color="#111111"/>
+    </atom>
+    <atom id="d_o5" name="O" hydrogens="on" explicit_hydrogens="1">
+      <point x="681" y="124"/>
+      <font size="40" color="#111111"/>
+    </atom>
+    <atom id="d_h5a" name="H">
+      <point x="741" y="43"/>
+      <font size="36" color="#111111"/>
+    </atom>
+    <atom id="d_h5b" name="H">
+      <point x="814" y="72"/>
+      <font size="36" color="#111111"/>
+    </atom>
+    <bond id="d01" type="n1" haworth_position="back" start="d_o" end="d1"/>
+    <bond id="d12" type="w1" haworth_position="front" start="d1" end="d2" wedge_width="13"/>
+    <bond id="d23" type="q1" haworth_position="front" start="d2" end="d3" wedge_width="13"/>
+    <bond id="d34" type="w1" haworth_position="front" start="d4" end="d3" wedge_width="13"/>
+    <bond id="d4o" type="n1" haworth_position="back" start="d4" end="d_o"/>
+    <bond id="d45" type="n1" start="d4" end="d5"/>
+    <bond id="d1o" type="n1" start="d1" end="d_o1"/>
+    <bond id="d1h" type="n1" start="d1" end="d_h1"/>
+    <bond id="d2ha" type="n1" start="d2" end="d_h2a"/>
+    <bond id="d2hb" type="n1" start="d2" end="d_h2b"/>
+    <bond id="d3o" type="n1" start="d3" end="d_o3"/>
+    <bond id="d3h" type="n1" start="d3" end="d_h3"/>
+    <bond id="d4h" type="n1" start="d4" end="d_h4"/>
+    <bond id="d5o" type="n1" start="d5" end="d_o5"/>
+    <bond id="d5ha" type="n1" start="d5" end="d_h5a"/>
+    <bond id="d5hb" type="n1" start="d5" end="d_h5b"/>
+    <stereoSemantics>
+      <tetrahedral center="1" ligands="0,2,6,7" parity="counterClockwise"/>
+      <tetrahedral center="3" ligands="2,4,10,11" parity="clockwise"/>
+      <tetrahedral center="4" ligands="0,3,5,12" parity="clockwise"/>
+    </stereoSemantics>
+  </molecule>
 </cdml>

@@ -1,5 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="32 64 1034 495" role="img" aria-labelledby="t d" width="1034" height="495"><title id="t">HIF-1 suppresses mitochondrial function through PDK</title><desc id="d">Glucose is metabolized to pyruvate. Pyruvate dehydrogenase normally supports entry into mitochondrial acetyl-CoA and the TCA cycle. HIF-1 activates PDK, which inhibits PDH and reduces pyruvate oxidation.</desc><style>text{font-family:Arial,sans-serif;fill:#233746}.label{font-size:20px;font-weight:600}.small{font-size:16px}.line{stroke:#233746;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}</style>
-<path d="M45 295 C45 135 245 100 475 145 C660 182 675 402 485 468 C280 538 50 465 45 295Z" fill="#f1c9a8" stroke="#233746" stroke-width="5"/><path d="M95 300 C110 190 185 190 192 270 C198 355 270 370 280 265 C290 165 360 190 350 285 C342 372 410 385 430 275 C445 195 520 215 510 320 C500 420 380 430 355 365 C327 294 258 425 190 400 C140 383 90 365 95 300Z" fill="none" stroke="#d4774f" stroke-width="8"/><text x="295" y="185" text-anchor="middle" class="label">Mitochondrion</text>
-<rect x="75" y="245" width="105" height="58" rx="14" fill="#e9e1f4" stroke="#233746" stroke-width="2"/><text x="127" y="281" text-anchor="middle" class="label">Pyruvate</text><rect x="218" y="245" width="88" height="58" rx="14" fill="#f6dfbc" stroke="#233746" stroke-width="2"/><text x="262" y="281" text-anchor="middle" class="label">PDH</text><rect x="340" y="245" width="130" height="58" rx="14" fill="#e4f0f3" stroke="#233746" stroke-width="2"/><text x="405" y="281" text-anchor="middle" class="label">Acetyl-CoA</text><path d="M180 274h30m-10 -8 10 8 -10 8 M306 274h27m-10 -8 10 8 -10 8" class="line"/><text x="300" y="340" class="small" text-anchor="middle">TCA cycle &#8594; ETC &#8594; ATP</text><text x="130" y="225" class="small" text-anchor="middle">from glycolysis</text>
-<rect x="765" y="75" width="290" height="64" rx="15" fill="#e9e1f4" stroke="#233746" stroke-width="2"/><text x="910" y="116" text-anchor="middle" class="label">HIF-1</text><rect x="765" y="180" width="290" height="64" rx="15" fill="#dcead5" stroke="#233746" stroke-width="2"/><text x="910" y="221" text-anchor="middle" class="label">PDK activity increases</text><path d="M910 140v32m-9 -10 9 10 9 -10" class="line"/><path d="M765 212 C650 212 620 225 580 257" fill="none" stroke="#d4774f" stroke-width="3" stroke-dasharray="8 7"/><text x="680" y="190" text-anchor="middle" class="small">PDK targets PDH</text>
-<rect x="765" y="295" width="290" height="64" rx="15" fill="#f6dfbc" stroke="#233746" stroke-width="2"/><text x="910" y="336" text-anchor="middle" class="label">PDH is inhibited</text><path d="M910 245v42m-9 -10 9 10 9 -10" class="line"/><path d="M745 275v40" stroke="#d4774f" stroke-width="8"/><rect x="765" y="410" width="290" height="76" rx="15" fill="#e4f0f3" stroke="#233746" stroke-width="2"/><text x="910" y="444" text-anchor="middle" class="label">Less pyruvate oxidation</text><text x="910" y="468" text-anchor="middle" class="small">less mitochondrial fuel</text><path d="M910 360v43m-9 -10 9 10 9 -10" class="line"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="795" height="420" viewBox="0 0 795 420" role="img" aria-labelledby="title desc">
+<title id="title">HIF-1 regulates pyruvate oxidation</title>
+<desc id="desc">HIF-1 increases pyruvate dehydrogenase kinase activity. PDK inhibits pyruvate dehydrogenase, limiting the conversion of pyruvate to acetyl-CoA inside the mitochondrial matrix.</desc>
+<metadata>Original BIOL 301 course schematic. Pathway based on Kim et al. 2006, doi:10.1016/j.cmet.2006.02.002.</metadata>
+<defs><marker id="arrow-197477" markerWidth="4" markerHeight="4" refX="3.4" refY="2" orient="auto"><path d="M0 0L4 2 0 4 1 2Z" fill="#197477"/></marker></defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="400" y="38" font-size="34" text-anchor="middle" fill="#183341" font-weight="700">HIF-1 increases PDK activity</text>
+<line x1="398" y1="55" x2="398" y2="108" stroke="#197477" stroke-width="4" marker-end="url(#arrow-197477)"/>
+<path d="M38 168C87 104 205 100 300 118C401 138 525 103 658 132C751 152 797 220 766 283C736 360 596 371 485 354C389 335 315 357 202 359C108 364 26 327 17 265C9 223 19 188 38 168Z" fill="#edb47b" stroke="#a05c23" stroke-width="4.5"/>
+<path d="M52 182C98 124 202 121 297 138C414 159 529 122 651 152C731 172 777 223 746 278C709 343 580 351 510 336C492 332 510 295 486 292C458 290 476 331 455 331C419 328 389 328 357 331C334 335 347 294 324 295C298 296 310 338 288 339C253 342 226 340 201 339C118 342 48 318 38 258C32 223 38 198 52 182Z" fill="#fbe6bf" stroke="#a05c23" stroke-width="3.5"/>
+<text x="200" y="188" font-size="26" text-anchor="middle" fill="#82491d" font-weight="700">Mitochondrial matrix</text>
+<rect x="81" y="215" width="176" height="61" fill="#f3e8f9" stroke="#654686" stroke-width="3" rx="15"/>
+<text x="169" y="253" font-size="28" text-anchor="middle" fill="#183341" font-weight="700">Pyruvate</text>
+<rect x="335" y="215" width="126" height="61" fill="#fff7df" stroke="#a05c23" stroke-width="3" rx="15"/>
+<text x="398" y="253" font-size="30" text-anchor="middle" fill="#183341" font-weight="700">PDH</text>
+<rect x="561" y="215" width="169" height="61" fill="#e0efee" stroke="#197477" stroke-width="3" rx="15"/>
+<text x="646" y="253" font-size="28" text-anchor="middle" fill="#183341" font-weight="700">Acetyl-CoA</text>
+<line x1="264" y1="246" x2="325" y2="246" stroke="#197477" stroke-width="4" marker-end="url(#arrow-197477)"/>
+<line x1="468" y1="246" x2="548" y2="246" stroke="#197477" stroke-width="4" marker-end="url(#arrow-197477)"/>
+<path d="M398 112V209M377 209H419" fill="none" stroke="#ab443c" stroke-width="5"/>
+<text x="420" y="192" font-size="25" text-anchor="start" fill="#ab443c" font-weight="700">PDK</text>
+<text x="167" y="318" font-size="22" text-anchor="middle" fill="#654686" font-weight="700">From glycolysis</text>
+<text x="614" y="306" font-size="22" text-anchor="middle" fill="#146366" font-weight="700">To citric acid cycle</text>
+<text x="409" y="403" font-size="30" text-anchor="middle" fill="#ab443c" font-weight="700">PDH inhibition limits pyruvate oxidation</text>
+</g>
+</svg>

@@ -4,8 +4,8 @@
 <metadata>Original BIOL 301 course artwork. Recipe: illustrations/biol301/protein_processing.py.</metadata>
 <g id="proinsulin-state">
 <text font-weight="700" x="130" y="26" font-size="27" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Proinsulin</text>
-<text x="130" y="49" font-size="20" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">One chain: B &#8594; C &#8594; A</text>
-<g id="proinsulin-fold" transform="translate(0 7)">
+<text x="130" y="45" font-size="20" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">One chain: B &#8594; C &#8594; A</text>
+<g id="proinsulin-fold" transform="translate(0 24)">
 <g id="precursor-disulfides">
 <path d="M75 89 C71 68 113 74 124 117" fill="none" stroke="#603C00" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="94" y1="92" x2="84" y2="145" stroke="#603C00" stroke-width="3.2" stroke-linecap="round"/>
@@ -16,14 +16,14 @@
 <path d="M229 138 C253 113 244 46 216 53 C194 59 173 61 152 54 C130 46 120 57 105 58 C83 59 69 51 54 63 C40 75 45 95 58 108" fill="none" stroke="#344651" stroke-width="11" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M229 138 C253 113 244 46 216 53 C194 59 173 61 152 54 C130 46 120 57 105 58 C83 59 69 51 54 63 C40 75 45 95 58 108" fill="none" stroke="#FFAE80" stroke-width="8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 225 130 l 8 16 M 232 129 l 8 16" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M 225 130 l 8 16 M 232 129 l 8 16" fill="none" stroke="#662500" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 51 98 l 8 16 M 58 97 l 8 16" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M 51 98 l 8 16 M 58 97 l 8 16" fill="none" stroke="#662500" stroke-width="2.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text font-weight="700" x="121" y="77" font-size="18" fill="#662500" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">C region</text>
+<text font-weight="700" x="131" y="39" font-size="18" fill="#662500" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">C region</text>
 <text font-weight="700" x="223" y="87" font-size="18" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">C</text>
 <text font-weight="700" x="24" y="127" font-size="18" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">N</text>
 </g>
 </g>
 <g id="proinsulin-processing">
-<text font-weight="700" x="130" y="190" font-size="19" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Cut at both junctions</text>
-<line x1="130" y1="201" x2="130.0" y2="217.0" stroke="#344651" stroke-width="3.5" stroke-linecap="round"/><path d="M 130 229 L 124 217 136 217 Z" fill="#344651" stroke="#344651" stroke-width="1" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-weight="700" x="130" y="202" font-size="19" fill="#344651" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif">Cut at both junctions</text>
+<line x1="130" y1="211" x2="130.0" y2="217.0" stroke="#344651" stroke-width="3.5" stroke-linecap="round"/><path d="M 130 229 L 124 217 136 217 Z" fill="#344651" stroke="#344651" stroke-width="1" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="insulin-state">
 <g id="insulin-fold" transform="translate(0 190)">

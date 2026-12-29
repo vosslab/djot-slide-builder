@@ -1,20 +1,18 @@
 # Lecture 05 development notes
 
-The 05C five-base, purine, and pyrimidine panels use the `-repaired.drawn.svg` files in
-`assets/lect05c-nucleic/`; the corresponding original SVGs remain alongside them. The repair
-flattens nested molecule viewports to transformed groups without changing the RDKit paths,
-bond orders, or intended placement. The recipe and geometry checks are in
-`_temp/recording/chemistry/recipe.py` and `report.md`; source and repaired images matched in
-librsvg except for a few rounding-related antialias pixels in the purine panel. Course production
-record `_temp/biol301_refresh/public/full/05C/make_chemistry.py` generates these panels using
-RDKit from the recorded SMILES below. The paired production notes identify the generated panels
-as the lecture refresh. They are course-created molecular drawings; the OpenStax citation is
-concept and structure-check context, not the artwork license. Inspect rebuilt slides for visibility.
+The live 05C five-base, purine, and pyrimidine panels use the `-ferrum.drawn.svg` files in
+`assets/lect05c-nucleic/`. An earlier set used RDKit, with repaired copies that flattened
+nested SVG viewports while retaining the original molecular geometry. The five-base filenames
+from that round now carry the larger Ferrum redraw. Both archived purine filenames and both
+archived pyrimidine filenames keep the earlier name-only captions and blue nitrogen/red oxygen
+type. Ferrum renders these pairs at a common bond scale with SVG groups that fit the slide
+exporter. These drawings are course artwork.
+OpenStax supplies independent concept and structure context.
 
-The original recipe inputs, in order, are adenine `Nc1ncnc2[nH]cnc12`, guanine
-`Nc1nc2[nH]cnc2c(=O)[nH]1`, cytosine `Nc1ncc(=O)[nH]c1`, thymine
-`Cc1c(=O)[nH]c(=O)[nH]c1`, and uracil `O=c1cc[nH]c(=O)[nH]1`. The original generator uses
-RDKit `MolFromSmiles` and `MolDraw2DSVG`, then arranges and labels the molecule views.
+The historical RDKit input labeled cytosine, `Nc1ncc(=O)[nH]c1`, has different ring
+connectivity. The Ferrum redraws use cytosine `Nc1nc(=O)[nH]cc1`, InChIKey
+`OPTASPLRGRRNAP-UHFFFAOYSA-N`. The carbonyl carbon lies between the two ring nitrogens.
+The [05C catalog](../chemistry/nucleic.yaml) records the current inputs and their sources.
 
 [Image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMENT_CHECKLIST.md)
 
@@ -49,9 +47,68 @@ The BIOL 301 course team drew three structural models for 05C.
   [PDB 1EHZ](https://doi.org/10.2210/pdb1ehz/pdb).
 
 Both 05C placements of `openstax-3-31.jpg` have been retired. Slide 10 uses ribose and
-slide 22 uses a Ferrum rendering of dCMP. The original course drawings
-`phosphodiester-linkage.drawn.svg` and `dna-and-trna.drawn.svg` remain as records of the former
-05C:24.1 and 05C:31.1 placements.
+slide 22 uses a Ferrum rendering of dCMP. The former 05C:24.1 and 05C:31.1 course artwork
+placements used `phosphodiester-linkage.drawn.svg` and `dna-and-trna.drawn.svg`.
+
+### December 28, 2026 illustration revisions
+
+The older phosphodiester file now shows one Ferrum-rendered A-G dinucleotide with the entire
+C3&prime;-O-P-O-C5&prime; bridge highlighted. The expanded A-G-C exercise keeps the three phosphorus
+atoms in gold and identifies the two bridge oxygens on each linkage. A gold highlight marks
+the free hydroxyl for the end-labeling exercise. The older DNA/tRNA file now uses the same
+1BNA and 1EHZ schematic topology as the current comparison, with stronger base-pair
+marks and a leader to the amino-acid attachment point at the terminal A of 3&prime; CCA.
+
+The older base-attached sugar comparisons now depict adenosine and 2&prime;-deoxyadenosine in the
+same Ferrum stick projection, with C2&prime; marked in both. The deoxy variant uses the matched
+Ferrum coordinates and retains the stereochemistry from its own verified SMILES. The free
+pentose comparison uses the original Ferrum Haworth projections. The nucleoside identities
+are from [ChEBI 16335](https://www.ebi.ac.uk/chebi/CHEBI:16335) and
+[PubChem CID 13730](https://pubchem.ncbi.nlm.nih.gov/compound/13730). Ferrum
+26.12.0's Haworth command rejects the complete adenosine graph because the base contains
+aromatic bonds. Its standard molecular layout supports the full structures and their stereochemistry.
+
+The compact esterification panel uses glycerol, propanoic acid, glyceryl 1-monopropionate and
+water. The same terminal oxygen is highlighted in glycerol and in the ester.
+The archived general reaction panel also highlights the acid hydroxyl oxygen and the water
+oxygen. Propanoic acid is the short-chain example used to keep the reacting groups visible.
+The verified inputs are recorded in the [05C catalog](../chemistry/nucleic.yaml),
+[05D catalog](../chemistry/summary.yaml), and [LECT03 catalog](../../LECT03/chemistry/carbon.yaml).
+
+The 05D archived quiz drawings keep separate unlabeled choices for B (hydrocortisone acetate,
+PubChem 5744), E (tripalmitin, 11147), F (linoleic acid, 5280450), and G (propanoic acid,
+1032). Ferrum generates the chemistry from the [05D catalog](../chemistry/summary.yaml)
+and the [LECT04 tripalmitin entry](../../LECT04/chemistry/lipids.yaml). The explanatory
+`short-saturated-fatty-acid.drawn.svg` instead shows the carbon and hydrogen labels on
+propanoic acid so students can count both carbon-carbon single bonds. The historical
+`assets/lect05d-chap5_summary/draw_structures.py` and `molecule_structures.smi` record the
+older rendering workflow. The current figures come from [summary.py](../chemistry/summary.py).
+
+Regenerate the course graphics with Ferrum 26.12.0 from the repository root.
+
+```bash
+source source_me.sh && python3 -c 'from biol301.LECT05.chemistry.nucleic import lecture_figures; lecture_figures()'
+source source_me.sh && python3 -m biol301.LECT05.chemistry.summary
+```
+
+The six hand-finished 05C teaching schematics below are maintained directly in their editable
+SVGs under `assets/lect05c-nucleic/`. The Ferrum commands above regenerate the explicit
+chemistry. For these schematics, edit the linked SVG when changing a callout, connection,
+or crop. Each represents nucleotide units and pairing schematically.
+
+- [Antiparallel strand ends](assets/lect05c-nucleic/antiparallel-dna-correct.drawn.svg)
+  adapts the connected course duplex and retains the opposing arrows.
+  [Base-pair attachments](assets/lect05c-nucleic/base-pairs-attached.drawn.svg) uses that
+  same connected scaffold with an arrow-free crop for tracing the sugar-to-base joints.
+- [Antiparallel DNA](assets/lect05c-nucleic/antiparallel-dna.drawn.svg) shows five pairs
+  and the opposing 5&prime; to 3&prime; directions. The legend identifies the two or three hydrogen
+  bonds bridging each pair.
+- [DNA and tRNA](assets/lect05c-nucleic/dna-and-trna.drawn.svg) adapts the 1BNA/1EHZ
+  comparison with heavier pairing marks and a leader to the terminal A of the CCA tail.
+- [Strand-direction prompt](assets/lect05c-nucleic/strand-direction-prompt.drawn.svg)
+  carries the connected three-sugar course prompt.
+  [Strand direction](assets/lect05c-nucleic/strand-direction.drawn.svg) labels the free
+  hydroxyl and provides a key for tracing the A-G-C backbone.
 
 ## [lect05a-2027_biol301_announcements.djot](lect05a-2027_biol301_announcements.djot)
 
@@ -102,8 +159,9 @@ record](https://www.ebi.ac.uk/chebi/CHEBI:57566). The adjacent phospholipid illu
 The editable four-column nomenclature table preserves its facts. Synonyms are in
 teacher notes.
 
-The modified base comparison uses `modified-bases-ferrum.drawn.svg`. Native highlights
-mark methyl and hydroxymethyl groups on the four structures.
+The modified base comparison uses `modified-bases-ferrum.drawn.svg`. The `modified_base_comparison()`
+recipe draws the names at 27 units. Native highlights mark the C5 methyl and
+hydroxymethyl groups. [nucleic.py](../chemistry/nucleic.py)
 
 The retired Figure 3.31 came from [OpenStax, *Biology 2e*, Section 3.5](https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids)
 under CC BY-NC-SA 4.0.
@@ -144,9 +202,9 @@ to this figure.
 December 23 repair: `assets/lect05c-nucleic/strand-direction-connected.drawn.svg` adapts the
 original course `strand-direction-prompt.drawn.svg`, preserving the sugar orientation. It joins
 the two broken backbone connectors to the existing sugar bonds, connects the terminal 3' OH,
-and removes an extraneous dangling stroke at the first phosphate. Normalization reported no
-changes; rsvg renders were inspected. The diagram is a simplified teaching model, not a complete
-structural formula. The original remains available.
+and removes an extraneous dangling stroke at the first phosphate. In both editable versions,
+the Sugar label identifies each pentagon as a whole. The letter tiles and circles represent
+bases and phosphates. Edit the label placement in the two SVGs directly.
 
 ## [lect05d-chap5_summary.djot](lect05d-chap5_summary.djot)
 
@@ -223,15 +281,16 @@ and translation. The local copy is in the `biol301/old/cell_biology/` textbook c
 
 ## Objective check 05D
 
-- Physical slide 14 uses `trace-ester-oxygen.drawn.svg`, an original BIOL 301 drawing made for
-  this exercise. The archived 05D course PDF p. 11 and Bolsover et al. below supply concept
-  context. The two glycerol backbones share an orientation. A star follows one glycerol O to
-  the ester linkage. Students use the changed bonds to identify the fatty acid OH and the
-  glycerol H that supply water, then count three ester links and three water molecules for
-  complete esterification. Give 20 seconds to mark, 10 to explain or compare, 15 to reveal and
-  trace, and 5 to revise inside the tracer and bond segment. The notes assume no atom exchange
-  with the surroundings and distinguish this net condensation model from cellular acyl transfer.
-  In the later lipid cards, students look for three attachments to glycerol to identify E.
+- Physical slide 14 uses `trace-ester-oxygen-ferrum.drawn.svg`. Teal follows one terminal
+  glycerol oxygen into the ester linkage. In the practice packet, `trace-ester-oxygen.drawn.svg`
+  places a star above that oxygen in the reactant and gives students plain product structures
+  to trace it through. The archived 05D course PDF p. 11 and Bolsover et al. below supply concept
+  context. Students use the changed bonds to identify the fatty acid OH and the glycerol H that
+  supply water, then count three ester links and three water molecules for complete esterification.
+  Give 20 seconds to mark, 10 to explain or compare, 15 to reveal and trace, and 5 to revise inside
+  the tracer and bond segment. The notes assume no atom exchange with the surroundings and
+  distinguish this net condensation model from cellular acyl transfer. In the later lipid cards,
+  students look for three attachments to glycerol to identify E.
 - Physical slide 15 keeps the starch and cellulose choices with the C key. Students use the
   opposite orientations at C1 to recall and explain the chain shapes, fiber formation, and
   amylase specificity. Use 30 seconds to sketch, 15 to explain or compare, 20 to reveal and trace,

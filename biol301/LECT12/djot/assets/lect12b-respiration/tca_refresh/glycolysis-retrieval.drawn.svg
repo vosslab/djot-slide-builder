@@ -1,1 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650"><title>Glycolysis yield retrieval</title><desc>A student activity diagram shows glucose splitting into blank-count pyruvate products and asks for net ATP and NADH yields without revealing them.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="{teal}"/></marker></defs>{''.join(body)}</svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="895" height="297" viewBox="0 0 895 297" role="img" aria-labelledby="title description">
+<title id="title">Glycolysis yield retrieval</title><desc id="description">Six carbon marks represent one glucose. After glycolysis, each pyruvate has three carbon marks. The pyruvate count and the net ATP and NADH yields are left blank for students.</desc>
+<defs>
+<marker id="cycle-arrow" markerUnits="userSpaceOnUse" viewBox="0 0 12 14" markerWidth="12" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 1L12 7L0 13Z" fill="#00775f"/></marker>
+<marker id="output-arrow" markerUnits="userSpaceOnUse" viewBox="0 0 12 14" markerWidth="12" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 1L12 7L0 13Z" fill="#a13f18"/></marker>
+<circle id="carbon-marker" r="19" fill="#d9f1ed" stroke="#00775f" stroke-width="3"/>
+</defs>
+<g font-family="Atkinson Hyperlegible Next, Arial, Liberation Sans, sans-serif">
+<text x="450" y="38" fill="#41586a" font-size="25" font-weight="600" text-anchor="middle">Per glucose · One mark per carbon</text>
+<use xlink:href="#carbon-marker" x="67" y="123"/><use xlink:href="#carbon-marker" x="111" y="123"/><use xlink:href="#carbon-marker" x="155" y="123"/><use xlink:href="#carbon-marker" x="199" y="123"/><use xlink:href="#carbon-marker" x="243" y="123"/><use xlink:href="#carbon-marker" x="287" y="123"/>
+<path d="M45 154v6q0 9 10 9h241q10 0 10-9v-6" fill="none" stroke="#00775f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="176" y="208" fill="#193449" font-size="33" font-weight="800" text-anchor="middle">1 glucose</text>
+<path d="M343 123H498" fill="none" stroke="#00775f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cycle-arrow)"/>
+<text x="421" y="98" fill="#00775f" font-size="23" font-weight="800" text-anchor="middle">Glycolysis</text>
+<text x="573" y="134" fill="#193449" font-size="39" font-weight="800" text-anchor="middle">? ×</text>
+<use xlink:href="#carbon-marker" x="657" y="123"/><use xlink:href="#carbon-marker" x="701" y="123"/><use xlink:href="#carbon-marker" x="745" y="123"/>
+<path d="M635 154v6q0 9 10 9h111q10 0 10-9v-6" fill="none" stroke="#00775f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="701" y="208" fill="#193449" font-size="33" font-weight="800" text-anchor="middle">Pyruvate</text>
+<text x="544" y="273" fill="#193449" font-size="27" font-weight="600" text-anchor="start">Net ATP</text>
+<text x="733" y="273" fill="#193449" font-size="27" font-weight="600" text-anchor="start">NADH</text>
+<path d="M647 275H698M813 275H864" fill="none" stroke="#41586a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

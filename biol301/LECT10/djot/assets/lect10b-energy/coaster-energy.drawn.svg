@@ -1,12 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" role="img" aria-labelledby="title desc"><title id="title">Energy shifts through a roller coaster</title><desc id="desc">Four positions on a roller coaster are paired with qualitative potential and kinetic energy bars, not numerical measurements.</desc><defs>
-<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#087f8c"/></marker>
-<marker id="heat" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#b84731"/></marker>
-<style>text{font-family:Arial,sans-serif;fill:#192b3a}.label{font-size:30px;font-weight:700}.body{font-size:25px}.small{font-size:21px}.center{text-anchor:middle}.line{fill:none;stroke:#263746;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.flow{fill:none;stroke:#087f8c;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arr)}.heat{fill:none;stroke:#b84731;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#heat)}.teal{fill:#d8f0ee;stroke:#087f8c;stroke-width:4}.gold{fill:#fff0c9;stroke:#bd7312;stroke-width:4}.blue{fill:#e0eafa;stroke:#496f9d;stroke-width:4}.coral{fill:#ffe1d8;stroke:#b84731;stroke-width:4}</style>
-</defs>
-<path d="M45 250Q175 250 230 80Q280 250 390 250Q500 250 560 120Q625 250 715 250Q820 250 910 78" fill="none" stroke="#496f9d" stroke-width="12" stroke-linecap="round"/>
-<g fill="#bd7312" stroke="#263746" stroke-width="4"><circle cx="135" cy="231" r="12"/><circle cx="230" cy="80" r="12"/><circle cx="440" cy="237" r="12"/><circle cx="910" cy="78" r="12"/></g>
-<text class="small center" x="135" y="205">1</text><text class="small center" x="230" y="49">2</text><text class="small center" x="440" y="210">3</text><text class="small center" x="910" y="47">4</text>
-<text class="body" x="54" y="323">Potential</text><text class="body" x="54" y="374">Kinetic</text>
-<g fill="#496f9d"><rect x="200" y="300" width="120" height="22"/><rect x="380" y="270" width="120" height="52"/><rect x="560" y="300" width="120" height="22"/><rect x="740" y="270" width="120" height="52"/></g>
-<g fill="#087f8c"><rect x="200" y="326" width="120" height="52"/><rect x="380" y="356" width="120" height="22"/><rect x="560" y="326" width="120" height="52"/><rect x="740" y="356" width="120" height="22"/></g>
-<text class="small center" x="260" y="420">qualitative model</text><text class="small center" x="620" y="420">height and speed trade off</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="524" viewBox="0 0 960 524" role="img" aria-labelledby="title desc">
+  <title id="title">Energy shifts through a roller coaster</title>
+  <desc id="desc">Four points on a smooth coaster track are matched to fixed-total mechanical energy bars. Points 2 and 4 are equally high and have the same potential and kinetic contributions. Point 3 is lowest and has the most kinetic energy in this idealized model.</desc>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#183249">
+  <path d="M48 72H864" fill="none" stroke="#c5d6df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 8"/>
+  <g id="trestles" fill="none" stroke="#a9beca" stroke-width="3"
+     stroke-linecap="round" stroke-linejoin="round">
+    <path d="M270 99V300M346 99V300M277 151H339M277 226H339M270 306H346
+             M273 114L343 151L273 226L343 300M343 108L273 151L343 226L273 300"/>
+    <path d="M794 92V300M879 90V300M801 143H872M801 221H872M794 306H879
+             M797 104L876 143L797 221L876 300M876 102L797 143L876 221L797 300"/>
+  </g>
+  <g id="rail-bed" fill="none" stroke="#7194ad" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M31 247C81 248 147 239 180 216C221 187 239 72 312 72C389 72 384 260 559 260C726 260 701 72 839 72Q880 72 929 100" transform="translate(0 12)" stroke-width="3.4"/>
+    <path d="M46.43 249.00v10 M74.03 247.54v10 M102.12 244.17v10 M129.24 238.76v10 M153.95 231.19v10 M174.81 221.35v10 M191.69 206.92v10 M209.72 179.66v10 M227.41 146.89v10 M247.06 114.55v10 M270.98 88.56v10 M301.45 74.84v10 M332.90 79.26v10 M361.59 107.71v10 M388.33 151.16v10 M420.84 198.52v10 M466.85 238.71v10 M534.07 260.64v10 M603.70 256.74v10 M659.27 228.29v10 M698.17 184.84v10 M730.86 137.48v10 M767.81 97.29v10 M819.48 75.36v10 M847.28 74.28v10 M861.72 76.04v10 M876.63 79.42v10 M892.00 84.42v10 M907.83 91.04v10 M924.12 99.27v10" stroke-width="2.7"/>
+  </g>
+  <path d="M31 247C81 248 147 239 180 216C221 187 239 72 312 72C389 72 384 260 559 260C726 260 701 72 839 72Q880 72 929 100" fill="none" stroke="#2e628c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="coaster-car" transform="translate(402.654 170.106) rotate(56.032) scale(0.98613)" stroke-linecap="round" stroke-linejoin="round">
+    <g id="running-gear" fill="#1c3447" stroke="#1c3447" stroke-width="2.3">
+      <path d="M-37 -15H35L29 -8H-30Z"/>
+      <circle cx="-29" cy="-9" r="5.8"/>
+      <circle cx="29" cy="-9" r="5.8"/>
+      <path d="M-29 -9h.01M29 -9h.01" stroke="#b8c9d0" stroke-width="3.1"/>
+    </g>
+    <path id="far-rim" d="M-42 -19L-46 -36Q-45 -40 -39 -40H-33L-30 -28H-10
+           L-9 -39Q-9 -43 -4 -43H3L5 -28H25L28 -41Q37 -44 42 -37L45 -30
+           L34 -17Z" fill="#7b352a" stroke="#693225" stroke-width="2.2"/>
+    <g id="riders" stroke="#20394b" stroke-width="2.2">
+      <path d="M-34 -25Q-37 -36 -33 -44Q-27 -48 -22 -43L-18 -36L-12 -37
+               L-11 -33L-20 -31L-25 -36L-24 -25Z" fill="#26766f"/>
+      <path d="M-1 -25Q-4 -37 0 -45Q6 -49 11 -44L16 -37H23L24 -33
+               L14 -32L9 -37L9 -25Z" fill="#416e96"/>
+      <circle cx="-28.5" cy="-50.5" r="5.9" fill="#edb881"/>
+      <circle cx="5.5" cy="-51.5" r="5.9" fill="#d79a64"/>
+      <path d="M-34 -51Q-32 -59 -25 -55L-23 -52M0 -51Q1 -60 9 -56L11 -53"
+            fill="none" stroke-width="2.8"/>
+    </g>
+    <path id="car-shell" d="M-42 -21L-46 -35Q-46 -38 -41 -38H-38L-33 -27H-13
+           L-11 -34Q-10 -37 -6 -37H-4L0 -27H23L28 -36Q34 -40 43 -35
+           Q46 -32 44 -28L40 -19Q38 -14 32 -14H-34Q-40 -14 -42 -21Z"
+          fill="#ad4b35" stroke="#693225" stroke-width="2.2"/>
+    <path d="M-35 -21H31Q35 -21 37 -24" fill="none" stroke="#f4c889" stroke-width="2.7"/>
+    <path d="M-19 -28L-15 -35H-12M15 -28L18 -35H22" fill="none"
+          stroke="#223849" stroke-width="2.7"/>
+  </g>
+  <path d="M37 323H923" fill="none" stroke="#c5d6df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="180" cy="216" r="10" fill="#faecd4" stroke="#985709" stroke-width="3"/>
+  <text x="180" y="186" font-size="27" font-weight="700" text-anchor="middle" fill="#183249">1</text>
+  <text x="136" y="365" font-size="27" font-weight="700" text-anchor="middle" fill="#183249">1</text>
+  <rect x="46" y="381" width="64.5" height="24" rx="0" fill="#2e628c" stroke="none" stroke-width="2"/>
+  <rect x="110.5" y="381" width="115.5" height="24" rx="0" fill="#087a76" stroke="none" stroke-width="2"/>
+  <path d="M110.5 380v26" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="312" cy="72" r="10" fill="#faecd4" stroke="#985709" stroke-width="3"/>
+  <text x="312" y="43" font-size="27" font-weight="700" text-anchor="middle" fill="#183249">2</text>
+  <text x="359" y="365" font-size="27" font-weight="700" text-anchor="middle" fill="#183249">2</text>
+  <rect x="269" y="381" width="153.8" height="24" rx="0" fill="#2e628c" stroke="none" stroke-width="2"/>
+  <rect x="422.8" y="381" width="26.19999999999999" height="24" rx="0" fill="#087a76" stroke="none" stroke-width="2"/>
+  <path d="M422.8 380v26" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="559" cy="260" r="10" fill="#faecd4" stroke="#985709" stroke-width="3"/>
+  <text x="559" y="302" font-size="27" font-weight="700" text-anchor="middle" fill="#183249">3</text>
+  <text x="582" y="365" font-size="27" font-weight="700" text-anchor="middle" fill="#183249">3</text>
+  <rect x="492" y="381" width="37.2" height="24" rx="0" fill="#2e628c" stroke="none" stroke-width="2"/>
+  <rect x="529.2" y="381" width="142.8" height="24" rx="0" fill="#087a76" stroke="none" stroke-width="2"/>
+  <path d="M529.2 380v26" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="839" cy="72" r="10" fill="#faecd4" stroke="#985709" stroke-width="3"/>
+  <text x="839" y="43" font-size="27" font-weight="700" text-anchor="middle" fill="#183249">4</text>
+  <text x="805" y="365" font-size="27" font-weight="700" text-anchor="middle" fill="#183249">4</text>
+  <rect x="715" y="381" width="153.8" height="24" rx="0" fill="#2e628c" stroke="none" stroke-width="2"/>
+  <rect x="868.8" y="381" width="26.19999999999999" height="24" rx="0" fill="#087a76" stroke="none" stroke-width="2"/>
+  <path d="M868.8 380v26" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="164" y="447" width="25" height="22" rx="0" fill="#2e628c" stroke="none" stroke-width="2"/>
+  <text x="201" y="467" font-size="27" font-weight="700" text-anchor="start" fill="#183249">Gravitational potential</text>
+  <rect x="585" y="447" width="25" height="22" rx="0" fill="#087a76" stroke="none" stroke-width="2"/>
+  <text x="622" y="467" font-size="27" font-weight="700" text-anchor="start" fill="#183249">Kinetic</text>
+  <text x="480" y="505" font-size="24" font-weight="400" text-anchor="middle" fill="#556a7c">Qualitative model with negligible friction</text>
+</g>
+</svg>

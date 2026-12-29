@@ -854,13 +854,17 @@ Carbon and silicon each have four outer electrons. Carbon's four are in its seco
 # Reading A Nuclide Chart
 @left
 
-![Chart plots neutron number against proton number and marks stable nuclides along a rising band; diagonal guides indicate mass number.](assets/lect02b-ch02-elements/nuclide-stability-guide.drawn.svg)
+![Stable nuclides from NUBASE2026 form a band on a chart of neutron number versus proton number. The band rises above the dashed line where the counts are equal. Downward-sloping guides mark equal mass numbers. Argon-40 and calcium-40 share one guide. Lead-208 has 126 neutrons (N) and 82 protons (Z).](assets/lect02b-ch02-elements/nuclide-stability-guide.drawn.svg)
 
 @right
 
 - The Segre&#768; chart plots neutron number N against proton number Z.
 - Diagonal guides show mass number A.
 - Heavier stable nuclei tend to have higher neutron-to-proton ratios.
+
+@citation
+
+[Kondev et al., NUBASE2026 evaluation, Chin. Phys. C 50, 120001 (2026)](https://doi.org/10.1088/1674-1137/aebced)
 
 === layout: subsection
 
@@ -1087,7 +1091,7 @@ Structural formula rendered with Ferrum.
 
 @image
 
-![Four rows compare hydrogen, oxygen, water, and methane as formulas, electron distributions, Lewis and structural formulas, and space-filling models; Space-filling sizes are schematic; models emphasize different features of the same atoms and bonds.](assets/lect02b-ch02-elements/molecular-representations.drawn.svg)
+![Four rows compare hydrogen, oxygen, water, and methane as molecular formulas, diagrams of shared electrons, structural formulas, and schematic space-filling models. Two electron dots sit between the hydrogen atoms and four between the oxygen atoms. Water's bond angle is labeled 104.5 degrees.](assets/lect02b-ch02-elements/molecular-representations.drawn.svg)
 
 @caption
 

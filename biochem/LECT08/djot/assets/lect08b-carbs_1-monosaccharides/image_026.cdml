@@ -8,9 +8,10 @@
     <ftext>3-Ketohexoses</ftext>
   </text>
   <molecule id="782-1">
-    <compact-group id="782-1-ch2oh-1" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="270">
+    <atom id="782-1-ch2oh-1" name="C" explicit_hydrogens="2" hydrogens="on">
       <point x="190.0" y="160.0" />
-    </compact-group>
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
     <atom id="782-1-c2" name="C" show="yes">
       <point x="190.0" y="237.0" z="0" />
     </atom>
@@ -23,9 +24,10 @@
     <atom id="782-1-c5" name="C" show="yes">
       <point x="190.0" y="468.0" z="0" />
     </atom>
-    <compact-group id="782-1-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+    <atom id="782-1-ch2oh-6" name="C" explicit_hydrogens="2" hydrogens="on">
       <point x="190.0" y="545.0" />
-    </compact-group>
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
     <atom id="782-1-o-carbonyl" name="O" show="yes">
       <point x="272.0" y="314.0" z="0" />
       <font family="Atkinson Hyperlegible Next" size="38" color="#372C78" />
@@ -61,11 +63,22 @@
     <bond id="782-1-b9" start="782-1-c4" end="782-1-h4" type="n1" />
     <bond id="782-1-b10" start="782-1-c5" end="782-1-o5" type="n1" />
     <bond id="782-1-b11" start="782-1-c5" end="782-1-h5" type="n1" />
+    <atom id="782-1-ch2oh-1-oxygen" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="272.0" y="160.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="782-1-ch2oh-1-condensed" start="782-1-ch2oh-1" end="782-1-ch2oh-1-oxygen" type="n1" condensed="hydroxymethyl" />
+    <atom id="782-1-ch2oh-6-oxygen" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="272.0" y="545.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="782-1-ch2oh-6-condensed" start="782-1-ch2oh-6" end="782-1-ch2oh-6-oxygen" type="n1" condensed="hydroxymethyl" />
   </molecule>
   <molecule id="782-2">
-    <compact-group id="782-2-ch2oh-1" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="270">
+    <atom id="782-2-ch2oh-1" name="C" explicit_hydrogens="2" hydrogens="on">
       <point x="520.0" y="160.0" />
-    </compact-group>
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
     <atom id="782-2-c2" name="C" show="yes">
       <point x="520.0" y="237.0" z="0" />
     </atom>
@@ -78,9 +91,10 @@
     <atom id="782-2-c5" name="C" show="yes">
       <point x="520.0" y="468.0" z="0" />
     </atom>
-    <compact-group id="782-2-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+    <atom id="782-2-ch2oh-6" name="C" explicit_hydrogens="2" hydrogens="on">
       <point x="520.0" y="545.0" />
-    </compact-group>
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
     <atom id="782-2-o-carbonyl" name="O" show="yes">
       <point x="602.0" y="314.0" z="0" />
       <font family="Atkinson Hyperlegible Next" size="38" color="#372C78" />
@@ -116,11 +130,22 @@
     <bond id="782-2-b9" start="782-2-c4" end="782-2-h4" type="n1" />
     <bond id="782-2-b10" start="782-2-c5" end="782-2-o5" type="n1" />
     <bond id="782-2-b11" start="782-2-c5" end="782-2-h5" type="n1" />
+    <atom id="782-2-ch2oh-1-oxygen" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="602.0" y="160.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="782-2-ch2oh-1-condensed" start="782-2-ch2oh-1" end="782-2-ch2oh-1-oxygen" type="n1" condensed="hydroxymethyl" />
+    <atom id="782-2-ch2oh-6-oxygen" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="602.0" y="545.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="782-2-ch2oh-6-condensed" start="782-2-ch2oh-6" end="782-2-ch2oh-6-oxygen" type="n1" condensed="hydroxymethyl" />
   </molecule>
   <molecule id="782-3">
-    <compact-group id="782-3-ch2oh-1" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="270">
+    <atom id="782-3-ch2oh-1" name="C" explicit_hydrogens="2" hydrogens="on">
       <point x="850.0" y="160.0" />
-    </compact-group>
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
     <atom id="782-3-c2" name="C" show="yes">
       <point x="850.0" y="237.0" z="0" />
     </atom>
@@ -133,9 +158,10 @@
     <atom id="782-3-c5" name="C" show="yes">
       <point x="850.0" y="468.0" z="0" />
     </atom>
-    <compact-group id="782-3-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+    <atom id="782-3-ch2oh-6" name="C" explicit_hydrogens="2" hydrogens="on">
       <point x="850.0" y="545.0" />
-    </compact-group>
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
     <atom id="782-3-o-carbonyl" name="O" show="yes">
       <point x="932.0" y="314.0" z="0" />
       <font family="Atkinson Hyperlegible Next" size="38" color="#372C78" />
@@ -171,11 +197,22 @@
     <bond id="782-3-b9" start="782-3-c4" end="782-3-h4" type="n1" />
     <bond id="782-3-b10" start="782-3-c5" end="782-3-o5" type="n1" />
     <bond id="782-3-b11" start="782-3-c5" end="782-3-h5" type="n1" />
+    <atom id="782-3-ch2oh-1-oxygen" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="932.0" y="160.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="782-3-ch2oh-1-condensed" start="782-3-ch2oh-1" end="782-3-ch2oh-1-oxygen" type="n1" condensed="hydroxymethyl" />
+    <atom id="782-3-ch2oh-6-oxygen" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="932.0" y="545.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="782-3-ch2oh-6-condensed" start="782-3-ch2oh-6" end="782-3-ch2oh-6-oxygen" type="n1" condensed="hydroxymethyl" />
   </molecule>
   <molecule id="782-4">
-    <compact-group id="782-4-ch2oh-1" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="270">
+    <atom id="782-4-ch2oh-1" name="C" explicit_hydrogens="2" hydrogens="on">
       <point x="1180.0" y="160.0" />
-    </compact-group>
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
     <atom id="782-4-c2" name="C" show="yes">
       <point x="1180.0" y="237.0" z="0" />
     </atom>
@@ -188,9 +225,10 @@
     <atom id="782-4-c5" name="C" show="yes">
       <point x="1180.0" y="468.0" z="0" />
     </atom>
-    <compact-group id="782-4-ch2oh-6" version="1" catalog-key="hydroxymethyl" attachment-index="0" orientation-degrees="90">
+    <atom id="782-4-ch2oh-6" name="C" explicit_hydrogens="2" hydrogens="on">
       <point x="1180.0" y="545.0" />
-    </compact-group>
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
     <atom id="782-4-o-carbonyl" name="O" show="yes">
       <point x="1262.0" y="314.0" z="0" />
       <font family="Atkinson Hyperlegible Next" size="38" color="#372C78" />
@@ -226,5 +264,15 @@
     <bond id="782-4-b9" start="782-4-c4" end="782-4-h4" type="n1" />
     <bond id="782-4-b10" start="782-4-c5" end="782-4-o5" type="n1" />
     <bond id="782-4-b11" start="782-4-c5" end="782-4-h5" type="n1" />
+    <atom id="782-4-ch2oh-1-oxygen" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="1262.0" y="160.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="782-4-ch2oh-1-condensed" start="782-4-ch2oh-1" end="782-4-ch2oh-1-oxygen" type="n1" condensed="hydroxymethyl" />
+    <atom id="782-4-ch2oh-6-oxygen" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="1262.0" y="545.0" z="0" />
+      <font family="Atkinson Hyperlegible Next" size="34" color="#111111" />
+    </atom>
+    <bond id="782-4-ch2oh-6-condensed" start="782-4-ch2oh-6" end="782-4-ch2oh-6-oxygen" type="n1" condensed="hydroxymethyl" />
   </molecule>
 </cdml>

@@ -1,38 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1042" height="209" viewBox="2 21 1042 209" role="img" aria-labelledby="title description">
-  <title id="title">Catalytic and allosteric ATP binding on phosphofructokinase</title>
-  <desc id="description">At the catalytic site, ATP transfers a phosphate to fructose 6-phosphate.
-    At high ATP levels, ATP also binds to a separate allosteric pocket. The dashed arrow shows
-    that this binding reduces the enzyme's affinity for fructose 6-phosphate.</desc>
-  <g id="enzyme" fill="#CCE6FF" stroke="#003366" stroke-width="3.5" stroke-linejoin="round">
-    <path d="M402 52 C370 53 349 64 338 88 C323 122 334 163 361 188
-             C386 212 424 221 472 216 C519 211 560 221 606 213
-             C649 208 685 193 705 175 L699 153 H643 V105 H701
-             C713 90 704 71 685 57 C656 36 620 37 600 43
-             L596 107 H407 Z"/>
-  </g>
-  <g font-family="Atkinson Hyperlegible Next" fill="#333333">
-    <g id="catalytic-site">
-      <text x="12" y="57" font-size="34" font-weight="700" fill="#003366">Catalytic site</text>
-      <text x="12" y="99" font-size="27">ATP donates phosphate</text>
-      <text x="12" y="132" font-size="27">to fructose 6-phosphate</text>
-      <path d="M232 51 H400" fill="none" stroke="#003366" stroke-width="2.5"/>
-      <circle cx="401" cy="51" r="4" fill="#003366"/>
-      <rect x="414" y="60" width="66" height="38" rx="9" fill="#FFECCC" stroke="#935D00" stroke-width="3"/>
-      <text x="447" y="88" text-anchor="middle" fill="#603C00" font-size="26" font-weight="700">ATP</text>
-      <path d="M487 79 H513 M505 72 L513 79 L505 86" fill="none" stroke="#00775F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-      <rect x="521" y="60" width="66" height="38" rx="3" fill="#CCFFF5" stroke="#00775F" stroke-width="3"/>
-      <text x="554" y="88" text-anchor="middle" fill="#004D3E" font-size="26" font-weight="700">F6P</text>
-    </g>
-    <g id="allosteric-site">
-      <text x="758" y="91" font-size="34" font-weight="700" fill="#660000">Allosteric site</text>
-      <text x="758" y="131" font-size="27">Excess ATP binds</text>
-      <text x="758" y="169" font-size="27">Sugar binds less tightly</text>
-      <path d="M750 122 H725" fill="none" stroke="#660000" stroke-width="2.5"/>
-      <rect x="649" y="110" width="66" height="38" rx="9" fill="#FFECCC" stroke="#935D00" stroke-width="3"/>
-      <text x="682" y="138" text-anchor="middle" fill="#603C00" font-size="26" font-weight="700">ATP</text>
-      <path d="M635 132 C600 165 571 160 555 118" fill="none" stroke="#660000" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
-      <path d="M553 122 L552 113 L560 119" fill="none" stroke="#660000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <text x="463" y="177" font-size="43" font-weight="700" text-anchor="middle" fill="#003366">PFK</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1059" height="212" viewBox="0 0 1059 212" role="img" aria-labelledby="title desc" font-family="Atkinson Hyperlegible Next, sans-serif">
+<title id="title">Two roles for ATP at phosphofructokinase</title>
+<desc id="desc">In this schematic model, catalytic ATP and fructose 6-phosphate sit in adjacent pockets. Excess ATP occupies a separate allosteric pocket and weakens sugar binding.</desc>
+
+<g transform="translate(383 12) scale(1.0)"><path d="M3 87C6 52 37 27 69 29H102V54L122 72L143 53V29L169 29V60L190 74L214 63L226 29C259 18 308 44 313 77L287 100L308 123C313 150 286 176 249 181Q183 198 128 183Q67 190 30 163C3 143 -4 113 3 87Z" stroke="#043e62" stroke-width="4" fill="#b7deeb" stroke-linejoin="round" stroke-linecap="round" /><path d="M18 98Q22 62 59 51 M30 143Q57 170 107 168 M237 47Q265 44 287 68" stroke="#e5f6fa" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round" /><path d="M102 54L119 38L143 53L122 72Z" stroke="#935d00" stroke-width="3" fill="#ffce79" stroke-linejoin="round" stroke-linecap="round" /><path d="M169 60L186 36L213 43L214 63L190 74Z" stroke="#00775f" stroke-width="3" fill="#9bdecf" stroke-linejoin="round" stroke-linecap="round" /><path d="M287 100L310 77L332 100L309 123Z" stroke="#935d00" stroke-width="3" fill="#ffce79" stroke-linejoin="round" stroke-linecap="round" /></g><text x="535" y="143" font-size="33" fill="#18324b" font-weight="600" text-anchor="middle">PFK</text><text x="506" y="36" font-size="23" fill="#935d00" font-weight="600" text-anchor="middle">ATP</text><text x="573" y="36" font-size="23" fill="#00775f" font-weight="600" text-anchor="middle">F6P</text><text x="693" y="117" font-size="14" fill="#6f4600" font-weight="600" text-anchor="middle">ATP</text><text x="178" y="68" font-size="31" fill="#076dad" font-weight="600" text-anchor="middle">Catalytic site</text><path d="M294 66L485 66" stroke="#076dad" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" /><text x="176" y="108" font-size="22" fill="#18324b" font-weight="600" text-anchor="middle">ATP donates phosphate</text><text x="176" y="137" font-size="22" fill="#18324b" font-weight="600" text-anchor="middle">to fructose 6-phosphate</text><text x="873" y="68" font-size="31" fill="#a33139" font-weight="600" text-anchor="middle">Allosteric site</text><path d="M765 70L716 102" stroke="#a33139" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" /><text x="876" y="108" font-size="22" fill="#18324b" font-weight="600" text-anchor="middle">Excess ATP binds</text><text x="876" y="137" font-size="22" fill="#18324b" font-weight="600" text-anchor="middle">Sugar binds less tightly</text><path d="M675 118Q625 156 582 93" stroke="#a33139" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/><path d="M582 93L596 98L587 107Z" stroke="none" stroke-width="0" fill="#a33139" stroke-linejoin="round" stroke-linecap="round" />
 </svg>

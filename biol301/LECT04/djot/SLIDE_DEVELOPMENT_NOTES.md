@@ -216,6 +216,11 @@ In `assets/lect04e-protein/`, `alpha-carbon-focus.drawn.svg` is an original cour
 a generalized amino acid. A red ring identifies the central carbon. The SVG contains its own
 vector drawing and text. The separate *Locate the Shared Parts* slide uses OpenStax Figure 3.22.
 
+The [amino acid recipe](../chemistry/amino.py) builds `amino-nonpolar.drawn.svg` for 04E
+slide 35 at a common bond scale with larger native atom labels. The `aa-gly` entry gives
+zwitterionic glycine. The expanded drawing shows NH<sub>3</sub><sup>+</sup> and both
+alpha-carbon H atoms. [amino.yaml](../chemistry/amino.yaml)
+
 The deposited coordinates cited below are CC0 1.0 under the [RCSB PDB usage policy](https://www.rcsb.org/pages/usage-policy).
 The images are course-created renderings. RCSB's [citation policy](https://www.rcsb.org/pages/policies)
 gives credit guidance for renders made with PDB data.
@@ -351,6 +356,12 @@ the first double bond is between C3 and C4. The carboxyl end remains indicated.
 OpenStax Biology 2e section 3.3 supports the orientation and numbering. Compare the
 archived lecture PDF pages 25 and 27 and the frozen/current render in
 `_temp/recording/assembled/0206/`. 09B reuses `bilayer-clear.drawn.svg` from 04D.
+
+The archived `omega3-end-labels.drawn.svg` comes from the `fatty_acids()` recipe in
+[lipids.py](../chemistry/lipids.py). It uses Ferrum's alpha-linolenic acid structure with
+larger C1-C4 callouts at the methyl end. The module's `quiz()` recipe uses tricaprylin
+(PubChem CID 10850) for `quiz-E-triacylglycerol.drawn.svg` on 04D slides 20 and 21. Its larger
+native oxygen labels keep all three ester connections visible. [lipids.yaml](../chemistry/lipids.yaml)
 
 ### Quaternary motion adoption (December 23, 2026)
 

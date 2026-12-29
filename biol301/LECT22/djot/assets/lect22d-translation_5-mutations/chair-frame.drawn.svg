@@ -1,10 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
-  <title id="title">Frameshift sequence and fanciful toy model</title><desc id="desc">The first two observed amino acids match the reference. A dashed field marks the changed downstream region without specifying its sequence. A friendly yellow duck is a fanciful analogy.</desc>
-  <defs><linearGradient id="duck" x2=".8" y2="1"><stop stop-color="#ffe26a"/><stop offset="1" stop-color="#e9a91d"/></linearGradient><filter id="soft" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="7"/></filter></defs>
-  <rect width="900" height="395" fill="#fff"/><g font-family="sans-serif" fill="#17324a"><text x="38" y="52" font-size="30" font-weight="700">Sequence evidence</text><text x="575" y="52" font-size="30" font-weight="700">Toy model</text><text x="38" y="151" font-size="27" font-weight="650">Reference</text><text x="38" y="272" font-size="27" font-weight="650">Observed</text></g><path d="M535 80V345" stroke="#cbd5dc" stroke-width="2"/>
-  <g font-family="sans-serif" font-size="27" font-weight="700" text-anchor="middle" stroke="#fff" stroke-width="4"><g><rect x="155" y="105" width="78" height="65" rx="20" fill="#5a8fb8"/><text x="194" y="147" fill="#fff" stroke="none">Met</text><rect x="243" y="105" width="78" height="65" rx="20" fill="#5e9d86"/><text x="282" y="147" fill="#fff" stroke="none">Gly</text><rect x="331" y="105" width="78" height="65" rx="20" fill="#d29a4e"/><text x="370" y="147" fill="#fff" stroke="none">Ser</text><rect x="419" y="105" width="78" height="65" rx="20" fill="#8b78ad"/><text x="458" y="147" fill="#fff" stroke="none">Trp</text></g><g><rect x="155" y="224" width="78" height="65" rx="20" fill="#5a8fb8"/><text x="194" y="266" fill="#fff" stroke="none">Met</text><rect x="243" y="224" width="78" height="65" rx="20" fill="#5e9d86"/><text x="282" y="266" fill="#fff" stroke="none">Gly</text></g></g>
-  <rect x="331" y="224" width="166" height="65" rx="18" fill="#fff9e8" stroke="#bd7d35" stroke-width="4" stroke-dasharray="10 7"/><text x="414" y="266" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#835520">different</text>
+  <title id="title">Frameshift sequence and fanciful toy model</title><desc id="desc">The first two observed amino acids match the reference. A dashed field marks the changed downstream region without specifying its sequence. A friendly yellow rubber duck is a fanciful analogy.</desc>
+  <defs><linearGradient id="duck" x1="0" y1="0" x2=".63" y2="1"><stop stop-color="#ffeb7e"/><stop offset=".52" stop-color="#ffda4d"/><stop offset="1" stop-color="#e9a91d"/></linearGradient><linearGradient id="duck-bill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffab59"/><stop offset="1" stop-color="#ee7e35"/></linearGradient><filter id="soft" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="7"/></filter></defs>
+  <g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#17324a"><text x="38" y="52" font-size="30" font-weight="700">Sequence evidence</text><text x="575" y="52" font-size="30" font-weight="700">Toy model</text><text x="38" y="151" font-size="27" font-weight="600">Ref.</text><text x="38" y="272" font-size="27" font-weight="600">Variant</text></g><path d="M535 80V345" stroke="#cbd5dc" stroke-width="2"/>
+  <g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" stroke="#fff" stroke-width="4"><g><rect x="155" y="105" width="78" height="65" rx="20" fill="#5a8fb8"/><text x="194" y="147" fill="#000000" stroke="none">Met</text><rect x="243" y="105" width="78" height="65" rx="20" fill="#5e9d86"/><text x="282" y="147" fill="#000000" stroke="none">Gly</text><rect x="331" y="105" width="78" height="65" rx="20" fill="#d29a4e"/><text x="370" y="147" fill="#000000" stroke="none">Ser</text><rect x="419" y="105" width="78" height="65" rx="20" fill="#8b78ad"/><text x="458" y="147" fill="#000000" stroke="none">Trp</text></g><g><rect x="155" y="224" width="78" height="65" rx="20" fill="#5a8fb8"/><text x="194" y="266" fill="#000000" stroke="none">Met</text><rect x="243" y="224" width="78" height="65" rx="20" fill="#5e9d86"/><text x="282" y="266" fill="#000000" stroke="none">Gly</text></g></g>
+  <rect x="331" y="224" width="166" height="65" rx="18" fill="#fff9e8" stroke="#bd7d35" stroke-width="4" stroke-dasharray="10 7"/><text x="414" y="266" text-anchor="middle" font-family="Atkinson Hyperlegible Next, Arial, sans-serif" font-size="27" font-weight="700" fill="#835520">different</text>
   <ellipse cx="730" cy="350" rx="125" ry="17" fill="#213c4a" opacity=".14" filter="url(#soft)"/>
-  <g stroke="#9b6917" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M647 287C644 250 668 213 705 209C737 181 788 198 799 229C835 238 846 270 830 301C811 334 762 343 714 332C680 328 654 313 647 287Z" fill="url(#duck)"/><path d="M718 277C737 239 772 241 791 276C774 298 746 307 718 300Z" fill="#f2c438"/><path d="M665 257C641 250 628 258 622 270C636 282 652 284 668 277Z" fill="#ee7e35"/><path d="M682 327L681 344M729 333L729 348" fill="none" stroke-width="7"/><path d="M670 347L687 347M718 351L738 351" fill="none" stroke="#e8892b" stroke-width="7"/><circle cx="682" cy="239" r="13" fill="#fff"/><circle cx="685" cy="240" r="6" fill="#233641" stroke="none"/><path d="M688 307Q710 319 728 307" fill="none" stroke="#b77912" stroke-width="3"/></g>
-  <text x="838" y="198" fill="#17324a" font-family="sans-serif" font-size="36" font-weight="700">?</text>
+  <g id="rubber-duck" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M651 233
+      C651 203 673 180 703 180 C733 180 752 201 752 226
+      C752 244 746 255 739 261 C736 264 736 267 742 268 C760 269 775 277 792 270
+      C808 264 818 252 825 249 C832 246 835 256 835 269
+      C835 306 822 333 791 344 C768 352 706 352 682 346
+      C655 339 640 324 638 305 C636 286 645 273 656 262
+      C652 254 650 244 651 233Z" fill="url(#duck)" stroke="#9b6917" stroke-width="5"/>
+    <path d="M661 219 C669 199 686 189 704 190 C682 195 671 207 666 224
+      C664 229 659 225 661 219Z" fill="#fff6bd" fill-opacity=".82"/>
+    <path d="M789 278 Q811 273 824 258" fill="none" stroke="#fff1a0" stroke-width="3.5"/>
+    <path d="M725 283 C742 274 764 286 780 286 C788 286 794 284 800 282
+      C793 303 769 320 744 320 C728 320 715 313 715 302 C715 294 718 288 725 283Z"
+      fill="#f7c53d" stroke="#c98c17" stroke-width="3.5"/>
+    <path d="M725 298 C729 285 746 286 761 290" fill="none"
+      stroke="#ffe99a" stroke-width="3.5"/>
+    <path d="M659 327 C683 346 749 347 782 339" fill="none"
+      stroke="#b97f16" stroke-opacity=".46" stroke-width="2.5"/>
+    <ellipse cx="677" cy="222" rx="13" ry="16" fill="#fff9ef" stroke="#9b6917" stroke-width="2.8"/>
+    <ellipse cx="674" cy="223" rx="7.4" ry="10.4" fill="#233641"/>
+    <circle cx="672" cy="219" r="2.7" fill="#fff"/>
+    <path d="M613 257 C607 264 614 273 626 277 C646 283 661 279 671 273
+      C675 270 672 267 670 266 C658 262 644 257 613 257Z"
+      fill="#dd6829" stroke="#a34f1e" stroke-width="3.8"/>
+    <path d="M655 237 C643 243 634 249 620 248 C612 247 606 249 606 254
+      C605 261 615 267 629 270 C647 274 666 269 676 260
+      C680 255 676 249 671 245 C666 240 660 235 655 237Z"
+      fill="url(#duck-bill)" stroke="#a34f1e" stroke-width="4"/>
+    <path d="M615 253 C629 256 640 251 646 248" fill="none"
+      stroke="#ffc486" stroke-width="3"/>
+  </g>
+  <text x="838" y="198" fill="#17324a" font-family="Atkinson Hyperlegible Next, Arial, sans-serif" font-size="36" font-weight="700">?</text>
 </svg>

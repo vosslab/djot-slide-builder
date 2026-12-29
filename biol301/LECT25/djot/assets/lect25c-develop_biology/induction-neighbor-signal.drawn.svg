@@ -16,7 +16,7 @@
 <path d="M150 243 V247 M143 260 l-8 12 M136 287 l7 11 M148 315 L148 346" fill="none" stroke="#00775F" stroke-width="3"/>
 <path d="M142 344 L148 355 154 344 Z" fill="#00775F" stroke="none" stroke-width="0"/>
 <path d="M159 367 Q168 373 165 379 Q161 386 171 390 Q179 395 175 400" fill="none" stroke="#00775F" stroke-width="3.4"/>
-<text x="150" y="424" fill="#00775F" font-size="26" font-weight="700" text-anchor="middle">Gene on</text>
+<text x="150" y="424" fill="#005f4c" font-size="26" font-weight="700" text-anchor="middle">Gene on</text>
 </g>
 <g id="unexposed-receiver">
 <path d="M304 287 Q307 238 346 229 Q412 214 477 229 Q518 239 523 287 V410 Q519 456 473 465 Q412 479 350 465 Q303 456 304 409 Z" fill="#CEEBFD" stroke="#043E62" stroke-width="3.7"/>
@@ -33,15 +33,15 @@
 <text x="35" y="183" fill="#460A5C" font-size="23" font-weight="700" text-anchor="start">Signal</text>
 <path d="M113 176 H134 L148 181" fill="none" stroke="#666666" stroke-width="2"/>
 <circle cx="148" cy="181" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
-<text x="266" y="212" fill="#00775F" font-size="23" font-weight="700" text-anchor="start">Receptor</text>
+<text x="266" y="212" fill="#005f4c" font-size="23" font-weight="700" text-anchor="start">Receptor</text>
 <path d="M257 208 H179 L161 217" fill="none" stroke="#666666" stroke-width="2"/>
 <circle cx="161" cy="217" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
 <path d="M373 208 H383 L401 217" fill="none" stroke="#666666" stroke-width="2"/>
 <circle cx="401" cy="217" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
-<text x="171" y="281" fill="#00775F" font-size="22" font-weight="700" text-anchor="start">Relay</text>
+<text x="171" y="281" fill="#005f4c" font-size="22" font-weight="700" text-anchor="start">Relay</text>
 <path d="M163 277 H142" fill="none" stroke="#666666" stroke-width="2"/>
 <circle cx="142" cy="277" r="3.5" fill="#666666" stroke="none" stroke-width="3"/>
-<text x="150" y="502" fill="#00775F" font-size="25" font-weight="700" text-anchor="middle">Signal received</text>
+<text x="150" y="502" fill="#005f4c" font-size="25" font-weight="700" text-anchor="middle">Signal received</text>
 <text x="412" y="502" fill="#043E62" font-size="25" font-weight="700" text-anchor="middle">Signal absent</text>
 </g>
 </svg>

@@ -170,10 +170,11 @@
   before the fork. Each GAP then yields two ATP. The drawing uses no external artwork.
 - [Carbon oxidation](assets/lect11c-glycolysis/carbon-oxidation.drawn.svg) is an original BIOL 301
   drawing on source slides 41, 45, 47, and 49. It compares carbon oxidation numbers from methane
-  to carbon dioxide with molecular structures at each position. [Glycolysis net yield](assets/lect11c-glycolysis/glycolysis-net-yield.drawn.svg)
+  to carbon dioxide with molecular structures at each position. Source slide 16C19 uses a wider
+  layout with the same five structures and larger bond-count labels.
+  [Glycolysis net yield](assets/lect11c-glycolysis/glycolysis-net-yield.drawn.svg)
   is an original BIOL 301 drawing on source slides 9, 57, 60, and 93. It tracks carbon through
-  the split and accounts for ATP, NADH, and pyruvate per glucose. Identical copies appear on
-  16C19 and 16C20, respectively.
+  the split and accounts for ATP, NADH, and pyruvate per glucose. A copy appears on 16C20.
 - Retained OpenStax artwork. Figure 7.3 is the NAD redox illustration at 11C13. Figures 7.8
   and 7.9 give phase context at 11C18 and 61 (investment) and 11C21 (payoff). Figure 7.19 is
   the respiration overview at 11C7, with hidden repeats at 11C31, 32, 58, and 59. The indexed
@@ -314,7 +315,10 @@
 
 ### Verified glycolysis and redox structures
 
-The 11C matching figures and 12B lettered cards share one Ferrum structure per compound.
+The 11C matching figures and 12B lettered cards use the same verified molecule records.
+The 11C standalone 1,3-bisphosphoglycerate and 2-phosphoglycerate figures use heavier
+bond strokes for legibility. The standalone figures identify the structures in SVG
+accessibility text and give the structure record in metadata.
 11C13 shows the full oxidized and reduced NAD structures, with the reactive ring highlighted.
 11C52 magnifies the nicotinamide and flavin groups from the complete molecules. The structures
 show the C4 hydrogens in NAD and the N1 and N5 hydrogens gained by FAD. The nicotine drawing
@@ -322,6 +326,22 @@ shows the S stereocenter. The current structure records and recipe are listed in
 [molecule artwork notes](assets/lect11c-glycolysis/mol11-notes.md).
 The former 11C13 figure came from OpenStax *Biology 2e*, Figure 7.3, CC BY-NC-SA 4.0.
 [OpenStax, *Biology 2e*, section 7.1](https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems).
+
+Run the chemistry recipes from the repository root with Ferrum 26.12.0.
+
+```bash
+source source_me.sh && python3 -m biol301.LECT11.chemistry.cycle
+source source_me.sh && python3 -m biol301.LECT11.chemistry.respiration
+```
+
+[The cycle recipe](../chemistry/cycle.py) writes the butane isomers and the two carbon
+oxidation layouts for 11C and 16C. It reads the verified expanded structures for methane,
+methanol, formaldehyde and carbon dioxide from the [carbon catalog](../../LECT03/chemistry/carbon.yaml)
+and formic acid from the [respiration catalog](../chemistry/respiration.yaml). Both layouts use
+the Ferrum Rust CLI to validate and render the structures, then scale each drawing uniformly.
+[The respiration recipe](../chemistry/respiration.py) writes the 11C glycolysis and cofactor
+figures, the editable matching structures and the 12B lettered cards. Its focus figures
+use the same step artwork as the active reaction slides and carry the OpenStax pathway credit.
 
 ### Glycolysis reactions and redox
 
@@ -350,11 +370,11 @@ textbook reading credit for the sequence. [OpenStax, *Biology 2e*, section 7.2](
   teaching sequence. The current phase overviews, BPQ molecule prompt at 11C24, accounting
   feedback at 11C27, and the step 7 and 10 standard free-energy comparisons retain their own
   provenance above.
-- The earlier 11C:52.2 image, `nad-nicotinamide-pair.drawn.svg`, is an original BIOL 301 course team drawing.
+- The annotated `nad-nicotinamide-pair.drawn.svg` is an original BIOL 301 course figure.
   Both nicotinamide rings have the carboxamide at C3. NAD+ gains a hydride at C4 and the ring
-  nitrogen becomes neutral in NADH. Teal locates C4 and orange tracks the added hydrogen.
+  nitrogen becomes neutral in NADH. The C4 callout points to the teal highlight.
   OpenStax Figure 7.3 at 11C13 and the PubChem structure references in the molecule notes
   corroborate the chemistry. The former `nad-ring-redox-pair-vector.drawn.svg` misplaced the
-  NAD+ carboxamide at C4. Its placement is retired and the old file remains local.
+  NAD+ carboxamide at C4. The retired asset now uses the same verified Ferrum comparison.
   [OpenStax, *Biology 2e*, section 7.1](https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems),
   [mol11-notes.md](assets/lect11c-glycolysis/mol11-notes.md).

@@ -31,8 +31,8 @@ Use the [image replacement checklist](../../../docs/slide-specs/IMAGE_REPLACEMEN
 
 ## Reproduction
 
-Run the maintained lipid-class recipe from the slide-builder root; its outputs go under
-`_temp/`:
+The `lipid_classes` recipe owns the fatty-acid packing, glycerophospholipid component, and shorthand
+figures, including the padded shorthand viewport. Run it from the slide-builder root.
 
 ```sh
 mkdir -p _temp
@@ -40,18 +40,27 @@ out="$PWD/_temp/lipid_classes"
 (cd ~/nsh/svg-creative-tools && source source_me.sh && python3 -m illustrations.biochem.lipid_classes.build --output-dir "$out")
 ```
 
-For an individual Ferrum figure, each shipped chemical SVG has an adjacent CDML sidecar. Example raw
-render:
+The editable `.drawn.svg` files own the final crops and the three live C18 row labels. The adjacent
+CDML stores the exact chemistry and atom coordinates. To update the fatty-acid structures, copy the
+relevant CDML to `_temp/` and use a Ferrum build with the `--skeletal` option.
 
 ```sh
 mkdir -p _temp
-ferrum render biochem/LECT10/djot/assets/lect10b-lipids_1-fatty_acids/butyric_acid.cdml --output _temp/butyric_acid.raw.svg
+cp biochem/LECT10/djot/assets/lect10b-lipids_1-fatty_acids/butyric_acid.cdml _temp/butyric_acid.cdml
+# Remove the individual font elements under carbon atoms in the scratch sidecar.
+ferrum render _temp/butyric_acid.cdml --skeletal --output _temp/butyric_acid.raw.svg
 ```
 
-To match the shipped crop, preserve its root `viewBox`, `width`,
-`height`, and default SVG namespace on the raw render. For `butyric_acid.drawn.svg`, the
-values are `viewBox="216.159 249.256 163.701 87.798"`, `width="163.701"`, and `height="87.798"`. Every figure's values
-are in its adjacent SVG root. Keep raw renders in `_temp/`; do not overwrite the shipped
-source. Original image assets remain alongside replacements.
+Use the same skeletal settings for the two butyrate exports. For the C18 comparison, also set
+the scratch CDML `standard` element's `line_width` to `2.45px`, set oxygen font size to `22`,
+and remove the old standalone text records before rendering. In a copy of the finished SVG,
+replace the molecular geometry with the scratch export and retain the live row labels and
+accessible description. Compare both lecture copies together. Glycerol uses its regular Ferrum
+export and retains its authored carbon numbering and red OH labels.
+
+Keep the shipped root `viewBox`, `width`, `height`, and default SVG namespace when incorporating
+exported geometry. For `butyric_acid.drawn.svg`, the crop is
+`viewBox="216.159 249.256 163.701 87.798" width="163.701" height="87.798"`. Preserve the
+terminal OH for the acid and the negative charge for each carboxylate.
 
 Stable import records: `assets/lect10b-lipids_1-fatty_acids/import_report.json` and `assets/lect10c-lipids_2-phospholipids/import_report.json`.

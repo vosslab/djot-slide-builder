@@ -109,11 +109,14 @@ Elizabeth F. Barkley and Claire Howell Major, _Interactive Lecturing: A Handbook
 
 ## Drawings and analysis
 
-The course team authored three original W4 diagrams on 2026-12-23 using
-[create.py](assets/wr_drawings/create.py): the leaf diagnosis and reveal, and the bird-count
-contrast. They use fictional observations and schematic shapes, not student artwork. Students
-identify missing timing and measurements before the leaf reveal; the bird counts support a
-description, not a causal claim. The original requirements and readable-file reminder remain.
+The course team authored three original W4 diagrams on 2026-12-23. Run
+`source source_me.sh && python3 biol301/WRITING_ASSIGN/djot/assets/wr_drawings/create.py`
+from the repository root to regenerate the leaf diagnosis and reveal. Both show the same leaf
+at two schematic sizes. The reveal adds the days and the blade-length measurements that
+students identify as missing in the diagnosis. The editable
+[bird-count contrast](assets/wr_drawings/visits_contrast.drawn.svg) uses the same tree and a
+representative bird in both observations. Its fictional counts support a description of the
+observations. The original requirements and readable-file reminder remain.
 
 W4 and W07 share [calibration.drawn.svg](assets/wr_reports/calibration.drawn.svg), an original
 course-team SVG created on 2026-12-23 with SVG primitives. Its fictional BSA values form the line
@@ -143,8 +146,11 @@ The original article records a correction; check it if the figure changes.
 
 The course team authored the W09 [temperature.drawn.svg](assets/wr_viz/temperature.drawn.svg)
 and [marks.drawn.svg](assets/wr_viz/marks.drawn.svg) on 2026-12-23 using
-[make_charts.py](assets/wr_viz/make_charts.py). Both charts are fictional: the first exposes a
-90-degree baseline and the second uses ambiguous T marks without asserting measured uncertainty.
+[make_charts.py](assets/wr_viz/make_charts.py). Run
+`source source_me.sh && python3 biol301/WRITING_ASSIGN/djot/assets/wr_viz/make_charts.py`
+from the repository root to regenerate both charts. The fictional temperature chart starts at
+90 °F. The fictional current chart preserves the five serif capital Ts whose small end strokes
+give students a clue about the marks above the bars.
 They replace the archived Advent Calendar weather and error-bar images while retaining the
 inspect-then-explain task. [Weissgerber et al. (2015), Figure 1](https://doi.org/10.1371/journal.pbio.1002128)
 is reproduced unchanged under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); its

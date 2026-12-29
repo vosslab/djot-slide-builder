@@ -1,56 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="751" height="453" viewBox="0 0 751 453" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="751" height="640" viewBox="0 0 751 640"
+  role="img" aria-labelledby="title desc">
   <title id="title">Selected stable and unstable nuclides</title>
   <desc id="desc">A chart plots the number of neutrons vertically against the number of protons horizontally. Helium, carbon and oxygen each form a column. Circles mark stable nuclides and diamonds mark unstable ones.</desc>
-  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
-
-    <path d="M108 50V358H700" fill="none" stroke="#253548" stroke-width="3"/>
-    <g fill="none" stroke="#d3dde1" stroke-width="1.5">
-<path d="M109 330H696"/>
-<path d="M109 302H696"/>
-<path d="M109 274H696"/>
-<path d="M109 246H696"/>
-<path d="M109 218H696"/>
-<path d="M109 190H696"/>
-<path d="M109 162H696"/>
-<path d="M109 134H696"/>
-<path d="M109 106H696"/>
-<path d="M109 78H696"/>
-<path d="M109 50H696"/>
-      <path d="M238 50v308m260-308v308m130-308v308"/>
-    </g>
-    <g text-anchor="end" font-size="19">
-<text x="96" y="365">0</text>
-<text x="96" y="337">1</text>
-<text x="96" y="309">2</text>
-<text x="96" y="281">3</text>
-<text x="96" y="253">4</text>
-<text x="96" y="225">5</text>
-<text x="96" y="197">6</text>
-<text x="96" y="169">7</text>
-<text x="96" y="141">8</text>
-<text x="96" y="113">9</text>
-<text x="96" y="85">10</text>
-<text x="96" y="57">11</text>
-    </g>
-      <circle cx="238" cy="330" r="7" fill="#79ab8b" stroke="#38674b" stroke-width="2"/><text x="251" y="337" font-size="21">&#179;He</text>
-      <circle cx="238" cy="302" r="7" fill="#79ab8b" stroke="#38674b" stroke-width="2"/><text x="251" y="309" font-size="21">&#8308;He</text>
-      <path d="M238 266l8 8-8 8-8-8Z" fill="#e6a182" stroke="#8e402a" stroke-width="2"/><text x="251" y="281" font-size="21">&#8309;He</text>
-      <circle cx="498" cy="190" r="7" fill="#79ab8b" stroke="#38674b" stroke-width="2"/><text x="511" y="197" font-size="21">&#185;&#178;C</text>
-      <circle cx="498" cy="162" r="7" fill="#79ab8b" stroke="#38674b" stroke-width="2"/><text x="511" y="169" font-size="21">&#185;&#179;C</text>
-      <path d="M498 126l8 8-8 8-8-8Z" fill="#e6a182" stroke="#8e402a" stroke-width="2"/><text x="511" y="141" font-size="21">&#185;&#8308;C</text>
-      <path d="M628 154l8 8-8 8-8-8Z" fill="#e6a182" stroke="#8e402a" stroke-width="2"/><text x="641" y="169" font-size="21">&#185;&#8309;O</text>
-      <circle cx="628" cy="134" r="7" fill="#79ab8b" stroke="#38674b" stroke-width="2"/><text x="641" y="141" font-size="21">&#185;&#8310;O</text>
-      <circle cx="628" cy="106" r="7" fill="#79ab8b" stroke="#38674b" stroke-width="2"/><text x="641" y="113" font-size="21">&#185;&#8311;O</text>
-      <circle cx="628" cy="78" r="7" fill="#79ab8b" stroke="#38674b" stroke-width="2"/><text x="641" y="85" font-size="21">&#185;&#8312;O</text>
-      <path d="M628 42l8 8-8 8-8-8Z" fill="#e6a182" stroke="#8e402a" stroke-width="2"/><text x="641" y="57" font-size="21">&#185;&#8313;O</text>
-    <g text-anchor="middle" font-size="21">
-      <text x="238" y="384">2</text><text x="498" y="384">6</text><text x="628" y="384">8</text>
-      <text x="408" y="418" font-weight="600">Protons</text>
-      <text x="35" y="204" transform="rotate(-90 35 204)" font-weight="600">Neutrons</text>
-    </g>
-    <circle cx="132" cy="28" r="7" fill="#79ab8b" stroke="#38674b" stroke-width="2"/>
-    <text x="147" y="35" font-size="20">Stable</text>
-    <path d="M246 20l8 8-8 8-8-8Z" fill="#e6a182" stroke="#8e402a" stroke-width="2"/>
-    <text x="261" y="35" font-size="20">Unstable</text>
+  <style>
+    text { font-family: "Atkinson Hyperlegible Next", Arial, sans-serif; fill: #1c3448; }
+    .isotope { font-size: 40px; font-weight: 700; }
+    .legend { font-size: 38px; font-weight: 700; }
+    .axis-title { font-size: 34px; font-weight: 700; }
+    .tick { font-size: 29px; font-weight: 500; }
+    .axis { fill: none; stroke: #1c3448; stroke-width: 3; }
+    .grid { fill: none; stroke: #d1e0e6; stroke-width: 1.5; }
+    .stable { fill: #79ab8b; stroke: #38674b; stroke-width: 2.5; }
+    .unstable { fill: #e6a182; stroke: #8e402a; stroke-width: 2.5; stroke-linejoin: round; }
+  </style>
+  <g id="stability-legend">
+    <circle class="stable" cx="120" cy="40" r="10" />
+    <text class="legend" x="145" y="53">Stable</text>
+    <path class="unstable" d="M337 29l11 11-11 11-11-11Z" />
+    <text class="legend" x="362" y="53">Unstable</text>
   </g>
+  <g id="grid">
+    <path class="grid" d="M108 498H253M359 498H733" />
+    <path class="grid" d="M108 458H253M359 458H733" />
+    <path class="grid" d="M108 418H253M359 418H733" />
+    <path class="grid" d="M108 378H733" />
+    <path class="grid" d="M108 338H733" />
+    <path class="grid" d="M108 298H513M619 298H733" />
+    <path class="grid" d="M108 258H513M619 258H643" />
+    <path class="grid" d="M108 218H513M619 218H643" />
+    <path class="grid" d="M108 178H643" />
+    <path class="grid" d="M108 138H643" />
+    <path class="grid" d="M108 98H643" />
+    <path class="grid" d="M238 98V538" />
+    <path class="grid" d="M498 98V538" />
+    <path class="grid" d="M628 98V538" />
+  </g>
+  <path class="axis" d="M108 98V538H733" />
+  <g id="neutron-ticks" text-anchor="end">
+    <text class="tick" x="94" y="548">0</text>
+    <text class="tick" x="94" y="508">1</text>
+    <text class="tick" x="94" y="468">2</text>
+    <text class="tick" x="94" y="428">3</text>
+    <text class="tick" x="94" y="388">4</text>
+    <text class="tick" x="94" y="348">5</text>
+    <text class="tick" x="94" y="308">6</text>
+    <text class="tick" x="94" y="268">7</text>
+    <text class="tick" x="94" y="228">8</text>
+    <text class="tick" x="94" y="188">9</text>
+    <text class="tick" x="94" y="148">10</text>
+    <text class="tick" x="94" y="108">11</text>
+  </g>
+  <g id="he-isotopes">
+    <circle class="stable" cx="238" cy="498" r="10" />
+    <text class="isotope" x="258" y="511">He-3</text>
+    <circle class="stable" cx="238" cy="458" r="10" />
+    <text class="isotope" x="258" y="471">He-4</text>
+    <path class="unstable" d="M238 407l11 11-11 11-11-11Z" />
+    <text class="isotope" x="258" y="431">He-5</text>
+  </g>
+  <g id="c-isotopes">
+    <circle class="stable" cx="498" cy="298" r="10" />
+    <text class="isotope" x="518" y="311">C-12</text>
+    <circle class="stable" cx="498" cy="258" r="10" />
+    <text class="isotope" x="518" y="271">C-13</text>
+    <path class="unstable" d="M498 207l11 11-11 11-11-11Z" />
+    <text class="isotope" x="518" y="231">C-14</text>
+  </g>
+  <g id="o-isotopes">
+    <path class="unstable" d="M628 247l11 11-11 11-11-11Z" />
+    <text class="isotope" x="648" y="271">O-15</text>
+    <circle class="stable" cx="628" cy="218" r="10" />
+    <text class="isotope" x="648" y="231">O-16</text>
+    <circle class="stable" cx="628" cy="178" r="10" />
+    <text class="isotope" x="648" y="191">O-17</text>
+    <circle class="stable" cx="628" cy="138" r="10" />
+    <text class="isotope" x="648" y="151">O-18</text>
+    <path class="unstable" d="M628 87l11 11-11 11-11-11Z" />
+    <text class="isotope" x="648" y="111">O-19</text>
+  </g>
+  <g id="proton-ticks" text-anchor="middle">
+    <text class="tick" x="238" y="573">2</text>
+    <text class="tick" x="498" y="573">6</text>
+    <text class="tick" x="628" y="573">8</text>
+  </g>
+  <text class="axis-title" x="420.5" y="618" text-anchor="middle">Protons</text>
+  <text class="axis-title" x="34" y="318" text-anchor="middle"
+    transform="rotate(-90 34 318)">Neutrons</text>
 </svg>

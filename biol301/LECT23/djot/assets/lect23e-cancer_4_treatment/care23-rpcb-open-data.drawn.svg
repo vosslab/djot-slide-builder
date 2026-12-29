@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="396" height="396" viewBox="402 162 396 396"><title>Open data share reported by Reproducibility Project Cancer Biology</title><circle cx="600" cy="360" r="175" fill="#e8eef1" stroke="none" stroke-width="0"/><circle cx="600" cy="360" r="175" fill="none" stroke="#168c91" stroke-width="26"/><path d="M 600 185 A 175 175 0 0 1 622 186" fill="none" stroke="#df9a37" stroke-width="26" stroke-linecap="round"/><text x="600" y="365" font-family="Arial,sans-serif" font-size="76" font-weight="700" fill="#18324b" text-anchor="middle">2%</text><text x="600" y="412" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#718493" text-anchor="middle">data sharing</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="396" viewBox="402 162 396 396" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Public availability of original data for replication planning</title>
+  <desc id="figure-description">The Reproducibility Project: Cancer Biology found at least some publicly accessible original data for estimating effect sizes and calculating statistical power in 4 of 193 selected experiments, about 2 percent. Source: Errington et al. (2021).</desc>
+  <metadata>Errington et al. (2021), Challenges for assessing replicability in preclinical cancer biology. eLife 10:e67995. https://doi.org/10.7554/eLife.67995</metadata>
+  <circle cx="600" cy="360" r="175" fill="#e8eef1" stroke="#168c91" stroke-width="26"/>
+  <path d="M600 185 A175 175 0 0 1 622.7244 186.4817" fill="none" stroke="#df9a37" stroke-width="26" stroke-linecap="butt"/>
+  <g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" text-anchor="middle" fill="#425763" font-size="25">
+    <text x="600" y="329" font-size="76" font-weight="700" fill="#18324b">&#8776;2%</text>
+    <text x="600" y="367" font-weight="700">4 of 193 experiments</text>
+    <text x="600" y="394">had some public data for</text>
+    <text x="600" y="421">effect-size and</text>
+    <text x="600" y="448">power calculations</text>
+    <text x="600" y="487" font-size="17">Errington et al. (2021)</text>
+  </g>
+</svg>

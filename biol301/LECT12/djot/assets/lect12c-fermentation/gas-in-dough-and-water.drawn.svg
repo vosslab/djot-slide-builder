@@ -1,147 +1,164 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="445" height="265" viewBox="14 24 445 265"
-     role="img" aria-labelledby="gas-comparison-title gas-comparison-desc"
-     font-family="Atkinson Hyperlegible Next, sans-serif">
-  <title id="gas-comparison-title">Gas in yeast dough and sparkling water</title>
-  <desc id="gas-comparison-desc">At left, irregular gas pockets are enclosed in the dough.
-    The dough now reaches above the dashed mark for its starting height. At right, small bubbles
-    form near the bottom of a glass of sparkling water, rise through the water, and burst at the surface.</desc>
-  <metadata>Original BIOL 301 teaching illustration. Schematic cross section of risen dough
-    and a glass of recently opened sparkling water. Vessel heights and bubble sizes are illustrative.</metadata>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink" width="752" height="408" viewBox="0 0 752 408"
+     role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Risen yeast dough and sparkling water</title>
+  <desc id="figure-description">A cutaway shows pale dough filling a mixing bowl, with a domed surface and irregular gas pockets above its marked starting height. Round bubbles rise through the sparkling water in a glass and break at the surface.</desc>
   <defs>
-    <linearGradient id="dough-color" x1="0" x2="1" y1="0" y2="0.48" gradientUnits="objectBoundingBox">
-      <stop stop-color="#FFECCC"/>
-      <stop offset="0.51" stop-color="#FFD080"/>
-      <stop offset="1" stop-color="#FFAB1A"/>
+    <linearGradient id="dough-skin" x1=".18" y1=".12" x2=".74" y2=".95">
+      <stop stop-color="#fff9ec"/>
+      <stop offset=".55" stop-color="#f4ead7"/>
+      <stop offset="1" stop-color="#e4d5bb"/>
     </linearGradient>
-    <linearGradient id="pocket-color" x2="0.13" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#FFD080"/>
-      <stop offset="0.60" stop-color="#FFECCC"/>
-      <stop offset="1" stop-color="#FFFFFF"/>
+    <linearGradient id="dough-section" x2=".12" y2="1">
+      <stop stop-color="#f0e5ce"/>
+      <stop offset=".61" stop-color="#eadeca"/>
+      <stop offset="1" stop-color="#d9c8aa"/>
     </linearGradient>
-    <linearGradient id="water-color" x2="0.3" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#CEEBFD"/>
-      <stop offset="0.68" stop-color="#CEEBFD"/>
-      <stop offset="1" stop-color="#84CDFA"/>
+    <linearGradient id="gas-cell" x2=".12" y2="1">
+      <stop stop-color="#b7a489"/>
+      <stop offset=".64" stop-color="#d9c8a6"/>
+      <stop offset="1" stop-color="#f9efde"/>
     </linearGradient>
+    <linearGradient id="bowl-wall" x2=".86" y2=".55">
+      <stop stop-color="#aac2cc"/>
+      <stop offset=".52" stop-color="#e6eff1"/>
+      <stop offset="1" stop-color="#849fab"/>
+    </linearGradient>
+    <linearGradient id="glass-face">
+      <stop stop-color="#c4dae4"/>
+      <stop offset=".14" stop-color="#f0f8fb"/>
+      <stop offset=".49" stop-color="#fcfeff"/>
+      <stop offset=".85" stop-color="#eff7fb"/>
+      <stop offset="1" stop-color="#aac9d9"/>
+    </linearGradient>
+    <linearGradient id="water-body">
+      <stop stop-color="#7ab6d5"/>
+      <stop offset=".17" stop-color="#bde3f5"/>
+      <stop offset=".5" stop-color="#d4eefb"/>
+      <stop offset=".83" stop-color="#bee3f6"/>
+      <stop offset="1" stop-color="#7cbbde"/>
+    </linearGradient>
+    <g id="water-bubble">
+      <circle r="6" fill="#eaf8ff" stroke="#3276a0" stroke-width="1.9"/>
+      <path d="M-3 .3Q-3.4-2.7-.5-3.4" fill="none" stroke="#fff" stroke-width="1.8"/>
+    </g>
   </defs>
 
-  <g id="yeast-dough" stroke-linecap="round" stroke-linejoin="round">
-    <g id="dough-vessel-back" fill="none">
-      <path d="M26 47 A84 12 0 0 1 194 47" stroke="#666666" stroke-width="2"/>
-      <path d="M32 48 V220 Q32 232 44 233 H176 Q188 232 188 220 V48"
-            stroke="#C0D5E2" stroke-width="2"/>
+  <g id="grounding" fill="#193449">
+    <ellipse cx="217" cy="343" rx="151" ry="11" opacity=".075"/>
+    <ellipse cx="604" cy="343" rx="116" ry="10" opacity=".075"/>
+  </g>
+  <g id="proofing-dough" stroke-linecap="round" stroke-linejoin="round">
+    <g id="bowl-back">
+      <path d="M34 184C34 158 115 141 216 141C318 141 400 158 400 184L382 201H52Z"
+            fill="#b7cdd6" stroke="#496a7c" stroke-width="3.3"/>
+      <path d="M48 178C69 160 133 151 216 151S365 160 386 178"
+            fill="none" stroke="#eef5f7" stroke-width="3"/>
+    </g>
+    <path id="dough-dome"
+          d="M53 184C63 167 73 143 99 120C120 100 143 91 162 86C184 78 211 74 231 77C254 77 271 83 284 91C311 103 322 103 339 122C363 144 374 170 382 184C358 202 313 231 218 231C139 231 87 209 53 184Z"
+          fill="url(#dough-skin)" stroke="#9e8d74" stroke-width="3.1"/>
+    <path d="M84 156C114 120 164 99 205 93C224 90 250 92 264 98C245 94 230 100 211 102C162 109 119 127 84 156Z"
+          fill="#fffdf5" opacity=".72"/>
+    <path d="M61 178C86 173 100 165 115 159M351 160C340 155 330 151 319 150"
+          fill="none" stroke="#cabc9f" stroke-width="1.6"/>
+    <path d="M67 181C93 177 107 169 125 163M348 162C333 155 322 154 315 153"
+          fill="none" stroke="#fff8e9" stroke-width="2.2"/>
+
+    <path id="dough-cut-face"
+          d="M53 184C94 184 133 168 181 164C221 161 259 165 296 174C326 181 356 185 382 184C377 221 354 262 327 289C303 311 269 321 218 321C163 321 129 312 103 289C76 264 58 224 53 184Z"
+          fill="url(#dough-section)" stroke="#9e8d74" stroke-width="2.5"/>
+    <path d="M63 187C101 187 140 172 181 168C220 164 259 169 298 177C328 184 355 187 374 187"
+          fill="none" stroke="#fff5e4" stroke-width="2.8"/>
+
+    <g id="trapped-gas" fill="url(#gas-cell)" stroke="#a18c70" stroke-width="1.65">
+      <path d="M110 207C116 205 121 198 130 198C139 198 145 204 141 210C138 217 125 218 117 217C107 218 104 212 110 207Z"/>
+      <path d="M176 194C185 188 196 192 207 187C218 181 228 185 224 193C220 199 211 199 207 203C202 209 195 211 188 210C178 210 168 202 176 194Z"/>
+      <path d="M254 199C258 194 265 195 269 199C274 202 283 197 285 205C287 213 279 218 271 216C266 214 263 218 256 215C249 212 249 205 254 199Z"/>
+      <path d="M310 207C318 202 331 206 330 213C329 219 321 219 314 216C308 215 307 210 310 207Z"/>
+      <path d="M151 223C160 218 168 221 169 226C169 232 163 235 154 235C146 235 142 227 151 223Z"/>
+      <path d="M217 230C225 225 237 226 236 232C234 238 229 241 220 240C212 239 210 234 217 230Z"/>
+      <path d="M290 226C301 219 312 225 309 232C306 238 296 241 288 237C281 234 284 230 290 226Z"/>
+      <path d="M117 269C127 263 143 266 141 273C139 280 125 282 118 277C112 275 111 271 117 269Z"/>
+      <path d="M167 262C177 254 186 259 186 265C187 272 177 276 170 273C163 272 161 267 167 262Z"/>
+      <path d="M214 286C222 277 234 281 245 277C256 273 266 276 260 284C250 296 230 300 218 295C213 292 211 289 214 286Z"/>
+      <path d="M277 265C283 260 300 258 303 264C307 273 293 279 283 275C277 274 273 270 277 265Z"/>
+      <path d="M164 292C168 288 181 289 184 294C188 300 177 303 170 301C164 299 161 296 164 292Z"/>
+    </g>
+    <g fill="#c5b397">
+      <path d="M95 227q5-4 10-1q1 4-5 5q-5 1-5-4Zm41 3q4-2 6 1q-1 4-5 3q-2-1-1-4Zm58-10q6-3 8 0q0 4-5 4q-4 0-3-4Zm46-23q3-3 7-1q2 3-4 5q-3 0-3-4Zm17 32q3-3 8-1q1 3-4 4q-4 1-4-3Zm79-3q4-5 10-3q0 4-6 6q-4 2-4-3Z"/>
+      <path d="M148 281q4-3 7 0q1 4-4 4q-4 0-3-4Zm44-2q5-3 8 0q0 4-5 4q-4 0-3-4Zm12-15q3-4 7-2q1 4-4 5q-4 2-3-3Zm32 1q4-3 9-1q1 3-5 5q-5 0-4-4Zm24 33q4-4 8-2q3 3-4 5q-5 1-4-3Zm51-22q3-4 8-3q1 4-4 6q-6 2-4-3Z"/>
     </g>
 
-    <g id="dough-cross-section">
-      <path d="M33 114 C44 98 69 91 94 91 C122 90 149 95 170 105
-               C178 109 184 115 187 119 V218 Q187 229 176 230 H44
-               Q33 230 33 219 Z" fill="url(#dough-color)" stroke="#603C00" stroke-width="2"/>
-      <path d="M44 111 C57 103 76 99 94 99 C114 98 134 101 147 105"
-            fill="none" stroke="#FFECCC" stroke-width="2.5"/>
-      <g id="enclosed-gas-pockets" fill="url(#pocket-color)" stroke="#603C00" stroke-width="1.65">
-        <path d="M56 121 C59 116 69 112 74 114 C78 116 77 123 73 127
-                 C69 131 58 132 56 127 Q54 124 56 121 Z"/>
-        <path d="M104 111 C108 107 118 108 120 112 C121 116 117 119 111 119
-                 C105 119 101 115 104 111 Z"/>
-        <path d="M141 117 C146 114 154 118 161 120 C167 123 169 129 165 132
-                 C161 135 153 129 149 129 C144 128 136 124 141 117 Z"/>
-        <path id="large-enclosed-pocket" d="M83 139 C93 131 107 129 119 132 C129 135 133 141 129 147
-                 C124 156 112 154 105 160 C98 165 86 167 80 161
-                 C74 155 76 145 83 139 Z" stroke-width="2.3"/>
-        <path d="M47 150 C50 145 57 144 61 147 C66 150 65 158 61 163
-                 C57 167 51 165 48 162 C45 159 44 154 47 150 Z"/>
-        <path d="M146 149 C152 145 163 144 170 150 C175 154 175 160 171 163
-                 C165 166 159 161 152 161 C146 162 142 154 146 149 Z"/>
-        <path d="M66 178 C71 174 79 174 83 178 C86 183 80 188 74 188
-                 C69 188 63 183 66 178 Z"/>
-        <path d="M108 177 C112 172 120 172 126 172 C134 172 136 176 132 180
-                 C128 185 119 189 112 186 C108 185 105 181 108 177 Z"/>
-        <path d="M153 181 C156 177 164 178 167 183 C171 188 166 192 160 191
-                 C154 191 149 186 153 181 Z"/>
-        <path d="M47 210 C49 206 55 205 59 206 C64 207 66 212 63 215
-                 C57 219 47 218 47 214 Q46 212 47 210 Z"/>
-        <path d="M83 208 C88 204 101 204 105 209 C109 216 101 222 94 220
-                 C89 219 88 217 83 216 C78 215 80 210 83 208 Z"/>
-        <path d="M126 217 C128 213 135 211 139 213 C143 215 142 221 136 222
-                 C131 224 123 221 126 217 Z"/>
-        <path d="M155 205 C159 201 168 201 172 205 C176 209 170 214 163 214
-                 C157 215 151 210 155 205 Z"/>
-      </g>
-      <path d="M84 147 C94 139 107 137 120 139"
-            fill="none" stroke="#FFAB1A" stroke-opacity="0.7" stroke-width="1.7"/>
+    <g id="bowl-cut-rim">
+      <path d="M134 323H301L291 339Q218 348 145 339Z"
+            fill="#a1b9c3" stroke="#496a7c" stroke-width="3.1"/>
+      <path d="M34 184L53 184C58 225 76 264 103 289C129 312 163 321 218 321C269 321 303 311 327 289C354 262 377 221 382 184H400C392 231 375 275 340 305C312 329 273 338 218 338C161 338 123 330 91 305C60 280 41 233 34 184Z"
+            fill="url(#bowl-wall)" stroke="#496a7c" stroke-width="3.6"/>
+      <path d="M43 192C51 233 69 274 98 298C128 324 171 330 218 330C264 330 306 321 334 297C360 275 383 231 391 191"
+            fill="none" stroke="#f6fbfc" stroke-width="2.8"/>
+      <path d="M35 182h18m329 0h17" stroke="#eaf3f6" stroke-width="2.5"/>
     </g>
-
-    <g id="dough-vessel-front" fill="none">
-      <path d="M26 47 V220 Q26 233 38 236 Q110 244 182 236 Q194 233 194 220 V47"
-            stroke="#333333" stroke-width="2.8"/>
-      <path d="M26 47 A84 12 0 0 0 194 47" stroke="#333333" stroke-width="2.8"/>
-      <path d="M30 67 V110 M190 67 V115" stroke="#C0D5E2" stroke-width="2.3"/>
-    </g>
-
-    <g id="starting-height">
-      <path d="M33 197 H195" fill="none" stroke="#603C00" stroke-width="2"
-            stroke-dasharray="5 5"/>
-      <text x="202" y="203" fill="#333333" font-size="18" font-weight="700">Start</text>
+    <g id="starting-height" fill="none" stroke="#6e5840" stroke-width="2.8">
+      <path d="M72 247H362" stroke-dasharray="8 6"/>
+      <path d="M365 247L390 263H405"/>
     </g>
   </g>
 
   <g id="sparkling-water" stroke-linecap="round" stroke-linejoin="round">
-    <g id="water-glass-back" fill="none">
-      <path d="M262 47 A88 12 0 0 1 438 47" stroke="#666666" stroke-width="2"/>
-      <path d="M267 48 L285 211 Q286 228 299 231 H401 Q414 228 415 211 L433 48"
-            stroke="#C0D5E2" stroke-width="2"/>
+    <path d="M485 103L501 308Q503 329 531 336Q608 352 682 337Q709 330 711 309L728 103C728 90 674 79 607 79C540 79 485 90 485 103Z"
+          fill="url(#glass-face)" stroke="#426d84" stroke-width="3.6"/>
+    <path d="M496 111L512 301Q514 316 535 321Q608 337 679 321Q698 316 700 300L717 111"
+          fill="none" stroke="#83adbf" stroke-width="2"/>
+    <path d="M503 186C515 210 693 210 711 186L700 300Q698 316 680 321Q608 337 535 321Q514 316 512 301Z"
+          fill="url(#water-body)" stroke="#4387ae" stroke-width="2.2"/>
+    <ellipse cx="607" cy="186" rx="104" ry="17" fill="#d3eefb" stroke="#5d9abc" stroke-width="2.2"/>
+    <path d="M504 185C515 197 559 203 606 203C655 203 699 197 710 185"
+          fill="none" stroke="#3884ad" stroke-width="2.5"/>
+    <path d="M516 187C533 198 584 201 618 199" fill="none" stroke="#f7fcff" stroke-width="3"/>
+
+    <g id="rising-bubbles">
+      <use xlink:href="#water-bubble" transform="translate(562 306) scale(.47)"/>
+      <use xlink:href="#water-bubble" transform="translate(566 292) scale(.57)"/>
+      <use xlink:href="#water-bubble" transform="translate(561 275) scale(.66)"/>
+      <use xlink:href="#water-bubble" transform="translate(570 254) scale(.85)"/>
+      <use xlink:href="#water-bubble" transform="translate(565 228) scale(1.08)"/>
+      <use xlink:href="#water-bubble" transform="translate(578 205) scale(1.18)"/>
+      <use xlink:href="#water-bubble" transform="translate(631 312) scale(.43)"/>
+      <use xlink:href="#water-bubble" transform="translate(634 298) scale(.51)"/>
+      <use xlink:href="#water-bubble" transform="translate(628 279) scale(.7)"/>
+      <use xlink:href="#water-bubble" transform="translate(631 258) scale(.93)"/>
+      <use xlink:href="#water-bubble" transform="translate(622 231) scale(1.05)"/>
+      <use xlink:href="#water-bubble" transform="translate(629 207) scale(1.18)"/>
+      <use xlink:href="#water-bubble" transform="translate(675 292) scale(.44)"/>
+      <use xlink:href="#water-bubble" transform="translate(670 275) scale(.57)"/>
+      <use xlink:href="#water-bubble" transform="translate(678 255) scale(.72)"/>
+      <use xlink:href="#water-bubble" transform="translate(672 230) scale(.81)"/>
+      <use xlink:href="#water-bubble" transform="translate(677 212) scale(.5)"/>
+      <use xlink:href="#water-bubble" transform="translate(538 250) scale(.44)"/>
+      <use xlink:href="#water-bubble" transform="translate(599 278) scale(.53)"/>
+      <use xlink:href="#water-bubble" transform="translate(647 221) scale(.5)"/>
+      <use xlink:href="#water-bubble" transform="translate(589 188) scale(1.05)"/>
+    </g>
+    <g id="surface-release" stroke="#3276a0" fill="none">
+      <path d="M625 188C631 184 644 183 651 187M623 191C630 195 649 196 656 190"
+            stroke-width="2"/>
+      <path d="M635 181L630 174M641 180L644 169M648 180L655 174" stroke-width="2.3"/>
     </g>
 
-    <g id="water-fill-and-meniscus">
-      <path d="M274 112 L286 215 Q287 226 298 227 Q350 235 402 227
-               Q413 226 414 215 L426 112 Z" fill="url(#water-color)"/>
-      <ellipse cx="350" cy="112" rx="76" ry="12" fill="#CEEBFD" stroke="#076DAD" stroke-width="1.8"/>
-      <path d="M283 118 L293 209 Q295 217 302 218"
-            fill="none" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="3.2"/>
-      <path d="M405 218 Q410 215 411 208 L421 120"
-            fill="none" stroke="#84CDFA" stroke-width="2.7"/>
-    </g>
-
-    <g id="nucleation-sites" fill="#076DAD">
-      <ellipse cx="315" cy="226" rx="4.5" ry="1.4"/>
-      <ellipse cx="388" cy="227" rx="3.8" ry="1.3"/>
-    </g>
-    <g id="bubble-streams" fill="#FFFFFF" fill-opacity="0.79" stroke="#076DAD" stroke-width="1.55">
-      <g id="left-bubble-stream">
-        <circle cx="315" cy="223" r="2.5"/>
-        <circle cx="321" cy="211" r="2.6"/>
-        <circle cx="319" cy="195" r="3.5"/>
-        <circle cx="327" cy="177" r="4.2"/>
-        <circle cx="322" cy="156" r="5.1"/>
-        <circle cx="333" cy="135" r="5.6"/>
-      </g>
-      <g id="right-bubble-stream">
-        <circle cx="388" cy="224" r="2.4"/>
-        <circle cx="391" cy="210" r="2.9"/>
-        <circle cx="387" cy="187" r="4.0"/>
-        <circle cx="376" cy="168" r="4.8"/>
-        <circle cx="382" cy="145" r="5.7"/>
-        <circle cx="391" cy="122" r="6.5"/>
-      </g>
-      <circle cx="350" cy="197" r="3.0"/>
-      <circle cx="353" cy="149" r="3.6"/>
-    </g>
-
-    <g id="bursting-at-surface" stroke="#076DAD" fill="none" stroke-width="1.8">
-      <path d="M349 111 C344 112 343 114 347 116 C352 118 365 118 370 115 Q374 113 369 111"/>
-      <path d="M350 111 Q351 108 354 106 M359 105 Q364 106 366 112"/>
-      <path d="M349 101 L345 97 M356 98 V93 M364 100 L368 96"/>
-    </g>
-
-    <g id="water-glass-front" fill="none">
-      <path d="M262 47 L280 214 Q282 232 295 236 Q350 244 405 236 Q418 232 420 214 L438 47"
-            stroke="#333333" stroke-width="2.8"/>
-      <path d="M262 47 A88 12 0 0 0 438 47" stroke="#333333" stroke-width="2.8"/>
+    <g id="glass-rim">
+      <ellipse cx="607" cy="103" rx="121.5" ry="24" fill="none" stroke="#426d84" stroke-width="3.5"/>
+      <ellipse cx="607" cy="104" rx="111" ry="17.5" fill="none" stroke="#92b6c6" stroke-width="1.9"/>
+      <path d="M488 104C496 118 551 126 607 127C665 127 719 117 726 105"
+            fill="none" stroke="#51778b" stroke-width="3.5"/>
+      <path d="M504 129L516 285M519 300L521 307M712 129L700 278M524 322C554 334 599 338 636 334"
+            fill="none" stroke="#fff" stroke-width="3.2"/>
     </g>
   </g>
 
-  <g id="sample-labels" fill="#333333" font-size="27" font-weight="700" text-anchor="middle">
-    <text x="110" y="273">Yeast dough</text>
-    <text x="350" y="273">Sparkling water</text>
+  <g id="labels" fill="#193449" font-family="Atkinson Hyperlegible Next, Arial, Liberation Sans, sans-serif" font-weight="800">
+    <text x="412" y="272" fill="#6e5840" font-size="24">Start</text>
+    <text x="217" y="389" text-anchor="middle" font-size="34">Risen yeast dough</text>
+    <text x="607" y="389" text-anchor="middle" font-size="34">Sparkling water</text>
   </g>
 </svg>

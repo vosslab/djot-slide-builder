@@ -315,11 +315,11 @@ hidden: true
 
 === layout: one-panel
 
-# *E+S &#8594; ES &#8594; EP &#8594; E+P*
+# *E+S &#8594; ES &#8594; EP &#8594; E+P* (schematic)
 
 @body
 
-![Four-stage enzyme cycle: substrate enters, binds as ES, becomes products in the enzyme, and leaves](assets/lect06c-mm_equation/enzyme_catalytic_cycle.drawn.svg)
+![Schematic of a four-stage enzyme cycle. One substrate binds as ES and splits into two products that leave the enzyme.](assets/lect06c-mm_equation/enzyme_catalytic_cycle.drawn.svg)
 
 === layout: one-panel
 @replaceme
@@ -332,14 +332,14 @@ hidden: true
 
 === layout: one-panel
 
-# *E+S &#8594; ES &#8594; EP &#8594; E+P*
+# *E+S &#8594; ES &#8594; EP &#8594; E+P* (schematic)
 
 @body
 
-![Four-stage enzyme cycle: substrate enters, binds as ES, becomes products in the enzyme, and leaves](assets/lect06c-mm_equation/enzyme_catalytic_cycle.drawn.svg)
+![Schematic of a four-stage enzyme cycle. One substrate binds as ES and splits into two products that leave the enzyme.](assets/lect06c-mm_equation/enzyme_catalytic_cycle.drawn.svg)
 
 => appear
-[*&#215; EP &#8212; Omit the short-lived enzyme&#8211;product complex from the rate model.*]{color=red}
+[*&#215; EP &#8212; This rate model treats the enzyme&#8211;product complex as short-lived and omits it.*]{color=red}
 
 === layout: one-panel
 
@@ -404,7 +404,7 @@ hidden: true
 
 @body
 
-![Enzyme kinetics reaction scheme](assets/lect06c-mm_equation/image_020.drawn.svg)
+![For initial rates, E plus S and ES interconvert, with k&#x2081; for binding and k&#x208B;&#x2081; for dissociation. A one-way arrow labeled k&#x2082; leads from ES to E plus P.](assets/lect06c-mm_equation/image_020.drawn.svg)
 
 First, express the initial velocity (V~0~) in terms of concentrations.
 
@@ -430,7 +430,7 @@ $$\text{rate of breaking }[ES] = k_{-1}[ES] + k_2[ES]$$
 
 @body
 
-![Enzyme kinetics scheme used in the Michaelis-Menten derivation](assets/lect06c-mm_equation/image_020.drawn.svg)
+![For initial rates, E plus S and ES interconvert, with k&#x2081; for binding and k&#x208B;&#x2081; for dissociation. A one-way arrow labeled k&#x2082; leads from ES to E plus P.](assets/lect06c-mm_equation/image_020.drawn.svg)
 
 Since \[ES\] (enzyme-substrate complex) is very hard to measure, we need something else.
 
@@ -450,7 +450,7 @@ $$k_1[E][S] = (k_{-1} + k_2)\cdot[ES]$$
 
 @body
 
-![Enzyme kinetics scheme used in the Michaelis-Menten derivation](assets/lect06c-mm_equation/image_020.drawn.svg)
+![For initial rates, E plus S and ES interconvert, with k&#x2081; for binding and k&#x208B;&#x2081; for dissociation. A one-way arrow labeled k&#x2082; leads from ES to E plus P.](assets/lect06c-mm_equation/image_020.drawn.svg)
 
 We can set the above equations equal:
 
@@ -470,7 +470,7 @@ _Note:_ K~M~ has units of concentration and is independent of enzyme and substra
 
 @body
 
-![Enzyme kinetics scheme used in the Michaelis-Menten derivation](assets/lect06c-mm_equation/image_020.drawn.svg)
+![For initial rates, E plus S and ES interconvert, with k&#x2081; for binding and k&#x208B;&#x2081; for dissociation. A one-way arrow labeled k&#x2082; leads from ES to E plus P.](assets/lect06c-mm_equation/image_020.drawn.svg)
 
 Rearranging the above equation gives:
 
@@ -488,7 +488,7 @@ $$[ES] = \frac{[E][S]}{K_M}$$
 
 @body
 
-![Enzyme kinetics scheme used in the Michaelis-Menten derivation](assets/lect06c-mm_equation/image_020.drawn.svg)
+![For initial rates, E plus S and ES interconvert, with k&#x2081; for binding and k&#x208B;&#x2081; for dissociation. A one-way arrow labeled k&#x2082; leads from ES to E plus P.](assets/lect06c-mm_equation/image_020.drawn.svg)
 
 Combine equations and solve for \[ES\]:
 
@@ -508,7 +508,7 @@ $$[ES] = \frac{([E_T] - [ES])\cdot[S]}{K_M}$$
 
 @body
 
-![Enzyme kinetics scheme used in the Michaelis-Menten derivation](assets/lect06c-mm_equation/image_020.drawn.svg)
+![For initial rates, E plus S and ES interconvert, with k&#x2081; for binding and k&#x208B;&#x2081; for dissociation. A one-way arrow labeled k&#x2082; leads from ES to E plus P.](assets/lect06c-mm_equation/image_020.drawn.svg)
 
 Substituting:
 
@@ -526,7 +526,7 @@ $$
 
 @left
 
-![Enzyme kinetics scheme used in the Michaelis-Menten derivation](assets/lect06c-mm_equation/image_020.drawn.svg)
+![For initial rates, E plus S and ES interconvert, with k&#x2081; for binding and k&#x208B;&#x2081; for dissociation. A one-way arrow labeled k&#x2082; leads from ES to E plus P.](assets/lect06c-mm_equation/image_020.drawn.svg)
 
 Solve for \[ES\]:
 
@@ -552,7 +552,7 @@ $$V_0 = V_{\max}\frac{[S]}{[S] + K_M}$$
 
 @body
 
-![Enzyme kinetics scheme used in the Michaelis-Menten derivation](assets/lect06c-mm_equation/image_020.drawn.svg)
+![For initial rates, E plus S and ES interconvert, with k&#x2081; for binding and k&#x208B;&#x2081; for dissociation. A one-way arrow labeled k&#x2082; leads from ES to E plus P.](assets/lect06c-mm_equation/image_020.drawn.svg)
 
 This is the Michaelis-Menten Equation:
 

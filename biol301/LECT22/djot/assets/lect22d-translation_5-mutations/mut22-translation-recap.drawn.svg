@@ -1,36 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 624 329" role="img" aria-labelledby="figure-title figure-description">
-  <title id="figure-title">Ribosome during elongation</title>
-  <desc id="figure-description">Three marked groups on a strand run from 5&#8242; to 3&#8242;: AUG, GGC, and UCU. Three shapes carry no bead, two linked beads, or one bead respectively and display UAC, CCG, and AGA above the groups.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="559" height="298" viewBox="0 0 559 298"
+     role="img" aria-labelledby="title" aria-describedby="desc">
+  <title id="title">Three shapes over a strand in a ribosome</title>
+  <desc id="desc">A red strand runs from 5-prime at left to 3-prime at right. Dotted lines link AUG to UAC, GGC to CCG, and UCU to AGA. The shapes above these pairs carry, from left to right, no bead, linked Met and Gly beads with Gly touching the shape, and one Ser bead.</desc>
+  <style>
+    text { font-family: "Atkinson Hyperlegible Next", Arial, sans-serif; font-weight: 700; text-anchor: middle; }
+    .bases { font-family: "Atkinson Hyperlegible Mono", monospace; font-size: 26px; }
+    .strand-label { fill: #901b38; }
+    .residue-label { font-size: 19px; fill: #603608; }
+  </style>
   <defs>
-    <marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M0 0 9 4 0 8Z" fill="#19374a"/>
-    </marker>
+    <path id="bent-arm" d="M0 151 C-2 138 -24 136 -28 119 C-34 97 -16 81 6 88 C15 91 22 99 36 103"/>
+    <path id="pairing" d="M-27 188V208 M0 188V208 M27 188V208" fill="none" stroke="#546270"
+          stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 4"/>
+    <rect id="strand-tile" x="-49" y="210" width="98" height="42" rx="9" fill="#f9dfe4"
+          stroke="#901b38" stroke-width="2.5"/>
+    <circle id="residue" r="23" fill="#ffdc8c" stroke="#95550f" stroke-width="2.7"/>
   </defs>
-  <g font-family="Liberation Sans, Arial, sans-serif" fill="#19374a" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M87 186 C58 160 67 111 116 103 C143 71 195 80 219 89 C261 66 292 80 322 94 C359 71 415 78 437 101 C487 96 520 116 507 151 Q497 182 476 184 Q454 155 431 164 Q397 180 369 168 Q330 145 308 167 Q271 185 232 164 Q203 151 177 173 Q135 201 87 186Z" stroke="#687f8a" stroke-width="2.5" fill="#f7e4bb" />
-    <path d="M85 260 Q111 225 148 241 Q174 252 225 242 Q273 228 324 243 Q371 253 406 241 Q466 223 499 254 Q515 279 479 299 Q441 315 414 301 Q385 288 332 303 Q289 324 243 302 Q191 287 150 302 Q99 305 85 260Z" stroke="#39768a" stroke-width="2.5" fill="#d9edf3" />
-    <path d="M64 258 H563" stroke="#913f72" stroke-width="4" fill="none" />
-    <text x="43" y="264" text-anchor="middle" font-size="18" >5&#8242;</text>
-    <text x="584" y="264" text-anchor="middle" font-size="18" >3&#8242;</text>
-    <rect x="127" y="243" width="74" height="31" rx="5" fill="#fff0f5" stroke="#913f72"/>
-    <text x="164" y="264" text-anchor="middle" font-size="17" font-weight="700">AUG</text>
-    <text x="164" y="232" text-anchor="middle" font-size="16" font-weight="700" fill="#56788b">UAC</text>
-    <path d="M164 212 C136 201 149 182 167 171 Q182 160 181 139" stroke="#56788b" stroke-width="8" fill="none" />
-    <rect x="252" y="243" width="74" height="31" rx="5" fill="#fff0f5" stroke="#913f72"/>
-    <text x="289" y="264" text-anchor="middle" font-size="17" font-weight="700">GGC</text>
-    <text x="289" y="232" text-anchor="middle" font-size="16" font-weight="700" fill="#236b66">CCG</text>
-    <path d="M289 212 C261 201 274 182 292 171 Q307 160 306 139" stroke="#236b66" stroke-width="8" fill="none" />
-    <rect x="377" y="243" width="74" height="31" rx="5" fill="#fff0f5" stroke="#913f72"/>
-    <text x="414" y="264" text-anchor="middle" font-size="17" font-weight="700">UCU</text>
-    <text x="414" y="232" text-anchor="middle" font-size="16" font-weight="700" fill="#745285">AGA</text>
-    <path d="M414 212 C386 201 399 182 417 171 Q432 160 431 139" stroke="#745285" stroke-width="8" fill="none" />
-    <path d="M306 137 306 120" stroke="#a04a12" stroke-width="4" fill="none" />
-    <circle cx="306" cy="137" r="7" fill="#a04a12" stroke="none" stroke-width="2"/>
-    <circle cx="306" cy="120" r="7" fill="#a04a12" stroke="none" stroke-width="2"/>
-    <circle cx="431" cy="137" r="7" fill="#a04a12" stroke="none" stroke-width="2"/>
-    <text x="450" y="125" text-anchor="middle" font-size="16" >Ser</text>
-    <text x="274" y="114" text-anchor="end" font-size="16" >Met&#8211;Gly</text>
-    <text x="294" y="46" text-anchor="middle" font-size="26" font-weight="700">Ribosome during elongation</text>
 
+  <g id="ribosome" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M60 229 C72 213 103 216 130 216 C164 216 183 226 212 222 C238 218 259 210 282 218
+             C309 226 327 225 354 221 C387 215 410 215 437 215 C471 214 496 218 499 234
+             C502 255 480 266 456 269 C427 273 405 285 376 286 C341 287 321 274 289 279
+             C255 285 231 288 207 282 C181 275 155 280 125 275 C99 272 74 267 62 253
+             C55 245 55 234 60 224Z" fill="#d3eaf4" stroke="#457d94"/>
+    <path d="M49 165 C45 147 54 129 76 119 C98 109 100 93 121 82 C150 67 170 76 190 65
+             C216 51 242 43 264 52 C288 61 303 54 319 43 C343 27 367 32 390 47
+             C406 59 423 52 446 66 C470 82 470 105 488 118 C509 134 515 150 509 167
+             C501 185 478 187 455 182 C436 177 420 184 397 186 C371 188 357 176 335 180
+             C310 186 294 190 270 184 C246 178 231 176 211 184 C190 192 171 184 150 179
+             C125 172 113 188 86 187 C68 186 54 181 49 165Z" fill="#f7e5bb" stroke="#98703c"/>
+  </g>
+
+  <g id="red-strand">
+    <path d="M43 231H516" fill="none" stroke="#901b38" stroke-width="4" stroke-linecap="round"/>
+    <g class="strand-label" font-size="23">
+      <text x="24" y="239">5&#8242;</text>
+      <text x="535" y="239">3&#8242;</text>
+    </g>
+  </g>
+
+  <g id="left-pair" transform="translate(126)">
+    <use href="#bent-arm" fill="none" stroke="#2d6681" stroke-width="17" stroke-linecap="round"/>
+    <use href="#bent-arm" fill="none" stroke="#c6e1ed" stroke-width="11" stroke-linecap="round"/>
+    <rect x="-49" y="145" width="98" height="42" rx="9" fill="#c6e1ed" stroke="#2d6681" stroke-width="2.5"/>
+    <use href="#pairing"/>
+    <use href="#strand-tile"/>
+    <text class="bases" y="175" fill="#194862"><tspan x="-27">U</tspan><tspan x="0">A</tspan><tspan x="27">C</tspan></text>
+    <text class="bases strand-label" y="240"><tspan x="-27">A</tspan><tspan x="0">U</tspan><tspan x="27">G</tspan></text>
+  </g>
+
+  <g id="middle-pair" transform="translate(280)">
+    <use href="#bent-arm" fill="none" stroke="#197264" stroke-width="17" stroke-linecap="round"/>
+    <use href="#bent-arm" fill="none" stroke="#b5e3d5" stroke-width="11" stroke-linecap="round"/>
+    <rect x="-49" y="145" width="98" height="42" rx="9" fill="#b5e3d5" stroke="#197264" stroke-width="2.5"/>
+    <use href="#pairing"/>
+    <use href="#strand-tile"/>
+    <path d="M36 103L67 49" fill="none" stroke="#95550f" stroke-width="5"/>
+    <use href="#residue" x="67" y="49"/>
+    <use href="#residue" x="36" y="103"/>
+    <text class="residue-label" x="67" y="56">Met</text>
+    <text class="residue-label" x="36" y="110">Gly</text>
+    <text class="bases" y="175" fill="#004d3e"><tspan x="-27">C</tspan><tspan x="0">C</tspan><tspan x="27">G</tspan></text>
+    <text class="bases strand-label" y="240"><tspan x="-27">G</tspan><tspan x="0">G</tspan><tspan x="27">C</tspan></text>
+  </g>
+
+  <g id="right-pair" transform="translate(434)">
+    <use href="#bent-arm" fill="none" stroke="#6d4c82" stroke-width="17" stroke-linecap="round"/>
+    <use href="#bent-arm" fill="none" stroke="#ded0eb" stroke-width="11" stroke-linecap="round"/>
+    <rect x="-49" y="145" width="98" height="42" rx="9" fill="#ded0eb" stroke="#6d4c82" stroke-width="2.5"/>
+    <use href="#pairing"/>
+    <use href="#strand-tile"/>
+    <use href="#residue" x="36" y="103"/>
+    <text class="residue-label" x="36" y="110">Ser</text>
+    <text class="bases" y="175" fill="#523369"><tspan x="-27">A</tspan><tspan x="0">G</tspan><tspan x="27">A</tspan></text>
+    <text class="bases strand-label" y="240"><tspan x="-27">U</tspan><tspan x="0">C</tspan><tspan x="27">U</tspan></text>
   </g>
 </svg>

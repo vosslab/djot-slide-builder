@@ -1,68 +1,77 @@
-"""Draw schematic leaf observations and field notes for writing practice."""
+"""Draw schematic leaf observations for writing practice."""
 
 import pathlib
 
 
 #============================================
 def main() -> None:
-	"""Write the three illustrative SVGs."""
+	"""Write the two leaf observation SVGs."""
 	path = pathlib.Path('biol301/WRITING_ASSIGN/djot/assets/wr_drawings')
 	head = (
-		'<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">'
-		'<title>{title}</title><desc>{desc}</desc><style>text{{font-family:Arial,sans-serif;fill:#182638}} '
-		'.title{{font-size:28px;font-weight:bold}} .label{{font-size:25px}} .small{{font-size:21px}} '
-		'.leaf{{fill:#b4dcb6;stroke:#286341;stroke-width:5}} '
-		'.line{{fill:none;stroke:#305270;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}}</style>'
+		'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 425" role="img" '
+		'aria-labelledby="figure-title figure-description">\n'
+		'  <title id="figure-title">One leaf, two observations</title>\n'
+		'  <desc id="figure-description">{desc}</desc>\n'
+		'  <defs>\n'
+		'    <marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" '
+		'orient="auto" markerUnits="userSpaceOnUse">\n'
+		'      <path d="M0 0 9 4 0 8Z" fill="#19374a"/>\n'
+		'    </marker>\n'
+		'  </defs>\n'
+		'  <g font-family="Atkinson Hyperlegible Next, Liberation Sans, Arial, sans-serif" '
+		'fill="#19374a" stroke-linecap="round" stroke-linejoin="round">\n'
+		'    <text x="440" y="50" text-anchor="middle" font-size="29" font-weight="700">'
+		'One leaf, two observations</text>\n'
 	)
 	leaf = (
-		'<g transform="translate({x}, {y}) scale({scale})">'
-		'<path class="leaf" d="M0 0 C-80 -45 -75 -150 0 -205 C75 -150 80 -45 0 0Z"/>'
-		'<path class="line" d="M0 0 L0 -185 M0 -70 L-42 -105 M0 -105 L39 -140"/></g>'
+		'    <g transform="translate({x} {y})">\n'
+		'    <g transform="scale({scale})">\n'
+		'    <path d="M0 0 C-39 25 -78 63 -73 113 C-70 153 -47 182 0 212 '
+		'C44 188 73 155 76 113 C79 69 49 28 0 0Z" stroke="#31705d" stroke-width="3" fill="#bee1bf" />\n'
+		'    <path d="M0 9 C3 82 -5 140 0 212 Q4 221 2 230" stroke="#31705d" stroke-width="3.5" fill="none" />\n'
+		'    <path d="M2 54 Q25 38 35 33" stroke="#518b68" stroke-width="2" fill="none" />\n'
+		'    <path d="M1 75 Q-26 66 -43 49" stroke="#518b68" stroke-width="2" fill="none" />\n'
+		'    <path d="M-1 98 Q34 77 59 70" stroke="#518b68" stroke-width="2" fill="none" />\n'
+		'    <path d="M-2 119 Q-37 104 -63 86" stroke="#518b68" stroke-width="2" fill="none" />\n'
+		'    <path d="M-3 139 Q35 125 68 104" stroke="#518b68" stroke-width="2" fill="none" />\n'
+		'    <path d="M-3 159 Q-38 145 -62 125" stroke="#518b68" stroke-width="2" fill="none" />\n'
+		'    <path d="M-2 177 Q32 166 53 151" stroke="#518b68" stroke-width="2" fill="none" />\n'
+		'    </g>\n'
+		'    </g>\n'
 	)
-	arrow = '<path class="line" d="M405 230 H570 M550 210 L570 230 L550 250"/>'
-	for fixed in (False, True):
-		title = 'Leaf growth: labelled timeline' if fixed else 'Leaf growth: missing timeline'
-		parts = [
-			head.format(title=title, desc='Illustrative drawings of a leaf at two observations.'),
-			'<text x="500" y="45" text-anchor="middle" class="title">One leaf, two observations</text>',
-			leaf.format(x=250, y=350, scale=.8), leaf.format(x=730, y=350, scale=1.25), arrow,
-		]
-		if fixed:
-			parts += [
-				'<text x="250" y="390" text-anchor="middle" class="label">Day 0: 4 cm</text>',
-				'<text x="730" y="390" text-anchor="middle" class="label">Day 14: 7 cm</text>',
-				'<text x="500" y="446" text-anchor="middle" class="small">'
-				'Measure blade length from base to tip each time.</text>',
-			]
-		else:
-			parts += [
-				'<text x="250" y="390" text-anchor="middle" class="label">First observation</text>',
-				'<text x="730" y="390" text-anchor="middle" class="label">Later observation</text>',
-				'<text x="500" y="446" text-anchor="middle" class="small">'
-				'Illustrative observation; sizes are schematic.</text>',
-			]
-		filename = 'leaf_revealed.drawn.svg' if fixed else 'leaf_diagnose.drawn.svg'
-		(path / filename).write_text(''.join(parts) + '</svg>')
-	parts = [
-		head.format(
-			title='Two field observation notes',
-			desc='An unspecified animal observation beside a defined count of bird visits.',
+	body = (
+		leaf.format(x=224, y=164, scale='.64')
+		+ leaf.format(x=634, y=71, scale='1.12')
+		+ '    <path d="M364 191 H495" stroke="#19374a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>\n'
+	)
+	labels = (
+		'    <text x="223" y="350" text-anchor="middle" font-size="23" font-weight="700">{first}</text>\n'
+		'    <text x="634" y="350" text-anchor="middle" font-size="23" font-weight="700">{later}</text>\n'
+		'    <text x="440" y="399" text-anchor="middle" font-size="20" >{caption}</text>\n\n'
+		'  </g>\n</svg>\n'
+	)
+	measurements = (
+		'    <path d="M119 164 H133 M126 164 V300 M119 300 H133" stroke="#176994" stroke-width="2.3" fill="none" />\n'
+		'    <path d="M754 71 H768 M761 71 V308 M754 308 H768" stroke="#176994" stroke-width="2.3" fill="none" />\n'
+		'    <text x="108" y="240" text-anchor="end" font-size="20" >4 cm</text>\n'
+		'    <text x="779" y="200" text-anchor="start" font-size="20" >7 cm</text>\n'
+	)
+	(path / 'leaf_diagnose.drawn.svg').write_text(
+		head.format(desc='Two drawings show the same leaf at different times, without time labels or measurements.')
+		+ body
+		+ labels.format(
+			first='First observation', later='Later observation',
+			caption='Illustrative observation; sizes are schematic.',
 		),
-		'<text x="500" y="44" text-anchor="middle" class="title">Two ways to record an observation</text>',
-		'<path d="M500 65 V450" stroke="#aab9c5" stroke-width="3"/>',
-		'<text x="250" y="92" text-anchor="middle" class="title">A</text>',
-		'<text x="750" y="92" text-anchor="middle" class="title">B</text>',
-		'<g fill="#7994a7"><path d="M95 195 Q135 155 175 195 Q135 180 95 195Z"/>'
-		'<path d="M595 195 Q635 155 675 195 Q635 180 595 195Z"/>'
-		'<path d="M765 185 Q805 145 845 185 Q805 170 765 185Z"/></g>',
-		'<text x="250" y="275" text-anchor="middle" class="label">Birds visited a tree.</text>',
-		'<text x="750" y="270" text-anchor="middle" class="label">Bird visits to one tree:</text>',
-		'<text x="750" y="310" text-anchor="middle" class="label">3 in the first 10 minutes</text>',
-		'<text x="750" y="350" text-anchor="middle" class="label">7 in the next 10 minutes</text>',
-		'<text x="750" y="412" text-anchor="middle" class="small">Illustrative counts; no cause inferred.</text>',
-		'</svg>',
-	]
-	(path / 'visits_contrast.drawn.svg').write_text(''.join(parts))
+		encoding='utf-8',
+	)
+	(path / 'leaf_revealed.drawn.svg').write_text(
+		head.format(desc='Fictional observation of a leaf on day 0 at 4 cm and day 14 at 7 cm, '
+			'measured from blade base to tip without the petiole.')
+		+ body + measurements
+		+ labels.format(first='Day 0', later='Day 14', caption='Measure blade length from base to tip each time.'),
+		encoding='utf-8',
+	)
 
 
 if __name__ == '__main__':

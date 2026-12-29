@@ -1,1 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1314" height="574" viewBox="43 63 1314 574"><title>Why cells die</title><desc>Cell death can occur through normal turnover, regulated elimination, or injury, with effects on surrounding tissue.</desc><defs><marker id="a" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto"><path d="M0 0L12 5L0 10Z" fill="#41445a"/></marker></defs><style>text{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#24263b}.hd{font-size:32px;font-weight:700}.tx{font-size:26px}.sm{font-size:22px}.arr{stroke:#41445a;stroke-width:5;fill:none;marker-end:url(#a)}</style><rect x="55" y="90" width="300" height="500" rx="26" fill="#eef4fa" stroke="#70879a" stroke-width="4"/><text x="100" y="150" class="hd">Cell death</text><circle cx="205" cy="270" r="74" fill="#f4d6bd" stroke="#875b49" stroke-width="5"/><circle cx="205" cy="270" r="27" fill="#8f79a8"/><text x="97" y="405" class="tx">A cell can no</text><text x="97" y="440" class="tx">longer function</text><path d="M355 340H465" class="arr"/><rect x="485" y="75" width="380" height="170" rx="25" fill="#e4f1e9" stroke="#5b856c" stroke-width="4"/><text x="520" y="130" class="hd">Normal turnover</text><text x="520" y="180" class="tx">Old cells are replaced</text><path d="M355 340H465" class="arr"/><rect x="485" y="265" width="380" height="170" rx="25" fill="#f3e8f5" stroke="#82618e" stroke-width="4"/><text x="520" y="320" class="hd">Regulated removal</text><text x="520" y="370" class="tx">Development or tissue care</text><path d="M355 340H465" class="arr"/><rect x="485" y="455" width="380" height="170" rx="25" fill="#f8e8db" stroke="#a16c43" stroke-width="4"/><text x="520" y="510" class="hd">Injury or disease</text><text x="520" y="560" class="tx">Local damage may follow</text><path d="M865 160H1005M865 350H1005M865 540H1005" class="arr"/><rect x="1025" y="170" width="320" height="360" rx="25" fill="#fff8e6" stroke="#a78b41" stroke-width="4"/><text x="1060" y="235" class="hd">Tissue context</text><text x="1060" y="300" class="tx">Nearby cells respond</text><text x="1060" y="350" class="tx">and clear debris</text><text x="1060" y="430" class="sm">Death can be part of</text><text x="1060" y="465" class="sm">normal life or a sign</text><text x="1060" y="500" class="sm">of harm.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580"
+     role="img" aria-labelledby="title description">
+  <title id="title">Why cells die</title>
+  <desc id="description">Cell death can occur through normal turnover, regulated elimination, or injury. Nearby cells respond and clear debris. Cell death can be part of normal life or a sign of harm.</desc>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="17" refY="8" orient="auto">
+      <path d="M0 0L18 8L0 16Z" fill="#41445a"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', sans-serif; fill: #24263b; font-size: 31px; }
+    .heading { font-size: 36px; font-weight: 700; }
+    .connector { fill: none; stroke: #41445a; stroke-width: 4; stroke-linejoin: round; }
+    .arrow { marker-end: url(#arrow); }
+  </style>
+  <g class="connector">
+    <path d="M269 290H303 M303 104V476"/>
+    <path d="M303 104H337" class="arrow"/>
+    <path d="M303 290H337" class="arrow"/>
+    <path d="M303 476H337" class="arrow"/>
+    <path d="M768 104H802V476H768 M768 290H802"/>
+    <path d="M802 290H834" class="arrow"/>
+  </g>
+  <g id="cell-death">
+    <rect x="16" y="85" width="253" height="410" rx="23" fill="#eef4fa" stroke="#70879a" stroke-width="4"/>
+    <text x="39" y="142" class="heading">Cell death</text>
+    <circle cx="143" cy="249" r="67" fill="#f4d6bd" stroke="#875b49" stroke-width="5"/>
+    <circle cx="143" cy="249" r="25" fill="#8f79a8"/>
+    <text x="39" y="378">A cell can no</text>
+    <text x="39" y="415">longer function</text>
+  </g>
+  <g id="causes">
+    <rect x="338" y="25" width="430" height="158" rx="22" fill="#e4f1e9" stroke="#5b856c" stroke-width="4"/>
+    <text x="365" y="89" class="heading">Normal turnover</text>
+    <text x="365" y="134">Old cells are replaced</text>
+    <rect x="338" y="211" width="430" height="158" rx="22" fill="#f3e8f5" stroke="#82618e" stroke-width="4"/>
+    <text x="365" y="265" class="heading">Regulated removal</text>
+    <text x="365" y="306">Development or</text>
+    <text x="365" y="342">tissue maintenance</text>
+    <rect x="338" y="397" width="430" height="158" rx="22" fill="#f8e8db" stroke="#a16c43" stroke-width="4"/>
+    <text x="365" y="461" class="heading">Injury or disease</text>
+    <text x="365" y="506">Local damage may follow</text>
+  </g>
+  <g id="tissue-context">
+    <rect x="835" y="98" width="349" height="384" rx="23" fill="#fff8e6" stroke="#a78b41" stroke-width="4"/>
+    <text x="862" y="160" class="heading">Tissue context</text>
+    <text x="862" y="228">Nearby cells respond</text>
+    <text x="862" y="266">and clear debris.</text>
+    <path d="M862 301H1156" stroke="#a78b41" stroke-width="2"/>
+    <text x="862" y="350">Death can be part of</text>
+    <text x="862" y="388">normal life or a sign</text>
+    <text x="862" y="426">of harm.</text>
+  </g>
+</svg>

@@ -130,7 +130,7 @@ color-theme: biochemistry
 
 @left
 
-![Slide image 3](assets/lect06xxx-advanced_kinetics/image_003.drawn.svg)
+![Native protein N and denatured protein D interconvert. The N-to-D arrow is labeled k&#x2081; and the D-to-N arrow k&#x208B;&#x2081;.](assets/lect06xxx-advanced_kinetics/image_003.drawn.svg)
 
 - native &#8596; denatured
 - The defined constant K~fold~ is hard to measure.
@@ -148,7 +148,7 @@ $$f_{\mathrm{fold}}=\frac{[D]}{[N]+[D]}$$
 
 @left
 
-![Slide image 3](assets/lect06xxx-advanced_kinetics/image_003.drawn.svg)
+![Native protein N and denatured protein D interconvert. The N-to-D arrow is labeled k&#x2081; and the D-to-N arrow k&#x208B;&#x2081;.](assets/lect06xxx-advanced_kinetics/image_003.drawn.svg)
 
 - native &#8596; denatured
 - Convert K~fold~ into f~fold~.
@@ -400,7 +400,7 @@ The source image shows an equilibrium offset of \[P\]/K_fold. From K_fold = \[D\
 
 @bottom
 
-![Slide image 30](assets/lect06xxx-advanced_kinetics/image_030.drawn.svg)
+![Enzyme E and substrate S bind reversibly to form ES. A separate, forward catalytic arrow leads from ES to free enzyme E and product P.](assets/lect06xxx-advanced_kinetics/image_030.drawn.svg)
 
 - First step is to ignore the EP complex, too short lived
 
@@ -427,7 +427,7 @@ The source image shows an equilibrium offset of \[P\]/K_fold. From K_fold = \[D\
 
 @body
 
-![Slide image 31](assets/lect06xxx-advanced_kinetics/image_031.drawn.svg)
+![E plus S interconverts with ES, with rate labels k&#x2081; forward and k&#x208B;&#x2081; backward. ES interconverts with E plus P, with rate labels k&#x2082; forward and k&#x208B;&#x2082; backward.](assets/lect06xxx-advanced_kinetics/image_031.drawn.svg)
 
 - After forming the ES complex, ES can go backward k~-1~ or forward k~2~
 
@@ -437,7 +437,7 @@ The source image shows an equilibrium offset of \[P\]/K_fold. From K_fold = \[D\
 
 @body
 
-![Slide image 31](assets/lect06xxx-advanced_kinetics/image_031.drawn.svg)
+![E plus S interconverts with ES, with rate labels k&#x2081; forward and k&#x208B;&#x2081; backward. ES interconverts with E plus P, with rate labels k&#x2082; forward and k&#x208B;&#x2082; backward.](assets/lect06xxx-advanced_kinetics/image_031.drawn.svg)
 
 - k~-2~ insignificant
 - [\[P\] is low early in the reaction, we are looking at V~0~]{color=#4C4C4C}
@@ -453,7 +453,7 @@ The source image shows an equilibrium offset of \[P\]/K_fold. From K_fold = \[D\
 
 @body
 
-![Enzyme kinetics reaction scheme](assets/lect06xxx-advanced_kinetics/image_032.drawn.svg)
+![For initial rates, E plus S and ES interconvert, with k&#x2081; for binding and k&#x208B;&#x2081; for dissociation. A one-way arrow labeled k&#x2082; leads from ES to E plus P.](assets/lect06xxx-advanced_kinetics/image_032.drawn.svg)
 
 First, express the velocity (V~0~) in terms of concentrations.
 
@@ -469,7 +469,7 @@ $$\text{rate of breaking }[ES] = k_{-1}[ES] + k_2[ES]$$
 
 @body
 
-![Enzyme kinetics reaction scheme](assets/lect06xxx-advanced_kinetics/image_032.drawn.svg)
+![For initial rates, E plus S and ES interconvert, with k&#x2081; for binding and k&#x208B;&#x2081; for dissociation. A one-way arrow labeled k&#x2082; leads from ES to E plus P.](assets/lect06xxx-advanced_kinetics/image_032.drawn.svg)
 
 Since \[ES\] (enzyme-substrate complex) is very hard to measure, we need something else.
 
@@ -489,7 +489,7 @@ $$k_1[E][S] = (k_{-1} + k_2) \cdot [ES]$$
 
 @body
 
-![Enzyme kinetics reaction scheme](assets/lect06xxx-advanced_kinetics/image_032.drawn.svg)
+![For initial rates, E plus S and ES interconvert, with k&#x2081; for binding and k&#x208B;&#x2081; for dissociation. A one-way arrow labeled k&#x2082; leads from ES to E plus P.](assets/lect06xxx-advanced_kinetics/image_032.drawn.svg)
 
 We can set the above equations equal:
 
@@ -509,7 +509,7 @@ _Note:_ K~M~ has units of concentration and is independent of enzyme and substra
 
 @body
 
-![Enzyme kinetics reaction scheme](assets/lect06xxx-advanced_kinetics/image_032.drawn.svg)
+![For initial rates, E plus S and ES interconvert, with k&#x2081; for binding and k&#x208B;&#x2081; for dissociation. A one-way arrow labeled k&#x2082; leads from ES to E plus P.](assets/lect06xxx-advanced_kinetics/image_032.drawn.svg)
 
 Rearranging the above equation gives:
 
@@ -527,7 +527,7 @@ $$[ES] = \frac{[E][S]}{K_M}$$
 
 @body
 
-![Enzyme kinetics reaction scheme](assets/lect06xxx-advanced_kinetics/image_032.drawn.svg)
+![For initial rates, E plus S and ES interconvert, with k&#x2081; for binding and k&#x208B;&#x2081; for dissociation. A one-way arrow labeled k&#x2082; leads from ES to E plus P.](assets/lect06xxx-advanced_kinetics/image_032.drawn.svg)
 
 Combine equations and solve for \[ES\]:
 
@@ -547,7 +547,7 @@ $$[ES] = \frac{([E_T] - [ES]) \cdot [S]}{K_M}$$
 
 @body
 
-![Enzyme kinetics reaction scheme](assets/lect06xxx-advanced_kinetics/image_032.drawn.svg)
+![For initial rates, E plus S and ES interconvert, with k&#x2081; for binding and k&#x208B;&#x2081; for dissociation. A one-way arrow labeled k&#x2082; leads from ES to E plus P.](assets/lect06xxx-advanced_kinetics/image_032.drawn.svg)
 
 Substituting:
 
@@ -561,7 +561,7 @@ $$[ES] = \frac{\frac{[E_T][S]}{K_M}}{1 + \frac{[S]}{K_M}} = [E_T]\frac{[S]}{[S] 
 
 @left
 
-![Enzyme kinetics scheme used in the Michaelis-Menten derivation](assets/lect06xxx-advanced_kinetics/image_032.drawn.svg)
+![For initial rates, E plus S and ES interconvert, with k&#x2081; for binding and k&#x208B;&#x2081; for dissociation. A one-way arrow labeled k&#x2082; leads from ES to E plus P.](assets/lect06xxx-advanced_kinetics/image_032.drawn.svg)
 
 Solve for \[ES\]:
 
@@ -587,7 +587,7 @@ $$V_0 = V_{\max}\frac{[S]}{[S] + K_M}$$
 
 @body
 
-![Enzyme kinetics reaction scheme](assets/lect06xxx-advanced_kinetics/image_032.drawn.svg)
+![For initial rates, E plus S and ES interconvert, with k&#x2081; for binding and k&#x208B;&#x2081; for dissociation. A one-way arrow labeled k&#x2082; leads from ES to E plus P.](assets/lect06xxx-advanced_kinetics/image_032.drawn.svg)
 
 *This is the Michaelis-Menten Equation:*
 
@@ -695,7 +695,7 @@ $$V_0 = V_{\max}\frac{[S]}{[S] + K_M}$$
 
 @top-left
 
-![Slide image 57](assets/lect06xxx-advanced_kinetics/image_057.drawn.svg)
+![Across the middle row, EH plus S interconverts with XH, then with EH plus P. In each column, vertical arrows connect that state to forms with one fewer or one more proton.](assets/lect06xxx-advanced_kinetics/image_057.drawn.svg)
 
 @top-right
 

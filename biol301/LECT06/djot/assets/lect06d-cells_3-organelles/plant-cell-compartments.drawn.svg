@@ -1,26 +1,76 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="985" height="547" viewBox="15 70 985 547" role="img" aria-labelledby="title desc">
-  <title id="title">Schematic plant cell with labeled compartments</title>
-  <desc id="desc">An original simplified plant-cell model identifies the cell wall, plasma membrane, central vacuole, nucleus, rough and smooth ER, Golgi apparatus, mitochondria, chloroplasts, plasmodesmata, and peroxisome.</desc>
-  <defs><style>.o{stroke:#243746;stroke-width:5;stroke-linejoin:round}.l{fill:none;stroke:#243746;stroke-width:3}.t{font:600 23px 'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#182a36}.s{font:18px 'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#38505f}.er{fill:none;stroke:#4f83cc;stroke-width:15;stroke-linecap:round}.rib{fill:#293b68;stroke:#eef4ff;stroke-width:2}</style></defs>
-  <g id="plant-cell">
-    <path id="cell-wall" class="o" fill="#b97743" d="M202 149h557l48 55v349l-54 51H229l-49-51V201Z" />
-    <path id="plasma-membrane" class="o" fill="#f9d98f" d="M229 177h507l42 43v315l-42 40H250l-22-37V212Z" />
-    <path id="central-vacuole" class="o" fill="#b8dfed" d="M382 290c83-59 241-42 296 38 48 70 13 172-76 196-99 26-234-3-268-93-21-55-1-109 48-141Z" />
-    <path id="nucleus" class="o" fill="#b9a8e6" d="M290 219c27-58 126-72 170-11 39 53 5 137-65 148-84 12-142-68-105-137Z" /><ellipse id="nucleolus" class="o" fill="#6e4aa5" cx="398" cy="287" rx="28" ry="21" />
-    <path id="rough-er" class="er" d="M292 346c-38 2-46 31-9 40 37 9 43 31 2 43m168-89c53-10 72 23 33 40-34 15-18 39 20 38" /><g id="ribosomes"><circle class="rib" cx="292" cy="336" r="7" /><circle class="rib" cx="317" cy="347" r="7" /><circle class="rib" cx="286" cy="388" r="7" /><circle class="rib" cx="344" cy="409" r="7" /><circle class="rib" cx="459" cy="332" r="7" /></g>
-    <path id="smooth-er" fill="none" stroke="#4ab4af" stroke-width="14" stroke-linecap="round" d="M544 230c-31 17-12 40 22 27 34-13 54 13 28 37-26 24 1 43 29 18M580 208c-27-17-48-6-49 15" />
-    <g id="chloroplasts" fill="#76bd64" class="o"><ellipse cx="302" cy="492" rx="47" ry="27" /><ellipse cx="659" cy="447" rx="47" ry="27" /><ellipse cx="664" cy="285" rx="44" ry="25" /></g><g id="thylakoids" fill="none" stroke="#245f4d" stroke-width="5"><path d="M269 486h65m-65 13h65M626 441h65m-65 13h65M635 279h58m-58 12h58" /></g>
-    <g id="mitochondrion"><path class="o" fill="#e77d55" d="M289 435c-18-25 12-51 51-42 42 10 42 48 8 63-28 12-47 0-59-21Z" /><path fill="none" stroke="#ffe2aa" stroke-width="6" d="M301 420c13 18 21-17 34 1m-26 17c12-16 24 12 34-3" /></g>
-    <g id="golgi"><path class="o" fill="#61b9a7" d="M654 352c26-25 69-23 87-8-28 10-67 11-87 8Zm-7 23c29-21 78-20 98-1-36 12-77 10-98 1Zm6 22c26-19 70-18 88-2-31 12-68 10-88 2Z" /></g>
-    <circle id="peroxisome" class="o" fill="#8ecf94" cx="247" cy="355" r="18" />
-    <g id="plasmodesmata" fill="#f8e6b9" stroke="#6f432c" stroke-width="3"><circle cx="203" cy="295" r="8" /><circle cx="203" cy="330" r="8" /><circle cx="203" cy="365" r="8" /><circle cx="203" cy="400" r="8" /></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1162" height="680" viewBox="0 0 1162 680" role="img" aria-labelledby="title desc">
+<title id="title">Plant cell compartments</title>
+<desc id="desc">A cell wall and plasma membrane enclose a plant cell with a large central vacuole. Additional labels identify plasmodesmata, the nucleus, nucleolus, rough and smooth ER, Golgi apparatus, chloroplast, peroxisome and mitochondrion.</desc>
+<metadata>Original BIOL 301 course schematic. Original BIOL 301 section geometry from the linked L06 section series. Anatomy references: OpenStax Biology 2e, sections 4.3&#8211;4.6.</metadata>
+<defs></defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(65 0)">
+<g transform="translate(177 11)">
+<g xmlns="http://www.w3.org/2000/svg" id="cell-anatomy">
+
+<g id="plant-cell-boundary">
+  <path id="adjacent-cytosol" d="M5 387 H48 V504 H5" fill="#EEEEEE" />
+  <path id="wall" d="M47 384 V67 Q47 44 71 44 H647 Q673 44 673 68 V606 Q673 630 647 630 H71 Q47 630 47 606 V506" fill="#E3D6BF" stroke="#603C00" stroke-width="4" />
+  <rect x="46" y="380" width="35" height="130" fill="#E3D6BF" />
+  <path d="M57 78 Q57 56 76 56 H641 Q661 56 661 75 V602 M59 87 V597 Q59 618 79 618 H646" fill="none" stroke="#935D00" stroke-width="2.7" opacity="0.42" />
+  <path id="plant-cytosol" d="M80 65 H638 Q650 65 650 77 V598 Q650 609 638 609 H86 Q72 609 72 596 V79 Q72 65 80 65 Z" fill="#EEEEEE" />
+  <path id="plasma-membrane" d="M72 414 V79 Q72 65 80 65 H638 Q650 65 650 77 V598 Q650 609 638 609 H86 Q72 609 72 596 V492" fill="none" stroke="#003366" stroke-width="6" />
+  <path id="adjacent-plasma-membrane" d="M48 386 V414 M48 492 V505" stroke="#003366" stroke-width="6" />
+  <g id="plasmodesmata">
+    <path d="M48 414 Q48 420 54 420 H66 Q72 420 72 414 V438 Q72 432 66 432 H54 Q48 432 48 438 Z M48 441 Q48 447 54 447 H66 Q72 447 72 441 V465 Q72 459 66 459 H54 Q48 459 48 465 Z M48 468 Q48 474 54 474 H66 Q72 474 72 468 V492 Q72 486 66 486 H54 Q48 486 48 492 Z M44 418 H49 V434 H44 Z M44 445 H49 V461 H44 Z M44 472 H49 V488 H44 Z" fill="#EEEEEE" />
+    <path d="M48 413 Q48 420 54 420 H66 Q72 420 72 413 M48 442 V438 Q48 432 54 432 H66 Q72 432 72 438 V442 M48 441 Q48 447 54 447 H66 Q72 447 72 441 M48 469 V465 Q48 459 54 459 H66 Q72 459 72 465 V469 M48 468 Q48 474 54 474 H66 Q72 474 72 468 M48 493 Q48 486 54 486 H66 Q72 486 72 493" fill="none" stroke="#003366" stroke-width="6" />
   </g>
-  <g id="labels"><path class="l" d="M80 151 202 151" /><text class="t" x="25" y="145">Cell wall</text><path class="l" d="M78 185 229 185" /><text class="t" x="25" y="208">Plasma membrane</text>
-    <path class="l" d="M798 111 492 291" /><text class="t" x="805" y="105">Nucleus</text><path class="l" d="M798 142 425 287" /><text class="t" x="805" y="165">Nucleolus</text>
-    <path class="l" d="M94 289 285 347" /><text class="t" x="25" y="283">Rough ER +</text><text class="t" x="25" y="311">ribosomes</text><path class="l" d="M802 220 604 252" /><text class="t" x="808" y="224">Smooth ER</text>
-    <path class="l" d="M824 333 676 353" /><text class="t" x="830" y="338">Central vacuole</text><path class="l" d="M817 402 740 378" /><text class="t" x="823" y="408">Golgi apparatus</text>
-    <path class="l" d="M809 461 702 450" /><text class="t" x="815" y="466">Chloroplast</text><path class="l" d="M95 454 291 420" /><text class="t" x="25" y="460">Mitochondrion</text>
-    <path class="l" d="M96 540 200 399" /><text class="t" x="25" y="546">Plasmodesmata</text><path class="l" d="M85 358 231 355" /><text class="t" x="25" y="351">Peroxisome</text>
+</g>
+<path id="tonoplast" d="M446 247 C505 243 549 257 547 307 C545 340 517 369 523 404 C528 439 523 464 514 497 C502 539 538 573 484 590 C454 600 397 594 353 595 H181 C136 595 99 581 99 542 V449 C99 404 117 382 159 369 C206 354 233 372 284 346 C333 321 356 284 389 266 C407 256 428 248 446 247 Z" fill="#CEEBFD" stroke="#043E62" stroke-width="4.4" /><g id="chloroplast" transform="translate(604 304) rotate(82)">
+<ellipse rx="58" ry="23" fill="#E6FFCC" stroke="#264D00" stroke-width="4.1" />
+<ellipse rx="50" ry="16.8" fill="#D1E3BF" stroke="#264D00" stroke-width="2.7" />
+<path d="M-39 0 H37 M-32 -7 H31" stroke="#3B7600" stroke-width="2.5" />
+<path d="M-37 -10 H-22 M-37 -3 H-22 M-37 4 H-22 M-37 11 H-22 M-10 -10 H6 M-10 -3 H6 M-10 4 H6 M-10 11 H6 M19 -10 H35 M19 -3 H35 M19 4 H35 M19 11 H35" stroke="#264D00" stroke-width="2.9" stroke-linecap="round" /></g><g id="second-chloroplast" transform="translate(153 339) rotate(-6)">
+<ellipse rx="58" ry="23" fill="#E6FFCC" stroke="#264D00" stroke-width="4.1" />
+<ellipse rx="50" ry="16.8" fill="#D1E3BF" stroke="#264D00" stroke-width="2.7" />
+<path d="M-39 0 H37 M-32 -7 H31" stroke="#3B7600" stroke-width="2.5" />
+<path d="M-37 -10 H-22 M-37 -3 H-22 M-37 4 H-22 M-37 11 H-22 M-10 -10 H6 M-10 -3 H6 M-10 4 H6 M-10 11 H6 M19 -10 H35 M19 -3 H35 M19 4 H35 M19 11 H35" stroke="#264D00" stroke-width="2.9" stroke-linecap="round" /></g>
+<g id="nucleus-and-er" stroke-linecap="round" stroke-linejoin="round">
+  <g id="smooth-er" fill="none">
+    <path d="M324 211 C354 213 392 207 387 185 C382 168 349 179 340 162 C332 147 347 136 365 144 C386 153 409 152 414 133 C419 116 400 105 383 107 M386 184 C400 171 417 181 421 166 M341 161 C326 169 308 158 311 145" stroke="#004D3E" stroke-width="17" />
+    <path d="M324 211 C354 213 392 207 387 185 C382 168 349 179 340 162 C332 147 347 136 365 144 C386 153 409 152 414 133 C419 116 400 105 383 107 M386 184 C400 171 417 181 421 166 M341 161 C326 169 308 158 311 145" stroke="#BFE3DC" stroke-width="10" />
   </g>
+  <g id="rough-er" fill="#BFE3DC" stroke="#004D3E" stroke-width="4">
+    <path d="M130 243 C161 246 177 254 217 251 C261 247 286 231 322 234 C333 235 340 242 331 247 C314 254 298 249 272 258 C229 273 190 270 169 264 C149 258 136 263 125 253 C119 249 121 242 130 243 Z" />
+    <path d="M145 278 C157 277 179 288 212 286 C259 284 284 267 305 269 C315 270 317 280 310 283 C300 287 292 286 278 291 C228 310 186 302 157 292 C142 287 135 280 145 278 Z" />
+  </g>
+  <path id="outer-nuclear-membrane" d="M117 160 C119 121 144 99 185 98 C231 94 269 116 280 150 C288 172 280 193 268 205 C293 202 314 202 332 207 C339 209 341 220 333 223 C324 227 307 222 287 227 C262 233 248 241 222 244 C163 252 115 219 117 160 Z" fill="#BFE3DC" stroke="#004D3E" stroke-width="4.6" />
+  <path id="nucleus" d="M125 158 C129 125 151 107 187 106 C228 104 261 122 272 153 C283 193 252 229 218 233 C170 238 121 208 125 158 Z" fill="#EFD1FA" stroke="#460A5C" stroke-width="3.8" />
+  <path id="chromatin" d="M148 163 C154 154 160 155 166 160 S181 169 189 157 S207 144 213 152 M148 173 C157 178 161 188 156 195 M229 139 C238 137 245 143 245 151 M225 212 C237 206 247 207 252 198 M165 145 C168 134 182 129 192 134" fill="none" stroke="#A719DB" stroke-width="3" opacity="0.62" />
+  <path id="nucleolus" d="M193 192 C188 180 194 169 211 168 C225 166 239 174 238 187 C239 199 228 207 213 207 C204 207 196 200 193 192 Z" fill="#D78DF2" stroke="#460A5C" stroke-width="3.5" />
+  <path d="M204 187 Q210 179 223 183 M205 195 Q216 198 226 192" fill="none" stroke="#460A5C" stroke-width="2.4" />
+  <g id="bound-ribosomes" fill="#003366">
+    <circle cx="281" cy="199" r="4.5" /><circle cx="296" cy="197" r="4.5" /><circle cx="311" cy="197" r="4.5" /><circle cx="325" cy="200" r="4.5" />
+    <circle cx="136" cy="259" r="4.5" /><circle cx="152" cy="264" r="4.5" /><circle cx="172" cy="269" r="4.5" /><circle cx="191" cy="274" r="4.5" /><circle cx="210" cy="275" r="4.5" /><circle cx="229" cy="273" r="4.5" /><circle cx="248" cy="269" r="4.5" /><circle cx="267" cy="264" r="4.5" /><circle cx="285" cy="259" r="4.5" /><circle cx="304" cy="256" r="4.5" />
+    <circle cx="151" cy="295" r="4.5" /><circle cx="167" cy="300" r="4.5" /><circle cx="187" cy="305" r="4.5" /><circle cx="206" cy="307" r="4.5" /><circle cx="225" cy="307" r="4.5" /><circle cx="245" cy="304" r="4.5" /><circle cx="263" cy="299" r="4.5" /><circle cx="280" cy="294" r="4.5" />
+  </g>
+</g>
+<g id="free-ribosomes" fill="#003366">
+  <circle cx="360" cy="121" r="4.5" /><circle cx="347" cy="112" r="4.5" /><circle cx="327" cy="124" r="4.5" />
+  <circle cx="325" cy="258" r="4.5" /><circle cx="346" cy="246" r="4.5" /><circle cx="358" cy="240" r="4.5" />
+</g>
+<g id="golgi-apparatus" stroke="#660044" stroke-width="3.5" stroke-linejoin="round">
+  <path d="M446 147 C457 143 473 127 493 128 C512 129 532 142 544 145 C549 147 548 152 542 152 C526 152 509 138 493 138 C474 137 465 151 449 153 C443 153 442 149 446 147 Z" fill="#E3BFD7" />
+  <path d="M440 168 C452 164 471 147 493 147 C514 146 532 162 552 164 C557 165 559 171 552 173 C533 175 514 158 493 157 C476 157 458 172 442 175 C436 176 434 170 440 168 Z" fill="#FFCCEE" />
+  <path d="M446 188 C463 183 475 167 495 168 C514 168 527 184 549 185 C555 186 554 192 548 194 C527 196 510 179 494 179 C477 178 462 193 449 195 C441 195 441 190 446 188 Z" fill="#E3BFD7" />
+  <path d="M458 203 C469 198 480 186 495 188 C508 189 523 203 537 203 C542 203 541 210 535 211 C520 214 508 200 495 198 C478 197 472 207 459 210 C452 210 453 206 458 203 Z" fill="#FFCCEE" />
+  <circle cx="439" cy="129" r="6" fill="#FFCCEE" /><circle cx="554" cy="135" r="8" fill="#FFCCEE" />
+  <circle cx="557" cy="204" r="6.5" fill="#FFCCEE" /><circle cx="529" cy="218" r="5.5" fill="#FFCCEE" />
+</g>
+<g id="peroxisome">
+  <circle cx="584" cy="424" r="25" fill="#FFFFCC" stroke="#464600" stroke-width="4" />
+  <g fill="#6C6C00"><circle cx="574" cy="415" r="3.4" /><circle cx="585" cy="411" r="2.7" /><circle cx="596" cy="416" r="3.5" /><circle cx="579" cy="424" r="3.2" /><circle cx="592" cy="426" r="3.4" /><circle cx="572" cy="431" r="2.6" /><circle cx="584" cy="436" r="3.4" /></g>
+</g><g id="mitochondrion" transform="translate(583 523) rotate(-13)">
+<path d="M-53 0 C-51 -17 -31 -29 -12 -25 C7 -21 13 -18 30 -22 C46 -25 56 -14 54 2 C51 20 31 27 12 25 C-6 23 -17 18 -30 21 C-45 23 -55 14 -53 0 Z" fill="#FFDFCC" stroke="#662500" stroke-width="4.2" />
+<path d="M-45 0 C-44 -8 -34 -19 -23 -18 C-18 -18 -16 -15 -18 -9 L-22 1 C-24 7 -18 10 -14 5 L-7 -12 Q-5 -18 -1 -15 L5 -13 C8 -12 9 -9 7 -6 L3 6 C1 11 7 13 10 9 L18 -8 C20 -13 24 -13 28 -14 C32 -15 35 -14 33 -10 L29 0 C28 5 33 7 36 3 L40 -7 Q42 -10 45 -8 Q48 -4 46 3 C42 15 27 19 13 17 C-4 15 -15 12 -29 14 C-38 15 -46 10 -45 0 Z" fill="#FFD080" stroke="#662500" stroke-width="3.2" stroke-linejoin="round" /></g>
+</g>
+
+</g><text x="516" y="482" font-size="33" text-anchor="middle" fill="#225e86" font-weight="700">Central vacuole</text><path d="M236 96L220 79H206" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="236" cy="96" r="3.8" fill="#183341" stroke="none" stroke-width="3"/><text x="198" y="72" font-size="28" text-anchor="end" fill="#183341" font-weight="700">Cell wall</text><path d="M249 128L220 125H206" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="249" cy="128" r="3.8" fill="#183341" stroke="none" stroke-width="3"/><text x="198" y="118" font-size="28" text-anchor="end" fill="#183341" font-weight="700">Plasma membrane</text><path d="M335 164L220 174H206" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="335" cy="164" r="3.8" fill="#183341" stroke="none" stroke-width="3"/><text x="198" y="167" font-size="28" text-anchor="end" fill="#183341" font-weight="700">Nucleus</text><path d="M390 198L220 219H206" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="390" cy="198" r="3.8" fill="#183341" stroke="none" stroke-width="3"/><text x="198" y="212" font-size="28" text-anchor="end" fill="#183341" font-weight="700">Nucleolus</text><path d="M338 267L220 282H206" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="338" cy="267" r="3.8" fill="#183341" stroke="none" stroke-width="3"/><text x="198" y="275" font-size="28" text-anchor="end" fill="#183341" font-weight="700">Rough ER</text><text x="198" y="307" font-size="27" text-anchor="end" fill="#4a626a" font-weight="400">with ribosomes</text><path d="M236 461L220 434H206" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="236" cy="461" r="3.8" fill="#183341" stroke="none" stroke-width="3"/><text x="198" y="427" font-size="28" text-anchor="end" fill="#183341" font-weight="700">Plasmodesmata</text><path d="M584 146L841 105H860" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="584" cy="146" r="3.8" fill="#183341" stroke="none" stroke-width="3"/><text x="868" y="98" font-size="28" text-anchor="start" fill="#183341" font-weight="700">Smooth ER</text><path d="M707 185L841 208H860" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="707" cy="185" r="3.8" fill="#183341" stroke="none" stroke-width="3"/><text x="868" y="201" font-size="28" text-anchor="start" fill="#183341" font-weight="700">Golgi apparatus</text><path d="M787 324L841 325H860" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="787" cy="324" r="3.8" fill="#183341" stroke="none" stroke-width="3"/><text x="868" y="318" font-size="28" text-anchor="start" fill="#183341" font-weight="700">Chloroplast</text><path d="M772 438L841 417H860" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="772" cy="438" r="3.8" fill="#183341" stroke="none" stroke-width="3"/><text x="868" y="410" font-size="28" text-anchor="start" fill="#183341" font-weight="700">Peroxisome</text><path d="M783 536L841 527H860" fill="none" stroke="#4a626a" stroke-width="2.3"/><circle cx="783" cy="536" r="3.8" fill="#183341" stroke="none" stroke-width="3"/><text x="868" y="520" font-size="28" text-anchor="start" fill="#183341" font-weight="700">Mitochondrion</text><text x="556" y="663" font-size="26" text-anchor="middle" fill="#4a626a" font-weight="400">Section model &#183; Not to scale</text>
+</g>
+</g>
 </svg>

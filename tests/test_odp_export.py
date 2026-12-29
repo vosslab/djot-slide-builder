@@ -188,6 +188,35 @@ def test_linked_text_keeps_its_destination_and_measured_typography(tmp_path: pat
 
 
 #============================================
+def test_automatic_odp_breaks_omit_only_terminal_plain_space_runs() -> None:
+	"""Keep a wrapping ASCII space from adding a blank line in Impress."""
+	family = slide_lib.presentation_theme.ORDINARY_FONT_FAMILY
+	style = content.RunStyle(family, "172033")
+	space = content.TextRun(" ", style)
+	automatic_break = content.LineBreak(automatic=True)
+	paragraph = content.TextParagraph((
+		content.TextRun("First", style), space, content.TextRun("line", style),
+		space, space, automatic_break,
+		content.TextRun("Authored", style), space, content.LineBreak(),
+		content.TextRun("Tab", style), content.TextRun("\t", style), automatic_break,
+		content.TextRun("Nonbreaking", style), content.TextRun("\u00a0", style), automatic_break,
+		content.TextRun("Last", style),
+	), primitives.Typography(primitives.StyleRole.BODY, family, 20, 20, 20),
+		primitives.ParagraphProperties(primitives.HorizontalAlignment.START, 0, 0, 26, 0, 0, 0, ()))
+	textbox = lxml.etree.Element("textbox")
+	automatic_styles = lxml.etree.Element("styles")
+	slide_lib.odp_text.write_text(textbox, automatic_styles, content.TextContent((paragraph,)), 0, 0, {}, ())
+	written, = textbox
+	lines = [""]
+	for child in written:
+		if child.tag == f"{{{exporter.TEXT_NS}}}line-break":
+			lines.append("")
+		else:
+			lines[-1] += "".join(child.itertext())
+	assert lines == ["First line", "Authored ", "Tab\t", "Nonbreaking\u00a0", "Last"]
+
+
+#============================================
 def exported_content(tmp_path: pathlib.Path, source: str) -> lxml.etree._Element:
 	"""Read the editable content from the ODP generated for one Djot specimen."""
 	plan = layout_test_helpers.compile_source(tmp_path, source).plan

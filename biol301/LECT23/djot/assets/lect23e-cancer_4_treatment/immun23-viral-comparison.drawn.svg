@@ -1,1 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><rect width="900" height="520" rx="24" fill="white"/><style>text{font:600 21px Arial,Helvetica,sans-serif;fill:#243746}.s{font-size:17px;font-weight:400}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#17324d"/></marker></defs><rect x="45" y="70" width="360" height="360" rx="25" fill="#f2f6f8" stroke="#d4e0e7" stroke-width="3"/><text x="225" y="115" text-anchor="middle" class="s">before exposure</text><circle cx="150" cy="220" r="30" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><circle cx="150" cy="220" r="7.5" fill="#e76f51"/><circle cx="225" cy="190" r="30" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><circle cx="225" cy="190" r="7.5" fill="#e76f51"/><circle cx="300" cy="225" r="30" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><circle cx="300" cy="225" r="7.5" fill="#e76f51"/><circle cx="180" cy="305" r="30" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><circle cx="180" cy="305" r="7.5" fill="#e76f51"/><circle cx="275" cy="300" r="30" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><circle cx="275" cy="300" r="7.5" fill="#e76f51"/><text x="225" y="390" text-anchor="middle" class="s">illustrative cells</text><rect x="495" y="70" width="360" height="360" rx="25" fill="#f2f6f8" stroke="#d4e0e7" stroke-width="3"/><text x="675" y="115" text-anchor="middle" class="s">after exposure</text><circle cx="600" cy="220" r="30" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><circle cx="600" cy="220" r="7.5" fill="#e76f51"/><circle cx="600" cy="190" r="8" fill="#7868a6"/><circle cx="675" cy="190" r="30" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><circle cx="675" cy="190" r="7.5" fill="#e76f51"/><circle cx="750" cy="225" r="30" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><circle cx="750" cy="225" r="7.5" fill="#e76f51"/><circle cx="630" cy="305" r="30" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><circle cx="630" cy="305" r="7.5" fill="#e76f51"/><circle cx="630" cy="275" r="8" fill="#7868a6"/><circle cx="725" cy="300" r="30" fill="#e76f51" opacity=".18" stroke="#e76f51" stroke-width="5"/><circle cx="725" cy="300" r="7.5" fill="#e76f51"/><text x="675" y="390" text-anchor="middle" class="s">illustrative cells</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="373" viewBox="0 0 1000 373" role="img" aria-labelledby="title desc">
+<title id="title">Fictional infection and lysis comparison</title>
+<desc id="desc">Following the same exposure, eight of ten dividing cells and one of ten non-dividing cells were infected. Six of ten dividing cells and zero of ten non-dividing cells were lysed. These are fictional course counts.</desc>
+<g font-family="Atkinson Hyperlegible Next,Atkinson Hyperlegible,Arial,sans-serif">
+<defs><marker id="arrow" viewBox="0 0 11 12" refX="10" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#425763"/></marker></defs>
+<text x="503" y="42" text-anchor="middle" fill="#173343" font-size="32" font-weight="700">Fictional results after the same exposure</text>
+<text x="438" y="95" text-anchor="start" fill="#173343" font-size="24" font-weight="700">Number of cells out of 10</text>
+<path d="M435 110 H861" fill="none" stroke="#425763" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M435 110 V325" fill="none" stroke="#C7D5D8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="435" y="352" text-anchor="middle" fill="#425763" font-size="22">0</text>
+<path d="M520.2 110 V325" fill="none" stroke="#C7D5D8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="520" y="352" text-anchor="middle" fill="#425763" font-size="22">2</text>
+<path d="M605.4 110 V325" fill="none" stroke="#C7D5D8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="605" y="352" text-anchor="middle" fill="#425763" font-size="22">4</text>
+<path d="M690.6 110 V325" fill="none" stroke="#C7D5D8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="691" y="352" text-anchor="middle" fill="#425763" font-size="22">6</text>
+<path d="M775.8 110 V325" fill="none" stroke="#C7D5D8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="776" y="352" text-anchor="middle" fill="#425763" font-size="22">8</text>
+<path d="M861 110 V325" fill="none" stroke="#C7D5D8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="861" y="352" text-anchor="middle" fill="#425763" font-size="22">10</text>
+<text x="131" y="170" text-anchor="middle" fill="#173343" font-size="31" font-weight="700">Infected</text>
+<text x="409" y="153" text-anchor="end" fill="#173343" font-size="25">Dividing</text>
+<text x="409" y="192" text-anchor="end" fill="#173343" font-size="25">Non-dividing</text>
+<rect x="435" y="134" width="340.8" height="25" rx="3" fill="#7EB9BC" stroke="#176E70" stroke-width="2"/>
+<text x="791.8" y="154" text-anchor="start" fill="#173343" font-size="24" font-weight="700">8</text>
+<rect x="435" y="172" width="42.6" height="25" rx="3" fill="#E4C5E0" stroke="#60407A" stroke-width="2"/>
+<text x="493.6" y="192" text-anchor="start" fill="#173343" font-size="24" font-weight="700">1</text>
+<text x="131" y="278" text-anchor="middle" fill="#173343" font-size="31" font-weight="700">Lysed</text>
+<text x="409" y="261" text-anchor="end" fill="#173343" font-size="25">Dividing</text>
+<text x="409" y="300" text-anchor="end" fill="#173343" font-size="25">Non-dividing</text>
+<rect x="435" y="242" width="255.60000000000002" height="25" rx="3" fill="#7EB9BC" stroke="#176E70" stroke-width="2"/>
+<text x="706.6" y="262" text-anchor="start" fill="#173343" font-size="24" font-weight="700">6</text>
+<ellipse cx="435" cy="293" rx="4.5" ry="4.5" fill="white" stroke="#60407A" stroke-width="2.6" />
+<text x="451.0" y="300" text-anchor="start" fill="#173343" font-size="24" font-weight="700">0</text>
+</g>
+</svg>

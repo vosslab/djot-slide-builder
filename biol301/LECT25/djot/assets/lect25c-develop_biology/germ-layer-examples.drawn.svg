@@ -1,26 +1,216 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1170" height="759" viewBox="15 8 1170 759" role="img" aria-labelledby="title desc">
-<title id="title">Examples of germ layer derivatives</title><desc id="desc">Three rows connect ectoderm to a neuron and epidermis, mesoderm to skeletal muscle and red blood cells, and endoderm to intestinal and lung epithelium. Each is a simplified teaching drawing, not a micrograph.</desc>
-<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#41515b"/></marker></defs>
-<g font-family="Arial,sans-serif" fill="#263d4a"><text x="25" y="45" font-size="36" font-weight="bold">Examples of derivatives</text><text x="25" y="76" font-size="24">Simplified teaching illustrations</text></g>
-<!-- Three distinct hue-coded tracks; hues denote ancestry, not tissue appearance. -->
+<title id="title">Examples of germ layer derivatives</title><desc id="desc">Three rows connect ectoderm to a neuron and epidermis, mesoderm to skeletal muscle and red blood cells, and endoderm to intestinal and lung epithelium. The gut example shows a brush border and a goblet cell. A lung locator leads to adjoining alveolar air spaces lined by thin, flat cells. The six examples are schematic and independently enlarged.</desc>
+<g font-family="Atkinson Hyperlegible Next, Arial,sans-serif" fill="#263d4a"><text x="25" y="45" font-size="36" font-weight="bold">Examples of derivatives</text><text x="25" y="76" font-size="30">Simplified schematics</text></g>
+<!-- Colored row headings identify germ layers; horizontal rules group each pair of examples. -->
 <g fill="none" stroke-width="3"><path d="M25 308 H1175 M25 537 H1175" stroke="#d4dcdf"/></g>
-<g font-family="Arial,sans-serif" font-size="34" font-weight="bold"><text x="32" y="175" fill="#314f8a">Ectoderm</text><text x="32" y="405" fill="#a14269">Mesoderm</text><text x="32" y="632" fill="#89620b">Endoderm</text></g>
-<g stroke="#41515b" stroke-width="3" fill="none" marker-end="url(#tip)"><path d="M220 165 H280"/><path d="M220 395 H280"/><path d="M220 622 H280"/></g>
-<!-- neuron -->
-<g id="neuron" stroke="#4267a1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
- <path d="M397 172 Q378 150 357 155 L332 134 M359 155 L335 172 M367 145 L359 120 M397 171 Q376 182 361 202 L335 210 M363 200 L352 222 M399 169 Q390 141 401 119 L390 98 M402 121 L420 103 M419 169 Q449 166 467 169 L514 169 M514 169 L529 154 M514 169 L530 183"/>
- <path d="M374 169 Q378 145 401 145 Q428 143 436 166 Q439 192 414 198 Q387 200 374 169 Z" fill="#a8c4e6"/>
- <circle cx="405" cy="171" r="12" fill="#6688bc" stroke="none"/>
+<g font-family="Atkinson Hyperlegible Next, Arial,sans-serif" font-size="40" font-weight="bold"><text x="32" y="175" fill="#314f8a">Ectoderm</text><text x="32" y="405" fill="#a14269">Mesoderm</text><text x="32" y="632" fill="#89620b">Endoderm</text></g>
+
+<g stroke-linecap="round" stroke-linejoin="round">
+<g id="neuron" transform="translate(296 87)">
+<g fill="none" stroke="#41619a" stroke-width="4.5">
+ <path d="M95 72 Q74 54 50 44 Q37 39 19 41 M51 45 Q49 30 32 20 M40 29 L24 27 M77 59 Q70 37 61 29 M66 36 L66 19
+ M96 66 Q93 38 83 23 L66 12 M83 23 Q92 12 103 8 M91 17 L92 6
+ M89 91 Q67 94 44 109 Q34 119 14 119 M45 109 L44 128 M63 98 Q45 96 28 98
+ M98 102 Q92 120 78 134 L68 147 M83 129 L86 145
+ M120 70 Q129 49 143 41 L151 29 M142 41 L160 40
+ M119 100 Q132 114 140 131 M135 121 L149 125"/>
+ <path d="M137 83 C169 81 191 90 216 83 S245 73 259 69 M245 75 Q253 78 269 78 M231 80 Q247 95 263 96 M252 94 L261 105 M251 72 L259 58"/>
 </g>
-<!-- epidermal stratified cells -->
-<g id="epidermis" transform="translate(725 103)" stroke="#8d679e" stroke-width="3"><path d="M0 82 H266 V140 H0 Z" fill="#e8c9d8"/><path d="M0 45 H266 V82 H0 Z" fill="#eedbe3"/><path d="M0 19 H266 V45 H0 Z" fill="#f5e9e7"/><path d="M40 82 V140 M85 82 V140 M130 82 V140 M175 82 V140 M220 82 V140 M58 45 V82 M120 45 V82 M182 45 V82 M236 45 V82 M70 19 V45 M150 19 V45 M226 19 V45" fill="none"/><g fill="#98709e" stroke="none"><ellipse cx="20" cy="111" rx="8" ry="12"/><ellipse cx="63" cy="111" rx="8" ry="12"/><ellipse cx="107" cy="111" rx="8" ry="12"/><ellipse cx="153" cy="111" rx="8" ry="12"/><ellipse cx="198" cy="111" rx="8" ry="12"/><ellipse cx="242" cy="111" rx="8" ry="12"/></g></g>
-<!-- skeletal muscle -->
-<g id="muscle" transform="translate(315 330)" stroke="#a44f6d" stroke-width="3"><rect width="245" height="54" rx="26" fill="#e9abb9"/><rect y="62" width="245" height="54" rx="26" fill="#e9abb9"/><g fill="none" stroke="#bc6d85" stroke-width="3"><path d="M32 3 V51 M54 2 V52 M76 2 V52 M98 2 V52 M120 2 V52 M142 2 V52 M164 2 V52 M186 2 V52 M208 3 V51 M32 65 V113 M54 64 V114 M76 64 V114 M98 64 V114 M120 64 V114 M142 64 V114 M164 64 V114 M186 64 V114 M208 65 V113"/></g><g fill="#7e4d74" stroke="none"><ellipse cx="44" cy="10" rx="15" ry="5"/><ellipse cx="160" cy="10" rx="15" ry="5"/><ellipse cx="88" cy="72" rx="15" ry="5"/><ellipse cx="204" cy="72" rx="15" ry="5"/></g></g>
-<!-- human red blood cells -->
-<g id="blood" fill="#d87980" stroke="#a24958" stroke-width="4"><ellipse cx="770" cy="382" rx="51" ry="37"/><ellipse cx="871" cy="408" rx="51" ry="37"/><ellipse cx="969" cy="367" rx="51" ry="37"/><g fill="#f0b4b3" stroke="none"><ellipse cx="770" cy="382" rx="24" ry="14"/><ellipse cx="871" cy="408" rx="24" ry="14"/><ellipse cx="969" cy="367" rx="24" ry="14"/></g></g>
-<!-- intestinal lining: brush border and columnar cells -->
-<g id="intestine" transform="translate(325 573)" stroke="#a77722" stroke-width="3"><rect x="0" y="20" width="235" height="93" rx="4" fill="#f4d796"/><path d="M39 20 V113 M78 20 V113 M117 20 V113 M156 20 V113 M195 20 V113" fill="none"/><path d="M2 16 H233" stroke-width="8"/><g fill="#b48b4c" stroke="none"><ellipse cx="20" cy="86" rx="9" ry="13"/><ellipse cx="59" cy="86" rx="9" ry="13"/><ellipse cx="98" cy="86" rx="9" ry="13"/><ellipse cx="137" cy="86" rx="9" ry="13"/><ellipse cx="176" cy="86" rx="9" ry="13"/><ellipse cx="215" cy="86" rx="9" ry="13"/></g></g>
-<!-- alveolar epithelial lining shown bordering a single simplified air space -->
-<g id="alveolus" transform="translate(860 627)"><ellipse rx="103" ry="67" fill="#fff" stroke="#bb8e4a" stroke-width="12"/><g fill="#99703a"><ellipse cx="-69" cy="-47" rx="13" ry="5" transform="rotate(-30 -69 -47)"/><ellipse cy="-67" rx="13" ry="5"/><ellipse cx="70" cy="-47" rx="13" ry="5" transform="rotate(30 70 -47)"/><ellipse cx="0" cy="67" rx="13" ry="5"/></g><text x="0" y="9" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" fill="#644c2c">air space</text></g>
-<g font-family="Arial,sans-serif" font-size="30" fill="#263d4a" text-anchor="middle"><text x="435" y="280">Neuron</text><text x="855" y="280">Epidermis</text><text x="435" y="510">Skeletal muscle</text><text x="865" y="510">Red blood cells</text><text x="442" y="750">Intestinal epithelium</text><text x="860" y="750">Lung epithelium</text></g>
+<path d="M93 54 Q99 70 105 68 Q118 70 130 51 Q123 67 124 73 Q127 81 165 83 Q133 86 125 89 Q115 94 132 117 Q113 103 107 105 Q102 108 91 124 Q95 109 94 103 Q94 91 66 99 Q85 89 87 84 Q91 78 67 58 Q88 72 93 71 Q97 70 93 54 Z" fill="#accce4" stroke="#41619a" stroke-width="3"/>
+<circle cx="107" cy="85" r="10" fill="#6e8cb9" stroke="#41619a" stroke-width="2"/><circle cx="108" cy="84" r="3" fill="#394f84"/>
+</g>
+<g id="epidermis" transform="translate(728 105)" stroke="#855777" stroke-width="3">
+<path d="M0 25 Q50 16 94 21 T182 23 Q222 17 266 21 L266 122 Q247 119 224 129 T160 126 Q137 113 111 123 T58 130 Q30 120 0 125 Z" fill="#e4a9bd"/>
+<path d="M0 25 Q50 16 94 21 T182 23 Q222 17 266 21 L266 83 Q240 79 213 85 Q178 95 152 83 Q127 76 106 83 Q81 96 58 89 Q28 77 0 85 Z" fill="#f0c3c9"/>
+<path d="M0 25 Q50 16 94 21 T182 23 Q222 17 266 21 L266 51 Q230 46 197 52 T130 51 Q99 45 73 52 T0 52 Z" fill="#f2cbd1"/>
+<path d="M0 25 Q50 16 94 21 T182 23 Q222 17 266 21 L266 35 Q229 30 199 37 T128 37 Q96 31 68 38 T0 39 Z" fill="#f9e4ce"/>
+<g fill="none" stroke="#a16a87" stroke-width="2.4">
+<path d="M38 21 Q33 29 23 31 L0 32 M23 31 Q49 30 70 29 L84 21 M70 29 L80 36 M135 25 L125 30 L141 38 M125 30 Q156 33 175 29 L185 23 M175 29 L186 38 M241 20 L231 27 L243 34 M231 27 L211 28"/>
+<path d="M32 40 L43 47 L35 55 M91 35 L83 44 L93 49 M145 38 L160 45 L149 54 M215 34 L205 43 L215 49
+ M0 66 Q20 65 27 63 L35 55 M27 63 L42 81 M65 89 L75 74 L66 63 L43 47 M66 63 L89 62 L97 50 M89 62 L102 77 L106 83
+ M102 77 L129 69 L137 52 M129 69 L145 81 M160 45 L176 62 L164 87 M176 62 L201 70 L214 85 M201 70 L215 49 M240 81 L247 66 L239 49 M247 66 L266 63"/>
+<path d="M31 82 Q24 99 28 121 M61 90 Q53 107 57 129 M88 89 Q78 104 82 131 M114 81 Q109 100 111 123 M145 80 Q139 99 141 118 M174 89 Q169 105 171 131 M205 88 Q198 105 202 134 M236 80 Q233 101 235 124"/>
+</g>
+<g fill="#81566e" stroke="none">
+<ellipse cx="14" cy="105" rx="5" ry="9" transform="rotate(8 14 105)"/>
+<ellipse cx="43" cy="108" rx="5" ry="9" transform="rotate(8 43 108)"/>
+<ellipse cx="69" cy="114" rx="5" ry="9" transform="rotate(8 69 114)"/>
+<ellipse cx="98" cy="104" rx="5" ry="9" transform="rotate(8 98 104)"/>
+<ellipse cx="125" cy="101" rx="5" ry="9" transform="rotate(8 125 101)"/>
+<ellipse cx="155" cy="105" rx="5" ry="9" transform="rotate(8 155 105)"/>
+<ellipse cx="188" cy="113" rx="5" ry="9" transform="rotate(8 188 113)"/>
+<ellipse cx="218" cy="105" rx="5" ry="9" transform="rotate(8 218 105)"/>
+<ellipse cx="251" cy="102" rx="5" ry="9" transform="rotate(8 251 102)"/>
+<ellipse cx="13" cy="75" rx="7" ry="3" />
+<ellipse cx="50" cy="65" rx="8" ry="4" />
+<ellipse cx="78" cy="78" rx="8" ry="5" />
+<ellipse cx="110" cy="61" rx="9" ry="4" />
+<ellipse cx="149" cy="69" rx="8" ry="5" />
+<ellipse cx="184" cy="77" rx="8" ry="5" />
+<ellipse cx="230" cy="65" rx="8" ry="5" />
+<ellipse cx="257" cy="74" rx="7" ry="4" />
+<ellipse cx="19" cy="46" rx="8" ry="2" />
+<ellipse cx="62" cy="46" rx="7" ry="2" />
+<ellipse cx="120" cy="43" rx="7" ry="2" />
+<ellipse cx="182" cy="46" rx="8" ry="2" />
+<ellipse cx="237" cy="40" rx="7" ry="2" />
+</g></g>
+<g id="muscle" transform="translate(307 360) rotate(-8)">
+<defs><clipPath id="fiber-section"><path d="M4 0 C71 7 165 2 232 0 Q246 3 247 19 Q247 33 236 37 C172 39 79 45 6 37 Q-4 18 4 0 Z"/></clipPath></defs>
+<g transform="translate(15 0)">
+<path d="M4 0 C71 7 165 2 232 0 Q246 3 247 19 Q247 33 236 37 C172 39 79 45 6 37 Q-4 18 4 0 Z" fill="#ecaab0" stroke="#9d5062" stroke-width="3"/>
+<g clip-path="url(#fiber-section)" fill="none" stroke="#c17483" stroke-width="5">
+<path d="M16 0 q10 20 1 42" />
+<path d="M32 0 q10 20 1 42" />
+<path d="M48 0 q10 20 1 42" />
+<path d="M64 0 q10 20 1 42" />
+<path d="M80 0 q10 20 1 42" />
+<path d="M96 0 q10 20 1 42" />
+<path d="M112 0 q10 20 1 42" />
+<path d="M128 0 q10 20 1 42" />
+<path d="M144 0 q10 20 1 42" />
+<path d="M160 0 q10 20 1 42" />
+<path d="M176 0 q10 20 1 42" />
+<path d="M192 0 q10 20 1 42" />
+<path d="M208 0 q10 20 1 42" />
+<path d="M224 0 q10 20 1 42" />
+</g><path d="M9 12 Q108 20 228 10 M10 28 Q118 36 231 24" fill="none" stroke="#edb8ba" stroke-width="1.8"/>
+<ellipse cx="235" cy="18" rx="11" ry="18" fill="#d98c97" stroke="#9d5062" stroke-width="2.6"/>
+<g fill="#a76376"><circle cx="233" cy="10" r="2"/><circle cx="237" cy="18" r="2"/><circle cx="232" cy="25" r="2"/></g>
+<ellipse cx="52" cy="6" rx="12" ry="3.7" fill="#75415c"/>
+<ellipse cx="159" cy="36" rx="12" ry="3.7" fill="#75415c"/>
+</g>
+<g transform="translate(-2 48)">
+<path d="M4 0 C71 7 165 2 232 0 Q246 3 247 19 Q247 33 236 37 C172 39 79 45 6 37 Q-4 18 4 0 Z" fill="#ecaab0" stroke="#9d5062" stroke-width="3"/>
+<g clip-path="url(#fiber-section)" fill="none" stroke="#c17483" stroke-width="5">
+<path d="M16 0 q10 20 1 42" />
+<path d="M32 0 q10 20 1 42" />
+<path d="M48 0 q10 20 1 42" />
+<path d="M64 0 q10 20 1 42" />
+<path d="M80 0 q10 20 1 42" />
+<path d="M96 0 q10 20 1 42" />
+<path d="M112 0 q10 20 1 42" />
+<path d="M128 0 q10 20 1 42" />
+<path d="M144 0 q10 20 1 42" />
+<path d="M160 0 q10 20 1 42" />
+<path d="M176 0 q10 20 1 42" />
+<path d="M192 0 q10 20 1 42" />
+<path d="M208 0 q10 20 1 42" />
+<path d="M224 0 q10 20 1 42" />
+</g><path d="M9 12 Q108 20 228 10 M10 28 Q118 36 231 24" fill="none" stroke="#edb8ba" stroke-width="1.8"/>
+<ellipse cx="235" cy="18" rx="11" ry="18" fill="#d98c97" stroke="#9d5062" stroke-width="2.6"/>
+<g fill="#a76376"><circle cx="233" cy="10" r="2"/><circle cx="237" cy="18" r="2"/><circle cx="232" cy="25" r="2"/></g>
+<ellipse cx="80" cy="38" rx="12" ry="3.7" fill="#75415c"/>
+<ellipse cx="188" cy="5" rx="12" ry="3.7" fill="#75415c"/>
+</g>
+</g>
+<g id="blood" transform="translate(723 344)" stroke-linejoin="round">
+<g transform="translate(66 39) rotate(-18)">
+<ellipse rx="55" ry="34" fill="#cb6166" stroke="#923f4a" stroke-width="3.5"/>
+<path d="M-39 -1 C-31 -16 -6 -24 16 -18 Q4 -17 -4 -10 Q-15 -2 -31 1 Z" fill="#e88b89"/>
+<ellipse cx="2" cy="3" rx="25" ry="13" fill="#eca39a"/><path d="M-20 5 Q-13 -11 11 -8 Q16 -7 22 -4" fill="none" stroke="#ac5159" stroke-width="3"/></g>
+<g transform="translate(165 71) rotate(13)">
+<ellipse rx="51" ry="35" fill="#d06b70" stroke="#923f4a" stroke-width="3.5"/>
+<path d="M-39 -4 Q-30 -26 7 -25 Q-15 -17 -25 -6 Z" fill="#e99491"/>
+<ellipse cx="2" cy="2" rx="24" ry="14" fill="#efa69f"/><path d="M-21 4 Q-13 -12 10 -10 Q19 -9 22 -4" fill="none" stroke="#ad545b" stroke-width="3"/></g>
+<g transform="translate(237 16) rotate(-19)"><path d="M-48 -8 Q-37 -18 -19 -12 Q-2 -4 16 -10 Q36 -18 47 -8 Q58 3 41 11 Q24 19 6 14 Q-6 10 -22 15 Q-42 20 -49 8 Q-54 0 -48 -8 Z" fill="#d77879" stroke="#923f4a" stroke-width="3.5"/><path d="M-36 -6 Q-24 -8 -13 -4 Q3 3 20 -4 Q32 -8 39 -6" fill="none" stroke="#a54b56" stroke-width="3"/></g></g>
+<g id="intestine" transform="translate(308 574)" stroke="#8a653d" stroke-width="3">
+<path d="M0 26 Q70 -3 137 6 T258 28 L253 112 Q201 90 137 86 T13 111 Z" fill="#f6d49a"/>
+<path d="M0 26 Q70 -3 137 6 T258 28" fill="none" stroke="#bc8b45" stroke-width="6"/>
+<path d="M13 111 Q75 82 137 86 T253 112" fill="none" stroke="#a36f43" stroke-width="4"/>
+<path d="M30 15 Q35 45 42 99 M63 8 Q65 44 70 90 M96 5 Q95 48 99 87 M130 5 Q129 36 127 85 M164 9 Q163 39 158 88 M196 15 Q193 46 189 93 M227 21 Q221 60 219 101" fill="none" stroke="#ac8152" stroke-width="2.6"/>
+<path d="M98 5 Q93 28 100 42 Q111 55 107 74 L107 86 L122 85 Q118 61 123 48 Q134 29 125 5" fill="#ffefd7" stroke="#a5774a" stroke-width="2.8"/>
+<g fill="#e2b9a0" stroke="none"><circle cx="105" cy="16" r="4.4"/><circle cx="117" cy="14" r="4.6"/><circle cx="111" cy="26" r="5.2"/><circle cx="120" cy="34" r="3.5"/><circle cx="104" cy="35" r="3.4"/></g>
+<ellipse cx="23" cy="78" rx="6" ry="12" fill="#94705b" stroke="none" transform="rotate(-10 23 78)"/>
+<ellipse cx="53" cy="69" rx="6" ry="12" fill="#94705b" stroke="none" transform="rotate(-7 53 69)"/>
+<ellipse cx="84" cy="63" rx="6" ry="12" fill="#94705b" stroke="none" transform="rotate(-4 84 63)"/>
+<ellipse cx="114" cy="72" rx="6" ry="12" fill="#94705b" stroke="none" transform="rotate(2 114 72)"/>
+<ellipse cx="143" cy="62" rx="6" ry="12" fill="#94705b" stroke="none" transform="rotate(4 143 62)"/>
+<ellipse cx="175" cy="66" rx="6" ry="12" fill="#94705b" stroke="none" transform="rotate(8 175 66)"/>
+<ellipse cx="207" cy="72" rx="6" ry="12" fill="#94705b" stroke="none" transform="rotate(9 207 72)"/>
+<ellipse cx="240" cy="81" rx="6" ry="12" fill="#94705b" stroke="none" transform="rotate(10 240 81)"/>
+<path d="M1 25.6 l-2.5 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M6 23.5 l-2.4 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M11 21.6 l-2.3 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M16 19.7 l-2.2 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M21 18.0 l-2.0 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M26 16.4 l-1.9 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M31 14.8 l-1.8 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M36 13.4 l-1.7 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M41 12.0 l-1.5 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M46 10.8 l-1.4 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M51 9.7 l-1.3 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M56 8.6 l-1.2 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M61 7.7 l-1.1 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M66 6.9 l-0.9 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M71 6.1 l-0.8 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M76 5.5 l-0.7 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M81 5.0 l-0.6 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M86 4.6 l-0.5 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M91 4.2 l-0.3 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M96 4.0 l-0.2 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M126 4.8 l0.5 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M131 5.3 l0.6 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M136 5.9 l0.8 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M141 6.6 l0.9 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M146 7.4 l0.9 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M151 8.1 l0.9 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M156 8.9 l1.0 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M161 9.7 l1.0 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M166 10.5 l1.0 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M171 11.4 l1.0 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M176 12.2 l1.0 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M181 13.1 l1.0 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M186 13.9 l1.1 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M191 14.8 l1.1 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M196 15.7 l1.1 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M201 16.6 l1.1 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M206 17.6 l1.1 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M211 18.5 l1.1 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M216 19.5 l1.2 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M221 20.4 l1.2 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M226 21.4 l1.2 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M231 22.4 l1.2 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M236 23.4 l1.2 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M241 24.4 l1.2 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M246 25.5 l1.2 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M251 26.5 l1.3 -7" stroke="#9c733e" stroke-width="2.4"/>
+<path d="M256 27.6 l1.3 -7" stroke="#9c733e" stroke-width="2.4"/>
+</g>
+<g id="alveolus" transform="translate(683 554)">
+<g id="lung-locator" stroke-linejoin="round">
+<path d="M53 44 C46 21 30 29 17 55 C7 76 3 103 8 121 Q10 129 21 125 L41 117 Q52 113 52 102 Z M64 43 C72 25 86 31 98 56 Q114 86 109 121 Q108 128 101 125 L81 118 Q73 113 75 104 Q72 96 66 95 Q61 88 63 78 Z" fill="#edc9b3" stroke="#956749" stroke-width="3.2"/>
+<path d="M55 16 V57 L32 80 M58 52 L82 74" fill="none" stroke="#9e7256" stroke-width="7"/>
+<path d="M55 16 V55 L34 79 M58 52 L82 74" fill="none" stroke="#f7dfbf" stroke-width="3.7"/>
+<path d="M34 78 L20 88 M35 77 L31 98 M80 72 L94 83 M81 73 L83 90" fill="none" stroke="#b28666" stroke-width="3"/>
+<circle cx="89" cy="99" r="8" fill="#f9ede3" stroke="#855482" stroke-width="3"/>
+</g>
+<path d="M97 96 L126 79 L195 79" fill="none" stroke="#946f83" stroke-width="2.7"/>
+<g id="alveolar-section" transform="translate(155 3)">
+<defs><path id="septa" d="M4 47 C19 50 29 47 38 39 C48 28 57 16 70 4 Q83 7 91 13 M38 39 C42 50 44 60 41 74 C38 92 50 103 60 113
+ M2 126 C23 119 43 120 60 113 C77 105 81 92 91 82 M91 82 C75 68 68 54 70 40 C71 26 82 18 91 13 C106 4 120 4 130 3
+ M91 82 C108 86 127 86 144 74 C158 63 161 52 163 44 M163 44 C149 35 139 20 130 3 M163 44 C177 32 197 27 211 30 C218 32 229 36 236 39
+ M144 74 C154 88 151 103 161 117 M60 113 C65 125 72 133 77 139 M161 117 C145 125 143 133 138 142 M161 117 C181 113 190 107 205 99 C220 92 230 94 240 96 M205 99 C203 86 200 73 207 62 Q219 44 236 39"/></defs>
+<use href="#septa" fill="none" stroke="#ac788a" stroke-width="8.5"/>
+<use href="#septa" fill="none" stroke="#f6d8c8" stroke-width="4.8"/>
+<g fill="#f0c8be" stroke="#ad7887" stroke-width="1.1">
+<g transform="translate(21 48) rotate(-8)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+<g transform="translate(54 19) rotate(-47)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+<g transform="translate(43 62) rotate(91)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+<g transform="translate(45 97) rotate(56)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+<g transform="translate(32 118) rotate(-8)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+<g transform="translate(77 100) rotate(-54)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+<g transform="translate(71 59) rotate(67)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+<g transform="translate(82 20) rotate(-35)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+<g transform="translate(122 80) rotate(-17)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+<g transform="translate(157 57) rotate(-62)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+<g transform="translate(148 28) rotate(51)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+<g transform="translate(185 32) rotate(-18)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+<g transform="translate(155 94) rotate(76)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+<g transform="translate(179 112) rotate(-18)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+<g transform="translate(205 80) rotate(86)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+<g transform="translate(217 50) rotate(-42)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+<g transform="translate(146 130) rotate(-60)"><path d="M-13 0 Q-6 -2 -3 -5 Q2 -7 7 -3 L13 0 Q0 3 -13 0 Z"/><ellipse cx="0" cy="-2" rx="5.8" ry="2.8" fill="#794c69" stroke="none"/></g>
+</g></g></g></g>
+<g font-family="Atkinson Hyperlegible Next, Arial,sans-serif" font-size="37" fill="#263d4a" text-anchor="middle"><text x="435" y="280">Neuron</text><text x="855" y="280">Epidermis</text><text x="435" y="510">Skeletal muscle</text><text x="865" y="510">Red blood cells</text><text x="442" y="750">Intestinal epithelium</text><text x="860" y="750">Lung epithelium</text></g>
 </svg>

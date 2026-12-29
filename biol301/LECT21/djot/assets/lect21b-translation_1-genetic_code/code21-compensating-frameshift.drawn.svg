@@ -1,1 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="699" height="313" viewBox="14 15 699 313"><title>A compensating insertion restores the downstream frame</title><desc>A first one-base insertion shifts codons; a later one-base deletion restores triplet boundaries after the second change.</desc><style>text{font-family:Arial,sans-serif;fill:#18324b}.t{font-size:23px;font-weight:bold}.s{font-size:19px}.a{fill:#e8eff7;stroke:#285d9b;stroke-width:2}.b{fill:#fff0c2;stroke:#a86d11;stroke-width:2}.g{fill:#e7f3f4;stroke:#087f73;stroke-width:2}</style><text x="24" y="100" class="s">Original</text><text x="200" y="100" class="t">AUG | GAA | CCU | UGG | UAA</text><text x="24" y="175" class="s">After +C</text><text x="200" y="175" class="t">AUG | CGA | ACC | UUG | GUA &#8230;</text><text x="24" y="250" class="s">After &#8722;A</text><text x="200" y="250" class="t">AUG | CGA | CCU | UGG | UAA</text><rect x="190" y="275" width="165" height="42" rx="5" class="a" /><rect x="355" y="275" width="165" height="42" rx="5" class="b" /><rect x="520" y="275" width="165" height="42" rx="5" class="g" /><text x="205" y="303" class="s">start unchanged</text><text x="370" y="303" class="s">local change</text><text x="535" y="303" class="s">frame restored</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="699" height="313" viewBox="14 15 699 313" role="img" aria-labelledby="title desc">
+  <title id="title">A compensating deletion restores the downstream frame</title>
+  <desc id="desc">The original codons are AUG, GAA, CCU, UGG and UAA. Inserting C after AUG shifts the downstream frame and leaves a single A at the end of this strip. Deleting the A immediately after CGA restores the CCU, UGG and UAA codons. AUG stays the same and CGA replaces GAA.</desc>
+  <style>
+    text { font-family: "Atkinson Hyperlegible Next", Arial, sans-serif; fill: #18324b; }
+    .label { font-size: 19px; }
+    .codons { font-family: "Atkinson Hyperlegible Mono", monospace; font-size: 23px; font-weight: 700; text-anchor: middle; }
+    .caption { font-size: 18px; font-weight: 700; text-anchor: middle; }
+  </style>
+  <g id="original">
+    <text x="24" y="100" class="label">Original</text>
+    <text y="100" class="codons"><tspan x="227">AUG</tspan><tspan x="273">|</tspan><tspan x="319">GAA</tspan><tspan x="365">|</tspan><tspan x="411">CCU</tspan><tspan x="457">|</tspan><tspan x="503">UGG</tspan><tspan x="549">|</tspan><tspan x="595">UAA</tspan></text>
+  </g>
+  <g id="insertion">
+    <text x="24" y="175" class="label">After +C</text>
+    <text y="175" class="codons"><tspan x="227">AUG</tspan><tspan x="273">|</tspan><tspan x="319">CGA</tspan><tspan x="365">|</tspan><tspan x="411">ACC</tspan><tspan x="457">|</tspan><tspan x="503">UUG</tspan><tspan x="549">|</tspan><tspan x="595">GUA</tspan><tspan x="641">|</tspan><tspan x="674">A</tspan></text>
+    <text x="674" y="198" font-size="16" text-anchor="middle">left over</text>
+  </g>
+  <g id="compensating-deletion">
+    <text x="24" y="250" class="label">After &#8722;A</text>
+    <text y="250" class="codons"><tspan x="227">AUG</tspan><tspan x="273">|</tspan><tspan x="319">CGA</tspan><tspan x="365">|</tspan><tspan x="411">CCU</tspan><tspan x="457">|</tspan><tspan x="503">UGG</tspan><tspan x="549">|</tspan><tspan x="595">UAA</tspan></text>
+    <g stroke-width="2">
+      <rect x="182" y="269" width="90" height="42" rx="5" fill="#e8eff7" stroke="#285d9b"/>
+      <rect x="274" y="269" width="90" height="42" rx="5" fill="#fff0c2" stroke="#a86d11"/>
+      <rect x="366" y="269" width="274" height="42" rx="5" fill="#e7f3f4" stroke="#087f73"/>
+    </g>
+    <text x="227" y="296" class="caption">Same</text>
+    <text x="319" y="296" class="caption">Changed</text>
+    <text x="503" y="296" class="caption">Frame restored</text>
+  </g>
+</svg>

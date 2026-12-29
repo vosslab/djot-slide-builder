@@ -3,10 +3,10 @@
   <desc id="desc">A shared zero-to-sixty scale compares 56.4 billion metric tons of carbon per year on land with 48.5 billion metric tons in the ocean.</desc>
   <style>
     text { font-family: "Atkinson Hyperlegible Next", sans-serif; fill: #17324D; }
-    .unit { font-size: 28px; font-weight: 600; }
+    .unit { font-size: 38px; font-weight: 600; }
     .category { font-size: 38px; font-weight: 700; }
     .value { font-size: 43px; font-weight: 700; }
-    .tick { font-size: 25px; fill: #4D6578; }
+    .tick { font-size: 36px; font-weight: 600; fill: #17324D; }
   </style>
   <text class="unit" x="310" y="74">billion metric tons of carbon per year</text>
 
@@ -15,8 +15,8 @@
   </g>
   <path d="M310 112V486" stroke="#536C7A" stroke-width="3"/>
 
-  <text class="category" x="54" y="235">Land</text>
-  <text class="category" x="54" y="415">Ocean</text>
+  <text class="category" x="54" y="226">Land</text>
+  <text class="category" x="54" y="406">Ocean</text>
 
   <rect x="310" y="164" width="620.4" height="92" rx="14" fill="#2D8063"/>
   <rect x="310" y="344" width="533.5" height="92" rx="14" fill="#3977A8"/>
@@ -29,9 +29,9 @@
     <path d="M310 480V495 M530 480V495 M750 480V495 M970 480V495"/>
   </g>
   <g class="tick" text-anchor="middle">
-    <text x="310" y="532">0</text>
-    <text x="530" y="532">20</text>
-    <text x="750" y="532">40</text>
-    <text x="970" y="532">60</text>
+    <text x="310" y="538">0</text>
+    <text x="530" y="538">20</text>
+    <text x="750" y="538">40</text>
+    <text x="970" y="538">60</text>
   </g>
 </svg>

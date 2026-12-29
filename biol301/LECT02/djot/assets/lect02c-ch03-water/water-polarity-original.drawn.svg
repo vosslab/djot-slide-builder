@@ -1,16 +1,19 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="512.856" height="298.123" viewBox="125.105 91.411 512.856 298.123">
-<title>Water polarity and hydrogen bonding</title><desc>Two bent water molecules show polar covalent O-H bonds and a dashed hydrogen bond between the partially positive hydrogen of one and the partially negative oxygen of the other.</desc>
-<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#30445c" /></marker></defs>
-<rect width="760" height="480" fill="#fff" opacity="0" />
-<g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#172b45">
-<g stroke="#34495e" stroke-width="7" stroke-linecap="round">
-<path d="M250 242L170 152M250 242L175 327M505 242L585 152M505 242L580 327" />
+<svg xmlns="http://www.w3.org/2000/svg" width="646" height="336" viewBox="0 0 646 336" role="img" aria-labelledby="title desc">
+<title id="title">Water polarity and hydrogen bonding</title>
+<desc id="desc">Each bent water molecule has a partially negative oxygen and partially positive hydrogens. The dashed contact connects the donating hydrogen on one molecule to oxygen on the other molecule.</desc>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#1c3448">
+<text x="325" y="42" font-size="27" font-weight="700" text-anchor="middle" fill="#276581">Hydrogen bond</text>
+<path d="M325 54L325 135" fill="none" stroke="#6f94aa" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M173 159L234.6 159" fill="none" stroke="#1c3448" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M173 159L157.577 218.638" fill="none" stroke="#1c3448" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round" /><circle cx="173" cy="159" r="35.2" fill="#c45145" stroke="#823328" stroke-width="3.74"/><circle cx="234.6" cy="159" r="19.36" fill="#fffaf0" stroke="#566b76" stroke-width="3.3000000000000003"/><circle cx="157.577" cy="218.638" r="19.36" fill="#fffaf0" stroke="#566b76" stroke-width="3.3000000000000003"/><text x="173" y="170" font-size="33" font-weight="700" text-anchor="middle" fill="white">O</text><text x="234.6" y="166.48" font-size="22" font-weight="700" text-anchor="middle" fill="#1c3448">H</text><text x="157.577" y="226.118" font-size="22" font-weight="700" text-anchor="middle" fill="#1c3448">H</text>
+<text x="173" y="109" font-size="26" font-weight="700" text-anchor="middle" fill="#1c3448">&#948;&#8722;</text>
+<text x="247" y="122" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">&#948;+</text>
+<text x="147.461" y="266.751" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">&#948;+</text>
+<path d="M470 159L500.567 105.519" fill="none" stroke="#1c3448" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M470 159L514.124 201.984" fill="none" stroke="#1c3448" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round" /><circle cx="470" cy="159" r="35.2" fill="#c45145" stroke="#823328" stroke-width="3.74"/><circle cx="500.567" cy="105.519" r="19.36" fill="#fffaf0" stroke="#566b76" stroke-width="3.3000000000000003"/><circle cx="514.124" cy="201.984" r="19.36" fill="#fffaf0" stroke="#566b76" stroke-width="3.3000000000000003"/><text x="470" y="170" font-size="33" font-weight="700" text-anchor="middle" fill="white">O</text><text x="500.567" y="112.999" font-size="22" font-weight="700" text-anchor="middle" fill="#1c3448">H</text><text x="514.124" y="209.464" font-size="22" font-weight="700" text-anchor="middle" fill="#1c3448">H</text>
+<text x="456" y="109" font-size="26" font-weight="700" text-anchor="middle" fill="#1c3448">&#948;&#8722;</text>
+<text x="520.614" y="79.4437" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">&#948;+</text>
+<text x="543.063" y="239.175" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">&#948;+</text>
+<path d="M256 159L431 159" fill="none" stroke="#276581" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 10"/>
+<path d="M140 307L196 307" fill="none" stroke="#1c3448" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="212" y="315" font-size="24" font-weight="600" text-anchor="start" fill="#1c3448">Polar covalent O&#8211;H bond</text>
 </g>
-<g fill="#df604f" stroke="#9d3a35" stroke-width="3"><circle cx="250" cy="242" r="47" /><circle cx="505" cy="242" r="47" /></g>
-<g fill="#f6f3ed" stroke="#66717c" stroke-width="3"><circle cx="170" cy="152" r="26" /><circle cx="175" cy="327" r="26" /><circle cx="585" cy="152" r="26" /><circle cx="580" cy="327" r="26" /></g>
-<g font-size="25" font-weight="700"><text x="239" y="250" fill="white">O</text><text x="494" y="250" fill="white">O</text><text x="160" y="160">H</text><text x="165" y="335">H</text><text x="575" y="160">H</text><text x="570" y="335">H</text></g>
-<g font-size="29" font-weight="700"><text x="212" y="165">&#948;&#8722;</text><text x="130" y="118">&#948;+</text><text x="130" y="383">&#948;+</text><text x="467" y="165">&#948;&#8722;</text><text x="598" y="118">&#948;+</text><text x="596" y="383">&#948;+</text></g>
-<path d="M201 172L223 197" stroke="#30445c" stroke-width="3" marker-end="url(#arrow)" /><path d="M550 172L530 197" stroke="#30445c" stroke-width="3" marker-end="url(#arrow)" />
-<path d="M205 327C300 375 410 325 463 250" fill="none" stroke="#347f9f" stroke-width="5" stroke-dasharray="9 10" />
-<text x="271" y="305" font-size="19" fill="#fff">&#948;&#8722;</text></g></svg>
+</svg>

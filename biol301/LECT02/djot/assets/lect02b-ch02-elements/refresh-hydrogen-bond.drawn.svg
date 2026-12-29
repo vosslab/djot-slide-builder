@@ -1,10 +1,36 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1005.884" height="432.334" viewBox="75.000 38.000 1005.884 432.334">
-<title>Hydrogen bond between water and ammonia</title><desc>Solid covalent bonds within molecules and dotted attraction from water hydrogen to ammonia nitrogen.</desc>
-<style>text{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif;fill:#18252f} .small{font-size:22px} .label{font-size:29px;font-weight:600} .head{font-size:35px;font-weight:700} .bond{stroke:#34495a;stroke-width:9;stroke-linecap:round} .thin{stroke:#34495a;stroke-width:3} .atom{stroke:#263746;stroke-width:4} .arrow{stroke:#34495a;stroke-width:5;fill:none;marker-end:url(#arrow)} </style>
-<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#34495a" stroke-width="2" /></marker></defs>
-
-<text class="head" x="100" y="75">Covalent bonds within molecules</text><text class="head" x="735" y="75">Hydrogen bond</text>
-<circle cx="285" cy="330" r="70" fill="#c5d9e5" class="atom" /><text class="head" x="255" y="342">O</text><circle cx="130" cy="245" r="43" fill="#f2f5f7" class="atom" /><circle cx="440" cy="415" r="43" fill="#f2f5f7" class="atom" /><text class="label" x="117" y="255">H</text><text class="label" x="427" y="425">H</text><line x1="170" y1="270" x2="230" y2="305" class="bond" /><line x1="340" y1="365" x2="405" y2="395" class="bond" /><text class="label" x="250" y="450">water</text>
-<circle cx="900" cy="330" r="65" fill="#a5c9dd" class="atom" /><text class="head" x="880" y="342">N</text><circle cx="780" cy="235" r="38" fill="#f2f5f7" class="atom" /><circle cx="1010" cy="230" r="38" fill="#f2f5f7" class="atom" /><circle cx="1030" cy="420" r="38" fill="#f2f5f7" class="atom" /><text class="label" x="768" y="245">H</text><text class="label" x="998" y="240">H</text><text class="label" x="1018" y="430">H</text><line x1="820" y1="270" x2="860" y2="300" class="bond" /><line x1="940" y1="280" x2="960" y2="295" class="bond" /><line x1="950" y1="370" x2="990" y2="400" class="bond" />
-<line x1="480" y1="420" x2="820" y2="350" stroke="#35759a" stroke-width="6" stroke-dasharray="12 13" /><text class="label" x="535" y="315">H&#948;+ ... N&#948;&#8722;</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="822" height="365" viewBox="0 0 822 365" role="img" aria-labelledby="title desc">
+<title id="title">Hydrogen bond between water and ammonia</title>
+<desc id="desc">Water has two covalent O&#8211;H bonds, and ammonia has three covalent N&#8211;H bonds. A dashed hydrogen bond connects the partially positive donor hydrogen to ammonia nitrogen.</desc>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#1c3448">
+<text x="188" y="39" font-size="29" font-weight="700" text-anchor="middle" fill="#1c3448">Water</text>
+<text x="675" y="39" font-size="29" font-weight="700" text-anchor="middle" fill="#1c3448">Ammonia</text>
+<text x="434" y="112" font-size="23" font-weight="700" text-anchor="middle" fill="#276581">Hydrogen bond</text>
+<path d="M425 120L425 183" fill="none" stroke="#638396" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M285 198L574 198" fill="none" stroke="#276581" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 9"/>
+<path d="M188 198L265 198" fill="none" stroke="#1c3448" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M188 198L169 273" fill="none" stroke="#1c3448" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M611 198L670 140" fill="none" stroke="#1c3448" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M611 198L696 204" fill="none" stroke="#1c3448" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M611 198L661 272" fill="none" stroke="#1c3448" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="188" cy="198" r="33" fill="#c45145" stroke="#1c3448" stroke-width="2.5"/>
+<text x="188" y="206" font-size="24" font-weight="700" text-anchor="middle" fill="white">O</text>
+<circle cx="265" cy="198" r="23" fill="#fffaf0" stroke="#1c3448" stroke-width="2.5"/>
+<text x="265" y="206" font-size="24" font-weight="700" text-anchor="middle" fill="#1c3448">H</text>
+<circle cx="169" cy="273" r="23" fill="#fffaf0" stroke="#1c3448" stroke-width="2.5"/>
+<text x="169" y="281" font-size="24" font-weight="700" text-anchor="middle" fill="#1c3448">H</text>
+<circle cx="611" cy="198" r="33" fill="#276581" stroke="#1c3448" stroke-width="2.5"/>
+<text x="611" y="206" font-size="24" font-weight="700" text-anchor="middle" fill="white">N</text>
+<circle cx="670" cy="140" r="23" fill="#fffaf0" stroke="#1c3448" stroke-width="2.5"/>
+<text x="670" y="148" font-size="24" font-weight="700" text-anchor="middle" fill="#1c3448">H</text>
+<circle cx="696" cy="204" r="23" fill="#fffaf0" stroke="#1c3448" stroke-width="2.5"/>
+<text x="696" y="212" font-size="24" font-weight="700" text-anchor="middle" fill="#1c3448">H</text>
+<circle cx="661" cy="272" r="23" fill="#fffaf0" stroke="#1c3448" stroke-width="2.5"/>
+<text x="661" y="280" font-size="24" font-weight="700" text-anchor="middle" fill="#1c3448">H</text>
+<text x="263" y="157" font-size="23" font-weight="700" text-anchor="middle" fill="#1c3448">&#948;+</text>
+<text x="592" y="151" font-size="23" font-weight="700" text-anchor="middle" fill="#1c3448">&#948;&#8722;</text>
+<path d="M139 335L189 335" fill="none" stroke="#1c3448" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="203" y="342" font-size="22" font-weight="600" text-anchor="start" fill="#1c3448">Covalent bond</text>
+<path d="M460 335L520 335" fill="none" stroke="#276581" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 9"/>
+<text x="534" y="342" font-size="22" font-weight="600" text-anchor="start" fill="#1c3448">Hydrogen bond</text>
+</g>
+</svg>

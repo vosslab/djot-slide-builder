@@ -1,1 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="881" height="446" viewBox="19 54 881 446"><title>Cholesterol buffers membrane fluidity by temperature</title><desc>Original comparison depicts cholesterol intercalated between phospholipids with different temperature effects.</desc><style>text{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#19324a}.small{font-size:20px}.label{font-size:24px;font-weight:600}.title{font-size:28px;font-weight:700}.mem{fill:#d9edf5;stroke:#236b88;stroke-width:2}.head{fill:#e7a941;stroke:#754d15;stroke-width:2}.tail{stroke:#795323;stroke-width:5;stroke-linecap:round}.prot{fill:#bd6573;stroke:#693641;stroke-width:3}.outer{fill:#dceff3}.inner{fill:#fff2d9}.arrow{stroke:#316c88;stroke-width:4;fill:none;marker-end:url(#a)}.line{stroke:#405b6d;stroke-width:3;fill:none}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#316c88" /></marker></defs><rect x="30" y="65" width="390" height="370" rx="14" fill="#e8f5fb" stroke="#9bb4c0" stroke-width="2" /><text class="label" x="46" y="100">Cool: restrains packing</text><rect x="480" y="65" width="390" height="370" rx="14" fill="#fff0dd" stroke="#9bb4c0" stroke-width="2" /><text class="label" x="496" y="100">Warm: restrains motion</text><circle class="head" cx="65" cy="170" r="15" /><path class="tail" d="M59 185v135m12-135v135" /><circle class="head" cx="65" cy="350" r="15" /><path class="tail" d="M59 335v-135m12 135v-135" /><rect x="80" y="225" width="21" height="65" rx="8" fill="#527b62" stroke="#214535" stroke-width="2" /><circle class="head" cx="150" cy="170" r="15" /><path class="tail" d="M144 185v135m12-135v135" /><circle class="head" cx="150" cy="350" r="15" /><path class="tail" d="M144 335v-135m12 135v-135" /><rect x="165" y="225" width="21" height="65" rx="8" fill="#527b62" stroke="#214535" stroke-width="2" /><circle class="head" cx="235" cy="170" r="15" /><path class="tail" d="M229 185v135m12-135v135" /><circle class="head" cx="235" cy="350" r="15" /><path class="tail" d="M229 335v-135m12 135v-135" /><rect x="250" y="225" width="21" height="65" rx="8" fill="#527b62" stroke="#214535" stroke-width="2" /><circle class="head" cx="320" cy="170" r="15" /><path class="tail" d="M314 185v135m12-135v135" /><circle class="head" cx="320" cy="350" r="15" /><path class="tail" d="M314 335v-135m12 135v-135" /><rect x="335" y="225" width="21" height="65" rx="8" fill="#527b62" stroke="#214535" stroke-width="2" /><circle class="head" cx="510" cy="170" r="15" /><path class="tail" d="M504 185v135m12-135v135" /><circle class="head" cx="510" cy="350" r="15" /><path class="tail" d="M504 335v-135m12 135v-135" /><rect x="525" y="225" width="21" height="65" rx="8" fill="#527b62" stroke="#214535" stroke-width="2" /><circle class="head" cx="595" cy="170" r="15" /><path class="tail" d="M589 185v135m12-135v135" /><circle class="head" cx="595" cy="350" r="15" /><path class="tail" d="M589 335v-135m12 135v-135" /><rect x="610" y="225" width="21" height="65" rx="8" fill="#527b62" stroke="#214535" stroke-width="2" /><circle class="head" cx="680" cy="170" r="15" /><path class="tail" d="M674 185v135m12-135v135" /><circle class="head" cx="680" cy="350" r="15" /><path class="tail" d="M674 335v-135m12 135v-135" /><rect x="695" y="225" width="21" height="65" rx="8" fill="#527b62" stroke="#214535" stroke-width="2" /><circle class="head" cx="765" cy="170" r="15" /><path class="tail" d="M759 185v135m12-135v135" /><circle class="head" cx="765" cy="350" r="15" /><path class="tail" d="M759 335v-135m12 135v-135" /><rect x="780" y="225" width="21" height="65" rx="8" fill="#527b62" stroke="#214535" stroke-width="2" /><text class="small" x="95" y="430">limits tight packing when cool</text><text class="small" x="535" y="430">limits excessive phospholipid movement</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="368" viewBox="0 0 1160 368" role="img" aria-labelledby="title desc">
+  <title id="title">Cholesterol buffers membrane fluidity by temperature</title>
+  <desc id="desc">Four schematic bilayer sections compare phospholipids without and with cholesterol at each temperature. In the cool membrane, green cholesterol shapes sit between orange phospholipids and disrupt tight tail packing. In the warm membrane, shorter sideways arrows show that cholesterol restrains phospholipid motion. Arrow lengths are qualitative.</desc>
+  <defs>
+    <g id="lipid">
+      <path d="M-4 0C-4 18-8 37-7 52M4 0C4 18 8 37 7 52" fill="none" stroke="#775523" stroke-width="3.2"/>
+      <circle r="8.4" fill="#edb760" stroke="#775523" stroke-width="2.5"/>
+    </g>
+    <g id="sterol">
+      <path d="M-5 4H5Q10 4 10 11V28L4 34H-5Q-10 34-10 28V11Q-10 4-5 4Z" fill="#79a990" stroke="#315b48" stroke-width="2.5"/>
+      <path d="M-4 11V25" stroke="#c2e5cb" stroke-width="2.7"/>
+      <path d="M1 34Q7 41 3 46" fill="none" stroke="#315b48" stroke-width="2.8"/>
+      <circle r="5.4" fill="#cce7bb" stroke="#315b48" stroke-width="2.3"/>
+    </g>
+    <rect id="core" width="248" height="118" rx="7" fill="#fff3d8"/>
+    <g id="regular-leaflet">
+      <use href="#lipid" x="13"/><use href="#lipid" x="41"/><use href="#lipid" x="69"/>
+      <use href="#lipid" x="97"/><use href="#lipid" x="125"/><use href="#lipid" x="153"/>
+      <use href="#lipid" x="181"/><use href="#lipid" x="209"/><use href="#lipid" x="237"/>
+    </g>
+    <g id="interrupted-leaflet">
+      <use href="#lipid" x="13"/><use href="#lipid" transform="translate(37) rotate(5)"/>
+      <use href="#sterol" transform="translate(62 11) rotate(-1)"/>
+      <use href="#lipid" transform="translate(89) rotate(-6)"/><use href="#lipid" x="119"/>
+      <use href="#lipid" transform="translate(144) rotate(7)"/>
+      <use href="#sterol" transform="translate(170 11) rotate(4)"/>
+      <use href="#lipid" transform="translate(195) rotate(-7)"/><use href="#lipid" x="223"/>
+    </g>
+    <g id="mobile-leaflet">
+      <use href="#lipid" transform="translate(15) rotate(-8)"/>
+      <use href="#lipid" transform="translate(49 2) rotate(9)"/>
+      <use href="#lipid" transform="translate(97 -2) rotate(8)"/>
+      <use href="#lipid" transform="translate(124 1) rotate(-3)"/>
+      <use href="#lipid" transform="translate(164 -2) rotate(1)"/>
+      <use href="#lipid" transform="translate(190) rotate(9)"/>
+      <use href="#lipid" transform="translate(231) rotate(-6)"/>
+    </g>
+    <g id="restrained-leaflet">
+      <use href="#lipid" x="14"/><use href="#lipid" x="43"/>
+      <use href="#sterol" transform="translate(66 11)"/>
+      <use href="#lipid" x="91"/><use href="#lipid" x="121"/><use href="#lipid" x="147"/>
+      <use href="#sterol" transform="translate(173 11)"/>
+      <use href="#lipid" x="200"/><use href="#lipid" x="230"/>
+    </g>
+    <marker id="motion-tip" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="3.7" markerHeight="3.7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#28627a"/>
+    </marker>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" fill="#19354a" stroke-linecap="round" stroke-linejoin="round">
+    <g font-size="32" font-weight="700">
+      <text x="24" y="40">Cool membrane</text>
+      <text x="609" y="40">Warm membrane</text>
+    </g>
+    <path d="M24 55H551M609 55H1136" stroke="#aac2c9" stroke-width="2"/>
+    <g text-anchor="middle" font-size="22" font-weight="700">
+      <text x="148" y="87">Without cholesterol</text>
+      <text x="427" y="87">With cholesterol</text>
+      <text x="733" y="87">Without cholesterol</text>
+      <text x="1012" y="87">With cholesterol</text>
+    </g>
+    <g transform="translate(24 132)">
+      <use href="#core"/>
+      <use href="#regular-leaflet"/>
+      <use href="#regular-leaflet" transform="translate(0 118) scale(1 -1)"/>
+    </g>
+    <g transform="translate(303 132)">
+      <use href="#core"/>
+      <use href="#interrupted-leaflet"/>
+      <use href="#interrupted-leaflet" transform="translate(248 118) rotate(180)"/>
+    </g>
+    <g transform="translate(609 132)">
+      <use href="#core"/>
+      <use href="#mobile-leaflet"/>
+      <use href="#mobile-leaflet" transform="translate(248 118) rotate(180)"/>
+      <path d="M43-18H147" stroke="#28627a" stroke-width="3.3" marker-start="url(#motion-tip)" marker-end="url(#motion-tip)"/>
+      <path d="M94 136H196" stroke="#28627a" stroke-width="3.3" marker-start="url(#motion-tip)" marker-end="url(#motion-tip)"/>
+    </g>
+    <g transform="translate(888 132)">
+      <use href="#core"/>
+      <use href="#restrained-leaflet"/>
+      <use href="#restrained-leaflet" transform="translate(248 118) rotate(180)"/>
+      <path d="M75-18H107" stroke="#28627a" stroke-width="3.3" marker-start="url(#motion-tip)" marker-end="url(#motion-tip)"/>
+      <path d="M141 136H173" stroke="#28627a" stroke-width="3.3" marker-start="url(#motion-tip)" marker-end="url(#motion-tip)"/>
+    </g>
+    <g text-anchor="middle" font-size="22">
+      <text x="148" y="309">Tails pack closely</text>
+      <text x="427" y="309" font-weight="700">Packing is disrupted</text>
+      <text x="733" y="309">More lateral motion</text>
+      <text x="1012" y="309" font-weight="700">Less lateral motion</text>
+    </g>
+    <use href="#sterol" transform="translate(439 332) scale(.5)"/>
+    <text x="454" y="352" font-size="19">Cholesterol</text>
+    <path d="M589 346H633" stroke="#28627a" stroke-width="2.7" marker-start="url(#motion-tip)" marker-end="url(#motion-tip)"/>
+    <text x="648" y="352" font-size="19">Relative lateral motion</text>
+  </g>
+</svg>

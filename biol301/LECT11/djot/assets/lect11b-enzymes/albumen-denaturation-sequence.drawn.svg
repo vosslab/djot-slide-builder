@@ -1,1 +1,165 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="t d"><title id="t">Albumen denaturation during cooking</title><desc id="d">Five schematic stages show clear, fluid raw albumen becoming cloudy, coagulated, opaque, and firm as heat denatures its proteins.</desc><metadata>BIOL 301 course-authored schematic.</metadata><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#52687b"/></marker><marker id="r" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bd4a49"/></marker><marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#168b82"/></marker></defs><rect x="40" y="190" width="210" height="145" rx="16" fill="#ffffff" stroke="#d68b12" stroke-width="3"/><text x="145.0" y="224" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="700" fill="#18324b">Unheated</text><text x="145.0" y="253" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">clear, fluid</text><ellipse cx="145" cy="250" rx="65" ry="22" fill="#dff5fb" stroke="#9bcbd7" stroke-width="2"/><path d="M250 260L275 260" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#a)"/><rect x="265" y="190" width="210" height="145" rx="16" fill="#ffffff" stroke="#d68b12" stroke-width="3"/><text x="370.0" y="224" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="700" fill="#18324b">Warming</text><text x="370.0" y="253" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">clouding begins</text><ellipse cx="370" cy="250" rx="65" ry="22" fill="#ebf6ef" stroke="#b8d5c5" stroke-width="2"/><circle cx="350" cy="250" r="9" fill="#fff7de"/><path d="M475 260L500 260" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#a)"/><rect x="490" y="190" width="210" height="145" rx="16" fill="#fff8e4" stroke="#d68b12" stroke-width="3"/><text x="595.0" y="224" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="700" fill="#18324b">Coagulating</text><text x="595.0" y="253" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">white regions grow</text><ellipse cx="595" cy="250" rx="65" ry="22" fill="#f5e9c7" stroke="#d5c49a" stroke-width="2"/><circle cx="570" cy="248" r="10" fill="#ffffff"/><circle cx="602" cy="255" r="11" fill="#ffffff"/><circle cx="625" cy="247" r="8" fill="#ffffff"/><path d="M700 260L725 260" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#a)"/><rect x="715" y="190" width="210" height="145" rx="16" fill="#fff8e4" stroke="#d68b12" stroke-width="3"/><text x="820.0" y="224" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="700" fill="#18324b">Set</text><text x="820.0" y="253" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">opaque and firm</text><ellipse cx="820" cy="250" rx="65" ry="22" fill="#f5e9c7" stroke="#d5c49a" stroke-width="2"/><circle cx="795" cy="248" r="10" fill="#ffffff"/><circle cx="827" cy="255" r="11" fill="#ffffff"/><circle cx="850" cy="247" r="8" fill="#ffffff"/><path d="M925 260L950 260" fill="none" stroke="#52687b" stroke-width="4" marker-end="url(#a)"/><rect x="940" y="190" width="210" height="145" rx="16" fill="#fff8e4" stroke="#d68b12" stroke-width="3"/><text x="1045.0" y="224" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="20" font-weight="700" fill="#18324b">Cooked</text><text x="1045.0" y="253" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="16" font-weight="500" fill="#52687b">insoluble protein</text><ellipse cx="1045" cy="250" rx="65" ry="22" fill="#f5e9c7" stroke="#d5c49a" stroke-width="2"/><circle cx="1020" cy="248" r="10" fill="#ffffff"/><circle cx="1052" cy="255" r="11" fill="#ffffff"/><circle cx="1075" cy="247" r="8" fill="#ffffff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1030" height="378" viewBox="0 0 1030 378" role="img" aria-labelledby="title desc"
+     font-family="Atkinson Hyperlegible Next, sans-serif">
+  <title id="title">How egg white changes as it is heated</title>
+  <desc id="desc">Clear egg white, or albumen, flows from a cracked shell into the first pan as the yolk stays in the shell. Four pans over flames show cloudiness, clumps of coagulated protein, a white set layer, and firm cooked egg white.</desc>
+  <metadata>BIOL 301 course-authored schematic.</metadata>
+
+  <defs>
+    <g id="skillet" stroke-linejoin="round">
+      <path d="M62 8 L91 31 Q99 37 94 44 Q90 49 83 45 L53 25Z"
+            fill="#385063" stroke="#263e51" stroke-width="3"/>
+      <path d="M-73 0 Q-69 23 -56 33 Q0 55 56 33 Q69 23 73 0Z"
+            fill="#456277" stroke="#263e51" stroke-width="3.5"/>
+      <path d="M-55 27 Q0 45 55 27" fill="none" stroke="#7791a3" stroke-width="3"/>
+      <ellipse rx="73" ry="34" fill="#263e51" stroke="#263e51" stroke-width="3.5"/>
+      <ellipse rx="66" ry="28" cy="1" fill="#536e7d"/>
+      <path d="M-64 0 Q-38 14 0 17 Q38 14 64 0" fill="none" stroke="#324d5e" stroke-width="2.6"/>
+    </g>
+    <path id="front-rim" d="M-71 5 C-65 22 -36 34 0 34 C36 34 65 22 71 5"
+          fill="none" stroke="#263e51" stroke-width="3.5" stroke-linecap="round"/>
+    <g id="burner" stroke-linejoin="round">
+      <ellipse cy="76" rx="53" ry="10" fill="#dfe6ea"/>
+      <path d="M-44 70 H44 L41 79 H-41Z" fill="#485d6b" stroke="#344c5d" stroke-width="3"/>
+      <path d="M-34 63 H34 L40 70 H-40Z" fill="#8195a1" stroke="#344c5d" stroke-width="3"/>
+      <path d="M-29 63 C-42 57 -35 48 -38 38 Q-27 41 -23 53
+               C-24 44 -13 43 -13 33 Q-5 37 -4 46
+               C2 43 4 39 5 32 Q16 37 18 52 Q27 47 29 37
+               Q42 49 30 62 Q1 70 -29 63Z" fill="#e97a30" stroke="#9b3d23" stroke-width="2.5"/>
+      <path d="M-20 63 Q-27 56 -22 51 Q-12 54 -12 58 Q-7 52 -6 47
+               Q-1 49 0 57 Q8 52 10 46 Q17 52 17 59 Q23 56 26 50
+               Q29 58 23 64 Q0 69 -20 63Z" fill="#ffd178"/>
+    </g>
+    <path id="clear-pool" d="M-55 3 C-48 -9 -29 -13 -16 -12 C1 -17 15 -16 28 -13
+             C46 -14 61 -5 62 4 C59 15 38 24 18 25 C-10 31 -30 23 -43 20 Q-61 11 -55 3Z"/>
+    <path id="sequence-arrow" d="M0 0 H20 M14 -6 L22 0 L14 6"
+          fill="none" stroke="#425a6d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+
+  <text x="515" y="83" text-anchor="middle" fill="#18324b" font-size="36" font-weight="700">Egg white (albumen)</text>
+
+  <g id="unheated" transform="translate(96 197)" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cy="42" rx="57" ry="9" fill="#dfe6ea"/>
+    <use xlink:href="#skillet"/>
+    <use xlink:href="#clear-pool" fill="#a7d1d3" fill-opacity=".52" stroke="#b4dddd" stroke-width="2.5"/>
+    <path d="M-46 6 C-34 -3 -24 -1 -19 -3 M20 17 Q38 15 49 9"
+          fill="none" stroke="#e2f8f8" stroke-width="2.5"/>
+    <use xlink:href="#front-rim"/>
+  </g>
+
+  <g id="warming" transform="translate(303 197)" stroke-linejoin="round" stroke-linecap="round">
+    <use xlink:href="#burner"/>
+    <use xlink:href="#skillet"/>
+    <use xlink:href="#clear-pool" fill="#a7d1d3" fill-opacity=".68" stroke="#c4e2df" stroke-width="2.5"/>
+    <path d="M-46 5 Q-32 -6 -18 0 Q-6 3 -10 8 Q-18 17 -33 13 Q-48 12 -46 5Z
+             M4 -3 Q12 -12 29 -8 Q43 -7 46 -1 Q49 5 31 8 Q10 10 4 -3Z
+             M10 17 Q17 11 28 14 Q39 19 27 22 Q11 25 10 17Z" fill="#e7f0e6" fill-opacity=".76"/>
+    <path d="M-42 7 Q-33 4 -29 5 M13 -2 Q24 -6 32 -3 M17 18 Q23 16 28 17"
+          fill="none" stroke="#f7fcf3" stroke-width="2.5" opacity=".9"/>
+    <use xlink:href="#front-rim"/>
+  </g>
+
+  <g id="coagulating" transform="translate(510 197)" stroke-linejoin="round" stroke-linecap="round">
+    <use xlink:href="#burner"/>
+    <use xlink:href="#skillet"/>
+    <use xlink:href="#clear-pool" fill="#c8dfd7" fill-opacity=".75" stroke="#d3e7e0" stroke-width="2.5"/>
+    <g fill="#fbfbf3" stroke="#aebcb3" stroke-width="2">
+      <path d="M-49 8 Q-51 1 -42 -1 Q-37 -8 -30 -4 Q-24 -8 -17 -3
+               Q-11 0 -14 9 Q-10 15 -20 18 Q-31 23 -39 17 Q-47 18 -49 8Z"/>
+      <path d="M-12 -5 Q-11 -13 -1 -11 Q6 -17 13 -13 Q22 -10 25 -3
+               Q28 2 19 5 Q7 10 -1 4 Q-11 4 -12 -5Z"/>
+      <path d="M22 13 Q19 6 29 3 Q33 -3 40 1 Q51 0 54 7
+               Q60 11 53 16 Q50 22 39 20 Q26 24 22 13Z"/>
+      <path d="M-7 16 Q-7 10 1 11 Q7 9 14 15 Q17 20 10 24 Q6 29 -4 25 Q-13 22 -7 16Z"/>
+    </g>
+    <path d="M-43 8 Q-37 12 -32 10 Q-25 13 -20 9 M-6 -2 Q1 3 9 1
+             M28 11 Q34 13 39 11 Q46 15 52 11 M-4 20 Q2 22 8 20"
+          fill="none" stroke="#c1c9bf" stroke-width="2"/>
+    <use xlink:href="#front-rim"/>
+  </g>
+
+  <g id="set" transform="translate(717 197)" stroke-linejoin="round" stroke-linecap="round">
+    <use xlink:href="#burner"/>
+    <use xlink:href="#skillet"/>
+    <use xlink:href="#clear-pool" fill="#abcac3" fill-opacity=".85" stroke="#c7ded7" stroke-width="2.5"/>
+    <path d="M-46 0 C-46 -7 -33 -11 -24 -9 Q-15 -15 -4 -12 Q6 -17 16 -12
+             Q26 -16 35 -8 Q46 -10 49 -3 Q52 4 43 8 Q37 15 26 13
+             Q18 19 7 16 Q-4 22 -15 16 Q-29 19 -36 13 Q-50 9 -46 0Z"
+          fill="#f7faec" stroke="#c5d4ca" stroke-width="2.4"/>
+    <path d="M-29 -1 Q-16 -6 -5 -3 M23 2 Q30 4 36 0 M-33 20 Q-24 23 -16 23"
+          fill="none" stroke="#dce9de" stroke-width="2.4"/>
+    <use xlink:href="#front-rim"/>
+  </g>
+
+  <g id="cooked" transform="translate(924 197)" stroke-linejoin="round" stroke-linecap="round">
+    <use xlink:href="#burner"/>
+    <use xlink:href="#skillet"/>
+    <path d="M-54 3 Q-57 -9 -40 -11 Q-30 -11 -22 -17 Q-13 -22 2 -17
+             Q12 -21 21 -17 Q30 -12 40 -13 Q50 -11 54 -2 Q65 7 52 16
+             Q47 24 34 22 Q21 31 9 25 Q-2 30 -12 26 Q-26 29 -35 24 Q-61 22 -54 3Z"
+          fill="#ced7d0" stroke="#9eafa8" stroke-width="2.4"/>
+    <path d="M-51 1 Q-54 -8 -40 -10 Q-29 -10 -21 -16 Q-11 -22 2 -17
+             Q13 -21 22 -16 Q31 -12 40 -12 Q49 -9 52 -2 Q54 6 47 9
+             Q36 11 31 17 Q23 22 11 17 Q-1 24 -15 19 Q-26 24 -36 18
+             Q-47 16 -52 10 Q-58 6 -51 1Z" fill="#fffdf1"/>
+    <path d="M-47 8 Q-39 1 -29 5 T-10 3 Q0 -3 10 1 Q24 5 31 -2 Q37 -6 45 -2
+             M-27 15 Q-19 13 -12 16 M4 12 Q19 14 28 8 M34 13 Q39 9 47 9"
+          fill="none" stroke="#bccabf" stroke-width="2.5"/>
+    <use xlink:href="#front-rim"/>
+  </g>
+
+  <g id="egg-and-pour" stroke-linejoin="round" stroke-linecap="round">
+    <g id="detached-shell">
+      <path d="M116 59 C115 47 120 33 132 26 C144 18 157 22 164 29
+               C174 38 171 54 164 67 L156 73 L152 64 L141 69 L138 59 L126 64 L125 54Z"
+            fill="#efc198" stroke="#814e3d" stroke-width="3.2"/>
+      <path d="M120 53 Q126 31 145 28 Q157 27 163 34"
+            fill="none" stroke="#fbe7d3" stroke-width="4"/>
+      <path d="M124 55 L129 47 L139 51 L145 43 L151 52 L164 49 L164 67
+               L156 73 L152 64 L141 69 L138 59 L126 64Z" fill="#fff4e6" stroke="#9d654e" stroke-width="2.5"/>
+    </g>
+    <g id="yolk-in-shell">
+      <path d="M42 72 C47 56 67 51 83 61 Q104 73 118 103 L104 118 L83 120
+               L59 108 L45 94Z" fill="#fff0dc" stroke="#814e3d" stroke-width="3.2"/>
+      <path d="M59 91 C58 74 70 66 83 69 C96 73 105 90 101 102 Q87 115 59 91Z"
+            fill="#efa926" stroke="#b46d16" stroke-width="2.4"/>
+      <path d="M68 81 Q74 73 84 76" fill="none" stroke="#ffdb76" stroke-width="4"/>
+      <path d="M41 72 L51 75 L54 85 L64 83 L70 94 L80 90 L88 103 L98 100 L108 110 L118 103
+               C117 124 101 137 82 137 C57 137 34 119 33 98 Q33 86 41 72Z"
+            fill="#e4aa7d" stroke="#814e3d" stroke-width="3.2"/>
+      <path d="M42 91 C37 105 50 122 66 127 Q82 133 96 125"
+            fill="none" stroke="#f6d3b0" stroke-width="4"/>
+    </g>
+    <path d="M109 111 Q120 109 119 119 Q117 139 109 152
+             C101 171 112 175 108 191 Q105 199 98 199
+             Q94 197 98 192 Q102 183 97 177 C89 162 103 140 105 130 Q109 117 109 111Z"
+          fill="#c4e7e4" fill-opacity=".76" stroke="#5c969e" stroke-width="2.7"/>
+    <path d="M112 121 C112 142 97 154 100 172" fill="none" stroke="#effafa" stroke-width="2.5"/>
+    <path d="M86 198 Q97 191 110 194 Q121 198 113 203 M83 205 Q91 208 99 207"
+          fill="none" stroke="#e2f8f8" stroke-width="2.6"/>
+  </g>
+
+  <g id="progression">
+    <use xlink:href="#sequence-arrow" x="189" y="195"/>
+    <use xlink:href="#sequence-arrow" x="396" y="195"/>
+    <use xlink:href="#sequence-arrow" x="603" y="195"/>
+    <use xlink:href="#sequence-arrow" x="810" y="195"/>
+  </g>
+
+  <g id="stage-labels" text-anchor="middle" fill="#18324b">
+    <g font-size="27" font-weight="700">
+      <text x="96" y="316">Unheated</text>
+      <text x="303" y="316">Warming</text>
+      <text x="510" y="316">Coagulating</text>
+      <text x="717" y="316">Set</text>
+      <text x="924" y="316">Cooked</text>
+    </g>
+    <g font-size="23">
+      <text x="96" y="346">Clear and fluid</text>
+      <text x="303" y="346">Cloudy patches</text>
+      <text x="510" y="346">Opaque clumps</text>
+      <text x="717" y="346">Soft white gel</text>
+      <text x="924" y="346">Firm throughout</text>
+    </g>
+  </g>
+</svg>

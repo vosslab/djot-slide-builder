@@ -57,9 +57,8 @@ def smiles_cdml(smiles: str, *, expanded: bool = False, direction: tuple[int, in
 	session = ferrum.DocumentSession.load('<cdml xmlns="urn:ferrum:cdml"/>')
 	placement = ferrum.validate_insertion_placement_v1(40, 200, 150)
 	prepared = ferrum.prepare_smiles_molecule_v1(layout_smiles, placement)
-	operation = ferrum.DocumentOperationV1.insert_molecule_v1(prepared)
-	result = session.apply_document_operation_v1(0, operation)
-	observation = result.observation
+	operation = ferrum.SessionOperation.insert_molecule(prepared)
+	observation = session.apply_document_operation(0, operation).observation
 	if direction:
 		# Rotate the whole graph before rendering. Keep Ferrum's bond angles,
 		# stereochemistry and relative lengths while aligning the two endpoints.

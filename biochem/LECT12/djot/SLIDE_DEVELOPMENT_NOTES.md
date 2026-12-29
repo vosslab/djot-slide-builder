@@ -48,44 +48,45 @@ the original Djot/source ordinal, including any hidden slide if present in a fut
 
 ## Reproduction records
 
-The examples below run from the slide-builder root. Each builder writes to an isolated
-`_temp` directory, leaving maintained deck assets untouched. The sensory geometry
-builder is run once for both decks; its three outputs are the 12D `image_040.drawn.svg` and
-`image_041.drawn.svg`, and the 12E `image_029.drawn.svg`.
+Run from the slide-builder root. Each recipe owns the final geometry and labels for the assets
+it exports. `gpcr_cycle` builds the signaling pathway and G-protein cycle for 12B. `bitter_senses`
+builds `image_013.drawn.svg` and `image_040.drawn.svg` for 12C. `sensory_geometry` builds the
+12D `image_040.drawn.svg` and `image_041.drawn.svg` mosaics and the 12E `image_029.drawn.svg`
+tip-link comparison. Match a filename to its recipe and lecture before placing it.
 
 ```sh
-mkdir -p _temp/lect12-rebuild
+out="$PWD/_temp/lect12-rebuild"
 (
-  cd /Users/vosslab/nsh/svg-creative-tools
+  cd ~/nsh/svg-creative-tools
   source source_me.sh && python3 -m illustrations.biochem.gpcr_cycle.build \
-    --output-dir /Users/vosslab/Documents/teaching/CLASS/djot-slide-builder/_temp/lect12-rebuild/12b
+    --output-dir "$out/12b"
 )
 (
-  cd /Users/vosslab/nsh/svg-creative-tools
+  cd ~/nsh/svg-creative-tools
   source source_me.sh && python3 -m illustrations.biochem.bitter_senses.build \
-    --output-dir /Users/vosslab/Documents/teaching/CLASS/djot-slide-builder/_temp/lect12-rebuild/12c
+    --output-dir "$out/12c"
 )
 (
-  cd /Users/vosslab/nsh/svg-creative-tools
+  cd ~/nsh/svg-creative-tools
   source source_me.sh && python3 -m illustrations.biochem.sensory_geometry.build \
-    --output-dir /Users/vosslab/Documents/teaching/CLASS/djot-slide-builder/_temp/lect12-rebuild/sensory_geometry
+    --output-dir "$out/sensory_geometry"
 )
 ```
 
-From the slide-builder root, rerender a chemical drawing with Ferrum on `PATH`; for
-example, retinal. The raw Ferrum output is not the shipped cropped drawing. For each of the three
-chemical drawings (carvone, capsaicin, and retinal), retain the shipped root attributes, including
-its `viewBox` and default SVG `xmlns`, when updating the drawing from raw
-output. The raw retinal render has `viewBox="0 0 595.2755905511812 841.8897637795277"`; restore the shipped crop instead of copying
-that raw viewBox.
+The adjacent CDML files hold the complete carvone, capsaicin, and retinal structures and
+captions. They use `show="no"` on skeletal carbons and narrower terminal double-bond lanes
+to keep the bonds joined at the carbon vertices. Use Ferrum 26.12.0 to render the sidecars.
+Keep the shipped SVG root, title, and description. For carvone and retinal, replace the
+groups after `desc` with all the groups from the raw SVG, including the captions. For
+capsaicin, replace the contents of its existing `translate(10 8) scale(0.95)` group.
+Verify stereo assignments as described above.
 
 ```sh
 mkdir -p _temp/lect12-rebuild
-ferrum render biochem/LECT12/djot/assets/lect12d-sensory_systems_3-sight/11_cis_retinal.cdml \
-  --output _temp/lect12-rebuild/11_cis_retinal.drawn.svg
-ferrum validate biochem/LECT12/djot/assets/lect12d-sensory_systems_3-sight/11_cis_retinal.cdml --level typed
+FERRUM="$HOME/nsh/RUST/ferrum-chemical-forge/build/bin/ferrum"
+retinal=biochem/LECT12/djot/assets/lect12d-sensory_systems_3-sight/11_cis_retinal.cdml
+"$FERRUM" validate "$retinal"
+"$FERRUM" render "$retinal" --to svg -o _temp/lect12-rebuild/11_cis_retinal.raw.svg
 ```
-
-This Ferrum build reports core validation even when typed validation is requested.
 
 Original raster sources remain beside the generated vector assets.

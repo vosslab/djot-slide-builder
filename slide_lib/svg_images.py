@@ -7,6 +7,8 @@ import re
 import subprocess
 
 import PIL.Image
+import fontTools.pens.basePen
+import fontTools.svgLib.path
 
 import slide_lib.odf_package
 
@@ -41,7 +43,8 @@ def dimensions_blob(blob: bytes, source: str, *, image_free: bool = False) -> tu
 	slide_lib.odf_package.validate_xml_tree(root, source)
 	if root.tag != "{http://www.w3.org/2000/svg}svg":
 		raise ValueError(f"{path}: expected an SVG root")
-	image_free = image_free or source.endswith(".drawn.svg")
+	drawn = source.endswith(".drawn.svg")
+	image_free = image_free or drawn
 	href_prefixes = ("#",)
 	if not image_free:
 		href_prefixes += ("data:image/png;base64,", "data:image/jpeg;base64,", "data:image/webp;base64,")
@@ -63,6 +66,13 @@ def dimensions_blob(blob: bytes, source: str, *, image_free: bool = False) -> tu
 			_check_css_resources(value, path)
 		if element.tag == "{http://www.w3.org/2000/svg}style":
 			_check_css_resources(element.text or "", path)
+		if drawn and element.tag == "{http://www.w3.org/2000/svg}path":
+			try:
+				fontTools.svgLib.path.parse_path(element.get("d", ""),
+					fontTools.pens.basePen.NullPen())
+			except (ValueError, IndexError, ArithmeticError):
+				raise ValueError(f"{path}:{element.sourceline}: invalid SVG path data. "
+					"Check that each path command has all required coordinates.") from None
 	width, height = root.get("width"), root.get("height")
 	if width is not None and height is not None:
 		result = (_length(width, path), _length(height, path))

@@ -1,0 +1,20 @@
+<cdml xmlns="urn:ferrum:cdml" xmlns:ferrum-object="urn:ferrum:document-object:v1">
+  <standard line_width="2.1" bond_width="5.2" font_size="22" line_color="#17324D"/>
+  <molecule id="ferrum-molecule-v1-0" ferrum-object:id="ferrum-document-object-v1/531cb136ad5067e73ad5188a0f1f1556">
+    <atom id="ferrum-atom-v1-0" name="H" explicit_hydrogens="0" ferrum-object:id="ferrum-document-object-v1/3e64995e8eddf4d3916d060e5fa4c178" show="yes" hydrogens="on">
+      <point x="174.01923788646684" y="162.5" z="0"/>
+    </atom>
+    <atom id="ferrum-atom-v1-1" name="C" ferrum-object:id="ferrum-document-object-v1/547efcf0469cf719a218e35336f898d7" show="yes" hydrogens="on">
+      <point x="200" y="147.5" z="0"/>
+    </atom>
+    <atom id="ferrum-atom-v1-2" name="H" explicit_hydrogens="0" ferrum-object:id="ferrum-document-object-v1/3a69cfd9d63d0836c948384b702d8b39" show="yes" hydrogens="on">
+      <point x="225.98076211353316" y="162.5" z="0"/>
+    </atom>
+    <atom id="ferrum-atom-v1-3" name="O" ferrum-object:id="ferrum-document-object-v1/dca9e56d1ae0b02065bf281494c9ec1b" show="yes" hydrogens="on">
+      <point x="200" y="107.5" z="0"/>
+    </atom>
+    <bond id="ferrum-bond-v1-0" type="n1" start="ferrum-atom-v1-0" end="ferrum-atom-v1-1" ferrum-object:id="ferrum-document-object-v1/0715f438f8955c03e395574e8afa11fc"/>
+    <bond id="ferrum-bond-v1-1" type="n1" start="ferrum-atom-v1-1" end="ferrum-atom-v1-2" ferrum-object:id="ferrum-document-object-v1/3293db5bdf50244d3c458691c939f6b3"/>
+    <bond id="ferrum-bond-v1-2" type="n2" start="ferrum-atom-v1-1" end="ferrum-atom-v1-3" ferrum-object:id="ferrum-document-object-v1/61138a2ae3c6cbc37537b45886c929ad"/>
+  </molecule>
+</cdml>

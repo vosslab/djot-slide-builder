@@ -1,1 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="922" height="372" viewBox="106 166 922 372"><title>Localized radiation field and adjacent tissue schematic</title><rect x="120" y="180" width="250" height="120" rx="18" fill="#dce9ee" stroke="#3978a8" stroke-width="7"/><circle cx="315" cy="240" r="44" fill="#b5d0d9" stroke="#18324b" stroke-width="5"/><path d="M315 285 L650 380 L650 430 Z" fill="#f1c46a" opacity=".7"/><path d="M315 295 L650 380" stroke="#df9a37" stroke-width="9"/><ellipse cx="760" cy="410" rx="255" ry="115" fill="#dbecef" stroke="#168c91" stroke-width="5"/><ellipse cx="760" cy="410" rx="95" ry="63" fill="#d98378" stroke="#c85b55" stroke-width="5"/><text x="760" y="420" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="white" text-anchor="middle">target</text><text x="540" y="520" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#168c91" text-anchor="middle">treated field</text><text x="950" y="520" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#3978a8" text-anchor="middle">nearby tissue</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="351" viewBox="0 0 1000 351" role="img" aria-labelledby="title desc">
+<title id="title">External-beam radiation field</title>
+<desc id="desc">A treatment head above a reclining adult directs a field through a growth in the liver. An enlarged liver cutaway shows the dark growth and some surrounding healthy liver tissue between the field edges.</desc>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<g id="linear-accelerator" stroke="#365c70" stroke-width="3">
+      <path d="M41 307 L42 167 Q42 120 65 85 L103 34 Q112 21 128 21 L174 21 Q180 22 184 30 L193 57 L129 102 Q109 117 110 151 L109 307Z" fill="#b2c6cf"/>
+      <path d="M30 310 V155 Q30 112 49 82 L85 31 Q96 15 113 15 L155 15 Q170 16 176 30 L181 53 L115 93 Q92 114 93 151 L94 309Z" fill="#dfe9ec"/>
+      <path d="M67 121 Q70 93 94 71" fill="none" stroke="#a5bac3" stroke-width="4"/>
+      <path d="M135 26 L257 25 Q275 24 282 39 L286 56 L272 65 L141 59 Q130 58 129 46Z" fill="#a8bdc9"/>
+      <path d="M152 28 L258 28 L266 40 L149 43Z" fill="#eaf1ef" stroke="none"/>
+      <path d="M241 43 L305 43 Q312 43 315 50 L315 73 L303 83 L243 81 L233 73 V52Z" fill="#d6e5e6"/>
+      <path d="M242 77 L306 77 L298 94 L252 94Z" fill="#7f9aa8"/>
+      <path d="M251 92 H300 V99 H251Z" fill="#3f5c69"/>
+      <path d="M22 308 H113 L123 320 H20Z" fill="#8ca8b4"/>
+    </g>
+    <g id="treatment-couch" stroke="#486676" stroke-width="2.8">
+      <path d="M189 260 L232 260 L226 306 L198 306Z M486 260 H528 L529 306 H502Z" fill="#b9cbd1"/>
+      <path d="M175 305 H544 L555 316 H167Z" fill="#d9e5e8"/>
+      <path d="M91 244 L617 244 Q624 246 623 252 L618 259 H94 Q85 257 85 251 Q85 246 91 244Z" fill="#91adb8"/>
+      <path d="M96 238 Q103 229 124 226 L163 228 Q178 231 178 242 L99 244Z" fill="#f3e8da" stroke="#a99989" stroke-width="2"/>
+    </g>
+    <g transform="translate(110 151) scale(1.13)">
+<g id="patient" stroke-width="2.4">
+  <g id="far-leg">
+    <path d="M208 49 Q233 40 263 42 L314 45 Q325 43 337 46 L382 51 L415 53 L414 65 L377 68 Q354 68 332 64 L313 64 L253 70 L218 71Z" fill="#576977" stroke="#344956"/>
+    <path d="M410 53 L420 54 Q424 47 426 39 Q427 32 431 32 Q436 32 438 38 L437 54 Q437 60 440 65 Q440 70 433 71 L412 66Z" fill="#d2e0e7" stroke="#4d6574"/>
+  </g>
+  <path d="M202 49 Q218 43 244 49 Q269 52 294 54 Q309 52 318 55 Q333 59 346 60 Q365 58 386 63 L415 67 L414 79 Q397 80 378 79 Q355 82 339 76 L313 73 Q287 75 256 76 Q232 84 211 80 L198 70Z" fill="#7e929e" stroke="#344956"/>
+  <path d="M395 66 L393 77 M307 58 L317 63" fill="none" stroke="#4a626f" stroke-width="1.5"/>
+  <path d="M410 67 L423 67 Q429 60 429 52 Q430 45 434 45 Q440 43 443 50 L444 66 Q444 71 447 76 Q448 82 441 83 Q429 84 422 80 L409 79Z" fill="#edf2ef" stroke="#4d6574"/>
+  <path d="M436 48 Q440 50 439 57 M424 71 L429 73" fill="none" stroke="#a0b3bc" stroke-width="1.4"/>
+  <path d="M14 68 Q5 63 5 53 Q4 42 14 36 Q19 32 23 30 Q27 27 31 29 L38 22 Q40 21 42 26 L43 30 L48 29 L49 32 L52 32 Q56 30 58 33 Q61 39 56 45 L69 48 L78 62 L64 70 L48 61 Q35 68 23 69Z" fill="#d9a582" stroke="#795545"/>
+  <path d="M32 30 Q25 26 16 30 Q3 32 0 44 Q-2 55 5 63 Q13 72 25 71 L34 66 Q25 64 26 59 Q18 60 17 53 Q14 46 22 43 L21 38 Q26 36 32 30Z" fill="#524a49" stroke="#494145"/>
+  <path d="M30 36 Q32 37 36 34 M49 35 L53 34 M25 48 Q19 46 20 52 Q20 56 24 56" fill="none" stroke="#775344" stroke-width="1.5"/>
+  <path d="M62 47 Q70 45 81 40 Q99 31 122 35 Q135 38 146 42 Q159 45 176 43 Q192 41 209 45 L231 50 Q225 60 229 78 Q208 82 188 80 L133 76 Q110 74 91 76 Q70 76 60 66 Q54 55 62 47Z" fill="#a5d3cb" stroke="#345f60"/>
+  <path d="M61 48 Q66 51 68 58 M206 51 Q199 62 201 73 M220 53 Q216 64 217 73" fill="none" stroke="#669994" stroke-width="1.7"/>
+
+  <path d="M84 48 Q93 44 103 50 L122 61 L115 71 L96 65 L83 61 Q78 56 84 48Z" fill="#87bcb4" stroke="#345f60"/>
+  <path d="M119 59 Q128 62 139 68 Q146 72 158 70 L179 68 Q186 64 191 66 L201 69 Q204 72 200 74 L182 75 L155 79 Q143 81 135 76 L114 69Z" fill="#d9a582" stroke="#795545"/>
+</g></g>
+    <g id="liver-site">
+      <path d="M242 206 Q250 198 262 198 Q271 198 282 202 L305 205 Q299 213 288 215 L273 216 Q266 224 255 225 L244 226 Q240 220 242 206Z" fill="#c37f68" stroke="#834d43" stroke-width="2.3"/>
+      <path d="M252 99 L240 237 H307 L298 99Z" fill="#ffc94e" fill-opacity=".29"/>
+      <path d="M252 100 L240 237 M298 100 L307 237" fill="none" stroke="#bd8524" stroke-width="2.5" stroke-dasharray="7 5"/>
+      <path d="M264 204 Q270 201 276 204 L280 209 Q281 214 274 216 Q267 219 263 214 Q260 209 264 204Z" fill="#6e365e" stroke="#492541" stroke-width="1.8"/>
+    </g>
+    <g id="field-leader" fill="none" stroke="#7a622b" stroke-width="2.4">
+      <path d="M397 125 H361 L301 153"/>
+    </g>
+    <text x="334" y="69" fill="#203a4a" font-size="28" font-weight="700">Treatment head</text>
+    <text x="408" y="134" fill="#6d4a11" font-weight="700" font-size="29">Radiation field</text>
+    <path d="M287 200 L327 168 H608 L684 130" fill="none" stroke="#647887" stroke-width="2.3" stroke-dasharray="7 6"/>
+    <g id="liver-detail">
+      <circle cx="802" cy="169" r="121" fill="#f9f6ef" stroke="#68828c" stroke-width="3"/>
+      <path d="M704 162 Q711 129 758 128 Q782 126 805 136 Q827 142 853 139 Q880 137 899 145 Q892 163 869 169 L840 174 Q820 173 806 189 Q787 216 749 225 Q726 234 712 229 Q711 204 705 189 Q700 174 704 162Z" fill="#bd7967" stroke="#75493f" stroke-width="3"/>
+      <path d="M809 140 Q814 154 806 173" fill="none" stroke="#905847" stroke-width="2.2"/>
+      <path d="M742 67 Q765 52 792 49 L815 286 Q774 293 727 265Z" fill="#ffcc50" fill-opacity=".32"/>
+      <path d="M742 67 L727 265 M792 49 L815 286" fill="none" stroke="#aa7925" stroke-width="2.4" stroke-dasharray="7 5"/>
+      <path d="M746 162 Q750 150 763 151 Q770 149 778 156 Q787 159 787 171 Q789 181 777 188 Q765 194 754 188 Q745 188 742 178 Q739 170 746 162Z" fill="#70335d" stroke="#492541" stroke-width="2.7"/>
+      <path d="M863 278 H849 L790 188" fill="none" stroke="#774e3e" stroke-width="2.2"/>
+      <circle cx="790" cy="188" r="3.8" fill="#774e3e"/>
+      <path d="M763 302 V258 L761 181" fill="none" stroke="#592746" stroke-width="2.2"/>
+      <circle cx="761" cy="181" r="3.4" fill="#f4e0ec"/>
+    </g>
+    <g font-size="28" font-weight="700">
+      <text x="803" y="33" text-anchor="middle" fill="#203a4a">Liver (enlarged)</text>
+      <text x="871" y="289" fill="#75493f">Healthy</text><text x="871" y="318" fill="#75493f">tissue</text>
+      <text x="763" y="336" text-anchor="middle" fill="#592746">Target</text>
+    </g>
+</g>
+</svg>

@@ -1,7 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
- <rect width="1200" height="620" rx="24" fill="#f8fbfc"/>
- <g font-family="Arial,sans-serif" fill="#183c4b">
-  <text x="600" y="58" text-anchor="middle" font-size="38" font-weight="bold"></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1095" height="379" viewBox="52 106 1095 379" role="img" aria-labelledby="title desc" font-family="Atkinson Hyperlegible Next, sans-serif">
+ <title id="title">Isomerase processing of glucose-rich syrup</title><desc id="desc">Glucose-rich syrup flows through an enzyme reactor where glucose and fructose interconvert. The product is about 42% fructose and over 50% glucose.</desc><g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#183c4b">
   <rect x="70" y="165" width="235" height="260" rx="20" fill="#fff" stroke="#23728a" stroke-width="6"/>
   <text x="188" y="210" text-anchor="middle" font-size="28" font-weight="bold">Feed</text><text x="188" y="278" text-anchor="middle" font-size="34">Glucose-rich</text><text x="188" y="320" text-anchor="middle" font-size="34">syrup</text>
   <path d="M318 295H405" stroke="#dc7226" stroke-width="9" marker-end="url(#arrow)"/>
@@ -13,7 +11,6 @@
   <path d="M783 295H870" stroke="#dc7226" stroke-width="9" marker-end="url(#arrow)"/>
   <rect x="895" y="165" width="235" height="260" rx="20" fill="#fff" stroke="#23728a" stroke-width="6"/>
   <text x="1012" y="210" text-anchor="middle" font-size="28" font-weight="bold">Product syrup</text><text x="1012" y="277" text-anchor="middle" font-size="32">~42% fructose</text><text x="1012" y="320" text-anchor="middle" font-size="32">&gt;50% glucose</text>
-  <text x="600" y="545" text-anchor="middle" font-size="24"></text>
- </g>
+  </g>
  <defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#dc7226"/></marker></defs>
 </svg>

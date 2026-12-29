@@ -1,38 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="340" viewBox="0 0 1050 340" role="img" aria-labelledby="title desc">
-  <title id="title">Editing a mischarged tRNA</title>
-  <desc id="desc">A wrong amino acid, marked X, is attached to a tRNA. Hydrolysis at a synthetase editing site breaks the amino-acid-to-tRNA bond, releasing the amino acid and leaving the tRNA intact. The shapes are simplified.</desc>
-  <style>
-    text { font-family: Arial, sans-serif; fill: #18324b; text-anchor: middle }
-    .heading { font-size: 29px; font-weight: 700 }
-    .label { font-size: 26px }
-    .symbol { font-size: 25px; font-weight: 700 }
-    .card { fill: #f6f8fa; stroke: #9aabba; stroke-width: 3 }
-    .rna { fill: none; stroke: #18324b; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round }
-    .amino { fill: #fff0c2; stroke: #a86d11; stroke-width: 4 }
-    .arrow { fill: #c94639 }
-  </style>
-  <rect class="card" x="10" y="10" width="300" height="320" rx="16"/>
-  <rect class="card" x="375" y="10" width="300" height="320" rx="16"/>
-  <rect class="card" x="740" y="10" width="300" height="320" rx="16"/>
-  <text class="heading" x="160" y="52">Wrong amino acid</text>
-  <text class="label" x="160" y="88">attached to tRNA</text>
-  <circle class="amino" cx="160" cy="144" r="20"/>
-  <text class="symbol" x="160" y="153">X</text>
-  <path class="rna" d="M160 164V186 M160 186V264 M160 206Q160 186 180 186H198V264 M160 233H198"/>
-  <text class="label" x="180" y="303">tRNA</text>
-  <path class="arrow" d="M320 164H351V153L368 170L351 187V176H320Z"/>
-  <text class="heading" x="525" y="52">Synthetase</text>
-  <text class="heading" x="525" y="87">editing site</text>
-  <text class="label" x="525" y="122">hydrolyzes bond</text>
-  <circle class="amino" cx="525" cy="164" r="20"/>
-  <text class="symbol" x="525" y="173">X</text>
-  <path class="rna" d="M525 204V264 M525 224Q525 204 545 204H563V264 M525 246H563"/>
-  <path d="M525 185V196" fill="none" stroke="#c94639" stroke-width="5" stroke-dasharray="4 4"/>
-  <text class="label" x="545" y="303">tRNA</text>
-  <path class="arrow" d="M685 164H716V153L733 170L716 187V176H685Z"/>
-  <text class="heading" x="890" y="52">Amino acid released</text>
-  <circle class="amino" cx="890" cy="116" r="20"/>
-  <text class="symbol" x="890" y="125">X</text>
-  <path class="rna" d="M890 204V264 M890 224Q890 204 910 204H928V264 M890 246H928"/>
-  <text class="label" x="910" y="303">tRNA intact</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1019" height="308" viewBox="0 0 1019 308" role="img" aria-labelledby="title desc">
+<title id="title">Synthetase editing removes a misattached amino acid</title>
+<desc id="desc">The wrong amino acid, X, is bonded to tRNA before editing. The tRNA&#8217;s acceptor end reaches the synthetase editing pocket. Hydrolysis cleaves the attachment, leaving the released amino acid and intact tRNA.</desc>
+<style>text{font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#18354a}</style>
+<defs><marker id="direction" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#42667d"/></marker></defs>
+<text x="148" y="49" font-size="28" font-weight="700" text-anchor="middle">Mischarged tRNA</text><text x="501" y="49" font-size="28" font-weight="700" text-anchor="middle">Editing site</text><text x="501" y="79" font-size="22" font-weight="600" text-anchor="middle">Hydrolysis</text><text x="864" y="49" font-size="28" font-weight="700" text-anchor="middle">Products</text><path d="M270 155H329" fill="none" stroke="#42667d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#direction)"/><path d="M658 155H717" fill="none" stroke="#42667d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#direction)"/><g transform="translate(175 143)"><path d="M0 0C-11 18-32 16-49 26Q-67 33-68 56L-70 74Q-69 93-85 93Q-102 93-102 75L-93 42Q-90 11-55 7L-19 -1" fill="none" stroke="#0d766b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-36 10L-31 18 M-49 13L-44 24 M-60 18L-55 29 M-74 28L-66 34 M-84 43L-69 47 M-87 54L-71 58" fill="none" stroke="#0d766b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 3"/></g><path d="M175 143V116" fill="none" stroke="#9e5e26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="175" cy="98" r="18" fill="#ffdca0" stroke="#a26722" stroke-width="3"/><text x="175" y="106" font-size="22" font-weight="700" text-anchor="middle">X</text><path d="M393 157C387 127 403 103 440 104C460 78 501 93 513 103C526 109 527 127 521 135C507 155 520 180 542 176C555 173 562 161 572 149C585 132 607 137 620 156C640 182 625 208 600 218C587 238 558 242 535 232C511 248 468 245 445 225C411 225 391 198 393 157Z" fill="#e1eaf3" stroke="#497697" stroke-width="4" stroke-linejoin="round"/><text x="458" y="138" font-size="22" font-weight="700" text-anchor="middle">Synthetase</text><g transform="translate(549 160)"><path d="M0 0C-11 18-32 16-49 26Q-67 33-68 56L-70 74Q-69 93-85 93Q-102 93-102 75L-93 42Q-90 11-55 7L-19 -1" fill="none" stroke="#0d766b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-36 10L-31 18 M-49 13L-44 24 M-60 18L-55 29 M-74 28L-66 34 M-84 43L-69 47 M-87 54L-71 58" fill="none" stroke="#0d766b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 3"/></g><path d="M549 158L545 132" fill="none" stroke="#a64237" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="542" cy="115" r="17" fill="#ffdca0" stroke="#a26722" stroke-width="3"/><text x="542" y="122" font-size="21" font-weight="700" text-anchor="middle">X</text><path d="M586 97L554 143" fill="none" stroke="#9f4d43" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="611" y="100" font-size="25" font-weight="700" text-anchor="middle" style="fill:#8f443f">H&#8322;O</text><path d="M541 140L552 146" fill="none" stroke="#fffefd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="550" y="278" font-size="23" font-weight="700" text-anchor="middle">Cleaved bond</text><path d="M581 256L621 239L559 153" fill="none" stroke="#847364" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(862 151)"><path d="M0 0C-11 18-32 16-49 26Q-67 33-68 56L-70 74Q-69 93-85 93Q-102 93-102 75L-93 42Q-90 11-55 7L-19 -1" fill="none" stroke="#0d766b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-36 10L-31 18 M-49 13L-44 24 M-60 18L-55 29 M-74 28L-66 34 M-84 43L-69 47 M-87 54L-71 58" fill="none" stroke="#0d766b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 3"/></g><circle cx="893" cy="131" r="18" fill="#ffdca0" stroke="#a26722" stroke-width="3"/><text x="893" y="139" font-size="22" font-weight="700" text-anchor="middle">X</text><text x="862" y="264" font-size="24" font-weight="700" text-anchor="middle">Intact tRNA +</text><text x="862" y="292" font-size="24" font-weight="700" text-anchor="middle">free amino acid</text>
 </svg>

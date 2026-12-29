@@ -1,0 +1,90 @@
+<cdml xmlns="urn:ferrum:cdml" version="26.07">
+  <molecule id="sugar" projection="haworth">
+    <atom id="a0" name="O">
+      <point x="315.1" y="386.3333333333333"/>
+      <font color="#000000"/>
+    </atom>
+    <atom id="a1" name="C" explicit_hydrogens="1" show="no">
+      <point x="337.5" y="410.3333333333333"/>
+    </atom>
+    <atom id="a2" name="C" explicit_hydrogens="1" show="no">
+      <point x="315.1" y="434.3333333333333"/>
+    </atom>
+    <atom id="a3" name="C" explicit_hydrogens="1" show="no">
+      <point x="279.9" y="434.3333333333333"/>
+    </atom>
+    <atom id="a4" name="C" explicit_hydrogens="1" show="no">
+      <point x="257.5" y="410.3333333333333"/>
+    </atom>
+    <atom id="a5" name="C" explicit_hydrogens="1" show="no">
+      <point x="279.9" y="386.3333333333333"/>
+    </atom>
+    <atom id="a6" name="C" explicit_hydrogens="2" hydrogens="on">
+      <point x="284.4" y="398.3333333333333"/>
+    </atom>
+    <atom id="a7" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="337.5" y="389"/>
+    </atom>
+    <atom id="a8" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="315.1" y="455.66666666666663"/>
+    </atom>
+    <atom id="a9" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="279.9" y="413"/>
+    </atom>
+    <atom id="a10" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="257.5" y="431.66666666666663"/>
+    </atom>
+    <atom id="a11" name="O" explicit_hydrogens="1" hydrogens="on">
+      <point x="307.4" y="398.3333333333333"/>
+    </atom>
+    <bond id="b0" start="a0" end="a1" type="n1" haworth_position="back"/>
+    <bond id="b1" start="a1" end="a2" type="w1" haworth_position="front"/>
+    <bond id="b2" start="a2" end="a3" type="q1" haworth_position="front"/>
+    <bond id="b3" start="a4" end="a3" type="w1" haworth_position="front"/>
+    <bond id="b4" start="a4" end="a5" type="n1" haworth_position="back"/>
+    <bond id="b5" start="a5" end="a0" type="n1" haworth_position="back"/>
+    <bond id="b6" start="a5" end="a6" type="n1"/>
+    <bond id="b7" start="a1" end="a7" type="n1"/>
+    <bond id="b8" start="a2" end="a8" type="n1"/>
+    <bond id="b9" start="a3" end="a9" type="n1"/>
+    <bond id="b10" start="a4" end="a10" type="n1"/>
+    <bond id="b11" start="a6" end="a11" type="n1" condensed="hydroxymethyl"/>
+    <stereoSemantics>
+      <tetrahedral center="1" ligands="0,2,7,H" parity="counterClockwise"/>
+      <tetrahedral center="2" ligands="1,3,8,H" parity="clockwise"/>
+      <tetrahedral center="3" ligands="2,4,9,H" parity="counterClockwise"/>
+      <tetrahedral center="4" ligands="3,5,10,H" parity="clockwise"/>
+      <tetrahedral center="5" ligands="0,4,6,H" parity="counterClockwise"/>
+    </stereoSemantics>
+  </molecule>
+  <text id="carbon-number-1">
+    <point x="342" y="406.5"/>
+    <font size="9" color="#34495E" family="Atkinson Hyperlegible Next"/>
+    <ftext>1</ftext>
+  </text>
+  <text id="carbon-number-2">
+    <point x="319.1" y="435"/>
+    <font size="9" color="#34495E" family="Atkinson Hyperlegible Next"/>
+    <ftext>2</ftext>
+  </text>
+  <text id="carbon-number-3">
+    <point x="271.7" y="435"/>
+    <font size="9" color="#34495E" family="Atkinson Hyperlegible Next"/>
+    <ftext>3</ftext>
+  </text>
+  <text id="carbon-number-4">
+    <point x="247.5" y="405.1"/>
+    <font size="9" color="#34495E" family="Atkinson Hyperlegible Next"/>
+    <ftext>4</ftext>
+  </text>
+  <text id="carbon-number-5">
+    <point x="274.8" y="373.8"/>
+    <font size="9" color="#34495E" family="Atkinson Hyperlegible Next"/>
+    <ftext>5</ftext>
+  </text>
+  <text id="carbon-number-6">
+    <point x="272.4" y="393.4"/>
+    <font size="9" color="#34495E" family="Atkinson Hyperlegible Next"/>
+    <ftext>6</ftext>
+  </text>
+</cdml>

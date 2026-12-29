@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="970" height="450" viewBox="60 70 970 450" role="img" aria-labelledby="desc">
   <title id="desc">One-base insertion shifts downstream grouping and creates an early stop in the example</title>
+  <desc>The reference mRNA reads AUG, AAG, UUU, GGC, UAA, giving Met, Lys, Phe, Gly, then stop. Inserting U after AUG changes the codons to AUG, UAA, GUU, UGG, CUA and so on. The resulting protein stops after Met.</desc>
   <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#20364C">
     <text x="70" y="100" font-size="27" font-weight="700">Reference</text>
     <text x="70" y="182" font-size="24">mRNA</text>

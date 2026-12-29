@@ -1,11 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 500" role="img" aria-labelledby="title desc"><title id="title">Metabolism in human cells</title><desc id="desc">Schematic human-cell metabolism connects fuel breakdown, ATP production, and biosynthesis; it is not a complete pathway chart.</desc><defs>
-<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#087f8c"/></marker>
-<marker id="heat" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#b84731"/></marker>
-<style>text{font-family:Arial,sans-serif;fill:#192b3a}.label{font-size:30px;font-weight:700}.body{font-size:25px}.small{font-size:21px}.center{text-anchor:middle}.line{fill:none;stroke:#263746;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.flow{fill:none;stroke:#087f8c;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arr)}.heat{fill:none;stroke:#b84731;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#heat)}.teal{fill:#d8f0ee;stroke:#087f8c;stroke-width:4}.gold{fill:#fff0c9;stroke:#bd7312;stroke-width:4}.blue{fill:#e0eafa;stroke:#496f9d;stroke-width:4}.coral{fill:#ffe1d8;stroke:#b84731;stroke-width:4}</style>
-</defs>
-<ellipse cx="425" cy="250" rx="375" ry="200" fill="#f5f8fa" stroke="#9aaab3" stroke-width="4"/><text class="small center" x="425" y="84">human cell</text>
-<rect class="teal" x="76" y="175" width="190" height="90" rx="20"/><text class="label center" x="171" y="214">food fuels</text><text class="body center" x="171" y="248">glucose · fats</text>
-<rect class="gold" x="330" y="175" width="190" height="90" rx="20"/><text class="label center" x="425" y="214">ATP</text><text class="body center" x="425" y="248">available work</text>
-<rect class="blue" x="584" y="175" width="190" height="90" rx="20"/><text class="label center" x="679" y="214">cell products</text><text class="body center" x="679" y="248">proteins · DNA</text>
-<path class="flow" d="M275 220H318"/><path class="flow" d="M529 220H572"/><path class="heat" d="M425 272V343"/><text class="body center" x="425" y="383">heat + waste</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="958" height="543" viewBox="0 0 958 543" role="img" aria-labelledby="title desc">
+  <title id="title">Metabolism in human cells</title>
+  <desc id="desc">Inside a human cell, fuel breakdown supplies energy to ATP synthesis and carbon intermediates to biosynthesis. ATP hydrolysis provides energy for synthesis of cell products. Waste matter and heat leave the cell.</desc>
+  <defs>
+<marker id="teal-tip" viewBox="0 0 14 14" markerWidth="18" markerHeight="18" orient="auto" refX="13" refY="7" markerUnits="userSpaceOnUse"><path d="M1 1L13 7L1 13Z" fill="#087a76"/></marker>
+<marker id="gold-tip" viewBox="0 0 14 14" markerWidth="18" markerHeight="18" orient="auto" refX="13" refY="7" markerUnits="userSpaceOnUse"><path d="M1 1L13 7L1 13Z" fill="#985709"/></marker>
+<marker id="rust-tip" viewBox="0 0 14 14" markerWidth="18" markerHeight="18" orient="auto" refX="13" refY="7" markerUnits="userSpaceOnUse"><path d="M1 1L13 7L1 13Z" fill="#a64330"/></marker>
+  </defs>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#183249">
+  <ellipse cx="464" cy="243" rx="425" ry="220" fill="#e9f4f8" stroke="#2e628c" stroke-width="3"/>
+  <ellipse cx="464" cy="243" rx="417" ry="212" fill="none" stroke="#2e628c" stroke-width="1.1"/>
+  <text x="464" y="77" font-size="31" font-weight="700" text-anchor="middle" fill="#2e628c">Human cell</text>
+  <rect x="102" y="137" width="200" height="106" rx="14" fill="#e9f4f8" stroke="#2e628c" stroke-width="2"/>
+  <text x="202" y="176" font-size="26" font-weight="700" text-anchor="middle" fill="#183249">Fuel breakdown</text>
+  <text x="202" y="212" font-size="23" font-weight="400" text-anchor="middle" fill="#2e628c">Glucose and fats</text>
+  <rect x="369" y="137" width="191" height="69" rx="14" fill="#faecd4" stroke="#985709" stroke-width="2"/>
+  <text x="464.5" y="180.86" font-size="26" font-weight="700" text-anchor="middle" fill="#183249">ATP synthesis</text>
+  <rect x="603" y="137" width="207" height="106" rx="14" fill="#dff0eb" stroke="#087a76" stroke-width="2"/>
+  <text x="706" y="176" font-size="29" font-weight="700" text-anchor="middle" fill="#183249">Biosynthesis</text>
+  <text x="706" y="212" font-size="23" font-weight="400" text-anchor="middle" fill="#076865">Proteins and DNA</text>
+  <path d="M303 170h64" fill="none" stroke="#985709" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gold-tip)"/>
+  <path d="M562 170h39" fill="none" stroke="#985709" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gold-tip)"/>
+  <text x="463" y="242" font-size="22" font-weight="700" text-anchor="middle" fill="#985709">ATP supplies energy</text>
+  <path d="M274 244v15q0 13 13 13h333q20 0 20-12v-15" fill="none" stroke="#087a76" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-tip)"/>
+  <text x="464" y="308" font-size="24" font-weight="700" text-anchor="middle" fill="#087a76">Building blocks</text>
+  <path d="M410 323V492" fill="none" stroke="#087a76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-tip)"/>
+  <path d="M533 325v32q9 8 0 16t0 16t0 16t0 16t0 16v55" fill="none" stroke="#a64330" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#rust-tip)"/>
+  <text x="394" y="529" font-size="25" font-weight="700" text-anchor="end" fill="#087a76">Waste out</text>
+  <text x="547" y="529" font-size="25" font-weight="700" text-anchor="start" fill="#a64330">Heat out</text>
+</g>
 </svg>

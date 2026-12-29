@@ -6,21 +6,17 @@
 			<ns0:point x="200.000" y="100.000" z="0" />
 			<ns0:font size="47" color="#000000" />
 		</ns0:atom>
-		<ns0:atom id="ring-atom-1" name="C">
+		<ns0:atom id="ring-atom-1" name="C" show="no">
 			<ns0:point x="80.000" y="180.000" z="0" />
-			<ns0:font size="0.01" color="#000000" />
 		</ns0:atom>
-		<ns0:atom id="ring-atom-2" name="C">
+		<ns0:atom id="ring-atom-2" name="C" show="no">
 			<ns0:point x="112.000" y="370.000" z="0" />
-			<ns0:font size="0.01" color="#000000" />
 		</ns0:atom>
-		<ns0:atom id="ring-atom-3" name="C">
+		<ns0:atom id="ring-atom-3" name="C" show="no">
 			<ns0:point x="288.000" y="370.000" z="0" />
-			<ns0:font size="0.01" color="#000000" />
 		</ns0:atom>
-		<ns0:atom id="ring-atom-4" name="C">
+		<ns0:atom id="ring-atom-4" name="C" show="no">
 			<ns0:point x="320.000" y="180.000" z="0" />
-			<ns0:font size="0.01" color="#000000" />
 		</ns0:atom>
 		<ns0:bond id="ring-bond-0" type="n1" start="ring-atom-0" end="ring-atom-1" line_width="3.0" bond_width="8.0" />
 		<ns0:bond id="ring-bond-1" type="n2" start="ring-atom-1" end="ring-atom-2" line_width="3.0" bond_width="8.0" />

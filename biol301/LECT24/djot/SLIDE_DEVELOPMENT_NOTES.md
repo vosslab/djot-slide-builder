@@ -294,7 +294,7 @@ chromatin. The solo response and comparison follow Barkley and Major, *Interacti
 
 OpenAI Codex drew [the original matched DNA loops](assets/lect24c-euk_gene_expression_1/bound-activator-contact.drawn.svg)
 for BIOL 301. A shared drawing keeps the DNA geometry and activator binding identical in both
-cases. Only case A has the line showing contact with Mediator.
+cases. The Mediator contour touches the activator in A. A gap separates the proteins in B.
 
 ## Day 24 course-pass placement and credits
 

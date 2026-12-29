@@ -1,1 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200px" height="700px" viewBox="25.00 243.00 1150.00 154.00"><title>Simplified Ras pathway from a growth cue to division</title><desc>Original high-level pathway schematic; it does not imply that each cancer uses the same downstream route.</desc><style>text{font-family:Arial,sans-serif;fill:#20364C}.h{font-size:34px;font-weight:700}.m{font-size:27px;font-weight:600}.s{font-size:19px}</style><rect x="42" y="260" width="156" height="120" rx="12" fill="#E6F1F4" stroke="#347FA3" stroke-width="4" /><text x="120" y="330" text-anchor="middle" class="s">Growth cue</text><line x1="202" y1="320" x2="228" y2="320" stroke="#347FA3" stroke-width="5" stroke-linecap="round" /><polygon points="228,310 246,320 228,330" fill="#347FA3" /><rect x="234" y="260" width="156" height="120" rx="12" fill="#E6F1F4" stroke="#4F967B" stroke-width="4" /><text x="312" y="330" text-anchor="middle" class="s">Receptor</text><line x1="394" y1="320" x2="420" y2="320" stroke="#4F967B" stroke-width="5" stroke-linecap="round" /><polygon points="420,310 438,320 420,330" fill="#4F967B" /><rect x="426" y="260" width="156" height="120" rx="12" fill="#E6F1F4" stroke="#E5B657" stroke-width="4" /><text x="504" y="330" text-anchor="middle" class="s">Ras</text><line x1="586" y1="320" x2="612" y2="320" stroke="#E5B657" stroke-width="5" stroke-linecap="round" /><polygon points="612,310 630,320 612,330" fill="#E5B657" /><rect x="618" y="260" width="156" height="120" rx="12" fill="#E6F1F4" stroke="#8C7AAE" stroke-width="4" /><text x="696" y="330" text-anchor="middle" class="s">Relay proteins</text><line x1="778" y1="320" x2="804" y2="320" stroke="#8C7AAE" stroke-width="5" stroke-linecap="round" /><polygon points="804,310 822,320 804,330" fill="#8C7AAE" /><rect x="810" y="260" width="156" height="120" rx="12" fill="#E6F1F4" stroke="#C64E55" stroke-width="4" /><text x="888" y="330" text-anchor="middle" class="s">Gene expression</text><line x1="970" y1="320" x2="996" y2="320" stroke="#C64E55" stroke-width="5" stroke-linecap="round" /><polygon points="996,310 1014,320 996,330" fill="#C64E55" /><rect x="1002" y="260" width="156" height="120" rx="12" fill="#E6F1F4" stroke="#6E9F6E" stroke-width="4" /><text x="1080" y="330" text-anchor="middle" class="s">Cell division</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="253" viewBox="0 0 1000 253" role="img" aria-labelledby="title desc">
+<title id="title">Simplified Ras pathway from a growth cue to division</title>
+<desc id="desc">Teaching schematic with six steps: growth cue, growth receptor, Ras, relay proteins, gene expression, and division.</desc>
+<g font-family="Atkinson Hyperlegible Next,Atkinson Hyperlegible,Arial,sans-serif">
+<defs><marker id="arrow" viewBox="0 0 11 12" refX="10" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#425763"/></marker></defs>
+<text x="91" y="204" text-anchor="middle" fill="#173343" font-size="28" font-weight="700">Growth</text>
+<text x="91" y="236" text-anchor="middle" fill="#173343" font-size="28" font-weight="700">cue</text>
+<text x="254" y="204" text-anchor="middle" fill="#173343" font-size="28" font-weight="700">Growth</text>
+<text x="254" y="236" text-anchor="middle" fill="#173343" font-size="28" font-weight="700">receptor</text>
+<text x="417" y="220" text-anchor="middle" fill="#173343" font-size="28" font-weight="700">Ras</text>
+<text x="580" y="204" text-anchor="middle" fill="#173343" font-size="28" font-weight="700">Relay</text>
+<text x="580" y="236" text-anchor="middle" fill="#173343" font-size="28" font-weight="700">proteins</text>
+<text x="743" y="204" text-anchor="middle" fill="#173343" font-size="28" font-weight="700">Gene</text>
+<text x="743" y="236" text-anchor="middle" fill="#173343" font-size="28" font-weight="700">expression</text>
+<text x="906" y="204" text-anchor="middle" fill="#173343" font-size="28" font-weight="700">Cell</text>
+<text x="906" y="236" text-anchor="middle" fill="#173343" font-size="28" font-weight="700">division</text>
+<path d="M138 117 H201" fill="none" stroke="#425763" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M301 117 H364" fill="none" stroke="#425763" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M464 117 H527" fill="none" stroke="#425763" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M627 117 H690" fill="none" stroke="#425763" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M790 117 H853" fill="none" stroke="#425763" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M91 91L113 117L91 142L69 117Z" fill="#F8D889" stroke="#986300" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M212 132 H295 M212 144 H295" fill="none" stroke="#246280" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M226 89 Q250 120 250 120 L250 153 H260 V120 Q271 105 280 88" fill="none" stroke="#176E70" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M389 118 Q381 103 393 92 Q405 82 416 90 Q440 88 446 101 Q451 116 442 129 Q445 142 427 145 L401 143 Q387 135 389 118Z" fill="#F8D889" stroke="#986300" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M559 135 Q545 125 551 110 Q556 101 565 103 Q568 92 582 96 Q594 98 592 109 Q601 113 596 125 Q591 138 580 136Z" fill="#E3CFED" stroke="#60407A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="600" cy="94" rx="14" ry="14" fill="#D1AEDF" stroke="#60407A" stroke-width="2" />
+<path d="M711 100 Q727 75 747 103 T777 115 M711 116 Q727 139 747 111 T777 99" fill="none" stroke="#246280" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M724 130 Q736 143 749 128 T781 126" fill="none" stroke="#9B4947" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(893 113) scale(0.41 0.41)">
+<path d="M60 0 C57 17 62 27 47 45 C33 62 12 51 -5 54 C-25 57 -33 45 -45 37 C-62 24 -55 12 -59 -2 C-64 -18 -49 -29 -43 -40 C-32 -55 -17 -47 -3 -53 C14 -59 35 -53 44 -39 C55 -25 64 -17 60 0Z" fill="#F4D7CE" stroke="#9B4947" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-44 -14 Q-40 -35 -18 -44 M26 42 Q42 36 49 25" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M7 -28 C26 -29 35 -14 36 0 C37 17 22 31 5 32 C-9 31 -26 23 -26 8 C-30 -8 -17 -32 7 -28Z" fill="#D99C99" stroke="#9B4947" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="3" cy="2" rx="5.5" ry="4" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="-38" cy="-20" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="41" cy="-21" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="48" cy="20" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="-32" cy="33" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="-40" cy="12" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+</g>
+<g transform="translate(929 121) scale(-0.41 0.41)">
+<path d="M60 0 C57 17 62 27 47 45 C33 62 12 51 -5 54 C-25 57 -33 45 -45 37 C-62 24 -55 12 -59 -2 C-64 -18 -49 -29 -43 -40 C-32 -55 -17 -47 -3 -53 C14 -59 35 -53 44 -39 C55 -25 64 -17 60 0Z" fill="#F4D7CE" stroke="#9B4947" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-44 -14 Q-40 -35 -18 -44 M26 42 Q42 36 49 25" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M7 -28 C26 -29 35 -14 36 0 C37 17 22 31 5 32 C-9 31 -26 23 -26 8 C-30 -8 -17 -32 7 -28Z" fill="#D99C99" stroke="#9B4947" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="3" cy="2" rx="5.5" ry="4" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="-38" cy="-20" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="41" cy="-21" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="48" cy="20" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="-32" cy="33" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+<ellipse cx="-40" cy="12" rx="2.8" ry="2.1" fill="#9B4947" stroke="none" stroke-width="2" />
+</g>
+</g>
+</svg>

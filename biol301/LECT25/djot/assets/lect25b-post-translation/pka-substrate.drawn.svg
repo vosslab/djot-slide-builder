@@ -106,14 +106,14 @@
     <path id="pka-serine-callout" d="M 829 143 L 818 215 L 803 241"/>
     <path id="pka-peptide-callout" d="M 830 398 H 805 L 756 384"/>
   </g>
-  <g id="pka-labels" font-family="Atkinson Hyperlegible Next, sans-serif" fill="#203449" font-size="32" font-weight="650">
+  <g id="pka-labels" font-family="Atkinson Hyperlegible Next, sans-serif" fill="#203449" font-size="32" font-weight="600">
     <text x="191" y="456" text-anchor="middle">PKA catalytic subunit</text>
     <text x="410" y="98" fill="#255D89">ATP</text>
     <text x="628" y="81" fill="#864D1D">&#947; phosphate</text>
     <text x="799" y="128" fill="#185C56">Serine &#8211;OH</text>
     <text x="842" y="407" fill="#185C56" font-size="30">Substrate<tspan x="842" dy="32">peptide</tspan></text>
     <text x="707" y="314" text-anchor="middle" font-size="29" fill="#4B5A69">3.27 &#197;</text>
-    <text x="715.00" y="251.40" text-anchor="middle" font-size="22" font-weight="760" fill="#633B19">P</text>
-    <text x="798.17" y="269.08" text-anchor="middle" font-size="22" font-weight="760" fill="#144E49">O</text>
+    <text x="715.00" y="251.40" text-anchor="middle" font-size="22" font-weight="800" fill="#633B19">P</text>
+    <text x="798.17" y="269.08" text-anchor="middle" font-size="22" font-weight="800" fill="#144E49">O</text>
   </g>
 </svg>

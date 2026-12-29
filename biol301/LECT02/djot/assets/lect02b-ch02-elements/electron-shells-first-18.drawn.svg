@@ -1,55 +1,317 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="860" viewBox="0 0 1800 860" role="img" aria-labelledby="title desc">
-  <title id="title">Electron shells in the first 18 neutral elements</title>
-  <desc id="desc">Three aligned period rows show hydrogen through argon. Each element has its chemical symbol, visible electron dots on concentric shells, and an inner-to-outer shell count.</desc>
-  <defs>
-    <circle id="electron30" cx="0" cy="-30" r="8" fill="#087eaa" stroke="#073b55" stroke-width="3" />
-    <circle id="electron42" cx="0" cy="-42" r="8" fill="#087eaa" stroke="#073b55" stroke-width="3" />
-    <circle id="electron50" cx="0" cy="-50" r="8" fill="#087eaa" stroke="#073b55" stroke-width="3" />
-    <circle id="electron70" cx="0" cy="-70" r="8" fill="#087eaa" stroke="#073b55" stroke-width="3" />
-    <g id="one-shell">
-      <circle r="70" fill="none" stroke="#9aa6b2" stroke-width="4" />
-    </g>
-    <g id="two-shells">
-      <circle r="42" fill="none" stroke="#9aa6b2" stroke-width="4" />
-      <circle r="70" fill="none" stroke="#9aa6b2" stroke-width="4" />
-    </g>
-    <g id="three-shells">
-      <circle r="30" fill="none" stroke="#9aa6b2" stroke-width="4" />
-      <circle r="50" fill="none" stroke="#9aa6b2" stroke-width="4" />
-      <circle r="70" fill="none" stroke="#9aa6b2" stroke-width="4" />
-    </g>
-    <g id="nucleus"><circle r="19" fill="#e7edf2" stroke="#17324d" stroke-width="3" /></g>
-  </defs>
-  <rect width="1800" height="860" fill="#ffffff" />
-  <g stroke="#d6dde3" stroke-width="2">
-    <path d="M125 80 V790 M125 335 H1790 M125 605 H1790" />
-  </g>
-  <text class="period" x="62" y="201" text-anchor="middle" font-family="Liberation Sans" font-size="32px" font-weight="700" fill="#17324d">Period 1</text>
-  <text class="period" x="62" y="471" text-anchor="middle" font-family="Liberation Sans" font-size="32px" font-weight="700" fill="#17324d">Period 2</text>
-  <text class="period" x="62" y="741" text-anchor="middle" font-family="Liberation Sans" font-size="32px" font-weight="700" fill="#17324d">Period 3</text>
-
-  
-  <g transform="translate(230 190)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">H</text><use href="#one-shell" /><use href="#nucleus" /><use href="#electron70" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">1</text></g>
-  <g transform="translate(1670 190)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">He</text><use href="#one-shell" /><use href="#nucleus" /><use href="#electron70" /><use href="#electron70" transform="rotate(180)" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2</text></g>
-
-  
-  <g transform="translate(230 460)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">Li</text><use href="#two-shells" /><use href="#nucleus" /><use href="#electron42" /><use href="#electron42" transform="rotate(180)" /><use href="#electron70" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2,1</text></g>
-  <g transform="translate(435 460)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">Be</text><use href="#two-shells" /><use href="#nucleus" /><use href="#electron42" /><use href="#electron42" transform="rotate(180)" /><use href="#electron70" /><use href="#electron70" transform="rotate(180)" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2,2</text></g>
-  <g transform="translate(640 460)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">B</text><use href="#two-shells" /><use href="#nucleus" /><use href="#electron42" /><use href="#electron42" transform="rotate(180)" /><use href="#electron70" /><use href="#electron70" transform="rotate(120)" /><use href="#electron70" transform="rotate(240)" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2,3</text></g>
-  <g transform="translate(845 460)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">C</text><use href="#two-shells" /><use href="#nucleus" /><use href="#electron42" /><use href="#electron42" transform="rotate(180)" /><use href="#electron70" /><use href="#electron70" transform="rotate(90)" /><use href="#electron70" transform="rotate(180)" /><use href="#electron70" transform="rotate(270)" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2,4</text></g>
-  <g transform="translate(1050 460)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">N</text><use href="#two-shells" /><use href="#nucleus" /><use href="#electron42" /><use href="#electron42" transform="rotate(180)" /><use href="#electron70" /><use href="#electron70" transform="rotate(72)" /><use href="#electron70" transform="rotate(144)" /><use href="#electron70" transform="rotate(216)" /><use href="#electron70" transform="rotate(288)" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2,5</text></g>
-  <g transform="translate(1255 460)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">O</text><use href="#two-shells" /><use href="#nucleus" /><use href="#electron42" /><use href="#electron42" transform="rotate(180)" /><use href="#electron70" /><use href="#electron70" transform="rotate(60)" /><use href="#electron70" transform="rotate(120)" /><use href="#electron70" transform="rotate(180)" /><use href="#electron70" transform="rotate(240)" /><use href="#electron70" transform="rotate(300)" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2,6</text></g>
-  <g transform="translate(1460 460)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">F</text><use href="#two-shells" /><use href="#nucleus" /><use href="#electron42" /><use href="#electron42" transform="rotate(180)" /><use href="#electron70" /><use href="#electron70" transform="rotate(51.43)" /><use href="#electron70" transform="rotate(102.86)" /><use href="#electron70" transform="rotate(154.29)" /><use href="#electron70" transform="rotate(205.71)" /><use href="#electron70" transform="rotate(257.14)" /><use href="#electron70" transform="rotate(308.57)" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2,7</text></g>
-  <g transform="translate(1665 460)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">Ne</text><use href="#two-shells" /><use href="#nucleus" /><use href="#electron42" /><use href="#electron42" transform="rotate(180)" /><use href="#electron70" /><use href="#electron70" transform="rotate(45)" /><use href="#electron70" transform="rotate(90)" /><use href="#electron70" transform="rotate(135)" /><use href="#electron70" transform="rotate(180)" /><use href="#electron70" transform="rotate(225)" /><use href="#electron70" transform="rotate(270)" /><use href="#electron70" transform="rotate(315)" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2,8</text></g>
-
-  
-  <g transform="translate(230 730)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">Na</text><use href="#three-shells" /><use href="#nucleus" /><use href="#electron30" /><use href="#electron30" transform="rotate(180)" /><use href="#electron50" /><use href="#electron50" transform="rotate(180)" /><use href="#electron70" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2,8,1</text></g>
-  <g transform="translate(435 730)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">Mg</text><use href="#three-shells" /><use href="#nucleus" /><use href="#electron30" /><use href="#electron30" transform="rotate(180)" /><use href="#electron50" /><use href="#electron50" transform="rotate(45)" /><use href="#electron50" transform="rotate(90)" /><use href="#electron50" transform="rotate(135)" /><use href="#electron50" transform="rotate(180)" /><use href="#electron50" transform="rotate(225)" /><use href="#electron50" transform="rotate(270)" /><use href="#electron50" transform="rotate(315)" /><use href="#electron70" /><use href="#electron70" transform="rotate(180)" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2,8,2</text></g>
-  <g transform="translate(640 730)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">Al</text><use href="#three-shells" /><use href="#nucleus" /><use href="#electron30" /><use href="#electron30" transform="rotate(180)" /><use href="#electron50" /><use href="#electron50" transform="rotate(45)" /><use href="#electron50" transform="rotate(90)" /><use href="#electron50" transform="rotate(135)" /><use href="#electron50" transform="rotate(180)" /><use href="#electron50" transform="rotate(225)" /><use href="#electron50" transform="rotate(270)" /><use href="#electron50" transform="rotate(315)" /><use href="#electron70" /><use href="#electron70" transform="rotate(120)" /><use href="#electron70" transform="rotate(240)" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2,8,3</text></g>
-  <g transform="translate(845 730)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">Si</text><use href="#three-shells" /><use href="#nucleus" /><use href="#electron30" /><use href="#electron30" transform="rotate(180)" /><use href="#electron50" /><use href="#electron50" transform="rotate(45)" /><use href="#electron50" transform="rotate(90)" /><use href="#electron50" transform="rotate(135)" /><use href="#electron50" transform="rotate(180)" /><use href="#electron50" transform="rotate(225)" /><use href="#electron50" transform="rotate(270)" /><use href="#electron50" transform="rotate(315)" /><use href="#electron70" /><use href="#electron70" transform="rotate(90)" /><use href="#electron70" transform="rotate(180)" /><use href="#electron70" transform="rotate(270)" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2,8,4</text></g>
-  <g transform="translate(1050 730)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">P</text><use href="#three-shells" /><use href="#nucleus" /><use href="#electron30" /><use href="#electron30" transform="rotate(180)" /><use href="#electron50" /><use href="#electron50" transform="rotate(45)" /><use href="#electron50" transform="rotate(90)" /><use href="#electron50" transform="rotate(135)" /><use href="#electron50" transform="rotate(180)" /><use href="#electron50" transform="rotate(225)" /><use href="#electron50" transform="rotate(270)" /><use href="#electron50" transform="rotate(315)" /><use href="#electron70" /><use href="#electron70" transform="rotate(72)" /><use href="#electron70" transform="rotate(144)" /><use href="#electron70" transform="rotate(216)" /><use href="#electron70" transform="rotate(288)" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2,8,5</text></g>
-  <g transform="translate(1255 730)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">S</text><use href="#three-shells" /><use href="#nucleus" /><use href="#electron30" /><use href="#electron30" transform="rotate(180)" /><use href="#electron50" /><use href="#electron50" transform="rotate(45)" /><use href="#electron50" transform="rotate(90)" /><use href="#electron50" transform="rotate(135)" /><use href="#electron50" transform="rotate(180)" /><use href="#electron50" transform="rotate(225)" /><use href="#electron50" transform="rotate(270)" /><use href="#electron50" transform="rotate(315)" /><use href="#electron70" /><use href="#electron70" transform="rotate(60)" /><use href="#electron70" transform="rotate(120)" /><use href="#electron70" transform="rotate(180)" /><use href="#electron70" transform="rotate(240)" /><use href="#electron70" transform="rotate(300)" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2,8,6</text></g>
-  <g transform="translate(1460 730)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">Cl</text><use href="#three-shells" /><use href="#nucleus" /><use href="#electron30" /><use href="#electron30" transform="rotate(180)" /><use href="#electron50" /><use href="#electron50" transform="rotate(45)" /><use href="#electron50" transform="rotate(90)" /><use href="#electron50" transform="rotate(135)" /><use href="#electron50" transform="rotate(180)" /><use href="#electron50" transform="rotate(225)" /><use href="#electron50" transform="rotate(270)" /><use href="#electron50" transform="rotate(315)" /><use href="#electron70" /><use href="#electron70" transform="rotate(51.43)" /><use href="#electron70" transform="rotate(102.86)" /><use href="#electron70" transform="rotate(154.29)" /><use href="#electron70" transform="rotate(205.71)" /><use href="#electron70" transform="rotate(257.14)" /><use href="#electron70" transform="rotate(308.57)" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2,8,7</text></g>
-  <g transform="translate(1665 730)"><text class="symbol" x="0" y="-102" text-anchor="middle" font-family="Liberation Sans" font-size="40px" font-weight="700" fill="#17324d">Ar</text><use href="#three-shells" /><use href="#nucleus" /><use href="#electron30" /><use href="#electron30" transform="rotate(180)" /><use href="#electron50" /><use href="#electron50" transform="rotate(45)" /><use href="#electron50" transform="rotate(90)" /><use href="#electron50" transform="rotate(135)" /><use href="#electron50" transform="rotate(180)" /><use href="#electron50" transform="rotate(225)" /><use href="#electron50" transform="rotate(270)" /><use href="#electron50" transform="rotate(315)" /><use href="#electron70" /><use href="#electron70" transform="rotate(45)" /><use href="#electron70" transform="rotate(90)" /><use href="#electron70" transform="rotate(135)" /><use href="#electron70" transform="rotate(180)" /><use href="#electron70" transform="rotate(225)" /><use href="#electron70" transform="rotate(270)" /><use href="#electron70" transform="rotate(315)" /><text class="counts" x="0" y="111" text-anchor="middle" font-family="Liberation Sans" font-size="31px" font-weight="600" fill="#263746">2,8,8</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="610" viewBox="0 0 1450 610" role="img" aria-labelledby="title desc">
+<title id="title">Electron shells in the first 18 neutral elements</title>
+<desc id="desc">Three aligned periods show hydrogen through argon. Each element is identified and the electron dots can be counted. Carbon and silicon each have four electrons in their outer shell. Neutral sodium has a 2, 8, 1 arrangement.</desc>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#1c3448">
+<text x="72" y="31" font-size="22" font-weight="700" text-anchor="middle" fill="#1c3448">Period</text>
+<text x="1400" y="31" font-size="22" font-weight="600" text-anchor="end" fill="#1c3448">Counts read from the center out</text>
+<text x="72" y="160" font-size="35" font-weight="700" text-anchor="middle" fill="#1c3448">1</text>
+<path d="M120 243L1430 243" fill="none" stroke="#d9e4e9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<g aria-label="H, shells 1">
+<text x="210" y="86" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">H</text>
+<circle cx="210" cy="151" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="210" cy="151" r="43" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="210" cy="108" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="210" y="229" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">1</text>
+</g>
+<g aria-label="He, shells 2">
+<text x="1351" y="86" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">He</text>
+<circle cx="1351" cy="151" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="1351" cy="151" r="43" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="1351" cy="108" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1351" cy="194" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="1351" y="229" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2</text>
+</g>
+<text x="72" y="336" font-size="35" font-weight="700" text-anchor="middle" fill="#1c3448">2</text>
+<path d="M120 419L1430 419" fill="none" stroke="#d9e4e9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<g aria-label="Li, shells 2, 1">
+<text x="210" y="262" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">Li</text>
+<circle cx="210" cy="327" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="210" cy="327" r="27" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="210" cy="300" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="210" cy="354" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="210" cy="327" r="43" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="210" cy="284" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="210" y="405" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2, 1</text>
+</g>
+<g aria-label="Be, shells 2, 2">
+<text x="373" y="262" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">Be</text>
+<circle cx="373" cy="327" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="373" cy="327" r="27" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="373" cy="300" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="373" cy="354" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="373" cy="327" r="43" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="373" cy="284" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="373" cy="370" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="373" y="405" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2, 2</text>
+</g>
+<g aria-label="B, shells 2, 3">
+<text x="536" y="262" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">B</text>
+<circle cx="536" cy="327" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="536" cy="327" r="27" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="536" cy="300" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="536" cy="354" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="536" cy="327" r="43" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="536" cy="284" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="573.239" cy="348.5" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="498.761" cy="348.5" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="536" y="405" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2, 3</text>
+</g>
+<g aria-label="C, shells 2, 4">
+<text x="699" y="262" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">C</text>
+<circle cx="699" cy="327" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="699" cy="327" r="27" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="699" cy="300" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="699" cy="354" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="699" cy="327" r="43" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="699" cy="284" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="742" cy="327" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="699" cy="370" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="656" cy="327" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="699" y="405" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2, 4</text>
+</g>
+<g aria-label="N, shells 2, 5">
+<text x="862" y="262" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">N</text>
+<circle cx="862" cy="327" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="862" cy="327" r="27" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="862" cy="300" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="862" cy="354" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="862" cy="327" r="43" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="862" cy="284" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="902.895" cy="313.712" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="887.275" cy="361.788" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="836.725" cy="361.788" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="821.105" cy="313.712" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="862" y="405" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2, 5</text>
+</g>
+<g aria-label="O, shells 2, 6">
+<text x="1025" y="262" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">O</text>
+<circle cx="1025" cy="327" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="1025" cy="327" r="27" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="1025" cy="300" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1025" cy="354" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1025" cy="327" r="43" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="1025" cy="284" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1062.24" cy="305.5" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1062.24" cy="348.5" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1025" cy="370" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="987.761" cy="348.5" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="987.761" cy="305.5" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="1025" y="405" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2, 6</text>
+</g>
+<g aria-label="F, shells 2, 7">
+<text x="1188" y="262" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">F</text>
+<circle cx="1188" cy="327" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="1188" cy="327" r="27" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="1188" cy="300" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1188" cy="354" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1188" cy="327" r="43" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="1188" cy="284" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1221.62" cy="300.19" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1229.92" cy="336.568" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1206.66" cy="365.742" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1169.34" cy="365.742" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1146.08" cy="336.568" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1154.38" cy="300.19" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="1188" y="405" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2, 7</text>
+</g>
+<g aria-label="Ne, shells 2, 8">
+<text x="1351" y="262" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">Ne</text>
+<circle cx="1351" cy="327" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="1351" cy="327" r="27" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="1351" cy="300" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1351" cy="354" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1351" cy="327" r="43" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="1367.46" cy="287.273" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1390.73" cy="310.545" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1390.73" cy="343.455" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1367.46" cy="366.727" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1334.54" cy="366.727" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1311.27" cy="343.455" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1311.27" cy="310.545" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1334.54" cy="287.273" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="1351" y="405" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2, 8</text>
+</g>
+<text x="72" y="512" font-size="35" font-weight="700" text-anchor="middle" fill="#1c3448">3</text>
+<path d="M120 595L1430 595" fill="none" stroke="#d9e4e9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<g aria-label="Na, shells 2, 8, 1">
+<text x="210" y="438" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">Na</text>
+<circle cx="210" cy="503" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="210" cy="503" r="19" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="210" cy="484" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="210" cy="522" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="210" cy="503" r="36" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="223.777" cy="469.74" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="243.26" cy="489.223" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="243.26" cy="516.777" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="223.777" cy="536.26" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="196.223" cy="536.26" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="176.74" cy="516.777" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="176.74" cy="489.223" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="196.223" cy="469.74" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="210" cy="503" r="53" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="210" cy="450" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="210" y="581" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2, 8, 1</text>
+</g>
+<g aria-label="Mg, shells 2, 8, 2">
+<text x="373" y="438" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">Mg</text>
+<circle cx="373" cy="503" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="373" cy="503" r="19" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="373" cy="484" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="373" cy="522" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="373" cy="503" r="36" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="386.777" cy="469.74" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="406.26" cy="489.223" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="406.26" cy="516.777" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="386.777" cy="536.26" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="359.223" cy="536.26" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="339.74" cy="516.777" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="339.74" cy="489.223" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="359.223" cy="469.74" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="373" cy="503" r="53" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="373" cy="450" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="373" cy="556" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="373" y="581" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2, 8, 2</text>
+</g>
+<g aria-label="Al, shells 2, 8, 3">
+<text x="536" y="438" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">Al</text>
+<circle cx="536" cy="503" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="536" cy="503" r="19" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="536" cy="484" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="536" cy="522" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="536" cy="503" r="36" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="549.777" cy="469.74" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="569.26" cy="489.223" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="569.26" cy="516.777" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="549.777" cy="536.26" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="522.223" cy="536.26" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="502.74" cy="516.777" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="502.74" cy="489.223" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="522.223" cy="469.74" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="536" cy="503" r="53" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="536" cy="450" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="581.899" cy="529.5" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="490.101" cy="529.5" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="536" y="581" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2, 8, 3</text>
+</g>
+<g aria-label="Si, shells 2, 8, 4">
+<text x="699" y="438" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">Si</text>
+<circle cx="699" cy="503" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="699" cy="503" r="19" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="699" cy="484" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="699" cy="522" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="699" cy="503" r="36" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="712.777" cy="469.74" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="732.26" cy="489.223" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="732.26" cy="516.777" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="712.777" cy="536.26" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="685.223" cy="536.26" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="665.74" cy="516.777" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="665.74" cy="489.223" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="685.223" cy="469.74" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="699" cy="503" r="53" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="699" cy="450" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="752" cy="503" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="699" cy="556" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="646" cy="503" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="699" y="581" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2, 8, 4</text>
+</g>
+<g aria-label="P, shells 2, 8, 5">
+<text x="862" y="438" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">P</text>
+<circle cx="862" cy="503" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="862" cy="503" r="19" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="862" cy="484" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="862" cy="522" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="862" cy="503" r="36" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="875.777" cy="469.74" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="895.26" cy="489.223" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="895.26" cy="516.777" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="875.777" cy="536.26" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="848.223" cy="536.26" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="828.74" cy="516.777" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="828.74" cy="489.223" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="848.223" cy="469.74" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="862" cy="503" r="53" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="862" cy="450" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="912.406" cy="486.622" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="893.153" cy="545.878" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="830.847" cy="545.878" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="811.594" cy="486.622" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="862" y="581" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2, 8, 5</text>
+</g>
+<g aria-label="S, shells 2, 8, 6">
+<text x="1025" y="438" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">S</text>
+<circle cx="1025" cy="503" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="1025" cy="503" r="19" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="1025" cy="484" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1025" cy="522" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1025" cy="503" r="36" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="1038.78" cy="469.74" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1058.26" cy="489.223" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1058.26" cy="516.777" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1038.78" cy="536.26" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1011.22" cy="536.26" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="991.74" cy="516.777" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="991.74" cy="489.223" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1011.22" cy="469.74" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1025" cy="503" r="53" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="1025" cy="450" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1070.9" cy="476.5" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1070.9" cy="529.5" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1025" cy="556" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="979.101" cy="529.5" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="979.101" cy="476.5" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="1025" y="581" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2, 8, 6</text>
+</g>
+<g aria-label="Cl, shells 2, 8, 7">
+<text x="1188" y="438" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">Cl</text>
+<circle cx="1188" cy="503" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="1188" cy="503" r="19" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="1188" cy="484" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1188" cy="522" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1188" cy="503" r="36" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="1201.78" cy="469.74" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1221.26" cy="489.223" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1221.26" cy="516.777" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1201.78" cy="536.26" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1174.22" cy="536.26" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1154.74" cy="516.777" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1154.74" cy="489.223" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1174.22" cy="469.74" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1188" cy="503" r="53" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="1188" cy="450" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1229.44" cy="469.955" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1239.67" cy="514.794" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1211" cy="550.751" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1165" cy="550.751" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1136.33" cy="514.794" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1146.56" cy="469.955" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="1188" y="581" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2, 8, 7</text>
+</g>
+<g aria-label="Ar, shells 2, 8, 8">
+<text x="1351" y="438" font-size="31" font-weight="700" text-anchor="middle" fill="#1c3448">Ar</text>
+<circle cx="1351" cy="503" r="9" fill="#d8e8ef" stroke="#537a90" stroke-width="1.5"/>
+<circle cx="1351" cy="503" r="19" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="1351" cy="484" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1351" cy="522" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1351" cy="503" r="36" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="1364.78" cy="469.74" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1384.26" cy="489.223" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1384.26" cy="516.777" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1364.78" cy="536.26" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1337.22" cy="536.26" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1317.74" cy="516.777" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1317.74" cy="489.223" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1337.22" cy="469.74" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1351" cy="503" r="53" fill="none" stroke="#6f8da2" stroke-width="1.9"/>
+<circle cx="1371.28" cy="454.034" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1399.97" cy="482.718" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1399.97" cy="523.282" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1371.28" cy="551.966" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1330.72" cy="551.966" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1302.03" cy="523.282" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1302.03" cy="482.718" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<circle cx="1330.72" cy="454.034" r="5.6" fill="#276581" stroke="white" stroke-width="1.4"/>
+<text x="1351" y="581" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">2, 8, 8</text>
+</g>
+</g>
 </svg>

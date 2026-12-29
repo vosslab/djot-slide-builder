@@ -1,1 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500"><title>DNA replication diagram</title><desc>One bacterial origin on a circular chromosome initiates two outward-moving forks.</desc><defs><marker id="a" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8Z" fill="#17212B"/></marker></defs><rect x="75" y="100" width="750" height="300" rx="14" fill="#F7FBFD" stroke="#B8C9D8" stroke-width="2"/><line x1="145" y1="250" x2="755" y2="250" stroke="#17365D" stroke-width="10" stroke-linecap="round"/><circle cx="450" cy="250" r="43" fill="#E9A23B" stroke="#17212B" stroke-width="2"/><text x="450" y="258" text-anchor="middle" font-family="Atkinson Hyperlegible Next,Arial,sans-serif" font-size="22" fill="#17212B" font-weight="700">ori</text><line x1="440" y1="190" x2="220" y2="190" stroke="#277DA1" stroke-width="6" stroke-linecap="round" marker-end="url(#a)"/><line x1="460" y1="310" x2="680" y2="310" stroke="#D1495B" stroke-width="6" stroke-linecap="round" marker-end="url(#a)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="394" viewBox="0 0 900 394"
+     role="img" aria-labelledby="title" aria-describedby="description">
+  <title id="title">Bidirectional replication of a circular bacterial chromosome</title>
+  <desc id="description">Two parental strands form closed loops and remain paired outside the replication bubble. Within the bubble each parental strand is paired with a new DNA strand. At each end a fork moves away from the single origin.</desc>
+
+  <g fill="none" stroke="#6E929E" stroke-width="2.7" stroke-linecap="round">
+    <path id="parental-pairs" d="
+      M721.2 161.9 L712.3 173.3 M749 182.7 L738 192.1 M769.1 203.5 L755.6 209.6
+      M778.6 225.3 L763.6 226.7 M769 258.6 L754.1 254.3 M743 279.9 L728.5 272.1
+      M703.2 296.8 L690 285.9 M652.2 309.2 L641 296.1 M592.6 317.6 L584.2 302.9
+      M526.6 322.4 L521.9 306.7 M456.8 324 L456.4 308 M385.4 322.9 L389.4 307.1
+      M312.5 318.1 L320.7 303.3 M251.9 310 L263 296.7 M203.3 298.7 L216.3 287.6
+      M161.5 282.4 L175.8 274.1 M134.6 262.8 L149.5 257.8 M121.3 235.8 L136.3 235.1
+      M124.7 214.2 L139.1 218.2 M139.8 193 L152.1 201 M164.1 172.3 L173.9 182.9
+      M194.9 151.2 L203.1 163"/>
+    <path id="upper-daughter-pairs" d="
+      M262.4 92.8 v16 M280.8 81.4 v16 M308.6 70.4 v16 M332.2 64.2 v16
+      M358.3 59.3 v16 M386.5 55.8 v16 M416 53.6 v16 M446.2 52.8 v16
+      M476.5 53.3 v16 M506.2 55.1 v16 M534.8 58.3 v16 M561.5 62.8 v16
+      M585.8 68.7 v16 M604.5 75 v16 M628.9 86.7 v16 M646.2 100 v16"/>
+    <path id="lower-daughter-pairs" d="
+      M266.1 164.8 v-16 M281.6 177.6 v-16 M308.6 191.1 v-16 M332.2 198.4 v-16
+      M358.3 204.1 v-16 M386.5 208.2 v-16 M416 210.8 v-16 M446.2 211.7 v-16
+      M476.5 211.1 v-16 M506.2 209 v-16 M534.8 205.2 v-16 M561.5 199.9 v-16
+      M585.8 193 v-16 M604.5 185.7 v-16 M626.5 171 v-16 M641.4 158.9 v-16"/>
+  </g>
+
+  <g id="parental-strands" fill="none" stroke="#0A5887" stroke-width="6.5">
+    <path id="outer-parental-strand" d="
+      M209 142 C235 125 250 94 286 79 C361 44 539 44 614 79 C650 94 665 125 691 142
+      C739 173 779 199 779 231 C779 285 678 324 450 324 C222 324 121 285 121 231
+      C121 199 161 173 209 142 Z"/>
+    <path id="inner-parental-strand" d="
+      M217 154 C242 138 256 158 286 181 C361 222 539 222 614 181 C644 158 658 138 683 154
+      C731 185 764 207 764 231 C764 277 663 308 450 308 C237 308 136 277 136 231
+      C136 207 169 185 217 154 Z"/>
+  </g>
+  <g id="new-strands" fill="none" stroke="#A95C06" stroke-width="6.5" stroke-linecap="round">
+    <path id="upper-new-strand" d="M249.4 120.1 C259.5 110.4 270.9 101.3 286 95
+      C361 60 539 60 614 95 C631.3 102.2 643.7 113.1 654.9 124.3"/>
+    <path id="lower-new-strand" d="M250.9 137.6 C260.9 143.6 271.6 154 286 165
+      C361 206 539 206 614 165 C626.6 155.3 636.4 146.2 645.3 140.1"/>
+  </g>
+
+  <g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, sans-serif" text-anchor="middle">
+    <g id="fork-direction" fill="#12665F" stroke="#12665F" stroke-width="4.5" stroke-linecap="round">
+      <path d="M388 134 H277 M512 134 H623" fill="none"/>
+      <path d="M262 134 L282 124 V144 Z M638 134 L618 124 V144 Z" stroke="none"/>
+    </g>
+    <g fill="none" stroke="#526D80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M167 102 H194 L228 126 M733 102 H706 L672 126"/>
+      <path d="M450 77 V111 M450 153 V188"/>
+    </g>
+    <g fill="#12665F" font-size="28" font-weight="700">
+      <text x="138" y="111">fork</text>
+      <text x="762" y="111">fork</text>
+    </g>
+    <text x="450" y="144" fill="#1C3542" font-size="28" font-weight="700">origin</text>
+
+    <text x="450" y="264" fill="#1C3542" font-size="33" font-weight="700">Circular bacterial chromosome</text>
+    <g id="strand-key" font-size="23" fill="#1C3542" text-anchor="start" stroke-linecap="round">
+      <path d="M259 354 h27" stroke="#0A5887" stroke-width="6.5"/>
+      <text x="299" y="362">Parental DNA</text>
+      <path d="M492 354 h27" stroke="#A95C06" stroke-width="6.5"/>
+      <text x="532" y="362">New DNA</text>
+    </g>
+  </g>
+</svg>

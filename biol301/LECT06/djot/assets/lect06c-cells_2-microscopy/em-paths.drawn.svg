@@ -1,128 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="945" height="362" viewBox="0 0 945 362" role="img" aria-labelledby="title desc">
-  <title id="title">Paths in light, transmission electron and scanning electron microscopes</title>
-  <desc id="desc">Read the light microscope from its lamp upward. Read TEM downward through the thin specimen to the detector. In SEM a focused beam scans the surface. Secondary electrons from the illuminated spot reach a side detector.</desc>
-  <metadata>Conceptual signal paths; lens profiles and SEM deflection are schematic. Original artwork. OpenStax Biology 2e section 4.1; UW-Madison Cryo-EM Research Center TEM exploration.</metadata>
-  <defs>
-    <linearGradient id="metal">
-      <stop offset="0.00" stop-color="#7f929e"/>
-      <stop offset="0.33" stop-color="#e5eced"/>
-      <stop offset="0.67" stop-color="#bdcbd1"/>
-      <stop offset="1.00" stop-color="#728693"/>
-    </linearGradient>
-    <linearGradient id="porcelain">
-      <stop offset="0.00" stop-color="#bdcdd0"/>
-      <stop offset="0.33" stop-color="#faf7e8"/>
-      <stop offset="0.67" stop-color="#e2e4d8"/>
-      <stop offset="1.00" stop-color="#a8b9bd"/>
-    </linearGradient>
-    <linearGradient id="graphite">
-      <stop offset="0.00" stop-color="#445663"/>
-      <stop offset="0.33" stop-color="#6e7f87"/>
-      <stop offset="0.67" stop-color="#425462"/>
-      <stop offset="1.00" stop-color="#283d48"/>
-    </linearGradient>
-    <linearGradient id="gold">
-      <stop offset="0.00" stop-color="#d38c31"/>
-      <stop offset="0.50" stop-color="#ffe19a"/>
-      <stop offset="1.00" stop-color="#efb94f"/>
-    </linearGradient>
-  </defs>
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <g id="dividers">
-      <path d="M304 18v345M616 18v345" fill="none" stroke="#cbd5d6" stroke-width="2"/>
-    </g>
-    <text x="12" y="33" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#243b49">Light microscope</text>
-    <text x="327" y="33" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#243b49">TEM</text>
-    <text x="641" y="33" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#243b49">SEM</text>
-    <g id="transmitted-light">
-      <path d="M71 335V64" fill="none" stroke="#a56415" stroke-width="3"/>
-      <path d="M66 300l5 -7 5 7" fill="none" stroke="#a56415" stroke-width="3"/>
-      <path d="M66 207l5 -7 5 7" fill="none" stroke="#a56415" stroke-width="3"/>
-      <path d="M66 150l5 -7 5 7" fill="none" stroke="#a56415" stroke-width="3"/>
-      <path d="M66 90l5 -7 5 7" fill="none" stroke="#a56415" stroke-width="3"/>
-      <path d="M50 336q1-16 21-16t21 16Z" fill="#f7d684" stroke="#243b49" stroke-width="3"/>
-      <path d="M46 337h50v7H46z" fill="#627a83" stroke="#243b49" stroke-width="3"/>
-      <path d="M44 260Q71 244 98 260Q71 276 44 260Z" fill="#b0d8df" stroke="#477887" stroke-width="2"/>
-      <path d="M43 221h56v4h-56z" fill="#dfa75f" stroke="#243b49" stroke-width="1.5"/>
-      <path d="M44 169Q71 153 98 169Q71 185 44 169Z" fill="#b0d8df" stroke="#477887" stroke-width="2"/>
-      <path d="M44 107Q71 91 98 107Q71 123 44 107Z" fill="#b0d8df" stroke="#477887" stroke-width="2"/>
-      <path d="M54 63q17-15 34 0-17 14-34 0Z" fill="#e7eef0" stroke="#243b49" stroke-width="1.6"/>
-      <ellipse cx="71" cy="63" rx="4" ry="4" fill="#446572" stroke="#243b49" stroke-width="1"/>
-      <text x="119" y="70" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="19" font-weight="600" text-anchor="start" fill="#243b49">Eye</text>
-      <text x="119" y="114" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="19" font-weight="600" text-anchor="start" fill="#243b49">Eyepiece</text>
-      <text x="119" y="176" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="19" font-weight="600" text-anchor="start" fill="#243b49">Objective</text>
-      <text x="119" y="229" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="19" font-weight="600" text-anchor="start" fill="#243b49">Specimen</text>
-      <text x="119" y="267" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="19" font-weight="600" text-anchor="start" fill="#243b49">Condenser</text>
-      <text x="119" y="342" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="19" font-weight="600" text-anchor="start" fill="#243b49">Lamp</text>
-    </g>
-    <g id="transmitted-electrons">
-      <path d="M377 78v249" fill="none" stroke="#65579d" stroke-width="3"/>
-      <path d="M372 107l5 7 5 -7" fill="none" stroke="#65579d" stroke-width="3"/>
-      <path d="M372 164l5 7 5 -7" fill="none" stroke="#65579d" stroke-width="3"/>
-      <path d="M372 219l5 7 5 -7" fill="none" stroke="#65579d" stroke-width="3"/>
-      <path d="M372 275l5 7 5 -7" fill="none" stroke="#65579d" stroke-width="3"/>
-      <path d="M372 309l5 7 5 -7" fill="none" stroke="#65579d" stroke-width="3"/>
-      <path d="M353 55h48v10h-13L377 80l-11-15h-13Z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
-      <path d="M359 83v6h11m14 0h11v-6" fill="none" stroke="#243b49" stroke-width="3"/>
-      <g transform="translate(377 138) scale(-1 1)">
-        <path d="M18 -12H38v24H18l9-8h4v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3"/>
-        <path d="M34 -6h-2v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5"/>
-      </g>
-      <g transform="translate(377 138) scale(1 1)">
-        <path d="M18 -12H38v24H18l9-8h4v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3"/>
-        <path d="M34 -6h-2v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5"/>
-      </g>
-      <path d="M352 190h50v4h-50z" fill="#dfa75f" stroke="#243b49" stroke-width="1.5"/>
-      <g transform="translate(377 246) scale(-1 1)">
-        <path d="M18 -12H38v24H18l9-8h4v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3"/>
-        <path d="M34 -6h-2v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5"/>
-      </g>
-      <g transform="translate(377 246) scale(1 1)">
-        <path d="M18 -12H38v24H18l9-8h4v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3"/>
-        <path d="M34 -6h-2v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5"/>
-      </g>
-      <g transform="translate(377 297) scale(-1 1)">
-        <path d="M18 -12H38v24H18l9-8h4v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3"/>
-        <path d="M34 -6h-2v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5"/>
-      </g>
-      <g transform="translate(377 297) scale(1 1)">
-        <path d="M18 -12H38v24H18l9-8h4v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3"/>
-        <path d="M34 -6h-2v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5"/>
-      </g>
-      <path d="M352 331h50v10h-50z" fill="#98cabc" stroke="#243b49" stroke-width="3"/>
-      <path d="M348 342h58v5h-58z" fill="#5d7882" stroke="#243b49" stroke-width="3"/>
-      <text x="430" y="77" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#243b49">Electron source</text>
-      <text x="430" y="145" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#243b49">Condenser lens</text>
-      <text x="430" y="198" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#243b49">Thin specimen</text>
-      <text x="430" y="252" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#243b49">Objective lens</text>
-      <text x="430" y="304" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#243b49">Projector lens</text>
-      <text x="430" y="343" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#243b49">Detector</text>
-    </g>
-    <g id="scanned-surface">
-      <path d="M664 55h48v10h-13L688 80l-11-15h-13Z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
-      <path d="M670 83v6h11m14 0h11v-6" fill="none" stroke="#243b49" stroke-width="3"/>
-      <path d="M688 80v95l6 48-6 84" fill="none" stroke="#65579d" stroke-width="3"/>
-      <path d="M683 105l5 7 5 -7" fill="none" stroke="#65579d" stroke-width="3"/>
-      <g transform="translate(688 223) scale(-1 1)">
-        <path d="M18 -12H40v24H18l9-8h6v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3"/>
-        <path d="M34 -6h0v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5"/>
-      </g>
-      <g transform="translate(688 223) scale(1 1)">
-        <path d="M18 -12H40v24H18l9-8h6v-8H27Z" fill="#9baeb7" stroke="#243b49" stroke-width="3"/>
-        <path d="M34 -6h0v12H34z" fill="#d39b65" stroke="#243b49" stroke-width="1.5"/>
-      </g>
-      <path d="M660 145l12 4v28l-12-4zM716 145l-12 4v28l12-4z" fill="#c69463" stroke="#243b49" stroke-width="3"/>
-      <path d="M661 308q12-11 23-3 9 7 22 0l18-7v31h-63z" fill="#b5bfc0" stroke="#243b49" stroke-width="3"/>
-      <path d="M662 327h63v9h-63z" fill="#738993" stroke="#243b49" stroke-width="3"/>
-      <path d="M688 307Q709 284 743 271" fill="none" stroke="#277c70" stroke-width="3"/>
-      <path d="M735 270l8 1-5 7" fill="none" stroke="#277c70" stroke-width="3"/>
-      <path d="M741 263l9-6 13 19-10 7z" fill="#98cabc" stroke="#243b49" stroke-width="3"/>
-      <path d="M751 255l6-4 15 21-7 5z" fill="#5d7882" stroke="#243b49" stroke-width="3"/>
-      <text x="742" y="77" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#243b49">Electron source</text>
-      <text x="742" y="164" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#243b49">Scan coils</text>
-      <text x="742" y="229" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#243b49">Focusing lens</text>
-      <text x="777" y="274" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#243b49">Detector</text>
-      <text x="748" y="331" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#243b49">Surface</text>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="468" viewBox="0 0 970 468" role="img" aria-labelledby="title desc">
+<title id="title">Light, transmission electron and scanning electron microscope paths</title>
+<desc id="desc">In the light microscope, light rises through the condenser, specimen and lenses to the eye. TEM transmits a downward electron beam through a thin specimen to a detector below. SEM scans an electron beam over a specimen surface and detects electrons from the surface off axis.</desc>
+<metadata>Original BIOL 301 course schematic. Conceptual signal paths. Lens profiles and SEM deflection are schematic. OpenStax Biology 2e, section 4.1, and UW&#8211;Madison Cryo-EM Research Center TEM exploration.</metadata>
+<defs><marker id="arrow-197477" markerWidth="4" markerHeight="4" refX="3.4" refY="2" orient="auto"><path d="M0 0L4 2 0 4 1 2Z" fill="#197477"/></marker><marker id="arrow-a05c23" markerWidth="4" markerHeight="4" refX="3.4" refY="2" orient="auto"><path d="M0 0L4 2 0 4 1 2Z" fill="#a05c23"/></marker><marker id="arrow-654686" markerWidth="4" markerHeight="4" refX="3.4" refY="2" orient="auto"><path d="M0 0L4 2 0 4 1 2Z" fill="#654686"/></marker><marker id="arrow-225e86" markerWidth="4" markerHeight="4" refX="3.4" refY="2" orient="auto"><path d="M0 0L4 2 0 4 1 2Z" fill="#225e86"/></marker></defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="49" y="41" font-size="33" text-anchor="start" fill="#a05c23" font-weight="700">Light microscope</text>
+<line x1="100" y1="153" x2="100" y2="115" stroke="#a05c23" stroke-width="3.3" marker-end="url(#arrow-a05c23)"/>
+<text x="129" y="105" font-size="24" text-anchor="start" fill="#183341" font-weight="600">Eye</text>
+<path d="M83 96q17-18 34 0q-17 18-34 0Z" fill="#f4eae1" stroke="#183341" stroke-width="2.5"/>
+<circle cx="100" cy="96" r="4" fill="#183341" stroke="none" stroke-width="3"/>
+<line x1="100" y1="222" x2="100" y2="184" stroke="#a05c23" stroke-width="3.3" marker-end="url(#arrow-a05c23)"/>
+<text x="129" y="174" font-size="24" text-anchor="start" fill="#183341" font-weight="600">Eyepiece</text>
+<ellipse cx="100" cy="165" rx="17" ry="6" fill="#a7d3df" stroke="#225e86" stroke-width="2"/>
+<line x1="100" y1="291" x2="100" y2="253" stroke="#a05c23" stroke-width="3.3" marker-end="url(#arrow-a05c23)"/>
+<text x="129" y="243" font-size="24" text-anchor="start" fill="#183341" font-weight="600">Objective</text>
+<ellipse cx="100" cy="234" rx="17" ry="6" fill="#a7d3df" stroke="#225e86" stroke-width="2"/>
+<line x1="100" y1="360" x2="100" y2="322" stroke="#a05c23" stroke-width="3.3" marker-end="url(#arrow-a05c23)"/>
+<text x="129" y="312" font-size="24" text-anchor="start" fill="#183341" font-weight="600">Specimen</text>
+<rect x="83" y="299" width="34" height="8" fill="#ddedec" stroke="#197477" stroke-width="2" rx="2"/>
+<ellipse cx="100" cy="299" rx="7" ry="2.5" fill="#d99c65" stroke="#a05c23" stroke-width="1.1"/>
+<line x1="100" y1="429" x2="100" y2="391" stroke="#a05c23" stroke-width="3.3" marker-end="url(#arrow-a05c23)"/>
+<text x="129" y="381" font-size="24" text-anchor="start" fill="#183341" font-weight="600">Condenser</text>
+<ellipse cx="100" cy="372" rx="17" ry="6" fill="#a7d3df" stroke="#225e86" stroke-width="2"/>
+<text x="129" y="450" font-size="24" text-anchor="start" fill="#183341" font-weight="600">Lamp</text>
+<path d="M85 449h30v-5q-1-19-15-19t-15 19Z" fill="#f5d78f" stroke="#a05c23" stroke-width="2.5"/>
+<text x="359" y="41" font-size="33" text-anchor="start" fill="#654686" font-weight="700">TEM</text>
+<line x1="410" y1="114" x2="410" y2="149" stroke="#654686" stroke-width="3.3" marker-end="url(#arrow-654686)"/>
+<text x="439" y="105" font-size="24" text-anchor="start" fill="#183341" font-weight="600">Electron source</text>
+<path d="M391 86h38v9h-9l-6 11h-8l-6-11h-9Z" fill="#7695a3" stroke="#183341" stroke-width="2.5"/>
+<line x1="410" y1="183" x2="410" y2="218" stroke="#654686" stroke-width="3.3" marker-end="url(#arrow-654686)"/>
+<text x="439" y="174" font-size="24" text-anchor="start" fill="#183341" font-weight="600">Condenser lens</text>
+<path d="M388 157h16v16h-16zM416 157h16v16h-16z" fill="#cfac77" stroke="#183341" stroke-width="2.4"/>
+<line x1="410" y1="252" x2="410" y2="287" stroke="#654686" stroke-width="3.3" marker-end="url(#arrow-654686)"/>
+<text x="439" y="243" font-size="24" text-anchor="start" fill="#183341" font-weight="600">Thin specimen</text>
+<rect x="393" y="230" width="34" height="8" fill="#ddedec" stroke="#197477" stroke-width="2" rx="2"/>
+<ellipse cx="410" cy="230" rx="7" ry="2.5" fill="#d99c65" stroke="#a05c23" stroke-width="1.1"/>
+<line x1="410" y1="321" x2="410" y2="356" stroke="#654686" stroke-width="3.3" marker-end="url(#arrow-654686)"/>
+<text x="439" y="312" font-size="24" text-anchor="start" fill="#183341" font-weight="600">Objective lens</text>
+<path d="M388 295h16v16h-16zM416 295h16v16h-16z" fill="#cfac77" stroke="#183341" stroke-width="2.4"/>
+<line x1="410" y1="390" x2="410" y2="425" stroke="#654686" stroke-width="3.3" marker-end="url(#arrow-654686)"/>
+<text x="439" y="381" font-size="24" text-anchor="start" fill="#183341" font-weight="600">Projector lens</text>
+<path d="M388 364h16v16h-16zM416 364h16v16h-16z" fill="#cfac77" stroke="#183341" stroke-width="2.4"/>
+<text x="439" y="450" font-size="24" text-anchor="start" fill="#183341" font-weight="600">Detector</text>
+<rect x="392" y="436" width="36" height="10" fill="#8bbabd" stroke="#197477" stroke-width="2.4" rx="2"/>
+<text x="661" y="41" font-size="33" text-anchor="start" fill="#225e86" font-weight="700">SEM</text>
+<line x1="712" y1="114" x2="712" y2="149" stroke="#225e86" stroke-width="3.3" marker-end="url(#arrow-225e86)"/>
+<text x="741" y="105" font-size="24" text-anchor="start" fill="#183341" font-weight="600">Electron source</text>
+<path d="M693 86h38v9h-9l-6 11h-8l-6-11h-9Z" fill="#7695a3" stroke="#183341" stroke-width="2.5"/>
+<line x1="712" y1="183" x2="712" y2="218" stroke="#225e86" stroke-width="3.3" marker-end="url(#arrow-225e86)"/>
+<text x="741" y="174" font-size="24" text-anchor="start" fill="#183341" font-weight="600">Scan coils</text>
+<path d="M690 157h16v16h-16zM718 157h16v16h-16z" fill="#cfac77" stroke="#183341" stroke-width="2.4"/>
+<line x1="712" y1="252" x2="712" y2="287" stroke="#225e86" stroke-width="3.3" marker-end="url(#arrow-225e86)"/>
+<text x="741" y="243" font-size="24" text-anchor="start" fill="#183341" font-weight="600">Focusing lens</text>
+<path d="M690 226h16v16h-16zM718 226h16v16h-16z" fill="#cfac77" stroke="#183341" stroke-width="2.4"/>
+<line x1="712" y1="321" x2="712" y2="356" stroke="#225e86" stroke-width="3.3" marker-end="url(#arrow-225e86)"/>
+<text x="741" y="381" font-size="24" text-anchor="start" fill="#183341" font-weight="600">Sample surface</text>
+<path d="M691 376l12-8 7 5 11-9 17 8v14h-47z" fill="#a7bbc4" stroke="#183341" stroke-width="2.5"/>
+<path d="M701 363h22m-16-5-6 5 6 5m10-10 6 5-6 5" fill="none" stroke="#225e86" stroke-width="2"/>
+<line x1="719" y1="360" x2="776" y2="313" stroke="#197477" stroke-width="3.7" marker-end="url(#arrow-197477)"/>
+<path d="M771 302l17-12 12 14-17 12z" fill="#80b7b5" stroke="#197477" stroke-width="2.5"/>
+<text x="811" y="315" font-size="23" text-anchor="start" fill="#197477" font-weight="700">Side detector</text>
+<line x1="357" y1="55" x2="357" y2="454" stroke="#bac8cd" stroke-width="2.4"/>
+<line x1="650" y1="55" x2="650" y2="454" stroke="#bac8cd" stroke-width="2.4"/>
+</g>
 </svg>

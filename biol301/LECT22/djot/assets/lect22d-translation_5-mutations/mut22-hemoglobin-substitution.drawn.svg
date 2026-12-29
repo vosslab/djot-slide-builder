@@ -1,35 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1112" height="592" viewBox="44 99 1112 592" role="img" aria-labelledby="title desc">
-<title id="title">Sickle-cell hemoglobin: one substitution, one amino-acid change</title><desc id="desc">The beta-globin coding codon changes from GAG to GTG, producing mRNA codons GAG and GUG and replacing glutamate with valine.</desc>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#42657B"/></marker></defs>
-<g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#20364C">
-<rect x="55" y="110" width="515" height="570" rx="18" fill="#F4F8FA" stroke="#AFC2CD" stroke-width="2"/>
-<rect x="630" y="110" width="515" height="570" rx="18" fill="#F4F8FA" stroke="#AFC2CD" stroke-width="2"/>
-<text x="312" y="155" text-anchor="middle" font-size="23" font-weight="700">Wild-type beta-globin</text>
-<text x="312" y="207" text-anchor="middle" font-size="19" font-weight="600">Template DNA</text>
-<rect x="182" y="225" width="260" height="62" rx="10" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
-<text x="312" y="266" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="31" font-weight="700">CTC</text>
-<text x="312" y="317" text-anchor="middle" font-size="19" font-weight="600">Coding DNA</text>
-<rect x="182" y="335" width="260" height="62" rx="10" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
-<text x="312" y="376" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="31" font-weight="700">GAG</text>
-<text x="312" y="427" text-anchor="middle" font-size="19" font-weight="600">mRNA</text>
-<rect x="182" y="445" width="260" height="62" rx="10" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
-<text x="312" y="486" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="31" font-weight="700">GAG</text>
-<text x="312" y="565" text-anchor="middle" font-size="19" font-weight="600">Protein residue</text>
-<rect x="182" y="582" width="260" height="60" rx="12" fill="#E1EFE5" stroke="#42657B" stroke-width="2"/>
-<text x="312" y="622" text-anchor="middle" font-size="28" font-weight="700">Glu</text>
-<text x="887" y="155" text-anchor="middle" font-size="23" font-weight="700">Sickle-cell variant</text>
-<text x="887" y="207" text-anchor="middle" font-size="19" font-weight="600">Template DNA</text>
-<rect x="757" y="225" width="260" height="62" rx="10" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
-<text x="887" y="266" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="31" font-weight="700">CAC</text>
-<text x="887" y="317" text-anchor="middle" font-size="19" font-weight="600">Coding DNA</text>
-<rect x="757" y="335" width="260" height="62" rx="10" fill="#DCEAF2" stroke="#42657B" stroke-width="2"/>
-<text x="887" y="376" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="31" font-weight="700">GTG</text>
-<text x="887" y="427" text-anchor="middle" font-size="19" font-weight="600">mRNA</text>
-<rect x="757" y="445" width="260" height="62" rx="10" fill="#F5D9D4" stroke="#42657B" stroke-width="2"/>
-<text x="887" y="486" text-anchor="middle" font-family="Atkinson Hyperlegible Mono, monospace" font-size="31" font-weight="700">GUG</text>
-<text x="887" y="565" text-anchor="middle" font-size="19" font-weight="600">Protein residue</text>
-<rect x="757" y="582" width="260" height="60" rx="12" fill="#F9E9BA" stroke="#42657B" stroke-width="2"/>
-<text x="887" y="622" text-anchor="middle" font-size="28" font-weight="700">Val</text>
-<path d="M572 400H620" fill="none" stroke="#42657B" stroke-width="4" marker-end="url(#arrow)"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="964" height="524" viewBox="0 0 964 524" role="img" aria-labelledby="title desc">
+<title id="title">Sickle-cell hemoglobin: one substitution changes one amino acid</title>
+<desc id="desc">Template DNA reads 3&#8242; to 5&#8242;: CTC changes to CAC. Coding DNA reads 5&#8242; to 3&#8242;: GAG changes to GTG. mRNA in the same direction changes from GAG to GUG and the residue changes from glutamate to valine.</desc>
+<style>text{font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#18354a}</style>
+<defs>
+<marker id="direction" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M0 0L10 5L0 10Z" fill="#42667d"/>
+</marker>
+</defs>
+<rect x="32" y="15" width="416" height="492" rx="18" fill="#f4f8fa" stroke="#b5c9d5" stroke-width="2"/>
+<text x="240" y="58" font-size="35" font-weight="700" text-anchor="middle">Wild-type beta-globin</text>
+<text x="240" y="108" font-size="30" font-weight="700" text-anchor="middle">Template DNA</text>
+<rect x="150" y="117" width="180" height="52" rx="9" fill="#e1eff5" stroke="#52768f" stroke-width="2"/>
+<text x="199" y="152" font-size="34" font-weight="700" text-anchor="middle">C</text>
+<text x="240" y="152" font-size="34" font-weight="700" text-anchor="middle">T</text>
+<text x="281" y="152" font-size="34" font-weight="700" text-anchor="middle">C</text>
+<text x="124" y="152" font-size="31" font-weight="700" text-anchor="middle">3&#8242;</text>
+<text x="356" y="152" font-size="31" font-weight="700" text-anchor="middle">5&#8242;</text>
+<text x="240" y="207" font-size="30" font-weight="700" text-anchor="middle">Coding DNA</text>
+<rect x="150" y="216" width="180" height="52" rx="9" fill="#e1eff5" stroke="#52768f" stroke-width="2"/>
+<text x="199" y="251" font-size="34" font-weight="700" text-anchor="middle">G</text>
+<text x="240" y="251" font-size="34" font-weight="700" text-anchor="middle">A</text>
+<text x="281" y="251" font-size="34" font-weight="700" text-anchor="middle">G</text>
+<text x="124" y="251" font-size="31" font-weight="700" text-anchor="middle">5&#8242;</text>
+<text x="356" y="251" font-size="31" font-weight="700" text-anchor="middle">3&#8242;</text>
+<text x="240" y="306" font-size="30" font-weight="700" text-anchor="middle">mRNA</text>
+<rect x="150" y="315" width="180" height="52" rx="9" fill="#e1eff5" stroke="#52768f" stroke-width="2"/>
+<text x="199" y="350" font-size="34" font-weight="700" text-anchor="middle">G</text>
+<text x="240" y="350" font-size="34" font-weight="700" text-anchor="middle">A</text>
+<text x="281" y="350" font-size="34" font-weight="700" text-anchor="middle">G</text>
+<text x="124" y="350" font-size="31" font-weight="700" text-anchor="middle">5&#8242;</text>
+<text x="356" y="350" font-size="31" font-weight="700" text-anchor="middle">3&#8242;</text>
+<text x="240" y="414" font-size="30" font-weight="700" text-anchor="middle">Protein residue</text>
+<rect x="150" y="425" width="180" height="52" rx="9" fill="#e4eee5" stroke="#52768f" stroke-width="2"/>
+<text x="240" y="461" font-size="35" font-weight="700" text-anchor="middle">Glu</text>
+<rect x="513" y="15" width="416" height="492" rx="18" fill="#f4f8fa" stroke="#b5c9d5" stroke-width="2"/>
+<text x="721" y="58" font-size="35" font-weight="700" text-anchor="middle">Sickle-cell variant</text>
+<text x="721" y="108" font-size="30" font-weight="700" text-anchor="middle">Template DNA</text>
+<rect x="631" y="117" width="180" height="52" rx="9" fill="#e1eff5" stroke="#52768f" stroke-width="2"/>
+<text x="680" y="152" font-size="34" font-weight="700" text-anchor="middle">C</text>
+<rect x="703" y="122" width="36" height="39" rx="5" fill="#fae4a8" stroke="#af752c" stroke-width="1.3"/>
+<text x="721" y="152" font-size="34" font-weight="700" text-anchor="middle">A</text>
+<text x="762" y="152" font-size="34" font-weight="700" text-anchor="middle">C</text>
+<text x="605" y="152" font-size="31" font-weight="700" text-anchor="middle">3&#8242;</text>
+<text x="837" y="152" font-size="31" font-weight="700" text-anchor="middle">5&#8242;</text>
+<text x="721" y="207" font-size="30" font-weight="700" text-anchor="middle">Coding DNA</text>
+<rect x="631" y="216" width="180" height="52" rx="9" fill="#e1eff5" stroke="#52768f" stroke-width="2"/>
+<text x="680" y="251" font-size="34" font-weight="700" text-anchor="middle">G</text>
+<rect x="703" y="221" width="36" height="39" rx="5" fill="#fae4a8" stroke="#af752c" stroke-width="1.3"/>
+<text x="721" y="251" font-size="34" font-weight="700" text-anchor="middle">T</text>
+<text x="762" y="251" font-size="34" font-weight="700" text-anchor="middle">G</text>
+<text x="605" y="251" font-size="31" font-weight="700" text-anchor="middle">5&#8242;</text>
+<text x="837" y="251" font-size="31" font-weight="700" text-anchor="middle">3&#8242;</text>
+<text x="721" y="306" font-size="30" font-weight="700" text-anchor="middle">mRNA</text>
+<rect x="631" y="315" width="180" height="52" rx="9" fill="#f7e2e3" stroke="#52768f" stroke-width="2"/>
+<text x="680" y="350" font-size="34" font-weight="700" text-anchor="middle">G</text>
+<rect x="703" y="320" width="36" height="39" rx="5" fill="#fae4a8" stroke="#af752c" stroke-width="1.3"/>
+<text x="721" y="350" font-size="34" font-weight="700" text-anchor="middle">U</text>
+<text x="762" y="350" font-size="34" font-weight="700" text-anchor="middle">G</text>
+<text x="605" y="350" font-size="31" font-weight="700" text-anchor="middle">5&#8242;</text>
+<text x="837" y="350" font-size="31" font-weight="700" text-anchor="middle">3&#8242;</text>
+<text x="721" y="414" font-size="30" font-weight="700" text-anchor="middle">Protein residue</text>
+<rect x="631" y="425" width="180" height="52" rx="9" fill="#fae8b6" stroke="#52768f" stroke-width="2"/>
+<text x="721" y="461" font-size="35" font-weight="700" text-anchor="middle">Val</text>
+<path d="M459 264H501" fill="none" stroke="#42667d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#direction)"/>
 </svg>

@@ -1,19 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
-<rect x="18" y="18" width="964" height="304" rx="24" fill="#F3F6FB" stroke="#254A70" stroke-width="4"/>
-
-<g transform="translate(78 122)" fill="none" stroke="#254A70" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
-<path d="M50 70 C34 40 43 8 70 3 C91 0 107 18 102 39 L132 57 L105 69 L99 105 L62 101 Z" fill="#D8E8F5"/>
-<path d="M45 48 L13 61 L48 64 M65 102 L59 131 M91 103 L101 131 M102 42 L119 38"/>
-<circle cx="78" cy="35" r="3" fill="#18354D" stroke="none"/>
-</g>
-<g transform="translate(330 117)" fill="none" stroke="#254A70" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
-<path d="M30 0 H112 M49 0 V23 L27 91 Q20 112 43 116 H98 Q120 112 113 91 L91 23 V0" fill="#FFFFFF"/>
-<path d="M35 80 H107" stroke="#D40000"/><circle cx="55" cy="68" r="5" fill="#D40000" stroke="none"/><circle cx="81" cy="58" r="5" fill="#D40000" stroke="none"/>
-<path d="M141 57 H206"/><path d="M192 44 L208 57 L192 70"/>
-<circle cx="232" cy="57" r="31" fill="#D6E5F5"/><circle cx="224" cy="52" r="5" fill="#C0504D" stroke="none"/><circle cx="239" cy="63" r="5" fill="#C0504D" stroke="none"/>
-</g>
-<text x="95" y="285" font-family="sans-serif" font-size="22" font-weight="700" fill="#18354D">Chicken sarcoma</text>
-<text x="330" y="285" font-family="sans-serif" font-size="22" font-weight="700" fill="#18354D">Filtered material</text>
-<text x="642" y="285" font-family="sans-serif" font-size="22" font-weight="700" fill="#18354D">Tumor in another chicken</text>
-
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="290" viewBox="0 0 1000 290" role="img" aria-labelledby="title desc">
+  <title id="title">Rous&#8217;s 1911 chicken sarcoma experiment</title>
+  <desc id="desc">A schematic of the historical finding: a barred Plymouth Rock hen had a sarcoma in the breast. Intact cells were retained by a filter. The cell-free filtrate could still give rise to a new tumor in a recipient chicken. Magenta cutaways indicate tumor sites; the drawings are not specimen portraits.</desc>
+  <metadata>Historical source: Peyton Rous, Journal of Experimental Medicine, 1911, doi:10.1084/jem.13.4.397.</metadata>
+  <defs>
+    <linearGradient id="plumage" x2=".34" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#4e6065"/>
+      <stop offset=".52" stop-color="#849294"/>
+      <stop offset="1" stop-color="#627175"/>
+    </linearGradient>
+    <pattern id="feather-bars" width="23" height="17" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)">
+      <path d="M1 2 Q4 4 8 2 M.5 6 Q4 8 8.5 6 M11 9 Q15 12 20 10 M12 14 Q16 16 20.5 14" fill="none" stroke="#c6cecb" stroke-width="1.8" stroke-linecap="round"/>
+    </pattern>
+    <g id="leg" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-3 -2 Q-5 7 -3 12 L-8 38 Q-9 42 -12 43 L-23 47 Q-26 48 -26 50 Q-20 50 -9 47 L-4 45 Q3 46 10 48 L25 48 Q27 47 24 46 L13 44 L4 42 L20 43 Q24 43 23 41 L8 38 L16 36 Q19 35 17 34 L2 36 L-2 37 L3 13 Q7 5 6 0Z" fill="#dfbc77" stroke="#665035" stroke-width="2"/>
+      <path d="M-3 14 L1 15 M-4 20 L0 21 M-5 27 L-1 28 M2 42 L11 45" fill="none" stroke="#8a693c" stroke-width="1.4"/>
+    </g>
+    <g id="barring" fill="none" stroke-linecap="round">
+      <path d="M0 0 Q5 4 12 1 M3 6 Q9 10 16 6 M16 -2 Q20 1 25 -1" />
+    </g>
+    <path id="outline" d="M222 49 C216 62 222 73 229 90 C240 114 228 133 209 145 Q191 157 165 164 L159 169 L151 168 L145 175 L138 170 L134 166 Q127 167 119 164 L111 169 L106 166 L100 169 L97 165 Q75 160 63 147 C50 134 43 118 33 106 Q13 88 10 78 Q11 75 17 77 Q5 66 6 62 Q6 59 13 62 Q4 48 7 45 Q14 42 27 51 Q20 40 23 38 C35 34 50 49 60 62 Q75 77 93 79 C111 82 132 81 151 73 Q168 66 178 45 C183 34 189 22 202 21 Q221 17 226 31 Q228 39 222 49Z"/>
+    <g id="hen" stroke-linejoin="round" stroke-linecap="round">
+      <path fill="#dce1dc" d="M53 205 Q94 199 166 201 Q198 201 208 205 Q167 211 75 209Z"/>
+      <use xlink:href="#leg" transform="translate(107 154) scale(.87 .96)"/>
+      <use xlink:href="#leg" transform="translate(146 156)"/>
+      <!-- Tail, back and breast form one continuous silhouette. -->
+      <use xlink:href="#outline" fill="url(#plumage)" stroke="#283a3f" stroke-width="3.6"/>
+      <use xlink:href="#outline" fill="url(#feather-bars)" opacity=".62"/>
+      <path d="M13 48 Q37 59 58 83 M14 63 Q36 73 49 89 M21 81 Q42 91 51 100 M28 42 Q48 50 68 77" fill="none" stroke="#c6cbc5" stroke-width="3"/>
+      <path d="M188 44 Q182 61 165 75 Q155 83 149 86 Q171 82 181 73 L174 85 Q191 78 200 64 L194 79 Q209 70 218 56 L217 46Z" fill="#596567"/>
+      <g stroke="#d5d9d2" stroke-width="2.8">
+        <use xlink:href="#barring" transform="translate(182 57) rotate(-44) scale(.75)"/>
+        <use xlink:href="#barring" transform="translate(194 62) rotate(-51) scale(.72)"/>
+        <use xlink:href="#barring" transform="translate(204 77) rotate(-46) scale(.72)"/>
+        <use xlink:href="#barring" transform="translate(209 92) rotate(-34) scale(.65)"/>
+        <use xlink:href="#barring" transform="translate(58 135) rotate(23) scale(.78)"/>
+        <use xlink:href="#barring" transform="translate(87 147) rotate(12) scale(.78)"/>
+        <use xlink:href="#barring" transform="translate(115 153) scale(.68)"/>
+        <use xlink:href="#barring" transform="translate(152 148) rotate(-16) scale(.85)"/>
+      </g>
+      <!-- Layered primaries run back under the scapular feathers. -->
+      <path d="M158 82 C143 76 122 84 105 89 Q80 95 52 89 Q58 101 82 111 L62 108 Q72 119 95 125 L78 124 Q88 137 114 138 C136 137 162 125 173 107 Q179 90 158 82Z" fill="#59686b" stroke="#34464b" stroke-width="2.6"/>
+      <path d="M146 110 Q117 126 88 127 M129 102 Q101 116 76 112 M117 97 Q88 104 65 96" fill="none" stroke="#a4ada9" stroke-width="2"/>
+      <path d="M155 84 C138 79 119 87 104 97 Q91 103 79 103 Q91 110 107 108 L98 114 Q112 117 127 111 L121 117 Q141 117 155 106 Q168 96 164 90" fill="#889290" stroke="#4b595d" stroke-width="1.7"/>
+      <g stroke="#dce0d9" stroke-width="2.8">
+        <use xlink:href="#barring" transform="translate(114 94) rotate(-24) scale(.77)"/>
+        <use xlink:href="#barring" transform="translate(136 89) rotate(-15) scale(.76)"/>
+        <use xlink:href="#barring" transform="translate(134 104) rotate(-23) scale(.73)"/>
+      </g>
+      <!-- Bare face, serrated single comb, wattle, bill and eye. -->
+      <path d="M193 30 Q198 22 208 22 Q221 19 226 30 Q229 34 225 40 Q221 46 213 44 Q210 45 207 48 Q198 52 196 44 Q195 42 198 39 Q193 37 193 30Z" fill="#c56761" stroke="#874743" stroke-width="1.9"/>
+      <path d="M211 43 Q215 47 222 43 Q225 53 219 60 Q214 65 210 59 Q207 52 211 43Z" fill="#b94f51" stroke="#7c3e40" stroke-width="1.9"/>
+      <path d="M189 27 Q185 26 184 22 Q188 22 190 20 L190 15 Q194 16 196 18 Q198 14 198 10 Q202 11 203 15 Q207 11 207 7 Q211 10 211 15 Q215 14 216 11 Q219 14 218 18 Q222 18 223 16 Q225 18 224 23 L225 26 Q216 24 209 25 Q197 28 189 27Z" fill="#c75a57" stroke="#7e3d3c" stroke-width="2.1"/>
+      <path d="M225 31 Q237 31 244 40 L231 41 L225 44 L222 39Z" fill="#e7c276" stroke="#67513b" stroke-width="1.9"/>
+      <path d="M227 39 L240 39" fill="none" stroke="#785d43" stroke-width="1.3"/>
+      <circle cx="214" cy="34" r="4" fill="#efd395" stroke="#704e3e" stroke-width="1.1"/>
+      <circle cx="214.4" cy="34" r="2.5" fill="#1b2d34"/>
+    </g>
+    <g id="lesion" stroke-linejoin="round">
+      <path d="M-18 0 Q-18 -11 -8 -13 Q-4 -18 4 -14 Q14 -15 17 -8 Q24 -1 17 7 Q13 14 4 13 Q-5 19 -12 11 Q-21 10 -18 0Z" fill="#c95680" stroke="#fff1e8" stroke-width="5.5"/>
+      <path d="M-18 0 Q-18 -11 -8 -13 Q-4 -18 4 -14 Q14 -15 17 -8 Q24 -1 17 7 Q13 14 4 13 Q-5 19 -12 11 Q-21 10 -18 0Z" fill="none" stroke="#712e53" stroke-width="2.8"/>
+      <path d="M-11 -1 Q-8 -7 -2 -7 M3 5 Q8 7 12 1" fill="none" stroke="#8c315c" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <g id="cell" stroke-linejoin="round">
+      <path d="M-12 0 Q-6 -8 1 -7 Q6 -7 13 -3 Q8 3 2 5 Q-5 8 -12 0Z" fill="#eeb3c7" stroke="#783955" stroke-width="2.5"/>
+      <ellipse cx=".8" cy="-1" rx="3.5" ry="2.2" fill="#80415f"/>
+    </g>
+  </defs>
+  <g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(31 24)">
+      <use xlink:href="#hen"/>
+      <use xlink:href="#lesion" transform="translate(197 120)"/>
+    </g>
+    <g transform="translate(713 24)">
+      <use xlink:href="#hen"/>
+      <use xlink:href="#lesion" transform="translate(201 121) scale(.84)"/>
+    </g>
+    <g fill="#385568">
+      <path d="M288 132 H403 V124 L422 135 L403 146 V138 H288Z"/>
+      <path d="M589 191 H664 V183 L683 194 L664 205 V197 H589Z"/>
+    </g>
+    <g id="filtration">
+      <text x="500" y="39" text-anchor="middle" fill="#59324b" font-size="23" font-weight="600">Cells retained</text>
+      <path d="M429 66 L449 107 Q465 125 489 131 L489 145 H511 V131 Q535 125 551 107 L571 66Z" fill="#ebf6f7" stroke="#376478" stroke-width="3.4"/>
+      <path d="M441 87 Q465 84 499 87 T559 87 L549 105 H451Z" fill="#c2e5e7"/>
+      <use xlink:href="#cell" transform="translate(470 100) rotate(13)"/>
+      <use xlink:href="#cell" transform="translate(499 100) rotate(-8)"/>
+      <use xlink:href="#cell" transform="translate(527 101) rotate(8)"/>
+      <path d="M450 108 H550" stroke="#365968" stroke-width="5"/>
+      <path d="M455 108 H547" stroke="#f4f7ed" stroke-width="2" stroke-dasharray="2 7"/>
+      <path d="M500 151 C497 157 492 162 493 166 Q494 173 500 173 Q507 173 507 166 C507 161 503 155 500 151Z" fill="#72babf" stroke="#2b6872" stroke-width="2.4"/>
+      <path d="M451 175 L460 182 V217 Q460 227 472 227 H530 Q542 227 542 217 V179" fill="#f2f9f8" stroke="#376478" stroke-width="3.3"/>
+      <path d="M463 202 Q474 199 490 202 T539 202 V216 Q539 224 530 224 H473 Q463 224 463 216Z" fill="#86cbd0"/>
+      <path d="M463 202 Q474 199 490 202 T539 202" fill="none" stroke="#34767b" stroke-width="2"/>
+    </g>
+    <g fill="none" stroke="#783955" stroke-width="2.5">
+      <path d="M246 155 L259 166 L230 238"/>
+      <path d="M931 156 L944 168 L915 238"/>
+    </g>
+    <g fill="#193845" font-weight="700" font-size="28" text-anchor="middle">
+      <text x="161" y="269">Breast sarcoma</text>
+      <text x="500" y="269">Cell-free filtrate</text>
+      <text x="839" y="269">New tumor in recipient</text>
+    </g>
+  </g>
 </svg>

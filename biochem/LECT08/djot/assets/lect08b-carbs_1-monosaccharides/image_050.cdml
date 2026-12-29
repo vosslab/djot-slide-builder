@@ -1,2 +1,78 @@
-<?xml version='1.0' encoding='utf-8'?>
-<ns0:cdml xmlns:ns0="urn:ferrum:cdml" version="26.07"><ns0:paper type="custom" orientation="landscape" crop_svg="0" crop_margin="0" size_x="490.361" size_y="148.519" /><ns0:standard font_family="Atkinson Hyperlegible Next" font_size="54" line_width="4.8px" line_color="#17324D" /><ns0:molecule id="hemiketal-carbonyl-reactant"><ns0:atom id="carbonyl-carbon" name="C" show="yes"><ns0:point x="166" y="185" z="0" /><ns0:font size="56" family="Atkinson Hyperlegible Next" color="#17324D" /></ns0:atom><ns0:atom id="carbonyl-oxygen" name="O" show="yes"><ns0:point x="166" y="57" z="0" /><ns0:font size="55" family="Atkinson Hyperlegible Next" color="#17324D" /></ns0:atom><ns0:atom id="left-substituent" name="C" show="yes"><ns0:point x="34" y="268" z="0" /><ns0:font size="54" family="Atkinson Hyperlegible Next" color="#17324D" /></ns0:atom><ns0:atom id="right-substituent" name="C" show="yes"><ns0:point x="298" y="268" z="0" /><ns0:font size="54" family="Atkinson Hyperlegible Next" color="#17324D" /></ns0:atom><ns0:bond id="carbonyl-double-bond" start="carbonyl-carbon" end="carbonyl-oxygen" type="n2" line_width="4.8" bond_width="11.0" line_color="#17324D" /><ns0:bond id="left-carbon-substituent" start="carbonyl-carbon" end="left-substituent" type="n1" line_width="4.8" bond_width="11.0" line_color="#17324D" /><ns0:bond id="right-carbon-substituent" start="carbonyl-carbon" end="right-substituent" type="n1" line_width="4.8" bond_width="11.0" line_color="#17324D" /></ns0:molecule><ns0:molecule id="hemiketal-product"><ns0:atom id="product-carbon" name="C" show="yes"><ns0:point x="1203" y="185" z="0" /><ns0:font size="56" family="Atkinson Hyperlegible Next" color="#17324D" /></ns0:atom><ns0:atom id="product-hydroxy-oxygen" name="O" show="yes"><ns0:point x="1122" y="64" z="0" /><ns0:font size="53" family="Atkinson Hyperlegible Next" color="#17324D" /></ns0:atom><ns0:atom id="product-alkoxy-oxygen" name="O" show="yes"><ns0:point x="1284" y="64" z="0" /><ns0:font size="53" family="Atkinson Hyperlegible Next" color="#17324D" /></ns0:atom><ns0:atom id="product-left-substituent" name="C" show="yes"><ns0:point x="1070" y="268" z="0" /><ns0:font size="54" family="Atkinson Hyperlegible Next" color="#17324D" /></ns0:atom><ns0:atom id="product-right-substituent" name="C" show="yes"><ns0:point x="1330" y="268" z="0" /><ns0:font size="54" family="Atkinson Hyperlegible Next" color="#17324D" /></ns0:atom><ns0:bond id="carbon-to-hydroxy-oxygen" start="product-carbon" end="product-hydroxy-oxygen" type="n1" line_width="4.8" bond_width="11.0" line_color="#17324D" /><ns0:bond id="carbon-to-alkoxy-oxygen" start="product-carbon" end="product-alkoxy-oxygen" type="n1" line_width="4.8" bond_width="11.0" line_color="#17324D" /><ns0:bond id="carbon-to-left-substituent" start="product-carbon" end="product-left-substituent" type="n1" line_width="4.8" bond_width="11.0" line_color="#17324D" /><ns0:bond id="carbon-to-right-substituent" start="product-carbon" end="product-right-substituent" type="n1" line_width="4.8" bond_width="11.0" line_color="#17324D" /></ns0:molecule></ns0:cdml>
+<?xml version='1.0' encoding='ASCII'?>
+<ns0:cdml xmlns:ns0="urn:ferrum:cdml" version="26.07">
+  <ns0:paper type="custom" orientation="portrait" crop_svg="0" crop_margin="0" size_x="490.361" size_y="148.519"/>
+  <ns0:standard font_family="Atkinson Hyperlegible Next" font_size="18" line_width="4.8px" line_color="#17324D"/>
+  <ns0:molecule id="hemiketal-carbonyl-reactant">
+    <ns0:atom id="carbonyl-carbon" name="C" show="yes">
+      <ns0:point x="166" y="185" z="0"/>
+      <ns0:font size="56" family="Atkinson Hyperlegible Next" color="#17324D"/>
+    </ns0:atom>
+    <ns0:atom id="carbonyl-oxygen" name="O" show="yes">
+      <ns0:point x="166" y="57" z="0"/>
+      <ns0:font size="55" family="Atkinson Hyperlegible Next" color="#17324D"/>
+    </ns0:atom>
+    <ns0:atom id="left-substituent" name="R" show="yes">
+      <ns0:point x="34" y="268" z="0"/>
+      <ns0:font size="54" family="Atkinson Hyperlegible Next" color="#17324D"/>
+    </ns0:atom>
+    <ns0:atom id="right-substituent" name="R" show="yes">
+      <ns0:point x="298" y="268" z="0"/>
+      <ns0:font size="54" family="Atkinson Hyperlegible Next" color="#17324D"/>
+    </ns0:atom>
+    <ns0:bond id="carbonyl-double-bond" start="carbonyl-carbon" end="carbonyl-oxygen" type="n2" line_width="4.8" bond_width="11.0" line_color="#17324D"/>
+    <ns0:bond id="left-carbon-substituent" start="carbonyl-carbon" end="left-substituent" type="n1" line_width="4.8" bond_width="11.0" line_color="#17324D"/>
+    <ns0:bond id="right-carbon-substituent" start="carbonyl-carbon" end="right-substituent" type="n1" line_width="4.8" bond_width="11.0" line_color="#17324D"/>
+  </ns0:molecule>
+  <ns0:molecule id="alcohol">
+    <ns0:atom id="alcohol-H" name="H" show="yes">
+      <ns0:point x="535" y="190"/>
+      <ns0:font size="52" family="Atkinson Hyperlegible Next" color="#B00068"/>
+    </ns0:atom>
+    <ns0:atom id="alcohol-O" name="O" show="yes">
+      <ns0:point x="574" y="190"/>
+      <ns0:font size="52" family="Atkinson Hyperlegible Next" color="#B00068"/>
+    </ns0:atom>
+    <ns0:atom id="alcohol-R-double-prime" name="R" show="yes">
+      <ns0:point x="613" y="190"/>
+      <ns0:font size="52" family="Atkinson Hyperlegible Next" color="#B00068"/>
+    </ns0:atom>
+    <ns0:bond id="alcohol-H-O" start="alcohol-H" end="alcohol-O" type="n1" line_width="4.8" bond_width="11.0" line_color="#17324D"/>
+    <ns0:bond id="alcohol-O-R" start="alcohol-O" end="alcohol-R-double-prime" type="n1" line_width="4.8" bond_width="11.0" line_color="#17324D"/>
+  </ns0:molecule>
+  <ns0:molecule id="hemiketal-product">
+    <ns0:atom id="product-carbon" name="C" show="yes">
+      <ns0:point x="1203" y="185" z="0"/>
+      <ns0:font size="56" family="Atkinson Hyperlegible Next" color="#17324D"/>
+    </ns0:atom>
+    <ns0:atom id="product-hydroxy-oxygen" name="O" show="yes">
+      <ns0:point x="1110" y="54" z="0"/>
+      <ns0:font size="53" family="Atkinson Hyperlegible Next" color="#17324D"/>
+    </ns0:atom>
+    <ns0:atom id="product-alkoxy-oxygen" name="O" show="yes">
+      <ns0:point x="1280" y="54" z="0"/>
+      <ns0:font size="53" family="Atkinson Hyperlegible Next" color="#B00068"/>
+    </ns0:atom>
+    <ns0:atom id="product-left-substituent" name="R" show="yes">
+      <ns0:point x="1070" y="268" z="0"/>
+      <ns0:font size="54" family="Atkinson Hyperlegible Next" color="#17324D"/>
+    </ns0:atom>
+    <ns0:atom id="product-right-substituent" name="R" show="yes">
+      <ns0:point x="1330" y="268" z="0"/>
+      <ns0:font size="54" family="Atkinson Hyperlegible Next" color="#17324D"/>
+    </ns0:atom>
+    <ns0:atom id="transferred-hydrogen" name="H" show="yes">
+      <ns0:point x="1071" y="54"/>
+      <ns0:font size="52" family="Atkinson Hyperlegible Next" color="#B00068"/>
+    </ns0:atom>
+    <ns0:atom id="alkoxy-R-double-prime" name="R" show="yes">
+      <ns0:point x="1319" y="54"/>
+      <ns0:font size="52" family="Atkinson Hyperlegible Next" color="#B00068"/>
+    </ns0:atom>
+    <ns0:bond id="carbon-to-hydroxy-oxygen" start="product-carbon" end="product-hydroxy-oxygen" type="n1" line_width="4.8" bond_width="11.0" line_color="#17324D"/>
+    <ns0:bond id="carbon-to-alkoxy-oxygen" start="product-carbon" end="product-alkoxy-oxygen" type="n1" line_width="4.8" bond_width="11.0" line_color="#17324D"/>
+    <ns0:bond id="carbon-to-left-substituent" start="product-carbon" end="product-left-substituent" type="n1" line_width="4.8" bond_width="11.0" line_color="#17324D"/>
+    <ns0:bond id="carbon-to-right-substituent" start="product-carbon" end="product-right-substituent" type="n1" line_width="4.8" bond_width="11.0" line_color="#17324D"/>
+    <ns0:bond id="product-O-H" start="product-hydroxy-oxygen" end="transferred-hydrogen" type="n1" line_width="4.8" bond_width="11.0" line_color="#17324D"/>
+    <ns0:bond id="product-O-R-double-prime" start="product-alkoxy-oxygen" end="alkoxy-R-double-prime" type="n1" line_width="4.8" bond_width="11.0" line_color="#17324D"/>
+  </ns0:molecule>
+</ns0:cdml>

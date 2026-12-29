@@ -1,47 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="277" height="455" viewBox="44 8 277 455" role="img" aria-labelledby="title desc">
-  <title id="title">FEI Titan Krios enclosure</title>
-  <desc id="desc">A tall, paneled enclosure surrounds the microscope. A bowed graphite center crosses the dark access band; pale side panels wrap around the upper and lower cabinet.</desc>
-  <metadata>Original geometry. Local exterior image_018.png and service photograph image_019.png. Exterior and interior corroborated by https://indico.cern.ch/event/244890/contributions/538099/attachments/419181/582119/Wasi-CERN_EU_Meeting_Detector_8_April.pdf</metadata>
-  <defs>
-    <linearGradient id="metal">
-      <stop offset="0.00" stop-color="#7f929e"/>
-      <stop offset="0.33" stop-color="#e5eced"/>
-      <stop offset="0.67" stop-color="#bdcbd1"/>
-      <stop offset="1.00" stop-color="#728693"/>
-    </linearGradient>
-    <linearGradient id="porcelain">
-      <stop offset="0.00" stop-color="#bdcdd0"/>
-      <stop offset="0.33" stop-color="#faf7e8"/>
-      <stop offset="0.67" stop-color="#e2e4d8"/>
-      <stop offset="1.00" stop-color="#a8b9bd"/>
-    </linearGradient>
-    <linearGradient id="graphite">
-      <stop offset="0.00" stop-color="#445663"/>
-      <stop offset="0.33" stop-color="#6e7f87"/>
-      <stop offset="0.67" stop-color="#425462"/>
-      <stop offset="1.00" stop-color="#283d48"/>
-    </linearGradient>
-    <linearGradient id="gold">
-      <stop offset="0.00" stop-color="#d38c31"/>
-      <stop offset="0.50" stop-color="#ffe19a"/>
-      <stop offset="1.00" stop-color="#efb94f"/>
-    </linearGradient>
-  </defs>
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <g id="enclosure">
-      <path d="M56 46h176v405h-176z" fill="#e1e5e3" stroke="#243b49" stroke-width="3"/>
-      <path d="M232 46l75 -28v405l-75 28z" fill="#b8c4c7" stroke="#243b49" stroke-width="3"/>
-      <path d="M56 46l75 -28h176l-75 28z" fill="#f3f4ed" stroke="#243b49" stroke-width="3"/>
-      <path d="M56 193h176l75-28v128l-75 28H56Z" fill="#465762" stroke="#243b49" stroke-width="3"/>
-      <path d="M232 193l75-28v128l-75 28z" fill="#384a54" stroke="#243b49" stroke-width="3"/>
-      <path d="M56 426h176l75-28v25l-75 28H56z" fill="#465965" stroke="#243b49" stroke-width="3"/>
-      <path d="M56 105h176l75-28" fill="none" stroke="#697c83" stroke-width="1.6"/>
-      <path d="M56 371h176l75-28" fill="none" stroke="#697c83" stroke-width="1.6"/>
-      <path d="M96 46Q102 34 131 33Q158 33 181 46V432Q135 451 96 429Z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
-      <path d="M96 189Q135 201 181 189V323Q134 336 96 323Z" fill="#30434e" stroke="#243b49" stroke-width="3"/>
-      <path d="M101 53V184m0 149v90" fill="none" stroke="#90a0a7" stroke-width="1.6"/>
-      <path d="M196 208v23" fill="none" stroke="#c1cdce" stroke-width="2"/>
-      <path d="M201 208v15" fill="none" stroke="#c1cdce" stroke-width="1"/>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="362" height="523" viewBox="0 0 362 523" role="img" aria-labelledby="title desc">
+<title id="title">Closed cryo-electron microscope enclosure</title>
+<desc id="desc">The floor-standing Titan Krios enclosure has a curved dark central front, light end panels, a middle band, and a latched front access panel.</desc>
+<metadata>Original BIOL 301 course schematic. Course equipment reference image_018.png and 06C development notes.</metadata>
+<defs><linearGradient id="cladding"><stop stop-color="#324751"/><stop offset=".48" stop-color="#536b75"/><stop offset="1" stop-color="#233843"/></linearGradient></defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<path d="M47 44L122 16H316L242 44Z" fill="#e9eeee" stroke="#183341" stroke-width="3.6"/>
+<path d="M242 44L316 16V439L242 467Z" fill="#a9bec3" stroke="#183341" stroke-width="3.6"/>
+<path d="M47 44H242V467H47Z" fill="#cbd9de" stroke="#183341" stroke-width="3.6"/>
+<path d="M47 177H242L316 149V299L242 327H47Z" fill="#344851" stroke="#183341" stroke-width="3"/>
+<path d="M47 453H242L316 425V439L242 467H47Z" fill="#304650" stroke="#183341" stroke-width="3"/>
+<path d="M47 117H242L316 89M47 389H242L316 361" fill="none" stroke="#536d75" stroke-width="2.5"/>
+<path d="M50 47H240L312 20" fill="none" stroke="#f7f9fa" stroke-width="2.3"/>
+<path d="M107 56C129 35 164 37 185 56V443C163 462 129 462 107 445Z" fill="url(#cladding)" stroke="#183341" stroke-width="3.5"/>
+<path d="M107 177C126 164 170 161 185 177V327C165 315 128 316 107 327Z" fill="#263842" stroke="#183341" stroke-width="2.5"/>
+<path d="M117 65V161M117 344V436" fill="none" stroke="#6a8088" stroke-width="1.8"/>
+<path d="M193 180V325M190 334V387" fill="none" stroke="#20353e" stroke-width="2.3"/>
+<path d="M202 224v31" fill="none" stroke="#b5c8c9" stroke-width="4"/>
+<circle cx="205" cy="195" r="3.5" fill="#b8d8c6" stroke="none" stroke-width="3"/>
+<path d="M257 343l43-16m-43 23 43-16m-43 23 43-16" fill="none" stroke="#6b888e" stroke-width="2.4"/>
+<text x="181" y="507" font-size="36" text-anchor="middle" fill="#183341" font-weight="700">Closed enclosure</text>
+</g>
 </svg>

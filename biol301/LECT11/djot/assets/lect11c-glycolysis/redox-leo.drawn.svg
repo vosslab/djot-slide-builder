@@ -1,10 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480">
- <rect width="900" height="480" rx="24" fill="#fff"/>
- <circle cx="445" cy="235" r="172" fill="#e9a43b" stroke="#48351e" stroke-width="9"/>
- <path d="M285 133Q445 12 605 133L646 238 605 339Q445 457 285 339L244 238Z" fill="#e9a43b" stroke="#48351e" stroke-width="9"/>
- <ellipse cx="445" cy="248" rx="114" ry="132" fill="#f4d7a2" stroke="#48351e" stroke-width="8"/>
- <path d="M354 190Q386 158 414 190M476 190Q504 158 536 190" fill="none" stroke="#48351e" stroke-width="10"/>
- <circle cx="385" cy="215" r="8" fill="#241a10"/><circle cx="505" cy="215" r="8" fill="#241a10"/>
- <path d="M427 250Q445 235 463 250L445 268Z M445 268V294Q420 315 398 294M445 294Q470 315 492 294" fill="none" stroke="#48351e" stroke-width="9" stroke-linecap="round"/>
- <text x="450" y="435" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="bold" fill="#183c4b"></text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="468" height="450" viewBox="0 0 468 450" role="img" aria-labelledby="title desc">
+  <title id="title">An adult male lion</title>
+  <desc id="desc">Frontal head study with a heavy golden mane framing amber eyes, a broad nose, pale whisker pads and a small chin beard. The lion cues the LEO redox mnemonic.</desc>
+  <defs>
+    <linearGradient id="mane" x1=".3" x2=".68" y1="0" y2=".97" gradientUnits="objectBoundingBox">
+      <stop stop-color="#d7974b"/><stop offset=".45" stop-color="#a8622d"/><stop offset="1" stop-color="#513327"/>
+    </linearGradient>
+    <linearGradient id="pelt" x1=".2" x2=".8" y1=".05" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f2cf8b"/><stop offset=".6" stop-color="#d7a45e"/><stop offset="1" stop-color="#be824a"/>
+    </linearGradient>
+    <g id="eye">
+      <path d="M161 174Q176 151 198 160Q207 164 208 173Q189 164 175 172L167 179Z" fill="#99653e"/>
+      <path d="M164 177Q181 162 199 172L207 184Q199 181 195 184Q178 190 164 177Z" fill="#352b26"/>
+      <path d="M171 176Q186 168 198 176Q189 185 179 181Z" fill="#e6b34d"/>
+      <circle cx="186" cy="176" r="4.7" fill="#28241f"/><circle cx="184.7" cy="174" r="1.4" fill="#fff1ca"/>
+      <path d="M196 183Q204 189 207 204Q202 200 197 190Q184 193 177 185Z" fill="#6d5035"/>
+      <path d="M170 184Q179 194 193 191" fill="none" stroke="#f5d49a" stroke-width="4"/>
+    </g>
+    <g id="whisker-bed" fill="#8d7052">
+      <circle cx="176" cy="264" r="1.7"/><circle cx="187" cy="261" r="2"/><circle cx="198" cy="261" r="1.7"/>
+      <circle cx="171" cy="271" r="1.8"/><circle cx="181" cy="270" r="2.1"/><circle cx="193" cy="268" r="1.8"/>
+      <circle cx="178" cy="277" r="1.65"/><circle cx="187" cy="276" r="1.6"/>
+      <path d="M178 265Q143 256 115 261M176 271Q144 269 115 279M183 277Q148 279 124 295M188 282Q163 287 145 303" fill="none" stroke="#f8dfb3" stroke-width="1.55"/>
+    </g>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g id="ruff">
+      <path d="M231 19Q210 8 187 14L196 21Q169 15 146 29L156 31Q123 37 105 62L119 58Q87 76 70 106L80 102Q52 126 45 156L56 147Q33 181 39 213L49 200Q32 235 38 266L48 251Q43 286 58 312L62 291Q66 326 86 349L85 329Q97 360 119 377L117 356Q141 386 166 400L160 381Q188 410 215 424L212 409Q235 430 260 441Q255 426 257 412Q276 423 279 429Q297 412 305 390L306 406Q333 385 346 359L346 374Q372 351 381 319L384 337Q402 313 406 280L411 291Q423 262 415 228L426 242Q429 211 416 184L426 192Q421 153 399 126L412 134Q398 103 377 87L387 90Q362 61 337 54L346 54Q320 32 293 29L300 25Q276 17 253 21Q245 15 232 11Z" fill="url(#mane)" stroke="#63432f" stroke-width="2.7"/>
+      <g fill="#e8b665">
+        <path d="M208 25Q159 31 127 76Q158 50 175 48Q143 69 122 97Q159 64 196 54Z"/>
+        <path d="M147 62Q104 82 78 132Q95 113 124 96Q88 133 69 171Q99 136 124 122Z"/>
+        <path d="M118 121Q75 165 67 207Q83 182 110 161Q85 195 78 230Q96 192 121 184Z"/>
+        <path d="M267 31Q313 35 345 74Q331 61 304 52Q328 70 350 97Q322 75 285 62Z"/>
+      </g>
+      <g fill="#80502f">
+        <path d="M126 178Q90 208 73 263Q88 239 101 230Q87 267 88 291Q95 272 117 246Z"/>
+        <path d="M133 218Q105 270 110 312Q118 286 128 274Q122 310 134 340Q133 311 145 292Z"/>
+        <path d="M335 113Q372 144 389 186Q374 165 350 153Q377 181 393 226Q375 196 351 184Z"/>
+        <path d="M349 201Q384 241 389 284Q374 254 361 246Q380 287 370 321Q366 283 350 274Z"/>
+      </g>
+      <g fill="#674431">
+        <path d="M147 273Q143 336 178 374Q170 354 170 335Q191 372 216 394Q200 356 202 315Z"/>
+        <path d="M320 264Q340 299 325 351L322 322Q313 355 284 391Q299 353 287 329Z"/>
+        <path d="M214 317Q214 367 249 403Q240 377 249 365L256 380Q275 351 273 318Z"/>
+      </g>
+    </g>
+    <g id="ears" stroke="#755138" stroke-width="3">
+      <path d="M154 127C128 128 111 105 114 85C117 65 141 65 157 81Q170 95 170 113Z" fill="#c58f51"/>
+      <path d="M151 119Q123 119 121 92Q121 74 137 80Q150 86 160 102" fill="#6d5244" stroke="#e0b679"/>
+      <path d="M309 127Q338 128 350 103Q362 76 345 71Q320 63 305 87L298 110Z" fill="#c58f51"/>
+      <path d="M313 117Q338 118 345 91Q348 74 331 81Q316 89 305 103" fill="#6d5244" stroke="#ddb476"/>
+    </g>
+    <g id="face">
+      <path d="M142 130Q148 101 172 87L165 88Q180 70 200 67L195 62Q217 63 231 55Q248 64 266 62L263 67Q289 69 306 89L299 88Q321 104 325 131Q335 159 326 187L332 178Q333 201 319 221L325 219Q321 240 301 259L301 252Q292 277 277 287L265 309L232 325L197 309L185 285Q166 276 157 253L157 259Q140 244 135 222L142 225Q125 201 129 178L135 185Q130 156 142 130Z" fill="url(#pelt)" stroke="#aa7744" stroke-width="2"/>
+      <path d="M146 161Q148 109 193 91Q174 106 168 126Q185 111 200 111Q181 130 175 145Z M260 103Q285 108 297 133Q294 113 282 99Q310 111 318 149Q286 134 274 144Z" fill="#e7b672"/>
+      <path d="M144 203Q147 216 164 225Q155 220 152 210Q171 231 189 229L192 247Q172 248 162 241Q170 255 183 260Q155 254 144 226L152 233Z M319 202Q315 220 301 226Q307 217 307 211Q293 232 276 230L273 247Q291 248 304 237Q299 250 285 260Q311 248 320 224L312 231Z" fill="#bb884e"/>
+      <use xlink:href="#eye"/><use xlink:href="#eye" transform="translate(464 0) scale(-1 1)"/>
+      <path d="M207 179Q212 202 199 225Q192 240 198 249Q211 244 216 232Q222 208 212 190Z M255 178Q252 200 263 224Q273 240 266 250Q255 241 250 226Q247 202 252 188Z" fill="#b9874f"/>
+      <path d="M203 239Q217 217 217 191Q223 174 228 176Q224 198 230 207Q235 195 239 186Q236 210 247 223L258 240Q234 250 203 239Z" fill="#e3b477"/>
+      <path d="M182 270Q190 286 199 303L196 301Q199 314 210 323L209 319Q218 330 226 331L224 326L233 333L240 326L239 330Q253 322 260 310L258 319Q275 305 282 275Z" fill="#e9d8b7"/>
+      <path d="M182 275Q193 288 212 289Q225 288 232 280Q243 290 259 289Q274 288 282 274Q273 297 253 298Q242 297 232 292Q222 298 212 298Q193 295 182 275Z" fill="#483629"/>
+      <path d="M231 251Q215 236 196 236Q174 234 167 253Q158 273 177 282Q204 295 221 281Q229 275 233 268Q239 279 250 284Q273 291 290 276Q301 266 292 250Q282 233 264 236Q246 236 231 251Z" fill="#f4e2bd"/>
+      <path d="M201 240Q207 236 222 240Q232 243 243 240Q256 236 263 240Q260 250 251 252Q242 255 235 265L232 273L229 265Q222 256 213 253Q205 250 201 240Z" fill="#382d27"/>
+      <path d="M208 241Q217 240 227 243Q240 246 253 241Q247 248 233 253Q223 246 208 241Z" fill="#90674f"/>
+      <path d="M232 265L232 279Q224 290 212 290M232 279Q240 290 252 290" fill="none" stroke="#4b382c" stroke-width="3.1"/>
+      <use xlink:href="#whisker-bed"/><use xlink:href="#whisker-bed" transform="translate(464 0) scale(-1 1)"/>
+    </g>
+  </g>
 </svg>

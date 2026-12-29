@@ -1,1 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="428" viewBox="0 1 1200 428" role="img"><title>Pigment absorption, action-spectrum peak regions, and Engelmann observation</title><desc>Approximate chlorophyll peak locations and reported photosynthetic quantum-yield peak regions are marked on wavelength axes. Curves and dot counts are not measured values.</desc><style>text{font-family:'Atkinson Hyperlegible Next',sans-serif;fill:#183344}.head{font-size:25px;font-weight:700}.label{font-size:21px}.small{font-size:17px}.axis{stroke:#354b58;stroke-width:2;fill:none}</style><rect x="10" y="12" width="360" height="406" rx="10" fill="#fff" stroke="#b7c6ce" stroke-width="2"/><text x="190" y="48" text-anchor="middle" class="head">Pigment absorption</text><line x1="40" y1="330" x2="326" y2="330" class="axis"/><line x1="40.0" y1="330" x2="40.0" y2="338" class="axis"/><text x="40.0" y="363" text-anchor="middle" class="small">400</text><line x1="135.3" y1="330" x2="135.3" y2="338" class="axis"/><text x="135.3" y="363" text-anchor="middle" class="small">500</text><line x1="230.7" y1="330" x2="230.7" y2="338" class="axis"/><text x="230.7" y="363" text-anchor="middle" class="small">600</text><line x1="326.0" y1="330" x2="326.0" y2="338" class="axis"/><text x="326.0" y="363" text-anchor="middle" class="small">700</text><text x="190" y="142" text-anchor="middle" class="label">PSII chlorophyll a: 437, 672 nm</text><text x="190" y="184" text-anchor="middle" class="label">LHC: 472 nm peak; 653 nm shoulder</text><rect x="420" y="12" width="360" height="406" rx="10" fill="#fff" stroke="#b7c6ce" stroke-width="2"/><line x1="452" y1="330" x2="748" y2="330" class="axis"/><text x="600" y="48" text-anchor="middle" class="head">Action spectrum</text><line x1="452.0" y1="330" x2="452.0" y2="338" class="axis"/><text x="452.0" y="363" text-anchor="middle" class="small">400</text><line x1="501.3" y1="330" x2="501.3" y2="338" class="axis"/><text x="501.3" y="363" text-anchor="middle" class="small">450</text><line x1="550.7" y1="330" x2="550.7" y2="338" class="axis"/><text x="550.7" y="363" text-anchor="middle" class="small">500</text><line x1="600.0" y1="330" x2="600.0" y2="338" class="axis"/><text x="600.0" y="363" text-anchor="middle" class="small">550</text><line x1="649.3" y1="330" x2="649.3" y2="338" class="axis"/><text x="649.3" y="363" text-anchor="middle" class="small">600</text><line x1="698.7" y1="330" x2="698.7" y2="338" class="axis"/><text x="698.7" y="363" text-anchor="middle" class="small">650</text><line x1="748.0" y1="330" x2="748.0" y2="338" class="axis"/><text x="748.0" y="363" text-anchor="middle" class="small">700</text><line x1="501.3" y1="176" x2="501.3" y2="205" stroke="#326fb3" stroke-width="5"/><circle cx="501.3" cy="190" r="7" fill="#326fb3"/><line x1="661.2" y1="176" x2="661.2" y2="205" stroke="#b53d34" stroke-width="5"/><circle cx="661.2" cy="190" r="7" fill="#b53d34"/><text x="600" y="115" text-anchor="middle" class="label">Blue peak near 450 nm</text><text x="600" y="153" text-anchor="middle" class="label">Highest response at 600&#8211;625 nm</text><rect x="810" y="12" width="380" height="406" rx="10" fill="#fff" stroke="#b7c6ce" stroke-width="2"/><text x="1000" y="48" text-anchor="middle" class="head">Engelmann observation</text><rect x="840" y="82" width="55" height="245" fill="#6552a2" opacity=".12"/><rect x="895" y="82" width="55" height="245" fill="#3479c2" opacity=".12"/><rect x="950" y="82" width="55" height="245" fill="#49a66a" opacity=".12"/><rect x="1005" y="82" width="55" height="245" fill="#d7b22b" opacity=".12"/><rect x="1060" y="82" width="55" height="245" fill="#dc8032" opacity=".12"/><rect x="1115" y="82" width="55" height="245" fill="#c74439" opacity=".12"/><line x1="842" y1="205" x2="1168" y2="205" stroke="#3d9666" stroke-width="12" stroke-linecap="round"/><g fill="#334b8d"><circle cx="858" cy="165" r="5"/><circle cx="878" cy="242" r="5"/><circle cx="890" cy="177" r="5"/><circle cx="908" cy="150" r="5"/><circle cx="928" cy="244" r="5"/><circle cx="941" cy="171" r="5"/><circle cx="1080" cy="245" r="5"/><circle cx="1094" cy="156" r="5"/><circle cx="1110" cy="238" r="5"/><circle cx="1128" cy="164" r="5"/><circle cx="1145" cy="240" r="5"/><circle cx="1160" cy="173" r="5"/><circle cx="990" cy="166" r="5"/><circle cx="1032" cy="241" r="5"/></g><text x="842" y="360" text-anchor="middle" class="small">~400</text><text x="1140" y="360" text-anchor="middle" class="small">~700 nm</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="952" height="472" viewBox="0 0 952 472" role="img" aria-labelledby="title description" font-family="Atkinson Hyperlegible Next, sans-serif">
+  <title id="title">Three kinds of evidence about photosynthesis and wavelength</title>
+  <desc id="description">Shared wavelength axis aligns reported pigment peaks, selected leaf response regions, and a qualitative Engelmann model. PSII chlorophyll a peaks at 437 and 672 nanometers; LHC has a 472 nanometer peak and a 653 nanometer shoulder. The leaf response is elevated near 450 and highest from 600 to 625 nanometers. Aerobic bacteria cluster at the blue-violet and red ends of the model.</desc>
+  <metadata>BIOL 301 course schematic using Plants in Action 2e, section 1.2.2, for absorption markers and response regions; LECT13 SLIDE_DEVELOPMENT_NOTES.md records the qualitative Engelmann observation.</metadata>
+  <path d="M307.0 23V388" fill="none" stroke="#b8cad1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+  <text font-weight="400" x="307.0" y="415" font-size="25" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">400</text>
+  <path d="M409.5 23V122 M409.5 155V167 M409.5 199V388" fill="none" stroke="#b8cad1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+  <text font-weight="400" x="409.5" y="415" font-size="25" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">450</text>
+  <path d="M512.0 23V388" fill="none" stroke="#b8cad1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+  <text font-weight="400" x="512.0" y="415" font-size="25" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">500</text>
+  <path d="M614.5 23V388" fill="none" stroke="#b8cad1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+  <text font-weight="400" x="614.5" y="415" font-size="25" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">550</text>
+  <path d="M717.0 23V167 M717.0 199V388" fill="none" stroke="#b8cad1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+  <text font-weight="400" x="717.0" y="415" font-size="25" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">600</text>
+  <path d="M819.5 23V122 M819.5 155V167 M819.5 199V388" fill="none" stroke="#b8cad1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+  <text font-weight="400" x="819.5" y="415" font-size="25" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">650</text>
+  <path d="M922.0 23V388" fill="none" stroke="#b8cad1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+  <text font-weight="400" x="922.0" y="415" font-size="25" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">700</text>
+  <text font-weight="700" x="613" y="454" font-size="29" fill="#17374b" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Wavelength (nm)</text>
+  <text font-weight="700" x="16" y="61" font-size="26" fill="#17374b" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Pigment absorption</text>
+  <circle cx="24" cy="77" r="8" fill="#17374b"/>
+  <text font-weight="400" x="44" y="85" font-size="24" fill="#17374b" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">PSII chlorophyll a</text>
+  <text font-weight="700" x="16" y="182" font-size="26" fill="#17374b" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Leaf action spectrum</text>
+  <text font-weight="400" x="16" y="214" font-size="24" fill="#17374b" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Response regions</text>
+  <text font-weight="700" x="16" y="303" font-size="26" fill="#17374b" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Engelmann model</text>
+  <path d="M20 325l8 5" fill="none" stroke="#17374b" stroke-width="4.5" stroke-linecap="round"/>
+  <text font-weight="400" x="44" y="335" font-size="24" fill="#17374b" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">Clusters of bacteria</text>
+  <path d="M307.0 104H922.0 M307.0 225H922.0" fill="none" stroke="#17374b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="382.85" cy="77" r="8" fill="#246488" stroke="none" stroke-width="2"/>
+  <text font-weight="700" x="382.85" y="59" font-size="24" fill="#246488" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">437</text>
+  <path d="M382.85 86V104" fill="none" stroke="#246488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="864.5999999999999" cy="77" r="8" fill="#a24730" stroke="none" stroke-width="2"/>
+  <text font-weight="700" x="864.5999999999999" y="59" font-size="24" fill="#a24730" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">672</text>
+  <path d="M864.5999999999999 86V104" fill="none" stroke="#a24730" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M454.6 105l6 13h-12Z" fill="#e7f4ec" stroke="#175a54" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text font-weight="700" x="454.6" y="146" font-size="25" fill="#175a54" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">472 peak</text>
+  <path d="M825.65 105l6 13h-12Z" fill="#e7f4ec" stroke="#175a54" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text font-weight="700" x="825.65" y="146" font-size="25" fill="#175a54" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">653 shoulder</text>
+  <path d="M24 105l6 13H18Z" fill="#e7f4ec" stroke="#175a54" stroke-width="1.5" stroke-linejoin="round"/>
+  <text font-weight="700" x="44" y="120" font-size="24" fill="#175a54" text-anchor="start" font-family="Atkinson Hyperlegible Next, sans-serif">LHC</text>
+  <circle cx="409.5" cy="213" r="8" fill="#246488" stroke="none" stroke-width="2"/>
+  <text font-weight="700" x="409.5" y="193" font-size="25" fill="#246488" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Near 450</text>
+  <rect x="717.0" y="204" width="51.25" height="21" rx="2" fill="#fbebe1" stroke="#a24730" stroke-width="2.5"/>
+  <text font-weight="700" x="742.625" y="191" font-size="25" fill="#a24730" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif">Highest 600&#8211;625</text>
+  <rect x="307.0" y="258" width="102.5" height="128" rx="0" fill="#6851a4" fill-opacity="0.1450980392156863" stroke="none" stroke-width="2"/>
+  <rect x="409.5" y="258" width="102.5" height="128" rx="0" fill="#3f76bd" fill-opacity="0.1450980392156863" stroke="none" stroke-width="2"/>
+  <rect x="512.0" y="258" width="102.5" height="128" rx="0" fill="#51966b" fill-opacity="0.1450980392156863" stroke="none" stroke-width="2"/>
+  <rect x="614.5" y="258" width="102.5" height="128" rx="0" fill="#c2a034" fill-opacity="0.1450980392156863" stroke="none" stroke-width="2"/>
+  <rect x="717.0" y="258" width="102.5" height="128" rx="0" fill="#cc793f" fill-opacity="0.1450980392156863" stroke="none" stroke-width="2"/>
+  <rect x="819.5" y="258" width="102.5" height="128" rx="0" fill="#b94e46" fill-opacity="0.1450980392156863" stroke="none" stroke-width="2"/>
+  <rect x="311.0" y="308" width="607.0" height="27" rx="13" fill="#c1dbab" stroke="#175a54" stroke-width="2.4"/>
+  <path d="M368.5 308q7 13 0 27" fill="none" stroke="#175a54" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M430.0 308q7 13 0 27" fill="none" stroke="#175a54" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M491.5 308q7 13 0 27" fill="none" stroke="#175a54" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M553.0 308q7 13 0 27" fill="none" stroke="#175a54" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M614.5 308q7 13 0 27" fill="none" stroke="#175a54" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M676.0 308q7 13 0 27" fill="none" stroke="#175a54" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M737.5 308q7 13 0 27" fill="none" stroke="#175a54" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M799.0 308q7 13 0 27" fill="none" stroke="#175a54" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M860.5 308q7 13 0 27" fill="none" stroke="#175a54" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M327.5 287l7 5" fill="none" stroke="#17374b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M352.1 347l8 -5" fill="none" stroke="#17374b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M366.45 296l7 -4" fill="none" stroke="#17374b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M391.05 352l6 4" fill="none" stroke="#17374b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M405.4 279l8 -4" fill="none" stroke="#17374b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M430.0 295l7 6" fill="none" stroke="#17374b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M452.54999999999995 348l8 -5" fill="none" stroke="#17374b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M557.0999999999999 286l8 5" fill="none" stroke="#17374b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M678.05 347l8 -5" fill="none" stroke="#17374b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M817.4499999999999 296l8 4" fill="none" stroke="#17374b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M840.0 350l7 -4" fill="none" stroke="#17374b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M862.55 278l8 -5" fill="none" stroke="#17374b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M870.75 347l8 4" fill="none" stroke="#17374b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M897.4 292l8 -4" fill="none" stroke="#17374b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M903.55 363l8 -6" fill="none" stroke="#17374b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

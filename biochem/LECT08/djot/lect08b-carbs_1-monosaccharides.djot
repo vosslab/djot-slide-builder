@@ -201,19 +201,19 @@ color-theme: biochemistry
 
 @bottom-right
 
-![Slide image 6](assets/lect08b-carbs_1-monosaccharides/image_006.drawn.svg)
+![Option F. Fischer projection with an aldehyde at the top and CH&#x2082;OH at the bottom. The four OH groups point right, left, right, right from top to bottom.](assets/lect08b-carbs_1-monosaccharides/image_006.drawn.svg)
 
 *F*
 
 @bottom-center
 
-![Slide image 7](assets/lect08b-carbs_1-monosaccharides/image_007.drawn.svg)
+![Option E. Open zigzag chain with an aldehyde at the right and a terminal CH&#x2082;OH at the left. From right to left, the four OH bonds point down behind, up behind, down behind and up toward the viewer.](assets/lect08b-carbs_1-monosaccharides/image_007.drawn.svg)
 
 *E*
 
 @bottom-left
 
-![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_008.drawn.svg)
+![Option D. Six-membered ring with an oxygen at upper right. The neighboring carbon to its left has a wavy OH bond. Moving counterclockwise, the next OH projects toward the viewer, the next away and the next toward. A CH&#x2082;OH bond projects away at the right.](assets/lect08b-carbs_1-monosaccharides/image_008.drawn.svg)
 
 *D*
 
@@ -241,19 +241,19 @@ color-theme: biochemistry
 
 @bottom-right
 
-![Slide image 6](assets/lect08b-carbs_1-monosaccharides/image_006.drawn.svg)
+![Option F. Fischer projection with an aldehyde at the top and CH&#x2082;OH at the bottom. The four OH groups point right, left, right, right from top to bottom.](assets/lect08b-carbs_1-monosaccharides/image_006.drawn.svg)
 
 *F*
 
 @bottom-center
 
-![Slide image 7](assets/lect08b-carbs_1-monosaccharides/image_007.drawn.svg)
+![Option E. Open zigzag chain with an aldehyde at the right and a terminal CH&#x2082;OH at the left. From right to left, the four OH bonds point down behind, up behind, down behind and up toward the viewer.](assets/lect08b-carbs_1-monosaccharides/image_007.drawn.svg)
 
 *E*
 
 @bottom-left
 
-![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_008.drawn.svg)
+![Option D. Six-membered ring with an oxygen at upper right. The neighboring carbon to its left has a wavy OH bond. Moving counterclockwise, the next OH projects toward the viewer, the next away and the next toward. A CH&#x2082;OH bond projects away at the right.](assets/lect08b-carbs_1-monosaccharides/image_008.drawn.svg)
 
 *D*
 
@@ -281,38 +281,39 @@ color-theme: biochemistry
 
 @bottom-right
 
-![Slide image 6](assets/lect08b-carbs_1-monosaccharides/image_006.drawn.svg)
+![Option F. D-glucose in a Fischer projection. The four OH groups point right, left, right, right from top to bottom.](assets/lect08b-carbs_1-monosaccharides/image_006.drawn.svg)
 
 *F*
 
 @bottom-center
 
-![Slide image 7](assets/lect08b-carbs_1-monosaccharides/image_007.drawn.svg)
+![Option E. Open-chain glucose with CH&#x2082;OH at the left, an aldehyde at the right and wedges or dashed bonds marking the four chiral centers.](assets/lect08b-carbs_1-monosaccharides/image_007.drawn.svg)
 
 *E*
 
 @bottom-left
 
-![Slide image 8](assets/lect08b-carbs_1-monosaccharides/image_008.drawn.svg)
+![Option D. Cyclic glucose in a wedge-and-dash drawing. A wavy OH bond at the anomeric carbon represents unspecified anomeric configuration.](assets/lect08b-carbs_1-monosaccharides/image_008.drawn.svg)
 
 *D*
 
-=== layout: two-panels
+=== layout: two-plus-one-panels
 
 # *Fischer Projection*
 
-@left
+@top-left
 
 ![Slide image 9](assets/lect08b-carbs_1-monosaccharides/image_009.png)
 
-![Slide image 10](assets/lect08b-carbs_1-monosaccharides/image_010.drawn.svg)
+@bottom-left
+
+A quick way to represent multiple stereocenters. Draw the longest chain vertically, with the more
+highly oxidized carbon (the carbonyl group) at the top. Use Fischer projections to distinguish L and
+D molecules.
 
 @right
 
-- quick way of representing multiple stereocenters
-  - drawn with the longest chain oriented vertically
-  - more highly oxidized C (the carbonyl group) at the top
-- Fischer projection is used to differentiate between L- and D- molecules.
+![Two equivalent Fischer drawings of glucose, one with wedge and dash bonds and one with plain crosses. Both have CHO at top, CH&#x2082;OH at bottom and OH groups pointing right, left, right, right from top to bottom.](assets/lect08b-carbs_1-monosaccharides/image_010.drawn.svg)
 
 === layout: two-panels
 
@@ -377,7 +378,7 @@ color-theme: biochemistry
 
 @body
 
-![Slide image 16](assets/lect08b-carbs_1-monosaccharides/image_016.drawn.svg)
+![The three trioses are dihydroxyacetone, with a central ketone, and D- and L-glyceraldehyde, with terminal aldehydes. The OH at glyceraldehyde's central carbon points right in D and left in L.](assets/lect08b-carbs_1-monosaccharides/image_016.drawn.svg)
 
 - There are only three possible trioses
 
@@ -426,7 +427,7 @@ color-theme: biochemistry
 
 @left
 
-![Slide image 18](assets/lect08b-carbs_1-monosaccharides/image_018.drawn.svg)
+![Examples of alcohol, aldehyde and ketone groups sit above two sugars. Glyceraldehyde has an OH and a terminal aldehyde. Dihydroxyacetone has a central ketone between two CH&#x2082;OH groups.](assets/lect08b-carbs_1-monosaccharides/image_018.drawn.svg)
 
 @right
 
@@ -436,7 +437,7 @@ color-theme: biochemistry
 
 @body
 
-![Slide image 20](assets/lect08b-carbs_1-monosaccharides/image_020.drawn.svg)
+![A table groups open-chain sugars by size and carbonyl position. Aldoses are glyceraldehyde, ribose, glucose and galactose. Ketoses are dihydroxyacetone, ribulose and fructose. Glucose and galactose differ at C4.](assets/lect08b-carbs_1-monosaccharides/image_020.drawn.svg)
 
 === layout: two-over-one-panels
 
@@ -444,13 +445,13 @@ color-theme: biochemistry
 
 @top-left
 
-![Slide image 21](assets/lect08b-carbs_1-monosaccharides/image_021.drawn.svg)
+![D-xylose has an aldehyde at C1 and CH&#x2082;OH at C5. The OH groups at C2, C3 and C4 point right, left and right in the Fischer projection.](assets/lect08b-carbs_1-monosaccharides/image_021.drawn.svg)
 
 D-Xyl[ose]{color=red}
 
 @top-right
 
-![Slide image 22](assets/lect08b-carbs_1-monosaccharides/image_022.drawn.svg)
+![D-xylulose has CH&#x2082;OH at both ends and a ketone at C2. The OH groups at C3 and C4 point left and right, respectively.](assets/lect08b-carbs_1-monosaccharides/image_022.drawn.svg)
 
 D-Xyl[ulose]{color=#800080}
 
@@ -474,11 +475,11 @@ D-Xyl[ulose]{color=#800080}
 
 @right
 
-![Slide image 23](assets/lect08b-carbs_1-monosaccharides/image_023.drawn.svg)
+![Meso 3-ketopentose. The Fischer projection has CH&#x2082;OH at both ends, a carbonyl at C3 and OH groups at C2 and C4 both pointing right.](assets/lect08b-carbs_1-monosaccharides/image_023.drawn.svg)
 
-![Slide image 24](assets/lect08b-carbs_1-monosaccharides/image_024.drawn.svg)
+![D-3-ketopentose. The Fischer projection has CH&#x2082;OH at both ends, a carbonyl at C3 and OH at C2 pointing left and C4 pointing right.](assets/lect08b-carbs_1-monosaccharides/image_024.drawn.svg)
 
-![Slide image 25](assets/lect08b-carbs_1-monosaccharides/image_025.drawn.svg)
+![L-3-ketopentose. The Fischer projection has CH&#x2082;OH at both ends, a carbonyl at C3 and OH at C2 pointing right and C4 pointing left.](assets/lect08b-carbs_1-monosaccharides/image_025.drawn.svg)
 
 === layout: one-panel
 
@@ -486,7 +487,7 @@ D-Xyl[ulose]{color=#800080}
 
 @body
 
-![Slide image 26](assets/lect08b-carbs_1-monosaccharides/image_026.drawn.svg)
+![Four 3-ketohexose Fischer projections have a C3 carbonyl and OH at C5 pointing right. The C2 and C4 OH directions are right/right, left/right, right/left and left/left from the first drawing to the last.](assets/lect08b-carbs_1-monosaccharides/image_026.drawn.svg)
 
 === layout: two-panels
 
@@ -512,37 +513,37 @@ D-Xyl[ulose]{color=#800080}
 
 @top-left
 
-![Slide image 29](assets/lect08b-carbs_1-monosaccharides/image_029.drawn.svg)
+![Option A. Six-membered ring. The rightmost carbon next to the ring oxygen has OH above. A CH&#x2082;OH group projects above from the upper-left carbon.](assets/lect08b-carbs_1-monosaccharides/image_029.drawn.svg)
 
 A
 
 @top-center
 
-![Slide image 30](assets/lect08b-carbs_1-monosaccharides/image_030.drawn.svg)
+![Option B. Five-membered ring. The rightmost carbon next to the ring oxygen has CH&#x2082;OH above and OH below. A second CH&#x2082;OH group projects above at left.](assets/lect08b-carbs_1-monosaccharides/image_030.drawn.svg)
 
 B
 
 @top-right
 
-![Slide image 31](assets/lect08b-carbs_1-monosaccharides/image_031.drawn.svg)
+![Option C. Five-membered ring. The rightmost carbon next to the ring oxygen has OH above and CH&#x2082;OH below. A second CH&#x2082;OH group projects above at left.](assets/lect08b-carbs_1-monosaccharides/image_031.drawn.svg)
 
 C
 
 @bottom-left
 
-![Slide image 32](assets/lect08b-carbs_1-monosaccharides/image_032.drawn.svg)
+![Option D. Six-membered ring. The rightmost carbon next to the ring oxygen bears OH above. There is no CH&#x2082;OH branch.](assets/lect08b-carbs_1-monosaccharides/image_032.drawn.svg)
 
 D
 
 @bottom-center
 
-![Slide image 33](assets/lect08b-carbs_1-monosaccharides/image_033.drawn.svg)
+![Option E. Six-membered ring. The rightmost carbon next to the ring oxygen has OH above and CH&#x2082;OH below. There is no second CH&#x2082;OH branch.](assets/lect08b-carbs_1-monosaccharides/image_033.drawn.svg)
 
 E
 
 @bottom-right
 
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_034.drawn.svg)
+![Option F. Six-membered ring. The rightmost carbon next to the ring oxygen has OH above. CH&#x2082;OH projects above from the upper-left carbon, and OH points down at the leftmost carbon.](assets/lect08b-carbs_1-monosaccharides/image_034.drawn.svg)
 
 F
 
@@ -552,37 +553,37 @@ F
 
 @top-left
 
-![Slide image 29](assets/lect08b-carbs_1-monosaccharides/image_029_hint.drawn.svg)
+![Option A. Six-membered ring with OH above the rightmost carbon and CH&#x2082;OH above the upper-left carbon. An oval marks this option.](assets/lect08b-carbs_1-monosaccharides/image_029_hint.drawn.svg)
 
 A
 
 @top-center
 
-![Slide image 30](assets/lect08b-carbs_1-monosaccharides/image_030_hint.drawn.svg)
+![Option B. Five-membered ring with OH below and boxed CH&#x2082;OH above the rightmost carbon. A second CH&#x2082;OH group projects above at left.](assets/lect08b-carbs_1-monosaccharides/image_030_hint.drawn.svg)
 
 B
 
 @top-right
 
-![Slide image 31](assets/lect08b-carbs_1-monosaccharides/image_031_hint.drawn.svg)
+![Option C. Five-membered ring with OH above and boxed CH&#x2082;OH below the rightmost carbon. A second CH&#x2082;OH group projects above at left.](assets/lect08b-carbs_1-monosaccharides/image_031_hint.drawn.svg)
 
 C
 
 @bottom-left
 
-![Slide image 32](assets/lect08b-carbs_1-monosaccharides/image_032_hint.drawn.svg)
+![Option D. Six-membered ring with OH above the rightmost carbon and no CH&#x2082;OH branch. An oval marks this option.](assets/lect08b-carbs_1-monosaccharides/image_032_hint.drawn.svg)
 
 D
 
 @bottom-center
 
-![Slide image 33](assets/lect08b-carbs_1-monosaccharides/image_033_hint.drawn.svg)
+![Option E. Six-membered ring with OH above and boxed CH&#x2082;OH below the rightmost carbon. There is no second CH&#x2082;OH branch.](assets/lect08b-carbs_1-monosaccharides/image_033_hint.drawn.svg)
 
 E
 
 @bottom-right
 
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_034_hint.drawn.svg)
+![Option F. Six-membered ring with OH above the rightmost carbon and CH&#x2082;OH above the upper-left carbon. An oval marks this option.](assets/lect08b-carbs_1-monosaccharides/image_034_hint.drawn.svg)
 
 F
 
@@ -592,37 +593,37 @@ F
 
 @top-left
 
-![Slide image 29](assets/lect08b-carbs_1-monosaccharides/image_029.drawn.svg)
+![Option A. Six-membered ring. The rightmost carbon next to the ring oxygen has OH above. A CH&#x2082;OH group projects above from the upper-left carbon.](assets/lect08b-carbs_1-monosaccharides/image_029.drawn.svg)
 
 [A. Aldose]{color=green}
 
 @top-center
 
-![Slide image 30](assets/lect08b-carbs_1-monosaccharides/image_030.drawn.svg)
+![Option B. Five-membered ring. The rightmost carbon next to the ring oxygen has CH&#x2082;OH above and OH below. A second CH&#x2082;OH group projects above at left.](assets/lect08b-carbs_1-monosaccharides/image_030.drawn.svg)
 
 [B. Ketose]{color=red}
 
 @top-right
 
-![Slide image 31](assets/lect08b-carbs_1-monosaccharides/image_031.drawn.svg)
+![Option C. Five-membered ring. The rightmost carbon next to the ring oxygen has OH above and CH&#x2082;OH below. A second CH&#x2082;OH group projects above at left.](assets/lect08b-carbs_1-monosaccharides/image_031.drawn.svg)
 
 [C. Ketose]{color=red}
 
 @bottom-left
 
-![Slide image 32](assets/lect08b-carbs_1-monosaccharides/image_032.drawn.svg)
+![Option D. Six-membered ring. The rightmost carbon next to the ring oxygen bears OH above. There is no CH&#x2082;OH branch.](assets/lect08b-carbs_1-monosaccharides/image_032.drawn.svg)
 
 [D. Aldose]{color=green}
 
 @bottom-center
 
-![Slide image 33](assets/lect08b-carbs_1-monosaccharides/image_033.drawn.svg)
+![Option E. Six-membered ring. The rightmost carbon next to the ring oxygen has OH above and CH&#x2082;OH below. There is no second CH&#x2082;OH branch.](assets/lect08b-carbs_1-monosaccharides/image_033.drawn.svg)
 
 [E. Ketose]{color=red}
 
 @bottom-right
 
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_034.drawn.svg)
+![Option F. Six-membered ring. The rightmost carbon next to the ring oxygen has OH above. CH&#x2082;OH projects above from the upper-left carbon, and OH points down at the leftmost carbon.](assets/lect08b-carbs_1-monosaccharides/image_034.drawn.svg)
 
 [F. Aldose]{color=green}
 
@@ -649,7 +650,7 @@ F
 
 @left
 
-![Slide image 35](assets/lect08b-carbs_1-monosaccharides/image_035.drawn.svg)
+![D- and L-glyceraldehyde mirror one another. At their only chiral center, OH points right in the D form and left in the L form. The heading gives up to 2 to the power n isomers for n chiral centers.](assets/lect08b-carbs_1-monosaccharides/image_035.drawn.svg)
 
 @right
 
@@ -661,7 +662,7 @@ F
 
 @left
 
-![Slide image 36](assets/lect08b-carbs_1-monosaccharides/image_036.drawn.svg)
+![D-glucose and L-glucose have opposite OH directions at all four chiral centers. The highlighted OH at C5 points right in D-glucose and left in L-glucose.](assets/lect08b-carbs_1-monosaccharides/image_036.drawn.svg)
 
 @right
 
@@ -669,57 +670,57 @@ F
 - In these sugars, it is the next-to-last carbon.
 === layout: four-panels
 
-# *Enantiomers of Glucose*
+# *Glucose and Idose Enantiomer Pairs*
 
 @top-left
 
-![Slide image 37](assets/lect08b-carbs_1-monosaccharides/image_037.drawn.svg)
+![D-glucose Fischer projection. OH at carbons 2 through 5 points right, left, right, right.](assets/lect08b-carbs_1-monosaccharides/image_037.drawn.svg)
 
 *D-glucose*
 
 @top-right
 
-![Slide image 38](assets/lect08b-carbs_1-monosaccharides/image_038.drawn.svg)
+![L-glucose Fischer projection. OH at carbons 2 through 5 points left, right, left, left.](assets/lect08b-carbs_1-monosaccharides/image_038.drawn.svg)
 
 *L-glucose*
 
 @bottom-left
 
-![Slide image 39](assets/lect08b-carbs_1-monosaccharides/image_039.drawn.svg)
+![L-idose Fischer projection. OH at carbons 2 through 5 points right, left, right, left.](assets/lect08b-carbs_1-monosaccharides/image_039.drawn.svg)
 
 *L-idose*
 
 @bottom-right
 
-![Slide image 40](assets/lect08b-carbs_1-monosaccharides/image_040.drawn.svg)
+![D-idose Fischer projection. OH at carbons 2 through 5 points left, right, left, right.](assets/lect08b-carbs_1-monosaccharides/image_040.drawn.svg)
 
 *D-idose*
 
 === layout: four-panels
 
-# *Enantiomers of Glucose*
+# *Glucose and Idose Enantiomer Pairs*
 
 @top-left
 
-![Slide image 37](assets/lect08b-carbs_1-monosaccharides/image_037.drawn.svg)
+![D-glucose Fischer projection. OH at carbons 2 through 5 points right, left, right, right.](assets/lect08b-carbs_1-monosaccharides/image_037.drawn.svg)
 
 *D-glucose*
 
 @top-right
 
-![Slide image 38](assets/lect08b-carbs_1-monosaccharides/image_038.drawn.svg)
+![L-glucose Fischer projection. OH at carbons 2 through 5 points left, right, left, left.](assets/lect08b-carbs_1-monosaccharides/image_038.drawn.svg)
 
 *L-glucose*
 
 @bottom-left
 
-![Slide image 39](assets/lect08b-carbs_1-monosaccharides/image_039.drawn.svg)
+![L-idose Fischer projection. OH at carbons 2 through 5 points right, left, right, left.](assets/lect08b-carbs_1-monosaccharides/image_039.drawn.svg)
 
 *L-idose*
 
 @bottom-right
 
-![Slide image 40](assets/lect08b-carbs_1-monosaccharides/image_040.drawn.svg)
+![D-idose Fischer projection. OH at carbons 2 through 5 points left, right, left, right.](assets/lect08b-carbs_1-monosaccharides/image_040.drawn.svg)
 
 *D-idose*
 
@@ -775,25 +776,21 @@ Mirror pairs run across each row. Only the lowest chiral center changes down eac
 
 @body
 
-![Slide image 45](assets/lect08b-carbs_1-monosaccharides/image_045.drawn.svg)
+![The three Fischer projections compare six-carbon D-fructose with a carbonyl at C2, six-carbon D-glucose with a carbonyl at C1 and five-carbon D-ribose with a carbonyl at C1.](assets/lect08b-carbs_1-monosaccharides/image_045.drawn.svg)
 
 - D-fructose (ketohexose)
 - D-glucose (aldohexose)
 - D-ribose (aldopentose)
 
-=== layout: two-panels
+=== layout: one-panel
 
 # *D-aldohexoses*
 
-@left
+@body
 
-![Slide image 46](assets/lect08b-carbs_1-monosaccharides/image_046.drawn.svg)
+![Eight Fischer projections show the D-aldohexoses allose, altrose, glucose, mannose, gulose, idose, galactose and talose. Each has an aldehyde at C1 and OH on the right at C5, while the OH patterns at C2 through C4 vary.](assets/lect08b-carbs_1-monosaccharides/image_046.drawn.svg)
 
-@right
-
-- Look at the next-to-last carbon in each Fischer projection.
-- In D sugars, the OH is on the right.
-- In L sugars, the OH is on the left.
+Check the next-to-last carbon. Its OH is right in D sugars and left in L sugars.
 
 === layout: two-panels
 
@@ -801,55 +798,59 @@ Mirror pairs run across each row. Only the lowest chiral center changes down eac
 
 @left
 
-![Slide image 46](assets/lect08b-carbs_1-monosaccharides/image_029.drawn.svg)
+![Six-membered ring. The rightmost carbon next to the ring oxygen has OH above. A CH&#x2082;OH group projects above from the upper-left carbon.](assets/lect08b-carbs_1-monosaccharides/image_029.drawn.svg)
 
-[D-sugar has the 6-carbon above the ring]{color=blue}
+[In this D-sugar, C6 points upward from C5.]{color=blue}
 
 @right
 
-![Slide image 47](assets/lect08b-carbs_1-monosaccharides/image_047.drawn.svg)
+![Six-membered ring. The rightmost carbon next to the ring oxygen has OH above. A CH&#x2082;OH group projects down from the upper-left carbon.](assets/lect08b-carbs_1-monosaccharides/image_047.drawn.svg)
 
-[L-sugar has the 6-carbon below the ring]{color=#EA7500}
+[In this L-sugar, C6 points downward from C5.]{color=#9D4D00}
 
 === layout: six-panels
 
-# *Haworth\: Which ones are in the L configuration (carbon below the ring)?*
+# *Which are L? Check the last stereocenter.*
 
 @top-left
 
-![Slide image 29](assets/lect08b-carbs_1-monosaccharides/image_029.drawn.svg)
+![Option A. Six-membered ring. The rightmost carbon next to the ring oxygen has OH above. A CH&#x2082;OH group projects above from the upper-left carbon.](assets/lect08b-carbs_1-monosaccharides/image_029.drawn.svg)
 
 A
 
 @top-center
 
-![Slide image 30](assets/lect08b-carbs_1-monosaccharides/image_030.drawn.svg)
+![Option B. Five-membered ring. The rightmost carbon next to the ring oxygen has CH&#x2082;OH above and OH below. A second CH&#x2082;OH group projects above at left.](assets/lect08b-carbs_1-monosaccharides/image_030.drawn.svg)
 
 B
 
 @top-right
 
-![Slide image 31](assets/lect08b-carbs_1-monosaccharides/image_031.drawn.svg)
+![Option C. Five-membered ring. The rightmost carbon next to the ring oxygen has OH above and CH&#x2082;OH below. A second CH&#x2082;OH group projects above at left.](assets/lect08b-carbs_1-monosaccharides/image_031.drawn.svg)
 
 C
 
 @bottom-left
 
-![Slide image 47](assets/lect08b-carbs_1-monosaccharides/image_047.drawn.svg)
+![Option D. Six-membered ring. The rightmost carbon next to the ring oxygen has OH above. A CH&#x2082;OH group projects down from the upper-left carbon.](assets/lect08b-carbs_1-monosaccharides/image_047.drawn.svg)
 
 D
 
 @bottom-center
 
-![Slide image 48](assets/lect08b-carbs_1-monosaccharides/image_048.drawn.svg)
+![Option E. Five-membered ring. The rightmost carbon next to the ring oxygen has OH below. A CH&#x2082;OH group projects down from the leftmost carbon. The front-right OH points down and the front-left OH points up.](assets/lect08b-carbs_1-monosaccharides/image_048.drawn.svg)
 
 E
 
 @bottom-right
 
-![Slide image 34](assets/lect08b-carbs_1-monosaccharides/image_034.drawn.svg)
+![Option F. Six-membered ring. The rightmost carbon next to the ring oxygen has OH above. CH&#x2082;OH projects above from the upper-left carbon, and OH points down at the leftmost carbon.](assets/lect08b-carbs_1-monosaccharides/image_034.drawn.svg)
 
 F
+
+@speaker-notes
+
+Find the highest-numbered stereocenter in each ring and check whether its CH&#x2082;OH group points up or down. B and C each have two CH&#x2082;OH groups.
 
 === layout: six-panels
 
@@ -857,37 +858,37 @@ F
 
 @top-left
 
-![Slide image 46](assets/lect08b-carbs_1-monosaccharides/image_029.drawn.svg)
+![Option A. Six-membered ring. The rightmost carbon next to the ring oxygen has OH above. A CH&#x2082;OH group projects above from the upper-left carbon.](assets/lect08b-carbs_1-monosaccharides/image_029.drawn.svg)
 
 [A. D-sugar]{color=blue}
 
 @top-center
 
-![Slide image 47](assets/lect08b-carbs_1-monosaccharides/image_030.drawn.svg)
+![Option B. Five-membered ring. The rightmost carbon next to the ring oxygen has CH&#x2082;OH above and OH below. A second CH&#x2082;OH group projects above at left.](assets/lect08b-carbs_1-monosaccharides/image_030.drawn.svg)
 
 [B. D-sugar]{color=blue}
 
 @top-right
 
-![Slide image 48](assets/lect08b-carbs_1-monosaccharides/image_031.drawn.svg)
+![Option C. Five-membered ring. The rightmost carbon next to the ring oxygen has OH above and CH&#x2082;OH below. A second CH&#x2082;OH group projects above at left.](assets/lect08b-carbs_1-monosaccharides/image_031.drawn.svg)
 
 [C. D-sugar]{color=blue}
 
 @bottom-left
 
-![Slide image 47](assets/lect08b-carbs_1-monosaccharides/image_047.drawn.svg)
+![Option D. Six-membered ring. The rightmost carbon next to the ring oxygen has OH above. A CH&#x2082;OH group projects down from the upper-left carbon.](assets/lect08b-carbs_1-monosaccharides/image_047.drawn.svg)
 
-[D. L-sugar]{color=#EA7500}
+[D. L-sugar]{color=#9D4D00}
 
 @bottom-center
 
-![Slide image 48](assets/lect08b-carbs_1-monosaccharides/image_048.drawn.svg)
+![Option E. Five-membered ring. The rightmost carbon next to the ring oxygen has OH below. A CH&#x2082;OH group projects down from the leftmost carbon. The front-right OH points down and the front-left OH points up.](assets/lect08b-carbs_1-monosaccharides/image_048.drawn.svg)
 
-[E. L-sugar]{color=#EA7500}
+[E. L-sugar]{color=#9D4D00}
 
 @bottom-right
 
-![Slide image 48](assets/lect08b-carbs_1-monosaccharides/image_034.drawn.svg)
+![Option F. Six-membered ring. The rightmost carbon next to the ring oxygen has OH above. CH&#x2082;OH projects above from the upper-left carbon, and OH points down at the leftmost carbon.](assets/lect08b-carbs_1-monosaccharides/image_034.drawn.svg)
 
 [F. D-sugar]{color=blue}
 
@@ -1086,15 +1087,15 @@ The chemical basis for ring formation is that an aldehyde can react with an alco
 
 @top-left
 
-![Recovered R05](assets/lect08b-carbs_1-monosaccharides/recovered_05_hint.drawn.svg)
+![Alpha-L-glucose has CH&#x2082;OH below the ring at C5 and OH above at C1. Blue boxes mark the OH groups on carbons 1 through 4 and the OH on the CH&#x2082;OH branch.](assets/lect08b-carbs_1-monosaccharides/recovered_05_hint.drawn.svg)
 
-- [*&#945;-L-glucose (mirror)*]{color=#0099FF}
+- [*&#945;-L-glucose (mirror)*]{color=#043E62}
 
 @top-right
 
-![Recovered R06](assets/lect08b-carbs_1-monosaccharides/recovered_06_hint.drawn.svg)
+![Alpha-D-glucose has CH&#x2082;OH above the ring at C5 and OH below at C1. Boxes mark the OH groups, including the OH on the CH&#x2082;OH branch.](assets/lect08b-carbs_1-monosaccharides/recovered_06_hint.drawn.svg)
 
-- [*&#945;-D-glucose*]{color=#0099FF}
+- [*&#945;-D-glucose*]{color=#043E62}
 
 @bottom
 
@@ -1102,29 +1103,29 @@ The chemical basis for ring formation is that an aldehyde can react with an alco
 
 === layout: four-panels
 
-# *Enantiomers of Glucose*
+# *Glucose and Idose Enantiomer Pairs*
 
 @top-left
 
-![Recovered R06](assets/lect08b-carbs_1-monosaccharides/recovered_06.drawn.svg)
+![D-glucose Haworth projection. CH&#x2082;OH points above from C5, and the OH groups at C1 through C4 point down, down, up, down.](assets/lect08b-carbs_1-monosaccharides/recovered_06.drawn.svg)
 
 - *D-glucose*
 
 @top-right
 
-![Recovered R05](assets/lect08b-carbs_1-monosaccharides/recovered_05.drawn.svg)
+![L-glucose Haworth projection. CH&#x2082;OH points below from C5, and the OH groups at C1 through C4 point up, up, down, up.](assets/lect08b-carbs_1-monosaccharides/recovered_05.drawn.svg)
 
 - *L-glucose*
 
 @bottom-left
 
-![Recovered R07](assets/lect08b-carbs_1-monosaccharides/recovered_07.drawn.svg)
+![L-idose Haworth projection. CH&#x2082;OH points below from C5, and the OH groups at C1 through C4 point down, down, up, down.](assets/lect08b-carbs_1-monosaccharides/recovered_07.drawn.svg)
 
 - *L-idose*
 
 @bottom-right
 
-![Recovered R08](assets/lect08b-carbs_1-monosaccharides/recovered_08.drawn.svg)
+![D-idose Haworth projection. CH&#x2082;OH points above from C5, and the OH groups at C1 through C4 point up, up, down, up.](assets/lect08b-carbs_1-monosaccharides/recovered_08.drawn.svg)
 
 - *D-idose*
 
@@ -1161,15 +1162,15 @@ The chemical basis for ring formation is that an aldehyde can react with an alco
 
 === layout: two-panels
 
-# *Two Common Types of Monosaccharide Rings*
+# Where Pyranose and Furanose Get Their Names
 
 @left
 
-![Recovered 835](assets/lect08c-carbs_2-monomer_exercises/image_035.drawn.svg)
+![Pyran is a six-membered ring containing one oxygen and two double bonds.](assets/lect08c-carbs_2-monomer_exercises/image_035.drawn.svg)
 
 @right
 
-![Recovered 836](assets/lect08c-carbs_2-monomer_exercises/image_036.drawn.svg)
+![Furan is a five-membered ring containing one oxygen and two double bonds.](assets/lect08c-carbs_2-monomer_exercises/image_036.drawn.svg)
 
 === layout: two-panels
 
@@ -1194,7 +1195,7 @@ The chemical basis for ring formation is that an aldehyde can react with an alco
 
 @left
 
-![Recovered R12](assets/lect08b-carbs_1-monosaccharides/recovered_12.drawn.svg)
+![Open-chain D-fructose in a Fischer projection. CH&#x2082;OH groups cap C1 and C6, the ketone is at C2 and the OH groups at C3, C4 and C5 point left, right and right.](assets/lect08b-carbs_1-monosaccharides/recovered_12.drawn.svg)
 
 @right
 
@@ -1321,21 +1322,21 @@ The chemical basis for ring formation is that an aldehyde can react with an alco
 
 Draw the Haworth projection of the &beta;-pyranose form of the Fischer projection provided by labeling the pyranose ring. The anomeric carbon is shown.
 
-![Pyranose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_94.drawn.svg)
+![The six-carbon Fischer projection has CHO at the top and CH&#x2082;OH at the bottom. The OH groups at carbons 2 through 5 point left, left, right and right. The six-membered ring has oxygen on the top edge and the anomeric carbon at the right. Ring carbons 1 through 5 each have two blank boxes, one above and one below. The key lists 1 for OH, 2 for H and 3 for CH&#x2082;OH.](assets/lect08b-carbs_1-monosaccharides/worksheet_94.drawn.svg)
 
 === layout: one-panel
 @body
 
 Draw the Haworth projection of the &beta;-pyranose form of the Fischer projection provided by labeling the pyranose ring. The anomeric carbon is shown.
 
-![Pyranose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_95.drawn.svg)
+![The six-carbon Fischer projection has CHO at the top and CH&#x2082;OH at the bottom. The OH groups at carbons 2 through 5 point left, left, right and right. The chain is numbered 1 through 6 from top to bottom. The six-membered ring has oxygen on the top edge and the anomeric carbon at the right. Ring carbons 1 through 5 each have two blank boxes, one above and one below. The key lists 1 for OH, 2 for H and 3 for CH&#x2082;OH.](assets/lect08b-carbs_1-monosaccharides/worksheet_95.drawn.svg)
 
 === layout: one-panel
 @body
 
 Draw the Haworth projection of the &beta;-pyranose form of the Fischer projection provided by labeling the pyranose ring. The anomeric carbon is shown.
 
-![Pyranose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_96.drawn.svg)
+![The six-carbon Fischer projection has CHO at the top and CH&#x2082;OH at the bottom. The OH groups at carbons 2 through 5 point left, left, right and right. The chain is numbered 1 through 6 from top to bottom. A curved arrow points from the carbon 5 OH toward the carbon 1 carbonyl carbon. The six-membered ring has oxygen on the top edge and the anomeric carbon at the right. Ring carbons 1 through 5 each have two blank boxes, one above and one below. The key lists 1 for OH, 2 for H and 3 for CH&#x2082;OH.](assets/lect08b-carbs_1-monosaccharides/worksheet_96.drawn.svg)
 
 [need 5 carbons (1,2,3,4,5) in ring to make pyranose]{color=red}
 
@@ -1344,16 +1345,16 @@ Draw the Haworth projection of the &beta;-pyranose form of the Fischer projectio
 
 Draw the Haworth projection of the &beta;-pyranose form of the Fischer projection provided by labeling the pyranose ring. The anomeric carbon is shown.
 
-![Pyranose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_97.drawn.svg)
+![The six-carbon Fischer projection has CHO at the top and CH&#x2082;OH at the bottom. The OH groups at carbons 2 through 5 point left, left, right and right. The chain is numbered 1 through 6 from top to bottom. A curved arrow points from the carbon 5 OH toward the carbon 1 carbonyl carbon. The six-membered ring has oxygen on the top edge and the anomeric carbon at the right. The ring carbons are numbered 1 through 5 clockwise from the right. The oxygen is boxed. The prompt asks whether carbon 6 lies above or below ring carbon 5. Ring carbons 1 through 5 each have two blank boxes, one above and one below. The key lists 1 for OH, 2 for H and 3 for CH&#x2082;OH.](assets/lect08b-carbs_1-monosaccharides/worksheet_97.drawn.svg)
 
 === layout: one-panel
 @body
 
 Draw the Haworth projection of the &beta;-pyranose form of the Fischer projection provided by labeling the pyranose ring. The anomeric carbon is shown.
 
-![Pyranose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_98.drawn.svg)
+![The six-carbon Fischer projection has CHO at the top and CH&#x2082;OH at the bottom. The OH groups at carbons 2 through 5 point left, left, right and right. The chain is numbered 1 through 6 from top to bottom. The six-membered ring has oxygen on the top edge and the anomeric carbon at the right. Matching outlines link left-side chain groups to boxes above the ring and right-side groups to boxes below it. A separate outline pairs the carbon 5 OH with the ring oxygen. Another pairs the bottom of the Fischer chain with the two boxes at ring carbon 5. Ring carbons 1 through 5 each have two response boxes, one above and one below. Both boxes at ring carbon 5 have a small 6 in the corner. All ten boxes still need a response. The key lists 1 for OH, 2 for H and 3 for CH&#x2082;OH.](assets/lect08b-carbs_1-monosaccharides/worksheet_98.drawn.svg)
 
-[special]{color=#00A933}
+At C5, does C6 go in the [upper or lower box]{color=#007A00}?
 
 === layout: section
 
@@ -1364,21 +1365,21 @@ Draw the Haworth projection of the &beta;-pyranose form of the Fischer projectio
 
 Draw the Haworth projection of the &alpha;-furanose form of the Fischer projection provided by labeling the furanose ring. The anomeric carbon is shown.
 
-![Furanose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_100.drawn.svg)
+![The six-carbon Fischer projection has CH&#x2082;OH at both ends and a carbonyl at carbon 2. The OH groups at carbons 3 through 5 point left, right and right. The five-membered ring has oxygen at the top and the anomeric carbon at the right. Ring carbons 2 through 5 each have two blank boxes, one above and one below. The key lists 1 for H, 2 for OH and 3 for CH&#x2082;OH.](assets/lect08b-carbs_1-monosaccharides/worksheet_100.drawn.svg)
 
 === layout: one-panel
 @body
 
 Draw the Haworth projection of the &alpha;-furanose form of the Fischer projection provided by labeling the furanose ring. The anomeric carbon is shown.
 
-![Furanose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_101.drawn.svg)
+![The six-carbon Fischer projection has CH&#x2082;OH at both ends and a carbonyl at carbon 2. The OH groups at carbons 3 through 5 point left, right and right. The chain is numbered 1 through 6 from top to bottom. The five-membered ring has oxygen at the top and the anomeric carbon at the right. Ring carbons 2 through 5 each have two blank boxes, one above and one below. The key lists 1 for H, 2 for OH and 3 for CH&#x2082;OH.](assets/lect08b-carbs_1-monosaccharides/worksheet_101.drawn.svg)
 
 === layout: one-panel
 @body
 
 Draw the Haworth projection of the &alpha;-furanose form of the Fischer projection provided by labeling the furanose ring. The anomeric carbon is shown.
 
-![Furanose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_102.drawn.svg)
+![The six-carbon Fischer projection has CH&#x2082;OH at both ends and a carbonyl at carbon 2. The OH groups at carbons 3 through 5 point left, right and right. The chain is numbered 1 through 6 from top to bottom. A curved arrow points from the carbon 5 OH toward the carbon 2 carbonyl carbon. The five-membered ring has oxygen at the top and the anomeric carbon at the right. Ring carbons 2 through 5 each have two blank boxes, one above and one below. The key lists 1 for H, 2 for OH and 3 for CH&#x2082;OH.](assets/lect08b-carbs_1-monosaccharides/worksheet_102.drawn.svg)
 
 [need 4 carbons (2,3,4,5) in ring to make furanose]{color=red}
 
@@ -1387,21 +1388,21 @@ Draw the Haworth projection of the &alpha;-furanose form of the Fischer projecti
 
 Draw the Haworth projection of the &alpha;-furanose form of the Fischer projection provided by labeling the furanose ring. The anomeric carbon is shown.
 
-![Furanose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_103.drawn.svg)
+![The six-carbon Fischer projection has CH&#x2082;OH at both ends and a carbonyl at carbon 2. The OH groups at carbons 3 through 5 point left, right and right. The chain is numbered 1 through 6 from top to bottom. The five-membered ring has oxygen at the top and the anomeric carbon at the right. The ring carbons are numbered 2 through 5 clockwise from the right. The prompts ask whether carbon 6 lies above or below ring carbon 5 and whether carbon 1 lies above or below ring carbon 2. Ring carbons 2 through 5 each have two blank boxes, one above and one below. The key lists 1 for H, 2 for OH and 3 for CH&#x2082;OH.](assets/lect08b-carbs_1-monosaccharides/worksheet_103.drawn.svg)
 
 === layout: one-panel
 @body
 
 Draw the Haworth projection of the &alpha;-furanose form of the Fischer projection provided by labeling the furanose ring. The anomeric carbon is shown.
 
-![Furanose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_100.drawn.svg)
+![The six-carbon Fischer projection has CH&#x2082;OH at both ends and a carbonyl at carbon 2. The OH groups at carbons 3 through 5 point left, right and right. The five-membered ring has oxygen at the top and the anomeric carbon at the right. Ring carbons 2 through 5 each have two blank boxes, one above and one below. The key lists 1 for H, 2 for OH and 3 for CH&#x2082;OH.](assets/lect08b-carbs_1-monosaccharides/worksheet_100.drawn.svg)
 
 === layout: one-panel
 @body
 
 Draw the Haworth projection of the &alpha;-furanose form of the Fischer projection provided by labeling the furanose ring. The anomeric carbon is shown.
 
-![Furanose exercise](assets/lect08b-carbs_1-monosaccharides/worksheet_100.drawn.svg)
+![The six-carbon Fischer projection has CH&#x2082;OH at both ends and a carbonyl at carbon 2. The OH groups at carbons 3 through 5 point left, right and right. The five-membered ring has oxygen at the top and the anomeric carbon at the right. Ring carbons 2 through 5 each have two blank boxes, one above and one below. The key lists 1 for H, 2 for OH and 3 for CH&#x2082;OH.](assets/lect08b-carbs_1-monosaccharides/worksheet_100.drawn.svg)
 
 === layout: section
 @replaceme

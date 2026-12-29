@@ -1,14 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="410" viewBox="85 114 920 410" role="img" aria-labelledby="desc">
-  <title id="desc">RNA polymerase transcribes a DNA template into RNA</title>
-  <g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#20364C" stroke-linecap="round">
-    <path d="M100 180H990 M100 255H990" stroke="#42657B" stroke-width="10"/>
-    <path d="M100 218H990" stroke="#A7BAC4" stroke-width="3" stroke-dasharray="12 9"/>
-    <rect x="165" y="145" width="120" height="145" rx="10" fill="#DCEAF2" stroke="#42657B" stroke-width="3"/>
-    <text x="225" y="220" text-anchor="middle" font-size="25" font-weight="700">Promoter</text>
-    <path d="M395 140 C455 115 560 125 605 170 C640 205 620 280 575 307 C525 337 415 315 390 274 C365 233 360 165 395 140Z" fill="#E8EDF0" stroke="#617985" stroke-width="4"/>
-    <text x="490" y="225" text-anchor="middle" font-size="25" font-weight="700">RNA polymerase</text>
-    <path d="M468 310 C500 360 585 374 660 370 C740 366 815 392 900 378" fill="none" stroke="#A84B4B" stroke-width="9"/>
-    <path d="M820 378H970" stroke="#A84B4B" stroke-width="5"/>
-    <path d="M953 366L978 378L953 390Z" fill="#A84B4B"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="929" height="371" viewBox="16 2 929 371" role="img" aria-labelledby="title desc">
+<title id="title">RNA polymerase transcribes a DNA template</title>
+<desc id="desc">The polymerase moves along the template strand from its 3&#8242; toward 5&#8242; end. The growing RNA has its 3&#8242; end at the active site near the DNA template; the 5&#8242; end has emerged behind it. The opposite strand is coding DNA.</desc>
+<style>text{font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#18354a}</style>
+<defs>
+<marker id="direction" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M0 0L10 5L0 10Z" fill="#42667d"/>
+</marker>
+</defs>
+<rect x="135" y="104" width="107" height="92" rx="13" fill="#e1edf3" stroke="#7595a7" stroke-width="2.5"/>
+<text x="195" y="87" font-size="30" font-weight="700" text-anchor="middle">Promoter</text>
+<path d="M195 95V106" fill="none" stroke="#6e8493" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(-127 0) scale(1.28 1)" d="M352 172C335 141 350 113 372 106C373 84 408 72 439 83C469 69 502 84 516 107C550 112 573 147 562 175C582 201 572 231 544 244C526 268 509 271 485 265C457 280 410 274 390 260C361 254 345 228 352 208C340 200 340 183 352 172Z" fill="#e0ecf5" stroke="#4b7796" stroke-width="4" stroke-linejoin="round"/>
+<path d="M70 130H347 Q389 130 414 116 Q443 91 473 116 Q513 131 555 131H894" fill="none" stroke="#276084" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70 169H345 Q379 168 421 206 Q458 213 486 188 Q521 169 555 169H894" fill="none" stroke="#0d7166" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M95 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M113 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M131 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M146 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M176 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M193 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M209 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M225 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M243 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M263 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M282 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M301 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M320 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M343 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M568 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M585 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M604 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M622 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M639 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M656 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M673 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M689 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M707 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M726 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M744 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M763 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M782 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M821 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M841 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M862 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M880 134V165" fill="none" stroke="#81a5b1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="113" font-size="30" font-weight="700" text-anchor="middle" style="fill:#276084">5&#8242;</text>
+<text x="908" y="113" font-size="30" font-weight="700" text-anchor="middle" style="fill:#276084">3&#8242;</text>
+<text x="50" y="197" font-size="30" font-weight="700" text-anchor="middle" style="fill:#0d7166">3&#8242;</text>
+<text x="908" y="197" font-size="30" font-weight="700" text-anchor="middle" style="fill:#0d7166">5&#8242;</text>
+<text x="119" y="46" font-size="30" font-weight="700" text-anchor="middle" style="fill:#276084">Coding DNA</text>
+<path d="M113 54L86 126" fill="none" stroke="#688591" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="131" y="233" font-size="30" font-weight="700" text-anchor="middle" style="fill:#0d7166">Template DNA</text>
+<path d="M94 208L83 173" fill="none" stroke="#688591" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="457" y="158" font-size="30" font-weight="700" text-anchor="middle">RNA polymerase</text>
+<circle cx="453" cy="206" r="7" fill="#fff0c8" stroke="#8c654b" stroke-width="2.5"/>
+<path d="M453 201C437 199 407 211 392 230C365 267 323 287 262 293C219 296 163 290 102 303" fill="none" stroke="#982c75" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="83" y="327" font-size="30" font-weight="700" text-anchor="middle" style="fill:#982c75">5&#8242;</text>
+<text x="452" y="244" font-size="30" font-weight="700" text-anchor="middle" style="fill:#982c75">3&#8242;</text>
+<text x="200" y="357" font-size="30" font-weight="700" text-anchor="middle" style="fill:#982c75">Emerging RNA</text>
+<path d="M200 332L213 295" fill="none" stroke="#856381" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="687" y="258" font-size="30" font-weight="700" text-anchor="middle">Active site</text>
+<path d="M605 247H505L461 212" fill="none" stroke="#617a87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M601 289H889" fill="none" stroke="#42667d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#direction)"/>
+<text x="745" y="329" font-size="30" font-weight="600" text-anchor="middle">Direction of transcription</text>
 </svg>

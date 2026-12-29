@@ -1,16 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="391" height="211" viewBox="0 0 391 211" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="215" viewBox="0 0 442 215" role="img" aria-labelledby="title desc">
   <title id="title">Topical hydrocortisone cream</title>
-  <desc id="desc">A labeled, capped tube of topical hydrocortisone cream.</desc>
-  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
-
-    <g id="cream-tube" transform="translate(53 9)">
-      <path d="M55 38 273 59 263 130 54 164 33 148 36 52Z" fill="#dbe8e9" stroke="#3c6573" stroke-width="3"/>
-      <path d="M36 52 257 66 249 119 34 148Z" fill="#f4f9f8"/>
-      <path d="M39 54 36 148m19-106-3 116m222-92 10 8-6 43-15 10" fill="none" stroke="#79929b" stroke-width="3"/>
-      <path d="M280 71l22 3q11 2 10 10l-4 27q0 6-7 7l-26 2Z" fill="#f5f7f6" stroke="#3c6573" stroke-width="3"/>
-      <path d="m291 79-4 33m13-31-4 30" stroke="#b8c8cb" stroke-width="2"/>
-      <text x="149" y="99" font-size="22" font-weight="600" text-anchor="middle">Hydrocortisone</text>
-      <text x="149" y="123" font-size="19" text-anchor="middle">Cream</text>
+  <desc id="desc">A sealed tube of hydrocortisone cream has its ribbed screw cap attached and a pharmacy cross on the front label.</desc>
+  <g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, DejaVu Sans, sans-serif" fill="#17324d" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M27 175 54 195l309-39 39-18-27-16-324 25Z" fill="#20394a" opacity=".12"/>
+    <path d="M47 25 319 59q11 3 24 16l-9 59q-13 13-28 16L42 182l-15-17 5-124Z" fill="#dbe8e9" stroke="#3c6573" stroke-width="4"/>
+    <path d="M33 44 46 31l-4 144-13-12Zm19-13 264 33 10 12-9 55-9 10-262 31 5-34 244-22 5-38-249-22Z" fill="#a7c3c9"/>
+    <path d="M47 32 43 174m-7-123-4 107m279-94 10 12-6 54-9 14" fill="none" stroke="#77969e" stroke-width="2.8"/>
+    <path d="M340 76l51 7q12 3 12 13l-5 27q-1 8-10 10l-53 2Z" fill="#eef3ef" stroke="#3c6573" stroke-width="4"/>
+    <path d="M353 84l-7 45m17-44-6 43m17-41-7 41m17-39-7 37m17-34-5 31" stroke="#a2b5b4" stroke-width="2.5"/>
+    <path d="M50 55l244 21-5 48-241 23Z" fill="#f8fcf9"/>
+    <g transform="translate(75 96)">
+      <rect x="-17" y="-17" width="34" height="34" rx="6" fill="#216367"/>
+      <path d="M-3-10h6v7h7v6H3v7h-6V3h-7v-6h7Z" fill="#fff"/>
     </g>
+    <text x="101" y="101" font-size="22" font-weight="700">Hydrocortisone</text>
+    <text x="101" y="128" font-size="19">Topical cream</text>
   </g>
 </svg>

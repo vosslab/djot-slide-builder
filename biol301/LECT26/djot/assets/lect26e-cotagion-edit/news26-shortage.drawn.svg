@@ -1,1 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="458" height="280" viewBox="91 70 458 280"><path d="M101 337h438" stroke="#8e9b94" stroke-width="6"/><rect x="145" y="110" width="146" height="227" rx="10" fill="#dfe8e3" stroke="#466b59" stroke-width="6"/><rect x="170" y="80" width="96" height="38" rx="7" fill="#466b59"/><path d="M171 177h94M171 201h94" stroke="#a7b9ad" stroke-width="8" stroke-linecap="round"/><rect x="334" y="150" width="146" height="187" rx="10" fill="#e8dfd4" stroke="#886948" stroke-width="6"/><rect x="359" y="120" width="96" height="38" rx="7" fill="#886948"/><path d="M361 214h92M361 239h72" stroke="#c8b8a4" stroke-width="8" stroke-linecap="round"/><path d="M313 148v134" stroke="#b6802d" stroke-width="5" stroke-dasharray="10 12"/><circle cx="313" cy="117" r="18" fill="#d6ab4e"/><path d="M313 107v12m0 9v1" stroke="#493b27" stroke-width="4" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="529" height="296" viewBox="0 0 529 296" role="img" aria-labelledby="title desc">
+<title id="title">Depleted shelf</title>
+<desc id="desc">Four cartons are expected on a shelf. One remains and three outlined spaces are empty.</desc>
+<metadata>Original BIOL 301 course illustration.</metadata>
+<style>text{font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#233a42}.name{font-weight:700}</style>
+<defs>
+  <path id="carton" d="M0 20L15 0H76L86 20V93H0Z"/>
+</defs>
+<g id="shelf" stroke="#3e5e5d" stroke-width="4" stroke-linejoin="round">
+  <path d="M24 98V242M503 98V242" stroke-width="8" stroke-linecap="round"/>
+  <path d="M19 98L40 79H486L508 98V104H19Z" fill="#809f99"/>
+  <path d="M19 217L40 199H486L508 217V232H19Z" fill="#acc5b7"/>
+</g>
+<g id="remaining-carton" transform="translate(54 111)" stroke="#6f572f" stroke-width="3" stroke-linejoin="round">
+  <use href="#carton" fill="#e8cc8c"/>
+  <path d="M0 20H86M65 20V93M65 20L76 0" fill="none"/>
+  <path d="M16 47H49M16 56H44M16 65H41" stroke="#94774a" fill="none"/>
+</g>
+<g id="empty-positions" fill="none" stroke="#9b8f7e" stroke-width="2.6" stroke-dasharray="6 5">
+  <use href="#carton" x="167" y="111"/><use href="#carton" x="280" y="111"/><use href="#carton" x="393" y="111"/>
+</g>
+<text x="264" y="52" text-anchor="middle" font-size="29" font-weight="700">Supply shelf</text>
+<text x="264" y="278" text-anchor="middle" font-size="25" font-weight="700">1 of 4 cartons left</text>
+</svg>

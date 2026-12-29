@@ -1,1 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="470" height="274" viewBox="85 79 470 274"><path d="M95 340h450" stroke="#a5b5ae" stroke-width="5"/><g transform="translate(153 89)"><rect x="12" y="27" width="117" height="212" rx="24" fill="#c5ddd8" stroke="#376454" stroke-width="6"/><rect x="43" y="0" width="56" height="38" rx="9" fill="#376454"/><path d="M39 102h64M39 126h64" stroke="#82aaa0" stroke-width="8" stroke-linecap="round"/><path d="M0 20l17 18M142 20l-17 18" stroke="#376454" stroke-width="5"/></g><g transform="translate(353 89)"><rect x="12" y="27" width="117" height="212" rx="24" fill="#e5d5a8" stroke="#94702a" stroke-width="6"/><rect x="43" y="0" width="56" height="38" rx="9" fill="#94702a"/><path d="M39 102h64M39 126h64" stroke="#c8aa5a" stroke-width="8" stroke-linecap="round"/><path d="M0 20l17 18M142 20l-17 18" stroke="#94702a" stroke-width="5"/></g><path d="M294 183h50" stroke="#a74637" stroke-width="7" stroke-linecap="round"/><path d="M321 167v32" stroke="#a74637" stroke-width="7" stroke-linecap="round"/><circle cx="319" cy="269" r="34" fill="#fff" stroke="#66787b" stroke-width="5"/><path d="M319 249v22m0 12v1" stroke="#a74637" stroke-width="6" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="509" height="298" viewBox="0 0 509 298" role="img" aria-labelledby="title desc">
+<title id="title">Similar labels on different products</title>
+<desc id="desc">Two bottles share the same gold band and Forsythia label. One is a plant extract, the other is a fragrance. Underlines mark the distinguishing words.</desc>
+<metadata>Original BIOL 301 course illustration.</metadata>
+<style>text{font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#233a42}.name{font-weight:700}</style>
+<defs>
+  <g id="bottle" stroke="#3a5e59" stroke-width="3">
+    <path d="M31 23H135V54Q135 63 150 72Q160 77 160 97V243Q160 258 145 258H21Q6 258 6 243V97Q6 77 16 72Q31 63 31 54Z" fill="#cbe5db"/>
+    <rect x="25" width="116" height="35" rx="6" fill="#4b6c60"/>
+    <path d="M40 8v17m12-17v17m12-17v17m12-17v17m12-17v17m12-17v17m12-17v17m12-17v17" stroke="#89a89a" stroke-width="2"/>
+    <path d="M17 93V234Q17 247 26 247" stroke="#f2faf6" fill="none" stroke-width="3"/>
+    <rect x="15" y="100" width="136" height="102" rx="3" fill="#f9f4df" stroke="#93754c" stroke-width="1.7"/>
+    <path d="M15 100H151V137H15Z" fill="#ebc66f" stroke="none"/>
+    <text x="83" y="128" font-size="23" font-weight="700" text-anchor="middle" stroke="none">Forsythia</text>
+  </g>
+</defs>
+<g id="extract" transform="translate(45 20)">
+  <use href="#bottle"/>
+  <text x="83" y="172" font-size="21" font-weight="700" text-anchor="middle">Plant extract</text>
+  <path d="M24 180H143" stroke="#a64327" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g id="fragrance" transform="translate(297 20)">
+  <use href="#bottle"/>
+  <text x="83" y="172" font-size="21" font-weight="700" text-anchor="middle">Fragrance</text>
+  <path d="M36 180H130" stroke="#a64327" stroke-width="3" stroke-linecap="round"/>
+</g>
+<path d="M18 279H490" stroke="#8c9d91" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,21 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
-  <rect width="1200" height="680" rx="28" fill="#f8fafb"/>
-  <g fill="#fff" stroke="#c3d0d9" stroke-width="3">
-    <rect x="72" y="130" width="300" height="390" rx="15"/><rect x="450" y="130" width="300" height="390" rx="15"/><rect x="828" y="130" width="300" height="390" rx="15"/>
-  </g>
-  <g fill="#0b7285" font-family="Arial, sans-serif" text-anchor="middle" font-weight="700">
-    <text x="222" y="195" font-size="25">primary papers</text><text x="600" y="195" font-size="25">memoir</text><text x="978" y="195" font-size="25">later history</text>
-  </g>
-  <g stroke="#d45d4c" stroke-width="5" stroke-linecap="round">
-    <path d="M125 250 H319 M125 283 H290 M125 316 H310 M125 349 H270"/>
-    <path d="M503 250 H697 M503 283 H668 M503 316 H688 M503 349 H648"/>
-    <path d="M881 250 H1075 M881 283 H1046 M881 316 H1066 M881 349 H1026"/>
-  </g>
-  <g fill="#536575" font-family="Arial, sans-serif" text-anchor="middle" font-size="19">
-    <text x="222" y="420">what was published?</text><text x="222" y="453">what did the data show?</text>
-    <text x="600" y="420">whose viewpoint?</text><text x="600" y="453">what is interpretation?</text>
-    <text x="978" y="420">what can be verified?</text><text x="978" y="453">what remains uncertain?</text>
-  </g>
-  <path d="M375 325 H447 M429 308 L447 325 L429 342 M753 325 H825 M807 308 L825 325 L807 342" stroke="#778b9a" stroke-width="4" fill="none" stroke-linejoin="round"/>
-  <text x="600" y="595" fill="#607282" font-family="Arial, sans-serif" text-anchor="middle" font-size="18">Original reading framework · no book cover or archival facsimile</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" role="img" aria-labelledby="title description">
+<title id="title">Three sources for the history of DNA structure</title>
+<desc id="description">A paper represents primary evidence, a book represents a participant memoir, and a folder and magnifier represent later history.</desc>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, sans-serif">
+<g id="account-0"><g transform="translate(104 56)"><path d="M0 0 H70 L97 27 V124 H0Z M70 0 V27 H97" stroke="#28506B" fill="#EDF4F7" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M15 22 H55 M15 74 H80 M15 87 H80 M15 100 H65" stroke="#28506B" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /><path d="M15 39 H81 M15 52 H74" stroke="#076DAD" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g><text x="155" y="226" text-anchor="middle" font-size="29" font-weight="700" fill="#223744">Primary papers</text><text x="155" y="263" text-anchor="middle" font-size="20" font-weight="400" fill="#486372">Published evidence</text></g><g id="account-1"><g transform="translate(397 65)"><path d="M7 5 Q7 0 22 0 H104 V115 H23 Q4 115 4 102 V16 Q4 8 7 5 Z" stroke="#28506B" fill="#D5E9E4" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M22 0 V93 M4 101 Q8 93 23 93 H104 M13 105 H90" stroke="#28506B" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><rect x="34" y="24" width="55" height="29" rx="3" fill="#F5F9F8" stroke="#12665F" stroke-width="2.6"/><path d="M43 34 H78 M43 42 H72" stroke="#12665F" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g><text x="450" y="226" text-anchor="middle" font-size="29" font-weight="700" fill="#223744">Memoir</text><text x="450" y="263" text-anchor="middle" font-size="20" font-weight="400" fill="#486372">A participant&#8217;s perspective</text></g><g id="account-2"><g transform="translate(680 63) scale(.91)"><path d="M6 22 H39 L49 32 H112 L105 113 H6Z" stroke="#875300" fill="#FFF0C9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(45 0)"><path d="M0 0 H70 L97 27 V124 H0Z M70 0 V27 H97" stroke="#28506B" fill="#EDF4F7" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M15 22 H55 M15 74 H80 M15 87 H80 M15 100 H65" stroke="#28506B" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /><path d="M15 39 H81 M15 52 H74" stroke="#076DAD" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g><path d="M6 62 H117 L108 120 H6Z" stroke="#875300" fill="#F7D58D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="107" cy="86" rx="16" ry="16" stroke="#28506B" stroke-width="4" fill="#ECF4F6"/><path d="M118 98 L139 120" stroke="#28506B" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></g><text x="745" y="226" text-anchor="middle" font-size="29" font-weight="700" fill="#223744">Later history</text><text x="745" y="263" text-anchor="middle" font-size="20" font-weight="400" fill="#486372">Cross-checks the records</text></g><path d="M298 62 V269 M601 62 V269" stroke="#BCD0DA" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
 </svg>

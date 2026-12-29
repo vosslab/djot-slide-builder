@@ -1,26 +1,60 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1057" height="406" viewBox="34 90 1057 406" role="img" aria-labelledby="title desc">
-  <title id="title">Mitochondrial and chloroplast endosymbiosis</title>
-  <desc id="desc">An ancestral host acquires an aerobic bacterium, then some descendants acquire a photosynthetic bacterium; both become internal organelles.</desc>
-  <defs><style>.label{font:700 26px sans-serif;fill:#17324d}.small{font:500 23px sans-serif;fill:#17324d}.host{fill:#d8e9e8;stroke:#397d80;stroke-width:9}.mito{fill:#db9852;stroke:#a76435;stroke-width:4}.chl{fill:#7aaa63;stroke:#4e7849;stroke-width:4}.bact{fill:#80639a;stroke:#5e4777;stroke-width:4}.arrow{fill:none;stroke:#d24b43;stroke-width:10;marker-end:url(#tip)}</style><marker id="tip" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L14 7L0 14Z" fill="#d24b43" /></marker></defs>
-  <circle class="host" cx="165" cy="286" r="108" />
-  <ellipse class="bact" cx="246" cy="286" rx="34" ry="21" transform="rotate(-24 246 286)" />
-  <path d="M218 259C237 246 251 253 259 267M218 313C237 326 251 319 259 305" fill="none" stroke="#397d80" stroke-width="8" stroke-linecap="round" />
-  <text class="small" x="78" y="168">Aerobic bacterium</text>
-  <path d="M186 177L230 251" fill="none" stroke="#17324d" stroke-width="3" />
-  <text class="label" x="67" y="435">Ancestral host</text>
-  <path class="arrow" d="M310 286H402" />
-  <circle class="host" cx="520" cy="286" r="108" />
-  <ellipse class="mito" cx="520" cy="286" rx="45" ry="27" transform="rotate(-24 520 286)" />
-  <text class="label" x="460" y="435">Mitochondrion</text>
-  <ellipse class="chl" cx="706" cy="192" rx="34" ry="22" transform="rotate(22 706 192)" />
-  <path d="M687 162C697 154 713 154 725 166M688 222C699 231 713 229 725 217" fill="none" stroke="#397d80" stroke-width="8" stroke-linecap="round" />
-  <text class="small" x="596" y="126">Photosynthetic bacterium</text>
-  <path d="M671 142L696 166" fill="none" stroke="#17324d" stroke-width="3" />
-  <path class="arrow" d="M742 286H838" />
-  <circle class="host" cx="960" cy="286" r="108" />
-  <ellipse class="mito" cx="929" cy="278" rx="39" ry="24" transform="rotate(-24 929 278)" />
-  <ellipse class="chl" cx="997" cy="299" rx="34" ry="22" transform="rotate(20 997 299)" />
-  <text class="label" x="871" y="435">Mitochondrion</text>
-  <text class="label" x="899" y="471">Chloroplast</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="954" height="366" viewBox="0 0 954 366" role="img" aria-labelledby="title desc">
+<title id="title">One model for mitochondrial and chloroplast origins</title>
+<desc id="desc">An ancestral host grows membrane around an aerobic bacterial partner. Descendants retain mitochondria. Later in some lineages a host that already has mitochondria takes up a photosynthetic bacterium. A later descendant retains both mitochondria and chloroplasts, drawn with visible double membranes.</desc>
+<metadata>Original BIOL 301 course schematic. Historical order and bacterial ancestry are supported by the L06D notes. The uptake shapes illustrate one model.</metadata>
+<defs><marker id="arrow-197477" markerWidth="4" markerHeight="4" refX="3.4" refY="2" orient="auto"><path d="M0 0L4 2 0 4 1 2Z" fill="#197477"/></marker></defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="481" y="35" font-size="35" text-anchor="middle" fill="#183341" font-weight="700">One uptake model for organelle origins</text>
+<text x="513" y="81" font-size="25" text-anchor="middle" fill="#4a626a" font-weight="700">Later, in some lineages</text>
+<g transform="translate(80 202)">
+<path d="M-68-10C-59-56-22-72 25-62C64-54 83-29 82 13C81 56 41 70 1 65C-44 68-76 37-68-10Z" fill="#f8f0de" stroke="#a05c23" stroke-width="4"/>
+</g>
+<g transform="translate(182 204) rotate(-12) scale(.72)">
+<rect x="-21" y="-10" width="43" height="20" fill="#d2b8e1" stroke="#654686" stroke-width="3" rx="10"/><path d="M-11 1q6-8 10 0t10-1" fill="none" stroke="#654686" stroke-width="2.5"/>
+</g>
+<line x1="172" y1="169" x2="192" y2="169" stroke="#197477" stroke-width="3.4" marker-end="url(#arrow-197477)"/>
+<g transform="translate(267 202)">
+<path d="M-68-10C-59-56-22-72 25-62C61-55 77-38 80-13C70-24 39-23 29-6C21 8 32 29 52 26C64 23 72 17 82 13C81 56 41 70 1 65C-44 68-76 37-68-10Z" fill="#f8f0de" stroke="#a05c23" stroke-width="4"/>
+</g>
+<g transform="translate(322 204) rotate(-12) scale(.72)">
+<rect x="-21" y="-10" width="43" height="20" fill="#d2b8e1" stroke="#654686" stroke-width="3" rx="10"/><path d="M-11 1q6-8 10 0t10-1" fill="none" stroke="#654686" stroke-width="2.5"/>
+</g>
+<line x1="359" y1="169" x2="379" y2="169" stroke="#197477" stroke-width="3.4" marker-end="url(#arrow-197477)"/>
+<g transform="translate(454 202)">
+<path d="M-68-10C-59-56-22-72 25-62C64-54 83-29 82 13C81 56 41 70 1 65C-44 68-76 37-68-10Z" fill="#f8f0de" stroke="#a05c23" stroke-width="4"/>
+</g>
+<g transform="translate(556 204) rotate(-12) scale(.72)">
+<rect x="-21" y="-10" width="43" height="20" fill="#9bd1bc" stroke="#197477" stroke-width="3" rx="10"/><path d="M-11 1q6-8 10 0t10-1" fill="none" stroke="#197477" stroke-width="2.5"/>
+</g>
+<g transform="translate(431 220) scale(0.38)">
+<path d="M-69-20C-48-48-20-45 8-37C37-28 55-44 72-16C87 8 66 33 35 40C4 47-11 25-33 29C-66 34-89 7-69-20Z" fill="#f5c797" stroke="#a05c23" stroke-width="4"/><path d="M-61-13C-45-34-20-35 6-28C30-21 57-34 64-11C70 12 53 26 33 30C19 31 14 17 18 8C23-5 13-13 7-4C-1 8 3 24-12 21C-22 19-21 16-23 6C-25-7-37-7-39 4C-40 11-39 18-47 17C-60 15-70 1-61-13Z" fill="#fae6bf" stroke="#a05c23" stroke-width="2.8"/>
+</g>
+<line x1="546" y1="169" x2="566" y2="169" stroke="#197477" stroke-width="3.4" marker-end="url(#arrow-197477)"/>
+<g transform="translate(642 202)">
+<path d="M-68-10C-59-56-22-72 25-62C61-55 77-38 80-13C70-24 39-23 29-6C21 8 32 29 52 26C64 23 72 17 82 13C81 56 41 70 1 65C-44 68-76 37-68-10Z" fill="#f8f0de" stroke="#a05c23" stroke-width="4"/>
+</g>
+<g transform="translate(697 204) rotate(-12) scale(.72)">
+<rect x="-21" y="-10" width="43" height="20" fill="#9bd1bc" stroke="#197477" stroke-width="3" rx="10"/><path d="M-11 1q6-8 10 0t10-1" fill="none" stroke="#197477" stroke-width="2.5"/>
+</g>
+<g transform="translate(619 220) scale(0.38)">
+<path d="M-69-20C-48-48-20-45 8-37C37-28 55-44 72-16C87 8 66 33 35 40C4 47-11 25-33 29C-66 34-89 7-69-20Z" fill="#f5c797" stroke="#a05c23" stroke-width="4"/><path d="M-61-13C-45-34-20-35 6-28C30-21 57-34 64-11C70 12 53 26 33 30C19 31 14 17 18 8C23-5 13-13 7-4C-1 8 3 24-12 21C-22 19-21 16-23 6C-25-7-37-7-39 4C-40 11-39 18-47 17C-60 15-70 1-61-13Z" fill="#fae6bf" stroke="#a05c23" stroke-width="2.8"/>
+</g>
+<line x1="734" y1="169" x2="754" y2="169" stroke="#197477" stroke-width="3.4" marker-end="url(#arrow-197477)"/>
+<g transform="translate(829 202)">
+<path d="M-68-10C-59-56-22-72 25-62C64-54 83-29 82 13C81 56 41 70 1 65C-44 68-76 37-68-10Z" fill="#f8f0de" stroke="#a05c23" stroke-width="4"/>
+</g>
+<g transform="translate(806 220) scale(0.38)">
+<path d="M-69-20C-48-48-20-45 8-37C37-28 55-44 72-16C87 8 66 33 35 40C4 47-11 25-33 29C-66 34-89 7-69-20Z" fill="#f5c797" stroke="#a05c23" stroke-width="4"/><path d="M-61-13C-45-34-20-35 6-28C30-21 57-34 64-11C70 12 53 26 33 30C19 31 14 17 18 8C23-5 13-13 7-4C-1 8 3 24-12 21C-22 19-21 16-23 6C-25-7-37-7-39 4C-40 11-39 18-47 17C-60 15-70 1-61-13Z" fill="#fae6bf" stroke="#a05c23" stroke-width="2.8"/>
+</g>
+<ellipse cx="868" cy="186" rx="27" ry="16" fill="#c4e4b5" stroke="#197477" stroke-width="2.8"/><ellipse cx="868" cy="186" rx="21" ry="11" fill="#e1f1c5" stroke="#197477" stroke-width="1.8"/><path d="M855 182h9m-9 4h9m-9 4h9m7-8h9m-9 4h9m-9 4h9" fill="none" stroke="#197477" stroke-width="1.6"/>
+<text x="90" y="311" font-size="24" text-anchor="middle" fill="#183341" font-weight="700">Ancestral</text>
+<text x="90" y="340" font-size="24" text-anchor="middle" fill="#183341" font-weight="700">host</text>
+<text x="272" y="311" font-size="22" text-anchor="middle" fill="#183341" font-weight="700">Aerobic bacterium</text>
+<text x="272" y="340" font-size="24" text-anchor="middle" fill="#183341" font-weight="700">engulfed</text>
+<text x="460" y="311" font-size="24" text-anchor="middle" fill="#183341" font-weight="700">Mitochondrion</text>
+<text x="648" y="311" font-size="23" text-anchor="middle" fill="#183341" font-weight="700">Photosynthetic</text>
+<text x="648" y="340" font-size="22" text-anchor="middle" fill="#183341" font-weight="700">bacterium engulfed</text>
+<text x="835" y="311" font-size="24" text-anchor="middle" fill="#183341" font-weight="700">Mitochondrion</text>
+<text x="835" y="340" font-size="24" text-anchor="middle" fill="#183341" font-weight="700">+ chloroplast</text>
+</g>
 </svg>

@@ -1,1 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1074" height="194" viewBox="73 203 1074 194"><title>Screening followed by clinical evaluation</title><circle cx="170" cy="300" r="83" fill="white" stroke="#168c91" stroke-width="7"/><text x="170" y="290" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#18324b" text-anchor="middle">No symptoms</text><text x="170" y="325" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#718493" text-anchor="middle">eligible setting</text><line x1="260" y1="300" x2="365" y2="300" stroke="#718493" stroke-width="6" stroke-linecap="round"/><path d="M 355 289 l16 11 -16 11" fill="none" stroke="#718493" stroke-width="5"/><circle cx="465" cy="300" r="83" fill="white" stroke="#3978a8" stroke-width="7"/><text x="465" y="290" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#18324b" text-anchor="middle">Screening</text><text x="465" y="325" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#718493" text-anchor="middle">test result</text><line x1="555" y1="300" x2="660" y2="300" stroke="#718493" stroke-width="6" stroke-linecap="round"/><path d="M 650 289 l16 11 -16 11" fill="none" stroke="#718493" stroke-width="5"/><circle cx="760" cy="300" r="83" fill="white" stroke="#df9a37" stroke-width="7"/><text x="760" y="290" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#18324b" text-anchor="middle">Abnormal result</text><text x="760" y="325" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#718493" text-anchor="middle">needs follow-up</text><line x1="850" y1="300" x2="955" y2="300" stroke="#718493" stroke-width="6" stroke-linecap="round"/><path d="M 945 289 l16 11 -16 11" fill="none" stroke="#718493" stroke-width="5"/><circle cx="1050" cy="300" r="83" fill="white" stroke="#c85b55" stroke-width="7"/><text x="1050" y="290" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#18324b" text-anchor="middle">Evaluation</text><text x="1050" y="325" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#718493" text-anchor="middle">not a diagnosis</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="156" viewBox="0 0 770 156" role="img" aria-labelledby="title desc">
+  <title id="title">Screening followed by clinical evaluation</title>
+  <desc id="desc">Four steps trace screening in eligible people without symptoms. If a screening test gives an abnormal result, diagnostic evaluation checks for disease.</desc>
+  <g font-family="'Atkinson Hyperlegible Next', Arial, sans-serif" fill="#17324A">
+    <g>
+      <rect x="12" y="13" width="164" height="130" rx="19" fill="#E2F1EF" stroke="#168C91" stroke-width="2.6"/>
+      <text x="94" y="51" text-anchor="middle" font-size="25" font-weight="700" fill="#17324A">No</text>
+      <text x="94" y="78" text-anchor="middle" font-size="25" font-weight="700" fill="#17324A">symptoms</text>
+      <text x="94" y="115" text-anchor="middle" font-size="19" font-weight="400" fill="#42596A">Eligible people</text>
+    </g>
+    <g>
+      <rect x="206" y="13" width="164" height="130" rx="19" fill="#E6EEF5" stroke="#3978A8" stroke-width="2.6"/>
+      <text x="288" y="51" text-anchor="middle" font-size="25" font-weight="700" fill="#17324A">Screening</text>
+      <text x="288" y="78" text-anchor="middle" font-size="25" font-weight="700" fill="#17324A">test</text>
+      <text x="288" y="115" text-anchor="middle" font-size="19" font-weight="400" fill="#42596A">Gives a result</text>
+    </g>
+    <g>
+      <rect x="400" y="13" width="164" height="130" rx="19" fill="#FFF0D4" stroke="#A56723" stroke-width="2.6"/>
+      <text x="482" y="51" text-anchor="middle" font-size="25" font-weight="700" fill="#17324A">If result is</text>
+      <text x="482" y="78" text-anchor="middle" font-size="25" font-weight="700" fill="#17324A">abnormal</text>
+      <text x="482" y="115" text-anchor="middle" font-size="19" font-weight="400" fill="#42596A">Needs follow-up</text>
+    </g>
+    <g>
+      <rect x="594" y="13" width="164" height="130" rx="19" fill="#F7E7E3" stroke="#A84C45" stroke-width="2.6"/>
+      <text x="676" y="51" text-anchor="middle" font-size="25" font-weight="700" fill="#17324A">Diagnostic</text>
+      <text x="676" y="78" text-anchor="middle" font-size="25" font-weight="700" fill="#17324A">evaluation</text>
+      <text x="676" y="115" text-anchor="middle" font-size="19" font-weight="400" fill="#42596A">Checks for cancer</text>
+    </g>
+    <path d="M182 77H201m-7-7 7 7-7 7" fill="none" stroke="#42596A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M376 77H395m-7-7 7 7-7 7" fill="none" stroke="#42596A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M570 77H589m-7-7 7 7-7 7" fill="none" stroke="#42596A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

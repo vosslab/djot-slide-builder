@@ -1,1 +1,403 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="802" height="711" viewBox="99 2 802 711"><defs><radialGradient id="glow"><stop stop-color="#fff197" stop-opacity=".77"/><stop offset="1" stop-color="#cce974" stop-opacity="0"/></radialGradient><linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#8da95b"/><stop offset="1" stop-color="#274734"/></linearGradient><filter id="soft"><feGaussianBlur stdDeviation="20"/></filter></defs><ellipse cx="500" cy="338" rx="370" ry="300" fill="url(#glow)" filter="url(#soft)"/><g fill="url(#leaf)" stroke="#b9d27d" stroke-width="5" stroke-linejoin="round"><path d="M494 541 C485 445 490 329 475 194" fill="none" stroke="#d6d791" stroke-width="17"/><path d="M493 465 C412 432 318 432 234 472 C269 394 354 355 421 369 C462 378 485 411 493 465Z"/><path d="M487 407 C555 351 650 330 746 354 C708 280 616 251 547 280 C510 296 488 340 487 407Z"/><path d="M482 335 C402 298 342 229 326 151 C408 159 474 201 496 260 C507 288 500 314 482 335Z"/><path d="M479 273 C495 195 559 134 642 112 C640 192 602 253 541 279 C514 291 493 285 479 273Z"/><path d="M471 208 C425 151 407 91 421 37 C480 75 512 125 508 172 C506 194 491 207 471 208Z"/><path d="M492 501 C555 450 642 431 730 453 C686 518 615 552 551 546 C522 543 503 525 492 501Z"/><path d="M488 538 C522 583 543 623 542 672 M491 538 C467 586 446 621 412 657 M494 545 C487 613 482 656 471 699 M490 546 C448 578 418 600 383 618 M497 550 C537 580 572 603 611 618" fill="none" stroke="#c6d875" stroke-width="8" stroke-linecap="round"/></g><g fill="none" stroke="#d6dc9a" stroke-width="3" opacity=".85"><path d="M493 465 Q376 420 256 462 M493 465 Q396 396 296 418 M487 407 Q622 342 716 350 M487 407 Q585 300 665 292 M482 335 Q397 226 345 176 M482 335 Q465 245 406 202 M479 273 Q535 170 622 126 M479 273 Q576 208 626 154 M471 208 Q450 116 432 67 M492 501 Q620 451 705 453"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="650" height="634" viewBox="0 0 650 634" role="img" aria-labelledby="title desc">
+  <title id="title">Luciferase tobacco plant</title>
+  <desc id="desc">A flowering tobacco shoot with broad, veined leaves partly clasping the stem. A branched cluster of pale pink, five-lobed tubular flowers crowns the plant. A yellow-green glow around the leaves represents bioluminescence.</desc>
+  <defs>
+    <radialGradient id="growth-light">
+      <stop stop-color="#c6ec60" stop-opacity=".52"/>
+      <stop offset=".53" stop-color="#b5dc59" stop-opacity=".27"/>
+      <stop offset=".81" stop-color="#c7e781" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#d6ef9d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leaf-light" cx=".44" cy=".43" r=".59">
+      <stop stop-color="#dff89c" stop-opacity=".78"/>
+      <stop offset=".54" stop-color="#d0ef76" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#cbe77b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stem-light">
+      <stop stop-color="#5b7a3f"/>
+      <stop offset=".3" stop-color="#a5ba67"/>
+      <stop offset=".57" stop-color="#788e49"/>
+      <stop offset="1" stop-color="#38593c"/>
+    </linearGradient>
+    <linearGradient id="shade-blade" x1=".07" y1=".05" x2=".92" y2="1">
+      <stop stop-color="#a4b661"/>
+      <stop offset=".38" stop-color="#668c52"/>
+      <stop offset=".76" stop-color="#436a48"/>
+      <stop offset="1" stop-color="#2c533c"/>
+    </linearGradient>
+    <linearGradient id="jade-blade" x1=".14" y1=".01" x2=".83" y2=".93">
+      <stop stop-color="#9ab15f"/>
+      <stop offset=".32" stop-color="#709751"/>
+      <stop offset=".7" stop-color="#517f48"/>
+      <stop offset="1" stop-color="#355e41"/>
+    </linearGradient>
+    <linearGradient id="under-blade" x1=".46" y1="0" x2=".57" y2="1">
+      <stop stop-color="#ced195"/>
+      <stop offset=".41" stop-color="#9eaf72"/>
+      <stop offset="1" stop-color="#69885a"/>
+    </linearGradient>
+    <linearGradient id="lower-left-light" x1=".1" y1=".24" x2=".87" y2=".82">
+      <stop stop-color="#98b568"/>
+      <stop offset=".36" stop-color="#7da659"/>
+      <stop offset=".7" stop-color="#658c4c"/>
+      <stop offset="1" stop-color="#3b6844"/>
+    </linearGradient>
+    <linearGradient id="right-light" x1=".09" y1=".28" x2=".9" y2=".86">
+      <stop stop-color="#4b7646"/>
+      <stop offset=".22" stop-color="#83a753"/>
+      <stop offset=".57" stop-color="#aec16d"/>
+      <stop offset=".81" stop-color="#88a556"/>
+      <stop offset="1" stop-color="#527a46"/>
+    </linearGradient>
+    <linearGradient id="lime-blade" x1=".24" y1=".13" x2=".78" y2=".84">
+      <stop stop-color="#b9d477"/>
+      <stop offset=".28" stop-color="#a4c465"/>
+      <stop offset=".62" stop-color="#76a254"/>
+      <stop offset="1" stop-color="#4b7b48"/>
+    </linearGradient>
+    <linearGradient id="fold" x1=".32" y1=".15" x2=".72" y2=".91">
+      <stop stop-color="#9fb870"/>
+      <stop offset=".5" stop-color="#6b9257"/>
+      <stop offset="1" stop-color="#406e49"/>
+    </linearGradient>
+    <linearGradient id="rib-light" x1="1" y1="0" x2="0" y2=".75">
+      <stop stop-color="#d5dea3"/>
+      <stop offset=".65" stop-color="#b6cb7d"/>
+      <stop offset="1" stop-color="#86ad64"/>
+    </linearGradient>
+    <linearGradient id="rose-tube" x1=".37" y1="1" x2=".56" y2="0">
+      <stop stop-color="#a1aa69"/>
+      <stop offset=".25" stop-color="#d6d4a4"/>
+      <stop offset=".58" stop-color="#f0e9cf"/>
+      <stop offset="1" stop-color="#e5adb9"/>
+    </linearGradient>
+    <linearGradient id="rose-limb" x1=".25" y1="0" x2=".77" y2="1">
+      <stop stop-color="#f8dce2"/>
+      <stop offset=".44" stop-color="#edbccb"/>
+      <stop offset="1" stop-color="#d994ae"/>
+    </linearGradient>
+    <radialGradient id="rose-throat" cx=".47" cy=".58" r=".64">
+      <stop stop-color="#968960"/>
+      <stop offset=".25" stop-color="#c1ae81"/>
+      <stop offset=".55" stop-color="#f5edcf"/>
+      <stop offset="1" stop-color="#ffe5e3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="calyx-green" x1="0" y1=".29" x2="1" y2=".7">
+      <stop stop-color="#a2b963"/>
+      <stop offset=".51" stop-color="#829958"/>
+      <stop offset="1" stop-color="#4a7446"/>
+    </linearGradient>
+    <g id="pointed-bud" stroke-linejoin="round">
+      <path d="M-4 2 C-6 -6 -6 -16 -8 -24 C-10 -35 -6 -44 -3 -46
+               C-1 -48 1 -45 3 -43 C8 -37 8 -28 6 -22 C4 -13 4 -6 3 2Z"
+            fill="url(#rose-tube)" stroke="#9b876f" stroke-width="1"/>
+      <path d="M-3 -16 C0 -28 -2 -38 -3 -44 M3 -23 C6 -29 5 -36 3 -40"
+            fill="none" stroke="#b49288" stroke-width=".75" opacity=".73"/>
+      <path d="M0 5 C-4 3 -6 -1 -7 -7 L-8 -19 L-3 -13 L0 -22
+               C2 -18 3 -15 3 -10 L7 -16 L6 -5 C5 0 3 4 0 5Z"
+            fill="url(#calyx-green)" stroke="#506c44" stroke-width=".9"/>
+      <path d="M-1 1 C-3 -3 -2 -10 0 -16 M3 0 Q5 -5 5 -10"
+            fill="none" stroke="#b5c682" stroke-width=".85"/>
+    </g>
+    <g id="tubular-calyx" stroke-linejoin="round">
+      <path d="M0 4 C-4 4 -7 0 -7 -5 L-8 -14 L-10 -22 L-4 -17
+               L-3 -26 L1 -18 L5 -24 L6 -16 L10 -19 L8 -6 C7 0 4 4 0 4Z"
+            fill="url(#calyx-green)" stroke="#49643f" stroke-width="1.2"/>
+      <path d="M-3 0 C-5 -7 -5 -12 -5 -17 M1 1 C2 -7 0 -13 0 -18 M4 0 Q7 -7 7 -13"
+            fill="none" stroke="#b7c886" stroke-width=".85" opacity=".82"/>
+    </g>
+    <g id="face-corolla" stroke-linejoin="round">
+      <path d="M-2 -27 C3 -24 8 -20 12 -12 C16 -13 22 -14 28 -17
+               C28 -11 29 -4 21 4 C24 8 26 14 26 21 C19 19 11 20 4 14
+               C0 21 -8 25 -14 28 C-16 22 -17 17 -15 9 C-23 9 -28 5 -33 0
+               C-28 -3 -26 -8 -19 -11 C-15 -12 -10 -11 -7 -11
+               C-8 -17 -5 -22 -2 -27Z"
+            fill="url(#rose-limb)" stroke="#9b627e" stroke-width="1.4"/>
+      <path d="M-1 0 C-6 -8 -6 -15 -2 -23 C-1 -16 6 -14 6 -8Z
+               M3 0 Q12 -11 24 -13 Q24 -6 15 -1Z
+               M4 3 Q18 4 22 17 Q13 16 8 12Z
+               M-3 5 C-1 13 -8 21 -13 24 Q-14 15 -9 8Z
+               M-7 3 Q-20 8 -29 0 Q-22 -7 -16 -7Z"
+            fill="#fff0eb" opacity=".39"/>
+      <path d="M-2 -19 Q1 -12 1 -4 M20 -10 Q12 -7 6 0
+               M18 14 Q12 9 6 5 M-11 19 Q-7 11 -4 7 M-22 -1 Q-13 -3 -7 0"
+            fill="none" stroke="#b76e91" stroke-width=".8" opacity=".64"/>
+      <ellipse cx="-.9" cy="2" rx="13" ry="11" fill="url(#rose-throat)"/>
+      <path d="M-2 4 L-5 1 M0 4 L2 0 M1 5 L5 3 M-1 5 L-2 8"
+            fill="none" stroke="#fffae2" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M-5 1 l-1 -1 M2 0 l1 -1 M5 3 h1 M-2 8 v1"
+            fill="none" stroke="#7f714f" stroke-width="1.35" stroke-linecap="round"/>
+      <path d="M-5 -19 Q-3 -24 -2 -25 M-27 -1 Q-23 -6 -19 -8 M17 -12 Q24 -13 27 -15"
+            fill="none" stroke="#fff4f1" stroke-width="1.05" opacity=".72" stroke-linecap="round"/>
+    </g>
+    <style>
+      .blade { stroke:#405f43; stroke-width:1.45; stroke-linejoin:round }
+      .secondary,.tertiary,.edge,.branch-shade,.branch-light { fill:none; stroke-linecap:round; stroke-linejoin:round }
+      .secondary { stroke:#c8d695; stroke-width:1.35; opacity:.67 }
+      .tertiary { stroke:#d1db9f; stroke-width:.7; opacity:.42 }
+      .edge { stroke:#d6deb0; stroke-width:1.05; opacity:.64 }
+      .branch-shade { stroke:#526d44 }
+      .branch-light { stroke:#a6b775 }
+    </style>
+  </defs>
+
+  <g id="bioluminescence">
+    <ellipse cx="266" cy="384" rx="260" ry="206" fill="url(#growth-light)"/>
+    <ellipse cx="423" cy="435" rx="191" ry="167" fill="url(#growth-light)" opacity=".54"/>
+  </g>
+
+  <g id="rear-foliage">
+    <g id="mid-right-upturned-leaf">
+      <path class="blade" fill="url(#shade-blade)" d="M326 313 C370 310 381 291 416 272
+        C448 254 467 260 494 258 C518 257 538 264 566 270 C539 277 513 291 485 300
+        C451 310 419 301 385 313 C365 320 344 315 328 325 Q321 330 324 320Z"/>
+      <path class="blade" fill="url(#under-blade)" d="M326 318 C379 302 413 287 451 279
+        C496 270 527 279 566 270 C544 277 520 292 493 301 C469 308 447 305 431 305
+        C397 303 373 318 344 322 C334 324 327 328 326 334 C324 333 324 330 324 326Z"/>
+      <path class="secondary" d="M326 326 C363 311 413 287 452 279 Q488 273 531 275
+        M375 307 Q394 312 406 307 M400 297 Q419 306 435 302 M429 287 Q451 299 472 301
+        M461 277 Q487 290 504 293 M497 275 Q516 282 531 281"/>
+      <path class="edge" d="M458 302 C491 307 521 289 544 280 M406 278 C432 264 448 262 466 261"/>
+    </g>
+    <g id="lower-left-leaf">
+      <path class="blade" fill="url(#lower-left-light)" d="M314 468 C304 473 291 469 268 476
+        C236 485 215 504 181 511 C147 517 129 509 110 506 C80 501 63 484 32 474
+        C62 475 83 458 108 450 C135 441 151 437 172 439 C200 432 221 433 239 438
+        C266 440 296 457 315 462 Q319 465 314 468Z"/>
+      <path fill="url(#shade-blade)" d="M314 464 C285 451 269 451 250 447 C213 439 193 442 166 446
+        C112 450 74 476 33 474 C70 483 82 502 112 505 C141 510 157 516 181 510
+        C222 501 239 484 269 475 Q300 466 314 468Z" opacity=".83"/>
+      <path fill="url(#fold)" d="M34 475 Q70 476 106 489 Q135 498 165 499
+        C199 504 215 491 237 486 C212 501 197 508 181 511 C153 516 134 511 110 506
+        C80 501 63 484 34 475Z"/>
+      <path class="tertiary" d="M98 472 Q90 467 85 465 M139 462 Q127 454 117 453
+        M169 454 Q151 448 142 446 M214 450 Q197 439 190 439 M229 452 Q218 445 209 442
+        M146 488 Q136 490 129 490 M180 482 Q162 487 154 495 M209 480 Q195 484 187 489
+        M248 469 Q236 480 221 487"/>
+      <path class="secondary" d="M286 458 Q257 448 238 444 M252 451 Q225 444 212 439
+        M222 450 Q192 441 174 442 M187 452 Q163 443 149 445 M150 459 Q126 449 109 454
+        M118 468 Q97 464 83 467 M286 459 Q267 472 253 478 M250 452 Q221 469 201 482
+        M217 450 Q191 474 172 487 M183 453 Q159 476 142 485 M149 460 Q126 478 113 481
+        M113 469 Q96 480 83 477"/>
+      <path fill="url(#rib-light)" d="M314 468 C294 462 270 456 244 453 C210 448 183 454 151 460
+        C103 471 79 479 36 474 C76 476 101 469 150 457 C200 445 224 445 246 448
+        C284 452 305 459 316 462Z"/>
+      <path class="edge" d="M51 473 C75 467 88 458 105 453 M113 507 Q139 512 161 512"/>
+    </g>
+    <g id="upper-left-leaf">
+      <path class="blade" fill="url(#jade-blade)" d="M328 258 C306 254 294 248 269 249
+        C241 248 223 239 207 223 C192 209 180 191 156 180 C179 181 195 179 221 186
+        C241 190 261 202 275 217 C292 233 311 244 328 249 C330 252 330 256 328 258Z"/>
+      <path fill="url(#shade-blade)" d="M157 180 C198 190 219 200 251 222 C278 241 309 243 329 253
+        L328 258 C306 254 294 248 269 249 C241 248 223 239 207 223 C191 208 183 193 157 180Z"/>
+      <path class="secondary" d="M328 254 Q291 244 252 223 Q203 192 162 181
+        M298 244 Q279 245 261 243 M277 236 Q255 236 238 230 M258 227 Q233 222 220 218
+        M239 215 Q220 189 204 188 M259 227 Q250 211 237 201 M284 239 Q277 229 269 222
+        M222 205 Q208 208 198 203"/>
+      <path class="edge" d="M176 181 Q214 180 237 194 M206 223 Q227 245 255 247"/>
+    </g>
+    <g id="upper-right-leaf">
+      <path class="blade" fill="url(#shade-blade)" d="M328 224 C348 213 361 199 382 195 C411 187 438 197 468 194
+        C447 204 435 216 408 223 C387 229 356 219 334 232 Q325 233 328 224Z"/>
+      <path fill="url(#fold)" d="M331 229 C354 219 373 210 390 208 C418 205 447 201 468 194
+        C447 204 435 216 408 223 C388 229 357 219 334 232Z"/>
+      <path class="secondary" d="M335 228 Q360 217 389 209 Q428 205 462 196
+        M356 220 Q368 204 381 200 M377 212 Q389 200 405 197 M399 207 Q409 215 421 215 M424 204 Q434 208 445 203"/>
+    </g>
+  </g>
+
+  <g id="shoot">
+    <path d="M302 600 C307 575 304 547 305 515 C306 453 318 416 317 359
+      C316 311 324 276 324 236 C323 205 329 161 337 132 L342 131
+      C336 171 332 207 334 238 C334 279 327 313 328 359 C329 417 317 471 316 515
+      C315 551 318 578 315 601 Q309 606 302 600Z"
+      fill="url(#stem-light)" stroke="#4c6740" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M306 598 C311 565 306 539 310 508 C313 464 322 405 322 365 C320 316 330 282 328 245"
+      fill="none" stroke="#b6c57d" stroke-width="1.6" opacity=".72" stroke-linecap="round"/>
+    <path d="M304 598 Q310 593 316 599 Q309 605 304 598Z" fill="#a9b77c" stroke="#576d46" stroke-width=".85"/>
+    <path d="M325 321 Q332 315 338 314 Q333 322 327 323 L326 334 Q323 331 324 327Z"
+      fill="url(#fold)" stroke="#526f48" stroke-width=".9" stroke-linejoin="round"/>
+    <path d="M310 518 Q315 509 315 502 M316 476 Q321 457 322 448 M321 394 Q324 377 324 369
+      M324 330 Q325 316 330 308 M327 260 Q330 245 331 236"
+      fill="none" stroke="#456741" stroke-width="1.15" stroke-linecap="round" opacity=".7"/>
+  </g>
+
+  <g id="flower-cluster">
+    <g class="branch-shade" stroke-width="4.5">
+      <path d="M331 225 C333 204 334 184 337 168 C339 149 339 124 338 94"/>
+      <path d="M331 198 C320 184 307 170 293 149 C281 132 268 125 251 122"/>
+      <path d="M337 176 C352 153 370 139 386 127 C397 119 409 119 421 118"/>
+      <path d="M340 152 C349 137 365 117 372 96"/>
+    </g>
+    <g class="branch-light" stroke-width="1.9">
+      <path d="M330 224 C332 203 333 183 335 168 C338 147 338 124 337 98"/>
+      <path d="M331 196 C318 181 305 169 291 148 C278 130 267 126 251 121"/>
+      <path d="M338 172 C352 152 370 138 385 126 C398 118 407 118 419 117"/>
+      <path d="M341 150 Q362 123 370 98"/>
+    </g>
+    <g class="branch-shade" stroke-width="2.6">
+      <path d="M289 146 Q271 146 260 145 Q251 144 244 140 M290 148 Q281 130 276 112"/>
+      <path d="M337 169 Q324 154 317 136 Q316 130 309 126 M339 133 Q350 119 355 103"/>
+      <path d="M369 143 Q365 132 367 122 M384 128 Q402 130 410 148"/>
+      <path d="M397 121 Q423 111 431 84 M369 106 Q377 100 387 94"/>
+    </g>
+    <g class="branch-light" stroke-width=".9">
+      <path d="M288 145 Q258 146 246 140 M288 143 Q282 131 276 113
+        M336 167 Q321 147 318 135 Q317 130 312 127 M340 132 Q350 118 354 105
+        M368 141 Q364 131 367 122 M386 128 Q403 132 409 146
+        M399 120 Q423 109 431 84 M370 106 Q377 100 386 95"/>
+    </g>
+    <g id="panicle-bracts" fill="url(#calyx-green)" stroke="#688352" stroke-width=".75" stroke-linejoin="round">
+      <path d="M310 169 Q294 165 285 155 Q297 154 312 169Z"/>
+      <path d="M330 195 Q319 183 318 173 Q329 174 332 196Z"/>
+      <path d="M349 156 Q346 144 352 134 Q358 144 349 156Z"/>
+      <path d="M379 133 Q373 126 375 116 Q382 122 379 133Z"/>
+      <path d="M333 186 Q345 176 361 176 Q357 183 343 187 L332 192Z"/>
+    </g>
+
+    <g id="buds">
+      <use xlink:href="#pointed-bud" transform="translate(244 140) rotate(-61) scale(.72)"/>
+      <use xlink:href="#pointed-bud" transform="translate(276 112) rotate(-67) scale(.74)"/>
+      <use xlink:href="#pointed-bud" transform="translate(337 98) rotate(4) scale(.92)"/>
+      <use xlink:href="#pointed-bud" transform="translate(355 105) rotate(19) scale(.52)"/>
+      <use xlink:href="#pointed-bud" transform="translate(367 122) rotate(-20) scale(.56)"/>
+      <use xlink:href="#pointed-bud" transform="translate(387 94) rotate(35) scale(.58)"/>
+      <use xlink:href="#pointed-bud" transform="translate(431 84) rotate(32) scale(.68)"/>
+      <use xlink:href="#pointed-bud" transform="translate(410 147) rotate(143) scale(.63)"/>
+    </g>
+
+    <g id="left-three-quarter-flower" transform="translate(252 123) rotate(-64) scale(.87 .9)">
+      <path d="M-5 1 C-5 -13 -6 -26 -8 -38 C-11 -50 -13 -57 -16 -61
+        C-14 -66 -6 -68 2 -67 C10 -67 17 -64 19 -59
+        C11 -51 9 -45 6 -34 C4 -22 5 -13 4 1Z"
+        fill="url(#rose-tube)" stroke="#a28d7f" stroke-width="1.1"/>
+      <path d="M-1 -8 C-3 -33 -3 -45 -12 -60 M2 -9 Q1 -43 9 -59"
+        fill="none" stroke="#fff0d8" stroke-width="1.6" opacity=".9"/>
+      <use xlink:href="#tubular-calyx"/>
+      <use xlink:href="#face-corolla" transform="translate(1 -64) rotate(-10) scale(.85 .49)"/>
+    </g>
+
+    <g id="upper-side-flower" transform="translate(371 98) rotate(22) scale(.85)">
+      <path d="M-5 1 C-7 -15 -7 -26 -9 -39 C-10 -48 -13 -55 -18 -62
+        Q-6 -69 6 -65 Q16 -66 23 -61 C12 -55 9 -47 7 -37 C4 -26 5 -13 4 1Z"
+        fill="url(#rose-tube)" stroke="#a28e7e" stroke-width="1.15"/>
+      <path d="M-5 -45 Q-7 -55 -13 -60 M0 -11 Q0 -43 6 -56"
+        fill="none" stroke="#fff0d8" stroke-width="1.45" opacity=".86"/>
+      <use xlink:href="#tubular-calyx"/>
+      <path d="M-18 -62 Q-23 -65 -26 -69 Q-21 -73 -20 -77 Q-12 -77 -7 -73
+        Q-3 -78 3 -80 Q6 -77 8 -73 Q15 -76 23 -74 Q22 -69 27 -66 Q24 -61 23 -61
+        Q17 -62 11 -59 Q7 -60 1 -62 Q-6 -58 -11 -60 Q-15 -62 -18 -62Z"
+        fill="url(#rose-limb)" stroke="#9b627e" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M-22 -69 Q-10 -75 -4 -69 Q2 -75 7 -71 Q14 -73 22 -69
+        M-16 -65 Q-11 -68 -7 -66 M5 -67 Q11 -66 17 -67"
+        fill="none" stroke="#f9e8e4" stroke-width="1.7" stroke-linecap="round"/>
+    </g>
+
+    <g id="left-front-flower" transform="translate(309 128) rotate(-30)">
+      <path d="M-5 2 C-5 -7 -8 -20 -10 -31 C-12 -42 -13 -47 -15 -51
+        Q0 -58 14 -51 C9 -45 7 -36 5 -27 C5 -16 5 -8 4 2Z"
+        fill="url(#rose-tube)" stroke="#a78d7c" stroke-width="1.1"/>
+      <path d="M-1 -10 Q-2 -33 -8 -46" fill="none" stroke="#fff0d9" stroke-width="1.45"/>
+      <use xlink:href="#tubular-calyx" transform="scale(.91)"/>
+      <use xlink:href="#face-corolla" transform="translate(1 -50) rotate(13) scale(.9 .82)"/>
+    </g>
+
+    <g id="right-front-flower" transform="translate(421 118) rotate(64) scale(.92)">
+      <path d="M-5 1 C-5 -9 -7 -23 -10 -30 Q-11 -40 -13 -45 Q0 -51 15 -46
+        C10 -39 7 -28 6 -17 Q5 -8 4 1Z" fill="url(#rose-tube)" stroke="#a18c7a" stroke-width="1.1"/>
+      <path d="M-1 -11 Q-1 -30 -6 -41" fill="none" stroke="#fff0d7" stroke-width="1.5"/>
+      <use xlink:href="#tubular-calyx" transform="scale(.82)"/>
+      <use xlink:href="#face-corolla" transform="translate(1 -44) rotate(-34) scale(.85 .83)"/>
+    </g>
+  </g>
+
+  <g id="foreground-foliage">
+    <g id="right-drooping-leaf">
+      <path class="blade" fill="url(#right-light)" d="M323 416 C338 417 350 413 372 404
+        C404 391 430 392 451 394 C493 397 512 410 531 427 C556 447 578 476 610 482
+        C588 488 575 484 556 486 C528 491 502 494 468 484 C444 479 427 471 407 458
+        C378 440 357 428 332 428 C324 433 321 434 318 430 Q315 422 323 416Z"/>
+      <path fill="url(#jade-blade)" d="M321 421 C346 418 367 416 393 419 C456 426 492 451 551 467
+        C575 474 595 479 610 482 C588 488 575 484 556 486 C528 491 502 494 468 484
+        C444 479 427 471 407 458 C378 440 357 428 332 428 C324 433 321 434 318 430Z"/>
+      <path fill="url(#fold)" d="M498 482 C547 483 567 471 610 482 C588 488 575 484 556 486
+        C534 491 512 492 489 488 C474 486 462 482 450 478 Q475 483 498 482Z"/>
+      <path class="tertiary" d="M364 418 Q373 411 382 410 M394 421 Q404 407 414 405
+        M415 425 Q428 414 439 409 M443 433 Q457 425 465 415 M469 442 Q488 441 495 433
+        M385 432 Q389 439 400 446 M420 442 Q425 451 430 456 M432 450 Q443 458 451 458
+        M454 451 Q461 465 474 470 M488 462 Q495 470 504 476 M518 468 Q529 479 540 480
+        M549 476 Q562 479 569 475"/>
+      <path class="secondary" d="M346 421 Q372 411 389 404 M375 421 Q396 410 422 397
+        M400 424 Q426 409 450 401 M425 430 Q459 414 480 409 M454 439 Q484 428 505 424
+        M484 450 Q510 443 528 441 M515 461 Q538 455 550 457 M548 473 Q568 472 579 475
+        M350 422 Q373 424 388 438 M377 422 Q400 438 416 450 M402 426 Q426 445 445 463
+        M431 434 Q450 456 473 474 M459 443 Q478 467 501 480
+        M489 454 Q507 477 530 481 M521 466 Q540 480 556 482"/>
+      <path fill="url(#rib-light)" d="M320 420 C357 415 382 419 407 424 C453 433 480 449 530 465
+        C559 474 580 478 608 482 C580 480 557 477 529 468 C479 453 451 436 406 428
+        C372 421 342 424 319 428Z"/>
+      <path class="edge" d="M332 419 Q350 416 368 407 M401 397 Q427 392 449 396
+        M463 397 Q499 403 524 424 M566 460 Q589 480 604 481 M508 483 Q533 488 555 482"/>
+    </g>
+
+    <g id="left-luminous-leaf">
+      <path class="blade" fill="url(#lime-blade)" d="M328 345 C302 344 285 343 260 355
+        C229 370 204 373 178 367 C149 359 124 344 103 320 C86 302 73 286 46 274
+        C73 277 89 270 116 272 C141 268 167 271 186 275
+        C220 278 237 288 254 301 C283 321 298 338 328 335 Q335 339 328 345Z"/>
+      <path fill="url(#jade-blade)" d="M47 274 C86 279 117 293 155 307 C194 324 221 323 256 330
+        C279 334 309 338 328 335 Q335 339 328 345 C306 344 286 343 260 355
+        C229 370 204 373 178 367 C149 359 124 344 103 320 C86 302 73 286 47 274Z"/>
+      <path fill="url(#leaf-light)" d="M50 275 C75 276 93 270 117 272 C141 268 167 272 186 275
+        C221 279 237 288 254 301 C283 322 298 338 328 335 Q333 339 329 344
+        C306 343 285 344 260 355 C229 370 203 373 178 367 C149 359 123 344 103 320
+        C86 302 74 287 50 275Z"/>
+      <path fill="url(#under-blade)" d="M47 274 C72 278 89 270 116 272 C135 269 144 270 155 271
+        C131 272 117 282 99 286 C83 289 65 279 47 274Z"/>
+      <path fill="url(#fold)" d="M110 325 C135 346 163 355 193 358 C213 361 233 362 257 355
+        C229 370 204 373 178 367 C150 359 126 344 110 325Z"/>
+      <path class="tertiary" d="M105 288 Q114 285 122 281 M146 303 Q152 287 161 283
+        M175 314 Q181 301 191 294 M199 320 Q207 306 213 303 M224 325 Q234 321 240 322
+        M115 307 Q127 314 134 315 M146 325 Q159 334 165 337 M174 335 Q189 343 197 345
+        M201 341 Q220 344 229 351 M227 336 Q240 343 252 344"/>
+      <path class="secondary" d="M290 337 Q274 322 258 313 M262 333 Q241 313 220 300
+        M236 329 Q213 308 191 290 M207 325 Q183 301 166 284 M177 316 Q153 290 137 280
+        M147 305 Q126 289 110 284 M112 292 Q94 282 80 281
+        M290 339 Q271 344 257 351 M263 334 Q244 347 225 355 M236 330 Q215 343 197 351
+        M209 325 Q184 342 171 345 M178 317 Q154 332 142 328 M148 306 Q128 318 115 312
+        M118 296 Q103 300 91 294"/>
+      <path fill="url(#rib-light)" d="M331 341 C298 343 262 336 234 332 C191 326 167 316 142 307
+        C110 295 82 281 46 274 C81 279 112 292 143 304 C169 313 193 323 234 328
+        C269 333 301 338 331 334Z"/>
+      <path class="edge" d="M50 275 Q83 289 99 285 Q125 277 147 272 M164 272 Q178 273 189 276
+        M202 277 Q230 284 248 298 M131 346 Q153 360 178 366"/>
+      <path d="M332 338 C330 346 329 352 321 355 C324 348 321 345 318 342Z"
+        fill="url(#stem-light)" stroke="#55754a" stroke-width="1.05" stroke-linejoin="round"/>
+    </g>
+
+    <g id="lower-forward-leaf">
+      <path class="blade" fill="url(#shade-blade)" d="M312 510 C325 501 347 499 367 504
+        C383 507 400 518 406 532 C412 545 410 558 404 570 C397 584 396 600 398 613
+        C380 606 372 598 357 591 C339 583 333 573 327 562 C319 545 326 535 314 523
+        C307 520 304 525 302 517 Q302 512 312 510Z"/>
+      <path fill="url(#jade-blade)" d="M309 517 C339 515 357 519 373 537 C387 551 389 582 398 613
+        C380 606 372 598 357 591 C339 583 333 573 327 562 C319 545 326 535 314 523Z"/>
+      <path fill="url(#fold)" d="M361 592 C375 591 385 596 398 613 C380 606 372 598 357 591
+        C342 584 335 576 332 570 Q345 585 361 592Z"/>
+      <path class="secondary" d="M325 518 Q343 514 355 506 M341 519 Q360 516 374 510
+        M355 525 Q386 520 395 525 M366 534 Q389 531 400 539
+        M375 547 Q391 540 405 547 M382 562 Q394 554 402 559
+        M387 579 Q393 574 398 572 M327 518 Q341 525 337 537
+        M346 521 Q352 533 341 551 M360 529 Q363 550 351 563
+        M370 541 Q375 558 363 574 M379 556 Q381 575 374 583 M387 579 Q387 590 385 596"/>
+      <path class="tertiary" d="M356 517 Q371 521 382 516 M373 524 Q382 529 393 530 M384 536 Q392 538 398 540
+        M345 544 Q346 549 345 554 M362 552 Q362 561 358 569 M375 565 Q374 573 370 576"/>
+      <path fill="url(#rib-light)" d="M305 514 C331 509 353 515 373 537 C389 556 390 592 398 612
+        C386 591 385 556 370 538 C354 520 328 514 307 520Z"/>
+      <path class="edge" d="M315 511 Q343 499 366 505 M373 506 Q396 515 404 531
+        M334 576 Q344 587 359 592"/>
+      <path d="M317 514 Q310 520 304 533 Q303 526 305 518 Q308 515 317 514Z"
+        fill="url(#stem-light)" stroke="#55754a" stroke-width=".9"/>
+    </g>
+  </g>
+</svg>

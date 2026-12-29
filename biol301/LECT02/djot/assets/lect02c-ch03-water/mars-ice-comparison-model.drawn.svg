@@ -1,33 +1,146 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="456" viewBox="0 0 800 456" role="img" aria-labelledby="title desc">
-  <title id="title">Exposed ice in a Martian impact crater</title>
-  <desc id="desc">Two side-by-side schematic enlargements of the same crater show a larger bright region in October 2008 and a smaller bright region in January 2009. A lower inset compares the width of the six-meter crater to the 35-meter image field.</desc>
-  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#202e39" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="530" viewBox="0 0 800 530" role="img" aria-labelledby="title desc">
+<title id="title">Exposed ice in a Martian impact crater</title>
+<desc id="desc">Matched oblique schematics show the same impact crater on October 18, 2008 and January 14, 2009. The dark interior and sunlit rim indicate crater relief. Bright exposed ice is more extensive in October and smaller in January. The Mars locator marks the approximate latitude 43.28 degrees north. The scale inset compares a 6-meter crater diameter with a 35-meter image field. Source: NASA/JPL-Caltech/University of Arizona PIA12217.</desc>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#1c3448">
 
-    <!-- Dimensions and observation from NASA/JPL-Caltech/University of Arizona, PIA12217. Patch silhouettes are schematic. -->
-    <defs>
-      <radialGradient id="crater-floor" cx=".41" cy=".32" r=".62">
-        <stop stop-color="#946b52"/><stop offset=".72" stop-color="#7a5443"/><stop offset="1" stop-color="#b48a65"/>
-      </radialGradient>
-      <g id="crater">
-        <path d="M-134-18q-8-36 32-64 38-26 104-23 73 1 102 24 42 31 31 70-13 42-53 54-33 12-83 12-64 1-105-21-28-17-28-52Z" fill="#c7a283" stroke="#7e5944" stroke-width="3"/>
-        <path d="M-89-14q-3-30 21-42 34-20 73-19 50 2 74 19 26 19 18 44-13 40-94 43-87 6-92-45Z" fill="url(#crater-floor)" stroke="#765340" stroke-width="3"/>
-        <path d="M-123-12q4 30 38 44m162-112q22 5 38 24" fill="none" stroke="#ecceb3" stroke-width="4"/>
-      </g>
-    </defs>
-    <use href="#crater" x="198" y="174"/><use href="#crater" x="600" y="174"/>
-    <path d="M132 170q6-22 29-26 11-14 38-7 18-8 41 13l17 7q-3 15-27 21-13 16-40 16-12 5-28-4-22-4-30-20Z" fill="#fff5d9" stroke="#dab994" stroke-width="2"/>
-    <path d="M570 169q9-13 21-13 18-9 31 3l14 9q-5 9-19 9-10 12-22 6-16 1-25-14Z" fill="#fff5d9" stroke="#dab994" stroke-width="2"/>
-    <g text-anchor="middle" font-size="25" font-weight="600">
-      <text x="198" y="44">October 18, 2008</text><text x="600" y="44">January 14, 2009</text>
+<defs>
+  <linearGradient id="martian-sky" x2="0" y2="1">
+    <stop stop-color="#d7977e"/><stop offset="1" stop-color="#f0c39c"/>
+  </linearGradient>
+  <linearGradient id="martian-ground" x2=".26" y2="1">
+    <stop stop-color="#d18a62"/><stop offset=".46" stop-color="#c17650"/>
+    <stop offset="1" stop-color="#a85739"/>
+  </linearGradient>
+  <radialGradient id="martian-ejecta" cx=".46" cy=".45" r=".5" gradientTransform="translate(-.1 0) scale(1.2 1)">
+    <stop offset=".42" stop-color="#673126" stop-opacity=".48"/>
+    <stop offset="1" stop-color="#85402d" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="outer-wall" x1=".23" y1=".13" x2=".75" y2=".84">
+    <stop stop-color="#da9261"/><stop offset=".29" stop-color="#f0ad77"/>
+    <stop offset=".66" stop-color="#a65437"/><stop offset="1" stop-color="#a4583c" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="inner-wall" x1=".28" y1=".12" x2=".8" y2=".94">
+    <stop stop-color="#391f21"/><stop offset=".43" stop-color="#683a32"/>
+    <stop offset=".74" stop-color="#ba7954"/><stop offset="1" stop-color="#e3a56f"/>
+  </linearGradient>
+  <linearGradient id="mars-ice" x1=".66" y1=".14" x2=".66" y2=".96">
+    <stop stop-color="#c3c9d6"/><stop offset=".62" stop-color="#fff8e8"/>
+    <stop offset="1" stop-color="#fffdf3"/>
+  </linearGradient>
+  <radialGradient id="mars-globe" cx=".32" cy=".26" r=".72">
+    <stop stop-color="#f5b184"/><stop offset=".64" stop-color="#cc6947"/>
+    <stop offset="1" stop-color="#8d4236"/>
+  </radialGradient>
+  <linearGradient id="mars-globe-shade" x1=".2" y1=".35" x2=".85" y2="1">
+    <stop offset=".38" stop-color="#4a1f29" stop-opacity="0"/>
+    <stop offset="1" stop-color="#4a1f29" stop-opacity=".56"/>
+  </linearGradient>
+  <clipPath id="mars-edge"><circle cx="54" cy="421" r="35"/></clipPath>
+  <clipPath id="terrain-window"><rect width="367" height="256" rx="14"/></clipPath>
+  <g id="surface-stone">
+    <path d="M-7 3c4 0 12-3 18-1l4 3-5 2C2 8-3 6-7 3Z" fill="#7a3b30" opacity=".6"/>
+    <path d="M-7 3-2-3l6-1 5 4-3 4-9 1Z" fill="#eaa570"/>
+    <path d="M-7 3l7-2 9-1-3 4-9 1Z" fill="#a9573c"/>
+  </g>
+  <g id="crater-terrain" clip-path="url(#terrain-window)">
+    <rect width="367" height="76" fill="url(#martian-sky)"/>
+    <path d="M0 37 33 27l14 2 21 10 24-3 19 5 19-7 18 2 31 11 30-5 31 4 33-12 16-3 15 2 25 10 38-6v35H0Z"
+      fill="#b97564"/>
+    <path d="M0 45c32-9 35-9 55-6 14 2 30 12 59 10 34-3 53 7 74 8 26 1 39-8 70-10 21-2 29-7 44-6 20 1 34 8 65 8v207H0Z"
+      fill="url(#martian-ground)"/>
+    <g fill="#8e4836" opacity=".24">
+      <path d="M0 70c22 3 45-1 65-5 24-5 38 0 56 1-16 3-28 6-46 7-36 1-52 7-75 10Z"/>
+      <path d="M367 53c-29 0-34-8-54-6l-56 6c21 3 39 0 55 2 17 3 31 8 55 8Z"/>
+      <path d="M367 88c-22-9-40-11-65-5 17 0 32 5 41 11s17 8 24 9Z"/>
+      <path d="M0 206c29-16 55-20 88-13-30 4-57 13-88 27Z"/>
     </g>
-    <text x="400" y="274" font-size="21" text-anchor="middle">Enlarged schematic views</text>
-    <g id="scale-comparison">
-      <rect x="177" y="304" width="140" height="140" fill="#f1e3d1" stroke="#806b57" stroke-width="2"/>
-      <circle cx="247" cy="368" r="12" fill="#a17355" stroke="#72503d" stroke-width="2"/>
-      <path d="M177 321h140m-139-5v10m138-10v10m-58 43h71" fill="none" stroke="#63573f" stroke-width="2"/>
-      <text x="247" y="347" font-size="20" text-anchor="middle">35 m wide</text>
-      <text x="338" y="375" font-size="22">6 m crater</text>
-      <text x="338" y="406" font-size="19">Diameter shown to scale</text>
+    <g fill="none" stroke="#efab7a" stroke-linecap="round" opacity=".56">
+      <path d="M3 98c23-6 35-5 49-9m247-16c23-4 46-2 61 4m-42 25 18 5m-316 21 20-4m22 96 16-6m249-23 20 4"
+        stroke-width="2"/>
+      <path d="M0 168c18-7 40-10 53-10m217 71c28-1 52 4 72 12m-259-8c17-4 32-5 53-4"
+        stroke-width="3"/>
+    </g>
+    <path d="M31 174c-6-19 21-44 69-54 23-5 42-30 95-29 35 0 58 8 78 29 22 24 63 22 67 45 5 28-42 55-93 60-30 3-74 16-108 3-35-13-95-13-108-54Z"
+      fill="url(#martian-ejecta)"/>
+    <g id="impact-relief">
+      <path d="M56 173c9-15 23-26 37-37l12-14c7-12 18-22 33-25l24-10 24 1 21-4 15 5 21 3c22 4 36 17 45 33l23 25 14 11-31 6 13 18-37-2-12 14-32-1-23 13-32-8-29 8-16-11-31 1-12-13-38 1 14-13Z"
+        fill="url(#outer-wall)"/>
+      <path d="M75 149c15-11 24-18 33-30 11-14 24-19 38-23 14-4 25-5 40-4-18 4-26 6-42 14-21 3-37 20-42 36-11 0-19 5-27 7Z"
+        fill="#e9a471"/>
+      <path d="M201 89c20-5 44 1 59 11 12 7 22 22 28 35l-16-9-8-11-12-9-23-8Z"
+        fill="#d9905f"/>
+      <path d="M113 115c13-8 25-12 41-17 13-1 25-7 39-6 12 0 20 3 29 4 14 1 29 8 39 17 17 14 24 27 17 44-6 17-26 31-47 34-14 4-26 6-40 5-21 0-37-4-50-10-20-7-34-15-41-33-6-15 3-26 13-38Z"
+        fill="url(#inner-wall)"/>
+      <path d="M113 117c11-8 32-15 51-16 16-2 26-6 42-4 15 4 25 3 42 12-16-4-27-2-38 4-9 5-16 10-24 16-13 8-24 17-39 16-14 0-34-2-47 8-6-16 4-28 13-36Z"
+        fill="#49272a"/>
+      <path d="M103 150c12-12 27-10 42-10 18 0 31-6 40-16 9-9 14-12 25-15-16 13-19 26-30 35-18 16-44 3-64 19-7-4-10-8-13-13Z"
+        fill="#5a322c"/>
+      <path d="M274 128c10 16 6 27-4 38-10 12-27 21-39 24-16 4-26 5-39 6l-19-3c23-3 50-12 61-22 16-10 29-24 40-43Z"
+        fill="#d88c60"/>
+      <path d="M271 142c3 12-9 24-27 34m-88 8c11 5 30 7 46 6m19-12c16-6 30-15 36-24"
+        fill="none" stroke="#efb47a" stroke-width="2.6" stroke-linecap="round" opacity=".75"/>
+      <path d="M94 137c5 20 14 29 32 38 9 5 16 5 24 10l23 5c11 3 22 2 32 1l19-4c15-4 28-9 38-19l13-13c-2 9-9 17-17 22-8 7-16 10-24 14l-13 2-13 7-18 1-14-3-13 2-14-6-18-2-12-8-15-4-8-11-13-7 2-10Z"
+        fill="#b96b49"/>
+      <path d="M99 151c6 12 15 21 27 27l14 4 11 5 23 5 18 2 18-2 15-4c17-5 28-11 39-20"
+        fill="none" stroke="#e1a36e" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M120 185l15 6 14 2 14 6 13-2 14 3 18-1 13-7m14-2c9-3 14-7 22-12"
+        fill="none" stroke="#8c4533" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M115 115c12-7 26-13 40-16m7-2c10-1 19-6 32-5 13 1 20 4 30 4"
+        fill="none" stroke="#f2bc8c" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="m75 162 31-15m-12 33 23-9m11 24 10-9m91 13 9-5m31-9 17 5m-1-28 23 5m-20-33 13 10"
+        fill="none" stroke="#793a31" stroke-width="2.4" stroke-linecap="round" opacity=".5"/>
+    </g>
+    <g>
+      <use href="#surface-stone" transform="translate(31 112) scale(.6)"/><use href="#surface-stone" transform="translate(55 147) scale(.7)"/>
+      <use href="#surface-stone" transform="translate(78 117) scale(.45)"/><use href="#surface-stone" transform="translate(104 88) scale(.43)"/>
+      <use href="#surface-stone" transform="translate(226 73) scale(.43)"/><use href="#surface-stone" transform="translate(304 116) scale(.59)"/>
+      <use href="#surface-stone" transform="translate(329 152) scale(.9)"/><use href="#surface-stone" transform="translate(302 202) scale(.53)"/>
+      <use href="#surface-stone" transform="translate(342 221) scale(1.3)"/><use href="#surface-stone" transform="translate(254 216) scale(.47)"/>
+      <use href="#surface-stone" transform="translate(218 241) scale(.8)"/><use href="#surface-stone" transform="translate(112 209) scale(.73)"/>
+      <use href="#surface-stone" transform="translate(66 193) scale(.56)"/><use href="#surface-stone" transform="translate(38 223) scale(1.1)"/>
+      <use href="#surface-stone" transform="translate(156 226) scale(.49)"/>
     </g>
   </g>
+</defs>
+<text x="199" y="34" font-size="26" font-weight="700" text-anchor="middle" fill="#1c3448">October 18, 2008</text>
+<text x="602" y="34" font-size="26" font-weight="700" text-anchor="middle" fill="#1c3448">January 14, 2009</text>
+<use href="#crater-terrain" x="15" y="51"/><use href="#crater-terrain" x="418" y="51"/>
+<g transform="translate(15 51)" id="october-exposed-ice">
+  <path d="M122 155c2-6 9-10 15-9 7 1 10 1 15-3l8 2 11-5 7 2 7-7 8 1 9-7 9 1 12-9 10 4 11-2 6 7c0 6-2 10-5 14l9 6c0 13-14 22-26 28l-13 7-10-2-13 5-15-6-13 3-11-7-14-2-9-8Z"
+    fill="url(#mars-ice)"/>
+  <path d="M152 160l12-6 14 1 9-6 13-2m-24 17 12 2 7-3m20-11 15-8 2-6"
+    fill="none" stroke="#a5b1c3" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="m129 155 7-4 9 1m57 14 10-2 10-6m16-23 3-5 5 1"
+    fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<g transform="translate(418 51)" id="january-exposed-ice">
+  <path d="M183 174l11 2 9-3 12 1 8-6 12-4 9-8 7-2c-1 8-8 13-16 17l-10 4-9 6-12-1-10 4-11-2-5-4Z"
+    fill="url(#mars-ice)"/>
+  <path d="m189 179 9 1 9-3m24-7 11-7" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round"/>
+</g>
+<text x="400" y="341" font-size="23" font-weight="600" text-anchor="middle" fill="#1c3448">Enlarged schematic views</text>
+<circle cx="54" cy="421" r="35" fill="url(#mars-globe)"/>
+<g clip-path="url(#mars-edge)">
+  <path d="M20 402c7-2 10 7 16 6 5-1 9-4 14-2 6 2 8 8 16 9 6 1 10-2 15-1l12 7v11c-10-2-12-6-19-6-6 0-9 6-16 5-8-1-10-9-17-10-7-2-10 2-17 0Z" fill="#a35445"/>
+  <path d="M29 440c6-5 12-3 18-1l10-2 10 4-5 5-12 1-5 8-9-5Z" fill="#a35445"/>
+  <path d="M58 426c6-4 9-2 15-3m-37 2 5 2 4 5 6 1" fill="none" stroke="#823f3b" stroke-width="1.45" stroke-linecap="round"/>
+  <path d="M28 390c10-7 27-9 41-4l-5 9-8-2-5 4-8-2-7 1Z" fill="#fff0d8"/>
+  <path d="m33 393 10 2 7-3 7 1 9-4" fill="none" stroke="#e8baa1" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="54" cy="421" r="35" fill="url(#mars-globe-shade)"/>
+</g>
+<circle cx="54" cy="421" r="35" fill="none" stroke="#854137" stroke-width="1.55"/>
+<circle cx="55" cy="397" r="4.5" fill="#fcf3dc" stroke="#694232" stroke-width="1.5"/>
+<text x="54" y="482" font-size="25" font-weight="700" text-anchor="middle" fill="#1c3448">Mars</text>
+<path d="M62 398H120L145 412" fill="none" stroke="#98775e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="145" y="364" width="112.0" height="112.0" rx="3" fill="#ddbd95" stroke="#875c3b" stroke-width="2"/>
+<circle cx="201" cy="420" r="9.6" fill="#755139" stroke="#493328" stroke-width="1.4"/>
+<path d="M145 485h112m-112-5v10m112-10v10" fill="none" stroke="#6e523c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="201" y="514" font-size="22" font-weight="700" text-anchor="middle" fill="#1c3448">35 m</text>
+<path d="M211 420L279 420" fill="none" stroke="#6e523c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="291" y="427" font-size="24" font-weight="700" text-anchor="start" fill="#1c3448">6 m crater</text>
+<text x="291" y="460" font-size="22" font-weight="500" text-anchor="start" fill="#1c3448">Diameter shown to scale</text>
+<text x="561" y="404" font-size="22" font-weight="600" text-anchor="start" fill="#1c3448">Exposed water ice</text>
+<rect x="538" y="390" width="15" height="15" fill="#fff8e8" stroke="#a78360" stroke-width="1.2"/>
+<metadata>Source observation and dimensions: NASA/JPL-Caltech/University of Arizona, PIA12217. Independent oblique schematics. Terrain, relief, lighting, and ice outlines illustrate the qualitative comparison.</metadata>
+</g>
 </svg>

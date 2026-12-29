@@ -1,1 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="874" height="281" viewBox="140 182 874 281"><title>Conceptual illustration of historical PSA group ranges, no thresholds</title><text x="150" y="208" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#243746" text-anchor="start">Age group A</text><line x1="330" y1="200" x2="1000" y2="200" stroke="#d3e0e5" stroke-width="8" stroke-linecap="round"/><line x1="400" y1="200" x2="640" y2="200" stroke="#168c91" stroke-width="15" stroke-linecap="round"/><text x="150" y="328" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#243746" text-anchor="start">Age group B</text><line x1="330" y1="320" x2="1000" y2="320" stroke="#d3e0e5" stroke-width="8" stroke-linecap="round"/><line x1="495" y1="320" x2="750" y2="320" stroke="#3978a8" stroke-width="15" stroke-linecap="round"/><text x="150" y="448" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#243746" text-anchor="start">Age group C</text><line x1="330" y1="440" x2="1000" y2="440" stroke="#d3e0e5" stroke-width="8" stroke-linecap="round"/><line x1="590" y1="440" x2="860" y2="440" stroke="#df9a37" stroke-width="15" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="423" viewBox="0 0 1000 423" role="img" aria-labelledby="title desc">
+<title id="title">Historical serum PSA reference ranges</title>
+<desc id="desc">Oesterling et al. (1993), JAMA 270:860&#8211;864. Age ranges 40&#8211;49, 50&#8211;59, 60&#8211;69 and 70&#8211;79 had cohort 95th-percentile serum PSA values of 2.5, 3.5, 4.5, and 6.5 ng/mL, respectively. Historical, study-specific data.</desc>
+<g font-family="Atkinson Hyperlegible Next,Atkinson Hyperlegible,Arial,sans-serif">
+<defs><marker id="arrow" viewBox="0 0 11 12" refX="10" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#425763"/></marker></defs>
+<text x="500" y="36" text-anchor="middle" fill="#173343" font-size="34" font-weight="700">Historical serum PSA reference ranges</text>
+<text x="500" y="70" text-anchor="middle" fill="#425763" font-size="24">Olmsted County, Minnesota, study cohort</text>
+<text x="67" y="102" text-anchor="start" fill="#173343" font-size="25" font-weight="700">Age</text>
+<text x="160" y="392" text-anchor="start" fill="#173343" font-size="24" font-weight="700">Serum PSA (ng/mL)</text>
+<path d="M185 100 V321 H871" fill="none" stroke="#173343" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M283 105 V322" fill="none" stroke="#CCD7D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M381 105 V322" fill="none" stroke="#CCD7D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M479 105 V322" fill="none" stroke="#CCD7D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M577 105 V322" fill="none" stroke="#CCD7D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M675 105 V322" fill="none" stroke="#CCD7D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M773 105 V322" fill="none" stroke="#CCD7D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M871 105 V322" fill="none" stroke="#CCD7D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="185" y="350" text-anchor="middle" fill="#425763" font-size="23">0</text>
+<text x="283" y="350" text-anchor="middle" fill="#425763" font-size="23">1</text>
+<text x="381" y="350" text-anchor="middle" fill="#425763" font-size="23">2</text>
+<text x="479" y="350" text-anchor="middle" fill="#425763" font-size="23">3</text>
+<text x="577" y="350" text-anchor="middle" fill="#425763" font-size="23">4</text>
+<text x="675" y="350" text-anchor="middle" fill="#425763" font-size="23">5</text>
+<text x="773" y="350" text-anchor="middle" fill="#425763" font-size="23">6</text>
+<text x="871" y="350" text-anchor="middle" fill="#425763" font-size="23">7</text>
+<text x="68" y="136" text-anchor="start" fill="#173343" font-size="26">40&#8211;49</text>
+<rect x="185" y="119" width="245.0" height="20" rx="1" fill="#77B4B8" stroke="#176E70" stroke-width="2"/>
+<ellipse cx="430.0" cy="129" rx="7" ry="7" fill="white" stroke="#176E70" stroke-width="3" />
+<text x="449.0" y="136" text-anchor="start" fill="#173343" font-size="23" font-weight="700">2.5</text>
+<text x="68" y="191" text-anchor="start" fill="#173343" font-size="26">50&#8211;59</text>
+<rect x="185" y="174" width="343.0" height="20" rx="1" fill="#77B4B8" stroke="#176E70" stroke-width="2"/>
+<ellipse cx="528.0" cy="184" rx="7" ry="7" fill="white" stroke="#176E70" stroke-width="3" />
+<text x="547.0" y="191" text-anchor="start" fill="#173343" font-size="23" font-weight="700">3.5</text>
+<text x="68" y="246" text-anchor="start" fill="#173343" font-size="26">60&#8211;69</text>
+<rect x="185" y="229" width="441.0" height="20" rx="1" fill="#77B4B8" stroke="#176E70" stroke-width="2"/>
+<ellipse cx="626.0" cy="239" rx="7" ry="7" fill="white" stroke="#176E70" stroke-width="3" />
+<text x="645.0" y="246" text-anchor="start" fill="#173343" font-size="23" font-weight="700">4.5</text>
+<text x="68" y="301" text-anchor="start" fill="#173343" font-size="26">70&#8211;79</text>
+<rect x="185" y="284" width="637.0" height="20" rx="1" fill="#77B4B8" stroke="#176E70" stroke-width="2"/>
+<ellipse cx="822.0" cy="294" rx="7" ry="7" fill="white" stroke="#176E70" stroke-width="3" />
+<text x="841.0" y="301" text-anchor="start" fill="#173343" font-size="23" font-weight="700">6.5</text>
+<text x="956" y="379" text-anchor="end" fill="#425763" font-size="22">Upper end = cohort 95th percentile</text>
+<text x="956" y="406" text-anchor="end" fill="#425763" font-size="19">Oesterling et al. (1993), JAMA 270:860&#8211;864</text>
+</g>
+</svg>

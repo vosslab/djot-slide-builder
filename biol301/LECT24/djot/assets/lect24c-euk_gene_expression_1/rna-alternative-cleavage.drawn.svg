@@ -66,11 +66,11 @@ are schematic. See course slide development notes for the teaching references.</
 <text x="400.0" y="261" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">2</text>
 <rect x="456" y="227.5" width="140" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
 <text x="526.0" y="261" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">3</text>
-<path d="M596 251 H695" fill="none" stroke="#460A5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="611" y="259" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
-<text x="634" y="259" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
-<text x="657" y="259" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
-<text x="680" y="259" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
+<path d="M596 266 H692" fill="none" stroke="#460A5C" stroke-width="3.5" stroke-linecap="round"/>
+<text x="611" y="259" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
+<text x="634" y="259" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
+<text x="657" y="259" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
+<text x="680" y="259" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
 <text x="720" y="260" font-size="26" font-weight="400" text-anchor="middle" fill="#666666">3&#8242;</text>
 </g>
 <g id="late-cut">
@@ -84,16 +84,16 @@ are schematic. See course slide development notes for the teaching references.</
 <rect x="456" y="309.5" width="335" height="47" rx="0" fill="#CCE6FF" stroke="#333333" stroke-width="2.6"/>
 <text x="526" y="343" font-size="32" font-weight="700" text-anchor="middle" fill="#333333">3</text>
 <rect x="597.4" y="310.9" width="192.2" height="44.2" rx="0" fill="url(#variable-hatch)" stroke="none" stroke-width="2.6"/>
-<path d="M791 333 H890" fill="none" stroke="#460A5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="806" y="341" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
-<text x="829" y="341" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
-<text x="852" y="341" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
-<text x="875" y="341" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">A</text>
+<path d="M791 348 H887" fill="none" stroke="#460A5C" stroke-width="3.5" stroke-linecap="round"/>
+<text x="806" y="341" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
+<text x="829" y="341" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
+<text x="852" y="341" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
+<text x="875" y="341" font-size="23" font-weight="700" text-anchor="middle" fill="#460A5C">A</text>
 <text x="915" y="342" font-size="26" font-weight="400" text-anchor="middle" fill="#666666">3&#8242;</text>
 </g>
 <path d="M218 347 V376" fill="none" stroke="#666666" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="218" y="403" font-size="25" font-weight="700" text-anchor="middle" fill="#460A5C">5&#8242; cap</text>
-<path d="M841 347 V376" fill="none" stroke="#666666" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M841 356 V376" fill="none" stroke="#666666" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="841" y="403" font-size="25" font-weight="700" text-anchor="middle" fill="#460A5C">Poly(A) tail</text>
 </g>
 </svg>

@@ -1,1 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="501" height="361" viewBox="83 28 501 361"><path d="M96 319c61-74 111-108 165-129 58-23 104-27 185-106" fill="none" stroke="#b69d68" stroke-width="5" stroke-dasharray="8 12"/><path d="M112 305c37-19 64-51 82-91 33 25 49 54 46 92z" fill="#93aa7c" stroke="#506b54" stroke-width="5"/><path d="M312 225c12-44 31-74 57-96 29 31 38 61 28 96z" fill="#c7a75d" stroke="#80652d" stroke-width="5"/><path d="M441 119c20-37 45-62 76-77 20 34 21 66 4 98z" fill="#91a9b4" stroke="#4c6871" stroke-width="5"/><circle cx="469" cy="277" r="61" fill="#fffdf6" stroke="#50656b" stroke-width="7"/><path d="M513 321l54 51" stroke="#50656b" stroke-width="14" stroke-linecap="round"/><path d="M437 271c17-21 40-31 69-29m-67 46c20-5 38-3 56 7" fill="none" stroke="#b4a477" stroke-width="5" stroke-linecap="round"/><path d="M93 340h451" stroke="#c0baa7" stroke-width="4"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="365" viewBox="0 0 552 365" role="img" aria-labelledby="title desc">
+<title id="title">Field notebook</title>
+<desc id="desc">An open field notebook pairs a folded-back cover, a leaf sketch, and time-linked bird observations.</desc>
+<metadata>Original BIOL 301 course illustration.</metadata>
+<style>text{font-family:"Atkinson Hyperlegible Next",Arial,sans-serif;fill:#233a42}.name{font-weight:700}</style>
+<defs>
+  <g id="ring"><path d="M-8 0q-1-8 8-8q9 0 8 8" fill="none" stroke="#50656d" stroke-width="3"/></g>
+</defs>
+<path id="cover" d="M83 54Q203 33 276 68Q347 33 472 54L516 305Q392 283 277 326Q168 283 37 305Z"
+      fill="#8faeaa" stroke="#3c6165" stroke-width="5" stroke-linejoin="round"/>
+<path id="paper-edges" d="M89 58Q194 43 276 71Q355 43 466 58L503 290Q386 272 276 315Q164 272 50 290Z"
+      fill="#d8ceae" stroke="#5e6355" stroke-width="2.7"/>
+<path id="open-pages" d="M93 50Q202 33 276 63Q353 34 463 50L492 281Q364 264 276 310Q184 264 59 282Z"
+      fill="#faf3de" stroke="#59635a" stroke-width="3"/>
+<path d="M276 63V310" stroke="#b5a78b" stroke-width="3"/>
+<use href="#ring" x="276" y="82"/><use href="#ring" x="276" y="103"/><use href="#ring" x="276" y="124"/>
+<use href="#ring" x="276" y="145"/><use href="#ring" x="276" y="166"/><use href="#ring" x="276" y="187"/>
+<use href="#ring" x="276" y="208"/><use href="#ring" x="276" y="229"/><use href="#ring" x="276" y="250"/>
+<use href="#ring" x="276" y="271"/><use href="#ring" x="276" y="292"/>
+<path d="M101 111Q173 104 242 126M96 142Q170 134 242 157M94 173Q172 166 242 188M89 204Q171 197 242 219M82 235Q170 225 242 250M304 126Q369 104 453 111M304 157Q373 134 456 142M304 188Q378 167 460 173M304 219Q380 197 463 204M304 250Q384 228 468 235"
+      fill="none" stroke="#ddcfaa" stroke-width="1.2"/>
+<g id="leaf-specimen" transform="translate(166 183) rotate(-14)" stroke="#537151" stroke-linejoin="round">
+  <path d="M1 49Q-37 28-32-5Q-26-40 1-58Q28-41 33-7Q37 26 1 49Z" fill="#d9e5bb" stroke-width="2.8"/>
+  <path d="M1 64V-53M1 29L-24 12M1 13L-28-8M1-4L-20-26M1 27L26 9M1 10L28-13M1-9L20-31" fill="none" stroke-width="1.7"/>
+</g>
+<text x="104" y="90" class="name" font-size="24">Field notes</text>
+<text x="315" y="102" class="name" font-size="21">Pond edge</text>
+<text x="316" y="146" font-size="18">8:10 &#8226; bird call</text>
+<text x="317" y="182" font-size="18">8:18 &#8226; bird lands</text>
+<path d="M349 223Q363 211 379 215Q385 195 401 202L405 209L420 212L406 218Q401 232 382 235Q365 234 340 242L354 230Z"
+      fill="#879ead" stroke="#426169" stroke-width="2" stroke-linejoin="round"/>
+<path d="M382 232l-1 12m10-15l-1 16m-24 0h49" stroke="#426169" stroke-width="2" fill="none" stroke-linecap="round"/>
+<circle cx="400" cy="210" r="1.8" fill="#243f49"/>
+</svg>

@@ -1,61 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="458" viewBox="6 5 500 458" role="img" aria-labelledby="title desc">
-  <title id="title">A floor-standing cryo-electron microscope</title>
-  <desc id="desc">An adult stands at floor level beside a room-height microscope enclosure. Their relative heights illustrate the scale of a large instrument.</desc>
-  <metadata>Original geometry. Local exterior image_018.png and service photograph image_019.png. Exterior and interior corroborated by https://indico.cern.ch/event/244890/contributions/538099/attachments/419181/582119/Wasi-CERN_EU_Meeting_Detector_8_April.pdf Illustrative scale. https://www.pasteur.fr/en/whats-new/press-area/press-releases-and-press-kits/titan-krios-gives-institut-pasteur-closer-look-life</metadata>
-  <defs>
-    <linearGradient id="metal">
-      <stop offset="0.00" stop-color="#7f929e"/>
-      <stop offset="0.33" stop-color="#e5eced"/>
-      <stop offset="0.67" stop-color="#bdcbd1"/>
-      <stop offset="1.00" stop-color="#728693"/>
-    </linearGradient>
-    <linearGradient id="porcelain">
-      <stop offset="0.00" stop-color="#bdcdd0"/>
-      <stop offset="0.33" stop-color="#faf7e8"/>
-      <stop offset="0.67" stop-color="#e2e4d8"/>
-      <stop offset="1.00" stop-color="#a8b9bd"/>
-    </linearGradient>
-    <linearGradient id="graphite">
-      <stop offset="0.00" stop-color="#445663"/>
-      <stop offset="0.33" stop-color="#6e7f87"/>
-      <stop offset="0.67" stop-color="#425462"/>
-      <stop offset="1.00" stop-color="#283d48"/>
-    </linearGradient>
-    <linearGradient id="gold">
-      <stop offset="0.00" stop-color="#d38c31"/>
-      <stop offset="0.50" stop-color="#ffe19a"/>
-      <stop offset="1.00" stop-color="#efb94f"/>
-    </linearGradient>
-  </defs>
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <g id="floor">
-      <path d="M18 452H450l48-19" fill="none" stroke="#aab9bd" stroke-width="2"/>
-    </g>
-    <g id="instrument">
-      <path d="M56 46h176v405h-176z" fill="#e1e5e3" stroke="#243b49" stroke-width="3"/>
-      <path d="M232 46l75 -28v405l-75 28z" fill="#b8c4c7" stroke="#243b49" stroke-width="3"/>
-      <path d="M56 46l75 -28h176l-75 28z" fill="#f3f4ed" stroke="#243b49" stroke-width="3"/>
-      <path d="M56 193h176l75-28v128l-75 28H56Z" fill="#465762" stroke="#243b49" stroke-width="3"/>
-      <path d="M232 193l75-28v128l-75 28z" fill="#384a54" stroke="#243b49" stroke-width="3"/>
-      <path d="M56 426h176l75-28v25l-75 28H56z" fill="#465965" stroke="#243b49" stroke-width="3"/>
-      <path d="M56 105h176l75-28" fill="none" stroke="#697c83" stroke-width="1.6"/>
-      <path d="M56 371h176l75-28" fill="none" stroke="#697c83" stroke-width="1.6"/>
-      <path d="M96 46Q102 34 131 33Q158 33 181 46V432Q135 451 96 429Z" fill="url(#graphite)" stroke="#243b49" stroke-width="3"/>
-      <path d="M96 189Q135 201 181 189V323Q134 336 96 323Z" fill="#30434e" stroke="#243b49" stroke-width="3"/>
-      <path d="M101 53V184m0 149v90" fill="none" stroke="#90a0a7" stroke-width="1.6"/>
-      <path d="M196 208v23" fill="none" stroke="#c1cdce" stroke-width="2"/>
-      <path d="M201 208v15" fill="none" stroke="#c1cdce" stroke-width="1"/>
-    </g>
-    <g id="adult-for-scale">
-      <path d="M360 313q-13 0-17 15l-4 47 4 5 10-3 4-39 7-8z" fill="#7c9a9e" stroke="#243b49" stroke-width="3"/>
-      <path d="M351 376l1 30-6 37 9 2 10-35 6-19 4 21 6 31h11l-5-39-2-33z" fill="#405868" stroke="#243b49" stroke-width="3"/>
-      <path d="M346 441q-3 4-10 6l-3 5h22l3-10zM380 441l1 11h23q1-5-6-7l-9-5z" fill="#344753" stroke="#243b49" stroke-width="3"/>
-      <path d="M354 312q10-8 17-7l12 5q10 5 10 20l-9 46q-18 4-36-2l4-35z" fill="#94b2ae" stroke="#243b49" stroke-width="3"/>
-      <path d="M383 316q9 0 10 11l1 24-15 19-7-5 12-18-4-20z" fill="#81a39e" stroke="#243b49" stroke-width="3"/>
-      <path d="M373 362l-5 5q-2 5 2 7l6-2 5-6z" fill="#cf9d7b" stroke="#243b49" stroke-width="3"/>
-      <path d="M361 307v-11l13 1v10q-4 8-13 0z" fill="#d5a083" stroke="#243b49" stroke-width="3"/>
-      <path d="M353 282q0-12 12-14t17 11l-2 15-6 6q-5 5-11 1l-5-5-4-1v-6l-4-1Z" fill="#e3b89b" stroke="#243b49" stroke-width="3"/>
-      <path d="M353 282q-2-14 11-17 15-5 21 10l-4 17-5-1-1-10-10 1-5-4z" fill="#4c4541" stroke="#243b49" stroke-width="3"/>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="476" height="523" viewBox="0 0 476 523" role="img" aria-labelledby="title desc">
+<title id="title">Researcher beside a floor-standing cryo-electron microscope</title>
+<desc id="desc">A standing adult gives scale to the tall closed Titan Krios enclosure. It has light side panels and a curved dark central cladding.</desc>
+<metadata>Original BIOL 301 course schematic. Course equipment references image_018.png and image_019.png and 06C development notes.</metadata>
+<defs><linearGradient id="cladding"><stop stop-color="#324751"/><stop offset=".48" stop-color="#536b75"/><stop offset="1" stop-color="#233843"/></linearGradient></defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<path d="M47 44L122 16H316L242 44Z" fill="#e9eeee" stroke="#183341" stroke-width="3.6"/>
+<path d="M242 44L316 16V439L242 467Z" fill="#a9bec3" stroke="#183341" stroke-width="3.6"/>
+<path d="M47 44H242V467H47Z" fill="#cbd9de" stroke="#183341" stroke-width="3.6"/>
+<path d="M47 177H242L316 149V299L242 327H47Z" fill="#344851" stroke="#183341" stroke-width="3"/>
+<path d="M47 453H242L316 425V439L242 467H47Z" fill="#304650" stroke="#183341" stroke-width="3"/>
+<path d="M47 117H242L316 89M47 389H242L316 361" fill="none" stroke="#536d75" stroke-width="2.5"/>
+<path d="M50 47H240L312 20" fill="none" stroke="#f7f9fa" stroke-width="2.3"/>
+<path d="M107 56C129 35 164 37 185 56V443C163 462 129 462 107 445Z" fill="url(#cladding)" stroke="#183341" stroke-width="3.5"/>
+<path d="M107 177C126 164 170 161 185 177V327C165 315 128 316 107 327Z" fill="#263842" stroke="#183341" stroke-width="2.5"/>
+<path d="M117 65V161M117 344V436" fill="none" stroke="#6a8088" stroke-width="1.8"/>
+<path d="M193 180V325M190 334V387" fill="none" stroke="#20353e" stroke-width="2.3"/>
+<path d="M202 224v31" fill="none" stroke="#b5c8c9" stroke-width="4"/>
+<circle cx="205" cy="195" r="3.5" fill="#b8d8c6" stroke="none" stroke-width="3"/>
+<path d="M257 343l43-16m-43 23 43-16m-43 23 43-16" fill="none" stroke="#6b888e" stroke-width="2.4"/>
+<path d="M23 473H403L462 452" fill="none" stroke="#98abb1" stroke-width="2.6"/>
+<g transform="translate(380 296)">
+<circle cx="0" cy="2" r="17" fill="#d39b75" stroke="#183341" stroke-width="2.8"/><path d="M-16 4Q-25-15-9-24Q9-30 17-16Q23-7 14 2L8-7Q-4-2-14-3Z" fill="#2e3840" stroke="#183341" stroke-width="2.5"/><path d="M-22 34Q-19 19-7 22L1 28 14 20Q27 24 29 41L22 94H-20Z" fill="#77a3a1" stroke="#183341" stroke-width="3"/><path d="M-19 91H22L20 132 29 169H13L-1 136-6 112-12 144-17 169H-33L-26 132Z" fill="#345269" stroke="#183341" stroke-width="3"/><path d="M-32 167H-17L-18 175H-43Q-45 170-32 167ZM13 168H29L40 173V176H13Z" fill="#233844" stroke="#183341" stroke-width="2.7"/><path d="M-14 33l-14 38 10 19m36-52 7 29-18 19" fill="none" stroke="#183341" stroke-width="3.5"/><ellipse cx="5" cy="88" rx="6" ry="5" fill="#d39b75" stroke="#183341" stroke-width="1.8"/>
+</g>
+<text x="259" y="507" font-size="24" text-anchor="middle" fill="#183341" font-weight="700">Titan Krios cryo-electron microscope</text>
+</g>
 </svg>

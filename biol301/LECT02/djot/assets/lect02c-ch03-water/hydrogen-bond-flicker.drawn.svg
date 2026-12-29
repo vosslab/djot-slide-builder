@@ -1,2 +1,99 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="921.690" height="343.458" viewBox="19.155 68.959 921.690 343.458" role="img" aria-labelledby="title desc"><title id="title">Hydrogen bonds in liquid water flicker</title><desc id="desc">Three schematic snapshots show neighboring water molecules and dashed hydrogen bonds changing partners over time. The times and positions are illustrative, not a molecular simulation.</desc><g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#172b45"><text x="170" y="95" text-anchor="middle" font-size="22" font-weight="700">Snapshot 1</text><text x="480" y="95" text-anchor="middle" font-size="22" font-weight="700">A moment later</text><text x="790" y="95" text-anchor="middle" font-size="22" font-weight="700">Then again</text></g><g fill="#eef6fb" stroke="#66849c" stroke-width="3"><rect x="30" y="122" width="280" height="280" rx="18" /><rect x="340" y="122" width="280" height="280" rx="18" /><rect x="650" y="122" width="280" height="280" rx="18" /></g><g stroke="#7899b0" stroke-width="4" stroke-dasharray="8 7"><path d="M87 200L133 244M133 244L197 196M197 196L247 256M78 322L133 244" /><path d="M389 205L437 265M437 265L500 203M500 203L554 268M554 268L389 205" /><path d="M703 198L749 257M749 257L817 213M817 213L872 273M703 335L749 257" /></g><g fill="#d95d65" stroke="#7f3940" stroke-width="3"><circle cx="87" cy="200" r="25" /><circle cx="133" cy="244" r="25" /><circle cx="197" cy="196" r="25" /><circle cx="247" cy="256" r="25" /><circle cx="78" cy="322" r="25" /><circle cx="389" cy="205" r="25" /><circle cx="437" cy="265" r="25" /><circle cx="500" cy="203" r="25" /><circle cx="554" cy="268" r="25" /><circle cx="703" cy="198" r="25" /><circle cx="749" cy="257" r="25" /><circle cx="817" cy="213" r="25" /><circle cx="872" cy="273" r="25" /><circle cx="703" cy="335" r="25" /></g><g fill="#fff" stroke="#30445c" stroke-width="1.5" font-family="Atkinson Hyperlegible Next, sans-serif" font-size="13" text-anchor="middle"><text x="87" y="205">O</text><text x="133" y="249">O</text><text x="197" y="201">O</text><text x="247" y="261">O</text><text x="78" y="327">O</text><text x="389" y="210">O</text><text x="437" y="270">O</text><text x="500" y="208">O</text><text x="554" y="273">O</text><text x="703" y="203">O</text><text x="749" y="262">O</text><text x="817" y="218">O</text><text x="872" y="278">O</text><text x="703" y="340">O</text></g><g font-family="Atkinson Hyperlegible Next, sans-serif" fill="#172b45" font-size="20" /></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="559" height="252" viewBox="0 0 559 252" role="img" aria-labelledby="title desc">
+<title id="title">Hydrogen bonds in liquid water flicker</title>
+<desc id="desc">Three schematic snapshots show bent water molecules changing orientation and the dashed bonds changing partners. The dashed contacts join a hydrogen on one water molecule to oxygen on another. Times and positions are illustrative.</desc>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#1c3448" text-anchor="middle">
+<g transform="translate(5 39)">
+<text x="89" y="-11" font-size="19" font-weight="700">Snapshot 1</text>
+<rect width="178" height="181" rx="10" fill="#eff6f9" stroke="#86a7ba" stroke-width="1.4"/>
+<path d="M73.00 50.00L133 50" stroke="#276581" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 5"/>
+<path d="M119.51 74.53L89 130" stroke="#276581" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 5"/>
+<path d="M45 50L73.00 50.00" stroke="#1c3448" stroke-width="3"/>
+<path d="M45 50L37.99 77.11" stroke="#1c3448" stroke-width="3"/>
+<circle cx="45" cy="50" r="15" fill="#b64236" stroke="#823328" stroke-width="1.5"/>
+<text x="45" y="56" fill="#fff" font-size="17" font-weight="700">O</text>
+<circle cx="73.00" cy="50.00" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="73.00" y="55.80" font-size="17" font-weight="700">H</text>
+<circle cx="37.99" cy="77.11" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="37.99" y="82.91" font-size="17" font-weight="700">H</text>
+<path d="M133 50L119.51 74.53" stroke="#1c3448" stroke-width="3"/>
+<path d="M133 50L160.13 56.92" stroke="#1c3448" stroke-width="3"/>
+<circle cx="133" cy="50" r="15" fill="#b64236" stroke="#823328" stroke-width="1.5"/>
+<text x="133" y="56" fill="#fff" font-size="17" font-weight="700">O</text>
+<circle cx="119.51" cy="74.53" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="119.51" y="80.33" font-size="17" font-weight="700">H</text>
+<circle cx="160.13" cy="56.92" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="160.13" y="62.72" font-size="17" font-weight="700">H</text>
+<path d="M89 130L111.14 147.14" stroke="#1c3448" stroke-width="3"/>
+<path d="M89 130L66.86 147.14" stroke="#1c3448" stroke-width="3"/>
+<circle cx="89" cy="130" r="15" fill="#b64236" stroke="#823328" stroke-width="1.5"/>
+<text x="89" y="136" fill="#fff" font-size="17" font-weight="700">O</text>
+<circle cx="111.14" cy="147.14" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="111.14" y="152.94" font-size="17" font-weight="700">H</text>
+<circle cx="66.86" cy="147.14" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="66.86" y="152.94" font-size="17" font-weight="700">H</text>
+</g>
+<g transform="translate(190 39)">
+<text x="89" y="-11" font-size="19" font-weight="700">A moment later</text>
+<rect width="178" height="181" rx="10" fill="#eff6f9" stroke="#86a7ba" stroke-width="1.4"/>
+<path d="M58.49 74.53L89 130" stroke="#276581" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 5"/>
+<path d="M102.49 105.47L133 50" stroke="#276581" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 5"/>
+<path d="M45 50L58.49 74.53" stroke="#1c3448" stroke-width="3"/>
+<path d="M45 50L65.37 30.79" stroke="#1c3448" stroke-width="3"/>
+<circle cx="45" cy="50" r="15" fill="#b64236" stroke="#823328" stroke-width="1.5"/>
+<text x="45" y="56" fill="#fff" font-size="17" font-weight="700">O</text>
+<circle cx="58.49" cy="74.53" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="58.49" y="80.33" font-size="17" font-weight="700">H</text>
+<circle cx="65.37" cy="30.79" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="65.37" y="36.59" font-size="17" font-weight="700">H</text>
+<path d="M133 50L150.14 27.86" stroke="#1c3448" stroke-width="3"/>
+<path d="M133 50L150.14 72.14" stroke="#1c3448" stroke-width="3"/>
+<circle cx="133" cy="50" r="15" fill="#b64236" stroke="#823328" stroke-width="1.5"/>
+<text x="133" y="56" fill="#fff" font-size="17" font-weight="700">O</text>
+<circle cx="150.14" cy="27.86" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="150.14" y="33.66" font-size="17" font-weight="700">H</text>
+<circle cx="150.14" cy="72.14" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="150.14" y="77.94" font-size="17" font-weight="700">H</text>
+<path d="M89 130L102.49 105.47" stroke="#1c3448" stroke-width="3"/>
+<path d="M89 130L61.87 123.08" stroke="#1c3448" stroke-width="3"/>
+<circle cx="89" cy="130" r="15" fill="#b64236" stroke="#823328" stroke-width="1.5"/>
+<text x="89" y="136" fill="#fff" font-size="17" font-weight="700">O</text>
+<circle cx="102.49" cy="105.47" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="102.49" y="111.27" font-size="17" font-weight="700">H</text>
+<circle cx="61.87" cy="123.08" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="61.87" y="128.88" font-size="17" font-weight="700">H</text>
+</g>
+<g transform="translate(375 39)">
+<text x="89" y="-11" font-size="19" font-weight="700">Then again</text>
+<rect width="178" height="181" rx="10" fill="#eff6f9" stroke="#86a7ba" stroke-width="1.4"/>
+<path d="M105.00 50.00L45 50" stroke="#276581" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 5"/>
+<path d="M75.51 105.47L45 50" stroke="#276581" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 5"/>
+<path d="M45 50L27.86 72.14" stroke="#1c3448" stroke-width="3"/>
+<path d="M45 50L27.86 27.86" stroke="#1c3448" stroke-width="3"/>
+<circle cx="45" cy="50" r="15" fill="#b64236" stroke="#823328" stroke-width="1.5"/>
+<text x="45" y="56" fill="#fff" font-size="17" font-weight="700">O</text>
+<circle cx="27.86" cy="72.14" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="27.86" y="77.94" font-size="17" font-weight="700">H</text>
+<circle cx="27.86" cy="27.86" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="27.86" y="33.66" font-size="17" font-weight="700">H</text>
+<path d="M133 50L105.00 50.00" stroke="#1c3448" stroke-width="3"/>
+<path d="M133 50L140.01 22.89" stroke="#1c3448" stroke-width="3"/>
+<circle cx="133" cy="50" r="15" fill="#b64236" stroke="#823328" stroke-width="1.5"/>
+<text x="133" y="56" fill="#fff" font-size="17" font-weight="700">O</text>
+<circle cx="105.00" cy="50.00" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="105.00" y="55.80" font-size="17" font-weight="700">H</text>
+<circle cx="140.01" cy="22.89" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="140.01" y="28.69" font-size="17" font-weight="700">H</text>
+<path d="M89 130L75.51 105.47" stroke="#1c3448" stroke-width="3"/>
+<path d="M89 130L116.13 123.08" stroke="#1c3448" stroke-width="3"/>
+<circle cx="89" cy="130" r="15" fill="#b64236" stroke="#823328" stroke-width="1.5"/>
+<text x="89" y="136" fill="#fff" font-size="17" font-weight="700">O</text>
+<circle cx="75.51" cy="105.47" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="75.51" y="111.27" font-size="17" font-weight="700">H</text>
+<circle cx="116.13" cy="123.08" r="10.5" fill="#fffaf0" stroke="#566b76" stroke-width="1.5"/>
+<text x="116.13" y="128.88" font-size="17" font-weight="700">H</text>
+</g>
+<path d="M74 239h38" stroke="#276581" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 5"/>
+<text x="123" y="245" font-size="17" font-weight="700" text-anchor="start">Hydrogen bond</text>
+<text x="421" y="245" font-size="17">Schematic snapshots</text>
+</g>
+</svg>

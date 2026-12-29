@@ -1,81 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="95 29 1176 518" role="img" aria-labelledby="diagram-title diagram-description" width="1176" height="518">
-  <title id="diagram-title">Three cube arrangements drawn at one fixed unit scale</title>
-  <desc id="diagram-description">A is one unit cube. B is one cube with five-unit edges. C is 125 separate unit cubes in a five by five by five formation. Each cube has three visible, differently shaded faces, dark outlines, and small gaps between cubes in C.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="9 18 1199 450" role="img" aria-labelledby="diagram-title diagram-description" width="1199" height="450">
+  <title id="diagram-title">Cube size and separation at one fixed unit scale</title>
+  <desc id="diagram-description">A is one unit cube. B is one cube with five-unit edges. C has 125 separate unit cubes, displayed as five layers of 25. Each layer is arranged in five rows and five columns with open space around the cubes.</desc>
   <defs>
-    <g id="cube-unit" stroke="#263746" stroke-width="1.7" stroke-linejoin="round">
+    <g id="cube-unit" stroke="#263746" stroke-width="3.1" stroke-linejoin="round">
       <polygon points="0,-36 32,-18 0,0 -32,-18" fill="#f3cf82"/>
       <polygon points="0,0 32,-18 32,18 0,36" fill="#d78d51"/>
       <polygon points="0,0 -32,-18 -32,18 0,36" fill="#91b8c4"/>
     </g>
-    <g id="cube-five" stroke="#263746" stroke-width="2.5" stroke-linejoin="round">
+    <g id="cube-five" stroke="#263746" stroke-width="5" stroke-linejoin="round">
       <polygon points="0,-180 160,-90 0,0 -160,-90" fill="#f3cf82"/>
       <polygon points="0,0 160,-90 160,90 0,180" fill="#d78d51"/>
       <polygon points="0,0 -160,-90 -160,90 0,180" fill="#91b8c4"/>
     </g>
-    <g id="cube-layer">
-      <!-- Back-to-front diagonals keep every unit cube's visible faces legible. -->
-      <g>
-        <use href="#cube-unit" transform="translate(0 -155.2)"/>
-      </g>
-      <g>
-        <use href="#cube-unit" transform="translate(-34.5 -135.8)"/>
-        <use href="#cube-unit" transform="translate(34.5 -135.8)"/>
-      </g>
-      <g>
-        <use href="#cube-unit" transform="translate(-69 -116.4)"/>
-        <use href="#cube-unit" transform="translate(0 -116.4)"/>
-        <use href="#cube-unit" transform="translate(69 -116.4)"/>
-      </g>
-      <g>
-        <use href="#cube-unit" transform="translate(-103.5 -97)"/>
-        <use href="#cube-unit" transform="translate(-34.5 -97)"/>
-        <use href="#cube-unit" transform="translate(34.5 -97)"/>
-        <use href="#cube-unit" transform="translate(103.5 -97)"/>
-      </g>
-      <g>
-        <use href="#cube-unit" transform="translate(-138 -77.6)"/>
-        <use href="#cube-unit" transform="translate(-69 -77.6)"/>
-        <use href="#cube-unit" transform="translate(0 -77.6)"/>
-        <use href="#cube-unit" transform="translate(69 -77.6)"/>
-        <use href="#cube-unit" transform="translate(138 -77.6)"/>
-      </g>
-      <g>
-        <use href="#cube-unit" transform="translate(-103.5 -58.2)"/>
-        <use href="#cube-unit" transform="translate(-34.5 -58.2)"/>
-        <use href="#cube-unit" transform="translate(34.5 -58.2)"/>
-        <use href="#cube-unit" transform="translate(103.5 -58.2)"/>
-      </g>
-      <g>
-        <use href="#cube-unit" transform="translate(-69 -38.8)"/>
-        <use href="#cube-unit" transform="translate(0 -38.8)"/>
-        <use href="#cube-unit" transform="translate(69 -38.8)"/>
-      </g>
-      <g>
-        <use href="#cube-unit" transform="translate(-34.5 -19.4)"/>
-        <use href="#cube-unit" transform="translate(34.5 -19.4)"/>
-      </g>
-      <use href="#cube-unit"/>
+    <!-- The cubes are spaced 2.6 edge lengths apart along both horizontal axes. -->
+    <g id="cube-layer" transform="scale(.35)">
+      <use href="#cube-unit" x="0" y="-187.2"/>
+      <use href="#cube-unit" x="83.2" y="-140.4"/>
+      <use href="#cube-unit" x="166.4" y="-93.6"/>
+      <use href="#cube-unit" x="249.6" y="-46.8"/>
+      <use href="#cube-unit" x="332.8" y="0"/>
+      <use href="#cube-unit" x="-83.2" y="-140.4"/>
+      <use href="#cube-unit" x="0" y="-93.6"/>
+      <use href="#cube-unit" x="83.2" y="-46.8"/>
+      <use href="#cube-unit" x="166.4" y="0"/>
+      <use href="#cube-unit" x="249.6" y="46.8"/>
+      <use href="#cube-unit" x="-166.4" y="-93.6"/>
+      <use href="#cube-unit" x="-83.2" y="-46.8"/>
+      <use href="#cube-unit" x="0" y="0"/>
+      <use href="#cube-unit" x="83.2" y="46.8"/>
+      <use href="#cube-unit" x="166.4" y="93.6"/>
+      <use href="#cube-unit" x="-249.6" y="-46.8"/>
+      <use href="#cube-unit" x="-166.4" y="0"/>
+      <use href="#cube-unit" x="-83.2" y="46.8"/>
+      <use href="#cube-unit" x="0" y="93.6"/>
+      <use href="#cube-unit" x="83.2" y="140.4"/>
+      <use href="#cube-unit" x="-332.8" y="0"/>
+      <use href="#cube-unit" x="-249.6" y="46.8"/>
+      <use href="#cube-unit" x="-166.4" y="93.6"/>
+      <use href="#cube-unit" x="-83.2" y="140.4"/>
+      <use href="#cube-unit" x="0" y="187.2"/>
     </g>
   </defs>
-  <g fill="#20394a" font-family="Arial, sans-serif" text-anchor="middle">
-    <text x="180" y="76" font-size="50" font-weight="700">A</text>
-    <text x="180" y="116" font-size="32">1 unit cube</text>
-    <text x="560" y="76" font-size="50" font-weight="700">B</text>
-    <text x="560" y="116" font-size="32">1 cube; side 5 units</text>
-    <text x="1090" y="76" font-size="50" font-weight="700">C</text>
-    <text x="1090" y="116" font-size="32">125 unit cubes</text>
+  <g fill="#20394a" font-family="Atkinson Hyperlegible Next, Arial, sans-serif" text-anchor="middle">
+    <g font-size="50" font-weight="700">
+      <text x="98" y="64">A</text>
+      <text x="274" y="64">B</text>
+      <text x="778" y="64">C</text>
+    </g>
+    <g font-size="31">
+      <text x="98" y="104">1 unit cube</text>
+      <text x="274" y="104">1 cube <tspan x="274" dy="35">Side 5 units</tspan></text>
+      <text x="778" y="104">125 unit cubes in 5 layers of 25</text>
+    </g>
   </g>
-  <g aria-label="A: one unit cube" transform="translate(180 370)">
+  <g aria-label="A: one unit cube" transform="translate(98 284.4) scale(.35)">
     <use href="#cube-unit"/>
   </g>
-  <g aria-label="B: one cube with five-unit edges" transform="translate(560 350)">
+  <g aria-label="B: one cube with five-unit edges" transform="translate(274 234) scale(.35)">
     <use href="#cube-five"/>
   </g>
-  <g aria-label="C: 125 separate unit cubes in five rows, five columns, and five layers" transform="translate(1090 500)">
-    <use href="#cube-layer"/>
-    <use href="#cube-layer" transform="translate(0 -38)"/>
-    <use href="#cube-layer" transform="translate(0 -76)"/>
-    <use href="#cube-layer" transform="translate(0 -114)"/>
-    <use href="#cube-layer" transform="translate(0 -152)"/>
+  <g aria-label="C: 125 separate unit cubes in five layers of 25">
+    <use href="#cube-layer" x="493" y="197"/>
+    <use href="#cube-layer" x="778" y="197"/>
+    <use href="#cube-layer" x="1063" y="197"/>
+    <use href="#cube-layer" x="635.5" y="374"/>
+    <use href="#cube-layer" x="920.5" y="374"/>
   </g>
 </svg>

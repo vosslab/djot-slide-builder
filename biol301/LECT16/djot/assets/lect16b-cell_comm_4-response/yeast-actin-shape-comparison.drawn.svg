@@ -1,36 +1,67 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 425" role="img" aria-labelledby="title desc">
   <title id="title">Yeast cell polarization after pheromone</title>
-  <desc id="desc">Representative schematics compare wild type, cells lacking Fus3 kinase and cells lacking the formin Bni1. Wild type shows a broad mating projection. Mutant examples remain rounded and have defective polarized growth.</desc>
+  <desc id="desc">Three representative budding yeast cells after pheromone treatment. Wild type grows a single broad, rounded mating projection continuous with the cell body. The examples lacking Fus3 kinase or Bni1 formin remain rounded, illustrating impaired polarized growth. Each cell has a wall, a nucleus, and a vacuole drawn as schematic landmarks.</desc>
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#172e39"/>
-    </marker>
-    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#176ba1"/>
-    </marker>
-    <marker id="red-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#a04424"/>
-    </marker>
+    <g id="cell-interior">
+      <path id="vacuole" d="M-23 2 C-4 5 6 17 4 31 C2 45 -11 53 -29 49 C-48 47 -59 38 -57 25 C-55 12 -42 0 -23 2Z"
+        fill="#fcf7ed" stroke="#a08b77" stroke-width="2"/>
+      <g id="nucleus">
+        <ellipse cx="20" cy="-20" rx="25" ry="22" fill="#d8d0e0" stroke="#75617d" stroke-width="2.25"/>
+        <path id="nucleolus" d="M4 -35 C-7 -27 -5 -10 7 -3 C2 -12 1 -25 4 -35Z" fill="#8d769a"/>
+      </g>
+    </g>
   </defs>
-  <g font-family="Arial, Helvetica, sans-serif" fill="#172e39" stroke-linecap="round" stroke-linejoin="round">
-    <g id="wild-type">
-      <text x="170" y="66" font-size="28" text-anchor="middle" font-weight="bold" fill="#172e39">Wild type</text>
-      <path d="M88 246 C75 209 86 167 117 148 C134 138 148 134 157 115 C170 87 206 95 221 116 C229 126 229 144 228 164 C227 181 245 194 250 216 C260 263 217 304 174 303 C123 310 101 284 88 246Z" fill="#d3e5ce" stroke="#426d53" stroke-width="3"/>
-      <path d="M101 244 C90 210 100 178 125 159 Q157 144 167 120 Q181 100 204 115" fill="none" stroke="#eff7e7" stroke-width="4"/>
-      <text x="170" y="349" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">Mating projection</text>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="wild-type" transform="translate(170 220)">
+      <g id="wild-type-wall">
+        <path d="M-77 5 C-76 -38 -48 -74 -12 -79 C14 -83 32 -81 43 -94
+          C53 -106 57 -123 73 -130 C88 -137 101 -124 106 -111
+          C113 -91 100 -74 92 -56 C84 -38 79 -33 81 -23
+          C88 18 68 56 35 71 C7 84 -27 80 -49 62 C-67 48 -78 28 -77 5Z"
+          fill="#ddc3a4" stroke="#594635" stroke-width="3.75"/>
+        <path d="M-68 5 C-67 -34 -43 -65 -11 -70 C15 -74 35 -72 50 -88
+          C59 -99 63 -116 77 -122 C88 -127 95 -117 98 -108
+          C104 -92 92 -76 84 -59 C76 -42 70 -34 72 -23
+          C79 14 61 48 31 63 C6 75 -23 71 -44 55 C-59 43 -69 25 -68 5Z"
+          fill="#f3e9d8" stroke="#9e846a" stroke-width="1.65"/>
+      </g>
+      <use href="#cell-interior"/>
     </g>
-    <g id="fus3-mutant">
-      <text x="500" y="66" font-size="28" text-anchor="middle" font-weight="bold" fill="#172e39">No Fus3 kinase</text>
-      <ellipse cx="500" cy="217" rx="78" ry="84" fill="#e5eeef" stroke="#597682" stroke-width="3"/>
-      <path d="M439 236 C427 202 444 168 462 151" fill="none" stroke="#f6fbfb" stroke-width="4"/>
-      <text x="500" y="349" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">Polarized growth impaired</text>
+    <g id="fus3-mutant" transform="translate(500 220)">
+      <g id="fus3-wall">
+        <path d="M-77 4 C-77 -40 -51 -73 -18 -79 C31 -86 72 -53 78 -10
+          C86 34 59 72 18 79 C-29 86 -74 52 -77 4Z"
+          fill="#ddc3a4" stroke="#594635" stroke-width="3.75"/>
+        <path d="M-68 4 C-68 -34 -46 -65 -16 -70 C27 -76 63 -47 69 -8
+          C76 30 52 64 16 70 C-26 76 -65 46 -68 4Z"
+          fill="#f3e9d8" stroke="#9e846a" stroke-width="1.65"/>
+      </g>
+      <use href="#cell-interior"/>
     </g>
-    <g id="bni1-mutant">
-      <text x="827" y="66" font-size="28" text-anchor="middle" font-weight="bold" fill="#172e39">No Bni1 formin</text>
-      <ellipse cx="827" cy="217" rx="82" ry="76" fill="#e5eeef" stroke="#597682" stroke-width="3"/>
-      <path d="M761 237 Q744 191 792 152" fill="none" stroke="#f6fbfb" stroke-width="4"/>
-      <text x="827" y="349" font-size="23" text-anchor="middle" font-weight="bold" fill="#172e39">Polarized growth impaired</text>
+    <g id="bni1-mutant" transform="translate(827 220)">
+      <g id="bni1-wall">
+        <path d="M-78 6 C-77 -39 -47 -74 -8 -78 C37 -83 74 -54 80 -13
+          C86 28 62 68 23 77 C-26 88 -77 53 -78 6Z"
+          fill="#ddc3a4" stroke="#594635" stroke-width="3.75"/>
+        <path d="M-69 6 C-68 -34 -42 -65 -7 -69 C32 -74 66 -48 71 -11
+          C77 25 56 60 21 68 C-23 78 -68 48 -69 6Z"
+          fill="#f3e9d8" stroke="#9e846a" stroke-width="1.65"/>
+      </g>
+      <use href="#cell-interior"/>
     </g>
-    <text x="500" y="401" font-size="21" text-anchor="middle" font-weight="normal" fill="#172e39">Representative cell shapes after pheromone treatment</text>
+  </g>
+  <g id="labels" font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif"
+    fill="#172e39" text-anchor="middle">
+    <g font-size="28" font-weight="bold">
+      <text x="170" y="66">Wild type</text>
+      <text x="500" y="66">No Fus3 kinase</text>
+      <text x="827" y="66">No Bni1 formin</text>
+    </g>
+    <g font-size="23" font-weight="bold">
+      <text x="170" y="349">Mating projection</text>
+      <text x="500" y="349">Polarized growth impaired</text>
+      <text x="827" y="349">Polarized growth impaired</text>
+    </g>
+    <text x="500" y="401" font-size="21">Representative cell shapes after pheromone treatment</text>
   </g>
 </svg>

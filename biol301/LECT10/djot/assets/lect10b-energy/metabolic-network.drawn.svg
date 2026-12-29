@@ -1,10 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 500" role="img" aria-labelledby="title desc"><title id="title">Interconnected metabolic pathways</title><desc id="desc">Schematic map of shared pathway types found across life; the branches are illustrative rather than a complete pathway inventory.</desc><defs>
-<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#087f8c"/></marker>
-<marker id="heat" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L10 6L1 11Z" fill="#b84731"/></marker>
-<style>text{font-family:Arial,sans-serif;fill:#192b3a}.label{font-size:30px;font-weight:700}.body{font-size:25px}.small{font-size:21px}.center{text-anchor:middle}.line{fill:none;stroke:#263746;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.flow{fill:none;stroke:#087f8c;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arr)}.heat{fill:none;stroke:#b84731;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#heat)}.teal{fill:#d8f0ee;stroke:#087f8c;stroke-width:4}.gold{fill:#fff0c9;stroke:#bd7312;stroke-width:4}.blue{fill:#e0eafa;stroke:#496f9d;stroke-width:4}.coral{fill:#ffe1d8;stroke:#b84731;stroke-width:4}</style>
-</defs>
-<circle class="gold" cx="425" cy="250" r="78"/><text class="label center" x="425" y="242">central</text><text class="body center" x="425" y="276">metabolism</text>
-<rect class="teal" x="35" y="45" width="190" height="70" rx="18"/><text class="body center" x="130" y="89">sugars</text><rect class="blue" x="625" y="45" width="190" height="70" rx="18"/><text class="body center" x="720" y="89">amino acids</text>
-<rect class="blue" x="35" y="375" width="190" height="70" rx="18"/><text class="body center" x="130" y="419">lipids</text><rect class="teal" x="625" y="375" width="190" height="70" rx="18"/><text class="body center" x="720" y="419">nucleotides</text>
-<rect class="coral" x="330" y="32" width="190" height="70" rx="18"/><text class="body center" x="425" y="76">biosynthesis</text><rect class="coral" x="330" y="400" width="190" height="70" rx="18"/><text class="body center" x="425" y="444">breakdown</text>
-<path class="flow" d="M225 90L352 182"/><path class="flow" d="M625 90L498 182"/><path class="flow" d="M225 410L352 318"/><path class="flow" d="M625 410L498 318"/><path class="flow" d="M425 160V112"/><path class="flow" d="M425 341V392"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="923" height="354" viewBox="0 0 923 354" role="img" aria-labelledby="title desc">
+  <title id="title">Central metabolism connects breakdown and biosynthesis</title>
+  <desc id="desc">Breakdown reactions feed a pool of shared metabolic intermediates. Biosynthesis also draws on that pool to make a range of cellular building blocks.</desc>
+  <defs>
+<marker id="blue-tip" viewBox="0 0 14 14" markerWidth="18" markerHeight="18" orient="auto" refX="13" refY="7" markerUnits="userSpaceOnUse"><path d="M1 1L13 7L1 13Z" fill="#2e628c"/></marker>
+<marker id="teal-tip" viewBox="0 0 14 14" markerWidth="18" markerHeight="18" orient="auto" refX="13" refY="7" markerUnits="userSpaceOnUse"><path d="M1 1L13 7L1 13Z" fill="#087a76"/></marker>
+  </defs>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#183249">
+  <text x="137" y="47" font-size="29" font-weight="700" text-anchor="middle" fill="#183249">Fuel molecules</text>
+  <text x="137" y="82" font-size="23" font-weight="400" text-anchor="middle" fill="#2e628c">e.g., sugars and lipids</text>
+  <path d="M137 97V133" fill="none" stroke="#2e628c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue-tip)"/>
+  <rect x="24" y="134" width="226" height="76" rx="14" fill="#e9f4f8" stroke="#2e628c" stroke-width="2"/>
+  <text x="137.0" y="182.8" font-size="30" font-weight="700" text-anchor="middle" fill="#183249">Breakdown</text>
+  <path d="M252 173h60" fill="none" stroke="#087a76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-tip)"/>
+  <rect x="315" y="126" width="293" height="92" rx="14" fill="#dff0eb" stroke="#087a76" stroke-width="2"/>
+  <text x="461" y="160" font-size="29" font-weight="700" text-anchor="middle" fill="#183249">Shared metabolic</text>
+  <text x="461" y="197" font-size="29" font-weight="700" text-anchor="middle" fill="#183249">intermediates</text>
+  <path d="M610 173h60" fill="none" stroke="#087a76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-tip)"/>
+  <rect x="673" y="134" width="226" height="76" rx="14" fill="#e9f4f8" stroke="#2e628c" stroke-width="2"/>
+  <text x="786.0" y="182.8" font-size="30" font-weight="700" text-anchor="middle" fill="#183249">Biosynthesis</text>
+  <path d="M786 211V252" fill="none" stroke="#2e628c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue-tip)"/>
+  <text x="786" y="290" font-size="28" font-weight="700" text-anchor="middle" fill="#183249">Cell building blocks</text>
+  <text x="786" y="326" font-size="21" font-weight="400" text-anchor="middle" fill="#2e628c">Amino acids, nucleotides</text>
+</g>
+</svg>

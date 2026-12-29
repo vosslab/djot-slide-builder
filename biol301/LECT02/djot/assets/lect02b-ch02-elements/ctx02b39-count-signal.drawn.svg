@@ -1,28 +1,39 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="938.125" height="558.750" viewBox="14.375 60.625 938.125 558.750">
-  <title>Illustrative count signal across a temperature series</title>
-  <desc>Original classroom model curve, not measured data. The signal rises from a low baseline to a peak and then falls over a temperature range of 10 to 50 degrees Celsius.</desc>
-  <style>
-    text { font-family: 'Atkinson Hyperlegible Next', Arial, sans-serif; fill: #18252f; }
-    .axis, .tick { stroke: #263746; stroke-width: 3; fill: none; }
-    .tick-label { font-size: 22px; }
-    .axis-label { font-size: 26px; font-weight: 600; }
-  </style>
-  <path class="axis" d="M150 520 V100 M150 520 H930" />
-  <text class="axis-label" x="540" y="605" text-anchor="middle">Temperature (&#176;C)</text>
-  <text class="axis-label" x="45" y="310" text-anchor="middle" transform="rotate(-90 45 310)">Count signal (thousands of counts min&#8315;&#185;)</text>
-  <g class="tick-label" text-anchor="middle">
-    <path class="tick" d="M150 520 v12 M345 520 v12 M540 520 v12 M735 520 v12 M930 520 v12" />
-    <text x="150" y="558">10</text><text x="345" y="558">20</text><text x="540" y="558">30</text><text x="735" y="558">40</text><text x="930" y="558">50</text>
-  </g>
-  <g class="tick-label" text-anchor="end">
-    <path class="tick" d="M138 520 h12 M138 380 h12 M138 240 h12 M138 100 h12" />
-    <text x="124" y="528">0</text><text x="124" y="388">10</text><text x="124" y="248">20</text><text x="124" y="108">30</text>
-  </g>
-  <path d="M150 506 L248 492 L345 506 L443 422 L540 296 L638 128 L735 268 L833 380 L930 506" stroke="#526C8A" stroke-width="6" fill="none" />
-  <g fill="#526C8A">
-    <circle cx="150" cy="506" r="8" /><circle cx="248" cy="492" r="8" /><circle cx="345" cy="506" r="8" />
-    <circle cx="443" cy="422" r="8" /><circle cx="540" cy="296" r="8" /><circle cx="638" cy="128" r="8" />
-    <circle cx="735" cy="268" r="8" /><circle cx="833" cy="380" r="8" /><circle cx="930" cy="506" r="8" />
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="488" viewBox="0 0 820 488" role="img" aria-labelledby="title desc">
+<title id="title">Illustrative count signal across a temperature series</title>
+<desc id="desc">Original classroom model curve, not measured data. The signal rises from a low baseline to a peak and then falls over a temperature range of 10 to 50 degrees Celsius.</desc>
+<g font-family="Atkinson Hyperlegible Next, Arial, sans-serif" fill="#1c3448">
+<text x="122" y="32" font-size="26" font-weight="700" text-anchor="start" fill="#1c3448">Classroom model</text>
+<text x="790" y="32" font-size="18" font-weight="500" text-anchor="end" fill="#1c3448">Illustrative count signal</text>
+<path d="M122 402L791 402" fill="none" stroke="#d8e3e9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="106" y="410" font-size="22" font-weight="500" text-anchor="end" fill="#1c3448">0</text>
+<path d="M122 292.333L791 292.333" fill="none" stroke="#d8e3e9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="106" y="300.333" font-size="22" font-weight="500" text-anchor="end" fill="#1c3448">10</text>
+<path d="M122 182.667L791 182.667" fill="none" stroke="#d8e3e9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="106" y="190.667" font-size="22" font-weight="500" text-anchor="end" fill="#1c3448">20</text>
+<path d="M122 73L791 73" fill="none" stroke="#d8e3e9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="106" y="81" font-size="22" font-weight="500" text-anchor="end" fill="#1c3448">30</text>
+<path d="M122 402L122 410" fill="none" stroke="#1c3448" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="122" y="433" font-size="22" font-weight="500" text-anchor="middle" fill="#1c3448">10</text>
+<path d="M289.25 402L289.25 410" fill="none" stroke="#1c3448" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="289.25" y="433" font-size="22" font-weight="500" text-anchor="middle" fill="#1c3448">20</text>
+<path d="M456.5 402L456.5 410" fill="none" stroke="#1c3448" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="456.5" y="433" font-size="22" font-weight="500" text-anchor="middle" fill="#1c3448">30</text>
+<path d="M623.75 402L623.75 410" fill="none" stroke="#1c3448" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="623.75" y="433" font-size="22" font-weight="500" text-anchor="middle" fill="#1c3448">40</text>
+<path d="M791 402L791 410" fill="none" stroke="#1c3448" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="791" y="433" font-size="22" font-weight="500" text-anchor="middle" fill="#1c3448">50</text>
+<path d="M122 70V402H791" fill="none" stroke="#1c3448" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="456" y="468" font-size="24" font-weight="700" text-anchor="middle" fill="#1c3448">Temperature (°C)</text>
+<g transform="translate(34 245) rotate(-90)"><text x="0" y="0" font-size="22" font-weight="600" text-anchor="middle" fill="#1c3448">Count signal (×1,000 counts/min)</text></g>
+<path d="M122 391.033L206.054 380.067L289.25 391.033L373.304 325.233L456.5 226.533L540.554 94.9333L623.75 204.6L707.804 292.333L791 391.033" fill="none" stroke="#276581" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="122" cy="391.033" r="6.3" fill="#276581" stroke="white" stroke-width="1.5"/>
+<circle cx="206.054" cy="380.067" r="6.3" fill="#276581" stroke="white" stroke-width="1.5"/>
+<circle cx="289.25" cy="391.033" r="6.3" fill="#276581" stroke="white" stroke-width="1.5"/>
+<circle cx="373.304" cy="325.233" r="6.3" fill="#276581" stroke="white" stroke-width="1.5"/>
+<circle cx="456.5" cy="226.533" r="6.3" fill="#276581" stroke="white" stroke-width="1.5"/>
+<circle cx="540.554" cy="94.9333" r="6.3" fill="#276581" stroke="white" stroke-width="1.5"/>
+<circle cx="623.75" cy="204.6" r="6.3" fill="#276581" stroke="white" stroke-width="1.5"/>
+<circle cx="707.804" cy="292.333" r="6.3" fill="#276581" stroke="white" stroke-width="1.5"/>
+<circle cx="791" cy="391.033" r="6.3" fill="#276581" stroke="white" stroke-width="1.5"/>
+</g>
 </svg>

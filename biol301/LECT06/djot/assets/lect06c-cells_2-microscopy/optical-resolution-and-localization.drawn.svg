@@ -1,77 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-     width="1152" height="407" viewBox="0 0 1152 407"
-     role="img" aria-labelledby="optical-title optical-description">
-  <title id="optical-title">Resolving two fluorescent labels</title>
-  <desc id="optical-description">Conventional fluorescence merges a pair of labels 100 nm apart into one peak. A STED model at the same scale shows separate peaks. In a different experiment at a finer scale, MINFLUX distinguished DNA-origami labels 6 nm apart. Dot clusters schematically show repeated estimates for each label. About 1 nm is the precision of the individual positions, whereas 6 nm is the separation demonstrated for the pair.</desc>
-  <metadata>Original BIOL 301 schematic. Conventional light and STED profiles are illustrative sums of two Gaussian spots, normalized independently. MINFLUX dots are schematic, based on reported separation and localization precision in Balzarotti et al. (2017), doi:10.1126/science.aak9913.</metadata>
-  <defs>
-    <g id="shared-profile-axes" fill="none" stroke="#525D68" stroke-width="2">
-      <path d="M24 119v145h304m-7-5 7 5-7 5"/>
-      <path d="M138 265v21m76-21v21m-76-6h76"/>
-    </g>
-    <g id="shared-label-positions">
-      <path d="M138 134v126m76-126v126" stroke-dasharray="4 6" stroke-width="1.5" opacity=".58"/>
-      <path d="M132 264l6-10 6 10zm76 0 6-10 6 10z" stroke="none"/>
-    </g>
-  </defs>
-  <g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, sans-serif" fill="#253340">
-    <path d="M383 11v384" fill="none" stroke="#CFD8E1" stroke-width="2"/>
-    <path d="M767 11v384" fill="none" stroke="#A8B6C4" stroke-dasharray="5 7" stroke-width="2"/>
-
-    <g id="conventional-fluorescence" transform="translate(16 0)">
-      <text x="176" y="34" text-anchor="middle" font-size="32" font-weight="700" fill="#164779">Conventional Light</text>
-      <text x="176" y="70" text-anchor="middle" font-size="24">&#8776;200 nm lateral resolution</text>
-      <text x="24" y="109" font-size="20">Signal</text>
-      <path id="conventional-profile" d="M24 248.5C80 227 105 192 138 157C157 139 195 139 214 157C247 192 272 227 328 248.5V264H24Z" fill="#D8E7F7"/>
-      <use xlink:href="#shared-label-positions" fill="#164779" stroke="#164779"/>
-      <path d="M24 248.5C80 227 105 192 138 157C157 139 195 139 214 157C247 192 272 227 328 248.5" fill="none" stroke="#164779" stroke-width="5" stroke-linecap="round"/>
-      <use xlink:href="#shared-profile-axes"/>
-      <text x="176" y="317" text-anchor="middle" font-size="23">100 nm between labels</text>
-      <text x="176" y="379" text-anchor="middle" font-size="28" font-weight="700" fill="#164779">One blended peak</text>
-    </g>
-
-    <g id="sted-fluorescence" transform="translate(400 0)">
-      <text x="176" y="34" text-anchor="middle" font-size="32" font-weight="700" fill="#006452">STED Fluorescence</text>
-      <text x="176" y="70" text-anchor="middle" font-size="24">50 nm lateral resolution (model)</text>
-      <text x="24" y="109" font-size="20">Signal</text>
-      <path id="sted-profile" d="M24 264H87C111 264 117 144 138 144C157 144 159 249 176 249C193 249 195 144 214 144C235 144 241 264 265 264H328Z" fill="#D3EBE5"/>
-      <use xlink:href="#shared-label-positions" fill="#006452" stroke="#006452"/>
-      <path d="M86 264C111 264 117 144 138 144C157 144 159 249 176 249C193 249 195 144 214 144C235 144 241 264 266 264" fill="none" stroke="#006452" stroke-width="5" stroke-linecap="round"/>
-      <use xlink:href="#shared-profile-axes"/>
-      <text x="176" y="317" text-anchor="middle" font-size="23">100 nm between labels</text>
-      <text x="176" y="379" text-anchor="middle" font-size="28" font-weight="700" fill="#006452">Two distinct peaks</text>
-    </g>
-
-    <g id="minflux-localizations" transform="translate(784 0)">
-      <text x="176" y="34" text-anchor="middle" font-size="32" font-weight="700" fill="#633A7B">MINFLUX Fluorescence</text>
-      <text x="176" y="70" text-anchor="middle" font-size="24">DNA origami experiment</text>
-      <text x="176" y="109" text-anchor="middle" font-size="20">Label position estimates</text>
-      <g id="first-label-estimates" fill="#633A7B">
-        <circle cx="71" cy="183" r="5"/><circle cx="91" cy="195" r="5"/>
-        <circle cx="106" cy="162" r="5"/><circle cx="98" cy="174" r="5"/>
-        <circle cx="78" cy="161" r="5"/><circle cx="88" cy="178" r="5"/>
-        <circle cx="114" cy="184" r="5"/><circle cx="106" cy="200" r="5"/>
-        <circle cx="87" cy="212" r="5"/><circle cx="66" cy="198" r="5"/>
-        <circle cx="123" cy="168" r="5"/><circle cx="100" cy="221" r="5"/>
-        <circle cx="118" cy="209" r="5"/><circle cx="83" cy="201" r="5"/>
-        <circle cx="110" cy="146" r="5"/><circle cx="139" cy="197" r="5"/>
-        <circle cx="99" cy="185" r="5"/>
-      </g>
-      <g id="second-label-estimates" fill="#633A7B">
-        <circle cx="231" cy="167" r="5"/><circle cx="252" cy="180" r="5"/>
-        <circle cx="247" cy="197" r="5"/><circle cx="263" cy="201" r="5"/>
-        <circle cx="276" cy="173" r="5"/><circle cx="233" cy="189" r="5"/>
-        <circle cx="263" cy="168" r="5"/><circle cx="286" cy="190" r="5"/>
-        <circle cx="276" cy="214" r="5"/><circle cx="245" cy="216" r="5"/>
-        <circle cx="261" cy="224" r="5"/><circle cx="225" cy="206" r="5"/>
-        <circle cx="242" cy="153" r="5"/><circle cx="271" cy="145" r="5"/>
-        <circle cx="254" cy="188" r="5"/><circle cx="282" cy="202" r="5"/>
-        <circle cx="266" cy="184" r="5"/>
-      </g>
-      <path d="M99 194v70m154-70v70" fill="none" stroke="#633A7B" stroke-width="1.5" stroke-dasharray="4 6" opacity=".58"/>
-      <path d="M99 265v21m154-21v21M99 280h154" fill="none" stroke="#525D68" stroke-width="2"/>
-      <text x="176" y="317" text-anchor="middle" font-size="23">6 nm between labels</text>
-      <text x="176" y="379" text-anchor="middle" font-size="28" font-weight="700" fill="#633A7B">&#8776;1 nm position precision</text>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="499" viewBox="0 0 900 499" role="img" aria-labelledby="title desc">
+<title id="title">Lateral resolution and localization precision</title>
+<desc id="desc">Conventional fluorescence gives one blended peak for labels 100 nm apart. The STED model separates the same pair at the same horizontal scale. Separately, MINFLUX resolved DNA origami labels 6 nm apart with about 1 nm localization precision. Dots are schematic position estimates.</desc>
+<metadata>Original BIOL 301 course schematic. Balzarotti et al., Science 2017, doi:10.1126/science.aak9913. Top traces are illustrative Gaussian sums, normalized independently.</metadata>
+<defs></defs>
+<g font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="450" y="35" font-size="31" text-anchor="middle" fill="#183341" font-weight="700">Same 100 nm label pair &#183; Fluorescence models</text>
+<text x="235.5" y="76" font-size="30" text-anchor="middle" fill="#225e86" font-weight="700">Conventional light</text>
+<text x="235.5" y="105" font-size="23" text-anchor="middle" fill="#4a626a" font-weight="400">&#8776;200 nm lateral resolution</text>
+<path d="M63 128V249H408" fill="none" stroke="#4a626a" stroke-width="2.8"/>
+<line x1="178.0" y1="130" x2="178.0" y2="249" stroke="#4a626a" stroke-width="1.6" stroke-dasharray="5 5"/>
+<line x1="293.0" y1="130" x2="293.0" y2="249" stroke="#4a626a" stroke-width="1.6" stroke-dasharray="5 5"/>
+<path d="M178.0 256v8H293.0v-8" fill="none" stroke="#4a626a" stroke-width="2.8"/>
+<path d="M63.0 217.8L65.3 216.7L67.6 215.5L69.9 214.3L72.2 213.0L74.5 211.8L76.8 210.5L79.1 209.2L81.4 207.9L83.7 206.6L86.0 205.2L88.3 203.9L90.6 202.5L92.9 201.1L95.2 199.7L97.5 198.3L99.8 196.8L102.1 195.4L104.4 193.9L106.7 192.5L109.0 191.0L111.3 189.6L113.6 188.1L115.9 186.6L118.2 185.1L120.5 183.7L122.8 182.2L125.1 180.7L127.4 179.3L129.7 177.8L132.0 176.4L134.3 174.9L136.6 173.5L138.9 172.1L141.2 170.7L143.5 169.3L145.8 167.9L148.1 166.6L150.4 165.2L152.7 163.9L155.0 162.6L157.3 161.4L159.6 160.1L161.9 158.9L164.2 157.7L166.5 156.5L168.8 155.4L171.1 154.3L173.4 153.2L175.7 152.1L178.0 151.1L180.3 150.1L182.6 149.2L184.9 148.2L187.2 147.4L189.5 146.5L191.8 145.7L194.1 144.9L196.4 144.2L198.7 143.5L201.0 142.8L203.3 142.2L205.6 141.6L207.9 141.1L210.2 140.6L212.5 140.2L214.8 139.8L217.1 139.4L219.4 139.1L221.7 138.8L224.0 138.5L226.3 138.3L228.6 138.2L230.9 138.1L233.2 138.0L235.5 138.0L237.8 138.0L240.1 138.1L242.4 138.2L244.7 138.3L247.0 138.5L249.3 138.8L251.6 139.1L253.9 139.4L256.2 139.8L258.5 140.2L260.8 140.6L263.1 141.1L265.4 141.6L267.7 142.2L270.0 142.8L272.3 143.5L274.6 144.2L276.9 144.9L279.2 145.7L281.5 146.5L283.8 147.4L286.1 148.2L288.4 149.2L290.7 150.1L293.0 151.1L295.3 152.1L297.6 153.2L299.9 154.3L302.2 155.4L304.5 156.5L306.8 157.7L309.1 158.9L311.4 160.1L313.7 161.4L316.0 162.6L318.3 163.9L320.6 165.2L322.9 166.6L325.2 167.9L327.5 169.3L329.8 170.7L332.1 172.1L334.4 173.5L336.7 174.9L339.0 176.4L341.3 177.8L343.6 179.3L345.9 180.7L348.2 182.2L350.5 183.7L352.8 185.1L355.1 186.6L357.4 188.1L359.7 189.6L362.0 191.0L364.3 192.5L366.6 193.9L368.9 195.4L371.2 196.8L373.5 198.3L375.8 199.7L378.1 201.1L380.4 202.5L382.7 203.9L385.0 205.2L387.3 206.6L389.6 207.9L391.9 209.2L394.2 210.5L396.5 211.8L398.8 213.0L401.1 214.3L403.4 215.5L405.7 216.7L408.0 217.8" fill="none" stroke="#225e86" stroke-width="5"/>
+<text x="235.5" y="290" font-size="25" text-anchor="middle" fill="#183341" font-weight="400">100 nm</text>
+<text x="670.5" y="76" font-size="30" text-anchor="middle" fill="#197477" font-weight="700">STED</text>
+<text x="670.5" y="105" font-size="23" text-anchor="middle" fill="#4a626a" font-weight="400">50 nm lateral resolution in this model</text>
+<path d="M498 128V249H843" fill="none" stroke="#4a626a" stroke-width="2.8"/>
+<line x1="613.0" y1="130" x2="613.0" y2="249" stroke="#4a626a" stroke-width="1.6" stroke-dasharray="5 5"/>
+<line x1="728.0" y1="130" x2="728.0" y2="249" stroke="#4a626a" stroke-width="1.6" stroke-dasharray="5 5"/>
+<path d="M613.0 256v8H728.0v-8" fill="none" stroke="#4a626a" stroke-width="2.8"/>
+<path d="M498.0 249.0L500.3 249.0L502.6 249.0L504.9 249.0L507.2 249.0L509.5 249.0L511.8 249.0L514.1 248.9L516.4 248.9L518.7 248.9L521.0 248.9L523.3 248.8L525.6 248.7L527.9 248.6L530.2 248.5L532.5 248.3L534.8 248.1L537.1 247.8L539.4 247.4L541.7 246.9L544.0 246.3L546.3 245.6L548.6 244.7L550.9 243.5L553.2 242.2L555.5 240.6L557.8 238.7L560.1 236.5L562.4 234.0L564.7 231.1L567.0 227.7L569.3 224.0L571.6 219.9L573.9 215.4L576.2 210.5L578.5 205.2L580.8 199.6L583.1 193.8L585.4 187.8L587.7 181.7L590.0 175.6L592.3 169.6L594.6 163.8L596.9 158.3L599.2 153.3L601.5 148.9L603.8 145.1L606.1 142.1L608.4 139.8L610.7 138.5L613.0 138.0L615.3 138.5L617.6 139.8L619.9 142.0L622.2 145.1L624.5 148.9L626.8 153.3L629.1 158.3L631.4 163.7L633.7 169.5L636.0 175.4L638.3 181.5L640.6 187.5L642.9 193.4L645.2 199.1L647.5 204.5L649.8 209.5L652.1 214.1L654.4 218.3L656.7 221.9L659.0 225.1L661.3 227.6L663.6 229.6L665.9 231.1L668.2 231.9L670.5 232.2L672.8 231.9L675.1 231.1L677.4 229.6L679.7 227.6L682.0 225.1L684.3 221.9L686.6 218.3L688.9 214.1L691.2 209.5L693.5 204.5L695.8 199.1L698.1 193.4L700.4 187.5L702.7 181.5L705.0 175.4L707.3 169.5L709.6 163.7L711.9 158.3L714.2 153.3L716.5 148.9L718.8 145.1L721.1 142.0L723.4 139.8L725.7 138.5L728.0 138.0L730.3 138.5L732.6 139.8L734.9 142.1L737.2 145.1L739.5 148.9L741.8 153.3L744.1 158.3L746.4 163.8L748.7 169.6L751.0 175.6L753.3 181.7L755.6 187.8L757.9 193.8L760.2 199.6L762.5 205.2L764.8 210.5L767.1 215.4L769.4 219.9L771.7 224.0L774.0 227.7L776.3 231.1L778.6 234.0L780.9 236.5L783.2 238.7L785.5 240.6L787.8 242.2L790.1 243.5L792.4 244.7L794.7 245.6L797.0 246.3L799.3 246.9L801.6 247.4L803.9 247.8L806.2 248.1L808.5 248.3L810.8 248.5L813.1 248.6L815.4 248.7L817.7 248.8L820.0 248.9L822.3 248.9L824.6 248.9L826.9 248.9L829.2 249.0L831.5 249.0L833.8 249.0L836.1 249.0L838.4 249.0L840.7 249.0L843.0 249.0" fill="none" stroke="#197477" stroke-width="5"/>
+<text x="670.5" y="290" font-size="25" text-anchor="middle" fill="#183341" font-weight="400">100 nm</text>
+<text x="22" y="195" font-size="24" text-anchor="middle" fill="#183341" font-weight="400" transform="rotate(-90 22 195)">Signal</text>
+<line x1="45" y1="316" x2="854" y2="316" stroke="#98aeb7" stroke-width="2"/>
+<text x="455" y="353" font-size="31" text-anchor="middle" fill="#654686" font-weight="700">MINFLUX &#183; Separate DNA origami experiment</text>
+<text x="290" y="481" font-size="25" text-anchor="middle" fill="#654686" font-weight="700">6 nm between labels</text>
+<text x="628" y="413" font-size="28" text-anchor="middle" fill="#654686" font-weight="700">&#8776;1 nm position precision</text>
+<text x="628" y="448" font-size="24" text-anchor="middle" fill="#4a626a" font-weight="400">Dots illustrate repeated estimates</text>
+<circle cx="207.79" cy="410.4" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="203.68" cy="410.06" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="207.59" cy="403.46" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="235.55" cy="399.49" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="215.26" cy="394.3" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="215.43" cy="396.15" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="184.27" cy="418.71" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="244.18" cy="398.04" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="203.36" cy="391.12" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="231.78" cy="416.12" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="226.97" cy="403.49" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="177.33" cy="410.91" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="179.38" cy="404.93" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="203.86" cy="414.08" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="226.6" cy="415.43" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="200.12" cy="414.95" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="210.83" cy="402.39" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="345.03" cy="413.32" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="360.78" cy="421.88" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="360.77" cy="427.39" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="357.69" cy="394.68" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="374.02" cy="416.72" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="365.09" cy="407.28" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="363.72" cy="423.61" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="375.0" cy="396.66" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="378.71" cy="413.27" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="359.53" cy="405.78" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="377.36" cy="419.41" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="388.47" cy="415.28" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="357.34" cy="392.11" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="372.07" cy="407.75" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="379.51" cy="413.99" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="376.44" cy="409.4" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<circle cx="371.38" cy="404.19" r="4" fill="#654686" stroke="none" stroke-width="3"/>
+<path d="M208 437v11h164v-11" fill="none" stroke="#654686" stroke-width="2.8"/>
+</g>
 </svg>

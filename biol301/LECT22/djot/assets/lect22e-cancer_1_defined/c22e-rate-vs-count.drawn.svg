@@ -1,1 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200px" height="700px" viewBox="0 0 1200 700"><title>Death counts and age-adjusted rates in 2019 and 2020</title><desc>Original two-panel chart from CDC NCHS Data Brief 427 Figure 4 and NVSR 72(13) Table B.</desc><style>text{font-family:Arial,sans-serif;fill:#20364C}.h{font-size:34px;font-weight:700}.m{font-size:27px;font-weight:600}.s{font-size:22px}</style><text x="280" y="105" text-anchor="middle" class="h">Death count</text><text x="280" y="145" text-anchor="middle" class="s">people</text><line x1="90" y1="530" x2="520" y2="530" stroke="#71818B" stroke-width="3" stroke-linecap="round"/><rect x="165" y="300" width="125" height="230" rx="14" fill="#D9E8EE" stroke="#347FA3" stroke-width="3"/><rect x="330" y="295" width="125" height="235" rx="14" fill="#D9E8EE" stroke="#347FA3" stroke-width="3"/><text x="227" y="280" text-anchor="middle" class="s">599,601</text><text x="392" y="275" text-anchor="middle" class="s">602,350</text><text x="227" y="570" text-anchor="middle" class="s">2019</text><text x="392" y="570" text-anchor="middle" class="s">2020</text><text x="890" y="105" text-anchor="middle" class="h">Age-adjusted rate</text><text x="890" y="145" text-anchor="middle" class="s">per 100,000</text><line x1="670" y1="530" x2="1100" y2="530" stroke="#71818B" stroke-width="3" stroke-linecap="round"/><rect x="745" y="300" width="125" height="230" rx="14" fill="#EBD8D7" stroke="#C64E55" stroke-width="3"/><rect x="910" y="304" width="125" height="226" rx="14" fill="#EBD8D7" stroke="#C64E55" stroke-width="3"/><text x="807" y="280" text-anchor="middle" class="s">146.2</text><text x="972" y="284" text-anchor="middle" class="s">144.1</text><text x="807" y="570" text-anchor="middle" class="s">2019</text><text x="972" y="570" text-anchor="middle" class="s">2020</text><text x="600" y="650" text-anchor="middle" class="m">Counts rose while the age-adjusted rate fell.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="467" viewBox="0 0 800 467" role="img" aria-labelledby="title desc">
+  <title id="title">U.S. cancer deaths and age-adjusted rates, 2019&#8211;2020</title>
+  <desc id="desc">From 2019 to 2020 U.S. cancer deaths rose from 599,601 to 602,350. The age-adjusted rate fell from 146.2 to 144.1 deaths per 100,000. Each panel uses a zero baseline. Original course chart from CDC NCHS Data Brief 427 Figure 4 and NVSR 72(13) Table B.</desc>
+  <g font-family="'Atkinson Hyperlegible Next', Arial, sans-serif" fill="#17324A">
+    <path d="M399 25V442" stroke="#C8D5DB" stroke-width="1.6"/>
+    <g id="count">
+      <text x="203" y="48" text-anchor="middle" font-size="30" font-weight="700" fill="#17324A">Death count</text>
+      <text x="203" y="79" text-anchor="middle" font-size="23" font-weight="400" fill="#42596A">Deaths</text>
+      <path d="M82 137H73V341" fill="none" stroke="#42596A" stroke-width="1.6"/>
+      <text x="66" y="145" text-anchor="end" font-size="21" font-weight="400" fill="#42596A">700k</text>
+      <text x="66" y="349" text-anchor="end" font-size="21" font-weight="400" fill="#42596A">0</text>
+      <rect x="99" y="166.259137" width="105" height="174.740863" fill="#B7D7E5"/>
+      <text x="151.5" y="155.26" text-anchor="middle" font-size="28" font-weight="700" fill="#17324A">599,601</text>
+      <text x="151.5" y="374" text-anchor="middle" font-size="24" font-weight="400" fill="#17324A">2019</text>
+      <rect x="237" y="165.458000" width="105" height="175.542000" fill="#B7D7E5"/>
+      <text x="289.5" y="154.46" text-anchor="middle" font-size="28" font-weight="700" fill="#17324A">602,350</text>
+      <text x="289.5" y="374" text-anchor="middle" font-size="24" font-weight="400" fill="#17324A">2020</text>
+      <path d="M73 341H350" stroke="#42596A" stroke-width="2"/>
+      <text x="203" y="425" text-anchor="middle" font-size="27" font-weight="700" fill="#17324A">&#8593; 2,749 deaths</text>
+    </g>
+    <g id="rate">
+      <text x="593" y="48" text-anchor="middle" font-size="30" font-weight="700" fill="#17324A">Age-adjusted rate</text>
+      <text x="593" y="79" text-anchor="middle" font-size="23" font-weight="400" fill="#42596A">Deaths per 100,000</text>
+      <path d="M472 137H463V341" fill="none" stroke="#42596A" stroke-width="1.6"/>
+      <text x="456" y="145" text-anchor="end" font-size="21" font-weight="400" fill="#42596A">160</text>
+      <text x="456" y="349" text-anchor="end" font-size="21" font-weight="400" fill="#42596A">0</text>
+      <rect x="489" y="154.595000" width="105" height="186.405000" fill="#E9BDBB"/>
+      <text x="541.5" y="143.59" text-anchor="middle" font-size="28" font-weight="700" fill="#17324A">146.2</text>
+      <text x="541.5" y="374" text-anchor="middle" font-size="24" font-weight="400" fill="#17324A">2019</text>
+      <rect x="627" y="157.272500" width="105" height="183.727500" fill="#E9BDBB"/>
+      <text x="679.5" y="146.27" text-anchor="middle" font-size="28" font-weight="700" fill="#17324A">144.1</text>
+      <text x="679.5" y="374" text-anchor="middle" font-size="24" font-weight="400" fill="#17324A">2020</text>
+      <path d="M463 341H740" stroke="#42596A" stroke-width="2"/>
+      <text x="593" y="425" text-anchor="middle" font-size="27" font-weight="700" fill="#17324A">&#8595; 2.1 per 100,000</text>
+    </g>
+  </g>
+</svg>

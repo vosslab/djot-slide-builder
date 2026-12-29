@@ -6,12 +6,11 @@
       <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
     </marker>
   </defs>
-  <rect width="880" height="350" rx="22" fill="#ffffff"/>
   <rect x="14" y="14" width="852" height="322" rx="24" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
   <rect x="30" y="26" width="114" height="38" rx="19" fill="#e2e8f0"/>
-  <text x="87" y="53" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#334155">NUCLEUS</text>
+  <text x="87" y="53" text-anchor="middle" font-family="'Atkinson Hyperlegible Next',Arial,sans-serif" font-size="25" font-weight="700" fill="#334155">NUCLEUS</text>
 
-  <g font-family="Arial, Helvetica, sans-serif" fill="#172554">
+  <g font-family="'Atkinson Hyperlegible Next',Arial,sans-serif" fill="#172554">
     <rect x="30" y="80" width="245" height="231" rx="18" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
     <text x="152" y="114" text-anchor="middle" font-size="27" font-weight="700">Chromatin</text>
     <text x="152" y="143" text-anchor="middle" font-size="25">modification</text>
@@ -31,7 +30,7 @@
     <text x="440" y="290" text-anchor="middle" font-size="25" fill="#475569">RNA copy is made</text>
 
     <rect x="606" y="74" width="244" height="243" rx="18" fill="#ecfeff" stroke="#0891b2" stroke-width="7"/>
-    <rect x="638" y="62" width="180" height="36" rx="18" fill="#0891b2"/>
+    <rect x="638" y="62" width="180" height="36" rx="18" fill="#06708a"/>
     <text x="728" y="88" text-anchor="middle" font-size="25" font-weight="700" fill="#ffffff">FOCUS STAGE</text>
     <text x="728" y="129" text-anchor="middle" font-size="27" font-weight="700">RNA processing</text>
     <path d="M635 171 H815" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>

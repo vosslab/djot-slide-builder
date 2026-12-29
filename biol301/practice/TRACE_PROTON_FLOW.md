@@ -11,7 +11,7 @@ answer visible.
 For ATP production, redraw both arrows through ATP synthase and mark where ATP forms. You can
 also name the starting compartment, ending compartment, and ATP location for each organelle.
 
-![Two proposed proton routes through ATP synthase. A text version follows.](../LECT14/djot/assets/lect14c-photo5-chemiosmosis/proton-route-challenge.drawn.svg)
+![The ATP synthase head projects into the matrix in the mitochondrion and into the stroma in the chloroplast. A text version of the proposed routes follows.](../LECT14/djot/assets/lect14c-photo5-chemiosmosis/proton-route-challenge.drawn.svg)
 
 **Proposed routes in words.** In the mitochondrion, the arrow goes up from the matrix (lower
 H&#8314;) to the intermembrane space (higher H&#8314;), where the sketch places ATP. In the

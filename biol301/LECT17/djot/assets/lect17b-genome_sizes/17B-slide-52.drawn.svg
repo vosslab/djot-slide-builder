@@ -1,25 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="701" height="421" viewBox="28 64 701 421" role="img" aria-labelledby="title desc">
-<title id="title">Annotated protein-coding genes in three reference assemblies</title><desc id="desc">RefSeq annotation reports list human primary assembly 19,853, rice 27,912 and maize 37,380 protein-coding genes. Reports are from different years and counts depend on assembly and annotation.</desc>
-<g font-family="Arial, sans-serif" fill="#142a32">
-<text x="135" y="108" text-anchor="end" font-size="29" font-weight="bold" fill="#142a32">Human</text>
-<rect x="157" y="74" width="248.16" height="49" rx="5" fill="#278095"/>
-<text x="418.1625" y="108" text-anchor="start" font-size="27" font-weight="bold" fill="#142a32">19,853</text>
-<text x="135" y="220" text-anchor="end" font-size="29" font-weight="bold" fill="#142a32">Rice</text>
-<rect x="157" y="186" width="348.90" height="49" rx="5" fill="#278095"/>
-<text x="518.9" y="220" text-anchor="start" font-size="27" font-weight="bold" fill="#142a32">27,912</text>
-<text x="135" y="332" text-anchor="end" font-size="29" font-weight="bold" fill="#142a32">Corn</text>
-<rect x="157" y="298" width="467.25" height="49" rx="5" fill="#278095"/>
-<text x="637.25" y="332" text-anchor="start" font-size="27" font-weight="bold" fill="#142a32">37,380</text>
-<line x1="157" y1="405" x2="657" y2="405" stroke="#142a32" stroke-width="2"/>
-<line x1="157.0" y1="405" x2="157.0" y2="413" stroke="#142a32" stroke-width="2"/>
-<text x="157.0" y="440" text-anchor="middle" font-size="24" font-weight="normal" fill="#142a32">0k</text>
-<line x1="282.0" y1="405" x2="282.0" y2="413" stroke="#142a32" stroke-width="2"/>
-<text x="282.0" y="440" text-anchor="middle" font-size="24" font-weight="normal" fill="#142a32">10k</text>
-<line x1="407.0" y1="405" x2="407.0" y2="413" stroke="#142a32" stroke-width="2"/>
-<text x="407.0" y="440" text-anchor="middle" font-size="24" font-weight="normal" fill="#142a32">20k</text>
-<line x1="532.0" y1="405" x2="532.0" y2="413" stroke="#142a32" stroke-width="2"/>
-<text x="532.0" y="440" text-anchor="middle" font-size="24" font-weight="normal" fill="#142a32">30k</text>
-<line x1="657.0" y1="405" x2="657.0" y2="413" stroke="#142a32" stroke-width="2"/>
-<text x="657.0" y="440" text-anchor="middle" font-size="24" font-weight="normal" fill="#142a32">40k</text>
-<text x="407" y="470" text-anchor="middle" font-size="22" font-weight="normal" fill="#142a32">Annotated protein-coding genes</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 479"
+     role="img" aria-labelledby="title description"
+     font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif">
+  <title id="title">RefSeq coding gene counts for three reference assemblies</title>
+  <desc id="description">The zero-based bars show NCBI RefSeq protein-coding annotation counts of 19,853 for human GRCh38.p14 Primary Assembly (report 110, 2022), 27,912 for rice Nipponbare IRGSP-1.0 (report 101, 2016), and 37,380 for corn B73 RefGen_v4 (report 101, 2017).</desc>
+  <metadata>NCBI RefSeq annotations: Homo sapiens 110 (GCF_000001405.40, Primary Assembly column); Oryza sativa Japonica Group 101 (GCF_001433935.1); Zea mays 101 (GCF_000005005.2). Course notes checked Dec 23, 2026.</metadata>
+  <style>
+    text { fill: #192c40; font-size: 31px; }
+    .heading { font-size: 36px; font-weight: 700; }
+    .assembly { fill: #425c70; font-size: 29px; }
+    .count { font-weight: 700; }
+    .bar { fill: #247184; }
+  </style>
+  <text x="34" y="43" class="heading">NCBI RefSeq annotation snapshots</text>
+  <g id="human">
+    <text x="34" y="111" class="heading">Human</text>
+    <rect x="250" y="81" width="367.2805" height="40" rx="4" class="bar"/>
+    <text x="634" y="111" class="count">19,853</text>
+    <text x="34" y="151" class="assembly">GRCh38.p14 primary assembly · report 110 (2022)</text>
+  </g>
+  <g id="rice">
+    <text x="34" y="219" class="heading">Rice</text>
+    <rect x="250" y="189" width="516.372" height="40" rx="4" class="bar"/>
+    <text x="783" y="219" class="count">27,912</text>
+    <text x="34" y="259" class="assembly">Nipponbare IRGSP-1.0 · report 101 (2016)</text>
+  </g>
+  <g id="corn">
+    <text x="34" y="327" class="heading">Corn</text>
+    <rect x="250" y="297" width="691.53" height="40" rx="4" class="bar"/>
+    <text x="958" y="327" class="count">37,380</text>
+    <text x="34" y="367" class="assembly">B73 RefGen_v4 · report 101 (2017)</text>
+  </g>
+  <g id="axis" text-anchor="middle">
+    <path d="M250 382H990 M250 382V392 M435 382V392 M620 382V392 M805 382V392 M990 382V392"
+          fill="none" stroke="#456178" stroke-width="3"/>
+    <text x="250" y="422">0</text>
+    <text x="435" y="422">10k</text>
+    <text x="620" y="422">20k</text>
+    <text x="805" y="422">30k</text>
+    <text x="990" y="422">40k</text>
+    <text x="620" y="459" class="count">Annotated protein-coding genes</text>
+  </g>
+</svg>
