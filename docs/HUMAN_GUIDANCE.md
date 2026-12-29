@@ -8,6 +8,18 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 [PROPAGATED HEADER - ENTRIES BELOW ARE YOURS]
 <!-- VENDORED HEADER: END -->
 
+- Skip Gus Cameron for my classes. I have trouble following his speech and reading
+  his handwriting during calculations.
+- I like QMULOfficial for lab demos. Show the hands-on part. Pans over stills, meters
+  and narrated slides add little. Prefer landscape footage for projection.
+- For video review, pair the original YouTube slide with a second slide explaining how
+  and where the video fits. A narrated still image with a few moving dots adds little.
+- Keep my existing videos. Have an LLM agent find 10 to 15 choices for gaps in the
+  day's lesson. I curate them. See [CLASSROOM_VIDEO_GUIDANCE.md](CLASSROOM_VIDEO_GUIDANCE.md).
+- I prefer videos under 15 minutes. A longer one can be worth it. Include a direct teaching
+  choice and leave room for a silly tangent. Substance comes first.
+- I stopped following YouTubers about seven years ago. Help me discover newer work and
+  creators outside my radar.
 - Use the configured system Python through `source source_me.sh && python3`.
   I do not allow virtual environments in this repository (December 23, 2026).
 - For W2, students must run their chosen paper through my research-paper analyzer,

@@ -283,6 +283,11 @@ For a reorganized annual-source merge, use the topic map and the method in
 
 ## Practical helpers
 
+For an offline inventory and optional YouTube searches, follow
+[CLASSROOM_VIDEO_GUIDANCE.md](CLASSROOM_VIDEO_GUIDANCE.md). Have an agent identify gaps
+and bring the instructor a shortlist before making slides. To review metadata and English
+captions for a selected lead, use `source source_me.sh && python3 -m slide_lib.review_youtube_video VIDEO_ID`.
+
 Generate a Djot fragment and saved thumbnail for one YouTube video:
 
 ```bash

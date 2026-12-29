@@ -1,9 +1,34 @@
 ## 2026-12-28
 
+- Expand [classroom video review](CLASSROOM_VIDEO_GUIDANCE.md) to 10 to 15 candidates
+  with a visual index and guidance on selecting hands-on excerpts.
+
+- Focus [BIOL 301 Lecture 06 video searches](CLASSROOM_VIDEO_GUIDANCE.md) on how light
+  microscopy changes what students can see.
+
+- Prioritize sections taught in class and check narrated diagrams for scientific accuracy
+  in [video reviews](CLASSROOM_VIDEO_GUIDANCE.md#compare-the-actual-videos).
+
 - Clarify [BPQ updates](slide-specs/BPQ_PROBLEMS.md#refresh-an-existing-vote) for new
   wording, artwork and draws, including backup recovery and shared worksheet figures.
 
 ### Features
+
+- Add speech and handwriting checks to [classroom video review](CLASSROOM_VIDEO_GUIDANCE.md#compare-the-actual-videos).
+
+- Document [paired video review slides](CLASSROOM_VIDEO_GUIDANCE.md#instructor-review-decks)
+  and ask reviewers to check what an animation actually shows.
+
+- Keep [locally known videos](../slide_lib/find_classroom_videos.py) visible in search results with a
+  `known_id` flag. Consolidate rolling captions into timestamped paragraphs for review.
+
+- Organize [video sources by teaching purpose](CLASSROOM_VIDEO_GUIDANCE.md#sources-by-teaching-purpose)
+  and add specialist leads for molecular animation, lab methods and biostatistics.
+
+- Add [classroom video guidance](CLASSROOM_VIDEO_GUIDANCE.md) and a
+  [video finder](../slide_lib/find_classroom_videos.py). Agents check existing coverage,
+  research gaps, [review timestamped captions](../slide_lib/review_youtube_video.py)
+  and hand the instructor a consistent shortlist.
 
 - Refresh a [BPQ question and answer](slide-specs/BPQ_PROBLEMS.md#refresh-an-existing-vote)
   from a saved MC record with `bpq-refresh`. Preview before writing. Keep instructor notes
