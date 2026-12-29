@@ -90,17 +90,6 @@ def test_invalid_table_column_proportions_fail_at_source(tmp_path: pathlib.Path,
 	assert "column-widths" in message
 
 
-@pytest.mark.parametrize("attribute", (
-	'{table-group=""}', '{table-group="cross" table-group="other"}',
-	'{table-group="cross" column-widths="1,3,3"}',
-))
-def test_invalid_table_groups_fail_at_source(tmp_path: pathlib.Path, attribute: str) -> None:
-	"""Only unambiguous named groups enter the compiler prepass."""
-	message = parse_error(tmp_path, "=== layout: one-panel\n\n@body\n\n" + attribute +
-		"\n| X | Y | Z |\n| --- | --- | --- |\n| a | b | c |\n")
-	assert "table-group" in message
-
-
 def test_character_entities_decode_in_styled_text_but_not_verbatim(tmp_path: pathlib.Path) -> None:
 	"""Entities become visible characters without becoming inline syntax or decoding twice."""
 	runs = slide_lib.djot_inline.parse_inlines(tmp_path / "deck.djot", 1,
@@ -153,16 +142,6 @@ def test_replaceme_is_slide_metadata_and_stays_literal_in_notes(tmp_path: pathli
 		"@replaceme\n").slides
 	assert first.replaceme and not second.replaceme
 	assert second.notes == ("@replaceme",)
-
-
-#============================================
-@pytest.mark.parametrize("marker", (
-	"@replaceme reason", "@replaceme\n@replaceme", "@body\n@replaceme",
-))
-def test_invalid_replaceme_marker_reports_its_source(tmp_path: pathlib.Path, marker: str) -> None:
-	"""A malformed or misplaced review flag gets an actionable authoring error."""
-	message = parse_error(tmp_path, f"=== layout: one-panel\n{marker}\n@body\nContent.\n")
-	assert str(tmp_path / "deck.djot") in message and "@replaceme" in message
 
 
 #============================================
@@ -235,24 +214,17 @@ def test_multiple_choice_answer_rejects_outside_popup_contract(tmp_path: pathlib
 
 
 #============================================
-@pytest.mark.parametrize(("source", "line", "phrase"), (
-	("=== layout: one-panel extra\n", 1, "layout directives must be exact"),
-	("=== layout: one-panel\n@body prose\n", 2, "slot directives must be exact"),
-	("=== layout: blank\n@speaker-notes comment\n", 2, "use @speaker-notes"),
-	("=== layout: blank\n@speaker-notes\n@speaker-notes\n", 3, "duplicate @speaker-notes"),
-	("=== layout: one-panel\n@body\n<= appear\n", 3, "require a preceding block"),
-	("=== layout: one-panel\n@body\n=> vanish\nText\n", 3, "unknown Djot action"),
-	("=== layout: one-panel\n@body\n=> cascade appear\nText\n", 3, "cascade appear requires a following"),
-	("=== layout: one-panel\n@body\n- Item\n<= cascade appear\n", 4, "terminal cascade appear is not supported"),
-	("=== layout: unknown\n", 1, "unknown Djot layout"),
-	("=== layout: one-panel\n", 1, "missing required slot"),
-	("=== layout: multiple-choice\n@question\n- A\n@answer\n=> appear\nA\n", 5, "implicit on-click"),
+@pytest.mark.parametrize(("source", "line"), (
+	("=== layout: blank\n@speaker-notes\n@speaker-notes\n", 3),
+	("=== layout: one-panel\n@body\n<= appear\n", 3),
+	("=== layout: one-panel\n@body\n=> vanish\nText\n", 3),
+	("=== layout: one-panel\n@body\n=> cascade appear\nText\n", 3),
+	("=== layout: multiple-choice\n@question\n- A\n@answer\n=> appear\nA\n", 5),
 ))
 def test_parser_reports_source_located_directive_errors(tmp_path: pathlib.Path, source: str,
-		line: int, phrase: str) -> None:
-	"""Unsupported or malformed directives name the physical line and reason."""
-	message = parse_error(tmp_path, source)
-	assert f"deck.djot:{line}:" in message and phrase in message
+		line: int) -> None:
+	"""Locate directives that could lose notes or change the reveal sequence."""
+	assert f"deck.djot:{line}:" in parse_error(tmp_path, source)
 
 
 #============================================

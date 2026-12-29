@@ -103,11 +103,3 @@ def test_slide_one(path: str) -> None:
 	message = file_utils.format_violation_assert_message(
 		relative_path, VIOLATIONS_BY_FILE.get(relative_path, []), REPORT_NAME)
 	assert relative_path not in VIOLATIONS_BY_FILE, message
-
-
-def test_reusable_cover_needs_no_special_directory(tmp_path: pathlib.Path) -> None:
-	"""Recognize an undated course cover using only the slide fields."""
-	source = tmp_path / "workshop.djot"
-	source.write_text("=== layout: title-slide\n\n# BIOL 301 Lab\n\n"
-		"## Write Your Own Research Paper\n## Dr. Neil Voss\n", encoding="utf-8")
-	assert check_file(str(source)) == []

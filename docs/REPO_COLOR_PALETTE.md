@@ -6,6 +6,16 @@ materials named below. Reuse each assignment in related figures, labels, tables,
 For slide layout, emphasis, and reveal timing, see
 [slide-specs/COLOR_GUIDE.md](slide-specs/COLOR_GUIDE.md).
 
+## Classroom video reviews
+
+In [video review PDFs](CLASSROOM_VIDEO_GUIDANCE.md#instructor-review-decks), assign each
+choice one Dark shade. Use it behind White text on the index strip and all three page
+headers. Keep the choice number and page role visible. Use Charcoal for setup.
+
+Start each deck with Red, Green, Blue and Purple. Continue with Dark orange, Teal,
+Magenta, Dark yellow, Sky blue, Lime green, Pink, Light orange, Cyan and Navy.
+For choice 15, restart at Red and keep the distinct number.
+
 ## Announcement emphasis
 
 Use Red Dark `#D40000` for red emphasis in Genetics announcements, including current and next-class

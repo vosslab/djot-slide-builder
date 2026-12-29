@@ -16,6 +16,10 @@ pytest rules rather than repeating them.
   parser, import, layout, export, and terminal-output boundaries.
 - Treat `.djot` files and their reachable local assets as authored inputs. ODP and PDF files
   are reproducible products; repair the source or its generator instead of editing a generated deck.
+- Keep `output/` for pipeline products and `_temp/` for scratch work. Both must be safe to delete.
+  Never write Djot files under `output/`, including generated fragments.
+  If [the output check](../tests/test_output_hygiene.py) reports drift, move the listed files
+  and their dependencies together, correct the destination and lint the masters before cleanup.
 - Record an intentional source, interface, or validation change in [CHANGELOG.md](CHANGELOG.md).
   Put human requirements in [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md) and settled technical choices in
   [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md).

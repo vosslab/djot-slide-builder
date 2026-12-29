@@ -9,6 +9,7 @@ import random
 import pathlib
 import argparse
 import subprocess
+import collections.abc
 
 VIDEO_LINK = re.compile(
 	r"(?:youtu\.be/|youtube\.com/(?:watch\?[^\s)]*?\bv=|shorts/|embed/|live/))"
@@ -19,7 +20,7 @@ MEDIA = {".mkv", ".mp4", ".mov", ".m4v", ".mpg", ".mpeg", ".avi", ".webm"}
 
 
 #============================================
-def inventory(lecture: pathlib.Path, movies: pathlib.Path | None) -> set[str]:
+def inventory(lecture: pathlib.Path, movies: pathlib.Path | None) -> set:
 	"""Print local evidence for review and collect known IDs without network access."""
 	folder = lecture / "djot"
 	sources = sorted(folder.rglob("*.djot"))
@@ -48,7 +49,7 @@ def inventory(lecture: pathlib.Path, movies: pathlib.Path | None) -> set[str]:
 
 
 #============================================
-def search(query: str) -> list[dict]:
+def search(query: str) -> list:
 	"""Fetch only the first page of metadata for an explicit public search phrase."""
 	time.sleep(random.random())
 	command = [
@@ -62,7 +63,7 @@ def search(query: str) -> list[dict]:
 
 
 #============================================
-def candidates(queries: list[str], known: set[str]):
+def candidates(queries: list, known: set) -> collections.abc.Iterator:
 	"""Report each result once. A local match alone says nothing about classroom use."""
 	seen = set()
 	for query in queries:

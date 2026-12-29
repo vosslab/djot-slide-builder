@@ -1,5 +1,11 @@
 # Finding classroom videos
 
+**What would students miss if the instructor taught the planned lecture without this
+video?** Compare each candidate with the lesson at its proposed placement. Skip it
+if the only change is who explains the material. For example, the slides show how
+phase contrast works. Watching the same live cell switch from brightfield to phase
+contrast lets students see which internal details become visible.
+
 Find 10 to 15 **candidates for one teaching day**. The instructor will preview them and
 decide what to play. Keep every existing selection. Start with a question students still
 need help answering, or an idea they have yet to see in action.
@@ -12,11 +18,18 @@ chooses what goes into class.
 
 > Use [CLASSROOM_VIDEO_GUIDANCE.md](CLASSROOM_VIDEO_GUIDANCE.md) for COURSE, LECTURE.
 > Read the day's teaching sequence and check existing videos first. Tell me which ideas
-> lack video coverage. Find 10 to 15 YouTube choices across those gaps. Look beyond
-> my familiar channels. Include one direct teaching choice and leave room for a good
-> tangent. Favor substance over hype. Give me the links, runtimes, placement, what each
+> lack video coverage. Search the most important gaps first. Try different ways
+> to address each gap and look beyond my familiar channels. Aim for 10 to 15
+> YouTube choices, fewer when strong fits are scarce.
+> Include one direct teaching choice and leave room for a good
+> tangent. Prefer complete videos with over 5 and under 15 minutes of useful playback.
+> Show both playback and total class time. Add 1:30 for each switch to video.
+> Suggest visual sequences under 90 seconds separately as animated WebP ideas.
+> Screen out narrated slide lectures. For each choice, tell me what students
+> would miss if I taught the planned lecture without it.
+> Favor substance over hype. Give me the links, runtimes, placement, what each
 > adds, and what you actually checked. Review playback or transcripts whenever possible.
-> Make a PDF with a visual index and paired review slides. Keep my current videos.
+> Make a PDF with a visual index and three pages per choice. Keep my current videos.
 > Stop for my review.
 
 Replace COURSE and LECTURE with, for example, Genetics and LECT07. Add a topic or a time
@@ -45,6 +58,16 @@ in `Molecular_Biology-movies` offer different perspectives on one scientist. Che
 idea each covers. The Theranos reporting and Veridian Dynamics satire in `biotech_movies`
 suggest two ways to explore corporate claims. Search related folders across courses before
 assuming a subject has no coverage. Keep a filename match provisional until you check it.
+
+**Weigh importance before visual appeal.** Use the instructor's priorities, learning
+objectives, practice problems and summary to decide which gaps deserve class time.
+If only two minutes were available, which idea would benefit most? Search for several
+ways to show that idea before covering a technique mentioned in passing.
+
+In Biochemistry 04, prioritize protein separation and purification. Watching GFP
+move through a column connects a change in salt concentration to protein binding.
+Thin-layer chromatography (TLC) is a minor topic here. Save colorful TLC demonstrations
+for a course where students need to interpret them, such as organic chemistry.
 
 Prioritize sections the instructor expects to teach. Biochemistry 04E (centrifugation)
 often gets cut for time. Keep Stanford's paper centrifuge as an optional extra if 04E
@@ -147,6 +170,7 @@ These are leads to investigate. The instructor's own preferences follow the dire
 | Interpret data or question a statistical claim | [StatQuest with Josh Starmer](https://statquest.org/), Crash Course Statistics, Numberphile | Look for the biological meaning of a result. Flag extra math or a change in assumptions. |
 | Read an experimental result | [Cold Spring Harbor DNA Learning Center](https://dnalc.cshl.edu/), HHMI BioInteractive, university labs | Check that students can see the controls and predict or interpret the result. |
 | Show a laboratory technique | QMULOfficial, Bio-Rad Laboratories, New England Biolabs (NEB), [Addgene](https://www.addgene.org/protocols/) | Separate the general principle from product-specific instructions and promotions. |
+| Connect biochemistry to bench work | the bumbling biochemist | Look for decisions made during protein purification. Check that students can follow the bench work and read any split-screen figures from the back row. |
 | Follow a discovery | Scientific American, Nature Video, Science Magazine, SciShow | Check the underlying study. Does the evidence support the headline? |
 | Hear a scientist explain a decision | iBiology, Lasker Foundation, Harvard University, University of Oxford, Big Think | Look for a concrete experiment. Distinguish personal interpretation from consensus. |
 
@@ -154,6 +178,7 @@ These are leads to investigate. The instructor's own preferences follow the dire
 
 | Teaching need | Sources to explore | What to check |
 | --- | --- | --- |
+| Hear a firsthand account | iBiology, PBS NewsHour, university oral histories, patient organizations | What did the speaker observe, decide or experience that students would otherwise miss? |
 | Reconstruct a discovery | BBC Horizon, PBS NOVA, Scientific American Frontiers | Check the edition, historical framing, credit and claims that have aged. |
 | Open an ethics discussion | PBS NewsHour, 60 Minutes, CBS News, VICE News | Check later developments and whose perspectives are missing. Give students a question they can debate without personal disclosure. |
 | See biology in the field | National Geographic, Deep Look, museums and field stations | Check scale, geographic context and how far one observation generalizes. |
@@ -166,6 +191,8 @@ These are leads to investigate. The instructor's own preferences follow the dire
 
 - **Strong starting points.** Bozeman Science for biology, Numberphile when the math matters,
   60 Minutes for context, and PBS/NOVA and BBC/Horizon for science and history.
+  For practical biochemistry, include **the bumbling biochemist**. Production quality
+  varies, so preview each video for framing, legibility and sound.
   CBS News and WIRED have also worked well.
 - **Use selectively.** Kurzgesagt - In a Nutshell can get carried away. Check speculation
   and dramatic claims. Michael Stevens / Vsauce can be wonderfully odd if the detour pays off.
@@ -216,8 +243,29 @@ separate from reviewed choices and state what is missing.
 
 ## Compare the actual videos
 
-Prefer complete videos **under 15 minutes**. For a longer exception, explain exactly what
-earns the time. Check the runtime of the linked version. A local documentary edit may differ.
+**Prefer more than 5 minutes and under 15 minutes of classroom playback.** Start with
+complete videos. Of the 13 local favorites above, 12 run over 5 minutes and the median
+file length is 7:36. Those runtimes describe the files. The instructor may play only part.
+
+For an excerpt, judge the continuous interval students would watch. Look for a sequence
+that shows the setup, the process and the result. Mark a brief highlight as a preview cue
+when it helps the instructor screen a longer selection. Avoid padding a weak excerpt.
+
+**Class time = planned playback + about 1:30 per switch.** A 7:30 video takes about
+9:00 of class before any discussion. Two separate 3:45 clips take about 10:30.
+Apply the length preference to what students watch, even for a long source video.
+
+From 1:30 through 5:00, explain why the sequence is worth interrupting the lecture.
+At 15:00 or longer, explain why the full story needs that much class time.
+Below 1:30, the switch takes longer than playback. First consider
+an [animated WebP](ANIMATION_GALLERY.md) the instructor can narrate on the slide.
+For example, a loop showing two bands separating in a column lets students watch
+the faster band emerge again while the instructor explains why. List these ideas
+separately from the video count and name the slide and the motion worth showing.
+Keep a short video when something essential, such as a firsthand account in the
+speaker's own voice, earns the switch. Explain exceptions at either end of the range.
+
+Check the runtime of the linked version.
 For a useful excerpt, verify the start and stop against that upload, include enough setup,
 and check that the cut preserves the speaker's meaning. Mark transcript-only timings as
 provisional. Never invent a timestamp.
@@ -225,9 +273,25 @@ provisional. Never invent a timestamp.
 Ask **what can this video do that slides cannot do easily?** Look for actual experimental
 footage, molecular motion in three dimensions, an eyewitness account of a discovery,
 archival footage, a person's experience of a genetic condition or a concept at work in
-daily life. A second lecturer covering the same ground needs a strong reason to earn
-class time, such as a different way to solve a difficult problem. Flag dated claims,
-sensitive content, unclear captions, hard-to-read figures, jargon and long advertisements.
+daily life. For worked problems, look for reasoning students can follow as the
+presenter builds the solution.
+
+**When a firsthand perspective would help**, pair a discovery or
+scientist's name with "interview" or "oral history". Look for a researcher recalling
+the result that changed their mind or a patient describing a decision after genetic
+testing. A steady shot of the speaker can work well. Listen or read the transcript
+and identify the moment that adds to the lesson. Keep personal experience in context
+and check broader scientific claims separately.
+
+**Generally skip narrated slide lectures.** Check frames across the proposed viewing
+interval before adding a candidate. A brief title card or a graph interpreting the
+experiment is fine. If students spend much of the time looking at static lecture
+slides, pass even when the topic matches exactly. The instructor rejected McGill's
+*Introduction to Confocal Microscopy* for this reason. For a mixed video, consider
+the demonstration alone only if it stands on its own and earns the switch.
+
+Flag dated claims, sensitive content, unclear captions, hard-to-read figures,
+jargon and long advertisements.
 
 Play a representative passage at normal speed without captions. Can students follow
 the narration and read the labels, numbers and units at classroom size? Compare the
@@ -236,7 +300,7 @@ is accurate. When playback is unavailable, keep candidates that depend on these
 visuals on a separate list of unverified leads.
 
 Check the proposed interval itself. Look for a change students can follow on screen.
-In QMULOfficial's *Protein expression and purification*, 8:49-9:27 shows a gel coming
+In QMULOfficial's *Protein expression and purification*, 8:45-9:27 shows a gel coming
 out of the tank, staining and destaining. The later narrated gel slide duplicates what
 the instructor already does. Prefer QMULOfficial for hands-on lab demonstrations.
 Skip BioNetwork's recovery excerpt dominated by pans across stills and meter readings.
@@ -254,7 +318,11 @@ Look past thumbnails, views and subscriber counts. Drop candidates whose main at
 manufactured suspense, spectacle, sponsorship, unsupported certainty or a sensational claim.
 A strong clip should still sound worthwhile when described in plain language.
 
-Choose at least one direct teaching option when there is a gap. Vary the rest when useful.
+Choose at least one direct teaching option when there is a gap. Treat formats as
+examples, with no required mix. If most results look alike, try another search
+angle before settling on the list. For instance, a search about DNA fingerprinting
+might turn up ten similar gel demonstrations. Try a forensic case where students
+can interpret the evidence. Keep several demos if they still serve the lesson best.
 Let a better candidate from an unfamiliar channel beat a familiar name. Explain the choice
 in words. A score or channel ranking cannot decide whether the joke or story fits this class.
 
@@ -270,9 +338,10 @@ Channel | YYYY-MM-DD | MM:SS full runtime
 
 - **Topic and gap** - Lecture concept and the missing example or experience.
 - **Content** - One sentence describing what students see or hear.
-- **Teaching value** - What this adds and why it fits these students.
+- **Teaching value** - Name what the lecture already shows and what the video adds.
 - **Placement** - Before or after a named slide, problem or discussion. Include a cue if useful.
-- **Viewing plan** - Full video or MM:SS to MM:SS with the excerpt length and reason.
+- **Viewing plan** - Full video or MM:SS to MM:SS, playback length and estimated class
+  time including the switch. Explain any exception to the preferred duration.
 - **Concerns** - Accuracy, hype, difficulty, accessibility, sensitive material or distractions.
 - **Evidence** - Playback or transcript, portion reviewed, relevant sources and remaining doubts.
 ```
@@ -282,16 +351,69 @@ Stop for instructor curation. Leave the decks and movie library unchanged.
 
 ## Instructor review decks
 
-Start the PDF with a visual index. Give each candidate a frame from the proposed
+Open the review deck with the course's standard `title-slide` and close it with
+`theend` headed `THE END`. Keep both free of choice navigation bars.
+
+Place the visual index immediately after the title in the PDF. Give each candidate a frame from the proposed
 excerpt, a short description of what moves or changes, the interval and a link to
 its review slides. Flag portrait framing, tiny details and stretches of static imagery
 so the instructor can pass on weak matches without opening YouTube. Group alternatives
 by teaching purpose. Keep previously reviewed fallbacks separate from the new choices.
 
-Use a separate Djot master with a setup slide. For each choice, include the generator's unchanged `big-image` fragment,
-then a companion slide with placement, teaching value, a question, preview concerns,
-channel, date and a timed link. The original link opens the full video. Give a manual
-stop time for excerpts. Keep these samples outside the course decks.
+Use a separate Djot master with a setup slide. Keep this order throughout the PDF.
+Give all three pages the same choice number and repeat the exact video title as the
+teaching guide heading. Put lecture placement in the body.
+Carry the [choice color](REPO_COLOR_PALETTE.md#classroom-video-reviews) from the index
+through all three page headers. Change color when the next video begins.
+
+1. **1 of 3 - Video**. Include the unchanged generated `big-image` fragment.
+   The original link opens the full video.
+2. **2 of 3 - Teaching guide**. Explain what students gain beyond the planned lecture.
+   Give placement, what students see, preview concerns,
+   channel, date, playback length and total class time including the 1:30 switch.
+   Link the full video or give a timed link and manual stop for an excerpt.
+   A teaching question is optional.
+   Seeing a lab process that students cannot observe in the classroom can be enough.
+3. **3 of 3 - Frame preview**. Show up to nine uncropped YouTube storyboard frames
+   from the excerpt. Select **FRAMES** in the index to jump straight to this page.
+   Each timestamp opens YouTube near that moment.
+
+Screen for framing before playback. Across the sheet, can a student in the back row
+follow the moving band, see the pipette tip or distinguish the cell boundaries?
+Reject poor framing when distance, margins or obstructions hide the teaching point.
+Check a closer excerpt before dropping a promising demonstration. Keep the original
+aspect ratio. A tight crop would hide the problem the instructor needs to judge.
+Storyboard images cannot verify speech, continuous motion or exact cut times.
+
+### Build the review PDF
+
+Keep review masters, generated Djot fragments, thumbnail assets and JSON selections
+together under `prototype/video_reviews/`. Only the pipeline products go in `output/`.
+Export the Djot master with the title,
+setup, video and guide pairs, and end slide. The PDF helper adds the visual index,
+navigation and frame previews. The source Djot and ODP keep their original pairs.
+
+Save a JSON list in presentation order, one entry per pair. Copy the video ID and
+the guide's start and stop times in minutes and seconds. Use a short index label
+describing the visible action.
+
+```json
+[
+  {"video": "yr9kmxMQu7I", "section": "04C", "label": "Staining and destaining", "interval": "0:00-7:49"}
+]
+```
+
+For a matching one-choice deck named `review`, run the following after export.
+
+```bash
+source source_me.sh && python3 -m slide_lib.make_video_review \
+  output/pdf/review.pdf prototype/video_reviews/review.json output/review.pdf
+```
+
+The helper requests metadata and timeline images only. If previews are unavailable,
+it flags the gap on page three. Keep that candidate provisional and check playback.
+Never substitute a full video download. Verify the index, guide links, framing and
+stop times before handoff.
 
 ## After the instructor chooses
 

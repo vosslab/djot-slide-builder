@@ -8,15 +8,33 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 [PROPAGATED HEADER - ENTRIES BELOW ARE YOURS]
 <!-- VENDORED HEADER: END -->
 
+- I can delete `output/` and `_temp/` without losing anything of lasting value.
+  Reserve `output/` for pipeline products. Never store Djot files there.
+
 - Skip Gus Cameron for my classes. I have trouble following his speech and reading
   his handwriting during calculations.
 - I like QMULOfficial for lab demos. Show the hands-on part. Pans over stills, meters
   and narrated slides add little. Prefer landscape footage for projection.
-- For video review, pair the original YouTube slide with a second slide explaining how
-  and where the video fits. A narrated still image with a few moving dots adds little.
+- Let the lesson guide the mix of videos. I value firsthand interviews and lab
+  demonstrations, and I want agents to stay open to other formats.
+- I like the bumbling biochemist and recommend the channel, even though the
+  production could use some improvement.
+- I want videos that add something my lecture cannot easily give students.
+  I already teach with slides, so I generally skip recorded slide lectures like
+  *Introduction to Confocal Microscopy*. I'm not looking for a break from lecturing.
+- For video review, show the original YouTube slide, teaching guide and frame preview
+  in that order. Repeat the title and color. I use the frames to reject poor framing.
+- Use YouTube timeline images so I can review framing without downloading videos.
+  Seeing the lab work can be enough. A teaching question is optional.
+- Weigh how important the topic is in this course before judging visual appeal.
+  Thin-layer chromatography is a minor topic in my biochemistry course. Its colorful
+  demonstrations are a better fit for organic chemistry.
 - Keep my existing videos. Have an LLM agent find 10 to 15 choices for gaps in the
   day's lesson. I curate them. See [CLASSROOM_VIDEO_GUIDANCE.md](CLASSROOM_VIDEO_GUIDANCE.md).
-- I prefer videos under 15 minutes. A longer one can be worth it. Include a direct teaching
+- My usual choices run over 5 minutes and preferably under 15. Switching from lecture
+  to video takes about 90 seconds. For shorter visual sequences, I usually prefer
+  an animated WebP on the slide so I can keep explaining as it plays.
+- A longer video can be worth it. Include a direct teaching
   choice and leave room for a silly tangent. Substance comes first.
 - I stopped following YouTubers about seven years ago. Help me discover newer work and
   creators outside my radar.

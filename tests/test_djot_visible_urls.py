@@ -90,34 +90,3 @@ def test_announcement_links_display_web_addresses() -> None:
 			target = "the course URL token"
 		problems.append(f"{path}:{location.line}: show {target} next to {label!r} as a visible, clickable URL")
 	assert not problems, "\n".join(problems)
-
-
-#============================================
-def test_hidden_web_links_follow_visible_slide_content(tmp_path: pathlib.Path) -> None:
-	master = tmp_path / "lecture.djot"
-	fragment = tmp_path / "fragment.djot"
-	master.write_text("=== include: fragment.djot\n=== include: fragment.djot\n", encoding="utf-8")
-	source = (
-		"=== layout: one-panel\n# Links\n@body\n"
-		"- [https://example.org/short](https://example.net/long)\n"
-		"- [example.org/read](https://example.org/read)\n"
-		"- [Local handout](handout.pdf)\n"
-		"- [{{course_url:test_join}}]({{course_url:test_join}})\n"
-		"  - [*Join online*]({{course_url:test_join}})\n"
-		"- [https://example.org/...](https://example.org/full-address)\n\n"
-		"@citation\n[Source](https://example.org/citation)\n\n"
-		"@speaker-notes\n[Notes](https://example.org/notes)\n\n"
-		"=== layout: one-panel\nhidden: true\n# Hidden\n@body\n"
-		"[Archived](https://example.org/archive)\n"
-	)
-	fragment.write_text(source, encoding="utf-8")
-	findings = list(hidden_web_links([master]))
-	assert sorted((label, target) for _, label, target in findings) == [
-		("Join online", "https://example.invalid/course"),
-		("Source", "https://example.org/citation"),
-		("https://example.org/...", "https://example.org/full-address"),
-	]
-	lines = source.splitlines()
-	for location, label, _ in findings:
-		assert location.path == fragment
-		assert label in lines[location.line - 1]

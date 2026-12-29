@@ -1,5 +1,9 @@
 # Prototype collections for instructor critique
 
+The `video_reviews/` directory holds the Djot masters, YouTube fragments
+and excerpt selections. Follow the [review PDF instructions](../docs/CLASSROOM_VIDEO_GUIDANCE.md#build-the-review-pdf)
+to regenerate the instructor copies.
+
 Review the [three BPQ biochemistry activities](bpq_biochemistry.djot) and their
 [conversion findings](SLIDE_DEVELOPMENT_NOTES.md#three-bpq-biochemistry-trials).
 

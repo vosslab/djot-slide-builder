@@ -1,5 +1,40 @@
 ## 2026-12-28
 
+- Validate YouTube storyboard redirects and use simple container annotations in
+  the video search, storyboard and PDF review helpers.
+
+- Prune parser error cases and test-helper fixtures. Simplify offline video discovery
+  and PDF navigation tests while keeping the checks on real decks and disposable output.
+
+- Guide [classroom video searches](CLASSROOM_VIDEO_GUIDANCE.md) by teaching purpose
+  and encourage another search angle when results look alike.
+
+- Add the bumbling biochemist to the [recommended channels](CLASSROOM_VIDEO_GUIDANCE.md#instructor-preferences)
+  and flag production quality for review.
+
+- Ask [video reviewers](CLASSROOM_VIDEO_GUIDANCE.md) to explain what students gain
+  beyond the planned lecture and screen out narrated slide lectures.
+
+- Replace the Biochemistry 04 and BIOL 301 06 video reviews with fresh choices.
+  Show playback and estimated class time including the 90-second transition.
+
+- Prefer over 5 and under 15 minutes of [classroom playback](CLASSROOM_VIDEO_GUIDANCE.md#compare-the-actual-videos)
+  and suggest in-slide animated WebPs for visual sequences under 90 seconds.
+
+- Prioritize [video searches](CLASSROOM_VIDEO_GUIDANCE.md#find-the-gaps-first) by
+  teaching importance and remove TLC and paper chromatography from the Biochemistry 04 review.
+
+- Move video review sources to `prototype/video_reviews/` and
+  [report Djot files in disposable output](../tests/test_output_hygiene.py) before cleanup.
+
+- Add [clickable frame previews](CLASSROOM_VIDEO_GUIDANCE.md#build-the-review-pdf)
+  to video review PDFs so instructors can screen framing directly from the index.
+
+- Use the course title slide and `theend` layout in [video review decks](CLASSROOM_VIDEO_GUIDANCE.md#instructor-review-decks).
+
+- Give each [video choice](REPO_COLOR_PALETTE.md#classroom-video-reviews) a matching
+  index strip, video header and teaching guide header.
+
 - Expand [classroom video review](CLASSROOM_VIDEO_GUIDANCE.md) to 10 to 15 candidates
   with a visual index and guidance on selecting hands-on excerpts.
 

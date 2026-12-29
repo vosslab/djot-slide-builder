@@ -7,6 +7,8 @@
 - Run LibreOffice-capable commands via repository scripts with `sandbox_permissions="require_escalated"`.
   Use `soffice --headless --norestore --convert-to`.
 - This folder syncs through Synology Drive. Keep temporary files in root `_temp/`.
+- Both `output/` and `_temp/` are disposable. Reserve `output/` for pipeline products.
+  Never write Djot files there. Keep durable sources, assets and inputs outside both trees.
 
 ## Repository guidance
 
