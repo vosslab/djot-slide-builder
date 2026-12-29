@@ -1,5 +1,17 @@
 ## 2026-12-28
 
+- Prefer meaningful spoken commentary in classroom videos and reserve silent
+  lab footage for demonstrations that earn the switch on visual evidence alone.
+
+- Compare video motion with stills and classroom demonstrations. Separate
+  audio quality from the teaching value of the soundtrack in video reviews.
+
+- Add separate five-star ratings for topic relevance, production quality and
+  added classroom value to the video guidance and Biochemistry 03 review.
+
+- Describe the overall viewing experience in classroom video reviews and revise
+  all ten Biochemistry 03 choices for instructors seeing them for the first time.
+
 - Add ten video choices for Biochemistry 03 on protein structure and folding,
   with frame previews and instructor notes.
 

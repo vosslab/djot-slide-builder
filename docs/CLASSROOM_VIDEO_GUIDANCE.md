@@ -31,6 +31,9 @@ chooses what goes into class.
 > tangent. Prefer complete videos with over 5 and under 15 minutes of useful playback.
 > Show both playback and total class time. Add 1:30 for each switch to video.
 > Suggest visual sequences under 90 seconds separately as animated WebP ideas.
+> Favor a presenter, interview or voice-over that adds insight. Skip animations
+> and whiteboard videos without spoken explanation. Consider silent lab footage
+> only when the visible action alone earns the switch.
 > Screen out narrated slide lectures. For each choice, tell me what students
 > would miss if I taught the planned lecture without it.
 > Reject videos whose main scientific takeaway outruns the evidence.
@@ -112,7 +115,8 @@ and frame passes when a quick look can settle whether a demonstration is usable.
    taught with a video. Keep plausible leads from unfamiliar channels.
 3. **Read for substance.** Find the passage that earns class time. Check the surrounding
    explanation for errors, hype and detours. If captions fail, try the publisher's
-   transcript or playback. Record what remains unverified.
+   transcript or playback. Record what remains unverified. Apply the
+   [spoken commentary preference](#spoken-commentary) before shortlisting.
 4. **Check the science.** [Test the main claim](#test-the-main-claim) against the
    evidence. Drop videos that need the instructor to correct their central message.
 5. **Inspect the visuals.** Compare timeline thumbnails across the proposed interval.
@@ -368,6 +372,60 @@ For a column demo, compare several versions. Favor a landscape close-up with mov
 bands large enough to follow from the back row. A strong vertical clip can stay as
 a fallback. Flag wasted screen space and judge how much of the frame the action fills.
 
+### Spoken commentary
+
+For a standalone video, look for a person whose explanation, reasoning, experience
+or humor gives students a reason to listen. A presenter can appear on camera or
+narrate while students watch the action. A steady interview can work especially
+well when the speaker has firsthand knowledge.
+
+Skip animations and whiteboard recordings that rely entirely on silence, music,
+sound effects or written labels. If a short sequence would help the instructor
+explain a point, suggest it separately as a slide or animated WebP idea. A voice
+reading labels aloud also gives little reason to switch to video.
+
+Lab footage can earn an exception. For example, watching bands separate in a
+real column may show a change students cannot see in the classroom. Explain
+what they can follow without narration and why the sequence needs the proposed
+runtime. Prefer a short loop when it captures the whole point.
+
+Missing captions or unavailable playback leave speech unverified. Keep such
+leads provisional and look for a version with verified commentary.
+
+### Does this need to be a video?
+
+Compare the key passage at normal speed with a freeze-frame, a muted replay and
+the existing lecture. Name the simplest format that preserves the teaching point.
+Include a short linked preview for the instructor when a decision needs playback.
+
+- **Motion.** Watch the beginning, middle and end of the proposed interval and the
+  key sequence. Describe the dominant pattern and any useful exception. Distinguish
+  continuous movement, stepwise builds with pauses, cuts between stills, camera
+  pans over static artwork and live demonstrations. Reserve "stop-motion" for a
+  verified production technique. A change between storyboard tiles could be a cut.
+  Record what moves, how often, and what becomes clearer as a result.
+- **Freeze-frame test.** A labeled still can show which residues share a hydrogen
+  bond in an alpha helix. A turning model earns time when students can follow
+  a specific bond behind the helix and see which atoms overlap in the original
+  view. Rotation alone proves little. If a short repeated movement does the job,
+  suggest an animated WebP the instructor can explain. A stepped animation can
+  work especially well when each pause exposes a decision or comparison.
+- **Audio quality.** Listen at normal speed with captions off. Sample ordinary
+  speech and a passage with technical vocabulary. Judge intelligibility, recording
+  noise, volume changes, distortion and competing sounds. Name what students
+  might miss. Assess the recording and delivery on their merits.
+- **Audio value.** Replay the same passage muted. Identify a specific explanation,
+  firsthand observation or sound cue that disappears. Reading visible labels adds
+  little. A researcher explaining a surprising result can justify an otherwise
+  static interview. Distinguish the value of the words from the clarity of the recording.
+
+Record the intervals actually watched and heard. Use normal playback or an available
+authorized file. Keep the storyboard workflow free of media downloads. A transcript
+can support a judgment about the words alone. It cannot establish sound quality,
+delivery or synchronization. When access fails, mark the missing evidence unrated,
+link to a useful spot and say what to listen or look for. Avoid guessing from the
+channel, caption availability or number of distinct thumbnails.
+
 For animation, watch the key sequence and name what the motion reveals. The instructor
 rejected Cytiva's *Principles of gel filtration and size exclusion chromatography* because
 it mostly narrates a static diagram with moving dots. Skip that clip. When you cannot
@@ -396,7 +454,7 @@ for each choice. Use "unknown" for missing facts and identify what needs checkin
 Channel | YYYY-MM-DD | MM:SS full runtime
 
 - **Topic and gap** - Lecture concept and the missing example or experience.
-- **Content** - One sentence describing what students see or hear.
+- **Content** - Describe the subject, presentation style and typical visuals across the video.
 - **Teaching value** - Name what the lecture already shows and what the video adds.
 - **Viewing plan** - Full video or MM:SS to MM:SS, playback length and estimated class
   time including the switch. Explain any exception to the preferred duration.
@@ -431,27 +489,42 @@ through all four page headers. Change color when the next video begins.
 1. **1 of 4 - Video**. Include the unchanged generated `big-image` fragment.
    The original link opens the full video.
 2. **2 of 4 - Review**. Write for the instructor deciding whether to press play.
-   Open with a complete sentence or question that makes the subject concrete.
-   For example, "Most people can touch their nose with their eyes closed. Why is that
-   so hard for this child?" Leave out specialist terms unless the decision depends
-   on them. Explain any that remain in everyday language.
+   Assume the instructor has never seen the video. Give a short synopsis in five
+   labeled bullets. Use full sentences, plain language and ASCII colons (`*Subject:*`).
 
-   Follow the opening with four labeled bullets in full sentences.
-   End bold labels with an ASCII colon (`*Style:*`). Use an ASCII hyphen for
-   ordinary separators.
+   - **Subject** names the topic and what the video explains or demonstrates.
+     Introduce unfamiliar people, objects and terms before referring to them.
+   - **Presentation** describes the creator's approach, such as a researcher
+     interview, a hands-on demonstration or a worked problem.
+   - **Production value** gives a candid quality judgment and the evidence behind it.
+     Consider camera work, lighting, staging, graphics, editing and sound where verified.
+     For example, "This looks like a home recording. The wide shot leaves the small
+     model in the presenter's hands without a close-up of the important connections."
+     "The tube is easy to track" only describes visibility. If you sampled frames,
+     judge the visual production only. Leave audio, pacing and transitions open.
+   - **On screen** describes the visual format across the proposed viewing interval.
+     Say what dominates and what else appears. For example, "The video alternates
+     between a talking head and 3D animations of a protein folding. Lab footage is brief."
+     Distinguish live footage, models, animation, screen recordings and static slides.
+     When working from samples, describe the pattern visible across the frames.
+   - **Overall message** states the scientific idea students should take away.
 
-   - **Style** describes how the creator presents it.
-   - **Production** flags framing, legibility or sound issues. Only assess audio you heard.
-   - **On screen** describes a concrete scene, with a useful time cue when available.
-   - **Main point** states the idea students are likely to remember.
+   A timestamp belongs with a viewing decision or on the Frames page. "At 4:35
+   the tube forms a loose spiral" leaves the reader guessing what the tube represents
+   and how the video looks. Write "A fixed camera shows the presenter bending a
+   yellow tube into a model of a folded protein. She and the model share the frame."
 
    Below the bullets, link the full video or give a timed link and manual stop.
    Show playback and total class time including the 1:30 switch. Keep channel,
    date and review evidence in the footer. A teaching question is optional.
-3. **3 of 4 - Lecture fit**. Explain why this video complements the lecture. Start
-   with what the slides already explain. Describe what students could see, hear
-   or work out that the slides leave out. Give a concrete example and a reason
-   to watch or pass. Leave out directions about where to play it.
+3. **3 of 4 - Lecture fit**. Show the [star ratings](#instructor-ratings).
+   Describe the motion and its advantage over a still. Give separate judgments
+   for audio quality and audio value. Use `*What it adds:*` to name the experience
+   students would miss if the instructor skipped the video. Compare it with a
+   specific slide, animation or classroom activity already in the lesson.
+   Explain whether the difference merits the class time, including the switch.
+   Say when a live demonstration would do the job just as well. A shared topic
+   alone gives no reason to play a video. Leave out placement instructions.
 4. **4 of 4 - Frames**. Show up to nine uncropped YouTube storyboard frames
    from the excerpt. Select **FRAMES** in the index to jump straight to this page.
    Each timestamp opens YouTube near that moment.
@@ -463,14 +536,41 @@ Check a closer excerpt before dropping a promising demonstration. Keep the origi
 aspect ratio. A tight crop would hide the problem the instructor needs to judge.
 Storyboard images cannot verify speech, continuous motion or exact cut times.
 
+### Instructor ratings
+
+Give each candidate independent one-to-five-star ratings on the lecture fit
+page. Keep the first three together. Give audio its own line. Explain the scale on the overview. Use two
+or four stars for judgments between the anchors.
+
+| Category | 1 star | 3 stars | 5 stars |
+| --- | --- | --- | --- |
+| Topic | A passing connection | A supporting example | Directly addresses a central learning goal |
+| Production | Poor camera work or graphics obscure the point | Competent, with visible limitations | Polished filming or graphics make the subject especially clear |
+| Added value | A quick classroom demonstration or existing slide does as much | A useful new illustration with some repetition | An experience hard to reproduce in class and well worth the time |
+| Audio quality | Important words are hard to understand | Speech is understandable with occasional distractions | Clear, even sound throughout the checked passages |
+| Audio value | Mostly repeats visible text | Adds useful explanation | Losing the voice or sound would remove a central insight |
+
+Use filled and empty stars, such as `&#9733;&#9733;&#9733;&#9734;&#9734;`.
+Base each judgment on the individual video and the actual lecture. Support the
+ratings with the production assessment and lecture comparison. Include the 1:30
+switch in the time judgment. Keep ratings separate. Scientific accuracy
+remains a prerequisite. Label frame-based ratings provisional, limit production
+judgments to visuals and use "Unrated" where evidence is insufficient. For a
+verified [lab exception](#spoken-commentary), state "No spoken commentary" and
+explain what the action alone contributes. Score any useful lab sounds you heard.
+For silence, mark both audio fields "N/A". Never count missing evidence as silence.
+
 ### Edit the review text
 
 Before every export, use `$vosslab-skills:humanizer` and its
 `references/ai-writing-checklist.md` on the overview, index descriptions, reviews
 and lecture fit pages. Repeat the check on any later edits.
 
-Read each choice as an instructor deciding whether to press play. Replace vague praise
-with a scene or observation. Explain what it adds to this lecture in everyday language.
+Read the review without the title, thumbnail or frame sheet. Can a first-time reader
+say what the video covers and picture what the class will watch for most of its runtime?
+Check that the visual description still makes sense with all time cues removed.
+Does the production verdict explain how well the creator made the video? Does the
+lecture fit page give a reason to spend class time on it or a reason to pass?
 Read the copy aloud and cut repetition across the two pages.
 
 Compare the edits with the draft and the evidence. Preserve exact video titles,
