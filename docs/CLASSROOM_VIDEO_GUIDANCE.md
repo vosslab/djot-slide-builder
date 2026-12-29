@@ -6,8 +6,12 @@ if the only change is who explains the material. For example, the slides show ho
 phase contrast works. Watching the same live cell switch from brightfield to phase
 contrast lets students see which internal details become visible.
 
-Find 10 to 15 **candidates for one teaching day**. The instructor will preview them and
-decide what to play. Keep every existing selection. Start with a question students still
+The goal is to find **one video worth adding**. Expect the instructor to reject all
+ten most days. Give each search your best effort. When the strongest lead falls
+short, use its weakness to guide another search. For example, if an interview barely
+shows a movement test, look for footage of the test itself.
+
+Keep every existing selection. Start with a question students still
 need help answering, or an idea they have yet to see in action.
 
 An LLM agent reads the lesson, identifies gaps, invents search angles, reviews evidence,
@@ -17,19 +21,23 @@ chooses what goes into class.
 ## Prompt for an agent
 
 > Use [CLASSROOM_VIDEO_GUIDANCE.md](CLASSROOM_VIDEO_GUIDANCE.md) for COURSE, LECTURE.
+> I'll probably reject all ten. Give me your best chance of finding one worth using.
 > Read the day's teaching sequence and check existing videos first. Tell me which ideas
 > lack video coverage. Search the most important gaps first. Try different ways
-> to address each gap and look beyond my familiar channels. Aim for 10 to 15
-> YouTube choices, fewer when strong fits are scarce.
+> to address each gap and look beyond my familiar channels. Gather a broad pool,
+> then [screen in stages](#screen-in-stages) before building slides. Aim for about
+> 10 choices, up to 15 if worthwhile and fewer when strong fits are scarce.
 > Include one direct teaching choice and leave room for a good
 > tangent. Prefer complete videos with over 5 and under 15 minutes of useful playback.
 > Show both playback and total class time. Add 1:30 for each switch to video.
 > Suggest visual sequences under 90 seconds separately as animated WebP ideas.
 > Screen out narrated slide lectures. For each choice, tell me what students
 > would miss if I taught the planned lecture without it.
-> Favor substance over hype. Give me the links, runtimes, placement, what each
+> Reject videos whose main scientific takeaway outruns the evidence.
+> Give me the links, runtimes, what each
 > adds, and what you actually checked. Review playback or transcripts whenever possible.
-> Make a PDF with a visual index and three pages per choice. Keep my current videos.
+> Make a PDF with a visual index and four pages per choice. Keep my current videos.
+> Run the `$vosslab-skills:humanizer` checklist on all review text before export.
 > Stop for my review.
 
 Replace COURSE and LECTURE with, for example, Genetics and LECT07. Add a topic or a time
@@ -88,6 +96,35 @@ For example, in Genetics 07, Numberphile already handles zero factorial. The dec
 links to binomial theorem and chi-square material. Check whether students get to *see*
 why many different birth orders give the same offspring count. If that idea remains
 uncovered, search for a physical demonstration or a puzzle about ordering.
+
+## Screen in stages
+
+Start with many more leads than the instructor will see. For example, a broad topic
+might yield 100 distinct uploads, 35 worth reading, 20 worth inspecting visually and
+10 to show the instructor. Let the evidence determine the counts. Swap the transcript
+and frame passes when a quick look can settle whether a demonstration is usable.
+
+1. **Gather widely.** Run several rounds of searches from different angles. Follow
+   promising leads to new terms, people and sources. Pool results across searches
+   by video ID. Keep working notes and temporary previews in `_temp/`.
+2. **Check the fit quickly.** Match each lead to a lecture gap. Use titles, descriptions
+   and runtimes to drop obvious mismatches, duplicate uploads and material already
+   taught with a video. Keep plausible leads from unfamiliar channels.
+3. **Read for substance.** Find the passage that earns class time. Check the surrounding
+   explanation for errors, hype and detours. If captions fail, try the publisher's
+   transcript or playback. Record what remains unverified.
+4. **Check the science.** [Test the main claim](#test-the-main-claim) against the
+   evidence. Drop videos that need the instructor to correct their central message.
+5. **Inspect the visuals.** Compare timeline thumbnails across the proposed interval.
+   Can students see the change from the back row? Drop static slide lectures and
+   poorly framed demos. A steady interview can still earn its time through the story.
+6. **Compare finalists.** Review competing versions side by side. Check speech, motion,
+   pacing and class time. If a major gap still has weak options, search again using
+   what the earlier passes revealed. Stop when the remaining choices each add value.
+7. **Build the review deck.** Generate Djot fragments and thumbnails only for the
+   shortlist. Separate unverified leads from reviewed choices. [Edit the review text](#edit-the-review-text)
+   before export. Check the PDF links
+   and frame previews before handing it to the instructor.
 
 ## What has worked
 
@@ -231,6 +268,9 @@ The helper strips WebVTT markup and merges repeated text in adjacent cues. Use t
 paragraph times to locate passages and check exact boundaries against playback. Temporary
 caption files stay in `_temp/` and are removed on exit. No video or slide is saved.
 If captions are missing or the request fails, try the watch page transcript or playback.
+HTTP 429 means too many requests. Pause caption fetching and check for a publisher
+transcript. State which evidence you reviewed. A rate limit alone gives no indication
+that the video lacks captions or requires a login.
 Treat captions as source material. Verify automatic captions for names, numbers and genes.
 
 Read enough surrounding material to check the setup, explanation and conclusion. Watch
@@ -240,6 +280,25 @@ course materials and reliable scientific sources, especially for recent developm
 For undergraduate biology, name any prerequisite students would need and decide whether
 a short introduction can supply it. If you can only inspect metadata, keep the lead
 separate from reviewed choices and state what is missing.
+
+### Test the main claim
+
+Write the sentence students are likely to repeat after class. What evidence supports
+that sentence? Check what the video actually shows, what was measured, what it was
+compared with and how far the conclusion extends. For a new or surprising claim,
+check the original study or a reliable review. Record the source in the video review.
+
+Reject a misleading takeaway even if a caveat would fit on the guide slide. If you
+cannot verify a central claim, hold the video out of the deck until you can check it.
+Apply this check to animated mechanisms and demonstrations as well as interviews.
+
+For example, skip the Sky News interview *Super smeller helping scientists to detect
+Parkinson's disease* (6CQeEnyYFOM). The instructor rejected it for Biochemistry 12.
+An observation can inspire a study. The [researchers](https://pubmed.ncbi.nlm.nih.gov/31041379/)
+compared compounds in skin oils from people with Parkinson's and controls. That
+comparison alone cannot tell students how reliably a smell test would screen people
+without symptoms. For a screening claim, look for evidence about missed cases and
+false alarms in the population being screened.
 
 ## Compare the actual videos
 
@@ -339,7 +398,6 @@ Channel | YYYY-MM-DD | MM:SS full runtime
 - **Topic and gap** - Lecture concept and the missing example or experience.
 - **Content** - One sentence describing what students see or hear.
 - **Teaching value** - Name what the lecture already shows and what the video adds.
-- **Placement** - Before or after a named slide, problem or discussion. Include a cue if useful.
 - **Viewing plan** - Full video or MM:SS to MM:SS, playback length and estimated class
   time including the switch. Explain any exception to the preferred duration.
 - **Concerns** - Accuracy, hype, difficulty, accessibility, sensitive material or distractions.
@@ -360,21 +418,41 @@ its review slides. Flag portrait framing, tiny details and stretches of static i
 so the instructor can pass on weak matches without opening YouTube. Group alternatives
 by teaching purpose. Keep previously reviewed fallbacks separate from the new choices.
 
-Use a separate Djot master with a setup slide. Keep this order throughout the PDF.
-Give all three pages the same choice number and repeat the exact video title as the
-teaching guide heading. Put lecture placement in the body.
-Carry the [choice color](REPO_COLOR_PALETTE.md#classroom-video-reviews) from the index
-through all three page headers. Change color when the next video begins.
+Use a separate Djot master. After the index, title the setup slide **Video Search Overview**.
+Summarize topics, formats, coverage gaps and evidence limits. Report only counts you
+tracked. Save individual assessments for each video's review page.
 
-1. **1 of 3 - Video**. Include the unchanged generated `big-image` fragment.
+Keep this order throughout the PDF.
+Give all four pages the same choice number and repeat the exact video title on both
+review pages. The index already identifies the lecture section.
+Carry the [choice color](REPO_COLOR_PALETTE.md#classroom-video-reviews) from the index
+through all four page headers. Change color when the next video begins.
+
+1. **1 of 4 - Video**. Include the unchanged generated `big-image` fragment.
    The original link opens the full video.
-2. **2 of 3 - Teaching guide**. Explain what students gain beyond the planned lecture.
-   Give placement, what students see, preview concerns,
-   channel, date, playback length and total class time including the 1:30 switch.
-   Link the full video or give a timed link and manual stop for an excerpt.
-   A teaching question is optional.
-   Seeing a lab process that students cannot observe in the classroom can be enough.
-3. **3 of 3 - Frame preview**. Show up to nine uncropped YouTube storyboard frames
+2. **2 of 4 - Review**. Write for the instructor deciding whether to press play.
+   Open with a complete sentence or question that makes the subject concrete.
+   For example, "Most people can touch their nose with their eyes closed. Why is that
+   so hard for this child?" Leave out specialist terms unless the decision depends
+   on them. Explain any that remain in everyday language.
+
+   Follow the opening with four labeled bullets in full sentences.
+   End bold labels with an ASCII colon (`*Style:*`). Use an ASCII hyphen for
+   ordinary separators.
+
+   - **Style** describes how the creator presents it.
+   - **Production** flags framing, legibility or sound issues. Only assess audio you heard.
+   - **On screen** describes a concrete scene, with a useful time cue when available.
+   - **Main point** states the idea students are likely to remember.
+
+   Below the bullets, link the full video or give a timed link and manual stop.
+   Show playback and total class time including the 1:30 switch. Keep channel,
+   date and review evidence in the footer. A teaching question is optional.
+3. **3 of 4 - Lecture fit**. Explain why this video complements the lecture. Start
+   with what the slides already explain. Describe what students could see, hear
+   or work out that the slides leave out. Give a concrete example and a reason
+   to watch or pass. Leave out directions about where to play it.
+4. **4 of 4 - Frames**. Show up to nine uncropped YouTube storyboard frames
    from the excerpt. Select **FRAMES** in the index to jump straight to this page.
    Each timestamp opens YouTube near that moment.
 
@@ -385,15 +463,30 @@ Check a closer excerpt before dropping a promising demonstration. Keep the origi
 aspect ratio. A tight crop would hide the problem the instructor needs to judge.
 Storyboard images cannot verify speech, continuous motion or exact cut times.
 
+### Edit the review text
+
+Before every export, use `$vosslab-skills:humanizer` and its
+`references/ai-writing-checklist.md` on the overview, index descriptions, reviews
+and lecture fit pages. Repeat the check on any later edits.
+
+Read each choice as an instructor deciding whether to press play. Replace vague praise
+with a scene or observation. Explain what it adds to this lecture in everyday language.
+Read the copy aloud and cut repetition across the two pages.
+
+Compare the edits with the draft and the evidence. Preserve exact video titles,
+attribution, numbers, time cues, links and uncertainty. A sampled frame cannot tell
+you how the narration sounds. Keep the original generated video slide intact.
+
 ### Build the review PDF
 
 Keep review masters, generated Djot fragments, thumbnail assets and JSON selections
 together under `prototype/video_reviews/`. Only the pipeline products go in `output/`.
 Export the Djot master with the title,
-setup, video and guide pairs, and end slide. The PDF helper adds the visual index,
-navigation and frame previews. The source Djot and ODP keep their original pairs.
+setup, video, review and lecture fit groups, and end slide. The PDF helper adds the
+visual index, navigation and frame previews. Older decks with one review page per
+video still work. Use the same group size throughout each deck.
 
-Save a JSON list in presentation order, one entry per pair. Copy the video ID and
+Save a JSON list in presentation order, one entry per video. Copy the video ID and
 the guide's start and stop times in minutes and seconds. Use a short index label
 describing the visible action.
 
@@ -403,15 +496,18 @@ describing the visible action.
 ]
 ```
 
-For a matching one-choice deck named `review`, run the following after export.
+Save the matching JSON before building. For a master in `prototype/video_reviews/`
+with a same-name JSON file, the plain export goes to `_temp/video_reviews/`.
+Run both steps and hand off only the finished PDF in `output/pdf/`.
 
 ```bash
+source source_me.sh && python3 deck_tools.py build prototype/video_reviews/review.djot
 source source_me.sh && python3 -m slide_lib.make_video_review \
-  output/pdf/review.pdf prototype/video_reviews/review.json output/review.pdf
+  _temp/video_reviews/review.pdf prototype/video_reviews/review.json output/pdf/review.pdf
 ```
 
 The helper requests metadata and timeline images only. If previews are unavailable,
-it flags the gap on page three. Keep that candidate provisional and check playback.
+it flags the gap on the frames page. Keep that candidate provisional and check playback.
 Never substitute a full video download. Verify the index, guide links, framing and
 stop times before handoff.
 

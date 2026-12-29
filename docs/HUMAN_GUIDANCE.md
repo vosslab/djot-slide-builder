@@ -17,20 +17,32 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   and narrated slides add little. Prefer landscape footage for projection.
 - Let the lesson guide the mix of videos. I value firsthand interviews and lab
   demonstrations, and I want agents to stay open to other formats.
+- Check the science before shortlisting. Reject a video if its main takeaway needs
+  correcting. A personal observation can inspire research. It cannot validate a
+  screening test.
 - I like the bumbling biochemist and recommend the channel, even though the
   production could use some improvement.
 - I want videos that add something my lecture cannot easily give students.
   I already teach with slides, so I generally skip recorded slide lectures like
   *Introduction to Confocal Microscopy*. I'm not looking for a break from lecturing.
-- For video review, show the original YouTube slide, teaching guide and frame preview
+- For video review, show the YouTube slide, review, lecture fit and frame preview
   in that order. Repeat the title and color. I use the frames to reject poor framing.
+- Help me compare subject, presentation style, production quality, what I see,
+  the overall message and why the video fits. "Lecture fit" means what the video
+  adds beyond my lecture. I can decide where to play it.
+- These reviews are for me. Use full sentences and give me context. A gene name
+  or a technical phrase by itself tells me too little about the video.
+- Always run the video review text through the `$vosslab-skills:humanizer` checklist.
 - Use YouTube timeline images so I can review framing without downloading videos.
   Seeing the lab work can be enough. A teaching question is optional.
 - Weigh how important the topic is in this course before judging visual appeal.
   Thin-layer chromatography is a minor topic in my biochemistry course. Its colorful
   demonstrations are a better fit for organic chemistry.
-- Keep my existing videos. Have an LLM agent find 10 to 15 choices for gaps in the
-  day's lesson. I curate them. See [CLASSROOM_VIDEO_GUIDANCE.md](CLASSROOM_VIDEO_GUIDANCE.md).
+- Keep my existing videos. Have an LLM agent gather a broad pool for gaps in the
+  day's lesson. Screen in stages before building review slides for about 10 choices.
+  See [CLASSROOM_VIDEO_GUIDANCE.md](CLASSROOM_VIDEO_GUIDANCE.md).
+- I'll probably reject all ten. I want agents to try their best to find one video
+  I can use.
 - My usual choices run over 5 minutes and preferably under 15. Switching from lecture
   to video takes about 90 seconds. For shorter visual sequences, I usually prefer
   an animated WebP on the slide so I can keep explaining as it plays.

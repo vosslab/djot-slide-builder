@@ -292,7 +292,9 @@ and bring the instructor a shortlist before making slides. To review metadata an
 captions for a selected lead, use `source source_me.sh && python3 -m slide_lib.review_youtube_video VIDEO_ID`.
 
 For instructor review, [build a clickable PDF](CLASSROOM_VIDEO_GUIDANCE.md#build-the-review-pdf)
-with a visual index and a storyboard page for each excerpt.
+with a visual index and a storyboard page for each excerpt. Review masters under
+`prototype/video_reviews/` with matching JSON files stage the plain PDF under
+`_temp/video_reviews/`. The finishing step writes the review to `output/pdf/`.
 
 Generate a Djot fragment and saved thumbnail for one YouTube video:
 

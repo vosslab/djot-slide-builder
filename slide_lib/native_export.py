@@ -215,6 +215,15 @@ def report_progress(progress_callback: collections.abc.Callable[[str], None] | N
 
 
 #============================================
+def pdf_export_path(repo_root: pathlib.Path, deck: pathlib.Path) -> pathlib.Path:
+	"""Keep the plain export from overwriting a finished video review."""
+	folder = repo_root / "output/pdf"
+	if deck.resolve().parent == repo_root / "prototype/video_reviews" and deck.with_suffix(".json").is_file():
+		folder = repo_root / "_temp/video_reviews"
+	return folder / f"{deck.stem}.pdf"
+
+
+#============================================
 def export_deck(input_value: str, output_format: str,
 		progress_callback: collections.abc.Callable[[str], None] | None = None) -> ExportResult:
 	"""Compile once, write ODP, and derive requested PDF from that ODP."""
@@ -224,7 +233,7 @@ def export_deck(input_value: str, output_format: str,
 	input_path = validate_input(input_value, repo_root)
 	deck_name = input_path.stem
 	outputs = {"odp": repo_root / f"output/odp/{deck_name}.odp",
-		"pdf": repo_root / f"output/pdf/{deck_name}.pdf"}
+		"pdf": pdf_export_path(repo_root, input_path)}
 	report_progress(progress_callback, "parsing")
 	deck = parse_deck(input_path)
 	compilation, theme = compile_deck(deck)

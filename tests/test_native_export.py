@@ -17,6 +17,15 @@ import slide_lib.odf_package
 import slide_lib.odp_export
 
 
+def test_video_review_pdf_staging(tmp_path: pathlib.Path) -> None:
+	"""Only a review master with a selection file needs a second PDF pass."""
+	deck = tmp_path / "prototype/video_reviews/sample.djot"
+	deck.parent.mkdir(parents=True)
+	assert slide_lib.native_export.pdf_export_path(tmp_path, deck) == tmp_path / "output/pdf/sample.pdf"
+	deck.with_suffix(".json").write_text("[]", encoding="utf-8")
+	assert slide_lib.native_export.pdf_export_path(tmp_path, deck) == tmp_path / "_temp/video_reviews/sample.pdf"
+
+
 ODF_NAMESPACES = {
 	"draw": "urn:oasis:names:tc:opendocument:xmlns:drawing:1.0",
 	"presentation": "urn:oasis:names:tc:opendocument:xmlns:presentation:1.0",

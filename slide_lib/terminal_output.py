@@ -100,7 +100,10 @@ def print_summary(output_console: rich.console.Console,
 	output_console.print()
 	output_console.print(table)
 	output_console.print()
-	if len(formats) == 1:
+	folders = {relative_label(path.parent, repo_root) for _, result in results for _, path in result.artifacts}
+	if "_temp/video_reviews" in folders:
+		location = ", ".join(sorted(folders))
+	elif len(formats) == 1:
 		location = f"output/{formats[0]}/"
 	else:
 		location = f"output/{{{','.join(formats)}}}/"
@@ -199,7 +202,7 @@ def run_build(input_value: str, output_format: str, allow_folder: bool = True,
 		if failure is None and output_format in ("all", "pdf"):
 			current_stage[0] = "pdf"
 			progress.update(task_id, description="PDF", refresh=True)
-			pdf_paths = tuple(repo_root / f"output/pdf/{deck_path.stem}.pdf" for deck_path, _result in results)
+			pdf_paths = tuple(slide_lib.native_export.pdf_export_path(repo_root, deck) for deck, _ in results)
 			try:
 				slide_lib.native_export.convert_odps_to_pdfs(
 					tuple(result.output_paths()["odp"] for _deck_path, result in results), pdf_paths, repo_root,

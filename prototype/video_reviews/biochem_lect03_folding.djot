@@ -1,0 +1,359 @@
+color-theme: biochemistry
+
+=== layout: title-slide
+
+# Lecture 03
+
+## Protein Structure and Folding Video Review
+
+## Dr. Neil Voss
+
+## February 4, 2027
+
+=== layout: one-panel
+
+# Video Search Overview
+
+@body
+
+*Focus:* Where the backbone bends, how a chain folds and how several chains fit together.
+
+*Search:* I screened 262 distinct results and sampled frames from 56 videos. These ten are alternatives for one spot in class.
+
+*Evidence:* YouTube blocked caption downloads after too many requests. I checked frames and available descriptions, chapters and study summaries. Audio and pacing remain unchecked.
+
+*Navigation:* Review describes the video. Lecture fit explains what it adds. Frames lets you jump to nine points in the video.
+
+=== include: youtube_JUxhEdMOgTQ.djot
+
+=== layout: one-panel
+
+# Peptide bond&#44; Dihedral angles and Ramachandran plot
+
+@body
+
+How can a protein bend if each peptide bond is nearly rigid?
+
+- *Style:* The animator builds a short chain one bond at a time.
+- *Production:* Bright atoms stand out against black. The plot labels are small.
+- *On screen:* At [2:18](https://www.youtube.com/watch?v=JUxhEdMOgTQ&t=138s) translucent plates mark the flat parts of the chain. At [3:26](https://www.youtube.com/watch?v=JUxhEdMOgTQ&t=206s) the view shifts to the angles between them.
+- *Main point:* The chain can turn on either side of each alpha carbon.
+
+[Play full 5:30](https://www.youtube.com/watch?v=JUxhEdMOgTQ)  /  About 7:00 in class
+
+@citation
+
+Tajmin Molecular Visuals / 2020-12-27 / Frames + chapters
+
+=== layout: one-panel
+
+# Peptide bond&#44; Dihedral angles and Ramachandran plot
+
+@body
+
+Your slides compare the backbone to a series of plates. Here students can see which atoms belong to each plate and where two plates meet.
+
+That gives them a way to read the Ramachandran plot at [4:27](https://www.youtube.com/watch?v=JUxhEdMOgTQ&t=267s). Each point describes a pair of turns in the chain.
+
+*Before playing:* Check whether the plot stays up long enough to connect both axes to the model.
+
+=== include: youtube_wvTv8TqWC48.djot
+
+=== layout: one-panel
+
+# What is a Protein&#63; &#40;from PDB&#45;101&#41;
+
+@body
+
+What changes when several folded chains come together?
+
+- *Style:* The Protein Data Bank uses molecular models to explain all four levels of structure.
+- *Production:* The models fill the screen. The section on multiple chains lasts just 16 seconds.
+- *On screen:* Sequence starts at [1:18](https://www.youtube.com/watch?v=wvTv8TqWC48&t=78s). Local folds follow at [1:48](https://www.youtube.com/watch?v=wvTv8TqWC48&t=108s), the whole chain at [2:11](https://www.youtube.com/watch?v=wvTv8TqWC48&t=131s) and several chains at [3:06](https://www.youtube.com/watch?v=wvTv8TqWC48&t=186s).
+- *Main point:* One folded chain has tertiary structure. Quaternary structure describes how chains fit together.
+
+[Play full 6:58](https://www.youtube.com/watch?v=wvTv8TqWC48)  /  About 8:28 in class
+
+@citation
+
+RCSBProteinDataBank / 2017-11-20 / Frames + [PDB-101 guide](https://pdb101.rcsb.org/learn/videos/what-is-a-protein-video)
+
+=== layout: one-panel
+
+# What is a Protein&#63; &#40;from PDB&#45;101&#41;
+
+@body
+
+Your hemoglobin image uses four colors to distinguish the subunits. Students also see several colors within a single chain in other diagrams. Counting colors can lead them astray.
+
+The sequence of models gives them a better test. Can they trace one continuous backbone through the whole assembly?
+
+*Before playing:* The second half spends more time on what proteins do. Check how clearly the film marks the chain boundaries.
+
+=== include: youtube_HlnFRtX9bRQ.djot
+
+=== layout: one-panel
+
+# The Basics of Biomolecular Visualization
+
+@body
+
+Where does a small molecule fit inside a folded protein?
+
+- *Style:* Dr. KP explores a crystal structure in molecular graphics software.
+- *Production:* The close-ups are large and clear. Thin bonds get harder to follow in the full structure.
+- *On screen:* At [4:22](https://www.youtube.com/watch?v=HlnFRtX9bRQ&t=262s) the view widens to a large protein. The active site section at [6:15](https://www.youtube.com/watch?v=HlnFRtX9bRQ&t=375s) leads to a surface view with a small molecule tucked inside.
+- *Main point:* Folding brings groups together to form a pocket.
+
+[Play full 8:15](https://www.youtube.com/watch?v=HlnFRtX9bRQ)  /  About 9:45 in class
+
+@citation
+
+Molecular Memory / 2018-08-01 / Frames + chapters
+
+=== layout: one-panel
+
+# The Basics of Biomolecular Visualization
+
+@body
+
+The lecture shows several ways to draw a protein. Students have to work out why a bundle of ribbons and a bumpy surface can both be accurate.
+
+The pocket gives them a reason to switch views. Ribbons show where the chain runs. The surface shows how much room a molecule has to fit.
+
+*Before playing:* The first four minutes cover crystals and amino acids. Check whether that review earns its time.
+
+=== include: youtube_ZzYCR_72Mxc.djot
+
+=== layout: one-panel
+
+# Building the Paper Model of Insulin
+
+@body
+
+How do two separate chains stay together in insulin?
+
+- *Style:* Hands fold a paper model of insulin on a tabletop.
+- *Production:* The blue and green strips are easy to tell apart. Fingers sometimes cover the joins.
+- *On screen:* The strips curl into helices at [1:06](https://www.youtube.com/watch?v=ZzYCR_72Mxc&t=66s). At [2:53](https://www.youtube.com/watch?v=ZzYCR_72Mxc&t=173s) the builder adds the links that hold the model together.
+- *Main point:* Disulfide bonds connect specific pairs of cysteines.
+
+[Play full 4:15](https://www.youtube.com/watch?v=ZzYCR_72Mxc)  /  About 5:45 in class
+
+@citation
+
+RCSBProteinDataBank / 2015-10-19 / Frames + [PDB paper model](https://pdb101.rcsb.org/learn/paper-models/insulin-activity-page)
+
+=== layout: one-panel
+
+# Building the Paper Model of Insulin
+
+@body
+
+The lecture lists disulfide bonds among the interactions that stabilize folded proteins. Insulin gives students a chance to follow both ends of a bond.
+
+Two bridges join the chains. A third connects two sites on the same chain. Watching the paper ends meet is the reason to spend four minutes on this model.
+
+*Before playing:* The order of assembly follows the paper instructions. Cells make insulin from a longer precursor.
+
+=== include: youtube_hRnrIpUMyZQ.djot
+
+=== layout: one-panel
+
+# How this disease changes the shape of your cells &#45; Amber M&#46; Yates
+
+@body
+
+How can one amino acid change the shape of a red blood cell?
+
+- *Style:* Amber Yates uses animation to explain sickle cell disease.
+- *Production:* The crescent cells stand out clearly. The molecular scene is brief.
+- *On screen:* The film shifts between red cells in blood vessels and a stack of hemoglobin molecules around [2:56](https://www.youtube.com/watch?v=hRnrIpUMyZQ&t=176s).
+- *Main point:* When oxygen is low, sickle hemoglobin can form long fibers that distort the cell.
+
+[Play full 4:41](https://www.youtube.com/watch?v=hRnrIpUMyZQ)  /  About 6:11 in class
+
+@citation
+
+TED-Ed / 2019-05-06 / Frames + [Hemoglobin S contacts](https://pdb101.rcsb.org/sci-art/geis-archive/gallery/geis-0743-hemoglobin-s)
+
+=== layout: one-panel
+
+# How this disease changes the shape of your cells &#45; Amber M&#46; Yates
+
+@body
+
+Your hemoglobin model stops at four subunits. Here a change in the sequence of one type of subunit alters how whole hemoglobin molecules stick to one another.
+
+The shift from a small contact on the protein surface to a visibly distorted cell makes this short film worth a look.
+
+*Before playing:* Check the molecular segment. Students should distinguish the four chains in one hemoglobin molecule from the many molecules in a fiber.
+
+=== include: youtube_BRgwHY-1hLY.djot
+
+=== layout: one-panel
+
+# Texas researcher views protein folding machine
+
+@body
+
+How did researchers catch a protein inside a folding chamber?
+
+- *Style:* Texas A&#38;M biochemist Hays Rye discusses his team's research.
+- *Production:* Several shots frame the speaker very tightly. Lab footage breaks up the interview.
+- *On screen:* At [1:56](https://www.youtube.com/watch?v=BRgwHY-1hLY&t=116s) the camera shows a researcher working at the bench. Later shots show the equipment up close.
+- *Main point:* The team used electron microscopy to study how GroEL and its lid enclose a protein.
+
+[Play full 3:07](https://www.youtube.com/watch?v=BRgwHY-1hLY)  /  About 4:37 in class
+
+@citation
+
+AgriLife Today - Texas Agriculture News / 2013-06-27 / Frames + [Cell study](https://doi.org/10.1016/j.cell.2013.04.052)
+
+=== layout: one-panel
+
+# Texas researcher views protein folding machine
+
+@body
+
+Your diagram shows a lid shutting over a chamber. Rye helped work out what happens to the protein as the lid closes.
+
+The appeal of this short interview is hearing from someone who had to piece together a three-dimensional picture from many images of frozen samples.
+
+*Before playing:* Check how much evidence Rye explains. The study examined a folding mechanism. It did not test a treatment for disease.
+
+=== include: youtube_PeFdl6KmxYM.djot
+
+=== layout: one-panel
+
+# Alpha Helix
+
+@body
+
+Which two parts of the backbone hold a turn of an alpha helix together?
+
+- *Style:* Daniel Fried isolates one helix in a molecular model.
+- *Production:* The spiral stands out against black. The atom labels are much smaller.
+- *On screen:* At [1:18](https://www.youtube.com/watch?v=PeFdl6KmxYM&t=78s) the model highlights the repeating pattern of bonds. At [2:28](https://www.youtube.com/watch?v=PeFdl6KmxYM&t=148s) Fried compares helix types.
+- *Main point:* A backbone carbonyl oxygen accepts a hydrogen bond from the backbone NH four residues ahead.
+
+[Play full 3:25](https://www.youtube.com/watch?v=PeFdl6KmxYM)  /  About 4:55 in class
+
+@citation
+
+Daniel Fried / 2015-08-02 / Frames + chapters
+
+=== layout: one-panel
+
+# Alpha Helix
+
+@body
+
+Your helix activity asks students to work with a physical model. Here they can look inside the spiral and count from one residue to its partner.
+
+That close-up could justify a short interruption if students struggle to connect the four-residue rule to the shape they built.
+
+*Before playing:* Skip this one if students can already locate the partners. Other helix types may distract from the main pattern.
+
+=== include: youtube_hok2hyED9go.djot
+
+=== layout: one-panel
+
+# Protein Structure and Folding
+
+@body
+
+Does every protein have all four levels of structure?
+
+- *Style:* The Amoeba Sisters draw proteins as cartoon characters.
+- *Production:* Large outlines are easy to follow. Several labels compete for attention in the section on side chains.
+- *On screen:* The cartoon moves from a string of beads at [2:06](https://www.youtube.com/watch?v=hok2hyED9go&t=126s) to a folded chain at [3:45](https://www.youtube.com/watch?v=hok2hyED9go&t=225s). Folding helpers appear at [6:01](https://www.youtube.com/watch?v=hok2hyED9go&t=361s).
+- *Main point:* Some proteins work as a single chain. Others need several chains to assemble.
+
+[Play full 7:46](https://www.youtube.com/watch?v=hok2hyED9go)  /  About 9:16 in class
+
+@citation
+
+Amoeba Sisters / 2018-09-24 / Frames + chapters
+
+=== layout: one-panel
+
+# Protein Structure and Folding
+
+@body
+
+Students may read the four levels as four steps that every protein has to complete. The cartoon explicitly makes the fourth level optional at [4:58](https://www.youtube.com/watch?v=hok2hyED9go&t=298s).
+
+Students see what can happen when a chain needs help folding or when heat disrupts its shape.
+
+*Before playing:* This is the most introductory choice. The cartoons leave out the atomic detail students need for the helix exercise.
+
+=== include: youtube_sa_pWwqdyZM.djot
+
+=== layout: one-panel
+
+# Mini Tubers and Protein Folding
+
+@body
+
+How do distant parts of a chain end up next to each other?
+
+- *Style:* Melissa Sabol bends a long yellow tube with markers attached.
+- *Production:* The tube is easy to track. The small markers are hard to distinguish against the white door.
+- *On screen:* Around [4:35](https://www.youtube.com/watch?v=sa_pWwqdyZM&t=275s) the tube forms a loose spiral. By [9:10](https://www.youtube.com/watch?v=sa_pWwqdyZM&t=550s) Sabol holds several loops together in her hands.
+- *Main point:* Two sites far apart along a chain can be neighbors in the folded protein.
+
+[Play full 12:11](https://www.youtube.com/watch?v=sa_pWwqdyZM)  /  About 13:41 in class
+
+@citation
+
+Melissa Sabol / 2020-09-24 / sampled frames only
+
+=== layout: one-panel
+
+# Mini Tubers and Protein Folding
+
+@body
+
+Students can follow the yellow tube from end to end even after Sabol bends it. A crowded ribbon drawing makes that much harder.
+
+Bending the tube changes the distances between markers while their order along the tube stays fixed.
+
+*Before playing:* The creator supplied no description. Check the marker key and pacing before committing twelve minutes to a home recording.
+
+=== include: youtube_nQbnqO3lEzc.djot
+
+=== layout: one-panel
+
+# Protein Folding &#40;HD version&#41;
+
+@body
+
+Can students still find the ends of a chain once it folds?
+
+- *Style:* Ask A Biologist slows down a molecular animation and adds captions.
+- *Production:* The colors stand out against black. The thin backbone may disappear on a dim projector.
+- *On screen:* At [1:08](https://www.youtube.com/watch?v=nQbnqO3lEzc&t=68s) a rainbow marks successive stretches of the chain. By [1:44](https://www.youtube.com/watch?v=nQbnqO3lEzc&t=104s) the view includes many more atoms.
+- *Main point:* The chain keeps its sequence as it takes on a compact shape.
+
+[Play full 2:20](https://www.youtube.com/watch?v=nQbnqO3lEzc)  /  About 3:50 in class
+
+@citation
+
+AskaBiologist / 2024-09-20 / Frames + [Ask A Biologist](https://askabiologist.asu.edu/venom/protein-folding)
+
+=== layout: one-panel
+
+# Protein Folding &#40;HD version&#41;
+
+@body
+
+The colors give students a way to track one stretch of chain as the picture gets crowded. They can still find that stretch when atoms cover the backbone.
+
+In just over two minutes, the film shows the same fold as a thin line, a cluster of atoms and a solid surface.
+
+*Before playing:* The animation illustrates a possible change in shape. Avoid presenting it as a measured sequence of folding events.
+
+=== layout: theend
+
+# THE END

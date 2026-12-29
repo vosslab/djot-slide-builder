@@ -1,5 +1,44 @@
 ## 2026-12-28
 
+- Add ten video choices for Biochemistry 03 on protein structure and folding,
+  with frame previews and instructor notes.
+
+- Require the humanizer checklist before exporting video reviews and revise
+  the Biochemistry 12 reviews for clarity.
+
+- Use ASCII colons after Biochemistry 12 review labels and document the convention
+  for future video reviews.
+
+- Give Biochemistry 12 a second review page per video to explain why it complements
+  the lecture. Keep PDF navigation compatible with earlier single-review decks.
+
+- Explain what each Biochemistry 12 video adds beyond the lecture and use that
+  meaning of lecture fit in future reviews.
+
+- Give each Biochemistry 12 video review a plain-language opening and full
+  sentences. Link directly to the blindfold and flower comparisons.
+
+- Stage plain video review PDFs in `_temp/video_reviews/` and reserve `output/pdf/`
+  for finished reviews. Clarify the caption download rate limit in Biochemistry 12.
+
+- Separate the search overview from individual video reviews. Use six comparison
+  bullets in the Biochemistry 12 deck and update PDF navigation and agent guidance.
+
+- Revise the Biochemistry 12 review opener and video guidance to help the instructor
+  assess a promising moment quickly and pass on the entire list when appropriate.
+
+- Add a scientific evidence check before video selection and record the rejected
+  Parkinson's screening interview for Biochemistry 12.
+
+- Guide agents through broad video searches, transcript and frame checks, and
+  comparison of finalists before building instructor review slides.
+
+- Add ten photosynthesis video choices for BIOL 301 lectures 13 and 14 in a
+  separate review deck with lecture placements and preview links.
+
+- Add a separate Biochemistry 12 sensory systems review deck with ten video
+  choices, lecture placements and frame preview selections.
+
 - Validate YouTube storyboard redirects and use simple container annotations in
   the video search, storyboard and PDF review helpers.
 

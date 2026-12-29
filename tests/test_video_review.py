@@ -53,3 +53,11 @@ def test_review_links_and_missing_storyboard(monkeypatch: pytest.MonkeyPatch, tm
 		assert times == [url + "&t=10s", url + "&t=20s"]
 		assert "No usable timeline images" in doc[8].get_text()
 		assert {link["page"] for link in doc[8].get_links()} == {1, 6, 7}
+	source.new_page(6, width=794, height=496).insert_text((20, 40), "Second fit")
+	source.new_page(4, width=794, height=496).insert_text((20, 40), "First fit")
+	results = iter([[], []])
+	review.build(source, [row, row], dest)
+	with pymupdf.open(dest) as doc:
+		assert {link["page"] for link in doc[1].get_links()} == {3, 6, 7, 10}
+		assert "Second fit" in doc[9].get_text()
+		assert {link["page"] for link in doc[10].get_links()} == {1, 7, 8, 9}

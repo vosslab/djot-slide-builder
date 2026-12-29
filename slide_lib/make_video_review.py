@@ -56,7 +56,7 @@ def external(page: pymupdf.Page, box: pymupdf.Rect, url: str) -> None:
 
 #============================================
 def index_entry(page: pymupdf.Page, index: int, row: dict,
-		frames: list, target: int) -> None:
+		frames: list, target: int, frame_page: int) -> None:
 	"""Use an excerpt tile for screening. Never substitute an unrelated thumbnail."""
 	width = (page.rect.width - 30) / 3 - 14
 	x = 22 + (index % 3) * (width + 14)
@@ -75,7 +75,7 @@ def index_entry(page: pymupdf.Page, index: int, row: dict,
 	page.draw_line((x + width - 69, box.y1 + 23), (x + width - 69, box.y1 + 38), color=WHITE)
 	jump(page, pymupdf.Rect(x, y, x + width, box.y1 + 20), target)
 	jump(page, pymupdf.Rect(x, box.y1 + 21, x + width - 69, box.y1 + 40), target)
-	jump(page, pymupdf.Rect(x + width - 69, box.y1 + 21, x + width, box.y1 + 40), target + 2)
+	jump(page, pymupdf.Rect(x + width - 69, box.y1 + 21, x + width, box.y1 + 40), frame_page)
 
 
 #============================================
@@ -85,7 +85,7 @@ def contact_sheet(page: pymupdf.Page, title: str, row: dict,
 	width, height = page.rect.width, page.rect.height
 	text(page, 20, 66, title, 22, width=width - 40)
 	if not frames:
-		text(page, 20, 110, "No usable timeline images. Open the excerpt from the teaching guide.")
+		text(page, 20, 110, "No usable timeline images. Open the excerpt from the video review.")
 		return
 	note = f"{row['section']}   /   {row['interval']}     Select a frame to open YouTube. Times are approximate."
 	text(page, 20, 90, note, width=width - 40)
@@ -104,10 +104,12 @@ def contact_sheet(page: pymupdf.Page, title: str, row: dict,
 
 #============================================
 def group(out: pymupdf.Document, source: pymupdf.Document, index: int,
-		row: dict, first: int) -> None:
-	"""Copy the two original pages and add a third without changing the lecture."""
-	video = source[2 + 2 * index]
-	guide = source[3 + 2 * index]
+		row: dict, first: int, roles: tuple) -> None:
+	"""Copy each authored group and append its timeline preview."""
+	size = len(roles)
+	base = 2 + (size - 1) * index
+	originals = [source[base + offset] for offset in range(size - 1)]
+	video, guide = originals[:2]
 	identifier = slide_lib.make_youtube_slide.video_id(row["video"])
 	url = f"https://www.youtube.com/watch?v={identifier}"
 	start, stop = map(seconds, row["interval"].split("-"))
@@ -121,31 +123,31 @@ def group(out: pymupdf.Document, source: pymupdf.Document, index: int,
 	frames = slide_lib.youtube_storyboard.preview(identifier, start, stop)
 	print(f"{identifier}: {len(frames)} preview frames", file=sys.stderr)
 	# The course font exports a missing-glyph box for the microscope emoji.
-	for original in (video, guide):
+	for original in originals:
 		marks = original.search_for("\N{MICROSCOPE}")
 		for rect in marks:
 			original.add_redact_annot(rect, fill=False)
 		if marks:
 			original.apply_redactions(images=0, graphics=0)
 	title = " ".join(video.get_text().split(url)[0].split())
-	index_entry(out[1 + index // 6], index, row, frames, first)
-	for offset, role in enumerate(("VIDEO", "TEACHING GUIDE", "FRAME PREVIEW")):
+	index_entry(out[1 + index // 6], index, row, frames, first, first + size - 1)
+	for offset, role in enumerate(roles):
 		page = out[first + offset]
 		w = page.rect.width
 		page.draw_rect((0, 0, w, 36), color=None, fill=color(index))
-		text(page, 16, 24, f"CHOICE  {index + 1:02}    /    {offset + 1} of 3    {role}", 16, WHITE)
-		for pos, label in enumerate(("Video", "Guide", "Frames", "Index")):
-			x = w - 345 + 86 * pos
+		text(page, 16, 24, f"CHOICE  {index + 1:02}    /    {offset + 1} of {size}    {role.upper()}", 16, WHITE)
+		for pos, label in enumerate((*roles, "Index")):
+			x = w - 82 * (size + 1 - pos)
 			text(page, x, 24, label, 14, WHITE)
 			if pos != offset:
-				jump(page, pymupdf.Rect(x - 6, 0, x + 75, 36), first + pos if pos < 3 else 1 + index // 6)
-		if offset == 2:
+				jump(page, pymupdf.Rect(x - 6, 0, x + 75, 36), first + pos if pos < size else 1 + index // 6)
+		if offset == size - 1:
 			contact_sheet(page, title, row, frames)
 			continue
-		original = (video, guide)[offset]
+		original = originals[offset]
 		page.show_pdf_page(pymupdf.Rect(0, 36, w, page.rect.height), source, original.number)
 		for link in original.get_links():
-			if link.get("uri", "").startswith(url):
+			if link.get("uri", "").startswith("https://"):
 				external(page, link["from"] + (0, 36, 0, 36), link["uri"])
 		if offset == 0:
 			box = max((pymupdf.Rect(i["bbox"]) for i in video.get_image_info()), key=lambda r: r.get_area())
@@ -155,35 +157,41 @@ def group(out: pymupdf.Document, source: pymupdf.Document, index: int,
 #============================================
 def build(source: pymupdf.Document, choices: list, output: pathlib.Path) -> None:
 	"""Keep title and end pages intact. Add navigation only in the review copy."""
-	if not choices or len(source) != 3 + 2 * len(choices):
-		raise ValueError("Expected title, setup, one video and guide per choice, then THE END")
+	roles = ("Video", "Review", "Frames")
+	if not choices:
+		raise ValueError("Expected at least one video")
+	if len(source) == 3 + 3 * len(choices):
+		roles = ("Video", "Review", "Lecture fit", "Frames")
+	elif len(source) != 3 + 2 * len(choices):
+		raise ValueError("Expected one video and one or two review slides per choice")
 	w, h = source[0].rect.width, source[0].rect.height
 	count = math.ceil(len(choices) / 6)
 	out = pymupdf.open()
 	out.insert_pdf(source, from_page=0, to_page=0)
 	for number in range(count):
 		page = out.new_page(width=w, height=h + 36)
-		text(page, 22, 33, source[1].get_text().splitlines()[0], 22, width=w - 170)
+		text(page, 22, 33, "Visual Index", 22, width=w - 170)
 		text(page, w - 120, 33, f"INDEX   {number + 1} / {count}", 14)
 		text(page, 22, 57, "Select an image for the video or FRAMES to check framing before playback.")
 		text(page, 22, h + 25, "YouTube timeline previews. Check audio before class. Stop excerpts manually.", 12)
 	out.insert_pdf(source, from_page=1, to_page=1)
-	for _ in range(3 * len(choices)):
+	for _ in range(len(roles) * len(choices)):
 		out.new_page(width=w, height=h + 36)
 	out.insert_pdf(source, from_page=len(source) - 1, to_page=len(source) - 1)
-	toc = [[1, "Title", 1], [1, "Visual index", 2], [1, "Setup", count + 2]]
+	toc = [[1, "Title", 1], [1, "Visual index", 2], [1, "Search overview", count + 2]]
 	for index, row in enumerate(choices):
-		first = count + 2 + 3 * index
-		group(out, source, index, row, first)
+		first = count + 2 + len(roles) * index
+		group(out, source, index, row, first, roles)
 		toc.append([1, f"{index + 1}  {row['label']}", first + 1])
 	out.set_toc(toc + [[1, "THE END", len(out)]])
+	output.parent.mkdir(parents=True, exist_ok=True)
 	out.save(output, garbage=4, deflate=True)
 
 
 #============================================
 def main() -> None:
 	parser = argparse.ArgumentParser(description=__doc__)
-	parser.add_argument("source", type=pathlib.Path, help="Djot export with video and guide pairs")
+	parser.add_argument("source", type=pathlib.Path, help="Djot export with one or two reviews per video")
 	parser.add_argument("choices", type=pathlib.Path, help="Ordered JSON list of excerpts")
 	parser.add_argument("output", type=pathlib.Path, help="Separate review PDF")
 	args = parser.parse_args()
